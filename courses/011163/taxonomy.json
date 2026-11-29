@@ -1,0 +1,237 @@
+{
+  "schema_version": "1.0",
+  "course_code": "011163",
+  "nodes": [
+    {
+      "id": "cp.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "编译概述",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.intro.phase",
+      "parent_id": "cp.intro",
+      "level": 2,
+      "name": "编译阶段、前端/后端与遍",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.intro.kind",
+      "parent_id": "cp.intro",
+      "level": 2,
+      "name": "编译器、解释器与混合执行",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.intro.tool",
+      "parent_id": "cp.intro",
+      "level": 2,
+      "name": "编译工具链与语言处理程序",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.lex",
+      "parent_id": null,
+      "level": 1,
+      "name": "词法分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.lex.re",
+      "parent_id": "cp.lex",
+      "level": 2,
+      "name": "正则表达式与词法规则",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.lex.nfa",
+      "parent_id": "cp.lex",
+      "level": 2,
+      "name": "NFA/DFA、子集构造与最小化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.lex.lexer",
+      "parent_id": "cp.lex",
+      "level": 2,
+      "name": "词法分析器实现与 LEX",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.syntax",
+      "parent_id": null,
+      "level": 1,
+      "name": "语法分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.syntax.cfg",
+      "parent_id": "cp.syntax",
+      "level": 2,
+      "name": "上下文无关文法、推导与语法树",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.syntax.ll",
+      "parent_id": "cp.syntax",
+      "level": 2,
+      "name": "LL(1)、FIRST/FOLLOW 与递归下降",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.syntax.lr",
+      "parent_id": "cp.syntax",
+      "level": 2,
+      "name": "LR(0)、SLR、LR(1) 与 LALR",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.syntax.ambig",
+      "parent_id": "cp.syntax",
+      "level": 2,
+      "name": "二义性、优先级与错误恢复",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.sem",
+      "parent_id": null,
+      "level": 1,
+      "name": "语义分析与语法制导翻译",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.sem.attr",
+      "parent_id": "cp.sem",
+      "level": 2,
+      "name": "属性文法与 S/L 属性定义",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.sem.symtab",
+      "parent_id": "cp.sem",
+      "level": 2,
+      "name": "符号表与作用域管理",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.sem.type",
+      "parent_id": "cp.sem",
+      "level": 2,
+      "name": "类型检查与类型系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.ir",
+      "parent_id": null,
+      "level": 1,
+      "name": "中间表示与运行时环境",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.ir.ir",
+      "parent_id": "cp.ir",
+      "level": 2,
+      "name": "三地址码、四元式与 AST",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.ir.frame",
+      "parent_id": "cp.ir",
+      "level": 2,
+      "name": "栈帧、活动记录与参数传递",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.ir.gc",
+      "parent_id": "cp.ir",
+      "level": 2,
+      "name": "运行时存储管理与垃圾回收初步",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.opt",
+      "parent_id": null,
+      "level": 1,
+      "name": "代码优化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.opt.bb",
+      "parent_id": "cp.opt",
+      "level": 2,
+      "name": "基本块、流图与局部优化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.opt.dfa",
+      "parent_id": "cp.opt",
+      "level": 2,
+      "name": "数据流分析与到达定值/活跃变量",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.opt.opt",
+      "parent_id": "cp.opt",
+      "level": 2,
+      "name": "常量传播、公共子表达式与循环优化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.codegen",
+      "parent_id": null,
+      "level": 1,
+      "name": "目标代码生成",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.codegen.isel",
+      "parent_id": "cp.codegen",
+      "level": 2,
+      "name": "指令选择与寻址模式",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.codegen.reg",
+      "parent_id": "cp.codegen",
+      "level": 2,
+      "name": "寄存器分配与图着色",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.codegen.peephole",
+      "parent_id": "cp.codegen",
+      "level": 2,
+      "name": "窥孔优化与目标机模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.misc",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.misc.full",
+      "parent_id": "cp.misc",
+      "level": 2,
+      "name": "完整编译流程综合题",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.misc.proof",
+      "parent_id": "cp.misc",
+      "level": 2,
+      "name": "文法/自动机类证明",
+      "chapter_ref": null
+    },
+    {
+      "id": "cp.misc.concept",
+      "parent_id": "cp.misc",
+      "level": 2,
+      "name": "概念辨析与判断",
+      "chapter_ref": null
+    }
+  ]
+}

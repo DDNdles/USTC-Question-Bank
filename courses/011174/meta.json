@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "code": "011174",
+  "name": "操作系统原理与设计",
+  "name_en": "Operating Systems",
+  "department": "计算机科学与技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《操作系统原理与设计》（课号 011174，含 H 班卷）结构化题库，收录 2017–2026 春 11 套期中/期末真题与 2022 春小测（250 题）、五次作业答案与课程作业（60 题）以及陈香兰班复习、os-review、进程/内存专题与 H 班笔记（116 题）共 426 题，其中 242 题附原卷/作业参考解答（origin=official）、184 题由模型独立求解与验证。",
+  "stats": {
+    "total": 426,
+    "quarantined": 13,
+    "taxonomy_nodes": 35,
+    "by_origin": {
+      "official": 242,
+      "community": 0,
+      "ai": 184
+    },
+    "by_type": {
+      "blank": 39,
+      "multi": 3,
+      "proof": 2,
+      "single": 1,
+      "solve": 381
+    },
+    "by_difficulty": {
+      "1": 21,
+      "2": 174,
+      "3": 143,
+      "4": 77,
+      "5": 11
+    },
+    "exam_years": [
+      2017,
+      2018,
+      2020,
+      2021,
+      2022,
+      2023,
+      2025,
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "os_exams",
+      "count": 250,
+      "rights": "third_party_exam",
+      "description": "2017–2026 春操作系统原理与设计（含 H 班）11 套期中/期末真题与小测（250 题）"
+    },
+    {
+      "id": "os_hw",
+      "count": 60,
+      "rights": "third_party_notes",
+      "description": "操作系统五次作业答案与课程作业（60 题）"
+    },
+    {
+      "id": "os_drill",
+      "count": 116,
+      "rights": "third_party_notes",
+      "description": "陈香兰班复习、期末复习（os-review）、进程/内存管理专题与 H 班笔记（116 题）"
+    }
+  ],
+  "known_notes": [
+    "2018 春期末、2020/2021 部分真题、五次作业答案、小测与陈香兰班复习/os-review 等共 242 题附参考解答（origin=official）；其余常规班与 H 班期中/期末真题及回忆卷共 184 题由模型独立推导（origin=ai）。",
+    "已从原卷 PDF 渲染字体层找回 2021H 期末第二.4 题缺失的 TLB 命中率与缺页率参数（$x\\%\\in\\{99.9\\%,99.99\\%\\},\\ 10\\%$）并解除 2021H 第一.8/第二.4 两题隔离，同时为 H 班往年样卷第 23-一.4 题补裁五状态进程转换灰度 WebP 配图（`courses/011174/assets/`）；其余 13 题因回忆版原稿缺关键参数或截图截断保持隔离（quarantined=13）。"
+  ],
+  "files": {
+    "questions": "courses/011174/questions.jsonl",
+    "taxonomy": "courses/011174/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "32bc1ea218051834c8e3e619d87fe66be4321f5e8bb469023c515ddaed730600",
+    "taxonomy": "bc90a1e885795810d64fc2b235ced75455d4bfeccc25dfa858dc3f538591594b"
+  }
+}

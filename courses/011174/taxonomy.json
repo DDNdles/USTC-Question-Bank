@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "course_code": "011174",
+  "nodes": [
+    {
+      "id": "os.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "操作系统概论",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.intro.role",
+      "parent_id": "os.intro",
+      "level": 2,
+      "name": "OS 功能、抽象与资源管理",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.intro.kernel",
+      "parent_id": "os.intro",
+      "level": 2,
+      "name": "内核态/用户态、系统调用与中断异常",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.intro.struct",
+      "parent_id": "os.intro",
+      "level": 2,
+      "name": "宏内核、微内核与虚拟机结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.process",
+      "parent_id": null,
+      "level": 1,
+      "name": "进程与线程",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.process.model",
+      "parent_id": "os.process",
+      "level": 2,
+      "name": "进程模型、状态转换与 PCB",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.process.ctx",
+      "parent_id": "os.process",
+      "level": 2,
+      "name": "上下文切换与进程创建/终止",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.process.thread",
+      "parent_id": "os.process",
+      "level": 2,
+      "name": "线程模型、用户级/内核级线程",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.process.ipc",
+      "parent_id": "os.process",
+      "level": 2,
+      "name": "进程间通信：共享内存、消息与管道",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.sched",
+      "parent_id": null,
+      "level": 1,
+      "name": "处理机调度",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.sched.crit",
+      "parent_id": "os.sched",
+      "level": 2,
+      "name": "调度准则：周转/响应/公平与吞吐",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.sched.algo",
+      "parent_id": "os.sched",
+      "level": 2,
+      "name": "FCFS、SJF、RR、优先级与 MLFQ",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.sched.multi",
+      "parent_id": "os.sched",
+      "level": 2,
+      "name": "多处理器、实时与优先级反转",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.sync",
+      "parent_id": null,
+      "level": 1,
+      "name": "同步与互斥",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.sync.critsec",
+      "parent_id": "os.sync",
+      "level": 2,
+      "name": "临界区问题与 Peterson/硬件指令",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.sync.sem",
+      "parent_id": "os.sync",
+      "level": 2,
+      "name": "信号量、管程与条件变量",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.sync.classic",
+      "parent_id": "os.sync",
+      "level": 2,
+      "name": "经典同步问题：生产者消费者、读者写者、哲学家",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.deadlock",
+      "parent_id": null,
+      "level": 1,
+      "name": "死锁",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.deadlock.cond",
+      "parent_id": "os.deadlock",
+      "level": 2,
+      "name": "死锁必要条件与资源分配图",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.deadlock.avoid",
+      "parent_id": "os.deadlock",
+      "level": 2,
+      "name": "死锁预防、避免与银行家算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.deadlock.detect",
+      "parent_id": "os.deadlock",
+      "level": 2,
+      "name": "死锁检测、恢复与鸵鸟策略",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.memory",
+      "parent_id": null,
+      "level": 1,
+      "name": "内存管理",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.memory.cont",
+      "parent_id": "os.memory",
+      "level": 2,
+      "name": "连续分配、分区与碎片",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.memory.page",
+      "parent_id": "os.memory",
+      "level": 2,
+      "name": "分页、分段、页表与多级页表",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.memory.vm",
+      "parent_id": "os.memory",
+      "level": 2,
+      "name": "虚拟内存、缺页处理与 TLB",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.memory.replace",
+      "parent_id": "os.memory",
+      "level": 2,
+      "name": "页面置换：FIFO、LRU、OPT、Clock 与工作集",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.fs",
+      "parent_id": null,
+      "level": 1,
+      "name": "文件系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.fs.file",
+      "parent_id": "os.fs",
+      "level": 2,
+      "name": "文件、目录结构与访问控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.fs.alloc",
+      "parent_id": "os.fs",
+      "level": 2,
+      "name": "连续/链式/索引分配与 inode",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.fs.free",
+      "parent_id": "os.fs",
+      "level": 2,
+      "name": "空闲空间管理与磁盘调度",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.fs.raid",
+      "parent_id": "os.fs",
+      "level": 2,
+      "name": "RAID、一致性与崩溃恢复",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.io",
+      "parent_id": null,
+      "level": 1,
+      "name": "I/O 与并发编程",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.io.hw",
+      "parent_id": "os.io",
+      "level": 2,
+      "name": "I/O 硬件、中断、DMA 与驱动",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.io.buf",
+      "parent_id": "os.io",
+      "level": 2,
+      "name": "缓冲、假脱机与设备分配",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.io.conc",
+      "parent_id": "os.io",
+      "level": 2,
+      "name": "锁、条件变量与并发缺陷（竞态/死锁）",
+      "chapter_ref": null
+    }
+  ]
+}

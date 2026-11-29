@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "code": "011145",
+  "name": "计算机组成原理",
+  "name_en": "Computer Organization",
+  "department": "计算机科学与技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《计算机组成原理》（课号 011145，含 H 班资料）结构化题库，收录 2017–2025 春 5 套期末真题与往年题（110 题）、《计算机组成原理学习指导与习题解答》全书习题与解答（1,059 题）及复习概要（69 题）共 1,238 题，其中 1,131 题附教材指导或原卷参考解答（origin=official）、107 题由模型结合原卷电路与流水线图独立求解。",
+  "stats": {
+    "total": 1238,
+    "quarantined": 4,
+    "taxonomy_nodes": 29,
+    "by_origin": {
+      "official": 1131,
+      "community": 0,
+      "ai": 107
+    },
+    "by_type": {
+      "blank": 382,
+      "multi": 14,
+      "proof": 2,
+      "single": 355,
+      "solve": 485
+    },
+    "by_difficulty": {
+      "1": 249,
+      "2": 434,
+      "3": 309,
+      "4": 183,
+      "5": 63
+    },
+    "exam_years": [
+      2017,
+      2020,
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "co_exams",
+      "count": 110,
+      "rights": "third_party_exam",
+      "description": "2017–2025 春计算机组成原理 5 套期末真题与往年题（110 题）"
+    },
+    {
+      "id": "co_book",
+      "count": 1059,
+      "rights": "third_party_textbook",
+      "description": "《计算机组成原理学习指导与习题解答》全书习题与参考解答（1,059 题）"
+    },
+    {
+      "id": "co_drill",
+      "count": 69,
+      "rights": "third_party_notes",
+      "description": "计算机组成原理复习概要与重点总结（69 题）"
+    }
+  ],
+  "known_notes": [
+    "《计算机组成原理学习指导与习题解答》大部分章节（1,054 题）、2017/2025 春部分真题与复习概要共 1,131 题附参考解答（origin=official）；其余真题与往年题共 107 题由模型独立推导（origin=ai）。",
+    "已逐页核对原卷与指导书图像为 49 道题目补裁 32 幅去重灰度 WebP 配图（`courses/011145/assets/`），恢复 2025 春第三.4 题双栏 RISC-V 汇编、第四.2–3 题地址映射与七级流水线图、2025 回忆第 6 题 74138 译码电路、2017 期末 MIPS 单周期通路、2020–2021 卷双栏页表与汉明码方向并校正 8 题多选类型，共解除隔离 24 题；仅 4 题因原卷缺时延/频率/Cache 序列或引脚图保持隔离（quarantined=4）。"
+  ],
+  "files": {
+    "questions": "courses/011145/questions.jsonl",
+    "taxonomy": "courses/011145/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "3ef79e9e6558ce0c9beb0901fa77438e0d4f6638a46981bdfbab719debf7a9b9",
+    "taxonomy": "4b320001f38b9cc6957ac3ecb8c9aafe2dd2fbb10ad025a9d2c0632aaf234429"
+  }
+}

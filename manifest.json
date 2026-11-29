@@ -1,8 +1,8 @@
 {
   "name": "USTC-Question-Bank",
   "schema_version": "1.0",
-  "data_version": "0.25.0",
-  "updated_at": "2026-11-28",
+  "data_version": "0.26.0",
+  "updated_at": "2026-11-29",
   "repository": "https://github.com/DDNdles/USTC-Question-Bank",
   "asset_base_url": null,
   "feedback_endpoint": "https://dsh-study-feedback-relay.ddndles.workers.dev/",
@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 75,
-    "questions": 26248,
-    "quarantined": 91,
+    "courses": 79,
+    "questions": 28871,
+    "quarantined": 136,
     "by_origin": {
-      "official": 14995,
+      "official": 17026,
       "community": 1621,
-      "ai": 9632
+      "ai": 10224
     }
   },
   "courses": [
@@ -2513,6 +2513,135 @@
         "meta": "72fa94fe944fe08aa5ff469122448850294b25f4371fe2e761ec408dfcc45e28",
         "taxonomy": "4ebdd88b10b02c817be9ba522889a45d6a15a246a9ad3c52dea91fd03121d539",
         "questions": "d6f64ba027c530aff292534c212e53fc8af39325b9bb9bf5da424874d32ed89b"
+      }
+    },
+    {
+      "code": "011144",
+      "name": "计算机网络",
+      "name_en": "Computer Networks",
+      "department": "计算机科学与技术学院",
+      "category": "professional",
+      "total": 733,
+      "quarantined": 2,
+      "by_origin": {
+        "official": 546,
+        "community": 0,
+        "ai": 187
+      },
+      "exam_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "paths": {
+        "meta": "courses/011144/meta.json",
+        "taxonomy": "courses/011144/taxonomy.json",
+        "questions": "courses/011144/questions.jsonl"
+      },
+      "sha256": {
+        "meta": "af8636acea7f094b9f133b326dc14ee2eca81bca536c12d23b9434b87a28553d",
+        "taxonomy": "e400ea97e6b604b1de6fa4c04e510cb5f17a818673ffc3ec605ceefcd3d570c6",
+        "questions": "536c4cbc6221220b5e59275e23cb0a71a0e663913fbaea692cde643634d3f8c9"
+      }
+    },
+    {
+      "code": "011174",
+      "name": "操作系统原理与设计",
+      "name_en": "Operating Systems",
+      "department": "计算机科学与技术学院",
+      "category": "professional",
+      "total": 426,
+      "quarantined": 13,
+      "by_origin": {
+        "official": 242,
+        "community": 0,
+        "ai": 184
+      },
+      "exam_years": [
+        2017,
+        2018,
+        2020,
+        2021,
+        2022,
+        2023,
+        2025,
+        2026
+      ],
+      "paths": {
+        "meta": "courses/011174/meta.json",
+        "taxonomy": "courses/011174/taxonomy.json",
+        "questions": "courses/011174/questions.jsonl"
+      },
+      "sha256": {
+        "meta": "f8fc06b2dee9ba7f65194e82485c91d4a44a2cc428a580c11b0bdbe61b944461",
+        "taxonomy": "bc90a1e885795810d64fc2b235ced75455d4bfeccc25dfa858dc3f538591594b",
+        "questions": "32bc1ea218051834c8e3e619d87fe66be4321f5e8bb469023c515ddaed730600"
+      }
+    },
+    {
+      "code": "011145",
+      "name": "计算机组成原理",
+      "name_en": "Computer Organization",
+      "department": "计算机科学与技术学院",
+      "category": "professional",
+      "total": 1238,
+      "quarantined": 4,
+      "by_origin": {
+        "official": 1131,
+        "community": 0,
+        "ai": 107
+      },
+      "exam_years": [
+        2017,
+        2020,
+        2025
+      ],
+      "paths": {
+        "meta": "courses/011145/meta.json",
+        "taxonomy": "courses/011145/taxonomy.json",
+        "questions": "courses/011145/questions.jsonl"
+      },
+      "sha256": {
+        "meta": "763c5aa43b353f044221e277003234d6d392943bdb56677f7a70c0baf9297732",
+        "taxonomy": "4b320001f38b9cc6957ac3ecb8c9aafe2dd2fbb10ad025a9d2c0632aaf234429",
+        "questions": "3ef79e9e6558ce0c9beb0901fa77438e0d4f6638a46981bdfbab719debf7a9b9"
+      }
+    },
+    {
+      "code": "011163",
+      "name": "编译原理和技术",
+      "name_en": "Compiler Principles and Techniques",
+      "department": "计算机科学与技术学院",
+      "category": "professional",
+      "total": 226,
+      "quarantined": 26,
+      "by_origin": {
+        "official": 112,
+        "community": 0,
+        "ai": 114
+      },
+      "exam_years": [
+        2014,
+        2017,
+        2018,
+        2019,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "paths": {
+        "meta": "courses/011163/meta.json",
+        "taxonomy": "courses/011163/taxonomy.json",
+        "questions": "courses/011163/questions.jsonl"
+      },
+      "sha256": {
+        "meta": "d5168c53ff12608a358f2ccae112b0ca3f1999aa7339bd47b9e4e691e48e3482",
+        "taxonomy": "a81318b68b5c405991ad20003ca81b011dbf8aaf448b58c63b46e6162619c546",
+        "questions": "41715a8d467347e514d9233a976a34f093329edfdd9d329da279dff579c88aae"
       }
     }
   ]

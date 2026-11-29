@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "course_code": "011145",
+  "nodes": [
+    {
+      "id": "co.num",
+      "parent_id": null,
+      "level": 1,
+      "name": "数据表示与运算",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.num.int",
+      "parent_id": "co.num",
+      "level": 2,
+      "name": "定点表示、补码运算与溢出",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.num.float",
+      "parent_id": "co.num",
+      "level": 2,
+      "name": "IEEE 754 浮点表示与运算",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.num.alu",
+      "parent_id": "co.num",
+      "level": 2,
+      "name": "加法器、ALU 与乘除法实现",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.num.code",
+      "parent_id": "co.num",
+      "level": 2,
+      "name": "校验码：奇偶、汉明码与 CRC",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.isa",
+      "parent_id": null,
+      "level": 1,
+      "name": "指令系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.isa.fmt",
+      "parent_id": "co.isa",
+      "level": 2,
+      "name": "指令格式、寻址方式与扩展操作码",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.isa.risc",
+      "parent_id": "co.isa",
+      "level": 2,
+      "name": "RISC/CISC 与指令集比较",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.isa.asm",
+      "parent_id": "co.isa",
+      "level": 2,
+      "name": "MIPS/RISC-V 汇编与调用约定",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.cpu",
+      "parent_id": null,
+      "level": 1,
+      "name": "CPU 微架构",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.cpu.path",
+      "parent_id": "co.cpu",
+      "level": 2,
+      "name": "数据通路与控制器设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.cpu.multi",
+      "parent_id": "co.cpu",
+      "level": 2,
+      "name": "单周期/多周期 CPU 与性能",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.cpu.pipe",
+      "parent_id": "co.cpu",
+      "level": 2,
+      "name": "流水线、冒险与分支预测",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.cpu.adv",
+      "parent_id": "co.cpu",
+      "level": 2,
+      "name": "超标量、乱序与多核初步",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.mem",
+      "parent_id": null,
+      "level": 1,
+      "name": "存储层次",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.mem.chip",
+      "parent_id": "co.mem",
+      "level": 2,
+      "name": "存储器芯片、扩展与位扩展",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.mem.cache",
+      "parent_id": "co.mem",
+      "level": 2,
+      "name": "Cache 映射、替换、写策略与命中率计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.mem.virt",
+      "parent_id": "co.mem",
+      "level": 2,
+      "name": "虚拟存储、TLB 与地址转换",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.io",
+      "parent_id": null,
+      "level": 1,
+      "name": "总线与 I/O",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.io.bus",
+      "parent_id": "co.io",
+      "level": 2,
+      "name": "总线结构、时序与仲裁",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.io.intr",
+      "parent_id": "co.io",
+      "level": 2,
+      "name": "中断、DMA 与 I/O 接口",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.io.dev",
+      "parent_id": "co.io",
+      "level": 2,
+      "name": "磁盘、外设与 I/O 性能",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.perf",
+      "parent_id": null,
+      "level": 1,
+      "name": "性能评价",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.perf.cpi",
+      "parent_id": "co.perf",
+      "level": 2,
+      "name": "CPI、主频、MIPS 与加速比",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.perf.amdahl",
+      "parent_id": "co.perf",
+      "level": 2,
+      "name": "Amdahl 定律与基准测试",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.design",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.design.datapath",
+      "parent_id": "co.design",
+      "level": 2,
+      "name": "数据通路与控制器综合设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.design.verilog",
+      "parent_id": "co.design",
+      "level": 2,
+      "name": "Verilog/FPGA 实验题",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.design.misc",
+      "parent_id": "co.design",
+      "level": 2,
+      "name": "概念判断与简答",
+      "chapter_ref": null
+    }
+  ]
+}

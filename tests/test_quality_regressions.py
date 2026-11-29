@@ -18,7 +18,7 @@ class TestQualityRegressions(unittest.TestCase):
         cls.bank = QuestionBank(ROOT)
 
     def test_version_and_no_control_chars(self) -> None:
-        self.assertEqual(self.bank.manifest["data_version"], "0.25.0")
+        self.assertEqual(self.bank.manifest["data_version"], "0.26.0")
         for q in self.bank.all_questions():
             texts = [q.stem_md, q.answer_md, q.solution_md, q.note or "", *q.solution_steps]
             texts.extend(opt.md for opt in q.options)
@@ -101,9 +101,10 @@ class TestQualityRegressions(unittest.TestCase):
             "MATH2001", "011146", "022148", "022062",
             "MATH3004", "MATH3003", "MATH3009", "MATH3010",
             "017144", "010214", "010177", "CS2002",
+            "011144", "011174", "011145", "011163",
         ]
         leak_re = re.compile(
-            r"原件|子代理|题解代理|intake-|work/|白名单|任务包|options_broken|[\uf000-\uf0ff]|\bOCR\b|\b(?:048|049|03|19|20)_[A-Za-z0-9_\u4e00-\u9fff]+|\b(?:tma|ed|mpea|cva|cplx|real|prob|alg|stat|stoc|ode|pde|num|agf|qma|tsp)_[0-9a-zA-Z_]+\b|\b(?:fa|top|dg|cmb)_(?:\d+[a-zA-Z0-9_]*|exset|recite|xiti|hw|hyt|xkjy)\b|\b(?:spb|cc|mct|mlg)_(?:20\d{2}[a-z0-9_]*|spexam|review|bkt|book|partial|scanunk|xiti|hw|proof|shiti|concept)\b"
+            r"原件|子代理|题解代理|intake-|work/|白名单|任务包|options_broken|[\uf000-\uf0ff]|\bOCR\b|\b(?:048|049|03|19|20)_[A-Za-z0-9_\u4e00-\u9fff]+|\b(?:tma|ed|mpea|cva|cplx|real|prob|alg|stat|stoc|ode|pde|num|agf|qma|tsp)_[0-9a-zA-Z_]+\b|\b(?:fa|top|dg|cmb)_(?:\d+[a-zA-Z0-9_]*|exset|recite|xiti|hw|hyt|xkjy)\b|\b(?:spb|cc|mct|mlg)_(?:20\d{2}[a-z0-9_]*|spexam|review|bkt|book|partial|scanunk|xiti|hw|proof|shiti|concept)\b|\b(?:cn|os|co|cp)_(?:20\d{2}[a-z0-9_]*|b20\d{2}[a-z0-9_]*|b_mid|b_unk|book\w*|hw\w*|review\w*|tiku|H\d{4}[a-z0-9_]*|Hold|mem|notes|proc|quiz|zhengli|old|final[45]|lianxi|mid|zhenti)\b"
         )
         for code in new_codes:
             for q in self.bank[code]:

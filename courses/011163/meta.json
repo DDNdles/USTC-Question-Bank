@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "code": "011163",
+  "name": "编译原理和技术",
+  "name_en": "Compiler Principles and Techniques",
+  "department": "计算机科学与技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《编译原理和技术》（课号 011163）结构化题库，收录 2014–2025 年 10 套期中/期末真题、回忆卷与《历年真题》（149 题）、期中前后两次作业答案（44 题）以及《期末复习（Final review）》与练习（33 题）共 226 题，其中 112 题附原卷或讲义作业参考解答（origin=official）、114 题由模型独立求解与验证。",
+  "stats": {
+    "total": 226,
+    "quarantined": 26,
+    "taxonomy_nodes": 33,
+    "by_origin": {
+      "official": 112,
+      "community": 0,
+      "ai": 114
+    },
+    "by_type": {
+      "blank": 6,
+      "proof": 7,
+      "solve": 213
+    },
+    "by_difficulty": {
+      "1": 5,
+      "2": 24,
+      "3": 98,
+      "4": 77,
+      "5": 22
+    },
+    "exam_years": [
+      2014,
+      2017,
+      2018,
+      2019,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "cp_exams",
+      "count": 149,
+      "rights": "third_party_exam",
+      "description": "2014–2025 年编译原理和技术 10 套期中/期末真题及历年真题汇编（149 题）"
+    },
+    {
+      "id": "cp_hw",
+      "count": 44,
+      "rights": "third_party_notes",
+      "description": "编译原理期中前与期中后课程作业答案（44 题）"
+    },
+    {
+      "id": "cp_drill",
+      "count": 33,
+      "rights": "third_party_notes",
+      "description": "编译原理期末复习（Final review）与课堂练习（33 题）"
+    }
+  ],
+  "known_notes": [
+    "2018 秋期中部分题、《历年真题》、期中前后作业答案与期末复习讲义等共 112 题附参考解答（origin=official）；其余期末试卷与回忆卷共 114 题由模型独立推导并通过 C/C++/LoongArch/LR(1) 程序验算（origin=ai）。",
+    "已逐页核对原卷并修复 13 道隔离题：还原 2014 第 5(1) 题完整 C 与 x86 汇编、2018 期中第 4(1)/5(1)/6 题完整文法与 C++ 程序、校正期末(5) 第 2(1)–(3) 题文法 $G_0$ 及第 3(3) 题多维数组 PL0 偏移，并为期中后作业 hw6.9(a) 补裁 Pascal 嵌套过程灰度 WebP 配图（`courses/011163/assets/`）；仅 26 题因回忆版缺图/缺文法或原卷程序处空白保持隔离（quarantined=26）。"
+  ],
+  "files": {
+    "questions": "courses/011163/questions.jsonl",
+    "taxonomy": "courses/011163/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "41715a8d467347e514d9233a976a34f093329edfdd9d329da279dff579c88aae",
+    "taxonomy": "a81318b68b5c405991ad20003ca81b011dbf8aaf448b58c63b46e6162619c546"
+  }
+}

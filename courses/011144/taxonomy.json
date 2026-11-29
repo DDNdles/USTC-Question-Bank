@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "course_code": "011144",
+  "nodes": [
+    {
+      "id": "cn.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "互联网与分层体系结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.intro.layer",
+      "parent_id": "cn.intro",
+      "level": 2,
+      "name": "协议分层、OSI 与 TCP/IP 模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.intro.perf",
+      "parent_id": "cn.intro",
+      "level": 2,
+      "name": "时延、带宽、吞吐量与丢包",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.intro.arch",
+      "parent_id": "cn.intro",
+      "level": 2,
+      "name": "网络核心：电路交换、分组交换与 ISP 结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.app",
+      "parent_id": null,
+      "level": 1,
+      "name": "应用层",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.app.http",
+      "parent_id": "cn.app",
+      "level": 2,
+      "name": "HTTP、Web 缓存与 Cookie",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.app.dns",
+      "parent_id": "cn.app",
+      "level": 2,
+      "name": "DNS 解析与资源记录",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.app.mail",
+      "parent_id": "cn.app",
+      "level": 2,
+      "name": "SMTP/POP3/IMAP 与 FTP",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.app.p2p",
+      "parent_id": "cn.app",
+      "level": 2,
+      "name": "P2P、CDN 与套接字编程",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.transport",
+      "parent_id": null,
+      "level": 1,
+      "name": "传输层",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.transport.udp",
+      "parent_id": "cn.transport",
+      "level": 2,
+      "name": "UDP 与复用分用",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.transport.rdt",
+      "parent_id": "cn.transport",
+      "level": 2,
+      "name": "可靠数据传输原理：RDT、滑动窗口与 GBN/SR",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.transport.tcpconn",
+      "parent_id": "cn.transport",
+      "level": 2,
+      "name": "TCP 连接管理、序号确认与超时重传",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.transport.tcpcc",
+      "parent_id": "cn.transport",
+      "level": 2,
+      "name": "TCP 流量控制与拥塞控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.netdata",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络层：数据平面",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.netdata.ip",
+      "parent_id": "cn.netdata",
+      "level": 2,
+      "name": "IPv4 数据报、分片与校验和",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.netdata.addr",
+      "parent_id": "cn.netdata",
+      "level": 2,
+      "name": "IP 编址、子网划分与 CIDR",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.netdata.nat",
+      "parent_id": "cn.netdata",
+      "level": 2,
+      "name": "NAT、DHCP 与 IPv6",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.netdata.forward",
+      "parent_id": "cn.netdata",
+      "level": 2,
+      "name": "转发表、最长前缀匹配与路由器结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.netctrl",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络层：控制平面",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.netctrl.lsdv",
+      "parent_id": "cn.netctrl",
+      "level": 2,
+      "name": "链路状态与距离向量路由算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.netctrl.ospf",
+      "parent_id": "cn.netctrl",
+      "level": 2,
+      "name": "OSPF、BGP 与域间路由",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.netctrl.sdn",
+      "parent_id": "cn.netctrl",
+      "level": 2,
+      "name": "SDN、ICMP 与网络管理",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.link",
+      "parent_id": null,
+      "level": 1,
+      "name": "链路层与局域网",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.link.error",
+      "parent_id": "cn.link",
+      "level": 2,
+      "name": "差错检测与纠错：校验和、CRC、汉明码",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.link.mac",
+      "parent_id": "cn.link",
+      "level": 2,
+      "name": "多路访问：ALOHA、CSMA/CD 与 CSMA/CA",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.link.eth",
+      "parent_id": "cn.link",
+      "level": 2,
+      "name": "以太网、交换机、ARP、VLAN 与 WiFi",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.sec",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络安全",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.sec.crypto",
+      "parent_id": "cn.sec",
+      "level": 2,
+      "name": "对称密码与公钥密码",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.sec.auth",
+      "parent_id": "cn.sec",
+      "level": 2,
+      "name": "报文完整性、数字签名与证书",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.sec.tls",
+      "parent_id": "cn.sec",
+      "level": 2,
+      "name": "TLS/SSL、防火墙与入侵检测",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.misc",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合计算与简答",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.misc.calc",
+      "parent_id": "cn.misc",
+      "level": 2,
+      "name": "时延/吞吐/子网/CRC/窗口类计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.misc.concept",
+      "parent_id": "cn.misc",
+      "level": 2,
+      "name": "协议比较与概念简答",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.misc.judge",
+      "parent_id": "cn.misc",
+      "level": 2,
+      "name": "判断与选择题综合",
+      "chapter_ref": null
+    }
+  ]
+}
