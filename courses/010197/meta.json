@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "code": "010197",
+  "name": "执行器技术",
+  "name_en": "Actuator Technology",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《执行器技术》（课号 010197）结构化题库，收录 2025 五次课程作业合集（23 题）以及复习提纲、习题课一（直流电机）、习题课二（电气/液动）与步进/直流电机例题（129 题）共 152 题，其中 131 题附课件或讲义参考解答（origin=official）、21 题由模型独立求解与验证（0 隔离）。",
+  "stats": {
+    "total": 152,
+    "quarantined": 0,
+    "taxonomy_nodes": 31,
+    "by_origin": {
+      "official": 131,
+      "community": 0,
+      "ai": 21
+    },
+    "by_type": {
+      "blank": 24,
+      "proof": 3,
+      "single": 7,
+      "solve": 118
+    },
+    "by_difficulty": {
+      "1": 21,
+      "2": 72,
+      "3": 52,
+      "4": 7,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "at_hw",
+      "count": 23,
+      "rights": "third_party_notes",
+      "description": "2025 年执行器技术五次课程作业合集（23 题）"
+    },
+    {
+      "id": "at_drill",
+      "count": 129,
+      "rights": "third_party_notes",
+      "description": "执行器技术复习提纲、两次习题课（电气/液动）与例题（129 题）"
+    }
+  ],
+  "known_notes": [
+    "复习提纲、两次习题课（电气与液动部分）及例题共 131 题附课件参考解答（origin=official）；2025 五次作业等无标答题目共 21 题由模型独立推导（origin=ai）。",
+    "已修复第三次作业两道同题干选择题碰撞导致的漏录（恢复习题课二液动.13 题官方标答并将两题题干去重消歧），并为 9 道电机剖面图、变压器接线、永磁/磁阻同步电机与压电阀气路图题补裁 9 幅灰度 WebP 配图（`courses/010197/assets/`），全库保持 0 隔离。"
+  ],
+  "files": {
+    "questions": "courses/010197/questions.jsonl",
+    "taxonomy": "courses/010197/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "0a7b6d5d5addb93d217506d428734d71e9591e2d68e8deb46b9956aab6478f86",
+    "taxonomy": "422a0197d563708e70621afab89afd25edd734a56165ab81c07341c3494cd3d4"
+  }
+}

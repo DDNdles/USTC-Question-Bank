@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0",
+  "course_code": "010197",
+  "nodes": [
+    {
+      "id": "at.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "绪论",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.intro.role",
+      "parent_id": "at.intro",
+      "level": 2,
+      "name": "执行器的作用、分类与选型",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.intro.spec",
+      "parent_id": "at.intro",
+      "level": 2,
+      "name": "执行器性能指标与工作环境",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.dc",
+      "parent_id": null,
+      "level": 1,
+      "name": "直流电动机",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.dc.principle",
+      "parent_id": "at.dc",
+      "level": 2,
+      "name": "工作原理、结构与励磁方式",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.dc.eq",
+      "parent_id": "at.dc",
+      "level": 2,
+      "name": "电动势、电磁转矩与机械特性",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.dc.start",
+      "parent_id": "at.dc",
+      "level": 2,
+      "name": "启动、调速与制动",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.transformer",
+      "parent_id": null,
+      "level": 1,
+      "name": "变压器",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.transformer.principle",
+      "parent_id": "at.transformer",
+      "level": 2,
+      "name": "工作原理与等效电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.transformer.param",
+      "parent_id": "at.transformer",
+      "level": 2,
+      "name": "参数测定与运行特性",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.async",
+      "parent_id": null,
+      "level": 1,
+      "name": "异步电动机",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.async.principle",
+      "parent_id": "at.async",
+      "level": 2,
+      "name": "旋转磁场与转差率",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.async.eq",
+      "parent_id": "at.async",
+      "level": 2,
+      "name": "等效电路、功率与转矩",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.async.speed",
+      "parent_id": "at.async",
+      "level": 2,
+      "name": "调速与制动",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.sync",
+      "parent_id": null,
+      "level": 1,
+      "name": "同步电动机",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.sync.principle",
+      "parent_id": "at.sync",
+      "level": 2,
+      "name": "工作原理与运行特性",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.sync.start",
+      "parent_id": "at.sync",
+      "level": 2,
+      "name": "启动方式与励磁调节",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.stepper",
+      "parent_id": null,
+      "level": 1,
+      "name": "步进电动机",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.stepper.principle",
+      "parent_id": "at.stepper",
+      "level": 2,
+      "name": "工作原理、步距角与拍数",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.stepper.drive",
+      "parent_id": "at.stepper",
+      "level": 2,
+      "name": "驱动电路与脉冲控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.stepper.char",
+      "parent_id": "at.stepper",
+      "level": 2,
+      "name": "矩频特性与选型计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.measure",
+      "parent_id": null,
+      "level": 1,
+      "name": "转角与转速测量",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.measure.encoder",
+      "parent_id": "at.measure",
+      "level": 2,
+      "name": "编码器与码盘",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.measure.tacho",
+      "parent_id": "at.measure",
+      "level": 2,
+      "name": "测速发电机",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.fluid",
+      "parent_id": null,
+      "level": 1,
+      "name": "液压与气动执行器",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.fluid.hydraulic",
+      "parent_id": "at.fluid",
+      "level": 2,
+      "name": "液压执行器与液压马达",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.fluid.pneumatic",
+      "parent_id": "at.fluid",
+      "level": 2,
+      "name": "气动执行器",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.fluid.valve",
+      "parent_id": "at.fluid",
+      "level": 2,
+      "name": "阀门、流量系数 Kv/Cv 与密封",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.misc",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.misc.calc",
+      "parent_id": "at.misc",
+      "level": 2,
+      "name": "执行器选型与参数计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "at.misc.concept",
+      "parent_id": "at.misc",
+      "level": 2,
+      "name": "概念简答与比较",
+      "chapter_ref": null
+    }
+  ]
+}

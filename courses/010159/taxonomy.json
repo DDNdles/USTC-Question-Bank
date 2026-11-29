@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "course_code": "010159",
+  "nodes": [
+    {
+      "id": "ac.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "绪论与系统建模",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.intro.basic",
+      "parent_id": "ac.intro",
+      "level": 2,
+      "name": "自动控制基本概念、开环/闭环与反馈",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.intro.model",
+      "parent_id": "ac.intro",
+      "level": 2,
+      "name": "微分方程建模与传递函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.intro.laplace",
+      "parent_id": "ac.intro",
+      "level": 2,
+      "name": "拉普拉斯变换与传递函数求取",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.intro.block",
+      "parent_id": "ac.intro",
+      "level": 2,
+      "name": "方框图化简与信号流图、梅森增益公式",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.time",
+      "parent_id": null,
+      "level": 1,
+      "name": "时域分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.time.resp",
+      "parent_id": "ac.time",
+      "level": 2,
+      "name": "一阶与二阶系统时域响应",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.time.spec",
+      "parent_id": "ac.time",
+      "level": 2,
+      "name": "暂态性能指标：超调、峰值时间、调节时间",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.time.steady",
+      "parent_id": "ac.time",
+      "level": 2,
+      "name": "稳态误差与静态误差系数",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.time.stab",
+      "parent_id": "ac.time",
+      "level": 2,
+      "name": "代数稳定性判据：劳斯与赫尔维茨",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.root",
+      "parent_id": null,
+      "level": 1,
+      "name": "根轨迹法",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.root.draw",
+      "parent_id": "ac.root",
+      "level": 2,
+      "name": "根轨迹绘制规则与分离点、渐近线",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.root.param",
+      "parent_id": "ac.root",
+      "level": 2,
+      "name": "参量根轨迹与零度根轨迹",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.root.ana",
+      "parent_id": "ac.root",
+      "level": 2,
+      "name": "根轨迹与系统性能分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.freq",
+      "parent_id": null,
+      "level": 1,
+      "name": "频域分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.freq.bode",
+      "parent_id": "ac.freq",
+      "level": 2,
+      "name": "频率特性与 Bode 图绘制",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.freq.nyquist",
+      "parent_id": "ac.freq",
+      "level": 2,
+      "name": "Nyquist 图与 Nyquist 稳定判据",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.freq.margin",
+      "parent_id": "ac.freq",
+      "level": 2,
+      "name": "增益裕度、相位裕度与稳定裕度",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.freq.close",
+      "parent_id": "ac.freq",
+      "level": 2,
+      "name": "闭环频率特性、带宽与谐振峰值",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.compens",
+      "parent_id": null,
+      "level": 1,
+      "name": "系统校正",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.compens.lead",
+      "parent_id": "ac.compens",
+      "level": 2,
+      "name": "超前校正",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.compens.lag",
+      "parent_id": "ac.compens",
+      "level": 2,
+      "name": "滞后校正",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.compens.leadlag",
+      "parent_id": "ac.compens",
+      "level": 2,
+      "name": "滞后-超前校正与 PID 控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.compens.design",
+      "parent_id": "ac.compens",
+      "level": 2,
+      "name": "校正装置设计与性能校验",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.state",
+      "parent_id": null,
+      "level": 1,
+      "name": "状态空间分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.state.ss",
+      "parent_id": "ac.state",
+      "level": 2,
+      "name": "状态空间模型与传递函数互转",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.state.solve",
+      "parent_id": "ac.state",
+      "level": 2,
+      "name": "状态方程求解、能控性与能观性",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.state.feedback",
+      "parent_id": "ac.state",
+      "level": 2,
+      "name": "状态反馈与极点配置",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.discrete",
+      "parent_id": null,
+      "level": 1,
+      "name": "离散系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.discrete.z",
+      "parent_id": "ac.discrete",
+      "level": 2,
+      "name": "Z 变换与脉冲传递函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.discrete.dstab",
+      "parent_id": "ac.discrete",
+      "level": 2,
+      "name": "离散系统稳定性与稳态误差",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.misc",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.misc.calc",
+      "parent_id": "ac.misc",
+      "level": 2,
+      "name": "综合计算题",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.misc.concept",
+      "parent_id": "ac.misc",
+      "level": 2,
+      "name": "概念简答与系统性能比较",
+      "chapter_ref": null
+    },
+    {
+      "id": "ac.misc.judge",
+      "parent_id": "ac.misc",
+      "level": 2,
+      "name": "判断与选择题综合",
+      "chapter_ref": null
+    }
+  ]
+}

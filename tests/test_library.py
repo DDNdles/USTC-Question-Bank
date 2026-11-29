@@ -102,6 +102,10 @@ class TestQuestionBank(unittest.TestCase):
                 "011174",
                 "011145",
                 "011163",
+                "010159",
+                "010196",
+                "010205",
+                "010197",
             ],
         )
         self.assertEqual(len(self.bank["001548"]), 571)
@@ -183,8 +187,12 @@ class TestQuestionBank(unittest.TestCase):
         self.assertEqual(len(self.bank["011174"]), 426)
         self.assertEqual(len(self.bank["011145"]), 1238)
         self.assertEqual(len(self.bank["011163"]), 226)
-        self.assertEqual(len(self.bank.all_questions()), 28871)
-        self.assertEqual(len(self.bank.all_questions(exclude_quarantined=True)), 28735)
+        self.assertEqual(len(self.bank["010159"]), 853)
+        self.assertEqual(len(self.bank["010196"]), 220)
+        self.assertEqual(len(self.bank["010205"]), 95)
+        self.assertEqual(len(self.bank["010197"]), 152)
+        self.assertEqual(len(self.bank.all_questions()), 30191)
+        self.assertEqual(len(self.bank.all_questions(exclude_quarantined=True)), 30053)
 
     def test_lookup_by_id(self) -> None:
         q = self.bank.get("MATH1006-tb-1.1.1")
@@ -559,6 +567,10 @@ class TestQuestionBank(unittest.TestCase):
             ("011174", 1, 1),
             ("011145", 49, 48),
             ("011163", 1, 1),
+            ("010159", 48, 48),
+            ("010196", 23, 23),
+            ("010205", 6, 6),
+            ("010197", 9, 9),
         ]:
             cb = self.bank[code_check]
             wf = cb.query(has_figures=True, exclude_quarantined=False)
@@ -574,7 +586,7 @@ class TestQuestionBank(unittest.TestCase):
             conn = sqlite3.connect(db_path)
             try:
                 count = conn.execute("SELECT COUNT(*) FROM questions").fetchone()[0]
-                self.assertEqual(count, 28871)
+                self.assertEqual(count, 30191)
                 hits = conn.execute(
                     "SELECT id FROM questions_fts WHERE questions_fts MATCH 'Laurent' LIMIT 5"
                 ).fetchall()

@@ -1,0 +1,328 @@
+{
+  "schema_version": "1.0",
+  "course_code": "010196",
+  "nodes": [
+    {
+      "id": "sn.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "传感器基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.intro.comp",
+      "parent_id": "sn.intro",
+      "level": 2,
+      "name": "传感器组成、分类与图形符号",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.intro.static",
+      "parent_id": "sn.intro",
+      "level": 2,
+      "name": "静态特性：线性度、灵敏度、分辨力、回差、重复性",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.intro.dynamic",
+      "parent_id": "sn.intro",
+      "level": 2,
+      "name": "动态特性：频率响应与阶跃响应",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.intro.calib",
+      "parent_id": "sn.intro",
+      "level": 2,
+      "name": "标定、校准、精度与误差",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.resist",
+      "parent_id": null,
+      "level": 1,
+      "name": "电阻式传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.resist.strain",
+      "parent_id": "sn.resist",
+      "level": 2,
+      "name": "应变式传感器与测量电桥",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.resist.piezores",
+      "parent_id": "sn.resist",
+      "level": 2,
+      "name": "压阻式传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.resist.pot",
+      "parent_id": "sn.resist",
+      "level": 2,
+      "name": "电位器式传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.resist.thermal",
+      "parent_id": "sn.resist",
+      "level": 2,
+      "name": "热电阻与热敏电阻",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.cap",
+      "parent_id": null,
+      "level": 1,
+      "name": "电容式传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.cap.var",
+      "parent_id": "sn.cap",
+      "level": 2,
+      "name": "变极距、变面积与变介电常数",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.cap.circuit",
+      "parent_id": "sn.cap",
+      "level": 2,
+      "name": "测量电路：电桥与谐振电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.cap.app",
+      "parent_id": "sn.cap",
+      "level": 2,
+      "name": "电容式传感器应用与误差",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.ind",
+      "parent_id": null,
+      "level": 1,
+      "name": "电感式传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.ind.self",
+      "parent_id": "sn.ind",
+      "level": 2,
+      "name": "自感式：变气隙与螺管式",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.ind.diff",
+      "parent_id": "sn.ind",
+      "level": 2,
+      "name": "差动变压器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.ind.eddy",
+      "parent_id": "sn.ind",
+      "level": 2,
+      "name": "电涡流式传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.ind.sync",
+      "parent_id": "sn.ind",
+      "level": 2,
+      "name": "感应同步器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.piezo",
+      "parent_id": null,
+      "level": 1,
+      "name": "压电式传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.piezo.effect",
+      "parent_id": "sn.piezo",
+      "level": 2,
+      "name": "压电效应与压电材料",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.piezo.equiv",
+      "parent_id": "sn.piezo",
+      "level": 2,
+      "name": "等效电路与电荷/电压放大器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.piezo.app",
+      "parent_id": "sn.piezo",
+      "level": 2,
+      "name": "压电式传感器应用",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.mag",
+      "parent_id": null,
+      "level": 1,
+      "name": "磁电与霍尔传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.mag.magind",
+      "parent_id": "sn.mag",
+      "level": 2,
+      "name": "磁电感应式传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.mag.hall",
+      "parent_id": "sn.mag",
+      "level": 2,
+      "name": "霍尔式传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.photo",
+      "parent_id": null,
+      "level": 1,
+      "name": "光电式传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.photo.effect",
+      "parent_id": "sn.photo",
+      "level": 2,
+      "name": "光电效应与光电器件",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.photo.ccd",
+      "parent_id": "sn.photo",
+      "level": 2,
+      "name": "光电耦合与 CCD",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.photo.fiber",
+      "parent_id": "sn.photo",
+      "level": 2,
+      "name": "光纤传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.temp",
+      "parent_id": null,
+      "level": 1,
+      "name": "温度传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.temp.thermocouple",
+      "parent_id": "sn.temp",
+      "level": 2,
+      "name": "热电偶与冷端补偿",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.temp.rtd",
+      "parent_id": "sn.temp",
+      "level": 2,
+      "name": "热电阻与热敏电阻测温",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.temp.rad",
+      "parent_id": "sn.temp",
+      "level": 2,
+      "name": "辐射式与比色温度计",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.flow",
+      "parent_id": null,
+      "level": 1,
+      "name": "流量传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.flow.throttle",
+      "parent_id": "sn.flow",
+      "level": 2,
+      "name": "节流式流量计",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.flow.rotor",
+      "parent_id": "sn.flow",
+      "level": 2,
+      "name": "转子流量计",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.flow.other",
+      "parent_id": "sn.flow",
+      "level": 2,
+      "name": "靶式、电磁、超声与质量流量计",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.motion",
+      "parent_id": null,
+      "level": 1,
+      "name": "运动控制类传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.motion.encoder",
+      "parent_id": "sn.motion",
+      "level": 2,
+      "name": "码盘与角位移编码器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.motion.gyro",
+      "parent_id": "sn.motion",
+      "level": 2,
+      "name": "陀螺仪",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.motion.resolver",
+      "parent_id": "sn.motion",
+      "level": 2,
+      "name": "旋转变压器与直线感应同步器",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.misc",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.misc.calc",
+      "parent_id": "sn.misc",
+      "level": 2,
+      "name": "测量与误差计算题",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.misc.concept",
+      "parent_id": "sn.misc",
+      "level": 2,
+      "name": "简答与传感器选型",
+      "chapter_ref": null
+    },
+    {
+      "id": "sn.misc.select",
+      "parent_id": "sn.misc",
+      "level": 2,
+      "name": "选择与填空综合",
+      "chapter_ref": null
+    }
+  ]
+}

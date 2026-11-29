@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "code": "010205",
+  "name": "运动控制",
+  "name_en": "Motion Control",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《运动控制》（课号 010205）结构化题库，收录《电力拖动自动控制系统（第五版）》课后习题解答（86 题）与运动控制课堂习题（9 题）共 95 题，其中 84 题附教材官方解答（origin=official）、11 题由模型独立求解与验证（0 隔离）。",
+  "stats": {
+    "total": 95,
+    "quarantined": 0,
+    "taxonomy_nodes": 28,
+    "by_origin": {
+      "official": 84,
+      "community": 0,
+      "ai": 11
+    },
+    "by_type": {
+      "proof": 1,
+      "solve": 94
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 28,
+      "3": 44,
+      "4": 20,
+      "5": 3
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "mc_book",
+      "count": 86,
+      "rights": "third_party_textbook",
+      "description": "《电力拖动自动控制系统（第五版）》课后习题参考解答（86 题）"
+    },
+    {
+      "id": "mc_drill",
+      "count": 9,
+      "rights": "third_party_notes",
+      "description": "运动控制课堂习题（9 题）"
+    }
+  ],
+  "known_notes": [
+    "《电力拖动自动控制系统（第五版）》大部分课后习题共 84 题附官方参考解答（origin=official）；课堂习题（9 题）与无标答习题共 11 题由模型独立推导与验算（origin=ai）。",
+    "已为 6 道机械机构、电流反馈原理图与伺服控制框图题补裁 4 幅去重灰度 WebP 配图（`courses/010205/assets/`），并在 7.3 题题干内联转子磁链定向同步旋转坐标系状态方程，全库保持 0 隔离。"
+  ],
+  "files": {
+    "questions": "courses/010205/questions.jsonl",
+    "taxonomy": "courses/010205/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "6b20e54ec464eabb9c157229fc0b3ecc64b886e1381de7b17d895ea845af8c10",
+    "taxonomy": "33a7a348bccd8dd6f9d9ea84e318209a4a7239ec6ae3c8cd25d0c3c2d52ea79d"
+  }
+}

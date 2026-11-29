@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "code": "010196",
+  "name": "传感器原理与技术",
+  "name_en": "Sensor Principles and Technology",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《传感器原理与技术》（课号 010196）结构化题库，收录 3 套扫描版期末真题（卷一~卷三）与2021–2022 回忆卷（61 题）、贾伯年《传感器技术（第三版）》习题答案（70 题）以及作业汇总、复习思考题与自测题（89 题）共 220 题，其中 217 题附原卷或教材参考解答（origin=official）、3 题由模型独立求解与说明。",
+  "stats": {
+    "total": 220,
+    "quarantined": 2,
+    "taxonomy_nodes": 46,
+    "by_origin": {
+      "official": 217,
+      "community": 0,
+      "ai": 3
+    },
+    "by_type": {
+      "blank": 14,
+      "multi": 4,
+      "proof": 12,
+      "single": 31,
+      "solve": 159
+    },
+    "by_difficulty": {
+      "1": 30,
+      "2": 98,
+      "3": 77,
+      "4": 15,
+      "5": 0
+    },
+    "exam_years": [
+      2021
+    ]
+  },
+  "batches": [
+    {
+      "id": "sn_exams",
+      "count": 61,
+      "rights": "third_party_exam",
+      "description": "传感器原理与技术扫描版期末三套卷及 2021–2022 期末回忆卷（61 题）"
+    },
+    {
+      "id": "sn_book",
+      "count": 70,
+      "rights": "third_party_textbook",
+      "description": "贾伯年《传感器技术（第三版）》课后习题参考答案（70 题）"
+    },
+    {
+      "id": "sn_drill",
+      "count": 89,
+      "rights": "third_party_notes",
+      "description": "传感器原理与技术作业汇总、复习思考题与自测题（89 题）"
+    }
+  ],
+  "known_notes": [
+    "贾伯年《传感器技术（第三版）》、扫描期末三套卷、作业、思考题与自测题共 217 题附参考解答（origin=official）；无标答或残卷条目共 3 题由模型独立推导（origin=ai），并补录原漏录的 11 道名词解释/简答短题干题目。",
+    "已逐页核对原卷与自测题 docx/PDF 为 23 道含图与查表题补裁 24 张（15 幅去重）灰度 WebP 配图与 K 型热电偶分度表（`courses/010196/assets/`）；2021–2022 补充.3 题（原卷记为已遗忘）与自测题填空.7 题（原卷仅印题号 7 留白）保持隔离（quarantined=2）。"
+  ],
+  "files": {
+    "questions": "courses/010196/questions.jsonl",
+    "taxonomy": "courses/010196/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "c7300f0da53df93a7e79693a4809ce691b476a60f064fe390ffe1b876575fe84",
+    "taxonomy": "1f68a1981e020d3df1647919deac16be971874ccbee1a8f8002beea17ba07611"
+  }
+}

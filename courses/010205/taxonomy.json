@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "course_code": "010205",
+  "nodes": [
+    {
+      "id": "mc.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "绪论与系统组成",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.intro.concept",
+      "parent_id": "mc.intro",
+      "level": 2,
+      "name": "运动控制概念、分类与系统组成",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.intro.load",
+      "parent_id": "mc.intro",
+      "level": 2,
+      "name": "负载转矩与运动方程式",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.dc",
+      "parent_id": null,
+      "level": 1,
+      "name": "直流调速系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.dc.single",
+      "parent_id": "mc.dc",
+      "level": 2,
+      "name": "单闭环转速负反馈调速系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.dc.static",
+      "parent_id": "mc.dc",
+      "level": 2,
+      "name": "静差率、调速范围与调速指标",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.dc.double",
+      "parent_id": "mc.dc",
+      "level": 2,
+      "name": "双闭环转速-电流调速系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.dc.pwm",
+      "parent_id": "mc.dc",
+      "level": 2,
+      "name": "PWM 变换器与可逆调速",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.ac",
+      "parent_id": null,
+      "level": 1,
+      "name": "交流调速系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.ac.volt",
+      "parent_id": "mc.ac",
+      "level": 2,
+      "name": "变压变频（VVVF）调速",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.ac.slip",
+      "parent_id": "mc.ac",
+      "level": 2,
+      "name": "转差频率控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.ac.vector",
+      "parent_id": "mc.ac",
+      "level": 2,
+      "name": "矢量控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.ac.dtc",
+      "parent_id": "mc.ac",
+      "level": 2,
+      "name": "直接转矩控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.servo",
+      "parent_id": null,
+      "level": 1,
+      "name": "伺服系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.servo.struct",
+      "parent_id": "mc.servo",
+      "level": 2,
+      "name": "伺服系统组成与性能指标",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.servo.dcservo",
+      "parent_id": "mc.servo",
+      "level": 2,
+      "name": "直流伺服系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.servo.acservo",
+      "parent_id": "mc.servo",
+      "level": 2,
+      "name": "交流伺服系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.robot",
+      "parent_id": null,
+      "level": 1,
+      "name": "机器人运动控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.robot.kin",
+      "parent_id": "mc.robot",
+      "level": 2,
+      "name": "运动学与轨迹规划",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.robot.dyn",
+      "parent_id": "mc.robot",
+      "level": 2,
+      "name": "动力学控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.robot.multi",
+      "parent_id": "mc.robot",
+      "level": 2,
+      "name": "多轴协调控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.modern",
+      "parent_id": null,
+      "level": 1,
+      "name": "倒立摆与现代运动控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.modern.model",
+      "parent_id": "mc.modern",
+      "level": 2,
+      "name": "倒立摆建模",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.modern.ctrl",
+      "parent_id": "mc.modern",
+      "level": 2,
+      "name": "倒立摆控制方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.modern.tech",
+      "parent_id": "mc.modern",
+      "level": 2,
+      "name": "现代运动控制技术",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.misc",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.misc.calc",
+      "parent_id": "mc.misc",
+      "level": 2,
+      "name": "调速系统计算题",
+      "chapter_ref": null
+    },
+    {
+      "id": "mc.misc.concept",
+      "parent_id": "mc.misc",
+      "level": 2,
+      "name": "概念简答与系统比较",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "code": "010159",
+  "name": "自动控制原理",
+  "name_en": "Automatic Control Principles",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《自动控制原理》（课号 010159）结构化题库，收录 2013 考研真题与 2021–2022 期末回忆卷（52 题）、《现代控制系统（第十二版）》全书习题解答（571 题）以及简答题复习、计算题准备、期末习题课与石春班习题课讲义（230 题）共 853 题，其中 822 题附原卷或教材参考解答（origin=official）、31 题由模型结合原图独立求解与验算（0 隔离）。",
+  "stats": {
+    "total": 853,
+    "quarantined": 0,
+    "taxonomy_nodes": 35,
+    "by_origin": {
+      "official": 822,
+      "community": 0,
+      "ai": 31
+    },
+    "by_type": {
+      "blank": 18,
+      "proof": 10,
+      "single": 10,
+      "solve": 815
+    },
+    "by_difficulty": {
+      "1": 81,
+      "2": 130,
+      "3": 270,
+      "4": 296,
+      "5": 76
+    },
+    "exam_years": [
+      2013,
+      2021
+    ]
+  },
+  "batches": [
+    {
+      "id": "ac_exams",
+      "count": 52,
+      "rights": "third_party_exam",
+      "description": "2013 年考研卷与 2021–2022 期末回忆卷（52 题）"
+    },
+    {
+      "id": "ac_book",
+      "count": 571,
+      "rights": "third_party_textbook",
+      "description": "《现代控制系统（第十二版）》全书习题解答（571 题）"
+    },
+    {
+      "id": "ac_drill",
+      "count": 230,
+      "rights": "third_party_notes",
+      "description": "自动控制原理简答题复习、计算题准备、期末习题课与石春班讲义（230 题）"
+    }
+  ],
+  "known_notes": [
+    "《现代控制系统（第十二版）》习题解答、2013 考研卷部分题及简答/计算/习题课讲义共 822 题附官方参考解答（origin=official）；2021–2022 回忆版及无答案习题共 31 题由模型独立求解与验证（origin=ai），并补录原漏录的 4 道《简答题复习》短题干概念题。",
+    "已对照原卷 PDF 修复 2021–2022 第二.1 题弹簧系数（$k_1\\to k_d$）及第 6(3) 题备注、订正石春班 SC2.6 题错答（依助教红字批注 B→D，$y_{ss}=1/2$）、修正第 AP11.8/P13.11 题 LaTeX `$` 配对，并为 48 道含图题补裁 32 幅去重灰度 WebP 配图（`courses/010159/assets/`），全库保持 0 隔离。"
+  ],
+  "files": {
+    "questions": "courses/010159/questions.jsonl",
+    "taxonomy": "courses/010159/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "c689a081258aa38b49e83b4cc178f4f62136f19bc7f8171a8503ff1583655da7",
+    "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86"
+  }
+}

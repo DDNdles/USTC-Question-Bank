@@ -18,7 +18,7 @@ class TestQualityRegressions(unittest.TestCase):
         cls.bank = QuestionBank(ROOT)
 
     def test_version_and_no_control_chars(self) -> None:
-        self.assertEqual(self.bank.manifest["data_version"], "0.26.0")
+        self.assertEqual(self.bank.manifest["data_version"], "0.27.0")
         for q in self.bank.all_questions():
             texts = [q.stem_md, q.answer_md, q.solution_md, q.note or "", *q.solution_steps]
             texts.extend(opt.md for opt in q.options)
@@ -102,9 +102,10 @@ class TestQualityRegressions(unittest.TestCase):
             "MATH3004", "MATH3003", "MATH3009", "MATH3010",
             "017144", "010214", "010177", "CS2002",
             "011144", "011174", "011145", "011163",
+            "010159", "010196", "010205", "010197",
         ]
         leak_re = re.compile(
-            r"原件|子代理|题解代理|intake-|work/|白名单|任务包|options_broken|[\uf000-\uf0ff]|\bOCR\b|\b(?:048|049|03|19|20)_[A-Za-z0-9_\u4e00-\u9fff]+|\b(?:tma|ed|mpea|cva|cplx|real|prob|alg|stat|stoc|ode|pde|num|agf|qma|tsp)_[0-9a-zA-Z_]+\b|\b(?:fa|top|dg|cmb)_(?:\d+[a-zA-Z0-9_]*|exset|recite|xiti|hw|hyt|xkjy)\b|\b(?:spb|cc|mct|mlg)_(?:20\d{2}[a-z0-9_]*|spexam|review|bkt|book|partial|scanunk|xiti|hw|proof|shiti|concept)\b|\b(?:cn|os|co|cp)_(?:20\d{2}[a-z0-9_]*|b20\d{2}[a-z0-9_]*|b_mid|b_unk|book\w*|hw\w*|review\w*|tiku|H\d{4}[a-z0-9_]*|Hold|mem|notes|proc|quiz|zhengli|old|final[45]|lianxi|mid|zhenti)\b"
+            r"原件|子代理|题解代理|intake-|work/|白名单|任务包|options_broken|[\uf000-\uf0ff]|\bOCR\b|\b(?:048|049|03|19|20)_[A-Za-z0-9_\u4e00-\u9fff]+|\b(?:tma|ed|mpea|cva|cplx|real|prob|alg|stat|stoc|ode|pde|num|agf|qma|tsp)_[0-9a-zA-Z_]+\b|\b(?:fa|top|dg|cmb)_(?:\d+[a-zA-Z0-9_]*|exset|recite|xiti|hw|hyt|xkjy)\b|\b(?:spb|cc|mct|mlg)_(?:20\d{2}[a-z0-9_]*|spexam|review|bkt|book|partial|scanunk|xiti|hw|proof|shiti|concept)\b|\b(?:cn|os|co|cp)_(?:20\d{2}[a-z0-9_]*|b20\d{2}[a-z0-9_]*|b_mid|b_unk|book\w*|hw\w*|review\w*|tiku|H\d{4}[a-z0-9_]*|Hold|mem|notes|proc|quiz|zhengli|old|final[45]|lianxi|mid|zhenti)\b|\b(?:ac|sn|mc|at)_(?:20\d{2}[a-z0-9_]*|book|calc|qa|tut[123]?|kaoyan|paper|recall|selftest|think|hw|class|examples|review)\b"
         )
         for code in new_codes:
             for q in self.bank[code]:
@@ -143,3 +144,10 @@ class TestQualityRegressions(unittest.TestCase):
         self.assertFalse(self.bank.get("210045-exam-2016s-f-04").quarantined)
         self.assertFalse(self.bank.get("019012-exam-2016s-f-08").quarantined)
         self.assertEqual(self.bank.get("017129-exam-2022-f-02").answer_md, "错误")
+        self.assertEqual(self.bank.get("010159-drill-tut2-02").answer_md, "D")
+        self.assertEqual(len(self.bank.get("010159-exam-2021f-f-10").stem_figures), 1)
+        self.assertTrue(self.bank.get("010196-drill-self-13").quarantined)
+        self.assertEqual(len(self.bank.get("010196-drill-self-12").stem_figures), 1)
+        self.assertEqual(len(self.bank.get("010205-drill-class-09").stem_figures), 1)
+        self.assertEqual(self.bank.get("010197-drill-tut3-20").answer_md, "D")
+        self.assertEqual(self.bank.get("010197-drill-tut3-20").answer_origin, "official")
