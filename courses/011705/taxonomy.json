@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "course_code": "011705",
+  "nodes": [
+    {
+      "id": "os.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "操作系统概述",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.intro.concept",
+      "parent_id": "os.intro",
+      "level": 2,
+      "name": "操作系统概念、功能与分类",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.intro.struct",
+      "parent_id": "os.intro",
+      "level": 2,
+      "name": "内核结构、系统调用与中断",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.process",
+      "parent_id": null,
+      "level": 1,
+      "name": "进程与线程",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.process.proc",
+      "parent_id": "os.process",
+      "level": 2,
+      "name": "进程概念、状态与控制块",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.process.thread",
+      "parent_id": "os.process",
+      "level": 2,
+      "name": "线程与多线程模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.process.sched",
+      "parent_id": "os.process",
+      "level": 2,
+      "name": "调度算法与性能指标",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.process.sync",
+      "parent_id": "os.process",
+      "level": 2,
+      "name": "同步互斥：信号量、管程与条件变量",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.process.deadlock",
+      "parent_id": "os.process",
+      "level": 2,
+      "name": "死锁的预防、避免与检测",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.memory",
+      "parent_id": null,
+      "level": 1,
+      "name": "内存管理",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.memory.paging",
+      "parent_id": "os.memory",
+      "level": 2,
+      "name": "分页、分段与地址转换",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.memory.virtual",
+      "parent_id": "os.memory",
+      "level": 2,
+      "name": "虚拟内存与页面置换算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.memory.alloc",
+      "parent_id": "os.memory",
+      "level": 2,
+      "name": "连续分配与伙伴系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.fs",
+      "parent_id": null,
+      "level": 1,
+      "name": "文件系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.fs.file",
+      "parent_id": "os.fs",
+      "level": 2,
+      "name": "文件、目录与访问控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.fs.impl",
+      "parent_id": "os.fs",
+      "level": 2,
+      "name": "文件系统实现与磁盘布局",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.fs.io",
+      "parent_id": "os.fs",
+      "level": 2,
+      "name": "I/O 管理与磁盘调度",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.concurrency",
+      "parent_id": null,
+      "level": 1,
+      "name": "并发进阶",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.concurrency.ipc",
+      "parent_id": "os.concurrency",
+      "level": 2,
+      "name": "进程间通信 IPC",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.concurrency.lock",
+      "parent_id": "os.concurrency",
+      "level": 2,
+      "name": "锁、原子操作与无锁结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.misc",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.misc.calc",
+      "parent_id": "os.misc",
+      "level": 2,
+      "name": "综合计算：调度、页面置换与磁盘",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.misc.concept",
+      "parent_id": "os.misc",
+      "level": 2,
+      "name": "概念简答与机制分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.misc.select",
+      "parent_id": "os.misc",
+      "level": 2,
+      "name": "选择与填空综合",
+      "chapter_ref": null
+    }
+  ]
+}

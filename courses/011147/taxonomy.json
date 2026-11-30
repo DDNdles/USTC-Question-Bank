@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0",
+  "course_code": "011147",
+  "nodes": [
+    {
+      "id": "db.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "数据库系统概述",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.intro.basic",
+      "parent_id": "db.intro",
+      "level": 2,
+      "name": "数据库、DBMS 与数据模型基本概念",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.intro.arch",
+      "parent_id": "db.intro",
+      "level": 2,
+      "name": "三级模式两级映像与数据库系统结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.intro.history",
+      "parent_id": "db.intro",
+      "level": 2,
+      "name": "数据管理技术发展与数据库分类",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.relation",
+      "parent_id": null,
+      "level": 1,
+      "name": "关系模型与关系代数",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.relation.model",
+      "parent_id": "db.relation",
+      "level": 2,
+      "name": "关系模型基本概念、码与完整性约束",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.relation.algebra",
+      "parent_id": "db.relation",
+      "level": 2,
+      "name": "关系代数：选择、投影、连接、除法",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.relation.calc",
+      "parent_id": "db.relation",
+      "level": 2,
+      "name": "关系演算与关系代数表达式转换",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.sql",
+      "parent_id": null,
+      "level": 1,
+      "name": "SQL 语言",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.sql.ddl",
+      "parent_id": "db.sql",
+      "level": 2,
+      "name": "数据定义 DDL：建表、约束与索引",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.sql.dml",
+      "parent_id": "db.sql",
+      "level": 2,
+      "name": "数据查询与更新 DML",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.sql.nested",
+      "parent_id": "db.sql",
+      "level": 2,
+      "name": "嵌套查询、聚集与分组",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.sql.view",
+      "parent_id": "db.sql",
+      "level": 2,
+      "name": "视图、授权与完整性",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.design",
+      "parent_id": null,
+      "level": 1,
+      "name": "数据库设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.design.er",
+      "parent_id": "db.design",
+      "level": 2,
+      "name": "E-R 模型与概念设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.design.convert",
+      "parent_id": "db.design",
+      "level": 2,
+      "name": "E-R 图转换为关系模式",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.design.norm",
+      "parent_id": "db.design",
+      "level": 2,
+      "name": "函数依赖、候选码与范式（1NF–BCNF）",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.design.decomp",
+      "parent_id": "db.design",
+      "level": 2,
+      "name": "模式分解、无损连接与保持依赖",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.storage",
+      "parent_id": null,
+      "level": 1,
+      "name": "存储、索引与查询优化",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.storage.file",
+      "parent_id": "db.storage",
+      "level": 2,
+      "name": "文件组织与记录存储",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.storage.index",
+      "parent_id": "db.storage",
+      "level": 2,
+      "name": "B+ 树索引与哈希索引",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.storage.opt",
+      "parent_id": "db.storage",
+      "level": 2,
+      "name": "查询处理与查询优化",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.transaction",
+      "parent_id": null,
+      "level": 1,
+      "name": "事务与并发控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.transaction.acid",
+      "parent_id": "db.transaction",
+      "level": 2,
+      "name": "事务 ACID 特性",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.transaction.concur",
+      "parent_id": "db.transaction",
+      "level": 2,
+      "name": "并发控制、封锁与隔离级别",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.transaction.recovery",
+      "parent_id": "db.transaction",
+      "level": 2,
+      "name": "故障恢复与日志技术",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.misc",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.misc.calc",
+      "parent_id": "db.misc",
+      "level": 2,
+      "name": "综合计算与 SQL 编写题",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.misc.concept",
+      "parent_id": "db.misc",
+      "level": 2,
+      "name": "概念简答与设计题",
+      "chapter_ref": null
+    },
+    {
+      "id": "db.misc.select",
+      "parent_id": "db.misc",
+      "level": 2,
+      "name": "选择与填空综合",
+      "chapter_ref": null
+    }
+  ]
+}

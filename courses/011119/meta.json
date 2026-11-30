@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "code": "011119",
+  "name": "人工智能基础",
+  "name_en": "Foundations of Artificial Intelligence",
+  "department": "计算机科学与技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《人工智能基础》（课号 011119）结构化题库，收录 2019–2023 年 4 套期末真题（114 题）、Russell & Norvig《人工智能：一种现代方法（第 3 版）》课后习题解答（361 题）及作业 1–8（81 题）共 556 题，其中 482 题附课程材料/教材参考解答（origin=official）、74 题由模型独立求解并校对；10 道原卷或外部图表缺失题标记为 `quality.quarantined=true`。",
+  "stats": {
+    "total": 556,
+    "quarantined": 10,
+    "taxonomy_nodes": 30,
+    "by_origin": {
+      "official": 482,
+      "community": 0,
+      "ai": 74
+    },
+    "by_type": {
+      "blank": 38,
+      "multi": 3,
+      "proof": 81,
+      "single": 73,
+      "solve": 361
+    },
+    "by_difficulty": {
+      "1": 13,
+      "2": 153,
+      "3": 240,
+      "4": 131,
+      "5": 19
+    },
+    "exam_years": [
+      2019,
+      2020,
+      2021,
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "ai_exams",
+      "count": 114,
+      "rights": "third_party_exam",
+      "description": "2019–2023 年人工智能基础 4 套期末真题（114 题）"
+    },
+    {
+      "id": "ai_book",
+      "count": 361,
+      "rights": "third_party_textbook",
+      "description": "Russell & Norvig《人工智能：一种现代方法（第 3 版）》课后习题解答（361 题）"
+    },
+    {
+      "id": "ai_hw",
+      "count": 81,
+      "rights": "third_party_notes",
+      "description": "人工智能基础课程作业 1–8（81 题）"
+    }
+  ],
+  "known_notes": [
+    "《人工智能导论（第 3 版）》习题解答及作业 1–8、2019/2020 期末部分题共 482 题附参考解答（origin=official）；2021/2023 期末无标答试卷共 74 题由模型独立求解并逐图验算（origin=ai）。",
+    "已剔除 2020/2023 同卷重复录入 26 题，为 64 道无配图试题与解答补裁 37 幅灰度 WebP 配图（`courses/011119/assets/`），修正 2020 六.3 贝叶斯、2021 三/四/五及 2023 二多选等多处错答，10 道缺失原图/题干/表格题标记为隔离。"
+  ],
+  "files": {
+    "questions": "courses/011119/questions.jsonl",
+    "taxonomy": "courses/011119/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "a7dc484db1d2485f5668a54cb13c89452f0b015a22654666254c4594f34b1351",
+    "taxonomy": "b2ffbbdd001831b47d30fae8be2e68fc85d659c64553ea4cdfeaa1cb548ae960"
+  }
+}

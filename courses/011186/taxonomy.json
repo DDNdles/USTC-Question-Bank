@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "course_code": "011186",
+  "nodes": [
+    {
+      "id": "da.math",
+      "parent_id": null,
+      "level": 1,
+      "name": "数学基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.math.prob",
+      "parent_id": "da.math",
+      "level": 2,
+      "name": "概率不等式与集中不等式",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.math.linear",
+      "parent_id": "da.math",
+      "level": 2,
+      "name": "线性代数与矩阵运算",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.math.stat",
+      "parent_id": "da.math",
+      "level": 2,
+      "name": "统计估计与抽样",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.stream",
+      "parent_id": null,
+      "level": 1,
+      "name": "流算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.stream.frequent",
+      "parent_id": "da.stream",
+      "level": 2,
+      "name": "频繁元素与 Misra-Gries",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.stream.distinct",
+      "parent_id": "da.stream",
+      "level": 2,
+      "name": "基数估计与 FM 算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.stream.sketch",
+      "parent_id": "da.stream",
+      "level": 2,
+      "name": "草图、矩估计与 Count-Min",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.dimred",
+      "parent_id": null,
+      "level": 1,
+      "name": "降维与回归",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.dimred.pca",
+      "parent_id": "da.dimred",
+      "level": 2,
+      "name": "主成分分析 PCA",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.dimred.jl",
+      "parent_id": "da.dimred",
+      "level": 2,
+      "name": "Johnson-Lindenstrauss 变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.dimred.reg",
+      "parent_id": "da.dimred",
+      "level": 2,
+      "name": "线性回归与最小二乘",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.cluster",
+      "parent_id": null,
+      "level": 1,
+      "name": "聚类",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.cluster.kmeans",
+      "parent_id": "da.cluster",
+      "level": 2,
+      "name": "k-means 与 k-means++",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.cluster.coreset",
+      "parent_id": "da.cluster",
+      "level": 2,
+      "name": "核心集 Coreset",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.cluster.hier",
+      "parent_id": "da.cluster",
+      "level": 2,
+      "name": "层次聚类与 BWCA",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.sublinear",
+      "parent_id": null,
+      "level": 1,
+      "name": "次线性算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.sublinear.property",
+      "parent_id": "da.sublinear",
+      "level": 2,
+      "name": "性质测试",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.sublinear.distance",
+      "parent_id": "da.sublinear",
+      "level": 2,
+      "name": "平均距离估计",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.graph",
+      "parent_id": null,
+      "level": 1,
+      "name": "图与分布式算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.graph.maxcut",
+      "parent_id": "da.graph",
+      "level": 2,
+      "name": "MaxCut 与随机近似算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.graph.dist",
+      "parent_id": "da.graph",
+      "level": 2,
+      "name": "分布式算法与通信复杂度",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.misc",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.misc.calc",
+      "parent_id": "da.misc",
+      "level": 2,
+      "name": "综合证明与计算题",
+      "chapter_ref": null
+    },
+    {
+      "id": "da.misc.concept",
+      "parent_id": "da.misc",
+      "level": 2,
+      "name": "概念简答与算法比较",
+      "chapter_ref": null
+    }
+  ]
+}

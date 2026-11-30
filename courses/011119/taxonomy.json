@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0",
+  "course_code": "011119",
+  "nodes": [
+    {
+      "id": "ai.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "人工智能概述",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.intro.history",
+      "parent_id": "ai.intro",
+      "level": 2,
+      "name": "人工智能发展历史与主要流派",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.intro.agent",
+      "parent_id": "ai.intro",
+      "level": 2,
+      "name": "智能体、环境与理性",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.intro.problem",
+      "parent_id": "ai.intro",
+      "level": 2,
+      "name": "问题形式化与状态空间表示",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.search",
+      "parent_id": null,
+      "level": 1,
+      "name": "搜索与博弈",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.search.uninformed",
+      "parent_id": "ai.search",
+      "level": 2,
+      "name": "无信息搜索：BFS、DFS、UCS",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.search.informed",
+      "parent_id": "ai.search",
+      "level": 2,
+      "name": "启发式搜索与 A* 算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.search.local",
+      "parent_id": "ai.search",
+      "level": 2,
+      "name": "局部搜索、模拟退火与遗传算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.search.game",
+      "parent_id": "ai.search",
+      "level": 2,
+      "name": "对抗搜索与 Minimax、Alpha-Beta",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.logic",
+      "parent_id": null,
+      "level": 1,
+      "name": "逻辑与知识表示",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.logic.prop",
+      "parent_id": "ai.logic",
+      "level": 2,
+      "name": "命题逻辑与推理",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.logic.fol",
+      "parent_id": "ai.logic",
+      "level": 2,
+      "name": "一阶逻辑与量词",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.logic.infer",
+      "parent_id": "ai.logic",
+      "level": 2,
+      "name": "归结原理与知识推理",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.prob",
+      "parent_id": null,
+      "level": 1,
+      "name": "概率与不确定性",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.prob.bayes",
+      "parent_id": "ai.prob",
+      "level": 2,
+      "name": "贝叶斯定理与贝叶斯网络",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.prob.markov",
+      "parent_id": "ai.prob",
+      "level": 2,
+      "name": "马尔可夫模型与 HMM",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.prob.decision",
+      "parent_id": "ai.prob",
+      "level": 2,
+      "name": "决策论、效用与 MDP",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.ml",
+      "parent_id": null,
+      "level": 1,
+      "name": "机器学习",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.ml.supervised",
+      "parent_id": "ai.ml",
+      "level": 2,
+      "name": "监督学习：回归与分类",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.ml.unsupervised",
+      "parent_id": "ai.ml",
+      "level": 2,
+      "name": "无监督学习与聚类",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.ml.nn",
+      "parent_id": "ai.ml",
+      "level": 2,
+      "name": "神经网络与深度学习",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.ml.eval",
+      "parent_id": "ai.ml",
+      "level": 2,
+      "name": "模型评估、过拟合与正则化",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.app",
+      "parent_id": null,
+      "level": 1,
+      "name": "应用方向",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.app.nlp",
+      "parent_id": "ai.app",
+      "level": 2,
+      "name": "自然语言处理",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.app.vision",
+      "parent_id": "ai.app",
+      "level": 2,
+      "name": "计算机视觉",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.app.rl",
+      "parent_id": "ai.app",
+      "level": 2,
+      "name": "强化学习",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.misc",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.misc.calc",
+      "parent_id": "ai.misc",
+      "level": 2,
+      "name": "综合计算与算法设计题",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.misc.concept",
+      "parent_id": "ai.misc",
+      "level": 2,
+      "name": "概念简答与比较",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.misc.select",
+      "parent_id": "ai.misc",
+      "level": 2,
+      "name": "选择与填空综合",
+      "chapter_ref": null
+    }
+  ]
+}

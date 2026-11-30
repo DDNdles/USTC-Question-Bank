@@ -106,6 +106,10 @@ class TestQuestionBank(unittest.TestCase):
                 "010196",
                 "010205",
                 "010197",
+                "011147",
+                "011119",
+                "011186",
+                "011705",
             ],
         )
         self.assertEqual(len(self.bank["001548"]), 571)
@@ -191,8 +195,12 @@ class TestQuestionBank(unittest.TestCase):
         self.assertEqual(len(self.bank["010196"]), 220)
         self.assertEqual(len(self.bank["010205"]), 95)
         self.assertEqual(len(self.bank["010197"]), 152)
-        self.assertEqual(len(self.bank.all_questions()), 30191)
-        self.assertEqual(len(self.bank.all_questions(exclude_quarantined=True)), 30053)
+        self.assertEqual(len(self.bank["011147"]), 177)
+        self.assertEqual(len(self.bank["011119"]), 556)
+        self.assertEqual(len(self.bank["011186"]), 330)
+        self.assertEqual(len(self.bank["011705"]), 286)
+        self.assertEqual(len(self.bank.all_questions()), 31540)
+        self.assertEqual(len(self.bank.all_questions(exclude_quarantined=True)), 31391)
 
     def test_lookup_by_id(self) -> None:
         q = self.bank.get("MATH1006-tb-1.1.1")
@@ -571,6 +579,9 @@ class TestQuestionBank(unittest.TestCase):
             ("010196", 23, 23),
             ("010205", 6, 6),
             ("010197", 9, 9),
+            ("011119", 64, 64),
+            ("011186", 3, 3),
+            ("011705", 3, 3),
         ]:
             cb = self.bank[code_check]
             wf = cb.query(has_figures=True, exclude_quarantined=False)
@@ -586,7 +597,7 @@ class TestQuestionBank(unittest.TestCase):
             conn = sqlite3.connect(db_path)
             try:
                 count = conn.execute("SELECT COUNT(*) FROM questions").fetchone()[0]
-                self.assertEqual(count, 30191)
+                self.assertEqual(count, 31540)
                 hits = conn.execute(
                     "SELECT id FROM questions_fts WHERE questions_fts MATCH 'Laurent' LIMIT 5"
                 ).fetchall()

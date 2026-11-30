@@ -1,8 +1,8 @@
 {
   "name": "USTC-Question-Bank",
   "schema_version": "1.0",
-  "data_version": "0.27.0",
-  "updated_at": "2026-11-29",
+  "data_version": "0.28.0",
+  "updated_at": "2026-12-01",
   "repository": "https://github.com/DDNdles/USTC-Question-Bank",
   "asset_base_url": null,
   "feedback_endpoint": "https://dsh-study-feedback-relay.ddndles.workers.dev/",
@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 83,
-    "questions": 30191,
-    "quarantined": 138,
+    "courses": 87,
+    "questions": 31540,
+    "quarantined": 149,
     "by_origin": {
-      "official": 18280,
+      "official": 18904,
       "community": 1621,
-      "ai": 10290
+      "ai": 11015
     }
   },
   "courses": [
@@ -2662,14 +2662,14 @@
         2021
       ],
       "paths": {
-        "meta": "courses/010159/meta.json",
+        "questions": "courses/010159/questions.jsonl",
         "taxonomy": "courses/010159/taxonomy.json",
-        "questions": "courses/010159/questions.jsonl"
+        "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "meta": "0886dadce67a5a6f04ae55e1ed71cb3349ca85191c6a7867f1cadecc1668211a",
+        "questions": "c689a081258aa38b49e83b4cc178f4f62136f19bc7f8171a8503ff1583655da7",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "questions": "c689a081258aa38b49e83b4cc178f4f62136f19bc7f8171a8503ff1583655da7"
+        "meta": "0886dadce67a5a6f04ae55e1ed71cb3349ca85191c6a7867f1cadecc1668211a"
       }
     },
     {
@@ -2689,14 +2689,14 @@
         2021
       ],
       "paths": {
-        "meta": "courses/010196/meta.json",
+        "questions": "courses/010196/questions.jsonl",
         "taxonomy": "courses/010196/taxonomy.json",
-        "questions": "courses/010196/questions.jsonl"
+        "meta": "courses/010196/meta.json"
       },
       "sha256": {
-        "meta": "3c208945ac5f110241418294f98d41da247c1d6acf295fe8ce2c8bdce66a2fcf",
+        "questions": "c7300f0da53df93a7e79693a4809ce691b476a60f064fe390ffe1b876575fe84",
         "taxonomy": "1f68a1981e020d3df1647919deac16be971874ccbee1a8f8002beea17ba07611",
-        "questions": "c7300f0da53df93a7e79693a4809ce691b476a60f064fe390ffe1b876575fe84"
+        "meta": "3c208945ac5f110241418294f98d41da247c1d6acf295fe8ce2c8bdce66a2fcf"
       }
     },
     {
@@ -2714,14 +2714,14 @@
       },
       "exam_years": [],
       "paths": {
-        "meta": "courses/010205/meta.json",
+        "questions": "courses/010205/questions.jsonl",
         "taxonomy": "courses/010205/taxonomy.json",
-        "questions": "courses/010205/questions.jsonl"
+        "meta": "courses/010205/meta.json"
       },
       "sha256": {
-        "meta": "e352144c31504c7b6d6145720735360702ebb3b724ea7bc387f71a78ee575402",
+        "questions": "6b20e54ec464eabb9c157229fc0b3ecc64b886e1381de7b17d895ea845af8c10",
         "taxonomy": "33a7a348bccd8dd6f9d9ea84e318209a4a7239ec6ae3c8cd25d0c3c2d52ea79d",
-        "questions": "6b20e54ec464eabb9c157229fc0b3ecc64b886e1381de7b17d895ea845af8c10"
+        "meta": "e352144c31504c7b6d6145720735360702ebb3b724ea7bc387f71a78ee575402"
       }
     },
     {
@@ -2739,14 +2739,133 @@
       },
       "exam_years": [],
       "paths": {
-        "meta": "courses/010197/meta.json",
+        "questions": "courses/010197/questions.jsonl",
         "taxonomy": "courses/010197/taxonomy.json",
-        "questions": "courses/010197/questions.jsonl"
+        "meta": "courses/010197/meta.json"
       },
       "sha256": {
-        "meta": "dc3864d28d8ecd375fe503f770fbd2e4e377cb59f94a60c16deb7c9ba76d4975",
+        "questions": "0a7b6d5d5addb93d217506d428734d71e9591e2d68e8deb46b9956aab6478f86",
         "taxonomy": "422a0197d563708e70621afab89afd25edd734a56165ab81c07341c3494cd3d4",
-        "questions": "0a7b6d5d5addb93d217506d428734d71e9591e2d68e8deb46b9956aab6478f86"
+        "meta": "dc3864d28d8ecd375fe503f770fbd2e4e377cb59f94a60c16deb7c9ba76d4975"
+      }
+    },
+    {
+      "code": "011147",
+      "name": "数据库系统及应用",
+      "name_en": "Database Systems",
+      "department": "计算机科学与技术学院",
+      "category": "professional",
+      "total": 177,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 119,
+        "community": 0,
+        "ai": 58
+      },
+      "exam_years": [
+        2019,
+        2020,
+        2024
+      ],
+      "paths": {
+        "questions": "courses/011147/questions.jsonl",
+        "taxonomy": "courses/011147/taxonomy.json",
+        "meta": "courses/011147/meta.json"
+      },
+      "sha256": {
+        "questions": "3f54e84bb4fa3ae6b75a2ecbb172b9cbd62ee2f52136d488dc2fe710105b48d2",
+        "taxonomy": "6e98484e5ff7d7a08ec5c8a38682d192cfc3dd64793ad36134f1b2f71a14e0b2",
+        "meta": "844cded3e87d409a7a0f9692bcfe86c768215432721783bede42f50144a1837e"
+      }
+    },
+    {
+      "code": "011119",
+      "name": "人工智能基础",
+      "name_en": "Foundations of Artificial Intelligence",
+      "department": "计算机科学与技术学院",
+      "category": "professional",
+      "total": 556,
+      "quarantined": 10,
+      "by_origin": {
+        "official": 482,
+        "community": 0,
+        "ai": 74
+      },
+      "exam_years": [
+        2019,
+        2020,
+        2021,
+        2023
+      ],
+      "paths": {
+        "meta": "courses/011119/meta.json",
+        "taxonomy": "courses/011119/taxonomy.json",
+        "questions": "courses/011119/questions.jsonl"
+      },
+      "sha256": {
+        "meta": "2007c0fd803bd0b07289d72e0053ffb14366e499d9a435335020a9f57991c94b",
+        "taxonomy": "b2ffbbdd001831b47d30fae8be2e68fc85d659c64553ea4cdfeaa1cb548ae960",
+        "questions": "a7dc484db1d2485f5668a54cb13c89452f0b015a22654666254c4594f34b1351"
+      }
+    },
+    {
+      "code": "011186",
+      "name": "大数据算法",
+      "name_en": "Big Data Algorithms",
+      "department": "计算机科学与技术学院",
+      "category": "professional",
+      "total": 330,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 3,
+        "community": 0,
+        "ai": 327
+      },
+      "exam_years": [
+        2022,
+        2025,
+        2026
+      ],
+      "paths": {
+        "questions": "courses/011186/questions.jsonl",
+        "taxonomy": "courses/011186/taxonomy.json",
+        "meta": "courses/011186/meta.json"
+      },
+      "sha256": {
+        "questions": "ddd59cb05860ac4dcafaa390920c0a00a9c2ec6da57d77893bb5e0c97715fb60",
+        "taxonomy": "4e9cf2910d92c92a46ef6f097c8b8278deca9de63e1478e0a57b8a8b7322c1cf",
+        "meta": "fc7c866d3994b5c7732279ac47f7b681107693074394cfe7a7b96616ada07ab8"
+      }
+    },
+    {
+      "code": "011705",
+      "name": "操作系统原理与设计(H)",
+      "name_en": "Operating Systems Principles and Design (H)",
+      "department": "计算机科学与技术学院",
+      "category": "professional",
+      "total": 286,
+      "quarantined": 1,
+      "by_origin": {
+        "official": 20,
+        "community": 0,
+        "ai": 266
+      },
+      "exam_years": [
+        2018,
+        2021,
+        2022,
+        2023,
+        2025
+      ],
+      "paths": {
+        "questions": "courses/011705/questions.jsonl",
+        "taxonomy": "courses/011705/taxonomy.json",
+        "meta": "courses/011705/meta.json"
+      },
+      "sha256": {
+        "questions": "977d9446fcf5f774a06c7b83970e2828e46dbdf55a57a0506563373084356556",
+        "taxonomy": "1fb830d4df5a6f9dcbcbcf2e80e3b53dee8a9e0c55965a9bdf8a0d74a13309ac",
+        "meta": "2fdf2d70124768c9c7e61e25a6ecebe7e11e5ebf1019b774681f06c20d2607e4"
       }
     }
   ]

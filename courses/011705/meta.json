@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "code": "011705",
+  "name": "操作系统原理与设计(H)",
+  "name_en": "Operating Systems Principles and Design (H)",
+  "department": "计算机科学与技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《操作系统原理与设计(H)》（课号 011705）结构化题库，收录 2018/2021/2022/2025 年真题与往年试卷合集（151 题）及分章复习提纲与复习笔记（135 题）共 286 题，其中 20 题附课程复习笔记参考解答（origin=official）、266 题由模型独立求解与仿真验算；1 道回忆版缺方案描述题标记为隔离。",
+  "stats": {
+    "total": 286,
+    "quarantined": 1,
+    "taxonomy_nodes": 24,
+    "by_origin": {
+      "official": 20,
+      "community": 0,
+      "ai": 266
+    },
+    "by_type": {
+      "blank": 4,
+      "proof": 1,
+      "solve": 281
+    },
+    "by_difficulty": {
+      "1": 4,
+      "2": 81,
+      "3": 139,
+      "4": 60,
+      "5": 2
+    },
+    "exam_years": [
+      2018,
+      2021,
+      2022,
+      2023,
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "os_h_exams",
+      "count": 151,
+      "rights": "third_party_exam",
+      "description": "操作系统原理与设计(H) 2018–2025 真题与往年试卷合集（151 题）"
+    },
+    {
+      "id": "os_h_drill",
+      "count": 135,
+      "rights": "third_party_notes",
+      "description": "操作系统原理与设计(H) 分章复习提纲与复习笔记（135 题）"
+    }
+  ],
+  "known_notes": [
+    "荣誉班复习笔记中 20 题附参考解答（origin=official）；2018–2025 真题与往年试卷合集及分章复习提纲共 266 题由模型独立求解并校对（origin=ai）。",
+    "已为 2022–2023 期末一.3/一.4/一.8 补裁 3 幅系统调用、进程状态与存储层次配图（`courses/011705/assets/`），修正 2022 样卷分页/LRU 与非抢占优先级、2223 轮转调度多处算错，2025 春回忆卷缺方案描述的第一.8(2) 题标记为隔离。"
+  ],
+  "files": {
+    "questions": "courses/011705/questions.jsonl",
+    "taxonomy": "courses/011705/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "977d9446fcf5f774a06c7b83970e2828e46dbdf55a57a0506563373084356556",
+    "taxonomy": "1fb830d4df5a6f9dcbcbcf2e80e3b53dee8a9e0c55965a9bdf8a0d74a13309ac"
+  }
+}

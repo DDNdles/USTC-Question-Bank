@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "code": "011186",
+  "name": "大数据算法",
+  "name_en": "Big Data Algorithms",
+  "department": "计算机科学与技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《大数据算法》（课号 011186）结构化题库，收录 2022–2026 年 6 套期中/期末真题（71 题）、Blum 等《Foundations of Data Science》课后习题（240 题）及课程作业与讲义练习（19 题）共 330 题，其中 3 题附课程资料参考解答（origin=official）、327 题由模型独立求解与验证（0 隔离）。",
+  "stats": {
+    "total": 330,
+    "quarantined": 0,
+    "taxonomy_nodes": 25,
+    "by_origin": {
+      "official": 3,
+      "community": 0,
+      "ai": 327
+    },
+    "by_type": {
+      "blank": 5,
+      "proof": 127,
+      "single": 8,
+      "solve": 190
+    },
+    "by_difficulty": {
+      "1": 3,
+      "2": 71,
+      "3": 159,
+      "4": 85,
+      "5": 12
+    },
+    "exam_years": [
+      2022,
+      2025,
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "da_exams",
+      "count": 71,
+      "rights": "third_party_exam",
+      "description": "2022–2026 年大数据算法 6 套期中/期末真题（71 题）"
+    },
+    {
+      "id": "da_book",
+      "count": 240,
+      "rights": "third_party_textbook",
+      "description": "Blum 等《Foundations of Data Science》课后习题（240 题）"
+    },
+    {
+      "id": "da_drill",
+      "count": 19,
+      "rights": "third_party_notes",
+      "description": "大数据算法课程作业与讲义练习（19 题）"
+    }
+  ],
+  "known_notes": [
+    "2022–2026 年期中/期末真题与 Blum《Foundations of Data Science》习题绝大部分无官方公布答案，共 327 题由模型独立求解（origin=ai），3 题附课程讲义参考解答（origin=official）。",
+    "已为 Blum 教材第 3.5/4.34/12.32 题补裁 3 幅图表配图（`courses/011186/assets/`），并补全第 3.5 题矩阵奇异值分解精确闭式解与左右奇异向量推导，全库保持 0 隔离。"
+  ],
+  "files": {
+    "questions": "courses/011186/questions.jsonl",
+    "taxonomy": "courses/011186/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "ddd59cb05860ac4dcafaa390920c0a00a9c2ec6da57d77893bb5e0c97715fb60",
+    "taxonomy": "4e9cf2910d92c92a46ef6f097c8b8278deca9de63e1478e0a57b8a8b7322c1cf"
+  }
+}
