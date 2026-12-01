@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "course_code": "022012",
+  "nodes": [
+    {
+      "id": "cpa.rng",
+      "parent_id": null,
+      "level": 1,
+      "name": "随机数与随机抽样",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.rng.lcg",
+      "parent_id": "cpa.rng",
+      "level": 2,
+      "name": "线性同余法与 Schrage 方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.rng.fib",
+      "parent_id": "cpa.rng",
+      "level": 2,
+      "name": "Fibonacci 延迟产生器",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.rng.test",
+      "parent_id": "cpa.rng",
+      "level": 2,
+      "name": "均匀性与独立性检验",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.rng.direct",
+      "parent_id": "cpa.rng",
+      "level": 2,
+      "name": "直接抽样与反函数法",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.rng.reject",
+      "parent_id": "cpa.rng",
+      "level": 2,
+      "name": "舍选抽样法",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.rng.multi",
+      "parent_id": "cpa.rng",
+      "level": 2,
+      "name": "多维分布与球面抽样",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.mc",
+      "parent_id": null,
+      "level": 1,
+      "name": "蒙特卡洛方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.mc.integral",
+      "parent_id": "cpa.mc",
+      "level": 2,
+      "name": "蒙特卡洛积分与误差估计",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.mc.variance",
+      "parent_id": "cpa.mc",
+      "level": 2,
+      "name": "方差缩减与重要性抽样",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.mc.markov",
+      "parent_id": "cpa.mc",
+      "level": 2,
+      "name": "Markov 链蒙特卡洛与 Metropolis",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.statphys",
+      "parent_id": null,
+      "level": 1,
+      "name": "统计物理模拟",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.statphys.ising",
+      "parent_id": "cpa.statphys",
+      "level": 2,
+      "name": "Ising 模型与 Metropolis 模拟",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.statphys.phase",
+      "parent_id": "cpa.statphys",
+      "level": 2,
+      "name": "相变、临界指数与有限尺度标度",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.statphys.percolation",
+      "parent_id": "cpa.statphys",
+      "level": 2,
+      "name": "渗流模型与逾渗阈值",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.stochastic",
+      "parent_id": null,
+      "level": 1,
+      "name": "随机过程与分形",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.stochastic.walk",
+      "parent_id": "cpa.stochastic",
+      "level": 2,
+      "name": "随机行走与扩散",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.stochastic.dla",
+      "parent_id": "cpa.stochastic",
+      "level": 2,
+      "name": "DLA 与分形生长",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.stochastic.brownian",
+      "parent_id": "cpa.stochastic",
+      "level": 2,
+      "name": "布朗运动与 Langevin 方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.pde",
+      "parent_id": null,
+      "level": 1,
+      "name": "数值方法与相场模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.pde.fd",
+      "parent_id": "cpa.pde",
+      "level": 2,
+      "name": "有限差分与初值问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.pde.phasefield",
+      "parent_id": "cpa.pde",
+      "level": 2,
+      "name": "相场模型与 Kobayashi 枝晶生长",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.pde.spectral",
+      "parent_id": "cpa.pde",
+      "level": 2,
+      "name": "谱方法与快速变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.misc",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.misc.design",
+      "parent_id": "cpa.misc",
+      "level": 2,
+      "name": "算法设计与程序实现",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.misc.error",
+      "parent_id": "cpa.misc",
+      "level": 2,
+      "name": "误差分析与收敛性",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpa.misc.concept",
+      "parent_id": "cpa.misc",
+      "level": 2,
+      "name": "概念简答与报告分析",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "code": "002001",
+  "name": "固体物理A",
+  "name_en": "Solid State Physics A",
+  "department": "物理学院",
+  "category": "professional",
+  "description": "中国科学技术大学《固体物理A》（课号 002001）结构化题库，收录 2019–2026 年 4 套期末真题（81 题）、作业 1–6（58 题）及期中/期末整理与总复习知识点速记（109 题）共 248 题，其中 22 题附整理稿参考解答（origin=official）、226 题由模型独立求解与验证；2 道 2026 期末回忆缺参题标记为隔离。",
+  "stats": {
+    "total": 248,
+    "quarantined": 2,
+    "taxonomy_nodes": 36,
+    "by_origin": {
+      "official": 22,
+      "community": 0,
+      "ai": 226
+    },
+    "by_type": {
+      "blank": 1,
+      "proof": 23,
+      "solve": 224
+    },
+    "by_difficulty": {
+      "1": 2,
+      "2": 56,
+      "3": 125,
+      "4": 62,
+      "5": 3
+    },
+    "exam_years": [
+      2019,
+      2021,
+      2022,
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "ssp_exams",
+      "count": 81,
+      "rights": "third_party_exam",
+      "description": "2019–2026 年固体物理A 4 套期末真题（81 题）"
+    },
+    {
+      "id": "ssp_hw",
+      "count": 58,
+      "rights": "third_party_notes",
+      "description": "固体物理A 作业 1–6（58 题）"
+    },
+    {
+      "id": "ssp_drill",
+      "count": 109,
+      "rights": "third_party_notes",
+      "description": "固体物理A 期中/期末整理与总复习知识点速记（109 题）"
+    }
+  ],
+  "known_notes": [
+    "期中/期末整理稿中 22 题附参考解答（origin=official）；2019–2026 期末真题、作业 1–6 与总复习共 226 题由模型独立求解（origin=ai）。",
+    "已从原卷与作业 PDF 补裁 7 幅晶格、CuO2 畸变与金属电阻率曲线灰度 WebP 配图（`courses/002001/assets/`，覆盖 18 题次），对照原图重算并解除 2019 二.3、2021 六.1/六.2（金属 ρ–T 曲线）、2022 二.(4)（旋转 45° 超晶格）及作业 5.10 共 5 题隔离，仅余 2026 回忆卷缺参数第 3/12(4) 题保持隔离。"
+  ],
+  "files": {
+    "questions": "courses/002001/questions.jsonl",
+    "taxonomy": "courses/002001/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "b63fe4b8e70afcb882b7b06443240495865d1d1becca0e120ddfc7775bc842c1",
+    "taxonomy": "6d271276d0af345d4afc5adc0d5bfd31aef67a7c8b858d8b479135724cbd42ee"
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.0",
+  "course_code": "006174",
+  "nodes": [
+    {
+      "id": "emf.vector",
+      "parent_id": null,
+      "level": 1,
+      "name": "矢量分析与场论",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.vector.calc",
+      "parent_id": "emf.vector",
+      "level": 2,
+      "name": "梯度、散度、旋度与算符运算",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.vector.theorem",
+      "parent_id": "emf.vector",
+      "level": 2,
+      "name": "高斯定理、斯托克斯定理与格林定理",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.vector.delta",
+      "parent_id": "emf.vector",
+      "level": 2,
+      "name": "δ 函数与亥姆霍兹定理",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.electrostatics",
+      "parent_id": null,
+      "level": 1,
+      "name": "静电场",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.electrostatics.coulomb",
+      "parent_id": "emf.electrostatics",
+      "level": 2,
+      "name": "库仑定律与电场强度",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.electrostatics.gauss",
+      "parent_id": "emf.electrostatics",
+      "level": 2,
+      "name": "高斯定理与对称场求解",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.electrostatics.potential",
+      "parent_id": "emf.electrostatics",
+      "level": 2,
+      "name": "电位、泊松方程与拉普拉斯方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.electrostatics.boundary",
+      "parent_id": "emf.electrostatics",
+      "level": 2,
+      "name": "边值问题：分离变量法",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.electrostatics.image",
+      "parent_id": "emf.electrostatics",
+      "level": 2,
+      "name": "镜像法与格林函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.electrostatics.dielectric",
+      "parent_id": "emf.electrostatics",
+      "level": 2,
+      "name": "电介质、极化与边界条件",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.electrostatics.energy",
+      "parent_id": "emf.electrostatics",
+      "level": 2,
+      "name": "电容、静电能与受力",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.current",
+      "parent_id": null,
+      "level": 1,
+      "name": "稳恒电流场",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.current.continuity",
+      "parent_id": "emf.current",
+      "level": 2,
+      "name": "电流连续性方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.current.ohm",
+      "parent_id": "emf.current",
+      "level": 2,
+      "name": "欧姆定律与电导",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.current.resistance",
+      "parent_id": "emf.current",
+      "level": 2,
+      "name": "电阻计算与恒定电场边界",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.magnetostatics",
+      "parent_id": null,
+      "level": 1,
+      "name": "静磁场",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.magnetostatics.biot",
+      "parent_id": "emf.magnetostatics",
+      "level": 2,
+      "name": "毕奥-萨伐尔定律与安培环路定理",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.magnetostatics.vectorpot",
+      "parent_id": "emf.magnetostatics",
+      "level": 2,
+      "name": "磁矢势与磁标势",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.magnetostatics.medium",
+      "parent_id": "emf.magnetostatics",
+      "level": 2,
+      "name": "磁介质、磁化与边界条件",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.magnetostatics.inductance",
+      "parent_id": "emf.magnetostatics",
+      "level": 2,
+      "name": "电感与磁场能量",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.timedependent",
+      "parent_id": null,
+      "level": 1,
+      "name": "时变电磁场",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.timedependent.faraday",
+      "parent_id": "emf.timedependent",
+      "level": 2,
+      "name": "法拉第电磁感应定律",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.timedependent.displacement",
+      "parent_id": "emf.timedependent",
+      "level": 2,
+      "name": "位移电流",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.timedependent.maxwell",
+      "parent_id": "emf.timedependent",
+      "level": 2,
+      "name": "麦克斯韦方程组与边界条件",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.timedependent.uniqueness",
+      "parent_id": "emf.timedependent",
+      "level": 2,
+      "name": "唯一性定理",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.timedependent.gauge",
+      "parent_id": "emf.timedependent",
+      "level": 2,
+      "name": "势、库伦规范与洛伦兹规范",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.timedependent.retarded",
+      "parent_id": "emf.timedependent",
+      "level": 2,
+      "name": "推迟势与波动方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.wave",
+      "parent_id": null,
+      "level": 1,
+      "name": "平面电磁波",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.wave.uniform",
+      "parent_id": "emf.wave",
+      "level": 2,
+      "name": "均匀平面波与波动方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.wave.polarization",
+      "parent_id": "emf.wave",
+      "level": 2,
+      "name": "极化：线极化、圆极化与椭圆极化",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.wave.poynting",
+      "parent_id": "emf.wave",
+      "level": 2,
+      "name": "坡印廷矢量与能量传播",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.wave.dispersion",
+      "parent_id": "emf.wave",
+      "level": 2,
+      "name": "色散、导体中的波",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.wave.reflection",
+      "parent_id": "emf.wave",
+      "level": 2,
+      "name": "反射、折射与布儒斯特角",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.guided",
+      "parent_id": null,
+      "level": 1,
+      "name": "导行波与传输线",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.guided.tem",
+      "parent_id": "emf.guided",
+      "level": 2,
+      "name": "TEM 波与同轴线",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.guided.waveguide",
+      "parent_id": "emf.guided",
+      "level": 2,
+      "name": "波导与截止频率",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.guided.cavity",
+      "parent_id": "emf.guided",
+      "level": 2,
+      "name": "谐振腔",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.radiation",
+      "parent_id": null,
+      "level": 1,
+      "name": "电磁辐射",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.radiation.dipole",
+      "parent_id": "emf.radiation",
+      "level": 2,
+      "name": "电偶极与磁偶极辐射",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.radiation.antenna",
+      "parent_id": "emf.radiation",
+      "level": 2,
+      "name": "天线与辐射功率",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.misc",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.misc.calc",
+      "parent_id": "emf.misc",
+      "level": 2,
+      "name": "综合计算题",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.misc.proof",
+      "parent_id": "emf.misc",
+      "level": 2,
+      "name": "证明与推导题",
+      "chapter_ref": null
+    },
+    {
+      "id": "emf.misc.concept",
+      "parent_id": "emf.misc",
+      "level": 2,
+      "name": "概念简答与物理图像",
+      "chapter_ref": null
+    }
+  ]
+}

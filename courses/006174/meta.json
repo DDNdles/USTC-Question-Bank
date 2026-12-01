@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "code": "006174",
+  "name": "电磁场理论",
+  "name_en": "Electromagnetic Field Theory",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《电磁场理论》（课号 006174）结构化题库，收录 2022–2024 年 3 套期末回忆真题（59 题）、《电磁场理论基础》课后解答（99 题）及第 1–8 章习题课（74 题）共 232 题，其中 172 题附教材解答与习题课讲义参考答案（origin=official）、60 题由模型独立求解与验证；7 道回忆版缺尺/漏项题标记为隔离。",
+  "stats": {
+    "total": 232,
+    "quarantined": 7,
+    "taxonomy_nodes": 45,
+    "by_origin": {
+      "official": 172,
+      "community": 0,
+      "ai": 60
+    },
+    "by_type": {
+      "proof": 52,
+      "single": 3,
+      "solve": 177
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 44,
+      "3": 112,
+      "4": 72,
+      "5": 4
+    },
+    "exam_years": [
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "batches": [
+    {
+      "id": "emf_exams",
+      "count": 59,
+      "rights": "third_party_exam",
+      "description": "2022–2024 年电磁场理论 3 套期末回忆真题（59 题）"
+    },
+    {
+      "id": "emf_book",
+      "count": 99,
+      "rights": "third_party_textbook",
+      "description": "《电磁场理论基础》课后习题参考解答（99 题）"
+    },
+    {
+      "id": "emf_drill",
+      "count": 74,
+      "rights": "third_party_notes",
+      "description": "电磁场理论第 1–8 章习题课讲义（74 题）"
+    }
+  ],
+  "known_notes": [
+    "《电磁场理论基础》课后解答与第 1–8 章习题课讲义共 172 题附官方参考解答（origin=official）；2022–2024 期末回忆版等 60 题由模型独立推导（origin=ai）。",
+    "已从期末原卷、课后解答矢量图与习题课讲义补裁 34 幅（覆盖 47 题次）灰度 WebP 配图（`courses/006174/assets/`），对照原图完整求解并解除 2022 期末一.3（直角接地槽镜像偶极子）与第 6 题（正交天线功率密度 0.625 μW/m²）2 题隔离，另规范 2023 期末判断题答案为 B；7 道回忆版确有漏写 j 或缺尺参题保留隔离。"
+  ],
+  "files": {
+    "questions": "courses/006174/questions.jsonl",
+    "taxonomy": "courses/006174/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "324ebbc5a56ba0da9c66b961e944331c5e6d007c6587595d4c00c6998b04d16a",
+    "taxonomy": "5b45796f4814ae6d5c62eee2045357119921660a950fb4a341eedbe190038d2f"
+  }
+}

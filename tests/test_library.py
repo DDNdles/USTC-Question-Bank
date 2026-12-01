@@ -110,6 +110,10 @@ class TestQuestionBank(unittest.TestCase):
                 "011119",
                 "011186",
                 "011705",
+                "002001",
+                "022012",
+                "004040",
+                "006174",
             ],
         )
         self.assertEqual(len(self.bank["001548"]), 571)
@@ -199,8 +203,12 @@ class TestQuestionBank(unittest.TestCase):
         self.assertEqual(len(self.bank["011119"]), 556)
         self.assertEqual(len(self.bank["011186"]), 330)
         self.assertEqual(len(self.bank["011705"]), 286)
-        self.assertEqual(len(self.bank.all_questions()), 31540)
-        self.assertEqual(len(self.bank.all_questions(exclude_quarantined=True)), 31391)
+        self.assertEqual(len(self.bank["002001"]), 248)
+        self.assertEqual(len(self.bank["022012"]), 57)
+        self.assertEqual(len(self.bank["004040"]), 336)
+        self.assertEqual(len(self.bank["006174"]), 232)
+        self.assertEqual(len(self.bank.all_questions()), 32413)
+        self.assertEqual(len(self.bank.all_questions(exclude_quarantined=True)), 32251)
 
     def test_lookup_by_id(self) -> None:
         q = self.bank.get("MATH1006-tb-1.1.1")
@@ -582,6 +590,9 @@ class TestQuestionBank(unittest.TestCase):
             ("011119", 64, 64),
             ("011186", 3, 3),
             ("011705", 3, 3),
+            ("002001", 19, 19),
+            ("004040", 2, 2),
+            ("006174", 55, 53),
         ]:
             cb = self.bank[code_check]
             wf = cb.query(has_figures=True, exclude_quarantined=False)
@@ -597,7 +608,7 @@ class TestQuestionBank(unittest.TestCase):
             conn = sqlite3.connect(db_path)
             try:
                 count = conn.execute("SELECT COUNT(*) FROM questions").fetchone()[0]
-                self.assertEqual(count, 31540)
+                self.assertEqual(count, 32413)
                 hits = conn.execute(
                     "SELECT id FROM questions_fts WHERE questions_fts MATCH 'Laurent' LIMIT 5"
                 ).fetchall()

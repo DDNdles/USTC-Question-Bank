@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0",
+  "course_code": "002001",
+  "nodes": [
+    {
+      "id": "ssp.crystal",
+      "parent_id": null,
+      "level": 1,
+      "name": "晶体结构与对称性",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.crystal.lattice",
+      "parent_id": "ssp.crystal",
+      "level": 2,
+      "name": "晶格、基元与 Bravais 格子",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.crystal.symmetry",
+      "parent_id": "ssp.crystal",
+      "level": 2,
+      "name": "晶体对称性、点群与空间群",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.crystal.miller",
+      "parent_id": "ssp.crystal",
+      "level": 2,
+      "name": "密勒指数、晶面与晶向",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.crystal.reciprocal",
+      "parent_id": "ssp.crystal",
+      "level": 2,
+      "name": "倒格子与布里渊区",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.crystal.xray",
+      "parent_id": "ssp.crystal",
+      "level": 2,
+      "name": "X 射线衍射与结构因子",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.crystal.real",
+      "parent_id": "ssp.crystal",
+      "level": 2,
+      "name": "真实晶体、缺陷与准晶",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.vibration",
+      "parent_id": null,
+      "level": 1,
+      "name": "晶格振动与热性质",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.vibration.chain",
+      "parent_id": "ssp.vibration",
+      "level": 2,
+      "name": "一维单原子/双原子链振动",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.vibration.phonon",
+      "parent_id": "ssp.vibration",
+      "level": 2,
+      "name": "声子、色散关系与态密度",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.vibration.specific",
+      "parent_id": "ssp.vibration",
+      "level": 2,
+      "name": "晶格比热：Einstein 与 Debye 模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.vibration.anharm",
+      "parent_id": "ssp.vibration",
+      "level": 2,
+      "name": "非谐效应、热膨胀与热导",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.vibration.detect",
+      "parent_id": "ssp.vibration",
+      "level": 2,
+      "name": "声子的探测：中子/红外/拉曼",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.free",
+      "parent_id": null,
+      "level": 1,
+      "name": "自由电子论",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.free.gas",
+      "parent_id": "ssp.free",
+      "level": 2,
+      "name": "自由电子气与费米统计",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.free.sommerfeld",
+      "parent_id": "ssp.free",
+      "level": 2,
+      "name": "Sommerfeld 展开与电子比热",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.free.fermi",
+      "parent_id": "ssp.free",
+      "level": 2,
+      "name": "费米面与输运性质",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.free.limit",
+      "parent_id": "ssp.free",
+      "level": 2,
+      "name": "自由电子论的局限",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.band",
+      "parent_id": null,
+      "level": 1,
+      "name": "能带理论",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.band.bloch",
+      "parent_id": "ssp.band",
+      "level": 2,
+      "name": "Bloch 定理与周期性势场",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.band.nfe",
+      "parent_id": "ssp.band",
+      "level": 2,
+      "name": "近自由电子近似与带隙",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.band.tight",
+      "parent_id": "ssp.band",
+      "level": 2,
+      "name": "紧束缚近似",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.band.calc",
+      "parent_id": "ssp.band",
+      "level": 2,
+      "name": "能带计算与对称性分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.band.fermisurf",
+      "parent_id": "ssp.band",
+      "level": 2,
+      "name": "费米面与金属/绝缘体判据",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.transport",
+      "parent_id": null,
+      "level": 1,
+      "name": "半经典输运与光学性质",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.transport.semiclassical",
+      "parent_id": "ssp.transport",
+      "level": 2,
+      "name": "半经典运动方程与有效质量",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.transport.boltzmann",
+      "parent_id": "ssp.transport",
+      "level": 2,
+      "name": "Boltzmann 方程与电导/热导",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.transport.hall",
+      "parent_id": "ssp.transport",
+      "level": 2,
+      "name": "霍尔效应与磁阻",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.transport.dielectric",
+      "parent_id": "ssp.transport",
+      "level": 2,
+      "name": "介电函数、红外与拉曼响应",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.surface",
+      "parent_id": null,
+      "level": 1,
+      "name": "表面与低维体系",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.surface.state",
+      "parent_id": "ssp.surface",
+      "level": 2,
+      "name": "表面态与表面重构",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.surface.lowdim",
+      "parent_id": "ssp.surface",
+      "level": 2,
+      "name": "低维材料与量子限制",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.misc",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.misc.calc",
+      "parent_id": "ssp.misc",
+      "level": 2,
+      "name": "综合计算题",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.misc.proof",
+      "parent_id": "ssp.misc",
+      "level": 2,
+      "name": "证明与推导题",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssp.misc.concept",
+      "parent_id": "ssp.misc",
+      "level": 2,
+      "name": "概念简答与比较",
+      "chapter_ref": null
+    }
+  ]
+}

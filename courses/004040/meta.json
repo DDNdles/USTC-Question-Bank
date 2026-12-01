@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "code": "004040",
+  "name": "计算物理B",
+  "name_en": "Computational Physics B",
+  "department": "物理学院",
+  "category": "professional",
+  "description": "中国科学技术大学《计算物理B》（课号 004040）结构化题库，收录《2021FA–2025FA 期末试卷汇编》等真题（129 题）及总复习纲要与复习笔记（207 题）共 336 题，其中 128 题附《期末试卷汇编》完整参考解答（origin=official）、208 题由模型独立求解与校对（0 隔离）。",
+  "stats": {
+    "total": 336,
+    "quarantined": 0,
+    "taxonomy_nodes": 40,
+    "by_origin": {
+      "official": 128,
+      "community": 0,
+      "ai": 208
+    },
+    "by_type": {
+      "blank": 34,
+      "multi": 1,
+      "proof": 8,
+      "single": 10,
+      "solve": 283
+    },
+    "by_difficulty": {
+      "1": 12,
+      "2": 122,
+      "3": 154,
+      "4": 45,
+      "5": 3
+    },
+    "exam_years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "cpb_exams",
+      "count": 129,
+      "rights": "third_party_exam",
+      "description": "计算物理B 2021FA–2025FA 期末试卷汇编（129 题）"
+    },
+    {
+      "id": "cpb_drill",
+      "count": 207,
+      "rights": "third_party_notes",
+      "description": "计算物理B 总复习纲要与复习笔记（207 题）"
+    }
+  ],
+  "known_notes": [
+    "已以《2021FA–2025FA 期末试卷汇编》合并替代 2021/2022/2025 四份残缺单卷与手写回忆版及 4 题内部重复项（共去重 75 题），并将 2025SP 补录及前问共 7 题全部升级为官方参考解答（128 题 origin=official），全库清零隔离（0 隔离）。",
+    "已从汇编原卷补裁 2025SP 题 5(3) marker 原子与题 6(3) 偏差–方差曲线灰度 WebP 配图（`courses/004040/assets/`），并依据原卷解答修正 2023FA 题 7(1) 多选答案为 DF。"
+  ],
+  "files": {
+    "questions": "courses/004040/questions.jsonl",
+    "taxonomy": "courses/004040/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "216c3d2925d68be8154070894ae0ff31f1fe28467cec5c4819a1994ab5291f2e",
+    "taxonomy": "53fe6bc44ed0f69666222feffa81858082f391f8baa8661fbdbc735793298fad"
+  }
+}

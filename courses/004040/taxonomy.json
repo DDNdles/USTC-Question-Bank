@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0",
+  "course_code": "004040",
+  "nodes": [
+    {
+      "id": "cpb.rng",
+      "parent_id": null,
+      "level": 1,
+      "name": "随机数与抽样",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.rng.lcg",
+      "parent_id": "cpb.rng",
+      "level": 2,
+      "name": "线性同余法与伪随机数",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.rng.transform",
+      "parent_id": "cpb.rng",
+      "level": 2,
+      "name": "变换法与直接抽样",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.rng.reject",
+      "parent_id": "cpb.rng",
+      "level": 2,
+      "name": "舍选抽样与减除法",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.rng.metropolis",
+      "parent_id": "cpb.rng",
+      "level": 2,
+      "name": "Metropolis 方法与 Markov 链",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.mc",
+      "parent_id": null,
+      "level": 1,
+      "name": "蒙特卡洛方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.mc.integral",
+      "parent_id": "cpb.mc",
+      "level": 2,
+      "name": "蒙特卡洛积分",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.mc.importance",
+      "parent_id": "cpb.mc",
+      "level": 2,
+      "name": "重要性抽样与方差比较",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.mc.error",
+      "parent_id": "cpb.mc",
+      "level": 2,
+      "name": "统计误差与收敛速度",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.ode",
+      "parent_id": null,
+      "level": 1,
+      "name": "常微分方程数值解",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.ode.euler",
+      "parent_id": "cpb.ode",
+      "level": 2,
+      "name": "Euler 法与改进 Euler 法",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.ode.verlet",
+      "parent_id": "cpb.ode",
+      "level": 2,
+      "name": "Verlet 算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.ode.rk",
+      "parent_id": "cpb.ode",
+      "level": 2,
+      "name": "Runge-Kutta 方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.ode.stability",
+      "parent_id": "cpb.ode",
+      "level": 2,
+      "name": "稳定性与步长选择",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.pde",
+      "parent_id": null,
+      "level": 1,
+      "name": "偏微分方程数值解",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.pde.fd",
+      "parent_id": "cpb.pde",
+      "level": 2,
+      "name": "有限差分与五点格式",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.pde.laplace",
+      "parent_id": "cpb.pde",
+      "level": 2,
+      "name": "Laplace/Poisson 方程边值问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.pde.fem",
+      "parent_id": "cpb.pde",
+      "level": 2,
+      "name": "有限元法与泛函极值",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.pde.compare",
+      "parent_id": "cpb.pde",
+      "level": 2,
+      "name": "有限差分与有限元比较",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.md",
+      "parent_id": null,
+      "level": 1,
+      "name": "分子动力学",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.md.pbc",
+      "parent_id": "cpb.md",
+      "level": 2,
+      "name": "周期性边界条件与最小像力",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.md.lj",
+      "parent_id": "cpb.md",
+      "level": 2,
+      "name": "Lennard-Jones 势与参数意义",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.md.ensemble",
+      "parent_id": "cpb.md",
+      "level": 2,
+      "name": "微正则系综与速度 Verlet",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.md.force",
+      "parent_id": "cpb.md",
+      "level": 2,
+      "name": "截断、邻接表与力的计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.mma",
+      "parent_id": null,
+      "level": 1,
+      "name": "Mathematica 与符号计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.mma.symbol",
+      "parent_id": "cpb.mma",
+      "level": 2,
+      "name": "符号运算与函数定义",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.mma.variational",
+      "parent_id": "cpb.mma",
+      "level": 2,
+      "name": "变分法与矩阵本征值",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.mma.code",
+      "parent_id": "cpb.mma",
+      "level": 2,
+      "name": "物理问题建模与代码实现",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.ml",
+      "parent_id": null,
+      "level": 1,
+      "name": "机器学习基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.ml.supervised",
+      "parent_id": "cpb.ml",
+      "level": 2,
+      "name": "监督与无监督学习",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.ml.bp",
+      "parent_id": "cpb.ml",
+      "level": 2,
+      "name": "BP 神经网络与梯度下降",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.ml.pca",
+      "parent_id": "cpb.ml",
+      "level": 2,
+      "name": "PCA 与降维",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.ml.ensemble",
+      "parent_id": "cpb.ml",
+      "level": 2,
+      "name": "决策树、袋装与随机森林",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.ml.regular",
+      "parent_id": "cpb.ml",
+      "level": 2,
+      "name": "过拟合与正则化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.hpc",
+      "parent_id": null,
+      "level": 1,
+      "name": "并行计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.hpc.spmd",
+      "parent_id": "cpb.hpc",
+      "level": 2,
+      "name": "SPMD 与 MPMD 模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.hpc.mpi",
+      "parent_id": "cpb.hpc",
+      "level": 2,
+      "name": "MPI 与进程通信",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.misc",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.misc.calc",
+      "parent_id": "cpb.misc",
+      "level": 2,
+      "name": "综合计算题",
+      "chapter_ref": null
+    },
+    {
+      "id": "cpb.misc.concept",
+      "parent_id": "cpb.misc",
+      "level": 2,
+      "name": "概念简答与方法比较",
+      "chapter_ref": null
+    }
+  ]
+}

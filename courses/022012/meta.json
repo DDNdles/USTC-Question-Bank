@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "code": "022012",
+  "name": "计算物理A",
+  "name_en": "Computational Physics A",
+  "department": "物理学院",
+  "category": "professional",
+  "description": "中国科学技术大学《计算物理A》（课号 022012）结构化题库，收录课程作业题 1–18 与新作业 Kobayashi 相场模型（33 题）及公开作业解答与实验报告（24 题）共 57 题，其中 29 题附课程讲义/报告参考解答（origin=official）、28 题由模型独立求解与数值核验；4 道未指定具体参量的开放数值作业标记为隔离。",
+  "stats": {
+    "total": 57,
+    "quarantined": 4,
+    "taxonomy_nodes": 27,
+    "by_origin": {
+      "official": 29,
+      "community": 0,
+      "ai": 28
+    },
+    "by_type": {
+      "blank": 4,
+      "proof": 5,
+      "solve": 48
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 8,
+      "3": 32,
+      "4": 16,
+      "5": 1
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "cpa_hw",
+      "count": 33,
+      "rights": "third_party_notes",
+      "description": "计算物理A 作业题 1–18 与 Kobayashi 相场模型新作业（33 题）"
+    },
+    {
+      "id": "cpa_drill",
+      "count": 24,
+      "rights": "third_party_notes",
+      "description": "计算物理A 公开作业解答与实验报告（24 题）"
+    }
+  ],
+  "known_notes": [
+    "Kobayashi 相场模型新作业及实验报告等 29 题附参考解答（origin=official）；作业题 1–18 与开源作业解答补充部分共 28 题由模型独立推导与数值验算（origin=ai）。",
+    "已通过二维数值积分精确核验作业第 15 题双势阱 Metropolis 期望并修正全局极小点分析后解除隔离；其余 4 道未给定具体模型参数的开放数值作业题保留为隔离。"
+  ],
+  "files": {
+    "questions": "courses/022012/questions.jsonl",
+    "taxonomy": "courses/022012/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "0304ace5f4f47bf3922d22bd5c2612d3c83ead3fb56dbcc79ab5d0bfb0e0d607",
+    "taxonomy": "43710c4766ff3e88d1acb01e3bf09dea13795b9681652a1a149eaef261f44702"
+  }
+}
