@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.0",
+  "course_code": "022169",
+  "nodes": [
+    {
+      "id": "cma.sky",
+      "parent_id": null,
+      "level": 1,
+      "name": "天球与坐标系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.sky.frame",
+      "parent_id": "cma.sky",
+      "level": 2,
+      "name": "天球坐标系与参考架",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.sky.trans",
+      "parent_id": "cma.sky",
+      "level": 2,
+      "name": "坐标变换与旋转矩阵",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.sky.precess",
+      "parent_id": "cma.sky",
+      "level": 2,
+      "name": "岁差、章动与极移",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.sky.diurnal",
+      "parent_id": "cma.sky",
+      "level": 2,
+      "name": "周日视运动与中天",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.time",
+      "parent_id": null,
+      "level": 1,
+      "name": "时间与历法",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.time.sidereal",
+      "parent_id": "cma.time",
+      "level": 2,
+      "name": "恒星时与太阳时",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.time.dynamical",
+      "parent_id": "cma.time",
+      "level": 2,
+      "name": "力学时、原子时与 UTC",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.time.julian",
+      "parent_id": "cma.time",
+      "level": 2,
+      "name": "儒略日与历元",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.time.leap",
+      "parent_id": "cma.time",
+      "level": 2,
+      "name": "闰秒与时间尺度转换",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.orbit",
+      "parent_id": null,
+      "level": 1,
+      "name": "二体问题与轨道",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.orbit.kepler",
+      "parent_id": "cma.orbit",
+      "level": 2,
+      "name": "开普勒定律与轨道方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.orbit.elements",
+      "parent_id": "cma.orbit",
+      "level": 2,
+      "name": "轨道根数与状态矢量",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.orbit.visviva",
+      "parent_id": "cma.orbit",
+      "level": 2,
+      "name": "活力公式与能量角动量",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.orbit.determ",
+      "parent_id": "cma.orbit",
+      "level": 2,
+      "name": "初轨确定与轨道改进",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.perturb",
+      "parent_id": null,
+      "level": 1,
+      "name": "摄动与多体问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.perturb.eq",
+      "parent_id": "cma.perturb",
+      "level": 2,
+      "name": "摄动方程与拉格朗日括号",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.perturb.three",
+      "parent_id": "cma.perturb",
+      "level": 2,
+      "name": "三体问题与拉格朗日点",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.perturb.tide",
+      "parent_id": "cma.perturb",
+      "level": 2,
+      "name": "潮汐演化与轨道共振",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.perturb.numer",
+      "parent_id": "cma.perturb",
+      "level": 2,
+      "name": "数值积分与长期演化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.astrometry",
+      "parent_id": null,
+      "level": 1,
+      "name": "天体测量",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.astrometry.parallax",
+      "parent_id": "cma.astrometry",
+      "level": 2,
+      "name": "三角视差与距离",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.astrometry.pm",
+      "parent_id": "cma.astrometry",
+      "level": 2,
+      "name": "自行与空间速度",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.astrometry.ref",
+      "parent_id": "cma.astrometry",
+      "level": 2,
+      "name": "参考架与天体测量星表",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.astrometry.gaia",
+      "parent_id": "cma.astrometry",
+      "level": 2,
+      "name": "Gaia 与高精度天体测量",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.binary",
+      "parent_id": null,
+      "level": 1,
+      "name": "双星与系外行星",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.binary.orbit",
+      "parent_id": "cma.binary",
+      "level": 2,
+      "name": "双星轨道与质量函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.binary.rv",
+      "parent_id": "cma.binary",
+      "level": 2,
+      "name": "径向速度法",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.binary.transit",
+      "parent_id": "cma.binary",
+      "level": 2,
+      "name": "凌星法与光变",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.binary.astro",
+      "parent_id": "cma.binary",
+      "level": 2,
+      "name": "天体测量法与直接成像",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.rel",
+      "parent_id": null,
+      "level": 1,
+      "name": "相对论天体测量",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.rel.aber",
+      "parent_id": "cma.rel",
+      "level": 2,
+      "name": "光行差与引力偏折",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.rel.lens",
+      "parent_id": "cma.rel",
+      "level": 2,
+      "name": "引力透镜",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.rel.delay",
+      "parent_id": "cma.rel",
+      "level": 2,
+      "name": "Shapiro 延迟与脉冲星计时",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.num",
+      "parent_id": null,
+      "level": 1,
+      "name": "数值与统计方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.num.fit",
+      "parent_id": "cma.num",
+      "level": 2,
+      "name": "最小二乘与轨道拟合",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.num.mcmc",
+      "parent_id": "cma.num",
+      "level": 2,
+      "name": "MCMC 与参数估计",
+      "chapter_ref": null
+    },
+    {
+      "id": "cma.num.err",
+      "parent_id": "cma.num",
+      "level": 2,
+      "name": "误差分析与协方差",
+      "chapter_ref": null
+    }
+  ]
+}

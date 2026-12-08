@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "course_code": "022171",
+  "nodes": [
+    {
+      "id": "hsp.obs",
+      "parent_id": null,
+      "level": 1,
+      "name": "恒星观测与基本量",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.obs.mag",
+      "parent_id": "hsp.obs",
+      "level": 2,
+      "name": "光度、流量与星等",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.obs.color",
+      "parent_id": "hsp.obs",
+      "level": 2,
+      "name": "颜色、有效温度与光谱型",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.obs.mass",
+      "parent_id": "hsp.obs",
+      "level": 2,
+      "name": "质量、半径与表面重力测定",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.obs.dist",
+      "parent_id": "hsp.obs",
+      "level": 2,
+      "name": "距离测定与星际消光",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.eos",
+      "parent_id": null,
+      "level": 1,
+      "name": "恒星物质与物态方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.eos.ideal",
+      "parent_id": "hsp.eos",
+      "level": 2,
+      "name": "理想气体、辐射压与平均分子量",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.eos.degen",
+      "parent_id": "hsp.eos",
+      "level": 2,
+      "name": "简并电子气与非相对论/相对论极限",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.eos.ion",
+      "parent_id": "hsp.eos",
+      "level": 2,
+      "name": "电离、Saha 方程与不透明度",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.eos.virial",
+      "parent_id": "hsp.eos",
+      "level": 2,
+      "name": "位力定理与恒星整体性质",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.atm",
+      "parent_id": null,
+      "level": 1,
+      "name": "恒星大气与辐射转移",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.atm.rte",
+      "parent_id": "hsp.atm",
+      "level": 2,
+      "name": "辐射转移方程与源函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.atm.lte",
+      "parent_id": "hsp.atm",
+      "level": 2,
+      "name": "局部热动平衡与谱线形成",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.atm.broad",
+      "parent_id": "hsp.atm",
+      "level": 2,
+      "name": "谱线致宽与等价宽度",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.atm.model",
+      "parent_id": "hsp.atm",
+      "level": 2,
+      "name": "大气模型与临边昏暗",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.interior",
+      "parent_id": null,
+      "level": 1,
+      "name": "恒星内部结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.interior.hydro",
+      "parent_id": "hsp.interior",
+      "level": 2,
+      "name": "流体静力学平衡与质量连续性",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.interior.energy",
+      "parent_id": "hsp.interior",
+      "level": 2,
+      "name": "能量产生与传输",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.interior.conv",
+      "parent_id": "hsp.interior",
+      "level": 2,
+      "name": "对流、辐射区与混合长",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.interior.nuclear",
+      "parent_id": "hsp.interior",
+      "level": 2,
+      "name": "核反应与产能率",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.evo",
+      "parent_id": null,
+      "level": 1,
+      "name": "恒星演化",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.evo.ms",
+      "parent_id": "hsp.evo",
+      "level": 2,
+      "name": "主序与赫罗图",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.evo.postms",
+      "parent_id": "hsp.evo",
+      "level": 2,
+      "name": "红巨星、氦燃烧与水平分支",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.evo.final",
+      "parent_id": "hsp.evo",
+      "level": 2,
+      "name": "白矮星、中子星与黑洞",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.evo.massloss",
+      "parent_id": "hsp.evo",
+      "level": 2,
+      "name": "质量损失与星风",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.osc",
+      "parent_id": null,
+      "level": 1,
+      "name": "恒星振动与稳定性",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.osc.radial",
+      "parent_id": "hsp.osc",
+      "level": 2,
+      "name": "径向脉动与周期-密度关系",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.osc.nonradial",
+      "parent_id": "hsp.osc",
+      "level": 2,
+      "name": "非径向振动与星震学",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.osc.pl",
+      "parent_id": "hsp.osc",
+      "level": 2,
+      "name": "周光关系与距离标定",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.binary",
+      "parent_id": null,
+      "level": 1,
+      "name": "双星与星团",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.binary.orbit",
+      "parent_id": "hsp.binary",
+      "level": 2,
+      "name": "双星轨道与质量函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.binary.eclipse",
+      "parent_id": "hsp.binary",
+      "level": 2,
+      "name": "食双星与光变曲线",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.binary.cluster",
+      "parent_id": "hsp.binary",
+      "level": 2,
+      "name": "星团、星族与年龄",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.high",
+      "parent_id": null,
+      "level": 1,
+      "name": "高能与特殊恒星",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.high.sn",
+      "parent_id": "hsp.high",
+      "level": 2,
+      "name": "超新星与伽马暴",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.high.mag",
+      "parent_id": "hsp.high",
+      "level": 2,
+      "name": "恒星磁场与活动",
+      "chapter_ref": null
+    },
+    {
+      "id": "hsp.high.compact",
+      "parent_id": "hsp.high",
+      "level": 2,
+      "name": "致密星观测与引力波",
+      "chapter_ref": null
+    }
+  ]
+}

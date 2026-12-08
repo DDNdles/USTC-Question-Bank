@@ -1,8 +1,8 @@
 {
   "name": "USTC-Question-Bank",
   "schema_version": "1.0",
-  "data_version": "0.29.0",
-  "updated_at": "2026-12-01",
+  "data_version": "0.30.0",
+  "updated_at": "2026-12-08",
   "repository": "https://github.com/DDNdles/USTC-Question-Bank",
   "asset_base_url": null,
   "feedback_endpoint": "https://dsh-study-feedback-relay.ddndles.workers.dev/",
@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 91,
-    "questions": 32413,
+    "courses": 96,
+    "questions": 32815,
     "quarantined": 162,
     "by_origin": {
-      "official": 19255,
+      "official": 19475,
       "community": 1621,
-      "ai": 11537
+      "ai": 11719
     }
   },
   "courses": [
@@ -51,14 +51,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/001548/meta.json",
+        "questions": "courses/001548/questions.jsonl",
         "taxonomy": "courses/001548/taxonomy.json",
-        "questions": "courses/001548/questions.jsonl"
+        "meta": "courses/001548/meta.json"
       },
       "sha256": {
-        "meta": "7d420f3849225cc4afc3c449ba6ccce27e1122aa4eadf7c0285997fb451d1653",
+        "questions": "0042fff53453fdf6a7e51943d99e2273f28d5feb457822b87aa844a322139842",
         "taxonomy": "3ad9d35e865c3c994901b9c4a25ad066f68a968c7924cbbd456bcdb7f07e6fcf",
-        "questions": "0042fff53453fdf6a7e51943d99e2273f28d5feb457822b87aa844a322139842"
+        "meta": "7d420f3849225cc4afc3c449ba6ccce27e1122aa4eadf7c0285997fb451d1653"
       }
     },
     {
@@ -93,14 +93,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH1006/meta.json",
+        "questions": "courses/MATH1006/questions.jsonl",
         "taxonomy": "courses/MATH1006/taxonomy.json",
-        "questions": "courses/MATH1006/questions.jsonl"
+        "meta": "courses/MATH1006/meta.json"
       },
       "sha256": {
-        "meta": "c5619b24bc33a91956ca4f81b3b0be06af9224121af302da5ef24059eb14fcb4",
+        "questions": "6091337f27b863fa1cdbd596b4777c96face7bb1bf0317ade80da6c4920057c8",
         "taxonomy": "d226ca22ebfabb06ced10e4304e8f85a1f00d94bfea10da6e7a16c8878ab56a4",
-        "questions": "6091337f27b863fa1cdbd596b4777c96face7bb1bf0317ade80da6c4920057c8"
+        "meta": "c5619b24bc33a91956ca4f81b3b0be06af9224121af302da5ef24059eb14fcb4"
       }
     },
     {
@@ -128,14 +128,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH1007/meta.json",
+        "questions": "courses/MATH1007/questions.jsonl",
         "taxonomy": "courses/MATH1007/taxonomy.json",
-        "questions": "courses/MATH1007/questions.jsonl"
+        "meta": "courses/MATH1007/meta.json"
       },
       "sha256": {
-        "meta": "72dbb32980861085f4b8579c907ff40ec8afe48dd8d8d081ba4747c232354807",
+        "questions": "81799adb01324382c79681da3985cc7e58ab75e2ac97bad9bb4e8cb1351d3e5f",
         "taxonomy": "17e6e0b970f3788c9ebc20d68df92f245bbf49ab9581805e270a4e137cfadb32",
-        "questions": "81799adb01324382c79681da3985cc7e58ab75e2ac97bad9bb4e8cb1351d3e5f"
+        "meta": "72dbb32980861085f4b8579c907ff40ec8afe48dd8d8d081ba4747c232354807"
       }
     },
     {
@@ -167,14 +167,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH1009/meta.json",
+        "questions": "courses/MATH1009/questions.jsonl",
         "taxonomy": "courses/MATH1009/taxonomy.json",
-        "questions": "courses/MATH1009/questions.jsonl"
+        "meta": "courses/MATH1009/meta.json"
       },
       "sha256": {
-        "meta": "2fe6eb72e11283289a803e6ce4b78b6e8a69a1e4a7db824550e1b5bbd2394d21",
+        "questions": "f122609c7ec27d177d938f64d90af43564e8ec7c89ec76f01157abcdf22b8e2a",
         "taxonomy": "ba8d0730bb724b58344c8a48e59358e7a8734c29febb55fa863b04fea77d3a02",
-        "questions": "f122609c7ec27d177d938f64d90af43564e8ec7c89ec76f01157abcdf22b8e2a"
+        "meta": "2fe6eb72e11283289a803e6ce4b78b6e8a69a1e4a7db824550e1b5bbd2394d21"
       }
     },
     {
@@ -199,14 +199,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/CS1003/meta.json",
+        "questions": "courses/CS1003/questions.jsonl",
         "taxonomy": "courses/CS1003/taxonomy.json",
-        "questions": "courses/CS1003/questions.jsonl"
+        "meta": "courses/CS1003/meta.json"
       },
       "sha256": {
-        "meta": "c5fa654968e0aa2e4186542efb5c117cadca9ffd23dfb84653900979419db05f",
+        "questions": "6dd15d8a7fb4f1e4f38a1b687d38c8eebecfeab56f695028b88188a0284d1c3f",
         "taxonomy": "46fa2b6f45eaacfac22a15a73debdc51f2dca04a5202afc6c1c8adc16858c663",
-        "questions": "6dd15d8a7fb4f1e4f38a1b687d38c8eebecfeab56f695028b88188a0284d1c3f"
+        "meta": "c5fa654968e0aa2e4186542efb5c117cadca9ffd23dfb84653900979419db05f"
       }
     },
     {
@@ -241,14 +241,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/PHYS1001A/meta.json",
+        "questions": "courses/PHYS1001A/questions.jsonl",
         "taxonomy": "courses/PHYS1001A/taxonomy.json",
-        "questions": "courses/PHYS1001A/questions.jsonl"
+        "meta": "courses/PHYS1001A/meta.json"
       },
       "sha256": {
-        "meta": "cfe1bd5ccb331a6cea9f018e8d0b754f726fa83bc55c642d2b2b4c3bf85bd789",
+        "questions": "1fb4679eb559dbbc5d2c6ec5d88bfdb09ce160c11e193c9f590fc06461e33a00",
         "taxonomy": "c4bb47a4850489d389a9e2873c2b30fd6d6d9081af258ff0b7e09f0684cfe8df",
-        "questions": "1fb4679eb559dbbc5d2c6ec5d88bfdb09ce160c11e193c9f590fc06461e33a00"
+        "meta": "cfe1bd5ccb331a6cea9f018e8d0b754f726fa83bc55c642d2b2b4c3bf85bd789"
       }
     },
     {
@@ -278,14 +278,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/PHYS1002A/meta.json",
+        "questions": "courses/PHYS1002A/questions.jsonl",
         "taxonomy": "courses/PHYS1002A/taxonomy.json",
-        "questions": "courses/PHYS1002A/questions.jsonl"
+        "meta": "courses/PHYS1002A/meta.json"
       },
       "sha256": {
-        "meta": "13f7248669123790e1e7c4605295a6b017f9509b50d7a081beeffe9a060c29fe",
+        "questions": "0abb1db93c14d54fe4aa193da10da28b0d1b4f0c51a6f1a9a323c94188bd3385",
         "taxonomy": "ca7a25046ae104c333b10a82b6d4e55e409ce1330f0cbcd318dfc7d6d282fbbe",
-        "questions": "0abb1db93c14d54fe4aa193da10da28b0d1b4f0c51a6f1a9a323c94188bd3385"
+        "meta": "13f7248669123790e1e7c4605295a6b017f9509b50d7a081beeffe9a060c29fe"
       }
     },
     {
@@ -311,14 +311,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/PHYS1004A/meta.json",
+        "questions": "courses/PHYS1004A/questions.jsonl",
         "taxonomy": "courses/PHYS1004A/taxonomy.json",
-        "questions": "courses/PHYS1004A/questions.jsonl"
+        "meta": "courses/PHYS1004A/meta.json"
       },
       "sha256": {
-        "meta": "01353bf3daa8320f75582b1c0fe38f52eac12df42deaf178be1484a886690077",
+        "questions": "31e97969d9d024bd7d0ff2816a30be3fe0b2b76aa23130a852ab131cce2d4ba8",
         "taxonomy": "dc37a23b0987cc00d11ab727700b3a1584ffb3419853a2e9698e15a9c361de92",
-        "questions": "31e97969d9d024bd7d0ff2816a30be3fe0b2b76aa23130a852ab131cce2d4ba8"
+        "meta": "01353bf3daa8320f75582b1c0fe38f52eac12df42deaf178be1484a886690077"
       }
     },
     {
@@ -342,14 +342,14 @@
         2024
       ],
       "paths": {
-        "meta": "courses/210070/meta.json",
+        "questions": "courses/210070/questions.jsonl",
         "taxonomy": "courses/210070/taxonomy.json",
-        "questions": "courses/210070/questions.jsonl"
+        "meta": "courses/210070/meta.json"
       },
       "sha256": {
-        "meta": "3f2fb307294b1dfece6afe913c7fa3aafa51260234094b5662026e83876b94f5",
+        "questions": "672280915f4f50c3eabe16b5ed4730cdceb72e47ace63377c6e140ef431b14ca",
         "taxonomy": "5d92b032f29625b74fc8a9dda1caaf389906e180c742a7f7f8d33f5d46c3be70",
-        "questions": "672280915f4f50c3eabe16b5ed4730cdceb72e47ace63377c6e140ef431b14ca"
+        "meta": "3f2fb307294b1dfece6afe913c7fa3aafa51260234094b5662026e83876b94f5"
       }
     },
     {
@@ -389,14 +389,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/STAT2002/meta.json",
+        "questions": "courses/STAT2002/questions.jsonl",
         "taxonomy": "courses/STAT2002/taxonomy.json",
-        "questions": "courses/STAT2002/questions.jsonl"
+        "meta": "courses/STAT2002/meta.json"
       },
       "sha256": {
-        "meta": "6676a8ef9444f75fe24dc016eb53b5b86a0aea61e1c8f0336f9fabaeae8074ad",
+        "questions": "9519b4196dcb74b2df77f6db6eb626a7581575aee58818662cfdd4b33fb05367",
         "taxonomy": "667d86c6930d39052c519697d4dbf924e5b9456d4565b45c61ca6fbfebbcfe44",
-        "questions": "9519b4196dcb74b2df77f6db6eb626a7581575aee58818662cfdd4b33fb05367"
+        "meta": "6676a8ef9444f75fe24dc016eb53b5b86a0aea61e1c8f0336f9fabaeae8074ad"
       }
     },
     {
@@ -421,14 +421,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/PHYS1003A/meta.json",
+        "questions": "courses/PHYS1003A/questions.jsonl",
         "taxonomy": "courses/PHYS1003A/taxonomy.json",
-        "questions": "courses/PHYS1003A/questions.jsonl"
+        "meta": "courses/PHYS1003A/meta.json"
       },
       "sha256": {
-        "meta": "e4802413495cef911484818dc5979330b67ceb78167a4684dbe88c74599aaf9c",
+        "questions": "4347d7d1092cbf4a4f3e85957923417f82d3f574bc371106f02fd3d5216f70e7",
         "taxonomy": "8b371542d876f31cff3a824d8ceab0e5d2d1a855bf4e337d6eaf37771e5bebc6",
-        "questions": "4347d7d1092cbf4a4f3e85957923417f82d3f574bc371106f02fd3d5216f70e7"
+        "meta": "e4802413495cef911484818dc5979330b67ceb78167a4684dbe88c74599aaf9c"
       }
     },
     {
@@ -454,14 +454,14 @@
         2022
       ],
       "paths": {
-        "meta": "courses/210050/meta.json",
+        "questions": "courses/210050/questions.jsonl",
         "taxonomy": "courses/210050/taxonomy.json",
-        "questions": "courses/210050/questions.jsonl"
+        "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "meta": "1da2eea49920e1f28f377c9059a9a2559214339b1547a1c2780075eaeafbc3f4",
+        "questions": "77429f17971cf376ef5633d8c082c13cc2394d09e194f5ef8bf6266d6a1c382a",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "questions": "77429f17971cf376ef5633d8c082c13cc2394d09e194f5ef8bf6266d6a1c382a"
+        "meta": "1da2eea49920e1f28f377c9059a9a2559214339b1547a1c2780075eaeafbc3f4"
       }
     },
     {
@@ -483,14 +483,14 @@
         2019
       ],
       "paths": {
-        "meta": "courses/023181/meta.json",
+        "questions": "courses/023181/questions.jsonl",
         "taxonomy": "courses/023181/taxonomy.json",
-        "questions": "courses/023181/questions.jsonl"
+        "meta": "courses/023181/meta.json"
       },
       "sha256": {
-        "meta": "a45870f9f44d195e8964cb12e5cc8fa47c6aa4ff680062204098c7eee719015b",
+        "questions": "af578cba42ee3b3a9cf97a501e43a5ea84f2e2ffb58bed847c4d2dab95ef4165",
         "taxonomy": "13b82f2c1c3797fac4df33f21bb080ddc0b0e2a336ea7a512f4f0c1e291b689a",
-        "questions": "af578cba42ee3b3a9cf97a501e43a5ea84f2e2ffb58bed847c4d2dab95ef4165"
+        "meta": "a45870f9f44d195e8964cb12e5cc8fa47c6aa4ff680062204098c7eee719015b"
       }
     },
     {
@@ -511,14 +511,14 @@
         2024
       ],
       "paths": {
-        "meta": "courses/EE2003/meta.json",
+        "questions": "courses/EE2003/questions.jsonl",
         "taxonomy": "courses/EE2003/taxonomy.json",
-        "questions": "courses/EE2003/questions.jsonl"
+        "meta": "courses/EE2003/meta.json"
       },
       "sha256": {
-        "meta": "b7fc905c852a8b3e4be57166418733f96133a3be8d18d908b5249e538c765973",
+        "questions": "a5c69e2a6c7ea64974bcb90833c2aceae30977f83f45728920a1af3c99607965",
         "taxonomy": "dfde976ca54c9c51f5dc6d9ccec5579918d851afde72c676b37d918d7f1a3e77",
-        "questions": "a5c69e2a6c7ea64974bcb90833c2aceae30977f83f45728920a1af3c99607965"
+        "meta": "b7fc905c852a8b3e4be57166418733f96133a3be8d18d908b5249e538c765973"
       }
     },
     {
@@ -546,14 +546,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH1001/meta.json",
+        "questions": "courses/MATH1001/questions.jsonl",
         "taxonomy": "courses/MATH1001/taxonomy.json",
-        "questions": "courses/MATH1001/questions.jsonl"
+        "meta": "courses/MATH1001/meta.json"
       },
       "sha256": {
-        "meta": "6740989cbb7938fef6e829b7b4e9e1e11d7bd640133229e026968af39901f55f",
+        "questions": "8b93ad013cdcf5c8b2f470bccb14aa9a1c4c48237f1e2e4fba68ef167e36b903",
         "taxonomy": "35105be87d67191ce4ebb4db4eff8cb9bdf44e7d196b9aa52ecbba12b4e76e89",
-        "questions": "8b93ad013cdcf5c8b2f470bccb14aa9a1c4c48237f1e2e4fba68ef167e36b903"
+        "meta": "6740989cbb7938fef6e829b7b4e9e1e11d7bd640133229e026968af39901f55f"
       }
     },
     {
@@ -582,14 +582,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH1002/meta.json",
+        "questions": "courses/MATH1002/questions.jsonl",
         "taxonomy": "courses/MATH1002/taxonomy.json",
-        "questions": "courses/MATH1002/questions.jsonl"
+        "meta": "courses/MATH1002/meta.json"
       },
       "sha256": {
-        "meta": "e1fa340c533c4c0551dc55591f11ff963928080694071beca3d1956946d52afa",
+        "questions": "a3e003b0883fe74fe1e835089482be50a762496173b61c3fd1db6794bdc72d15",
         "taxonomy": "656acad64bf4b5745a2133863d64f1ecd01760dde29a0b0d6edec280269aa825",
-        "questions": "a3e003b0883fe74fe1e835089482be50a762496173b61c3fd1db6794bdc72d15"
+        "meta": "e1fa340c533c4c0551dc55591f11ff963928080694071beca3d1956946d52afa"
       }
     },
     {
@@ -624,14 +624,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/PHYS1001B/meta.json",
+        "questions": "courses/PHYS1001B/questions.jsonl",
         "taxonomy": "courses/PHYS1001B/taxonomy.json",
-        "questions": "courses/PHYS1001B/questions.jsonl"
+        "meta": "courses/PHYS1001B/meta.json"
       },
       "sha256": {
-        "meta": "bbe3e205ecee8bbf3607e52b32bc6a2e8f84849c694d6ccb3d2234545cc136fa",
+        "questions": "fad31b6eb9b317043443d5b5238d13b5b6b62975fc4aa5d80140c8e7be427e5b",
         "taxonomy": "15eed523d72c7a377f71cdc1b5059cb2c63c768ff72343971d4ff5feb214d5ca",
-        "questions": "fad31b6eb9b317043443d5b5238d13b5b6b62975fc4aa5d80140c8e7be427e5b"
+        "meta": "bbe3e205ecee8bbf3607e52b32bc6a2e8f84849c694d6ccb3d2234545cc136fa"
       }
     },
     {
@@ -663,14 +663,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/PHYS1002B/meta.json",
+        "questions": "courses/PHYS1002B/questions.jsonl",
         "taxonomy": "courses/PHYS1002B/taxonomy.json",
-        "questions": "courses/PHYS1002B/questions.jsonl"
+        "meta": "courses/PHYS1002B/meta.json"
       },
       "sha256": {
-        "meta": "ab5356125e24a092ac9ba7f0aab884431a5999bbc5baee3352353686fe4713ef",
+        "questions": "fcb28dc8d23e54f3c2bcbe251e5613f7818e2a690ce6a4242ec165270826e9b4",
         "taxonomy": "30625b0fff90371308944f1a4d84f81f4c81de5911ca0ef389f333f86a25e4ca",
-        "questions": "fcb28dc8d23e54f3c2bcbe251e5613f7818e2a690ce6a4242ec165270826e9b4"
+        "meta": "ab5356125e24a092ac9ba7f0aab884431a5999bbc5baee3352353686fe4713ef"
       }
     },
     {
@@ -697,14 +697,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH1004/meta.json",
+        "questions": "courses/MATH1004/questions.jsonl",
         "taxonomy": "courses/MATH1004/taxonomy.json",
-        "questions": "courses/MATH1004/questions.jsonl"
+        "meta": "courses/MATH1004/meta.json"
       },
       "sha256": {
-        "meta": "d24e5f7cc7d98bb2d2189df62687ce80c863a1a36cd5aa768437fa4d606c7ab9",
+        "questions": "0399cdeade90b8c93dc69ab3dab00d4ecf1ed13044aef22007989f905ca9c4f3",
         "taxonomy": "1ae57c0bb8bda78daef4a225c99f15a94a6cae6b46180d85273458b5f794f82e",
-        "questions": "0399cdeade90b8c93dc69ab3dab00d4ecf1ed13044aef22007989f905ca9c4f3"
+        "meta": "d24e5f7cc7d98bb2d2189df62687ce80c863a1a36cd5aa768437fa4d606c7ab9"
       }
     },
     {
@@ -731,14 +731,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH1005/meta.json",
+        "questions": "courses/MATH1005/questions.jsonl",
         "taxonomy": "courses/MATH1005/taxonomy.json",
-        "questions": "courses/MATH1005/questions.jsonl"
+        "meta": "courses/MATH1005/meta.json"
       },
       "sha256": {
-        "meta": "55d3c2c8e44fb8bb2e7e5b0f0c8bb0d126874eb04524e5e194adda0f886cceab",
+        "questions": "db4bdd3d38ce6556a29b57b9b547a15209ab2630baa0ab523635da24d0bca296",
         "taxonomy": "90711d7c43a16a0da93019f8ab6e30b18bb4ca2f6d03171b3fb6bdcd8e0e1797",
-        "questions": "db4bdd3d38ce6556a29b57b9b547a15209ab2630baa0ab523635da24d0bca296"
+        "meta": "55d3c2c8e44fb8bb2e7e5b0f0c8bb0d126874eb04524e5e194adda0f886cceab"
       }
     },
     {
@@ -762,14 +762,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/MATH1010/meta.json",
+        "questions": "courses/MATH1010/questions.jsonl",
         "taxonomy": "courses/MATH1010/taxonomy.json",
-        "questions": "courses/MATH1010/questions.jsonl"
+        "meta": "courses/MATH1010/meta.json"
       },
       "sha256": {
-        "meta": "ff11f28a83f6409f0b929afd5141838452d4c7d34fb4b7f8b5f8fcc37a785c4e",
+        "questions": "3416114063747256de8be8e5b76a29b10d6d9cff6ca5b6f6c6e74a688661da9a",
         "taxonomy": "3e73aa3af0b17d77ac86a83503b3eb6e026cf163976c4a26899ad05e28e8ccc3",
-        "questions": "3416114063747256de8be8e5b76a29b10d6d9cff6ca5b6f6c6e74a688661da9a"
+        "meta": "ff11f28a83f6409f0b929afd5141838452d4c7d34fb4b7f8b5f8fcc37a785c4e"
       }
     },
     {
@@ -791,14 +791,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/PHYS1004H/meta.json",
+        "questions": "courses/PHYS1004H/questions.jsonl",
         "taxonomy": "courses/PHYS1004H/taxonomy.json",
-        "questions": "courses/PHYS1004H/questions.jsonl"
+        "meta": "courses/PHYS1004H/meta.json"
       },
       "sha256": {
-        "meta": "d1d161cdef71b6e995eb1b5a6e240f84ea54bbe1f3044ec5d87edabf697c3faf",
+        "questions": "58e52656f71181f826104e8027b4e56f2355d2e8b98168f5c51e1a4e66e633f3",
         "taxonomy": "767ad79ce6a76b44b0ad0ed1bb4e1f0ac279ce288455cf6a61820e9ab50a3f64",
-        "questions": "58e52656f71181f826104e8027b4e56f2355d2e8b98168f5c51e1a4e66e633f3"
+        "meta": "d1d161cdef71b6e995eb1b5a6e240f84ea54bbe1f3044ec5d87edabf697c3faf"
       }
     },
     {
@@ -823,14 +823,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/PHYS1004C/meta.json",
+        "questions": "courses/PHYS1004C/questions.jsonl",
         "taxonomy": "courses/PHYS1004C/taxonomy.json",
-        "questions": "courses/PHYS1004C/questions.jsonl"
+        "meta": "courses/PHYS1004C/meta.json"
       },
       "sha256": {
-        "meta": "53fffac45431bfdf4963cc6817c985d10efc0c861f340dc1d2aebf511f1162ac",
+        "questions": "913888c4195d1cdca486d36c2c15696ce6f33c6892d9a72d33e45e9394dc56ae",
         "taxonomy": "fbee754f07cd08cd5f0ddfdd4c8f312dcf17ba76de258fad058114043406329b",
-        "questions": "913888c4195d1cdca486d36c2c15696ce6f33c6892d9a72d33e45e9394dc56ae"
+        "meta": "53fffac45431bfdf4963cc6817c985d10efc0c861f340dc1d2aebf511f1162ac"
       }
     },
     {
@@ -851,14 +851,14 @@
         2021
       ],
       "paths": {
-        "meta": "courses/PHYS1004B/meta.json",
+        "questions": "courses/PHYS1004B/questions.jsonl",
         "taxonomy": "courses/PHYS1004B/taxonomy.json",
-        "questions": "courses/PHYS1004B/questions.jsonl"
+        "meta": "courses/PHYS1004B/meta.json"
       },
       "sha256": {
-        "meta": "2e17f5315fb19fb023a4cd106022d6a1d430b4c8edd1177110f9684e864a79f1",
+        "questions": "63ab1dc0aa744bc23860cd1642d4c3215970ae126735caa2eb0a92ccc30fd50a",
         "taxonomy": "3128dce431cbb28e9aadf20665a863b662aaab9d9056a133ea3269e1aed50621",
-        "questions": "63ab1dc0aa744bc23860cd1642d4c3215970ae126735caa2eb0a92ccc30fd50a"
+        "meta": "2e17f5315fb19fb023a4cd106022d6a1d430b4c8edd1177110f9684e864a79f1"
       }
     },
     {
@@ -881,14 +881,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/PHYS1001H/meta.json",
+        "questions": "courses/PHYS1001H/questions.jsonl",
         "taxonomy": "courses/PHYS1001H/taxonomy.json",
-        "questions": "courses/PHYS1001H/questions.jsonl"
+        "meta": "courses/PHYS1001H/meta.json"
       },
       "sha256": {
-        "meta": "dde7c3ce5a9e23b18b1e697e4651a0c2a45f1ac7023b3d4f981200147be40fd5",
+        "questions": "c0787788cf5bbdf85943ed57dc043b426af5820b631a53e3bf89e8d317390542",
         "taxonomy": "7db83ab52e70b99b0ab0219d05f4db66fd43667914c15d687e71b6c0e3818818",
-        "questions": "c0787788cf5bbdf85943ed57dc043b426af5820b631a53e3bf89e8d317390542"
+        "meta": "dde7c3ce5a9e23b18b1e697e4651a0c2a45f1ac7023b3d4f981200147be40fd5"
       }
     },
     {
@@ -908,14 +908,14 @@
         2024
       ],
       "paths": {
-        "meta": "courses/019161/meta.json",
+        "questions": "courses/019161/questions.jsonl",
         "taxonomy": "courses/019161/taxonomy.json",
-        "questions": "courses/019161/questions.jsonl"
+        "meta": "courses/019161/meta.json"
       },
       "sha256": {
-        "meta": "2cc2caa5026d14c4495c5de413557402ae7021974d9677d8d2d7a327b1e319fe",
+        "questions": "55c9731207e7e096fde760b4fc47add4eb64853c2378ee5224fe837adc87f031",
         "taxonomy": "3b96aca15743ebf5d1f95f1cabb674338e2d5d564d7beb1a91f8a035ffb4ea25",
-        "questions": "55c9731207e7e096fde760b4fc47add4eb64853c2378ee5224fe837adc87f031"
+        "meta": "2cc2caa5026d14c4495c5de413557402ae7021974d9677d8d2d7a327b1e319fe"
       }
     },
     {
@@ -933,14 +933,14 @@
       },
       "exam_years": [],
       "paths": {
-        "meta": "courses/019163/meta.json",
+        "questions": "courses/019163/questions.jsonl",
         "taxonomy": "courses/019163/taxonomy.json",
-        "questions": "courses/019163/questions.jsonl"
+        "meta": "courses/019163/meta.json"
       },
       "sha256": {
-        "meta": "beb3f2525133008d2af3a44207003054c90c358b738dd5a9144d87a23cffa16d",
+        "questions": "4572cc16f3e7b64fe5d309e6e8c4240d5b9b0b509f0bee3e0c8f24714e8be209",
         "taxonomy": "ed83576978f1939c1444fbdd32e71bb1f9938b8d40ef9d3f1e0aac89f93f4a07",
-        "questions": "4572cc16f3e7b64fe5d309e6e8c4240d5b9b0b509f0bee3e0c8f24714e8be209"
+        "meta": "beb3f2525133008d2af3a44207003054c90c358b738dd5a9144d87a23cffa16d"
       }
     },
     {
@@ -958,14 +958,14 @@
       },
       "exam_years": [],
       "paths": {
-        "meta": "courses/019165/meta.json",
+        "questions": "courses/019165/questions.jsonl",
         "taxonomy": "courses/019165/taxonomy.json",
-        "questions": "courses/019165/questions.jsonl"
+        "meta": "courses/019165/meta.json"
       },
       "sha256": {
-        "meta": "caea283e79dee0bef78a0e76e205fcbed304cbc6e02efcefc63e9caececeef41",
+        "questions": "69c111303aee4bfdc832476dc13605fbd0e568656eaf267326217c85b7c98534",
         "taxonomy": "e6bcd7ce23e7271d57c9c9587b5be7ebc3bea51a95e86a427766c2bdb1bcde1a",
-        "questions": "69c111303aee4bfdc832476dc13605fbd0e568656eaf267326217c85b7c98534"
+        "meta": "caea283e79dee0bef78a0e76e205fcbed304cbc6e02efcefc63e9caececeef41"
       }
     },
     {
@@ -985,14 +985,14 @@
         2004
       ],
       "paths": {
-        "meta": "courses/019166/meta.json",
+        "questions": "courses/019166/questions.jsonl",
         "taxonomy": "courses/019166/taxonomy.json",
-        "questions": "courses/019166/questions.jsonl"
+        "meta": "courses/019166/meta.json"
       },
       "sha256": {
-        "meta": "93152ccebbce4d98294831fe1bcecc70d6b56b270c3bb418409c118954283947",
+        "questions": "338d1d1be611a913ea1372585f9041aab5ad6743dc75df5da20b43acdcdb6d2f",
         "taxonomy": "0bdd2406db0990393127460f0cf312cdc738414aa15955cb3e0141d7bff1c53e",
-        "questions": "338d1d1be611a913ea1372585f9041aab5ad6743dc75df5da20b43acdcdb6d2f"
+        "meta": "93152ccebbce4d98294831fe1bcecc70d6b56b270c3bb418409c118954283947"
       }
     },
     {
@@ -1013,14 +1013,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/CS1003L/meta.json",
+        "questions": "courses/CS1003L/questions.jsonl",
         "taxonomy": "courses/CS1003L/taxonomy.json",
-        "questions": "courses/CS1003L/questions.jsonl"
+        "meta": "courses/CS1003L/meta.json"
       },
       "sha256": {
-        "meta": "db4f40c61c6b44b2c39bf2853e4a15bf5cbd8b65360719141af5d1d52885ff43",
+        "questions": "68647c2879d28318ccecd0838a7b8bf934056042a4a406dcb9dfcb4dba45f94a",
         "taxonomy": "dcb08aae1b98c1570785dfebc2c82b6a91f54b8cc6791caa67bdcc4ac92c0a08",
-        "questions": "68647c2879d28318ccecd0838a7b8bf934056042a4a406dcb9dfcb4dba45f94a"
+        "meta": "db4f40c61c6b44b2c39bf2853e4a15bf5cbd8b65360719141af5d1d52885ff43"
       }
     },
     {
@@ -1043,14 +1043,14 @@
         2023
       ],
       "paths": {
-        "meta": "courses/CS1002A/meta.json",
+        "questions": "courses/CS1002A/questions.jsonl",
         "taxonomy": "courses/CS1002A/taxonomy.json",
-        "questions": "courses/CS1002A/questions.jsonl"
+        "meta": "courses/CS1002A/meta.json"
       },
       "sha256": {
-        "meta": "7722912706814aeefef54dc1bd0c61d244bddf6bf56905be0380f71ceb53819f",
+        "questions": "eb411f5e824184507b5c33cf210c0bfc47863d9e42668842039315e43aeaa6b7",
         "taxonomy": "fefae4e8fb1e8aa91b666663c238b981c99627ccc118acce919fef95afb6cf67",
-        "questions": "eb411f5e824184507b5c33cf210c0bfc47863d9e42668842039315e43aeaa6b7"
+        "meta": "7722912706814aeefef54dc1bd0c61d244bddf6bf56905be0380f71ceb53819f"
       }
     },
     {
@@ -1072,14 +1072,14 @@
         2024
       ],
       "paths": {
-        "meta": "courses/MARX1012/meta.json",
+        "questions": "courses/MARX1012/questions.jsonl",
         "taxonomy": "courses/MARX1012/taxonomy.json",
-        "questions": "courses/MARX1012/questions.jsonl"
+        "meta": "courses/MARX1012/meta.json"
       },
       "sha256": {
-        "meta": "01df44ffa859da4e80d94868b7516e2cab727167822be76f6e810d30b1e1b524",
+        "questions": "3d9d3460634a633b13a8a7cadf3fe0e23008b5cba91a2fbaae92dd2b8de281f0",
         "taxonomy": "03db05ace11fc72ca97e50ac6f8a29e47b0a57a3a47a58490de03a467eab872e",
-        "questions": "3d9d3460634a633b13a8a7cadf3fe0e23008b5cba91a2fbaae92dd2b8de281f0"
+        "meta": "01df44ffa859da4e80d94868b7516e2cab727167822be76f6e810d30b1e1b524"
       }
     },
     {
@@ -1102,14 +1102,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/229001/meta.json",
+        "questions": "courses/229001/questions.jsonl",
         "taxonomy": "courses/229001/taxonomy.json",
-        "questions": "courses/229001/questions.jsonl"
+        "meta": "courses/229001/meta.json"
       },
       "sha256": {
-        "meta": "7e2e65bb57fb89afeb8467e4550449e087dd1b0391dda9ea587c0f27acf7ea21",
+        "questions": "8eda8e9d42498094c7e8ed2f5e5f6dfd367ec620fb4c304952c1cfefeb2f3c6b",
         "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d",
-        "questions": "8eda8e9d42498094c7e8ed2f5e5f6dfd367ec620fb4c304952c1cfefeb2f3c6b"
+        "meta": "7e2e65bb57fb89afeb8467e4550449e087dd1b0391dda9ea587c0f27acf7ea21"
       }
     },
     {
@@ -1137,14 +1137,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH1003/meta.json",
+        "questions": "courses/MATH1003/questions.jsonl",
         "taxonomy": "courses/MATH1003/taxonomy.json",
-        "questions": "courses/MATH1003/questions.jsonl"
+        "meta": "courses/MATH1003/meta.json"
       },
       "sha256": {
-        "meta": "6ac3473e7df54a6839eece6b0c014e9c9762fbc3febc684cc259c821036ec1b7",
+        "questions": "e1d2fccf66276bf56cfbddd113fee539e34377465ef29ce6cd053c58a1da1b4e",
         "taxonomy": "df0b909035a5334b7ce74f7814e35f49230d4b6c704f97f9cd8c0ab0bb890132",
-        "questions": "e1d2fccf66276bf56cfbddd113fee539e34377465ef29ce6cd053c58a1da1b4e"
+        "meta": "6ac3473e7df54a6839eece6b0c014e9c9762fbc3febc684cc259c821036ec1b7"
       }
     },
     {
@@ -1177,14 +1177,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH1008/meta.json",
+        "questions": "courses/MATH1008/questions.jsonl",
         "taxonomy": "courses/MATH1008/taxonomy.json",
-        "questions": "courses/MATH1008/questions.jsonl"
+        "meta": "courses/MATH1008/meta.json"
       },
       "sha256": {
-        "meta": "afff0af40699e94a54842982abc3c169da03d62e08e6633e669dc5ce8285bde3",
+        "questions": "d9658cca5aa6277d62aa55d007c6c59ef23d34a37aa3eed3ad9b196d6a12f395",
         "taxonomy": "424f36e7a67e502a3290d925259e6047ab7758b124c7c0b5f3d1c30ef41a6130",
-        "questions": "d9658cca5aa6277d62aa55d007c6c59ef23d34a37aa3eed3ad9b196d6a12f395"
+        "meta": "afff0af40699e94a54842982abc3c169da03d62e08e6633e669dc5ce8285bde3"
       }
     },
     {
@@ -1208,14 +1208,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/PHYS1005A/meta.json",
+        "questions": "courses/PHYS1005A/questions.jsonl",
         "taxonomy": "courses/PHYS1005A/taxonomy.json",
-        "questions": "courses/PHYS1005A/questions.jsonl"
+        "meta": "courses/PHYS1005A/meta.json"
       },
       "sha256": {
-        "meta": "e7f7bf875c304e6ea0a72f5444396736051b9efa48ff29b90119fba714e55f3a",
+        "questions": "f51b1e4ddf93c3470cfc61ec87ad97ea53bbcb0bb6d8444e05de92e37f2160ad",
         "taxonomy": "d449d7de820c21bec4624905a76a405d7cde14630fcba68c5d77ba63d60fbdd9",
-        "questions": "f51b1e4ddf93c3470cfc61ec87ad97ea53bbcb0bb6d8444e05de92e37f2160ad"
+        "meta": "e7f7bf875c304e6ea0a72f5444396736051b9efa48ff29b90119fba714e55f3a"
       }
     },
     {
@@ -1239,14 +1239,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/PHYS1005B/meta.json",
+        "questions": "courses/PHYS1005B/questions.jsonl",
         "taxonomy": "courses/PHYS1005B/taxonomy.json",
-        "questions": "courses/PHYS1005B/questions.jsonl"
+        "meta": "courses/PHYS1005B/meta.json"
       },
       "sha256": {
-        "meta": "741ce37bee3d86ff8c0cde35669b6420d4ce45594ba0d7233bc10ac1da205c66",
+        "questions": "e80a529d31768283466c6aa093a495be98960588450c345c9b12f99adc37efee",
         "taxonomy": "977f2a7220db2d4636f786bd42bb7826c1c194782b84f07a94622f1c2d7e0704",
-        "questions": "e80a529d31768283466c6aa093a495be98960588450c345c9b12f99adc37efee"
+        "meta": "741ce37bee3d86ff8c0cde35669b6420d4ce45594ba0d7233bc10ac1da205c66"
       }
     },
     {
@@ -1266,14 +1266,14 @@
         2022
       ],
       "paths": {
-        "meta": "courses/PHYS1003B/meta.json",
+        "questions": "courses/PHYS1003B/questions.jsonl",
         "taxonomy": "courses/PHYS1003B/taxonomy.json",
-        "questions": "courses/PHYS1003B/questions.jsonl"
+        "meta": "courses/PHYS1003B/meta.json"
       },
       "sha256": {
-        "meta": "08c12ba0e024c68157cc85b0ef3177a466bffc8becde5847f2ada1924e9bb30a",
+        "questions": "a90ec4f77846d6339661808d39956915ecaba45d29c48a868c32ba5cf9edab80",
         "taxonomy": "56b3cd9617c49bfeafe8a24a54ebb2fd7a07e827f21484433cfe6460954504f0",
-        "questions": "a90ec4f77846d6339661808d39956915ecaba45d29c48a868c32ba5cf9edab80"
+        "meta": "08c12ba0e024c68157cc85b0ef3177a466bffc8becde5847f2ada1924e9bb30a"
       }
     },
     {
@@ -1291,14 +1291,14 @@
       },
       "exam_years": [],
       "paths": {
-        "meta": "courses/MARX1011/meta.json",
+        "questions": "courses/MARX1011/questions.jsonl",
         "taxonomy": "courses/MARX1011/taxonomy.json",
-        "questions": "courses/MARX1011/questions.jsonl"
+        "meta": "courses/MARX1011/meta.json"
       },
       "sha256": {
-        "meta": "cd585bd09aa949c57a8fff7c424e21bcf85f30442b3f20126a05493b1996b960",
+        "questions": "321f603877e70d8f289c6f4e1912b0a7509a970b875cd850177ab61eaeb921eb",
         "taxonomy": "067546b1fae52a3f94da1c1e9aaa1f31d2e443e856924f52eba540749d4d8e0f",
-        "questions": "321f603877e70d8f289c6f4e1912b0a7509a970b875cd850177ab61eaeb921eb"
+        "meta": "cd585bd09aa949c57a8fff7c424e21bcf85f30442b3f20126a05493b1996b960"
       }
     },
     {
@@ -1316,14 +1316,14 @@
       },
       "exam_years": [],
       "paths": {
-        "meta": "courses/MARX1010/meta.json",
+        "questions": "courses/MARX1010/questions.jsonl",
         "taxonomy": "courses/MARX1010/taxonomy.json",
-        "questions": "courses/MARX1010/questions.jsonl"
+        "meta": "courses/MARX1010/meta.json"
       },
       "sha256": {
-        "meta": "3c949c031c8c2a1a4fbebe620f6008bc2036e1a441b2ab189a9820894281b64a",
+        "questions": "be166776db388b308ceb6abc8d4a8449608ad9586b432461094dde5a2101ead1",
         "taxonomy": "3d574d04a227e5e130b55f2e754dcc3c55d10ebc0ca43f221f662b0b9dc39332",
-        "questions": "be166776db388b308ceb6abc8d4a8449608ad9586b432461094dde5a2101ead1"
+        "meta": "3c949c031c8c2a1a4fbebe620f6008bc2036e1a441b2ab189a9820894281b64a"
       }
     },
     {
@@ -1343,14 +1343,14 @@
         2022
       ],
       "paths": {
-        "meta": "courses/MARX1013/meta.json",
+        "questions": "courses/MARX1013/questions.jsonl",
         "taxonomy": "courses/MARX1013/taxonomy.json",
-        "questions": "courses/MARX1013/questions.jsonl"
+        "meta": "courses/MARX1013/meta.json"
       },
       "sha256": {
-        "meta": "c815fe6a20546043d039af29a925d0e1d5f025b5e66666a734e4eef42e6c8d10",
+        "questions": "b5e954fb648a7092e33069acc27fd42de2dad0e79b64ed38260fffcfac54ec99",
         "taxonomy": "ecef5f1bb033a580543ad199468bbe0ab15f33666ba086c716251c13728e9935",
-        "questions": "b5e954fb648a7092e33069acc27fd42de2dad0e79b64ed38260fffcfac54ec99"
+        "meta": "c815fe6a20546043d039af29a925d0e1d5f025b5e66666a734e4eef42e6c8d10"
       }
     },
     {
@@ -1370,14 +1370,14 @@
         2022
       ],
       "paths": {
-        "meta": "courses/MARX1014/meta.json",
+        "questions": "courses/MARX1014/questions.jsonl",
         "taxonomy": "courses/MARX1014/taxonomy.json",
-        "questions": "courses/MARX1014/questions.jsonl"
+        "meta": "courses/MARX1014/meta.json"
       },
       "sha256": {
-        "meta": "65fc028465d1c699822b6be1f861f75c3db3f16165dd6e94d22549b8aa842a18",
+        "questions": "4dbf9a99470b9b22dbcda96edabf56101ceff7c455cb8751d137dbdcd6086fcc",
         "taxonomy": "ce9c284dbefbddc5de6ed7ee3ea3d0a41f81e4951fc93dc4ea90a3e949c13553",
-        "questions": "4dbf9a99470b9b22dbcda96edabf56101ceff7c455cb8751d137dbdcd6086fcc"
+        "meta": "65fc028465d1c699822b6be1f861f75c3db3f16165dd6e94d22549b8aa842a18"
       }
     },
     {
@@ -1395,14 +1395,14 @@
       },
       "exam_years": [],
       "paths": {
-        "meta": "courses/009501/meta.json",
+        "questions": "courses/009501/questions.jsonl",
         "taxonomy": "courses/009501/taxonomy.json",
-        "questions": "courses/009501/questions.jsonl"
+        "meta": "courses/009501/meta.json"
       },
       "sha256": {
-        "meta": "b9cf79df243add484dc3b40d950c9c57143cd7d7fcf0118b34f142e348b0c80f",
+        "questions": "db797f90d1bf9b685880bafcfbe59fcb4851f2a73432d58575e8120bbbad3ed9",
         "taxonomy": "703437c399ba98a2b947d8e5dd0f68b67807ea99202978179b792357b78273bb",
-        "questions": "db797f90d1bf9b685880bafcfbe59fcb4851f2a73432d58575e8120bbbad3ed9"
+        "meta": "b9cf79df243add484dc3b40d950c9c57143cd7d7fcf0118b34f142e348b0c80f"
       }
     },
     {
@@ -1425,14 +1425,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/PHYS1010/meta.json",
+        "questions": "courses/PHYS1010/questions.jsonl",
         "taxonomy": "courses/PHYS1010/taxonomy.json",
-        "questions": "courses/PHYS1010/questions.jsonl"
+        "meta": "courses/PHYS1010/meta.json"
       },
       "sha256": {
-        "meta": "b462e9cd1f65f95a7382ea2b23792dc18d333e681e9c490b676981e9747af268",
+        "questions": "cbcddd2985d1f02429d8714305b86e8e7d8e175f1a702f6b3a84603a85d04784",
         "taxonomy": "30f60a2283695bd8fbd0406b53127fdd6a4c8d4f8f67c7a84ffc012df924fc27",
-        "questions": "cbcddd2985d1f02429d8714305b86e8e7d8e175f1a702f6b3a84603a85d04784"
+        "meta": "b462e9cd1f65f95a7382ea2b23792dc18d333e681e9c490b676981e9747af268"
       }
     },
     {
@@ -1463,14 +1463,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/019011/meta.json",
+        "questions": "courses/019011/questions.jsonl",
         "taxonomy": "courses/019011/taxonomy.json",
-        "questions": "courses/019011/questions.jsonl"
+        "meta": "courses/019011/meta.json"
       },
       "sha256": {
-        "meta": "4e36a03173d814b0bdd84b1403f46263ec06882ef430916082429b01e394d064",
+        "questions": "13a7e5665c649c51ece1a0b0fd5f006de5c8e1ce685e392fc578e34c66860c96",
         "taxonomy": "0dadf63d5ed2f1e1f1d999558e16d09f30f79aa435199dd2f6f3ac5b23c6fbef",
-        "questions": "13a7e5665c649c51ece1a0b0fd5f006de5c8e1ce685e392fc578e34c66860c96"
+        "meta": "4e36a03173d814b0bdd84b1403f46263ec06882ef430916082429b01e394d064"
       }
     },
     {
@@ -1492,14 +1492,14 @@
         2019
       ],
       "paths": {
-        "meta": "courses/019012/meta.json",
+        "questions": "courses/019012/questions.jsonl",
         "taxonomy": "courses/019012/taxonomy.json",
-        "questions": "courses/019012/questions.jsonl"
+        "meta": "courses/019012/meta.json"
       },
       "sha256": {
-        "meta": "c1468fc48423e5a2311b17a769d648e806f1600bc97b522add19873cd217c9f3",
+        "questions": "4b1fe77e2fade33db21f11a1b27c7ffcc04320c71ba64ba61b636f099d3d8106",
         "taxonomy": "1beb230b7c03e9c464fcad004a8728b20f37d938b9fcf8b7f9ace53a169b31f9",
-        "questions": "4b1fe77e2fade33db21f11a1b27c7ffcc04320c71ba64ba61b636f099d3d8106"
+        "meta": "c1468fc48423e5a2311b17a769d648e806f1600bc97b522add19873cd217c9f3"
       }
     },
     {
@@ -1520,14 +1520,14 @@
         2022
       ],
       "paths": {
-        "meta": "courses/019047/meta.json",
+        "questions": "courses/019047/questions.jsonl",
         "taxonomy": "courses/019047/taxonomy.json",
-        "questions": "courses/019047/questions.jsonl"
+        "meta": "courses/019047/meta.json"
       },
       "sha256": {
-        "meta": "7f99266150d1124694876604e031dc6952c2f2b94404007bd406655adf61db5f",
+        "questions": "527514ab697502ad1bc584b015cad5eb849214de23eb82522308590519e299d5",
         "taxonomy": "48592dca178b6982a31073111ab4112c7fc34aecab9707c373196148e300af37",
-        "questions": "527514ab697502ad1bc584b015cad5eb849214de23eb82522308590519e299d5"
+        "meta": "7f99266150d1124694876604e031dc6952c2f2b94404007bd406655adf61db5f"
       }
     },
     {
@@ -1556,14 +1556,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/022392/meta.json",
+        "questions": "courses/022392/questions.jsonl",
         "taxonomy": "courses/022392/taxonomy.json",
-        "questions": "courses/022392/questions.jsonl"
+        "meta": "courses/022392/meta.json"
       },
       "sha256": {
-        "meta": "822d9548514b629b0de6aa1f863e03e5855cba4fe1be6dac5d54c844f12a7680",
+        "questions": "2b459888cef67a47d3bb788edf1a424fd8fdc56314b642977dbb9117bb62b077",
         "taxonomy": "1a835ed4247da7ee3e20d229d4a8435023bfd362c8a48633bac83705fbdccf10",
-        "questions": "2b459888cef67a47d3bb788edf1a424fd8fdc56314b642977dbb9117bb62b077"
+        "meta": "822d9548514b629b0de6aa1f863e03e5855cba4fe1be6dac5d54c844f12a7680"
       }
     },
     {
@@ -1590,14 +1590,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/022057/meta.json",
+        "questions": "courses/022057/questions.jsonl",
         "taxonomy": "courses/022057/taxonomy.json",
-        "questions": "courses/022057/questions.jsonl"
+        "meta": "courses/022057/meta.json"
       },
       "sha256": {
-        "meta": "3ad544353d7ddfff37fd77bfc443285d38f347c169e8cde8c8ea7509a3bfe8af",
+        "questions": "b8ef3ae53df731dad26041673f5b864ddd6144e3b8e00b2bb60cca55faf1ca74",
         "taxonomy": "4e773bf1ad2f9d3f193a026d023b08992aaf7823caa565c759a6dd1912426cd8",
-        "questions": "b8ef3ae53df731dad26041673f5b864ddd6144e3b8e00b2bb60cca55faf1ca74"
+        "meta": "3ad544353d7ddfff37fd77bfc443285d38f347c169e8cde8c8ea7509a3bfe8af"
       }
     },
     {
@@ -1630,14 +1630,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/001506/meta.json",
+        "questions": "courses/001506/questions.jsonl",
         "taxonomy": "courses/001506/taxonomy.json",
-        "questions": "courses/001506/questions.jsonl"
+        "meta": "courses/001506/meta.json"
       },
       "sha256": {
-        "meta": "e1b2a499ed5b4cf6813d9d957a35ae643364fefe322826ff4c844e7458bcb835",
+        "questions": "a7b67a59a0b7691391a1d8285617d06a3756b72a94eaafe28eb16c00f0d1349c",
         "taxonomy": "a6b52d6bbdf3cac787577bbd447050d3bc3d591ebe49746394a9a9e4fb2b2035",
-        "questions": "a7b67a59a0b7691391a1d8285617d06a3756b72a94eaafe28eb16c00f0d1349c"
+        "meta": "e1b2a499ed5b4cf6813d9d957a35ae643364fefe322826ff4c844e7458bcb835"
       }
     },
     {
@@ -1666,14 +1666,14 @@
         2024
       ],
       "paths": {
-        "meta": "courses/001505/meta.json",
+        "questions": "courses/001505/questions.jsonl",
         "taxonomy": "courses/001505/taxonomy.json",
-        "questions": "courses/001505/questions.jsonl"
+        "meta": "courses/001505/meta.json"
       },
       "sha256": {
-        "meta": "05baaa8562ab541a79abdd82f6e3aac671edec746b10b34d377d7cd46f0de580",
+        "questions": "27bfe9a57a5ce2b696b42335081dd9d846772ce2a64405d420e3f4866abf2261",
         "taxonomy": "a9fca43372b8ea5d4baaafbbbcc5ddb7ee5715f407f958d7c495bb5321855e27",
-        "questions": "27bfe9a57a5ce2b696b42335081dd9d846772ce2a64405d420e3f4866abf2261"
+        "meta": "05baaa8562ab541a79abdd82f6e3aac671edec746b10b34d377d7cd46f0de580"
       }
     },
     {
@@ -1704,14 +1704,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH3008/meta.json",
+        "questions": "courses/MATH3008/questions.jsonl",
         "taxonomy": "courses/MATH3008/taxonomy.json",
-        "questions": "courses/MATH3008/questions.jsonl"
+        "meta": "courses/MATH3008/meta.json"
       },
       "sha256": {
-        "meta": "f2b15d912a69b66cf87eab6d38b4432094dfca7b4686451440ffda42309636e3",
+        "questions": "c2b6565bd9e2f6ea601d2353436b7650c3b6be03de779a375a48fb306f8766c6",
         "taxonomy": "e03e318d384a7d49316a0e4cc76149bcdf8607e4ecde593f01312b1f42ae3cf8",
-        "questions": "c2b6565bd9e2f6ea601d2353436b7650c3b6be03de779a375a48fb306f8766c6"
+        "meta": "f2b15d912a69b66cf87eab6d38b4432094dfca7b4686451440ffda42309636e3"
       }
     },
     {
@@ -1741,14 +1741,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH3002/meta.json",
+        "questions": "courses/MATH3002/questions.jsonl",
         "taxonomy": "courses/MATH3002/taxonomy.json",
-        "questions": "courses/MATH3002/questions.jsonl"
+        "meta": "courses/MATH3002/meta.json"
       },
       "sha256": {
-        "meta": "75991a63fd118725f7362844a4ec416632e67f808fc9892976251177b6884379",
+        "questions": "c9c35e57cae7360c47bcf44451521574210d8c8c0a49044794b53cfc5132a70e",
         "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7",
-        "questions": "c9c35e57cae7360c47bcf44451521574210d8c8c0a49044794b53cfc5132a70e"
+        "meta": "75991a63fd118725f7362844a4ec416632e67f808fc9892976251177b6884379"
       }
     },
     {
@@ -1779,14 +1779,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH3007/meta.json",
+        "questions": "courses/MATH3007/questions.jsonl",
         "taxonomy": "courses/MATH3007/taxonomy.json",
-        "questions": "courses/MATH3007/questions.jsonl"
+        "meta": "courses/MATH3007/meta.json"
       },
       "sha256": {
-        "meta": "9b98e8725bdcde08b7f14b685a705323292806840cd8a12462f48fc0b9146977",
+        "questions": "460c0d2e030e9acf95f4658f280b76ceca4eddd814ba0ded75395faf87efdd8c",
         "taxonomy": "8bcbb167e8a45a6cbdb0de108504d8967f876c57452ed4e03339bd136536a8c5",
-        "questions": "460c0d2e030e9acf95f4658f280b76ceca4eddd814ba0ded75395faf87efdd8c"
+        "meta": "9b98e8725bdcde08b7f14b685a705323292806840cd8a12462f48fc0b9146977"
       }
     },
     {
@@ -1812,14 +1812,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH3001/meta.json",
+        "questions": "courses/MATH3001/questions.jsonl",
         "taxonomy": "courses/MATH3001/taxonomy.json",
-        "questions": "courses/MATH3001/questions.jsonl"
+        "meta": "courses/MATH3001/meta.json"
       },
       "sha256": {
-        "meta": "5e767c96f95b3ebe6d7ae17d26bb9ce5a8a223384aee6a842e20d148c965e394",
+        "questions": "31bbaa79f982add35610dfe31c5ed623a6fa9d9ddf8bc9b15b86b684ffe5452b",
         "taxonomy": "2be8dc0fc7a741599433dad7c6c0d0a7803efd89a725b40ae18dbe407b4cee24",
-        "questions": "31bbaa79f982add35610dfe31c5ed623a6fa9d9ddf8bc9b15b86b684ffe5452b"
+        "meta": "5e767c96f95b3ebe6d7ae17d26bb9ce5a8a223384aee6a842e20d148c965e394"
       }
     },
     {
@@ -1843,14 +1843,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/017063/meta.json",
+        "questions": "courses/017063/questions.jsonl",
         "taxonomy": "courses/017063/taxonomy.json",
-        "questions": "courses/017063/questions.jsonl"
+        "meta": "courses/017063/meta.json"
       },
       "sha256": {
-        "meta": "939c10052fc30fc45f0e159be01f39fdde89f23960f4ecc59afbea5b5a45652e",
+        "questions": "e51e2a105ab5ab2f42245bda2f08f737ad244049538246708370423222f23744",
         "taxonomy": "c548440bb007a8af2b48bf10459ab81cdfc69455049e5da5b1788159045709f2",
-        "questions": "e51e2a105ab5ab2f42245bda2f08f737ad244049538246708370423222f23744"
+        "meta": "939c10052fc30fc45f0e159be01f39fdde89f23960f4ecc59afbea5b5a45652e"
       }
     },
     {
@@ -1879,14 +1879,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/017129/meta.json",
+        "questions": "courses/017129/questions.jsonl",
         "taxonomy": "courses/017129/taxonomy.json",
-        "questions": "courses/017129/questions.jsonl"
+        "meta": "courses/017129/meta.json"
       },
       "sha256": {
-        "meta": "40434893bb75c5104aebaeb3416d1f359b834a2160aa483afaddbfb8c6252730",
+        "questions": "d3110da50e85c57736eb0c96b8dc083acbf6d8b78339598d4314b3eb4e5e66f8",
         "taxonomy": "bb6941b4a854d00bb968a5f525afdab13328e3b614d3c89800dc34ac233dffb1",
-        "questions": "d3110da50e85c57736eb0c96b8dc083acbf6d8b78339598d4314b3eb4e5e66f8"
+        "meta": "40434893bb75c5104aebaeb3416d1f359b834a2160aa483afaddbfb8c6252730"
       }
     },
     {
@@ -1911,14 +1911,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/001101/meta.json",
+        "questions": "courses/001101/questions.jsonl",
         "taxonomy": "courses/001101/taxonomy.json",
-        "questions": "courses/001101/questions.jsonl"
+        "meta": "courses/001101/meta.json"
       },
       "sha256": {
-        "meta": "c8db3b074a3acf9ff42ac26614bfc42ba4df9473fbdc20bc34121f677adf91f6",
+        "questions": "ec574bb69bb2b138694cb72c790a6baf380ca12127dcfd9b9f123a1b35e68cb5",
         "taxonomy": "162a1ebd0fc4e5025c1a7fd35eacb77cfb69290e4bdf624cce41c40842150e58",
-        "questions": "ec574bb69bb2b138694cb72c790a6baf380ca12127dcfd9b9f123a1b35e68cb5"
+        "meta": "c8db3b074a3acf9ff42ac26614bfc42ba4df9473fbdc20bc34121f677adf91f6"
       }
     },
     {
@@ -1941,14 +1941,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/001122/meta.json",
+        "questions": "courses/001122/questions.jsonl",
         "taxonomy": "courses/001122/taxonomy.json",
-        "questions": "courses/001122/questions.jsonl"
+        "meta": "courses/001122/meta.json"
       },
       "sha256": {
-        "meta": "cdb59b7985d2ce1bdec049e4791dfd21a4f3b92880917fe023720f67971c2252",
+        "questions": "b4dd5867ec27ae167e29886341f53b3885b0ee89467a7c368165f46333628f55",
         "taxonomy": "b3f455ac6780171f60a18b5023c1e28c2ecc89e9af0a93d2b3c6a0f375df02eb",
-        "questions": "b4dd5867ec27ae167e29886341f53b3885b0ee89467a7c368165f46333628f55"
+        "meta": "cdb59b7985d2ce1bdec049e4791dfd21a4f3b92880917fe023720f67971c2252"
       }
     },
     {
@@ -1972,14 +1972,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/MATH2004/meta.json",
+        "questions": "courses/MATH2004/questions.jsonl",
         "taxonomy": "courses/MATH2004/taxonomy.json",
-        "questions": "courses/MATH2004/questions.jsonl"
+        "meta": "courses/MATH2004/meta.json"
       },
       "sha256": {
-        "meta": "108405c2fae577a0d6f1575c6cc47c5726ca378f33b432ff93fa22432ded9bbf",
+        "questions": "f392fcc7cd32142a3c2fd430e280ddd1f2f0ba4ad72453ab471417e38b96535c",
         "taxonomy": "38068dc3fac82696081a2808016d6f3d1e3f9c543ae1a88613ca9ef31e37257d",
-        "questions": "f392fcc7cd32142a3c2fd430e280ddd1f2f0ba4ad72453ab471417e38b96535c"
+        "meta": "108405c2fae577a0d6f1575c6cc47c5726ca378f33b432ff93fa22432ded9bbf"
       }
     },
     {
@@ -2006,14 +2006,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/011103/meta.json",
+        "questions": "courses/011103/questions.jsonl",
         "taxonomy": "courses/011103/taxonomy.json",
-        "questions": "courses/011103/questions.jsonl"
+        "meta": "courses/011103/meta.json"
       },
       "sha256": {
-        "meta": "c2876e59ab5955315366f63db7d8204b4e3a4b05198eedd597f7ecfc918f4ab9",
+        "questions": "64b04fdf14f8ae827b9bc5d48a301b2e4b29069f642859ce082bf9764f33edc1",
         "taxonomy": "32b9b6462ed5efbc3192b7bb859f33744473ece48738f3b273fdfe4a701a71c3",
-        "questions": "64b04fdf14f8ae827b9bc5d48a301b2e4b29069f642859ce082bf9764f33edc1"
+        "meta": "c2876e59ab5955315366f63db7d8204b4e3a4b05198eedd597f7ecfc918f4ab9"
       }
     },
     {
@@ -2042,14 +2042,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/210045/meta.json",
+        "questions": "courses/210045/questions.jsonl",
         "taxonomy": "courses/210045/taxonomy.json",
-        "questions": "courses/210045/questions.jsonl"
+        "meta": "courses/210045/meta.json"
       },
       "sha256": {
-        "meta": "439efcbc672c90e59d8e010698620b64cb10152ed5518e30771804c7a430372b",
+        "questions": "395d9c92f46130ccca5567a646f7bddedd0e10bda93ff82ea63e7a3a1aafe622",
         "taxonomy": "c245b21d7f12d5ef184d67563d4071d430322e0500d0bcd6bd6ccc0df1191f98",
-        "questions": "395d9c92f46130ccca5567a646f7bddedd0e10bda93ff82ea63e7a3a1aafe622"
+        "meta": "439efcbc672c90e59d8e010698620b64cb10152ed5518e30771804c7a430372b"
       }
     },
     {
@@ -2072,14 +2072,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/MATH2003/meta.json",
+        "questions": "courses/MATH2003/questions.jsonl",
         "taxonomy": "courses/MATH2003/taxonomy.json",
-        "questions": "courses/MATH2003/questions.jsonl"
+        "meta": "courses/MATH2003/meta.json"
       },
       "sha256": {
-        "meta": "ba5637ea109d1d00ebfb947f359ff2263ed79fe95e89921ee78e069c45bb7c25",
+        "questions": "1373adcceb9a01c13937ca169bb1f2696e26b5d1dfc67a69e061b6ce9d457e7b",
         "taxonomy": "2baf7fbfaf312baa59492e486830b16baf74af8e5e80bcc275592a6f665118d5",
-        "questions": "1373adcceb9a01c13937ca169bb1f2696e26b5d1dfc67a69e061b6ce9d457e7b"
+        "meta": "ba5637ea109d1d00ebfb947f359ff2263ed79fe95e89921ee78e069c45bb7c25"
       }
     },
     {
@@ -2113,14 +2113,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/MATH2001/meta.json",
+        "questions": "courses/MATH2001/questions.jsonl",
         "taxonomy": "courses/MATH2001/taxonomy.json",
-        "questions": "courses/MATH2001/questions.jsonl"
+        "meta": "courses/MATH2001/meta.json"
       },
       "sha256": {
-        "meta": "ca3a2286119381f06abbc0bfd4ec528f1dd15072efa05054be710a23fa7a50d7",
+        "questions": "6c7048047564a70a6730743e2728f9208d7ebdc059fafb8db5f0ac331b296f90",
         "taxonomy": "58e8adb7c6e1d429f880ca73a0273cfba6d4538062abad4d517829b9281f46db",
-        "questions": "6c7048047564a70a6730743e2728f9208d7ebdc059fafb8db5f0ac331b296f90"
+        "meta": "ca3a2286119381f06abbc0bfd4ec528f1dd15072efa05054be710a23fa7a50d7"
       }
     },
     {
@@ -2149,14 +2149,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/011146/meta.json",
+        "questions": "courses/011146/questions.jsonl",
         "taxonomy": "courses/011146/taxonomy.json",
-        "questions": "courses/011146/questions.jsonl"
+        "meta": "courses/011146/meta.json"
       },
       "sha256": {
-        "meta": "df24411c959e63b19c65ef158cb4be984cc25e7926975c45286b259510cc08c9",
+        "questions": "78a1a918457909d149d47d6895b09a8a94abbd02103066f3c5cf84538014bb5d",
         "taxonomy": "66fe7ee76b35ab65afb2340adbdfb15f1d41a1176afa6904b1cccd314a34e7ac",
-        "questions": "78a1a918457909d149d47d6895b09a8a94abbd02103066f3c5cf84538014bb5d"
+        "meta": "df24411c959e63b19c65ef158cb4be984cc25e7926975c45286b259510cc08c9"
       }
     },
     {
@@ -2188,14 +2188,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/022148/meta.json",
+        "questions": "courses/022148/questions.jsonl",
         "taxonomy": "courses/022148/taxonomy.json",
-        "questions": "courses/022148/questions.jsonl"
+        "meta": "courses/022148/meta.json"
       },
       "sha256": {
-        "meta": "c22005a7b951c0687ce757c5175033c0b87344a3a868a5d616086097274238b8",
+        "questions": "cfb8dca55cd300e4cc7d558b9d337d5efe22bbb76b85c5054b2a42f8ae0ed98c",
         "taxonomy": "ad68f978f8d212ee527246343f7e26eff6fc37f2df02fa4eb9f5ea3f3dc213d8",
-        "questions": "cfb8dca55cd300e4cc7d558b9d337d5efe22bbb76b85c5054b2a42f8ae0ed98c"
+        "meta": "c22005a7b951c0687ce757c5175033c0b87344a3a868a5d616086097274238b8"
       }
     },
     {
@@ -2224,14 +2224,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/022062/meta.json",
+        "questions": "courses/022062/questions.jsonl",
         "taxonomy": "courses/022062/taxonomy.json",
-        "questions": "courses/022062/questions.jsonl"
+        "meta": "courses/022062/meta.json"
       },
       "sha256": {
-        "meta": "a0e8e070ceb9bfc19950cc45d702a588b7e7d940c49b2a10184e90b45c06080a",
+        "questions": "245e8595f8297fd226d32c6d22abbc516afd7425ad19cc5e10d2f020a6b5d858",
         "taxonomy": "7c880ca7c3293b5bfb43fefc55bbc58e6d651a1060c8cb90639ab15ada1c9786",
-        "questions": "245e8595f8297fd226d32c6d22abbc516afd7425ad19cc5e10d2f020a6b5d858"
+        "meta": "a0e8e070ceb9bfc19950cc45d702a588b7e7d940c49b2a10184e90b45c06080a"
       }
     },
     {
@@ -2261,14 +2261,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH3004/meta.json",
+        "questions": "courses/MATH3004/questions.jsonl",
         "taxonomy": "courses/MATH3004/taxonomy.json",
-        "questions": "courses/MATH3004/questions.jsonl"
+        "meta": "courses/MATH3004/meta.json"
       },
       "sha256": {
-        "meta": "4c9ba657278cdf6626014ce238c8ea67ac5944b92663db2e45eff44f662a901b",
+        "questions": "d299a8390540f3cd6368d0795b7002bbe284cbd7bf110ad93c2fcb69f2dd6d61",
         "taxonomy": "4a8db535ade8a181d40d629df514bd4b5c59774800ad486a8bad54cf0437686f",
-        "questions": "d299a8390540f3cd6368d0795b7002bbe284cbd7bf110ad93c2fcb69f2dd6d61"
+        "meta": "4c9ba657278cdf6626014ce238c8ea67ac5944b92663db2e45eff44f662a901b"
       }
     },
     {
@@ -2293,14 +2293,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/MATH3003/meta.json",
+        "questions": "courses/MATH3003/questions.jsonl",
         "taxonomy": "courses/MATH3003/taxonomy.json",
-        "questions": "courses/MATH3003/questions.jsonl"
+        "meta": "courses/MATH3003/meta.json"
       },
       "sha256": {
-        "meta": "3929463c302d8afd2e3f9d294181a1fa3008bd9e8d0dbc8d858e8ed87c805948",
+        "questions": "ea01694c3e81347cdc374f7e466a901aea066d463a423f79dee210b41c28134d",
         "taxonomy": "6032df0f4ecc87e7f7c3edf355b60626c6fd09641e89fd063d3b96389ec8c4dc",
-        "questions": "ea01694c3e81347cdc374f7e466a901aea066d463a423f79dee210b41c28134d"
+        "meta": "3929463c302d8afd2e3f9d294181a1fa3008bd9e8d0dbc8d858e8ed87c805948"
       }
     },
     {
@@ -2327,14 +2327,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/MATH3009/meta.json",
+        "questions": "courses/MATH3009/questions.jsonl",
         "taxonomy": "courses/MATH3009/taxonomy.json",
-        "questions": "courses/MATH3009/questions.jsonl"
+        "meta": "courses/MATH3009/meta.json"
       },
       "sha256": {
-        "meta": "e67798c4d030812b6e08c4977bfdde6a133111cf0e645052872826ed40be786b",
+        "questions": "804f5ba4eac358e7b4dafc46366410398e6e4c81156e621c6bc821dc74fd280a",
         "taxonomy": "ada19ee35cd8f733afcdbf7a68a661a7d9595039afbe138534e9850d9a3ad964",
-        "questions": "804f5ba4eac358e7b4dafc46366410398e6e4c81156e621c6bc821dc74fd280a"
+        "meta": "e67798c4d030812b6e08c4977bfdde6a133111cf0e645052872826ed40be786b"
       }
     },
     {
@@ -2359,14 +2359,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/MATH3010/meta.json",
+        "questions": "courses/MATH3010/questions.jsonl",
         "taxonomy": "courses/MATH3010/taxonomy.json",
-        "questions": "courses/MATH3010/questions.jsonl"
+        "meta": "courses/MATH3010/meta.json"
       },
       "sha256": {
-        "meta": "e7d53488fc6516b29b64e6ac62326f10b23fd8d7ea071bd6ff21172fc2ab4d61",
+        "questions": "bfd2dffe2d7e5b4fca6b030a02c94ed3589a0a4e9189ace1bfc277bbcb5a64a8",
         "taxonomy": "f41dbb12369208d9f8579e0de2be1934c60fe9cac348934cf8ba3b093afeac02",
-        "questions": "bfd2dffe2d7e5b4fca6b030a02c94ed3589a0a4e9189ace1bfc277bbcb5a64a8"
+        "meta": "e7d53488fc6516b29b64e6ac62326f10b23fd8d7ea071bd6ff21172fc2ab4d61"
       }
     },
     {
@@ -2396,14 +2396,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/017144/meta.json",
+        "questions": "courses/017144/questions.jsonl",
         "taxonomy": "courses/017144/taxonomy.json",
-        "questions": "courses/017144/questions.jsonl"
+        "meta": "courses/017144/meta.json"
       },
       "sha256": {
-        "meta": "6beff440178f17c311528070a59aa6b0a3e245a9773253e6e13041f897c67d55",
+        "questions": "0e19642e373653494061bdb114bb1f1b2c2b48263f7faafb955a2bc5e098422b",
         "taxonomy": "896b1363f0217ff6b960cc0f816452b4b45ca07fdc420dd12d228f783cdb5b8f",
-        "questions": "0e19642e373653494061bdb114bb1f1b2c2b48263f7faafb955a2bc5e098422b"
+        "meta": "6beff440178f17c311528070a59aa6b0a3e245a9773253e6e13041f897c67d55"
       }
     },
     {
@@ -2441,14 +2441,14 @@
         2024
       ],
       "paths": {
-        "meta": "courses/010214/meta.json",
+        "questions": "courses/010214/questions.jsonl",
         "taxonomy": "courses/010214/taxonomy.json",
-        "questions": "courses/010214/questions.jsonl"
+        "meta": "courses/010214/meta.json"
       },
       "sha256": {
-        "meta": "97c176982308832eee35aab5856fc321bdda3f28c6ea9e556df5cf564f09b005",
+        "questions": "26a121b2ac489774744aca09917c59e90818ee659e2e5a0825c61864a74e7241",
         "taxonomy": "936a0d3a0486b08ef551cba4d0239747704ccfb5aa530110b57e640c914eb612",
-        "questions": "26a121b2ac489774744aca09917c59e90818ee659e2e5a0825c61864a74e7241"
+        "meta": "97c176982308832eee35aab5856fc321bdda3f28c6ea9e556df5cf564f09b005"
       }
     },
     {
@@ -2471,14 +2471,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/010177/meta.json",
+        "questions": "courses/010177/questions.jsonl",
         "taxonomy": "courses/010177/taxonomy.json",
-        "questions": "courses/010177/questions.jsonl"
+        "meta": "courses/010177/meta.json"
       },
       "sha256": {
-        "meta": "2a1ba7afb9d701f6dae2c25aecf11ab2c502a60566e5bb6292fa48e40132eafe",
+        "questions": "335a7beda90bbaf40fd2205b50759862cbfc159aa85549f206caf9c28310f518",
         "taxonomy": "0394d86da10426e33d21b3e6ee506f01017e2ec696311c4d20bd472e0c626294",
-        "questions": "335a7beda90bbaf40fd2205b50759862cbfc159aa85549f206caf9c28310f518"
+        "meta": "2a1ba7afb9d701f6dae2c25aecf11ab2c502a60566e5bb6292fa48e40132eafe"
       }
     },
     {
@@ -2505,14 +2505,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/CS2002/meta.json",
+        "questions": "courses/CS2002/questions.jsonl",
         "taxonomy": "courses/CS2002/taxonomy.json",
-        "questions": "courses/CS2002/questions.jsonl"
+        "meta": "courses/CS2002/meta.json"
       },
       "sha256": {
-        "meta": "72fa94fe944fe08aa5ff469122448850294b25f4371fe2e761ec408dfcc45e28",
+        "questions": "d6f64ba027c530aff292534c212e53fc8af39325b9bb9bf5da424874d32ed89b",
         "taxonomy": "4ebdd88b10b02c817be9ba522889a45d6a15a246a9ad3c52dea91fd03121d539",
-        "questions": "d6f64ba027c530aff292534c212e53fc8af39325b9bb9bf5da424874d32ed89b"
+        "meta": "72fa94fe944fe08aa5ff469122448850294b25f4371fe2e761ec408dfcc45e28"
       }
     },
     {
@@ -2537,14 +2537,14 @@
         2022
       ],
       "paths": {
-        "meta": "courses/011144/meta.json",
+        "questions": "courses/011144/questions.jsonl",
         "taxonomy": "courses/011144/taxonomy.json",
-        "questions": "courses/011144/questions.jsonl"
+        "meta": "courses/011144/meta.json"
       },
       "sha256": {
-        "meta": "af8636acea7f094b9f133b326dc14ee2eca81bca536c12d23b9434b87a28553d",
+        "questions": "536c4cbc6221220b5e59275e23cb0a71a0e663913fbaea692cde643634d3f8c9",
         "taxonomy": "e400ea97e6b604b1de6fa4c04e510cb5f17a818673ffc3ec605ceefcd3d570c6",
-        "questions": "536c4cbc6221220b5e59275e23cb0a71a0e663913fbaea692cde643634d3f8c9"
+        "meta": "af8636acea7f094b9f133b326dc14ee2eca81bca536c12d23b9434b87a28553d"
       }
     },
     {
@@ -2571,14 +2571,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/011174/meta.json",
+        "questions": "courses/011174/questions.jsonl",
         "taxonomy": "courses/011174/taxonomy.json",
-        "questions": "courses/011174/questions.jsonl"
+        "meta": "courses/011174/meta.json"
       },
       "sha256": {
-        "meta": "f8fc06b2dee9ba7f65194e82485c91d4a44a2cc428a580c11b0bdbe61b944461",
+        "questions": "32bc1ea218051834c8e3e619d87fe66be4321f5e8bb469023c515ddaed730600",
         "taxonomy": "bc90a1e885795810d64fc2b235ced75455d4bfeccc25dfa858dc3f538591594b",
-        "questions": "32bc1ea218051834c8e3e619d87fe66be4321f5e8bb469023c515ddaed730600"
+        "meta": "f8fc06b2dee9ba7f65194e82485c91d4a44a2cc428a580c11b0bdbe61b944461"
       }
     },
     {
@@ -2600,14 +2600,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/011145/meta.json",
+        "questions": "courses/011145/questions.jsonl",
         "taxonomy": "courses/011145/taxonomy.json",
-        "questions": "courses/011145/questions.jsonl"
+        "meta": "courses/011145/meta.json"
       },
       "sha256": {
-        "meta": "763c5aa43b353f044221e277003234d6d392943bdb56677f7a70c0baf9297732",
+        "questions": "3ef79e9e6558ce0c9beb0901fa77438e0d4f6638a46981bdfbab719debf7a9b9",
         "taxonomy": "4b320001f38b9cc6957ac3ecb8c9aafe2dd2fbb10ad025a9d2c0632aaf234429",
-        "questions": "3ef79e9e6558ce0c9beb0901fa77438e0d4f6638a46981bdfbab719debf7a9b9"
+        "meta": "763c5aa43b353f044221e277003234d6d392943bdb56677f7a70c0baf9297732"
       }
     },
     {
@@ -2634,14 +2634,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/011163/meta.json",
+        "questions": "courses/011163/questions.jsonl",
         "taxonomy": "courses/011163/taxonomy.json",
-        "questions": "courses/011163/questions.jsonl"
+        "meta": "courses/011163/meta.json"
       },
       "sha256": {
-        "meta": "d5168c53ff12608a358f2ccae112b0ca3f1999aa7339bd47b9e4e691e48e3482",
+        "questions": "41715a8d467347e514d9233a976a34f093329edfdd9d329da279dff579c88aae",
         "taxonomy": "a81318b68b5c405991ad20003ca81b011dbf8aaf448b58c63b46e6162619c546",
-        "questions": "41715a8d467347e514d9233a976a34f093329edfdd9d329da279dff579c88aae"
+        "meta": "d5168c53ff12608a358f2ccae112b0ca3f1999aa7339bd47b9e4e691e48e3482"
       }
     },
     {
@@ -2662,14 +2662,14 @@
         2021
       ],
       "paths": {
-        "meta": "courses/010159/meta.json",
+        "questions": "courses/010159/questions.jsonl",
         "taxonomy": "courses/010159/taxonomy.json",
-        "questions": "courses/010159/questions.jsonl"
+        "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "meta": "0886dadce67a5a6f04ae55e1ed71cb3349ca85191c6a7867f1cadecc1668211a",
+        "questions": "c689a081258aa38b49e83b4cc178f4f62136f19bc7f8171a8503ff1583655da7",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "questions": "c689a081258aa38b49e83b4cc178f4f62136f19bc7f8171a8503ff1583655da7"
+        "meta": "0886dadce67a5a6f04ae55e1ed71cb3349ca85191c6a7867f1cadecc1668211a"
       }
     },
     {
@@ -2689,14 +2689,14 @@
         2021
       ],
       "paths": {
-        "meta": "courses/010196/meta.json",
+        "questions": "courses/010196/questions.jsonl",
         "taxonomy": "courses/010196/taxonomy.json",
-        "questions": "courses/010196/questions.jsonl"
+        "meta": "courses/010196/meta.json"
       },
       "sha256": {
-        "meta": "3c208945ac5f110241418294f98d41da247c1d6acf295fe8ce2c8bdce66a2fcf",
+        "questions": "c7300f0da53df93a7e79693a4809ce691b476a60f064fe390ffe1b876575fe84",
         "taxonomy": "1f68a1981e020d3df1647919deac16be971874ccbee1a8f8002beea17ba07611",
-        "questions": "c7300f0da53df93a7e79693a4809ce691b476a60f064fe390ffe1b876575fe84"
+        "meta": "3c208945ac5f110241418294f98d41da247c1d6acf295fe8ce2c8bdce66a2fcf"
       }
     },
     {
@@ -2714,14 +2714,14 @@
       },
       "exam_years": [],
       "paths": {
-        "meta": "courses/010205/meta.json",
+        "questions": "courses/010205/questions.jsonl",
         "taxonomy": "courses/010205/taxonomy.json",
-        "questions": "courses/010205/questions.jsonl"
+        "meta": "courses/010205/meta.json"
       },
       "sha256": {
-        "meta": "e352144c31504c7b6d6145720735360702ebb3b724ea7bc387f71a78ee575402",
+        "questions": "6b20e54ec464eabb9c157229fc0b3ecc64b886e1381de7b17d895ea845af8c10",
         "taxonomy": "33a7a348bccd8dd6f9d9ea84e318209a4a7239ec6ae3c8cd25d0c3c2d52ea79d",
-        "questions": "6b20e54ec464eabb9c157229fc0b3ecc64b886e1381de7b17d895ea845af8c10"
+        "meta": "e352144c31504c7b6d6145720735360702ebb3b724ea7bc387f71a78ee575402"
       }
     },
     {
@@ -2739,14 +2739,14 @@
       },
       "exam_years": [],
       "paths": {
-        "meta": "courses/010197/meta.json",
+        "questions": "courses/010197/questions.jsonl",
         "taxonomy": "courses/010197/taxonomy.json",
-        "questions": "courses/010197/questions.jsonl"
+        "meta": "courses/010197/meta.json"
       },
       "sha256": {
-        "meta": "dc3864d28d8ecd375fe503f770fbd2e4e377cb59f94a60c16deb7c9ba76d4975",
+        "questions": "0a7b6d5d5addb93d217506d428734d71e9591e2d68e8deb46b9956aab6478f86",
         "taxonomy": "422a0197d563708e70621afab89afd25edd734a56165ab81c07341c3494cd3d4",
-        "questions": "0a7b6d5d5addb93d217506d428734d71e9591e2d68e8deb46b9956aab6478f86"
+        "meta": "dc3864d28d8ecd375fe503f770fbd2e4e377cb59f94a60c16deb7c9ba76d4975"
       }
     },
     {
@@ -2768,14 +2768,14 @@
         2024
       ],
       "paths": {
-        "meta": "courses/011147/meta.json",
+        "questions": "courses/011147/questions.jsonl",
         "taxonomy": "courses/011147/taxonomy.json",
-        "questions": "courses/011147/questions.jsonl"
+        "meta": "courses/011147/meta.json"
       },
       "sha256": {
-        "meta": "844cded3e87d409a7a0f9692bcfe86c768215432721783bede42f50144a1837e",
+        "questions": "3f54e84bb4fa3ae6b75a2ecbb172b9cbd62ee2f52136d488dc2fe710105b48d2",
         "taxonomy": "6e98484e5ff7d7a08ec5c8a38682d192cfc3dd64793ad36134f1b2f71a14e0b2",
-        "questions": "3f54e84bb4fa3ae6b75a2ecbb172b9cbd62ee2f52136d488dc2fe710105b48d2"
+        "meta": "844cded3e87d409a7a0f9692bcfe86c768215432721783bede42f50144a1837e"
       }
     },
     {
@@ -2798,14 +2798,14 @@
         2023
       ],
       "paths": {
-        "meta": "courses/011119/meta.json",
+        "questions": "courses/011119/questions.jsonl",
         "taxonomy": "courses/011119/taxonomy.json",
-        "questions": "courses/011119/questions.jsonl"
+        "meta": "courses/011119/meta.json"
       },
       "sha256": {
-        "meta": "2007c0fd803bd0b07289d72e0053ffb14366e499d9a435335020a9f57991c94b",
+        "questions": "a7dc484db1d2485f5668a54cb13c89452f0b015a22654666254c4594f34b1351",
         "taxonomy": "b2ffbbdd001831b47d30fae8be2e68fc85d659c64553ea4cdfeaa1cb548ae960",
-        "questions": "a7dc484db1d2485f5668a54cb13c89452f0b015a22654666254c4594f34b1351"
+        "meta": "2007c0fd803bd0b07289d72e0053ffb14366e499d9a435335020a9f57991c94b"
       }
     },
     {
@@ -2827,14 +2827,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/011186/meta.json",
+        "questions": "courses/011186/questions.jsonl",
         "taxonomy": "courses/011186/taxonomy.json",
-        "questions": "courses/011186/questions.jsonl"
+        "meta": "courses/011186/meta.json"
       },
       "sha256": {
-        "meta": "fc7c866d3994b5c7732279ac47f7b681107693074394cfe7a7b96616ada07ab8",
+        "questions": "ddd59cb05860ac4dcafaa390920c0a00a9c2ec6da57d77893bb5e0c97715fb60",
         "taxonomy": "4e9cf2910d92c92a46ef6f097c8b8278deca9de63e1478e0a57b8a8b7322c1cf",
-        "questions": "ddd59cb05860ac4dcafaa390920c0a00a9c2ec6da57d77893bb5e0c97715fb60"
+        "meta": "fc7c866d3994b5c7732279ac47f7b681107693074394cfe7a7b96616ada07ab8"
       }
     },
     {
@@ -2858,14 +2858,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/011705/meta.json",
+        "questions": "courses/011705/questions.jsonl",
         "taxonomy": "courses/011705/taxonomy.json",
-        "questions": "courses/011705/questions.jsonl"
+        "meta": "courses/011705/meta.json"
       },
       "sha256": {
-        "meta": "2fdf2d70124768c9c7e61e25a6ecebe7e11e5ebf1019b774681f06c20d2607e4",
+        "questions": "977d9446fcf5f774a06c7b83970e2828e46dbdf55a57a0506563373084356556",
         "taxonomy": "1fb830d4df5a6f9dcbcbcf2e80e3b53dee8a9e0c55965a9bdf8a0d74a13309ac",
-        "questions": "977d9446fcf5f774a06c7b83970e2828e46dbdf55a57a0506563373084356556"
+        "meta": "2fdf2d70124768c9c7e61e25a6ecebe7e11e5ebf1019b774681f06c20d2607e4"
       }
     },
     {
@@ -2888,14 +2888,14 @@
         2026
       ],
       "paths": {
-        "meta": "courses/002001/meta.json",
+        "questions": "courses/002001/questions.jsonl",
         "taxonomy": "courses/002001/taxonomy.json",
-        "questions": "courses/002001/questions.jsonl"
+        "meta": "courses/002001/meta.json"
       },
       "sha256": {
-        "meta": "1fd0e7cd89352cf9a1428e868bdf896ee963d56495c702a1cabef968d262dcdf",
+        "questions": "b63fe4b8e70afcb882b7b06443240495865d1d1becca0e120ddfc7775bc842c1",
         "taxonomy": "6d271276d0af345d4afc5adc0d5bfd31aef67a7c8b858d8b479135724cbd42ee",
-        "questions": "b63fe4b8e70afcb882b7b06443240495865d1d1becca0e120ddfc7775bc842c1"
+        "meta": "1fd0e7cd89352cf9a1428e868bdf896ee963d56495c702a1cabef968d262dcdf"
       }
     },
     {
@@ -2913,14 +2913,14 @@
       },
       "exam_years": [],
       "paths": {
-        "meta": "courses/022012/meta.json",
+        "questions": "courses/022012/questions.jsonl",
         "taxonomy": "courses/022012/taxonomy.json",
-        "questions": "courses/022012/questions.jsonl"
+        "meta": "courses/022012/meta.json"
       },
       "sha256": {
-        "meta": "5b95a0ca1981d441f4fbbd8099ea27fccb18b33c3081bdf5fb244a836c3215ec",
+        "questions": "0304ace5f4f47bf3922d22bd5c2612d3c83ead3fb56dbcc79ab5d0bfb0e0d607",
         "taxonomy": "43710c4766ff3e88d1acb01e3bf09dea13795b9681652a1a149eaef261f44702",
-        "questions": "0304ace5f4f47bf3922d22bd5c2612d3c83ead3fb56dbcc79ab5d0bfb0e0d607"
+        "meta": "5b95a0ca1981d441f4fbbd8099ea27fccb18b33c3081bdf5fb244a836c3215ec"
       }
     },
     {
@@ -2944,14 +2944,14 @@
         2025
       ],
       "paths": {
-        "meta": "courses/004040/meta.json",
+        "questions": "courses/004040/questions.jsonl",
         "taxonomy": "courses/004040/taxonomy.json",
-        "questions": "courses/004040/questions.jsonl"
+        "meta": "courses/004040/meta.json"
       },
       "sha256": {
-        "meta": "145b9f90faa411ff5297fb964d51d7ef3a4dc74637477000bb5a2443d7a71801",
+        "questions": "216c3d2925d68be8154070894ae0ff31f1fe28467cec5c4819a1994ab5291f2e",
         "taxonomy": "53fe6bc44ed0f69666222feffa81858082f391f8baa8661fbdbc735793298fad",
-        "questions": "216c3d2925d68be8154070894ae0ff31f1fe28467cec5c4819a1994ab5291f2e"
+        "meta": "145b9f90faa411ff5297fb964d51d7ef3a4dc74637477000bb5a2443d7a71801"
       }
     },
     {
@@ -2973,14 +2973,139 @@
         2024
       ],
       "paths": {
-        "meta": "courses/006174/meta.json",
+        "questions": "courses/006174/questions.jsonl",
         "taxonomy": "courses/006174/taxonomy.json",
-        "questions": "courses/006174/questions.jsonl"
+        "meta": "courses/006174/meta.json"
       },
       "sha256": {
-        "meta": "a62a0f5b5c055cc8ddbdf857ab6f19defc95e628ab70a6f9ec59b20248614336",
+        "questions": "324ebbc5a56ba0da9c66b961e944331c5e6d007c6587595d4c00c6998b04d16a",
         "taxonomy": "5b45796f4814ae6d5c62eee2045357119921660a950fb4a341eedbe190038d2f",
-        "questions": "324ebbc5a56ba0da9c66b961e944331c5e6d007c6587595d4c00c6998b04d16a"
+        "meta": "a62a0f5b5c055cc8ddbdf857ab6f19defc95e628ab70a6f9ec59b20248614336"
+      }
+    },
+    {
+      "code": "022171",
+      "name": "恒星物理基础",
+      "name_en": "Stellar Physics Fundamentals",
+      "department": "物理学院",
+      "category": "professional",
+      "total": 58,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 10,
+        "community": 0,
+        "ai": 48
+      },
+      "exam_years": [],
+      "paths": {
+        "meta": "courses/022171/meta.json",
+        "taxonomy": "courses/022171/taxonomy.json",
+        "questions": "courses/022171/questions.jsonl"
+      },
+      "sha256": {
+        "meta": "af7fce30cf7e6dc8b3b185172942eb962718b8ea78adb2f35f63972172f8b555",
+        "taxonomy": "b31a3049d30b882de879f5603c8884fd66e955242db0477d51c79fe758eddd88",
+        "questions": "1e619faa9ce09a1ecc27d27b6cbae87438bc3321be028df360e7314644f154f0"
+      }
+    },
+    {
+      "code": "022075",
+      "name": "天体物理概论",
+      "name_en": "Introduction to Astrophysics",
+      "department": "物理学院",
+      "category": "professional",
+      "total": 14,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 14
+      },
+      "exam_years": [],
+      "paths": {
+        "meta": "courses/022075/meta.json",
+        "taxonomy": "courses/022075/taxonomy.json",
+        "questions": "courses/022075/questions.jsonl"
+      },
+      "sha256": {
+        "meta": "16eb2fd9f67c3fb1b87c9394beb3999d5e56fd8d2910ec72f825a763979465a8",
+        "taxonomy": "eb48df2d42d3f13c8bc8ac02cfb232cb401ca9a0e0da9270fa5967424d5b8fcc",
+        "questions": "8f48df9399920f6f6e9b01a1f65b5b10b860efc13328dc3c464668163f9e97ac"
+      }
+    },
+    {
+      "code": "022007",
+      "name": "实测天体物理学",
+      "name_en": "Observational Astrophysics",
+      "department": "物理学院",
+      "category": "professional",
+      "total": 20,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 20
+      },
+      "exam_years": [],
+      "paths": {
+        "meta": "courses/022007/meta.json",
+        "taxonomy": "courses/022007/taxonomy.json",
+        "questions": "courses/022007/questions.jsonl"
+      },
+      "sha256": {
+        "meta": "b7d50b0f2911b0e2bb67976704848ff3bc0387b1a730f94355e8222548b99c9b",
+        "taxonomy": "36425a4a8085800bddc41314fe3ba813a9ab3dce3573126b228ecf30592ee027",
+        "questions": "b189734265955685041d92719ff0528f05be109303231ae4e2f83958c5c1788c"
+      }
+    },
+    {
+      "code": "022169",
+      "name": "天体力学与天体测量基础",
+      "name_en": "Foundations of Celestial Mechanics and Astrometry",
+      "department": "物理学院",
+      "category": "professional",
+      "total": 13,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 13
+      },
+      "exam_years": [],
+      "paths": {
+        "meta": "courses/022169/meta.json",
+        "taxonomy": "courses/022169/taxonomy.json",
+        "questions": "courses/022169/questions.jsonl"
+      },
+      "sha256": {
+        "meta": "c752b2639ae73d5ae7970e13a064e6a1f1c368624e28ae284e5a2cfcf9ec7e38",
+        "taxonomy": "b1766b46f01e3510f868953bfa88d1c3e0fe7d599d2712287f0474cc5ed2001d",
+        "questions": "a63d33808a6d9312bda1757e2ec22126c9fbe20ef5e1be53ca87f17d0db96a4b"
+      }
+    },
+    {
+      "code": "022166",
+      "name": "天文学导论",
+      "name_en": "Introduction to Astronomy",
+      "department": "物理学院",
+      "category": "common",
+      "total": 297,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 210,
+        "community": 0,
+        "ai": 87
+      },
+      "exam_years": [],
+      "paths": {
+        "meta": "courses/022166/meta.json",
+        "taxonomy": "courses/022166/taxonomy.json",
+        "questions": "courses/022166/questions.jsonl"
+      },
+      "sha256": {
+        "meta": "ff070d60c14339c218fb43f79daaff82c32aeaf915c1cc8e8259c87f7ff80f9d",
+        "taxonomy": "2b7a5ded6a7b09d2941aa2ba9da7a8ef312177f07733f035b2e2732e99598803",
+        "questions": "a400bedf2837a981b695a87b233ca86dd2b781b788704cb55141425512601a62"
       }
     }
   ]

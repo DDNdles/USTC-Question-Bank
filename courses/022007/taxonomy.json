@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.0",
+  "course_code": "022007",
+  "nodes": [
+    {
+      "id": "oap.coord",
+      "parent_id": null,
+      "level": 1,
+      "name": "天球坐标与时间",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.coord.eq",
+      "parent_id": "oap.coord",
+      "level": 2,
+      "name": "赤道坐标系与赤经赤纬",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.coord.hor",
+      "parent_id": "oap.coord",
+      "level": 2,
+      "name": "地平坐标系与天顶距",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.coord.time",
+      "parent_id": "oap.coord",
+      "level": 2,
+      "name": "恒星时、太阳时与时间系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.coord.trans",
+      "parent_id": "oap.coord",
+      "level": 2,
+      "name": "坐标变换与岁差章动",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.tel",
+      "parent_id": null,
+      "level": 1,
+      "name": "望远镜与光学系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.tel.aper",
+      "parent_id": "oap.tel",
+      "level": 2,
+      "name": "口径、集光力与相对口径",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.tel.res",
+      "parent_id": "oap.tel",
+      "level": 2,
+      "name": "衍射极限与角分辨率",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.tel.scale",
+      "parent_id": "oap.tel",
+      "level": 2,
+      "name": "焦比、比例尺与视场",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.tel.aber",
+      "parent_id": "oap.tel",
+      "level": 2,
+      "name": "像差、视宁度与自适应光学",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.det",
+      "parent_id": null,
+      "level": 1,
+      "name": "探测器",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.det.ccd",
+      "parent_id": "oap.det",
+      "level": 2,
+      "name": "CCD 原理与量子效率",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.det.noise",
+      "parent_id": "oap.det",
+      "level": 2,
+      "name": "噪声、读出与暗电流",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.det.snr",
+      "parent_id": "oap.det",
+      "level": 2,
+      "name": "信噪比与曝光时间估算",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.det.ir",
+      "parent_id": "oap.det",
+      "level": 2,
+      "name": "红外与射电探测器",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.phot",
+      "parent_id": null,
+      "level": 1,
+      "name": "测光与光度测量",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.phot.system",
+      "parent_id": "oap.phot",
+      "level": 2,
+      "name": "测光系统与滤光片",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.phot.color",
+      "parent_id": "oap.phot",
+      "level": 2,
+      "name": "颜色指数与消光改正",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.phot.calib",
+      "parent_id": "oap.phot",
+      "level": 2,
+      "name": "标准星与定标",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.phot.time",
+      "parent_id": "oap.phot",
+      "level": 2,
+      "name": "光变曲线与周期分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.spec",
+      "parent_id": null,
+      "level": 1,
+      "name": "光谱观测",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.spec.slit",
+      "parent_id": "oap.spec",
+      "level": 2,
+      "name": "狭缝、缝损与光谱仪",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.spec.res",
+      "parent_id": "oap.spec",
+      "level": 2,
+      "name": "光谱分辨率与色散",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.spec.calib",
+      "parent_id": "oap.spec",
+      "level": 2,
+      "name": "波长定标与流量定标",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.spec.line",
+      "parent_id": "oap.spec",
+      "level": 2,
+      "name": "谱线测量与多普勒效应",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.radio",
+      "parent_id": null,
+      "level": 1,
+      "name": "射电与干涉观测",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.radio.window",
+      "parent_id": "oap.radio",
+      "level": 2,
+      "name": "射电窗口与天线温度",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.radio.bright",
+      "parent_id": "oap.radio",
+      "level": 2,
+      "name": "亮温度与流量密度",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.radio.interf",
+      "parent_id": "oap.radio",
+      "level": 2,
+      "name": "干涉与综合孔径",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.radio.line21",
+      "parent_id": "oap.radio",
+      "level": 2,
+      "name": "21 cm 线与分子谱线",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.space",
+      "parent_id": null,
+      "level": 1,
+      "name": "空间与高能观测",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.space.xray",
+      "parent_id": "oap.space",
+      "level": 2,
+      "name": "X 射线成像与光谱",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.space.uvir",
+      "parent_id": "oap.space",
+      "level": 2,
+      "name": "紫外/红外空间望远镜",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.space.atm",
+      "parent_id": "oap.space",
+      "level": 2,
+      "name": "大气吸收与地面限制",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.data",
+      "parent_id": null,
+      "level": 1,
+      "name": "数据处理与误差",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.data.reduce",
+      "parent_id": "oap.data",
+      "level": 2,
+      "name": "图像归算与天光扣除",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.data.err",
+      "parent_id": "oap.data",
+      "level": 2,
+      "name": "误差传递与统计",
+      "chapter_ref": null
+    },
+    {
+      "id": "oap.data.survey",
+      "parent_id": "oap.data",
+      "level": 2,
+      "name": "巡天数据与星表",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "code": "022171",
+  "name": "恒星物理基础",
+  "name_en": "Stellar Physics Fundamentals",
+  "department": "物理学院",
+  "category": "professional",
+  "description": "中国科学技术大学《恒星物理基础》（课号 022171）结构化题库，收录 2021–2025 年 5 套期末真题共 58 题，其中 2022 期末手写参考答案 10 题标记为 origin=official、其余 48 题由模型独立推导与数值验算（0 隔离）。",
+  "stats": {
+    "total": 58,
+    "quarantined": 0,
+    "taxonomy_nodes": 37,
+    "by_origin": {
+      "official": 10,
+      "community": 0,
+      "ai": 48
+    },
+    "by_type": {
+      "proof": 31,
+      "solve": 27
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 19,
+      "4": 36,
+      "5": 3
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "hsp_exams",
+      "count": 58,
+      "rights": "third_party_exam",
+      "description": "2021–2025 年恒星物理基础 5 套期末真题（58 题）"
+    }
+  ],
+  "known_notes": [
+    "2022 期末原卷附教师手写参考答案（10 题，origin=official）；2021、2023、2024、2025 期末共 48 题由模型独立求解（origin=ai）。",
+    "已对照 2023/2024/2025 期末扫描件逐题核校：2023 第 3 题原卷确印为 $n=1$ 与 $n=2$（无初等闭式解，已给出 $n=2$ 幂级数解与数值第一零点 $\\xi_1\\approx4.353$ 并附注 $n=5$ 闭式解），2024 第 2 题校正 OCR 错字“$70^6$ km → $10^6$ km”，2025 六(4) 保留原卷标度律 $K^n$ 印刷并注明严格幂次 $K^{n/(n-1)}$。"
+  ],
+  "files": {
+    "questions": "courses/022171/questions.jsonl",
+    "taxonomy": "courses/022171/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "1e619faa9ce09a1ecc27d27b6cbae87438bc3321be028df360e7314644f154f0",
+    "taxonomy": "b31a3049d30b882de879f5603c8884fd66e955242db0477d51c79fe758eddd88"
+  }
+}

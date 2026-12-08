@@ -18,7 +18,7 @@ class TestQualityRegressions(unittest.TestCase):
         cls.bank = QuestionBank(ROOT)
 
     def test_version_and_no_control_chars(self) -> None:
-        self.assertEqual(self.bank.manifest["data_version"], "0.29.0")
+        self.assertEqual(self.bank.manifest["data_version"], "0.30.0")
         for q in self.bank.all_questions():
             texts = [q.stem_md, q.answer_md, q.solution_md, q.note or "", *q.solution_steps]
             texts.extend(opt.md for opt in q.options)
@@ -172,3 +172,17 @@ class TestQualityRegressions(unittest.TestCase):
         self.assertFalse(self.bank.get("006174-exam-2022f-f-16").quarantined)
         self.assertEqual(self.bank.get("006174-exam-2023f-f-02").answer_md, "B")
         self.assertTrue(self.bank.get("006174-exam-2024f-f-11").quarantined)
+        self.assertFalse(self.bank.get("022171-exam-undated-x3-06").quarantined)
+        self.assertFalse(self.bank.get("022007-exam-undated-x-01").quarantined)
+        self.assertFalse(self.bank.get("022169-exam-undated-x-01").quarantined)
+        self.assertEqual(len(self.bank.get("022169-exam-undated-x-01").stem_figures), 1)
+        self.assertEqual(len(self.bank.get("022169-exam-undated-x-09").stem_figures), 1)
+        self.assertIn("-\\dfrac{\\dot\\xi^2+\\dot\\eta^2}{2}", self.bank.get("022169-exam-undated-x-09").answer_md)
+        self.assertIn("631", self.bank.get("022166-hw1-01").answer_md)
+        self.assertEqual(len(self.bank.get("022166-hw1-28").stem_figures), 1)
+        self.assertEqual(self.bank.get("022166-mooc-153").answer_origin, "official")
+        self.assertEqual(self.bank.get("022166-mooc-153").answer_md, "B")
+        self.assertEqual(self.bank.get("022166-mooc-188").answer_md, "B")
+        self.assertEqual(self.bank.get("022166-mooc-199").answer_md, "A")
+        self.assertFalse(self.bank.get("022166-drill-tut2c-01").quarantined)
+        self.assertEqual(len(self.bank.get("022166-drill-tut2c-01").stem_figures), 1)

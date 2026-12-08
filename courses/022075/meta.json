@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "code": "022075",
+  "name": "天体物理概论",
+  "name_en": "Introduction to Astrophysics",
+  "department": "物理学院",
+  "category": "professional",
+  "description": "中国科学技术大学《天体物理概论》（课号 022075）结构化题库，收录 2025 秋期末回忆版（13 题）与期末总结讲义示范推导（1 题）共 14 题，均由模型独立求解与验证（origin=ai，0 隔离）。",
+  "stats": {
+    "total": 14,
+    "quarantined": 0,
+    "taxonomy_nodes": 38,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 14
+    },
+    "by_type": {
+      "proof": 3,
+      "solve": 11
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 4,
+      "3": 5,
+      "4": 4,
+      "5": 1
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "apx_exams",
+      "count": 13,
+      "rights": "third_party_exam",
+      "description": "2025 秋天体物理概论期末回忆版（13 题）"
+    },
+    {
+      "id": "apx_drill",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "天体物理概论期末总结讲义示范题（1 题）"
+    }
+  ],
+  "known_notes": [
+    "2025 秋期末回忆版原件仅留简答与解答题干、无公开参考答案，全部 14 题由模型独立求解（origin=ai）。",
+    "回忆版局部印刷偏差（如 IMF 质量区间符号误印为 $\\mathcal{O}$、Friedmann 方程与 $\\tau\\propto M^{-2}$ 记号）均已核对原卷并在 `quality.note` 说明。"
+  ],
+  "files": {
+    "questions": "courses/022075/questions.jsonl",
+    "taxonomy": "courses/022075/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "8f48df9399920f6f6e9b01a1f65b5b10b860efc13328dc3c464668163f9e97ac",
+    "taxonomy": "eb48df2d42d3f13c8bc8ac02cfb232cb401ca9a0e0da9270fa5967424d5b8fcc"
+  }
+}

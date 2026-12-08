@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "code": "022169",
+  "name": "天体力学与天体测量基础",
+  "name_en": "Foundations of Celestial Mechanics and Astrometry",
+  "department": "物理学院",
+  "category": "professional",
+  "description": "中国科学技术大学《天体力学与天体测量基础》（课号 022169）结构化题库，收录 2026 春期末真题共 13 题，涵盖无旋天球坐标系、固有时与史瓦西度规、四体中心构型、限制性三体问题雅可比积分与引力势球谐展开（origin=ai，0 隔离）。",
+  "stats": {
+    "total": 13,
+    "quarantined": 0,
+    "taxonomy_nodes": 38,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 13
+    },
+    "by_type": {
+      "proof": 1,
+      "solve": 12
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 7,
+      "4": 5,
+      "5": 1
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "cma_exams",
+      "count": 13,
+      "rights": "third_party_exam",
+      "description": "2026 春天体力学与天体测量基础期末真题（13 题）"
+    }
+  ],
+  "known_notes": [
+    "2026 春期末原卷未附参考答案，全部 13 题由模型独立求解与校验（origin=ai）。",
+    "已从原卷第 1 页与第 5 页补裁天球无旋坐标系与平面圆型限制性三体问题 2 幅灰度 WebP 配图（`courses/022169/assets/`，覆盖 5 题次），并校对第 1 题 $\\{P,Q\\}$ 记号与第 5(2) 题雅可比积分动能符号。"
+  ],
+  "files": {
+    "questions": "courses/022169/questions.jsonl",
+    "taxonomy": "courses/022169/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "a63d33808a6d9312bda1757e2ec22126c9fbe20ef5e1be53ca87f17d0db96a4b",
+    "taxonomy": "b1766b46f01e3510f868953bfa88d1c3e0fe7d599d2712287f0474cc5ed2001d"
+  }
+}

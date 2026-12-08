@@ -114,6 +114,11 @@ class TestQuestionBank(unittest.TestCase):
                 "022012",
                 "004040",
                 "006174",
+                "022171",
+                "022075",
+                "022007",
+                "022169",
+                "022166",
             ],
         )
         self.assertEqual(len(self.bank["001548"]), 571)
@@ -207,8 +212,13 @@ class TestQuestionBank(unittest.TestCase):
         self.assertEqual(len(self.bank["022012"]), 57)
         self.assertEqual(len(self.bank["004040"]), 336)
         self.assertEqual(len(self.bank["006174"]), 232)
-        self.assertEqual(len(self.bank.all_questions()), 32413)
-        self.assertEqual(len(self.bank.all_questions(exclude_quarantined=True)), 32251)
+        self.assertEqual(len(self.bank["022171"]), 58)
+        self.assertEqual(len(self.bank["022075"]), 14)
+        self.assertEqual(len(self.bank["022007"]), 20)
+        self.assertEqual(len(self.bank["022169"]), 13)
+        self.assertEqual(len(self.bank["022166"]), 297)
+        self.assertEqual(len(self.bank.all_questions()), 32815)
+        self.assertEqual(len(self.bank.all_questions(exclude_quarantined=True)), 32653)
 
     def test_lookup_by_id(self) -> None:
         q = self.bank.get("MATH1006-tb-1.1.1")
@@ -593,6 +603,8 @@ class TestQuestionBank(unittest.TestCase):
             ("002001", 19, 19),
             ("004040", 2, 2),
             ("006174", 55, 53),
+            ("022169", 5, 5),
+            ("022166", 3, 3),
         ]:
             cb = self.bank[code_check]
             wf = cb.query(has_figures=True, exclude_quarantined=False)
@@ -608,7 +620,7 @@ class TestQuestionBank(unittest.TestCase):
             conn = sqlite3.connect(db_path)
             try:
                 count = conn.execute("SELECT COUNT(*) FROM questions").fetchone()[0]
-                self.assertEqual(count, 32413)
+                self.assertEqual(count, 32815)
                 hits = conn.execute(
                     "SELECT id FROM questions_fts WHERE questions_fts MATCH 'Laurent' LIMIT 5"
                 ).fetchall()

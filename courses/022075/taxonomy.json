@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.0",
+  "course_code": "022075",
+  "nodes": [
+    {
+      "id": "apx.overview",
+      "parent_id": null,
+      "level": 1,
+      "name": "天体物理概览",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.overview.scale",
+      "parent_id": "apx.overview",
+      "level": 2,
+      "name": "天体层次、尺度与单位",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.overview.band",
+      "parent_id": "apx.overview",
+      "level": 2,
+      "name": "电磁波窗口与多信使",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.overview.redshift",
+      "parent_id": "apx.overview",
+      "level": 2,
+      "name": "红移、距离与宇宙学量",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.overview.sky",
+      "parent_id": "apx.overview",
+      "level": 2,
+      "name": "天球坐标与观测基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.rad",
+      "parent_id": null,
+      "level": 1,
+      "name": "辐射与连续谱",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.rad.blackbody",
+      "parent_id": "apx.rad",
+      "level": 2,
+      "name": "黑体辐射与有效温度",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.rad.brems",
+      "parent_id": "apx.rad",
+      "level": 2,
+      "name": "轫致辐射与同步辐射",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.rad.compton",
+      "parent_id": "apx.rad",
+      "level": 2,
+      "name": "逆康普顿散射",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.rad.line",
+      "parent_id": "apx.rad",
+      "level": 2,
+      "name": "谱线形成与跃迁",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.star",
+      "parent_id": null,
+      "level": 1,
+      "name": "恒星与致密星",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.star.struct",
+      "parent_id": "apx.star",
+      "level": 2,
+      "name": "恒星结构与四个方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.star.hr",
+      "parent_id": "apx.star",
+      "level": 2,
+      "name": "赫罗图与演化",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.star.wd",
+      "parent_id": "apx.star",
+      "level": 2,
+      "name": "白矮星与中子星",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.star.bh",
+      "parent_id": "apx.star",
+      "level": 2,
+      "name": "黑洞与吸积",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.ism",
+      "parent_id": null,
+      "level": 1,
+      "name": "星际介质与恒星形成",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.ism.cloud",
+      "parent_id": "apx.ism",
+      "level": 2,
+      "name": "分子云与引力坍缩",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.ism.dust",
+      "parent_id": "apx.ism",
+      "level": 2,
+      "name": "尘埃、消光与红化",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.ism.hii",
+      "parent_id": "apx.ism",
+      "level": 2,
+      "name": "电离氢区与辐射场",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.ism.sf",
+      "parent_id": "apx.ism",
+      "level": 2,
+      "name": "恒星形成与初始质量函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.gal",
+      "parent_id": null,
+      "level": 1,
+      "name": "星系与活动星系核",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.gal.mw",
+      "parent_id": "apx.gal",
+      "level": 2,
+      "name": "银河系结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.gal.class",
+      "parent_id": "apx.gal",
+      "level": 2,
+      "name": "星系分类与哈勃序列",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.gal.cluster",
+      "parent_id": "apx.gal",
+      "level": 2,
+      "name": "星系团与团内介质",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.gal.agn",
+      "parent_id": "apx.gal",
+      "level": 2,
+      "name": "活动星系核与喷流",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.cosmo",
+      "parent_id": null,
+      "level": 1,
+      "name": "宇宙学",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.cosmo.hubble",
+      "parent_id": "apx.cosmo",
+      "level": 2,
+      "name": "膨胀、哈勃定律与尺度因子",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.cosmo.ladder",
+      "parent_id": "apx.cosmo",
+      "level": 2,
+      "name": "宇宙距离阶梯",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.cosmo.dm",
+      "parent_id": "apx.cosmo",
+      "level": 2,
+      "name": "暗物质与暗能量",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.cosmo.cmb",
+      "parent_id": "apx.cosmo",
+      "level": 2,
+      "name": "微波背景与大尺度结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.exo",
+      "parent_id": null,
+      "level": 1,
+      "name": "系外行星与宜居性",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.exo.detect",
+      "parent_id": "apx.exo",
+      "level": 2,
+      "name": "系外行星探测方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.exo.atm",
+      "parent_id": "apx.exo",
+      "level": 2,
+      "name": "行星大气与凌星光谱",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.exo.hz",
+      "parent_id": "apx.exo",
+      "level": 2,
+      "name": "宜居带与生命迹象",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.obs",
+      "parent_id": null,
+      "level": 1,
+      "name": "观测与仪器",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.obs.tel",
+      "parent_id": "apx.obs",
+      "level": 2,
+      "name": "望远镜与分辨率",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.obs.det",
+      "parent_id": "apx.obs",
+      "level": 2,
+      "name": "探测器与信噪比",
+      "chapter_ref": null
+    },
+    {
+      "id": "apx.obs.survey",
+      "parent_id": "apx.obs",
+      "level": 2,
+      "name": "巡天与大样本统计",
+      "chapter_ref": null
+    }
+  ]
+}

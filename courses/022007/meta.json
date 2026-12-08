@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "code": "022007",
+  "name": "实测天体物理学",
+  "name_en": "Observational Astrophysics",
+  "department": "物理学院",
+  "category": "professional",
+  "description": "中国科学技术大学《实测天体物理学》（课号 022007）结构化题库，收录 2026 春期末真题共 20 题，涵盖天文坐标系、望远镜比例尺与衍射极限、光学光栅光谱仪、偏振 Stokes 参数与双黑洞引力波频率等（origin=ai，0 隔离）。",
+  "stats": {
+    "total": 20,
+    "quarantined": 0,
+    "taxonomy_nodes": 38,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 20
+    },
+    "by_type": {
+      "solve": 20
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 6,
+      "3": 8,
+      "4": 6,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "oap_exams",
+      "count": 20,
+      "rights": "third_party_exam",
+      "description": "2026 春实测天体物理学半开/闭卷期末真题（20 题）"
+    }
+  ],
+  "known_notes": [
+    "2026 春期末原卷未附参考答案，全部 20 题由模型独立求解与验算（origin=ai）。",
+    "第 1 题（冷湖天文台天顶赤经）原卷仅给日期未给观测时刻，解答已同时给出通式 $\\alpha=\\mathrm{LST}$ 与 0h UT / 10:45 BJT / 当地正午示例；第 11 题（Ca II H 线 296.8 nm）按卷面数值与实际 396.8 nm 双口径核算。"
+  ],
+  "files": {
+    "questions": "courses/022007/questions.jsonl",
+    "taxonomy": "courses/022007/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "b189734265955685041d92719ff0528f05be109303231ae4e2f83958c5c1788c",
+    "taxonomy": "36425a4a8085800bddc41314fe3ba813a9ab3dce3573126b228ecf30592ee027"
+  }
+}

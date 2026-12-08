@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0",
+  "course_code": "022166",
+  "nodes": [
+    {
+      "id": "intro.scale",
+      "parent_id": null,
+      "level": 1,
+      "name": "天文尺度与基本量",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.scale.angle",
+      "parent_id": "intro.scale",
+      "level": 2,
+      "name": "天球角度与角距离",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.scale.dist",
+      "parent_id": "intro.scale",
+      "level": 2,
+      "name": "天文单位、光年与秒差距",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.scale.mag",
+      "parent_id": "intro.scale",
+      "level": 2,
+      "name": "星等系统与光度",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.scale.flux",
+      "parent_id": "intro.scale",
+      "level": 2,
+      "name": "流量、光度与距离模数",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.sky",
+      "parent_id": null,
+      "level": 1,
+      "name": "天球坐标与时间",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.sky.eq",
+      "parent_id": "intro.sky",
+      "level": 2,
+      "name": "赤道坐标与赤经赤纬",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.sky.hor",
+      "parent_id": "intro.sky",
+      "level": 2,
+      "name": "地平坐标与天顶距",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.sky.time",
+      "parent_id": "intro.sky",
+      "level": 2,
+      "name": "恒星时与太阳时",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.sky.motion",
+      "parent_id": "intro.sky",
+      "level": 2,
+      "name": "周日与周年视运动",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.tel",
+      "parent_id": null,
+      "level": 1,
+      "name": "望远镜与观测",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.tel.optics",
+      "parent_id": "intro.tel",
+      "level": 2,
+      "name": "折射与反射望远镜",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.tel.res",
+      "parent_id": "intro.tel",
+      "level": 2,
+      "name": "分辨率与集光力",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.tel.det",
+      "parent_id": "intro.tel",
+      "level": 2,
+      "name": "探测器与多波段观测",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.tel.space",
+      "parent_id": "intro.tel",
+      "level": 2,
+      "name": "空间望远镜",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.solar",
+      "parent_id": null,
+      "level": 1,
+      "name": "太阳系",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.solar.sun",
+      "parent_id": "intro.solar",
+      "level": 2,
+      "name": "太阳的结构与活动",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.solar.planet",
+      "parent_id": "intro.solar",
+      "level": 2,
+      "name": "行星运动与开普勒定律",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.solar.small",
+      "parent_id": "intro.solar",
+      "level": 2,
+      "name": "小行星、彗星与流星",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.solar.exo",
+      "parent_id": "intro.solar",
+      "level": 2,
+      "name": "系外行星系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.star",
+      "parent_id": null,
+      "level": 1,
+      "name": "恒星物理",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.star.spec",
+      "parent_id": "intro.star",
+      "level": 2,
+      "name": "光谱分类与赫罗图",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.star.struct",
+      "parent_id": "intro.star",
+      "level": 2,
+      "name": "恒星结构与能源",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.star.evo",
+      "parent_id": "intro.star",
+      "level": 2,
+      "name": "恒星演化与残骸",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.star.cluster",
+      "parent_id": "intro.star",
+      "level": 2,
+      "name": "星团与恒星年龄",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.galaxy",
+      "parent_id": null,
+      "level": 1,
+      "name": "银河系与星系",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.galaxy.mw",
+      "parent_id": "intro.galaxy",
+      "level": 2,
+      "name": "银河系结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.galaxy.class",
+      "parent_id": "intro.galaxy",
+      "level": 2,
+      "name": "星系分类",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.galaxy.cluster",
+      "parent_id": "intro.galaxy",
+      "level": 2,
+      "name": "星系团与超星系团",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.galaxy.agn",
+      "parent_id": "intro.galaxy",
+      "level": 2,
+      "name": "活动星系核",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.cosmo",
+      "parent_id": null,
+      "level": 1,
+      "name": "宇宙学",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.cosmo.hubble",
+      "parent_id": "intro.cosmo",
+      "level": 2,
+      "name": "哈勃定律与膨胀",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.cosmo.bb",
+      "parent_id": "intro.cosmo",
+      "level": 2,
+      "name": "大爆炸与轻元素",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.cosmo.cmb",
+      "parent_id": "intro.cosmo",
+      "level": 2,
+      "name": "宇宙微波背景",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.cosmo.de",
+      "parent_id": "intro.cosmo",
+      "level": 2,
+      "name": "暗物质与暗能量",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.obs",
+      "parent_id": null,
+      "level": 1,
+      "name": "观测实践与数据处理",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.obs.coord",
+      "parent_id": "intro.obs",
+      "level": 2,
+      "name": "坐标应用与观测计划",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.obs.phot",
+      "parent_id": "intro.obs",
+      "level": 2,
+      "name": "测光与光谱实践",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.obs.err",
+      "parent_id": "intro.obs",
+      "level": 2,
+      "name": "误差与统计分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "intro.obs.soft",
+      "parent_id": "intro.obs",
+      "level": 2,
+      "name": "天文软件与数据查询",
+      "chapter_ref": null
+    }
+  ]
+}
