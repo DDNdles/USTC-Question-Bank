@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "course_code": "017165",
+  "nodes": [
+    {
+      "id": "tsb.returns",
+      "parent_id": null,
+      "level": 1,
+      "name": "金融数据与收益率特征",
+      "chapter_ref": "第1章"
+    },
+    {
+      "id": "tsb.returns.return_types",
+      "parent_id": "tsb.returns",
+      "level": 2,
+      "name": "简单收益率、对数收益率与多期复利",
+      "chapter_ref": null
+    },
+    {
+      "id": "tsb.returns.dist",
+      "parent_id": "tsb.returns",
+      "level": 2,
+      "name": "混合正态分布、偏度与峰度",
+      "chapter_ref": null
+    },
+    {
+      "id": "tsb.linear",
+      "parent_id": null,
+      "level": 1,
+      "name": "一元线性时间序列模型",
+      "chapter_ref": "第2章"
+    },
+    {
+      "id": "tsb.linear.stationarity",
+      "parent_id": "tsb.linear",
+      "level": 2,
+      "name": "弱平稳性、白噪声与随机游走",
+      "chapter_ref": null
+    },
+    {
+      "id": "tsb.linear.ar_ma",
+      "parent_id": "tsb.linear",
+      "level": 2,
+      "name": "AR/MA/ARMA 模型表示与自相关函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "tsb.linear.forecast",
+      "parent_id": "tsb.linear",
+      "level": 2,
+      "name": "线性模型预测与预测区间",
+      "chapter_ref": null
+    },
+    {
+      "id": "tsb.linear.unit_root",
+      "parent_id": "tsb.linear",
+      "level": 2,
+      "name": "单位根与样本自相关渐近性质",
+      "chapter_ref": null
+    },
+    {
+      "id": "tsb.volatility",
+      "parent_id": null,
+      "level": 1,
+      "name": "条件异方差模型",
+      "chapter_ref": "第3章"
+    },
+    {
+      "id": "tsb.volatility.arch",
+      "parent_id": "tsb.volatility",
+      "level": 2,
+      "name": "ARCH 模型与残差平方性质",
+      "chapter_ref": null
+    },
+    {
+      "id": "tsb.volatility.garch",
+      "parent_id": "tsb.volatility",
+      "level": 2,
+      "name": "GARCH 模型与高阶矩",
+      "chapter_ref": null
+    },
+    {
+      "id": "tsb.multivariate",
+      "parent_id": null,
+      "level": 1,
+      "name": "多元时间序列与协整",
+      "chapter_ref": "第8章"
+    },
+    {
+      "id": "tsb.multivariate.var",
+      "parent_id": "tsb.multivariate",
+      "level": 2,
+      "name": "VAR/VARMA 模型表示、平稳性与均值回转",
+      "chapter_ref": null
+    },
+    {
+      "id": "tsb.multivariate.structural",
+      "parent_id": "tsb.multivariate",
+      "level": 2,
+      "name": "Cholesky 分解与结构方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "tsb.multivariate.cointegration",
+      "parent_id": "tsb.multivariate",
+      "level": 2,
+      "name": "协整与协整向量",
+      "chapter_ref": null
+    }
+  ]
+}

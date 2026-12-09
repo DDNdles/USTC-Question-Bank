@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001125",
+  "nodes": [
+    {
+      "id": "numalg.norm",
+      "parent_id": null,
+      "level": 1,
+      "name": "向量与矩阵范数及扰动分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "numalg.norm.matrix",
+      "parent_id": "numalg.norm",
+      "level": 2,
+      "name": "矩阵范数与谱半径",
+      "chapter_ref": null
+    },
+    {
+      "id": "numalg.norm.perturb",
+      "parent_id": "numalg.norm",
+      "level": 2,
+      "name": "矩阵与特征值扰动",
+      "chapter_ref": null
+    },
+    {
+      "id": "numalg.orth",
+      "parent_id": null,
+      "level": 1,
+      "name": "正交变换与矩阵分解",
+      "chapter_ref": null
+    },
+    {
+      "id": "numalg.orth.householder",
+      "parent_id": "numalg.orth",
+      "level": 2,
+      "name": "Householder 与 Givens 变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "numalg.orth.hessenberg",
+      "parent_id": "numalg.orth",
+      "level": 2,
+      "name": "Hessenberg 化简与相似变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "numalg.iter",
+      "parent_id": null,
+      "level": 1,
+      "name": "线性方程组迭代法",
+      "chapter_ref": null
+    },
+    {
+      "id": "numalg.iter.stationary",
+      "parent_id": "numalg.iter",
+      "level": 2,
+      "name": "Jacobi、Gauss–Seidel 与 SOR 迭代",
+      "chapter_ref": null
+    },
+    {
+      "id": "numalg.iter.krylov",
+      "parent_id": "numalg.iter",
+      "level": 2,
+      "name": "Krylov 子空间与共轭梯度法",
+      "chapter_ref": null
+    },
+    {
+      "id": "numalg.eig",
+      "parent_id": null,
+      "level": 1,
+      "name": "特征值与特征向量计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "numalg.eig.theory",
+      "parent_id": "numalg.eig",
+      "level": 2,
+      "name": "特征值基本性质与对称三对角阵",
+      "chapter_ref": null
+    },
+    {
+      "id": "numalg.eig.power",
+      "parent_id": "numalg.eig",
+      "level": 2,
+      "name": "幂法与迭代收敛分析",
+      "chapter_ref": null
+    }
+  ]
+}

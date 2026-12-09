@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 235" width="680" height="235" font-family="'Noto Sans SC','Microsoft YaHei',Arial,sans-serif" font-size="13">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#222"/>
+    </marker>
+    <marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f5aa6"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="180" y="22" text-anchor="middle" font-size="13" font-weight="bold">(a) 高通滤波器幅频响应示意图</text>
+  <line x1="55" y1="190" x2="335" y2="190" stroke="#222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="55" y1="195" x2="55" y2="40" stroke="#222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="342" y="194" font-style="italic">f (kHz)</text>
+  <text x="55" y="34" text-anchor="middle">|H(e<tspan dy="-4" font-size="10">jω</tspan><tspan dy="4">)|</tspan></text>
+  <line x1="55" y1="65" x2="315" y2="65" stroke="#ccc" stroke-dasharray="4,3"/>
+  <text x="48" y="69" text-anchor="end" font-size="11">1</text>
+  <line x1="55" y1="81" x2="215" y2="81" stroke="#b03a2e" stroke-dasharray="3,3"/>
+  <text x="48" y="85" text-anchor="end" font-size="10" fill="#b03a2e">0.891</text>
+  <line x1="55" y1="165" x2="120" y2="165" stroke="#b03a2e" stroke-dasharray="3,3"/>
+  <text x="48" y="169" text-anchor="end" font-size="10" fill="#b03a2e">0.178</text>
+  <line x1="120" y1="190" x2="120" y2="165" stroke="#888" stroke-dasharray="3,3"/>
+  <line x1="215" y1="190" x2="215" y2="81" stroke="#888" stroke-dasharray="3,3"/>
+  <line x1="315" y1="190" x2="315" y2="65" stroke="#888" stroke-dasharray="3,3"/>
+  <text x="55" y="206" text-anchor="middle" font-size="11">0</text>
+  <text x="120" y="206" text-anchor="middle" font-size="11">15 (0.25π)</text>
+  <text x="215" y="206" text-anchor="middle" font-size="11">36 (0.6π)</text>
+  <text x="315" y="206" text-anchor="middle" font-size="11">60 (π)</text>
+  <path d="M 55 190 Q 105 186 120 165 Q 165 110 215 81 Q 260 66 315 65" fill="none" stroke="#1f5aa6" stroke-width="2.4"/>
+  <circle cx="120" cy="165" r="3.5" fill="#b03a2e"/>
+  <circle cx="215" cy="81" r="3.5" fill="#b03a2e"/>
+  <text x="520" y="22" text-anchor="middle" font-size="13" font-weight="bold">(b) 二阶直接 II 型结构图</text>
+  <text x="380" y="65" font-style="italic">x(n)</text>
+  <line x1="406" y1="60" x2="515" y2="60" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="515" y1="60" x2="625" y2="60" stroke="#222" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="635" y="65" font-style="italic">y(n)</text>
+  <circle cx="465" cy="60" r="3" fill="#222"/>
+  <circle cx="515" cy="60" r="3" fill="#222"/>
+  <circle cx="575" cy="60" r="3" fill="#222"/>
+  <text x="545" y="52" text-anchor="middle" font-size="11">b₀ = 0.2983</text>
+  <rect x="498" y="88" width="34" height="24" rx="3" fill="#f4f7fb" stroke="#222" stroke-width="1.4"/>
+  <text x="515" y="104" text-anchor="middle" font-size="11">z⁻¹</text>
+  <line x1="515" y1="60" x2="515" y2="88" stroke="#222" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="515" y1="112" x2="515" y2="142" stroke="#222" stroke-width="1.4"/>
+  <circle cx="515" cy="142" r="3" fill="#222"/>
+  <rect x="498" y="160" width="34" height="24" rx="3" fill="#f4f7fb" stroke="#222" stroke-width="1.4"/>
+  <text x="515" y="176" text-anchor="middle" font-size="11">z⁻¹</text>
+  <line x1="515" y1="142" x2="515" y2="160" stroke="#222" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="515" y1="184" x2="515" y2="210" stroke="#222" stroke-width="1.4"/>
+  <line x1="515" y1="142" x2="465" y2="142" stroke="#222" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="465" y1="142" x2="465" y2="60" stroke="#222" stroke-width="1.4" marker-end="url(#arr)"/>
+  <text x="488" y="135" text-anchor="middle" font-size="10">−a₁=0.0215</text>
+  <line x1="515" y1="210" x2="465" y2="210" stroke="#222" stroke-width="1.4"/>
+  <line x1="465" y1="210" x2="465" y2="142" stroke="#222" stroke-width="1.4"/>
+  <text x="488" y="203" text-anchor="middle" font-size="10">−a₂=−0.1717</text>
+  <line x1="515" y1="142" x2="575" y2="142" stroke="#222" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="575" y1="142" x2="575" y2="60" stroke="#222" stroke-width="1.4" marker-end="url(#arr)"/>
+  <text x="550" y="135" text-anchor="middle" font-size="10">b₁=−0.5966</text>
+  <line x1="515" y1="210" x2="575" y2="210" stroke="#222" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="575" y1="210" x2="575" y2="142" stroke="#222" stroke-width="1.4"/>
+  <text x="550" y="203" text-anchor="middle" font-size="10">b₂=0.2983</text>
+</svg>

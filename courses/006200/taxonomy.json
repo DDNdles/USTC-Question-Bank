@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "course_code": "006200",
+  "nodes": [
+    {
+      "id": "ssp.system",
+      "name": "随机信号与线性系统",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": "第2章"
+    },
+    {
+      "id": "ssp.system.spectrum",
+      "name": "相关函数、功率谱与线性系统",
+      "parent_id": "ssp.system",
+      "level": 2,
+      "chapter_ref": "第2章"
+    },
+    {
+      "id": "ssp.system.iq",
+      "name": "窄带信号与调制表示",
+      "parent_id": "ssp.system",
+      "level": 2,
+      "chapter_ref": "第2章"
+    },
+    {
+      "id": "ssp.system.arma",
+      "name": "AR/ARMA 模型与随机序列特征",
+      "parent_id": "ssp.system",
+      "level": 2,
+      "chapter_ref": "第2章"
+    },
+    {
+      "id": "ssp.inference",
+      "name": "统计检测、参数估计与滤波",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": "第3–6章"
+    },
+    {
+      "id": "ssp.inference.bayes",
+      "name": "贝叶斯判决与多元假设检验",
+      "parent_id": "ssp.inference",
+      "level": 2,
+      "chapter_ref": "第3章"
+    },
+    {
+      "id": "ssp.inference.np_seq",
+      "name": "Neyman-Pearson、序贯与稳健检测",
+      "parent_id": "ssp.inference",
+      "level": 2,
+      "chapter_ref": "第3–4章"
+    },
+    {
+      "id": "ssp.inference.waveform",
+      "name": "匹配滤波与高斯噪声信号检测",
+      "parent_id": "ssp.inference",
+      "level": 2,
+      "chapter_ref": "第3章"
+    },
+    {
+      "id": "ssp.inference.crlb",
+      "name": "费希尔信息与克拉默–拉奥界",
+      "parent_id": "ssp.inference",
+      "level": 2,
+      "chapter_ref": "第5章"
+    },
+    {
+      "id": "ssp.inference.mle_ls",
+      "name": "最大似然、MAP 与最小二乘估计",
+      "parent_id": "ssp.inference",
+      "level": 2,
+      "chapter_ref": "第5章"
+    },
+    {
+      "id": "ssp.inference.lmmse",
+      "name": "线性最小均方误差估计",
+      "parent_id": "ssp.inference",
+      "level": 2,
+      "chapter_ref": "第5章"
+    },
+    {
+      "id": "ssp.inference.wiener",
+      "name": "维纳滤波与最优预测",
+      "parent_id": "ssp.inference",
+      "level": 2,
+      "chapter_ref": "第6章"
+    },
+    {
+      "id": "ssp.inference.kalman",
+      "name": "卡尔曼滤波与状态空间估计",
+      "parent_id": "ssp.inference",
+      "level": 2,
+      "chapter_ref": "第6章"
+    }
+  ]
+}

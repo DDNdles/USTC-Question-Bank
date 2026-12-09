@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "code": "006125",
+  "name": "信息论A",
+  "name_en": "Information Theory A",
+  "department": "电子工程与信息科学系（信息科学技术学院）",
+  "category": "professional",
+  "description": "中国科学技术大学《信息论A》（006125，张文逸主讲）结构化题库，收录 2026 春期末考试回忆版 10 题（涵盖 Kraft 不等式与 Huffman 编码、信道编码定理、联合信源信道编码、最大熵原理、条件互信息与联合高斯分布、圆域均匀分布微分熵与互信息、DMC 信道容量与凸性、平方误差率失真下界与取等条件、Bernoulli 充分统计量与二项分布渐近熵），以及张文逸教授《Lecture Notes on the Basics of Information Theory》（CC0 公有领域，2026 年 5 月版）及中文译本第 2–8 讲的 88 道课后习题。",
+  "batches": [
+    {
+      "id": "it_2026s_final_recall",
+      "rights": "third_party_exam",
+      "description": "2026 春《信息论A》期末考试回忆版（评课社区原帖 review-102750），6 大题拆分为 10 道独立题目，全部独立推导并用数值/符号验算核对。",
+      "count": 10
+    },
+    {
+      "id": "it_notes_2026_cc0",
+      "rights": "third_party_notes",
+      "description": "张文逸教授《Lecture Notes on the Basics of Information Theory》（2026-05-13 版，CC0 公有领域声明）及对应中文译本第 2–8 讲习题 88 题（第 2 讲第 10 题为纯计算机绘图探索题，未收录）；引用讲义内部编号的定义/例题已自洽展开。",
+      "count": 88
+    }
+  ],
+  "known_notes": [
+    "评课社区同目录下的《信息论复习宝典》实为网络空间安全学院《信息论》（033002）资料，与张文逸教授《信息论A》（006125）无关，未混入本题库。",
+    "2026 春期末回忆版第 6 题 (b) 小问原 PDF 印刷将样本量 $n$ 笔误作 $K$、将 $H(W)$ 笔误作 $H(S)$，本题库在题面按样本量 $n$ 规范表述并在批注与解析中保留原回忆勘误说明。",
+    "讲义第 2 讲第 10 题要求编写程序数值研究并绘制图像，无封闭解析结论，未作为静态题收录。"
+  ],
+  "stats": {
+    "total": 98,
+    "quarantined": 0,
+    "taxonomy_nodes": 12,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 98
+    },
+    "by_type": {
+      "proof": 39,
+      "solve": 59
+    },
+    "by_difficulty": {
+      "1": 4,
+      "2": 33,
+      "3": 39,
+      "4": 21,
+      "5": 1
+    },
+    "exam_years": [
+      2026
+    ]
+  },
+  "files": {
+    "questions": "courses/006125/questions.jsonl",
+    "taxonomy": "courses/006125/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "fbc2340229fb3c32ba263670b2d3d8f9dc28c2130da5e1e8d6d95fc7d03e6da1",
+    "taxonomy": "c3330664da6116af3c3f1a85bba4191725094cc1edebc228d77eaaa6c56ee4f5"
+  }
+}

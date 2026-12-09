@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "code": "001046",
+  "name": "数值分析",
+  "name_en": "Numerical Analysis",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学《数值分析》（课号 001046）结构化题库，收录 2025 春期中（7 题）、2026 春期中（7 题）、2026 春期末回忆版（8 题）、24 春期末（首页标注 2025-04-15，6 题）、2023 春期末回忆版（5 题，第 4 题因回忆公式节点索引矛盾跳过）以及 2026 课程课件书面作业（1 题），共 34 题，覆盖 4 个一级、16 个二级知识点；其中 7 题附经核对的公开非官方作答（origin=community），27 题由模型独立求解并经 SymPy/数值验算（origin=ai）。",
+  "stats": {
+    "total": 34,
+    "quarantined": 0,
+    "taxonomy_nodes": 20,
+    "by_origin": {
+      "official": 0,
+      "community": 7,
+      "ai": 27
+    },
+    "by_type": {
+      "proof": 16,
+      "solve": 18
+    },
+    "by_difficulty": {
+      "1": 1,
+      "2": 9,
+      "3": 16,
+      "4": 7,
+      "5": 1
+    },
+    "exam_years": [
+      2023,
+      2025,
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "numanal_exams",
+      "count": 33,
+      "rights": "third_party_exam",
+      "description": "2023–2026 学年《数值分析》期中/期末试卷共 5 套（33 题：2025 春期中 7 题、2026 春期中 7 题、2026 春期末 8 题、24 春期末 6 题、2023 春期末 5 题）"
+    },
+    {
+      "id": "numanal_notes",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "2026 春《数值分析》课程课件（徐岩、夏银华）第 292 页书面小作业（1 题）"
+    }
+  ],
+  "known_notes": [
+    "2025 春期中 7 题保留原入库版本（题干依据公开卷面照片作非逐字转述，手写与打印版解答均为非官方 community 并已核对）；第 4 题第 (1) 问打印版笔误 $w_0=w_1=0$ 已按推导更正为 $w_0=w_1=1$。",
+    "2024 春期末卷（2024NumAnalfinal.pdf）卷面标题为「数值分析 24 春期末」，首页打印日期为「2025 年 4 月 15 日」，与文件名年份存在冲突，故其 source.year 保留为 null，不作擅断；另第 4 题 Taylor 展开的 $h^6 y^{(8)}(x_j)$ 精确系数为 $11/60480$，取有界常量 $M\\ge 11\\|y^{(8)}\\|_\\infty$ 即可满足卷面不等式。",
+    "2023 春期末回忆版第 4 题（署名「LK 伴小太阳」）所记求积公式在字面节点 $x_i=i/N$ 与端点配对 $f(x_0)+f(x_{N-1})$ 下，$f\\equiv 1$ 要求的 $a_0+a_1=2$ 必然导致 $Q(x)=\\frac{1}{2}-\\frac{1}{2N}\\ne\\frac{1}{2}$，无法对 $f(x)=x$ 精确；因存在多种可能笔误（如 $x_i=i/(N-1)$、$(i+1/2)/N$ 或端点 $x_N$）且不作补猜，已跳过该题。",
+    "索引中的《2026 年数值分析进阶考试》（2026NumAnalHfinal.pdf，共 5 题，全卷围绕边值问题与多重网格方法）未见于本课 2026 春课程大纲与 492 页课件（na_ppt2026.pdf），未能证实属于本科课号 001046，已记录并跳过。"
+  ],
+  "files": {
+    "questions": "courses/001046/questions.jsonl",
+    "taxonomy": "courses/001046/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "14454f1573bf208b72349c5f4fd88dbfc2a47205ab10290eaa775e7ad37aadae",
+    "taxonomy": "54e5eeb91e1d9521c0127d4b37daae8eb0320a12c2e0a7fbf663748b68e3c530"
+  }
+}

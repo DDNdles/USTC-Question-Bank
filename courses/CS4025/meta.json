@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "CS4025",
+  "name": "并行计算A",
+  "name_en": "Parallel Computing A",
+  "department": "计算机科学与技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《并行计算A》（CS4025），收录 2026 春孙经纬班期末公开回忆中可独立作答的 2 道子题。",
+  "batches": [
+    {
+      "id": "pc_2026s_final_recall",
+      "rights": "third_party_exam",
+      "description": "2026 春孙经纬班期末学生回忆，节选。",
+      "count": 2
+    }
+  ],
+  "known_notes": [
+    "只整理确认属于 CS4025 的回忆；不把课号 011170 的旧卷或缺失的程序、选项及参数补写为原题。",
+    "回忆原文只列出考点，没有参考答案；两题的解答与解析均由模型独立推导并核对，标为 origin=ai。",
+    "「三个加速比定律」原文没有点名定律，「二维网格，环绕的好处」原文没有给出具体条件，解析中的补充说明见各题 quality.note。"
+  ],
+  "stats": {
+    "total": 2,
+    "quarantined": 0,
+    "taxonomy_nodes": 3,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 2
+    },
+    "by_type": {
+      "solve": 2
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2026
+    ]
+  },
+  "files": {
+    "questions": "courses/CS4025/questions.jsonl",
+    "taxonomy": "courses/CS4025/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "2f0f600a53b0547a549bb747869df33ad669344ec8dc160afdbed7f09c2eaa37",
+    "taxonomy": "f85d7e2559ba4a26f8367a639b599e642222fde8bb46bd7973e406a060c5bf83"
+  }
+}

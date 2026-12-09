@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "210712",
+  "name": "自然语言处理",
+  "name_en": "Natural Language Processing",
+  "department": "计算机科学与技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《自然语言处理》（210712）课程复习题库，整理自 USTC 评课社区公开索引的 18 页综合问答与知识点解析资料（含三套课程复习问答），覆盖有限状态自动机、最小编辑距离、CFG/CNF 与 CYK、PPMI/TF-IDF/LSA/Skip-gram、语言模型与平滑、朴素贝叶斯、HMM、IBO 编码、RNN 与机器翻译评估等 17 道独立可作答题目；全部计算均已用 Python 独立验算与纠错。",
+  "batches": [
+    {
+      "id": "nlp_review_qa",
+      "rights": "third_party_community",
+      "description": "来自 USTC 评课社区（review-84708）的《自然语言处理 综合回答及知识点解释》（18 页，三组课程复习问答）去重后可独立作答的 17 题，修正了原 PDF 中朴素贝叶斯词数统计、编辑距离中间表与 CYK 示例的若干笔误。",
+      "count": 17
+    }
+  ],
+  "known_notes": [
+    "来源为评课社区学生分享的复习问答整理稿（非官方考卷），另份公开资料《自然语言处理期末复习 A4 纸》（USTC-Course）为纯概念公式速记表，无独立题面，未单独入库。",
+    "原 18 页 PDF 共含 20 个小题，经去重合并 3 组重复题（情感分类朴素贝叶斯重复 1 题、CKY 流程重复 1 题、PPMI 重复 1 题）后收录 17 题。",
+    "原 PDF 解答中存在几处计算疏漏（如 Positive 类总词数误作 5 而非 4、football/global 编辑距离中间表个别格值误差、CYK 示例串无法由所列 CNF 推导等），本题库全部经 Python 重新编程验算与修正。",
+    "最小编辑距离按原复习题所用的单位代价（插入、删除、替换均为 1）计算，同时在解析中注明课程 A4 纸笔记提及的 Levenshtein 替换代价为 2 口径差异。"
+  ],
+  "stats": {
+    "total": 17,
+    "quarantined": 0,
+    "taxonomy_nodes": 16,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 17
+    },
+    "by_type": {
+      "solve": 17
+    },
+    "by_difficulty": {
+      "1": 1,
+      "2": 12,
+      "3": 4,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "files": {
+    "questions": "courses/210712/questions.jsonl",
+    "taxonomy": "courses/210712/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "14d26a1dcaef3764a304405ecfa5cb4edd86187900c349d9028735410a5d05de",
+    "taxonomy": "2861354a24358e7bb5d31f69a899f9b8738ef8d8d9b2b9357701d49adedfa65d"
+  }
+}

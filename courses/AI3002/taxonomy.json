@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "course_code": "AI3002",
+  "nodes": [
+    { "id": "aiml.probe", "parent_id": null, "level": 1, "name": "线性探测与隐藏层表征", "chapter_ref": "Lab1 指南 1" },
+    { "id": "aiml.probe.gd", "parent_id": "aiml.probe", "level": 2, "name": "梯度下降的学习率阈值", "chapter_ref": "指南 1 §4.1" },
+    { "id": "aiml.probe.underdetermined", "parent_id": "aiml.probe", "level": 2, "name": "欠定最小二乘与岭回归", "chapter_ref": "指南 1 §4.4" },
+    { "id": "aiml.probe.scaling", "parent_id": "aiml.probe", "level": 2, "name": "标准化与权重反变换", "chapter_ref": "指南 1 §4.2" },
+    { "id": "aiml.probe.reg", "parent_id": "aiml.probe", "level": 2, "name": "L1、L2 正则化与近端算子", "chapter_ref": "指南 1 §4.3、§4.5" },
+    { "id": "aiml.probe.cv", "parent_id": "aiml.probe", "level": 2, "name": "交叉验证与选型指标", "chapter_ref": "指南 1 §4.2" },
+    { "id": "aiml.probe.concat", "parent_id": "aiml.probe", "level": 2, "name": "多层表征拼接与维度", "chapter_ref": "指南 2 §3" },
+    { "id": "aiml.metrics", "parent_id": null, "level": 1, "name": "分类评价指标", "chapter_ref": "指南 3 §3" },
+    { "id": "aiml.metrics.pr", "parent_id": "aiml.metrics", "level": 2, "name": "精确率、召回率与 F1", "chapter_ref": "指南 3 §3.4" },
+    { "id": "aiml.metrics.ci", "parent_id": "aiml.metrics", "level": 2, "name": "准确率的区间估计", "chapter_ref": "指南 3 §3.6" },
+    { "id": "aiml.metrics.confusion", "parent_id": "aiml.metrics", "level": 2, "name": "多分类混淆矩阵与宏观指标", "chapter_ref": "Lab3 指南 1 §3.2" },
+    { "id": "aiml.geo", "parent_id": null, "level": 1, "name": "经纬度回归的损失设计", "chapter_ref": "指南 3 §4–5" },
+    { "id": "aiml.geo.wrap", "parent_id": "aiml.geo", "level": 2, "name": "经度周期与误差口径", "chapter_ref": "指南 3 §4.3" },
+    { "id": "aiml.geo.greatcircle", "parent_id": "aiml.geo", "level": 2, "name": "大圆距离与球面损失", "chapter_ref": "指南 3 §5" },
+    { "id": "aiml.nn", "parent_id": null, "level": 1, "name": "神经网络与梯度传播", "chapter_ref": "Lab2 指南 1 §2" },
+    { "id": "aiml.nn.relu", "parent_id": "aiml.nn", "level": 2, "name": "ReLU 表达能力与嵌套构造", "chapter_ref": "Lab2 指南 1 §2.1" },
+    { "id": "aiml.nn.vanishing", "parent_id": "aiml.nn", "level": 2, "name": "激活函数与梯度消失", "chapter_ref": "Lab2 指南 1 §2.2" },
+    { "id": "aiml.cluster", "parent_id": null, "level": 1, "name": "无监督聚类与降维", "chapter_ref": "Lab2 指南 1 §3–4" },
+    { "id": "aiml.cluster.metrics", "parent_id": "aiml.cluster", "level": 2, "name": "聚类内部指标（SSE/CH/DB/Silhouette）", "chapter_ref": "Lab2 指南 1 §3.2" },
+    { "id": "aiml.cluster.algo", "parent_id": "aiml.cluster", "level": 2, "name": "KMeans/GMM/DBSCAN/FCM/AP 算法", "chapter_ref": "Lab2 指南 1 §3.3" },
+    { "id": "aiml.cluster.pca", "parent_id": "aiml.cluster", "level": 2, "name": "PCA 降维与距离保真性", "chapter_ref": "Lab2 指南 1 §3.5、§4" },
+    { "id": "aiml.ensemble", "parent_id": null, "level": 1, "name": "决策树、SVM 与集成学习", "chapter_ref": "Lab3 指南 1 §2–4" },
+    { "id": "aiml.ensemble.bagging", "parent_id": "aiml.ensemble", "level": 2, "name": "Bagging 与随机森林", "chapter_ref": "Lab3 指南 1 §3.3.2" },
+    { "id": "aiml.ensemble.boosting", "parent_id": "aiml.ensemble", "level": 2, "name": "AdaBoost 与三分类 SAMME", "chapter_ref": "Lab3 指南 1 §3.3.3" },
+    { "id": "aiml.ensemble.fusion", "parent_id": "aiml.ensemble", "level": 2, "name": "多分类概率融合与两层决策", "chapter_ref": "Lab3 指南 1 §3.3.4、§4.2" }
+  ]
+}

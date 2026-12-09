@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210712",
+  "nodes": [
+    {
+      "id": "nlp.text",
+      "parent_id": null,
+      "level": 1,
+      "name": "文本表示、自动机与编辑距离",
+      "chapter_ref": "Week 1, 5, 7"
+    },
+    {
+      "id": "nlp.text.fsa",
+      "parent_id": "nlp.text",
+      "level": 2,
+      "name": "有限状态自动机与正则表达式",
+      "chapter_ref": "Week 1, 7"
+    },
+    {
+      "id": "nlp.text.editdist",
+      "parent_id": "nlp.text",
+      "level": 2,
+      "name": "最小编辑距离",
+      "chapter_ref": "Week 7"
+    },
+    {
+      "id": "nlp.text.vsm",
+      "parent_id": "nlp.text",
+      "level": 2,
+      "name": "语义向量空间（PPMI/TF-IDF/LSA/Skip-gram）",
+      "chapter_ref": "Week 5"
+    },
+    {
+      "id": "nlp.lm",
+      "parent_id": null,
+      "level": 1,
+      "name": "语言模型与平滑",
+      "chapter_ref": "Week 6–7"
+    },
+    {
+      "id": "nlp.lm.perplexity",
+      "parent_id": "nlp.lm",
+      "level": 2,
+      "name": "困惑度与概率估计",
+      "chapter_ref": "Week 6"
+    },
+    {
+      "id": "nlp.lm.smoothing",
+      "parent_id": "nlp.lm",
+      "level": 2,
+      "name": "平滑技术（Add-1 / Good-Turing）",
+      "chapter_ref": "Week 7"
+    },
+    {
+      "id": "nlp.syntax",
+      "parent_id": null,
+      "level": 1,
+      "name": "句法分析与文法",
+      "chapter_ref": "Week 4"
+    },
+    {
+      "id": "nlp.syntax.cyk",
+      "parent_id": "nlp.syntax",
+      "level": 2,
+      "name": "CFG/CNF 转换与 CYK 算法",
+      "chapter_ref": "Week 4"
+    },
+    {
+      "id": "nlp.cls",
+      "parent_id": null,
+      "level": 1,
+      "name": "文本分类与序列标注",
+      "chapter_ref": "Week 8–9"
+    },
+    {
+      "id": "nlp.cls.nb",
+      "parent_id": "nlp.cls",
+      "level": 2,
+      "name": "朴素贝叶斯分类器",
+      "chapter_ref": "Week 8"
+    },
+    {
+      "id": "nlp.cls.hmm",
+      "parent_id": "nlp.cls",
+      "level": 2,
+      "name": "隐马尔可夫模型（HMM）",
+      "chapter_ref": "Week 9"
+    },
+    {
+      "id": "nlp.cls.ner",
+      "parent_id": "nlp.cls",
+      "level": 2,
+      "name": "信息抽取、IBO 编码与循环网络",
+      "chapter_ref": "Week 9"
+    },
+    {
+      "id": "nlp.mt",
+      "parent_id": null,
+      "level": 1,
+      "name": "机器翻译与系统评估",
+      "chapter_ref": "Week 10, 12"
+    },
+    {
+      "id": "nlp.mt.seq2seq",
+      "parent_id": "nlp.mt",
+      "level": 2,
+      "name": "Encoder-Decoder 与注意力机制",
+      "chapter_ref": "Week 10"
+    },
+    {
+      "id": "nlp.mt.eval",
+      "parent_id": "nlp.mt",
+      "level": 2,
+      "name": "机器翻译与 NER 评价指标",
+      "chapter_ref": "Week 10, 12"
+    }
+  ]
+}

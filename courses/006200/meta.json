@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "code": "006200",
+  "name": "统计信号分析与处理",
+  "name_en": "Statistical Signal Analysis and Processing",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《统计信号分析与处理》（006200）题库，涵盖 2022/2025/2026 春期末学生回忆卷、课程课堂习题及配套作业题，内容覆盖随机信号与线性系统、统计检测、参数估计、维纳滤波与卡尔曼滤波。",
+  "batches": [
+    {
+      "id": "ssp_2022s_final_recall",
+      "rights": "third_party_exam",
+      "description": "2021–2022 学年第二学期期末学生回忆稿及非官方解答，按原题意整理，不是原卷。",
+      "count": 7
+    },
+    {
+      "id": "ssp_2025s_final_recall",
+      "rights": "third_party_exam",
+      "description": "2024–2025 学年第二学期期末学生模糊回忆稿（icourse review-93759），保留题干条件完整可解的题目，不完整的回忆碎片已跳过。",
+      "count": 6
+    },
+    {
+      "id": "ssp_2026s_final_recall",
+      "rights": "third_party_exam",
+      "description": "2025–2026 学年第二学期期末学生回忆版（icourse review-102740），全卷 6 道大题均已独立求解并验证。",
+      "count": 8
+    },
+    {
+      "id": "ssp_class_exercises",
+      "rights": "third_party_notes",
+      "description": "课程课堂习题讲义（ly382965 公开整理《课堂习题.pdf》），收录取自随机过程、信号检测、匹配滤波与非参数/波形检测的 9 道独立完整例题。",
+      "count": 9
+    },
+    {
+      "id": "ssp_hw_solutions",
+      "rights": "third_party_textbook_and_community",
+      "description": "课程平时作业题（《作业.pdf》/《作业答案.pdf》及《信号检测与估计.zip》2012级与2016级作业合集），源自课程指定参考书《信号检测与估计》（叶中付编著）习题及社区解答，逐题经独立数学推演与数值复核。",
+      "count": 45
+    }
+  ],
+  "known_notes": [
+    "2022 春简答第 3 小题没有明确频谱是确定性信号的傅里叶谱还是随机过程的功率谱；第 4 大题缺观测区间与噪声标定，未作为可直接计算的题目收录。",
+    "2025 春模糊回忆卷（review-93759）第 4 大题缺随机相位分布与频偏条件，第 5 大题缺色噪声功率谱形式与观测量定义，均无法独立作答，故跳过未录入。",
+    "2026 春回忆卷（review-102740）第 5 大题原回忆仅写求 MAP 与 LMMSE 估计但未写先验分布参数，解答中在严格写出 ML/LS/CRLB 的同时，补充说明采用零均值或标准高斯先验 θ ~ N(μ_θ, σ_θ²) 下的标准闭式解。",
+    "《课堂习题.pdf》例 7 与教材作业 3-27 完全重合，为避免重复仅收录为作业 3-27。",
+    "《信号检测与估计.zip》内所附《期末考试题.docx》明确标注为研究生课程《信号检测与估计》试卷且含裁剪残缺照片，与本科生课程 006200 范围及完整度不符，故跳过未录；《第四次作业》中 6-20 仅存解答无题干，亦跳过。",
+    "社区《作业答案.pdf》与 2012/2016 作业解答中的少数公式笔误（如 2-1 互相关正负号、5-11 均值写零、5-12 m₁/m₂ 混用、6-5 符号及不可交换原因）已在核验后修正。",
+    "2026 春回忆卷（review-102740）第 6 题原回忆稿误将正交性/MMSE 表述为“总最小二乘（TLS）”且将抽头下标写作 k=1,…,N-1，题库保留原题背景并按标准非因果维纳滤波及 N 抽头 FIR（k=0,…,N-1）作答。"
+  ],
+  "stats": {
+    "total": 75,
+    "quarantined": 0,
+    "taxonomy_nodes": 13,
+    "by_origin": {
+      "official": 0,
+      "community": 44,
+      "ai": 31
+    },
+    "by_type": {
+      "proof": 1,
+      "solve": 74
+    },
+    "by_difficulty": {
+      "1": 2,
+      "2": 26,
+      "3": 31,
+      "4": 16,
+      "5": 0
+    },
+    "exam_years": [
+      2022,
+      2025,
+      2026
+    ]
+  },
+  "files": {
+    "questions": "courses/006200/questions.jsonl",
+    "taxonomy": "courses/006200/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "bb099ec87e35d3e582b65e3075ce4e3ba43aa4b7251bdcb4383075e954277c96",
+    "taxonomy": "b21fa4919fc83053eefccd6ce5c10ef29ec5df87dd6d4285c93533bd6a95e3a0"
+  }
+}

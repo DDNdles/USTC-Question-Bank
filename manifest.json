@@ -2,7 +2,7 @@
   "name": "USTC-Question-Bank",
   "schema_version": "1.0",
   "data_version": "0.30.0",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "repository": "https://github.com/DDNdles/USTC-Question-Bank",
   "asset_base_url": null,
   "feedback_endpoint": "https://dsh-study-feedback-relay.ddndles.workers.dev/",
@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 96,
-    "questions": 32815,
-    "quarantined": 162,
+    "courses": 115,
+    "questions": 34373,
+    "quarantined": 163,
     "by_origin": {
-      "official": 19475,
-      "community": 1621,
-      "ai": 11719
+      "official": 19804,
+      "community": 2108,
+      "ai": 12461
     }
   },
   "courses": [
@@ -27,12 +27,12 @@
       "name_en": "Complex Analysis (B)",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 571,
+      "total": 586,
       "quarantined": 0,
       "by_origin": {
-        "official": 229,
+        "official": 240,
         "community": 26,
-        "ai": 316
+        "ai": 320
       },
       "exam_years": [
         2003,
@@ -56,9 +56,9 @@
         "meta": "courses/001548/meta.json"
       },
       "sha256": {
-        "questions": "0042fff53453fdf6a7e51943d99e2273f28d5feb457822b87aa844a322139842",
+        "questions": "bf6434e1e69acc76f783ce96c602209b2549eff8d9957b1d2355648237b56da2",
         "taxonomy": "3ad9d35e865c3c994901b9c4a25ad066f68a968c7924cbbd456bcdb7f07e6fcf",
-        "meta": "7d420f3849225cc4afc3c449ba6ccce27e1122aa4eadf7c0285997fb451d1653"
+        "meta": "c0170fe395b721158800b0d3041c26b84587f44c2e8b46eaf76c693a31532081"
       }
     },
     {
@@ -327,18 +327,21 @@
       "name_en": "Data Structures and Algorithms",
       "department": "计算机科学与技术学院",
       "category": "common",
-      "total": 347,
+      "total": 559,
       "quarantined": 0,
       "by_origin": {
-        "official": 70,
-        "community": 142,
-        "ai": 135
+        "official": 192,
+        "community": 155,
+        "ai": 212
       },
       "exam_years": [
+        2003,
         2008,
         2009,
         2017,
         2018,
+        2022,
+        2023,
         2024
       ],
       "paths": {
@@ -347,9 +350,9 @@
         "meta": "courses/210070/meta.json"
       },
       "sha256": {
-        "questions": "672280915f4f50c3eabe16b5ed4730cdceb72e47ace63377c6e140ef431b14ca",
+        "questions": "79b6e11a4d0a8ecba22cec4f50cef36d1a8620e7cf09c2d71cd3c7637ca8bd7d",
         "taxonomy": "5d92b032f29625b74fc8a9dda1caaf389906e180c742a7f7f8d33f5d46c3be70",
-        "meta": "3f2fb307294b1dfece6afe913c7fa3aafa51260234094b5662026e83876b94f5"
+        "meta": "beaf9b377f0757c3203a0d085e60a14d956482722cd859231a740b073c029c15"
       }
     },
     {
@@ -358,11 +361,11 @@
       "name_en": "Probability Theory and Mathematical Statistics",
       "department": "数学科学学院",
       "category": "common",
-      "total": 431,
+      "total": 464,
       "quarantined": 1,
       "by_origin": {
         "official": 327,
-        "community": 0,
+        "community": 33,
         "ai": 104
       },
       "exam_years": [
@@ -394,9 +397,9 @@
         "meta": "courses/STAT2002/meta.json"
       },
       "sha256": {
-        "questions": "9519b4196dcb74b2df77f6db6eb626a7581575aee58818662cfdd4b33fb05367",
+        "questions": "59f5de6f9524a4cd5b5e02d369cd0a79ea71ecac03b6a28a2950fd69727f3cff",
         "taxonomy": "667d86c6930d39052c519697d4dbf924e5b9456d4565b45c61ca6fbfebbcfe44",
-        "meta": "6676a8ef9444f75fe24dc016eb53b5b86a0aea61e1c8f0336f9fabaeae8074ad"
+        "meta": "f356b4774cb563ff4cb7b42b2135e10dcd5b60e4b804b563fe37b70e658591a0"
       }
     },
     {
@@ -1029,18 +1032,19 @@
       "name_en": "Introduction to Computing Systems (A)",
       "department": "计算机科学与技术学院",
       "category": "common",
-      "total": 232,
+      "total": 351,
       "quarantined": 0,
       "by_origin": {
-        "official": 76,
+        "official": 136,
         "community": 0,
-        "ai": 156
+        "ai": 215
       },
       "exam_years": [
         2020,
         2021,
         2022,
-        2023
+        2023,
+        2025
       ],
       "paths": {
         "questions": "courses/CS1002A/questions.jsonl",
@@ -1048,9 +1052,9 @@
         "meta": "courses/CS1002A/meta.json"
       },
       "sha256": {
-        "questions": "eb411f5e824184507b5c33cf210c0bfc47863d9e42668842039315e43aeaa6b7",
+        "questions": "d21dc8d6a8c4938239417d59c51c009d8d8cd1b1f4c5ed80498db24fb567f996",
         "taxonomy": "fefae4e8fb1e8aa91b666663c238b981c99627ccc118acce919fef95afb6cf67",
-        "meta": "7722912706814aeefef54dc1bd0c61d244bddf6bf56905be0380f71ceb53819f"
+        "meta": "8058a52070c780e449b0afbb31eba04f1fd1eff0614ca93dec519fcb16693998"
       }
     },
     {
@@ -1088,14 +1092,15 @@
       "name_en": "Discrete Mathematics",
       "department": "计算机科学与技术学院",
       "category": "common",
-      "total": 431,
+      "total": 441,
       "quarantined": 11,
       "by_origin": {
         "official": 259,
         "community": 0,
-        "ai": 172
+        "ai": 182
       },
       "exam_years": [
+        2020,
         2021,
         2023,
         2024,
@@ -1107,9 +1112,9 @@
         "meta": "courses/229001/meta.json"
       },
       "sha256": {
-        "questions": "8eda8e9d42498094c7e8ed2f5e5f6dfd367ec620fb4c304952c1cfefeb2f3c6b",
+        "questions": "16a917ac5ca48370cc6a3884a0ab766bf84aeb9b14c9f651abf182ae4a9549f1",
         "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d",
-        "meta": "7e2e65bb57fb89afeb8467e4550449e087dd1b0391dda9ea587c0f27acf7ea21"
+        "meta": "ce051120aa6d8e729bca93c2a31ee0ac38079118cd4bb2c52a2212d64b46dd1b"
       }
     },
     {
@@ -2058,11 +2063,11 @@
       "name_en": "Foundations of Geometry",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 67,
+      "total": 121,
       "quarantined": 0,
       "by_origin": {
         "official": 18,
-        "community": 0,
+        "community": 54,
         "ai": 49
       },
       "exam_years": [
@@ -2077,9 +2082,9 @@
         "meta": "courses/MATH2003/meta.json"
       },
       "sha256": {
-        "questions": "1373adcceb9a01c13937ca169bb1f2696e26b5d1dfc67a69e061b6ce9d457e7b",
+        "questions": "38542572d14ccdbb3de4c403f5c2e5ffda5b137d10d984a51e3bdd02369d5a5e",
         "taxonomy": "2baf7fbfaf312baa59492e486830b16baf74af8e5e80bcc275592a6f665118d5",
-        "meta": "ba5637ea109d1d00ebfb947f359ff2263ed79fe95e89921ee78e069c45bb7c25"
+        "meta": "8c8f3ea7a3cbd6b77595bdbfc2d3495da21fb033ace3e0324eadb4879efdbe77"
       }
     },
     {
@@ -2088,12 +2093,12 @@
       "name_en": "Numerical Methods",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 556,
+      "total": 578,
       "quarantined": 0,
       "by_origin": {
-        "official": 312,
-        "community": 0,
-        "ai": 244
+        "official": 319,
+        "community": 12,
+        "ai": 247
       },
       "exam_years": [
         2006,
@@ -2118,9 +2123,9 @@
         "meta": "courses/MATH2001/meta.json"
       },
       "sha256": {
-        "questions": "6c7048047564a70a6730743e2728f9208d7ebdc059fafb8db5f0ac331b296f90",
+        "questions": "cffc05710a0887388c5bafed07b4857c99b4153b1cd76b818d001bc2cf5e36a7",
         "taxonomy": "58e8adb7c6e1d429f880ca73a0273cfba6d4538062abad4d517829b9281f46db",
-        "meta": "ca3a2286119381f06abbc0bfd4ec528f1dd15072efa05054be710a23fa7a50d7"
+        "meta": "8d8f13bec47c57528ecd685ee24925bda46be553bcbcdc408185d96414b95495"
       }
     },
     {
@@ -2129,12 +2134,12 @@
       "name_en": "Foundations of Algorithms",
       "department": "计算机科学与技术学院",
       "category": "professional",
-      "total": 340,
+      "total": 357,
       "quarantined": 3,
       "by_origin": {
-        "official": 232,
-        "community": 1,
-        "ai": 107
+        "official": 233,
+        "community": 4,
+        "ai": 120
       },
       "exam_years": [
         2009,
@@ -2146,6 +2151,7 @@
         2022,
         2023,
         2024,
+        2025,
         2026
       ],
       "paths": {
@@ -2154,9 +2160,9 @@
         "meta": "courses/011146/meta.json"
       },
       "sha256": {
-        "questions": "78a1a918457909d149d47d6895b09a8a94abbd02103066f3c5cf84538014bb5d",
+        "questions": "8fdd050e0431bcf8db20b7f55ef3a491d2b27debf1ffd63be5e9c08bb7b05ae9",
         "taxonomy": "66fe7ee76b35ab65afb2340adbdfb15f1d41a1176afa6904b1cccd314a34e7ac",
-        "meta": "df24411c959e63b19c65ef158cb4be984cc25e7926975c45286b259510cc08c9"
+        "meta": "54e59067b3010699567525ded3a2f6d4e7c0e1d0763cc28ebd4e9b42d0de586d"
       }
     },
     {
@@ -2375,12 +2381,12 @@
       "name_en": "Stochastic Processes B",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 748,
+      "total": 765,
       "quarantined": 0,
       "by_origin": {
         "official": 252,
-        "community": 0,
-        "ai": 496
+        "community": 14,
+        "ai": 499
       },
       "exam_years": [
         2013,
@@ -2401,9 +2407,9 @@
         "meta": "courses/017144/meta.json"
       },
       "sha256": {
-        "questions": "0e19642e373653494061bdb114bb1f1b2c2b48263f7faafb955a2bc5e098422b",
+        "questions": "ec5ee969016e895c124c7f52482331845d72b0be099d1ed24cf5588af81c78d0",
         "taxonomy": "896b1363f0217ff6b960cc0f816452b4b45ca07fdc420dd12d228f783cdb5b8f",
-        "meta": "6beff440178f17c311528070a59aa6b0a3e245a9773253e6e13041f897c67d55"
+        "meta": "1ce230c1129150d8436d920da39b9adbc474d9c988275b11f3e1ba6ec65eb6e1"
       }
     },
     {
@@ -2521,12 +2527,12 @@
       "name_en": "Computer Networks",
       "department": "计算机科学与技术学院",
       "category": "professional",
-      "total": 733,
+      "total": 843,
       "quarantined": 2,
       "by_origin": {
-        "official": 546,
+        "official": 626,
         "community": 0,
-        "ai": 187
+        "ai": 217
       },
       "exam_years": [
         2017,
@@ -2534,7 +2540,8 @@
         2019,
         2020,
         2021,
-        2022
+        2022,
+        2024
       ],
       "paths": {
         "questions": "courses/011144/questions.jsonl",
@@ -2542,9 +2549,9 @@
         "meta": "courses/011144/meta.json"
       },
       "sha256": {
-        "questions": "536c4cbc6221220b5e59275e23cb0a71a0e663913fbaea692cde643634d3f8c9",
+        "questions": "2dd70e972c33b8133f97597e04682455be128483d1ad0214acc08c17d96fa311",
         "taxonomy": "e400ea97e6b604b1de6fa4c04e510cb5f17a818673ffc3ec605ceefcd3d570c6",
-        "meta": "af8636acea7f094b9f133b326dc14ee2eca81bca536c12d23b9434b87a28553d"
+        "meta": "12af25ba096209f8e12e359d225a29662571b3d278331f98a6cc9981b3a0c16b"
       }
     },
     {
@@ -2755,16 +2762,17 @@
       "name_en": "Database Systems",
       "department": "计算机科学与技术学院",
       "category": "professional",
-      "total": 177,
+      "total": 212,
       "quarantined": 0,
       "by_origin": {
         "official": 119,
-        "community": 0,
-        "ai": 58
+        "community": 24,
+        "ai": 69
       },
       "exam_years": [
         2019,
         2020,
+        2021,
         2024
       ],
       "paths": {
@@ -2773,9 +2781,9 @@
         "meta": "courses/011147/meta.json"
       },
       "sha256": {
-        "questions": "3f54e84bb4fa3ae6b75a2ecbb172b9cbd62ee2f52136d488dc2fe710105b48d2",
+        "questions": "69e722bbb567d542920c82a56b5c7f8f57734a7fff401ea7f7e9a8b53e4dc5ac",
         "taxonomy": "6e98484e5ff7d7a08ec5c8a38682d192cfc3dd64793ad36134f1b2f71a14e0b2",
-        "meta": "844cded3e87d409a7a0f9692bcfe86c768215432721783bede42f50144a1837e"
+        "meta": "c287817d521faba9eb0a4834c6ac0851538bf174cc05cf64723cbc627a9b8327"
       }
     },
     {
@@ -2814,12 +2822,12 @@
       "name_en": "Big Data Algorithms",
       "department": "计算机科学与技术学院",
       "category": "professional",
-      "total": 330,
+      "total": 341,
       "quarantined": 0,
       "by_origin": {
         "official": 3,
         "community": 0,
-        "ai": 327
+        "ai": 338
       },
       "exam_years": [
         2022,
@@ -2832,9 +2840,9 @@
         "meta": "courses/011186/meta.json"
       },
       "sha256": {
-        "questions": "ddd59cb05860ac4dcafaa390920c0a00a9c2ec6da57d77893bb5e0c97715fb60",
+        "questions": "8b8a46d96bf674a0bcc808c48fe3e56d0117bb645aee6464e12e2cb2948ef35e",
         "taxonomy": "4e9cf2910d92c92a46ef6f097c8b8278deca9de63e1478e0a57b8a8b7322c1cf",
-        "meta": "fc7c866d3994b5c7732279ac47f7b681107693074394cfe7a7b96616ada07ab8"
+        "meta": "c1e3d0850230fb4634ddedf38cadb9abc57f841b1d0a9303f06e39cc64d39bc3"
       }
     },
     {
@@ -3106,6 +3114,539 @@
         "meta": "ff070d60c14339c218fb43f79daaff82c32aeaf915c1cc8e8259c87f7ff80f9d",
         "taxonomy": "2b7a5ded6a7b09d2941aa2ba9da7a8ef312177f07733f035b2e2732e99598803",
         "questions": "a400bedf2837a981b695a87b233ca86dd2b781b788704cb55141425512601a62"
+      }
+    },
+    {
+      "code": "001046",
+      "name": "数值分析",
+      "name_en": "Numerical Analysis",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 34,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 7,
+        "ai": 27
+      },
+      "exam_years": [
+        2023,
+        2025,
+        2026
+      ],
+      "paths": {
+        "questions": "courses/001046/questions.jsonl",
+        "taxonomy": "courses/001046/taxonomy.json",
+        "meta": "courses/001046/meta.json"
+      },
+      "sha256": {
+        "questions": "14454f1573bf208b72349c5f4fd88dbfc2a47205ab10290eaa775e7ad37aadae",
+        "taxonomy": "54e5eeb91e1d9521c0127d4b37daae8eb0320a12c2e0a7fbf663748b68e3c530",
+        "meta": "50f9f95e486a74fa4f89686bb5b0e5f140eff3f311e970673406481e9e404f70"
+      }
+    },
+    {
+      "code": "001125",
+      "name": "数值代数",
+      "name_en": "Numerical Algebra",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 12,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 12
+      },
+      "exam_years": [
+        2022,
+        2023
+      ],
+      "paths": {
+        "questions": "courses/001125/questions.jsonl",
+        "taxonomy": "courses/001125/taxonomy.json",
+        "meta": "courses/001125/meta.json"
+      },
+      "sha256": {
+        "questions": "4febd3e31fa9b7f187fe80f9253b89b1c0ab992fa08fbbc40df99363c876032e",
+        "taxonomy": "6ca92476585ceec5edfc1ce5e6e3944aa1f8afdd4a9f26418f95fb4a6c3609c8",
+        "meta": "629df8f7ede602fadf5ed0abe972141d521406a17a9a6ead50bf596e900edf18"
+      }
+    },
+    {
+      "code": "001139",
+      "name": "数学建模",
+      "name_en": "Mathematical Modeling",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 17,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 17
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/001139/questions.jsonl",
+        "taxonomy": "courses/001139/taxonomy.json",
+        "meta": "courses/001139/meta.json"
+      },
+      "sha256": {
+        "questions": "f82fed548bf1b9355f6d992e98e3ac93cc75c10792905ca5a2bff6c2866e5510",
+        "taxonomy": "de5004756d9ab1bd8864a19922cb634603f4d9a79dcf99324605fb54032138a7",
+        "meta": "e3854fdc69789e8eb3babaca1434e23c8aa2d0875d30800e0de8846e0323846e"
+      }
+    },
+    {
+      "code": "001549",
+      "name": "数理方程B",
+      "name_en": "Equations of Mathematical Physics (B)",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 152,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 22,
+        "community": 118,
+        "ai": 12
+      },
+      "exam_years": [
+        2003,
+        2005,
+        2006,
+        2014,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021
+      ],
+      "paths": {
+        "questions": "courses/001549/questions.jsonl",
+        "taxonomy": "courses/001549/taxonomy.json",
+        "meta": "courses/001549/meta.json"
+      },
+      "sha256": {
+        "questions": "448552818f82d3d3648f44f6e3a2272119375e7e7fcb78698994b129c2ad3c60",
+        "taxonomy": "b6571c3516a95d395fd86caa7045c53db8a948dc3410ea674625a6a31424e47b",
+        "meta": "d8c6b5991c91ee234d64a6ced7b8915498f107e17a48479995e64d8012dd33d8"
+      }
+    },
+    {
+      "code": "006125",
+      "name": "信息论A",
+      "name_en": "Information Theory A",
+      "department": "电子工程与信息科学系（信息科学技术学院）",
+      "category": "professional",
+      "total": 98,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 98
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/006125/questions.jsonl",
+        "taxonomy": "courses/006125/taxonomy.json",
+        "meta": "courses/006125/meta.json"
+      },
+      "sha256": {
+        "questions": "fbc2340229fb3c32ba263670b2d3d8f9dc28c2130da5e1e8d6d95fc7d03e6da1",
+        "taxonomy": "c3330664da6116af3c3f1a85bba4191725094cc1edebc228d77eaaa6c56ee4f5",
+        "meta": "82cb1b50331a43fef4ab59fe02c140ff0bdc12747ea1f53fca90c476ae86c537"
+      }
+    },
+    {
+      "code": "006200",
+      "name": "统计信号分析与处理",
+      "name_en": "Statistical Signal Analysis and Processing",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 75,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 44,
+        "ai": 31
+      },
+      "exam_years": [
+        2022,
+        2025,
+        2026
+      ],
+      "paths": {
+        "questions": "courses/006200/questions.jsonl",
+        "taxonomy": "courses/006200/taxonomy.json",
+        "meta": "courses/006200/meta.json"
+      },
+      "sha256": {
+        "questions": "bb099ec87e35d3e582b65e3075ce4e3ba43aa4b7251bdcb4383075e954277c96",
+        "taxonomy": "b21fa4919fc83053eefccd6ce5c10ef29ec5df87dd6d4285c93533bd6a95e3a0",
+        "meta": "d7c45a704603fe3d0595b5eb01d837bffa40a9bb3df8b08b38ba8e4df1643893"
+      }
+    },
+    {
+      "code": "017165",
+      "name": "时间序列分析B",
+      "name_en": "Time Series Analysis (B)",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 28,
+      "quarantined": 1,
+      "by_origin": {
+        "official": 0,
+        "community": 8,
+        "ai": 20
+      },
+      "exam_years": [
+        2019,
+        2020,
+        2026
+      ],
+      "paths": {
+        "questions": "courses/017165/questions.jsonl",
+        "taxonomy": "courses/017165/taxonomy.json",
+        "meta": "courses/017165/meta.json"
+      },
+      "sha256": {
+        "questions": "3ef6846a47140981ea638eb1873778f9ada59a68ee9b6e1c2c742eb599370572",
+        "taxonomy": "5cdf1473f139d83e0d6479586b25f86ad1b79c69741ca5fbaf95f04222c2ddad",
+        "meta": "50de03b039fa4f45bfa0f314b99b5d01fa951eb02167e3f5b2341d74d616f266"
+      }
+    },
+    {
+      "code": "210002",
+      "name": "操作系统",
+      "name_en": "Operating Systems",
+      "department": "计算机科学与技术学院",
+      "category": "professional",
+      "total": 59,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 10,
+        "ai": 49
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/210002/questions.jsonl",
+        "taxonomy": "courses/210002/taxonomy.json",
+        "meta": "courses/210002/meta.json"
+      },
+      "sha256": {
+        "questions": "57e45cbe3411e864b3e73821e0af00e2887180cd64730b1e28259dfcdc4a0a5b",
+        "taxonomy": "872c9d695929b5d75440785119b0fdb9716baa04637ada63bc733748c70a49a4",
+        "meta": "71ab9b709c1662c58272ef6c97f03301d622b96324b1a3e43bd70a547aac97da"
+      }
+    },
+    {
+      "code": "210515",
+      "name": "电子线路",
+      "name_en": "Electronic Circuits",
+      "department": "物理学院 / 电子工程与信息科学系",
+      "category": "professional",
+      "total": 55,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 55
+      },
+      "exam_years": [
+        2017,
+        2019,
+        2021
+      ],
+      "paths": {
+        "questions": "courses/210515/questions.jsonl",
+        "taxonomy": "courses/210515/taxonomy.json",
+        "meta": "courses/210515/meta.json"
+      },
+      "sha256": {
+        "questions": "07fa338837052e988bf5bc80f5fad0ccb843034786b3bc694153c4f2cf8c2285",
+        "taxonomy": "e2c03660a83afc3065bfe1b2efc80bfb461ec947c5e36da02520995399b7c8bf",
+        "meta": "3a7fb003de0d40d7a3280a48e1fbf99b2984c512f8c44a86a83755cd7fb51fd2"
+      }
+    },
+    {
+      "code": "210712",
+      "name": "自然语言处理",
+      "name_en": "Natural Language Processing",
+      "department": "计算机科学与技术学院",
+      "category": "professional",
+      "total": 17,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 17
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/210712/questions.jsonl",
+        "taxonomy": "courses/210712/taxonomy.json",
+        "meta": "courses/210712/meta.json"
+      },
+      "sha256": {
+        "questions": "14d26a1dcaef3764a304405ecfa5cb4edd86187900c349d9028735410a5d05de",
+        "taxonomy": "2861354a24358e7bb5d31f69a899f9b8738ef8d8d9b2b9357701d49adedfa65d",
+        "meta": "5efda67fa2e590f6111bb85ec167099e3a8988e4085738252edd35f0a9b2a25c"
+      }
+    },
+    {
+      "code": "AI3002",
+      "name": "人工智能与机器学习基础",
+      "name_en": "Fundamentals of Artificial Intelligence and Machine Learning",
+      "department": "人工智能与数据科学学院",
+      "category": "professional",
+      "total": 18,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 2,
+        "ai": 16
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/AI3002/questions.jsonl",
+        "taxonomy": "courses/AI3002/taxonomy.json",
+        "meta": "courses/AI3002/meta.json"
+      },
+      "sha256": {
+        "questions": "4899d60fff32e4e1878379843f0bf4623d8765f1627402f0309d1333e8ad9e1a",
+        "taxonomy": "6648978922988876fb7ba1142f6a36ceb02f36e832841aa771c4eced8b13ef1f",
+        "meta": "f6e6ea2a8a15f039ef5817f90afafb15665d8dd35b9285768bd1b0a286e86337"
+      }
+    },
+    {
+      "code": "CS4025",
+      "name": "并行计算A",
+      "name_en": "Parallel Computing A",
+      "department": "计算机科学与技术学院",
+      "category": "professional",
+      "total": 2,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 2
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/CS4025/questions.jsonl",
+        "taxonomy": "courses/CS4025/taxonomy.json",
+        "meta": "courses/CS4025/meta.json"
+      },
+      "sha256": {
+        "questions": "2f0f600a53b0547a549bb747869df33ad669344ec8dc160afdbed7f09c2eaa37",
+        "taxonomy": "f85d7e2559ba4a26f8367a639b599e642222fde8bb46bd7973e406a060c5bf83",
+        "meta": "da4cf748c065365f5494b346587f09092b837442315e9f221f6ce2ff06c986eb"
+      }
+    },
+    {
+      "code": "DS2002",
+      "name": "数据库系统概论",
+      "name_en": "Introduction to Database Systems",
+      "department": "人工智能与数据科学学院",
+      "category": "professional",
+      "total": 51,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 51
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/DS2002/questions.jsonl",
+        "taxonomy": "courses/DS2002/taxonomy.json",
+        "meta": "courses/DS2002/meta.json"
+      },
+      "sha256": {
+        "questions": "67e3428dedde37134ead1a7eb6ad66829980fa2d6acd7a621ec0e60f8a78c40e",
+        "taxonomy": "e45d5a39c8ce1c3b6a7fc40247905e03266e96ca6aef030ec67900283ec832d5",
+        "meta": "f82490ce3eb717a4b9f6253b189d7751a1225473ee6b34da40a4edfd18f3b177"
+      }
+    },
+    {
+      "code": "DS3001",
+      "name": "数据分析及实践",
+      "name_en": "Data Analysis and Practice",
+      "department": "人工智能与数据科学学院",
+      "category": "professional",
+      "total": 26,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 1,
+        "ai": 25
+      },
+      "exam_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "paths": {
+        "questions": "courses/DS3001/questions.jsonl",
+        "taxonomy": "courses/DS3001/taxonomy.json",
+        "meta": "courses/DS3001/meta.json"
+      },
+      "sha256": {
+        "questions": "4fb3c6906af987e960438f251b0c8a148e9ca73c88928bb1af631ea77c6cdcb3",
+        "taxonomy": "f6167188a5343ed1798b1d0f2417ac74cd45a1760258f97429611e752e9d0b18",
+        "meta": "c4e68277b79999dadd8ed898c4ae3adadd365087cb5a24e9a0b05501fc936e43"
+      }
+    },
+    {
+      "code": "EE2006A",
+      "name": "信号与系统A",
+      "name_en": "Signals and Systems A",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 113,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 26,
+        "community": 68,
+        "ai": 19
+      },
+      "exam_years": [
+        2012,
+        2016,
+        2017,
+        2018,
+        2020,
+        2022,
+        2023
+      ],
+      "paths": {
+        "questions": "courses/EE2006A/questions.jsonl",
+        "taxonomy": "courses/EE2006A/taxonomy.json",
+        "meta": "courses/EE2006A/meta.json"
+      },
+      "sha256": {
+        "questions": "7e264d6cef373dc27acefb37f971a11adb6082887efd1c64a703d3a06435dd12",
+        "taxonomy": "5d588bb8b10c61946d465b5aca8f5399e777a0548d98e599302c6d477c765ebb",
+        "meta": "547a098a6b79aaa2f44b23745ca7a245948a370bfb9082ee5d06c7e674a902c7"
+      }
+    },
+    {
+      "code": "EE2009",
+      "name": "数字信号处理A",
+      "name_en": "Digital Signal Processing A",
+      "department": "电子工程与信息科学系（信息科学技术学院）",
+      "category": "professional",
+      "total": 66,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 48,
+        "ai": 18
+      },
+      "exam_years": [
+        2020,
+        2021,
+        2023
+      ],
+      "paths": {
+        "questions": "courses/EE2009/questions.jsonl",
+        "taxonomy": "courses/EE2009/taxonomy.json",
+        "meta": "courses/EE2009/meta.json"
+      },
+      "sha256": {
+        "questions": "ba6de776f8d1438db5a0d7e95e904b748c2ce2cefadbf349bd6a711834c6cc36",
+        "taxonomy": "c6a2f714f6d2a7f7dc965a18c5861db31f93b43b41a0840c98f7e19c23f4dfa7",
+        "meta": "0f71322b46eea6192c202c802c48721c4054da00b5b9e0d182786fb417f9a703"
+      }
+    },
+    {
+      "code": "EE3005",
+      "name": "现代通信原理",
+      "name_en": "Modern Communication Principles",
+      "department": "电子工程与信息科学系（信息科学技术学院）",
+      "category": "professional",
+      "total": 5,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 5
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/EE3005/questions.jsonl",
+        "taxonomy": "courses/EE3005/taxonomy.json",
+        "meta": "courses/EE3005/meta.json"
+      },
+      "sha256": {
+        "questions": "e0a26d074a174b46709af1af2753f03587a4cbd7b2a091511c550ba606a195ac",
+        "taxonomy": "56eeb6b86ef43238b1c50135543ed21b7eada9e3509fca443b8fecdab1fdb65c",
+        "meta": "4e63193f2d30838bbf6d437ec4dcae5bf4a16821db5fd995487023ae181b80ae"
+      }
+    },
+    {
+      "code": "EE4011A",
+      "name": "数字图像处理A",
+      "name_en": "Digital Image Processing (A)",
+      "department": "电子工程与信息科学系（信息科学技术学院）",
+      "category": "professional",
+      "total": 37,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 7,
+        "ai": 30
+      },
+      "exam_years": [
+        2013,
+        2015,
+        2025
+      ],
+      "paths": {
+        "questions": "courses/EE4011A/questions.jsonl",
+        "taxonomy": "courses/EE4011A/taxonomy.json",
+        "meta": "courses/EE4011A/meta.json"
+      },
+      "sha256": {
+        "questions": "f8b2ebf4a38ece61b5dcd3c180a2e5a2bc0b29e189754214031309b22f018f9d",
+        "taxonomy": "f5451062230bbe0e7df61455e6a6af47be638a83d33aa7bc7845ddb7fb057379",
+        "meta": "f8a64b1e814d0ce31dd3ebc8bbc78e3fe484378e435b0758ad2e6a9bed84ce72"
+      }
+    },
+    {
+      "code": "MATH3011",
+      "name": "运筹学",
+      "name_en": "Operations Research",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 38,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 21,
+        "ai": 17
+      },
+      "exam_years": [
+        2018,
+        2021,
+        2023,
+        2025
+      ],
+      "paths": {
+        "questions": "courses/MATH3011/questions.jsonl",
+        "taxonomy": "courses/MATH3011/taxonomy.json",
+        "meta": "courses/MATH3011/meta.json"
+      },
+      "sha256": {
+        "questions": "8429d7d7c397b37b212a0c19793f0ede7605986d2ac3d84bfcf0c2c3ee36b8fa",
+        "taxonomy": "6d6c10f0b5e186252c29b97ea53c4a6326f52195c52f439a1ed8c1558d8ddfdb",
+        "meta": "693c252f6bec513362b112e20983c8c4a68713a05d4f75ec79eb4b596d1664ae"
       }
     }
   ]

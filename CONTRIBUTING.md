@@ -2,6 +2,8 @@
 
 欢迎所有中科大同学、校友以及对开放题库感兴趣的开发者加入共建！无论是一道题的符号勘误、补录一套新年份试卷，还是认领一门新课程的录入，都非常有价值。
 
+使用 Agent 时，在 fork 的工作区说「给 `001046` 数值分析补题」即可开始，查源、入库和 PR 流程见 [AGENTS.md](AGENTS.md)。
+
 ## 我们可以一起做什么
 
 - **题目与答案勘误**：修正题干 OCR 误差、LaTeX 排版问题、原卷/社区解答的数学错误。
@@ -27,11 +29,4 @@
 
 ## 提交前本地校验
 
-修改任意 `courses/*` 文件后，同步更新对应 `meta.json` 和根目录 `manifest.json` 中的统计与 SHA-256，然后运行：
-
-```bash
-python scripts/validate.py
-python -m unittest discover -s tests -v
-```
-
-两项全部通过后再提交 PR。
+修改题库后，按 [AGENTS.md 的提交前检查](AGENTS.md#提交前检查)同步统计、运行验证和单测。检查通过后再提交 PR。

@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210002",
+  "nodes": [
+    {
+      "id": "os.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "操作系统概述与硬件保护",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.intro.arch",
+      "parent_id": "os.intro",
+      "level": 2,
+      "name": "操作系统概念、模式切换与中断异常",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.intro.syscall",
+      "parent_id": "os.intro",
+      "level": 2,
+      "name": "特权指令与系统调用",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.proc",
+      "parent_id": null,
+      "level": 1,
+      "name": "进程与线程管理",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.proc.model",
+      "parent_id": "os.proc",
+      "level": 2,
+      "name": "进程状态、PCB 与地址空间",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.proc.thread",
+      "parent_id": "os.proc",
+      "level": 2,
+      "name": "线程模型与用户/内核级线程",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.proc.sched",
+      "parent_id": "os.proc",
+      "level": 2,
+      "name": "CPU 调度算法与性能指标",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.sync",
+      "parent_id": null,
+      "level": 1,
+      "name": "并发、互斥与死锁",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.sync.race",
+      "parent_id": "os.sync",
+      "level": 2,
+      "name": "竞争条件与原子同步原语",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.sync.sem",
+      "parent_id": "os.sync",
+      "level": 2,
+      "name": "信号量与经典同步问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.sync.deadlock",
+      "parent_id": "os.sync",
+      "level": 2,
+      "name": "死锁条件、预防与银行家算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.mem",
+      "parent_id": null,
+      "level": 1,
+      "name": "内存与虚拟存储管理",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.mem.paging",
+      "parent_id": "os.mem",
+      "level": 2,
+      "name": "分页存储、地址转换与多级页表",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.mem.tlb",
+      "parent_id": "os.mem",
+      "level": 2,
+      "name": "快表（TLB）与局部性原理",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.mem.replace",
+      "parent_id": "os.mem",
+      "level": 2,
+      "name": "请求分页与页面置换算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.io_fs",
+      "parent_id": null,
+      "level": 1,
+      "name": "设备与文件系统管理",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.io_fs.disk",
+      "parent_id": "os.io_fs",
+      "level": 2,
+      "name": "磁盘管理与调度算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "os.io_fs.file",
+      "parent_id": "os.io_fs",
+      "level": 2,
+      "name": "文件索引、inode 与目录链接",
+      "chapter_ref": null
+    }
+  ]
+}

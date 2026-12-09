@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210515",
+  "nodes": [
+    {
+      "id": "ec.circuit",
+      "parent_id": null,
+      "level": 1,
+      "name": "电路分析基础",
+      "chapter_ref": "第1章"
+    },
+    {
+      "id": "ec.circuit.kcl",
+      "parent_id": "ec.circuit",
+      "level": 2,
+      "name": "基尔霍夫定律、受控源与等效网络",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.circuit.rc",
+      "parent_id": "ec.circuit",
+      "level": 2,
+      "name": "一阶动态电路与稳态分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.circuit.ac",
+      "parent_id": "ec.circuit",
+      "level": 2,
+      "name": "正弦稳态与相量分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.dev",
+      "parent_id": null,
+      "level": 1,
+      "name": "半导体器件与信号基础",
+      "chapter_ref": "第2章"
+    },
+    {
+      "id": "ec.dev.safety",
+      "parent_id": "ec.dev",
+      "level": 2,
+      "name": "安全用电与模拟/数字信号基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.dev.pn",
+      "parent_id": "ec.dev",
+      "level": 2,
+      "name": "PN 结、击穿与二极管特性",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.dev.bjt_fet",
+      "parent_id": "ec.dev",
+      "level": 2,
+      "name": "BJT 与 FET 工作区及基本特性",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.dev.vbe_mult",
+      "parent_id": "ec.dev",
+      "level": 2,
+      "name": "VBE 倍增器与偏置等效电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.amp",
+      "parent_id": null,
+      "level": 1,
+      "name": "基本放大电路与频率响应",
+      "chapter_ref": "第3章"
+    },
+    {
+      "id": "ec.amp.qpoint",
+      "parent_id": "ec.amp",
+      "level": 2,
+      "name": "静态工作点分析与非线性失真",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.amp.bjt_single",
+      "parent_id": "ec.amp",
+      "level": 2,
+      "name": "BJT 单管放大电路（CE/CC/CB）",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.amp.fet_single",
+      "parent_id": "ec.amp",
+      "level": 2,
+      "name": "FET 放大电路（CS/CD/CG）",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.amp.multi",
+      "parent_id": "ec.amp",
+      "level": 2,
+      "name": "多级放大电路与级联分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.amp.freq",
+      "parent_id": "ec.amp",
+      "level": 2,
+      "name": "放大电路频率响应与截止频率",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.diff",
+      "parent_id": null,
+      "level": 1,
+      "name": "电流源与差分放大电路",
+      "chapter_ref": "第4章"
+    },
+    {
+      "id": "ec.diff.currentsrc",
+      "parent_id": "ec.diff",
+      "level": 2,
+      "name": "镜像/微变/威尔逊电流源",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.diff.pair",
+      "parent_id": "ec.diff",
+      "level": 2,
+      "name": "差分放大电路与共模抑制比",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.diff.active",
+      "parent_id": "ec.diff",
+      "level": 2,
+      "name": "有源负载差分与多级集成电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.fb",
+      "parent_id": null,
+      "level": 1,
+      "name": "放大电路中的反馈",
+      "chapter_ref": "第5章"
+    },
+    {
+      "id": "ec.fb.type",
+      "parent_id": "ec.fb",
+      "level": 2,
+      "name": "反馈存在性、极性与组态判断",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.fb.deep",
+      "parent_id": "ec.fb",
+      "level": 2,
+      "name": "深度负反馈近似估算",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.fb.imp",
+      "parent_id": "ec.fb",
+      "level": 2,
+      "name": "负反馈对输入/输出电阻与带宽的影响",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.oa",
+      "parent_id": null,
+      "level": 1,
+      "name": "集成运放应用与有源滤波",
+      "chapter_ref": "第6章"
+    },
+    {
+      "id": "ec.oa.linear",
+      "parent_id": "ec.oa",
+      "level": 2,
+      "name": "理想运放与比例/加减/T 型运算电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.oa.filter",
+      "parent_id": "ec.oa",
+      "level": 2,
+      "name": "有源滤波器与传递函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.osc",
+      "parent_id": null,
+      "level": 1,
+      "name": "波形发生与自激振荡电路",
+      "chapter_ref": "第7章"
+    },
+    {
+      "id": "ec.osc.rc",
+      "parent_id": "ec.osc",
+      "level": 2,
+      "name": "RC 文氏桥正弦波振荡电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.osc.lc",
+      "parent_id": "ec.osc",
+      "level": 2,
+      "name": "LC 三点式与石英晶体振荡电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.osc.square",
+      "parent_id": "ec.osc",
+      "level": 2,
+      "name": "非正弦波（矩形波）发生电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "ec.power",
+      "parent_id": null,
+      "level": 1,
+      "name": "功率放大电路",
+      "chapter_ref": "第8章"
+    },
+    {
+      "id": "ec.power.ocl_otl",
+      "parent_id": "ec.power",
+      "level": 2,
+      "name": "乙类/甲乙类互补对称 OCL/OTL 功放",
+      "chapter_ref": null
+    }
+  ]
+}

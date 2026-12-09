@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "course_code": "006125",
+  "nodes": [
+    {
+      "id": "it.measure",
+      "parent_id": null,
+      "level": 1,
+      "name": "信息度量与基本性质",
+      "chapter_ref": "Lectures 2–3, 7"
+    },
+    {
+      "id": "it.measure.entropy",
+      "parent_id": "it.measure",
+      "level": 2,
+      "name": "熵、联合熵与条件熵",
+      "chapter_ref": "Lectures 2–3"
+    },
+    {
+      "id": "it.measure.kl_mi",
+      "parent_id": "it.measure",
+      "level": 2,
+      "name": "相对熵、互信息与信息不等式",
+      "chapter_ref": "Lectures 2–3"
+    },
+    {
+      "id": "it.measure.rate",
+      "parent_id": "it.measure",
+      "level": 2,
+      "name": "Fano 不等式与平稳过程熵率",
+      "chapter_ref": "Lecture 3"
+    },
+    {
+      "id": "it.measure.continuous",
+      "parent_id": "it.measure",
+      "level": 2,
+      "name": "连续信源微分熵、最大熵与熵幂不等式",
+      "chapter_ref": "Lecture 7"
+    },
+    {
+      "id": "it.source",
+      "parent_id": null,
+      "level": 1,
+      "name": "信源表示与编码",
+      "chapter_ref": "Lectures 4–5"
+    },
+    {
+      "id": "it.source.lossless",
+      "parent_id": "it.source",
+      "level": 2,
+      "name": "无损压缩、Kraft 不等式与 Huffman 编码",
+      "chapter_ref": "Lecture 5"
+    },
+    {
+      "id": "it.source.rd",
+      "parent_id": "it.source",
+      "level": 2,
+      "name": "率失真理论与有损信源编码",
+      "chapter_ref": "Lecture 4"
+    },
+    {
+      "id": "it.channel",
+      "parent_id": null,
+      "level": 1,
+      "name": "信道传输与高斯系统",
+      "chapter_ref": "Lectures 6, 8"
+    },
+    {
+      "id": "it.channel.dmc",
+      "parent_id": "it.channel",
+      "level": 2,
+      "name": "离散无记忆信道容量与信道编码",
+      "chapter_ref": "Lecture 6"
+    },
+    {
+      "id": "it.channel.gaussian",
+      "parent_id": "it.channel",
+      "level": 2,
+      "name": "高斯信源、高斯信道与注水定理",
+      "chapter_ref": "Lecture 8"
+    },
+    {
+      "id": "it.channel.jscc",
+      "parent_id": "it.channel",
+      "level": 2,
+      "name": "联合信源信道编码与双匹配",
+      "chapter_ref": "Lectures 6, 8"
+    }
+  ]
+}

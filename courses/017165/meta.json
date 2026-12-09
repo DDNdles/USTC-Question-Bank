@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "code": "017165",
+  "name": "时间序列分析B",
+  "name_en": "Time Series Analysis (B)",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学《时间序列分析B》（课号 017165）结构化题库，收录 2018–2020 学年小测验与期末考试试卷 17 题，以及 2026 年课堂小测、作业与习题课整理 11 题，共 28 题（其中 1 题因原整理题面将 AR(p) 误作 ARMA(p,q) 标记隔离），覆盖 11 个二级知识点。",
+  "stats": {
+    "total": 28,
+    "quarantined": 1,
+    "taxonomy_nodes": 15,
+    "by_origin": {
+      "official": 0,
+      "community": 8,
+      "ai": 20
+    },
+    "by_type": {
+      "proof": 5,
+      "solve": 23
+    },
+    "by_difficulty": {
+      "1": 2,
+      "2": 8,
+      "3": 10,
+      "4": 7,
+      "5": 1
+    },
+    "exam_years": [
+      2019,
+      2020,
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "tsb_exams",
+      "count": 17,
+      "rights": "third_party_exam",
+      "description": "2018–2019 夏小测验（10 题）、2018–2019 夏期末（第 2 题）及 2019–2020 夏期末（6 题），合计 17 题"
+    },
+    {
+      "id": "tsb_quizzes_hw",
+      "count": 11,
+      "rights": "third_party_notes",
+      "description": "2026 年课堂小测与作业整理（题目 1–7 及习题课 1–4，共 11 题；其中题目 5 隔离）"
+    }
+  ],
+  "known_notes": [
+    "2018–2019 夏期末考试试卷第 1 题明确标注为“小测第7题”，已与 2018–2019 夏小测验第 7 题合并（id: 017165-exam-2019s-q-07），第 3、4 题仅余主题提纲（“ARMA 模型的预测”“协整 VAR 模型的极大似然估计与协整检验”），无具体题干未收录。",
+    "2018–2019 夏小测验第 1–7 题在原合集中附非官方解答（origin=community），其中第 5 题原合集漏算 2006–2008 年并误将 2009 年点预测写作 0（忽略常数项 100），已独立验算补全与更正；2019–2020 夏期末第五题附同帖手写解答《协整.pdf》（origin=community）。",
+    "2026 年课堂小测与作业整理题目 5 原题面将 Yule-Walker 矩阵等式误写为对一般 ARMA(p,q) 成立（仅对纯 AR(p) 或 k>q 成立），已设置 quality.quarantined=true 并在解答中给出反例与修正。",
+    "同索引下的《金融时间序列分析讲义（2025年春，1247页）》为课程讲义、《hehaha68 实验报告 1–5》无独立题面与原始数据集，均未转写成题目。"
+  ],
+  "files": {
+    "questions": "courses/017165/questions.jsonl",
+    "taxonomy": "courses/017165/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "3ef6846a47140981ea638eb1873778f9ada59a68ee9b6e1c2c742eb599370572",
+    "taxonomy": "5cdf1473f139d83e0d6479586b25f86ad1b79c69741ca5fbaf95f04222c2ddad"
+  }
+}

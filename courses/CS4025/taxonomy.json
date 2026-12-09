@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "course_code": "CS4025",
+  "nodes": [
+    {
+      "id": "pc",
+      "parent_id": null,
+      "level": 1,
+      "name": "并行计算基本模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "pc.speedup",
+      "parent_id": "pc",
+      "level": 2,
+      "name": "加速比与工作量",
+      "chapter_ref": null
+    },
+    {
+      "id": "pc.network",
+      "parent_id": "pc",
+      "level": 2,
+      "name": "互连拓扑",
+      "chapter_ref": null
+    }
+  ]
+}

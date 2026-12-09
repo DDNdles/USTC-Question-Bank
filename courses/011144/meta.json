@@ -7,26 +7,26 @@
   "category": "professional",
   "description": "中国科学技术大学《计算机网络》（课号 011144，含计算机网络B 补充卷）结构化题库，收录 2016–2025 年 12 套期中/期末真题与回忆卷（256 题）、《计算机网络：自顶向下方法（第 7 版）》课后习题官方解答（387 题）以及 2021 秋期末复习补充习题与习题课讲义（90 题）共 733 题，其中 546 题附原书/原卷/讲义官方解答（origin=official）、187 题由模型独立推导与验算。",
   "stats": {
-    "total": 733,
+    "total": 843,
     "quarantined": 2,
     "taxonomy_nodes": 35,
     "by_origin": {
-      "official": 546,
+      "official": 626,
       "community": 0,
-      "ai": 187
+      "ai": 217
     },
     "by_type": {
-      "blank": 49,
-      "multi": 16,
+      "blank": 50,
+      "multi": 20,
       "proof": 21,
-      "single": 119,
-      "solve": 528
+      "single": 141,
+      "solve": 611
     },
     "by_difficulty": {
-      "1": 32,
-      "2": 210,
-      "3": 296,
-      "4": 155,
+      "1": 66,
+      "2": 266,
+      "3": 313,
+      "4": 158,
       "5": 40
     },
     "exam_years": [
@@ -35,13 +35,14 @@
       2019,
       2020,
       2021,
-      2022
+      2022,
+      2024
     ]
   },
   "batches": [
     {
       "id": "cn_exams",
-      "count": 256,
+      "count": 285,
       "rights": "third_party_exam",
       "description": "2016–2025 年计算机网络及计算机网络B 12 套期中/期末真题与回忆卷（256 题）"
     },
@@ -53,7 +54,7 @@
     },
     {
       "id": "cn_drill",
-      "count": 90,
+      "count": 171,
       "rights": "third_party_notes",
       "description": "2021 秋期末复习补充习题与计算机网络习题课讲义（90 题）"
     }
@@ -67,7 +68,7 @@
     "taxonomy": "courses/011144/taxonomy.json"
   },
   "sha256": {
-    "questions": "536c4cbc6221220b5e59275e23cb0a71a0e663913fbaea692cde643634d3f8c9",
+    "questions": "2dd70e972c33b8133f97597e04682455be128483d1ad0214acc08c17d96fa311",
     "taxonomy": "e400ea97e6b604b1de6fa4c04e510cb5f17a818673ffc3ec605ceefcd3d570c6"
   }
 }

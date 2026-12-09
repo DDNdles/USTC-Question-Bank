@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "course_code": "EE3005",
+  "nodes": [
+    {
+      "id": "ee3005.lab",
+      "parent_id": null,
+      "level": 1,
+      "name": "实验：调制解调与同步",
+      "chapter_ref": "实验指导书"
+    },
+    {
+      "id": "ee3005.lab.quadrature",
+      "parent_id": "ee3005.lab",
+      "level": 2,
+      "name": "正交调制与 I/Q 两路信号",
+      "chapter_ref": null
+    },
+    {
+      "id": "ee3005.lab.fsk",
+      "parent_id": "ee3005.lab",
+      "level": 2,
+      "name": "FSK 的相位连续性",
+      "chapter_ref": null
+    },
+    {
+      "id": "ee3005.lab.sync",
+      "parent_id": "ee3005.lab",
+      "level": 2,
+      "name": "位同步与定时抖动",
+      "chapter_ref": null
+    },
+    {
+      "id": "ee3005.lab.pcm",
+      "parent_id": "ee3005.lab",
+      "level": 2,
+      "name": "13 折线 A 律 PCM 编码与量化",
+      "chapter_ref": null
+    }
+  ]
+}

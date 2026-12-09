@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "course_code": "EE2006A",
+  "nodes": [
+    {
+      "id": "sig.c1",
+      "parent_id": null,
+      "level": 1,
+      "name": "信号与系统的基本概念",
+      "chapter_ref": "第1章"
+    },
+    {
+      "id": "sig.c1.signal_ops",
+      "parent_id": "sig.c1",
+      "level": 2,
+      "name": "信号表示、基本信号与时域变换（微分、积分、差分、累加）",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c1.energy_power",
+      "parent_id": "sig.c1",
+      "level": 2,
+      "name": "周期性判定与能量/功率信号计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c1.system_props",
+      "parent_id": "sig.c1",
+      "level": 2,
+      "name": "系统基本性质（记忆、线性、时不变、因果、稳定、可逆）",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c2",
+      "parent_id": null,
+      "level": 1,
+      "name": "LTI 系统的时域分析",
+      "chapter_ref": "第2章"
+    },
+    {
+      "id": "sig.c2.impulse_conv",
+      "parent_id": "sig.c2",
+      "level": 2,
+      "name": "单位冲激/脉冲响应、卷积积分与卷积和",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c2.corr",
+      "parent_id": "sig.c2",
+      "level": 2,
+      "name": "相关函数与信号相关性（自相关、互相关、相关定理）",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c2.diff_eq",
+      "parent_id": "sig.c2",
+      "level": 2,
+      "name": "微分/差分方程的时域求解（零输入、零状态、递推）",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c2.block_diagram",
+      "parent_id": "sig.c2",
+      "level": 2,
+      "name": "LTI 系统的框图与基本单元实现（直接、规范、级联、并联）",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c3",
+      "parent_id": null,
+      "level": 1,
+      "name": "傅里叶分析与频域分析",
+      "chapter_ref": "第3-4章"
+    },
+    {
+      "id": "sig.c3.fs",
+      "parent_id": "sig.c3",
+      "level": 2,
+      "name": "周期信号的傅里叶级数、特征函数与帕塞瓦尔定理",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c3.cft",
+      "parent_id": "sig.c3",
+      "level": 2,
+      "name": "连续时间傅里叶变换（CFT）及其性质",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c3.dtft",
+      "parent_id": "sig.c3",
+      "level": 2,
+      "name": "离散时间傅里叶变换（DTFT）及其性质",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c3.dft",
+      "parent_id": "sig.c3",
+      "level": 2,
+      "name": "离散傅里叶变换（DFT）与频域采样",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c3.freq_resp",
+      "parent_id": "sig.c3",
+      "level": 2,
+      "name": "LTI 系统的频率响应、滤波器特性与功率/稳态传输",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c4",
+      "parent_id": null,
+      "level": 1,
+      "name": "采样、调制与系统复频域分析",
+      "chapter_ref": "第5-7章"
+    },
+    {
+      "id": "sig.c4.sampling_mod",
+      "parent_id": "sig.c4",
+      "level": 2,
+      "name": "连续时间采样定理、奈奎斯特率与调制解调",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c4.laplace",
+      "parent_id": "sig.c4",
+      "level": 2,
+      "name": "拉普拉斯变换、ROC、初/终值定理与连续系统函数 H(s)",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c4.z_transform",
+      "parent_id": "sig.c4",
+      "level": 2,
+      "name": "Z 变换、ROC、初/终值定理与离散系统函数 H(z)",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.c4.system_func",
+      "parent_id": "sig.c4",
+      "level": 2,
+      "name": "零极点分析、最小相位/全通分解、反馈与电路系统",
+      "chapter_ref": null
+    }
+  ]
+}

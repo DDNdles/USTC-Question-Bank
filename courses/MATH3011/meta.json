@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "code": "MATH3011",
+  "name": "运筹学",
+  "name_en": "Operations Research",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学《运筹学》（MATH3011）结构化题库，收录 2025 秋期末完整卷、2023 秋期中小测、2021 秋期末回忆稿及公开习题课讲义中的可独立核对题目。",
+  "batches": [
+    {
+      "id": "or_2021f_recall",
+      "rights": "third_party_exam",
+      "description": "2021–2022 学年第一学期期末学生回忆稿，按原题号录入条件充分的部分；不是原卷。",
+      "count": 3
+    },
+    {
+      "id": "or_2025f_final",
+      "rights": "third_party_exam",
+      "description": "2025 秋运筹学期末考试 6 页完整卷（icourse #review-99460）；原卷无标答，均经独立求解与 Python/SciPy 数值验算。",
+      "count": 10
+    },
+    {
+      "id": "or_2023f_quiz",
+      "rights": "third_party_exam",
+      "description": "运筹学期中小测 2 页完整卷（icourse #review-72634，原帖学期标签 2023 秋）；原卷无标答，均经独立求解与验算。",
+      "count": 3
+    },
+    {
+      "id": "or_ch1_homework",
+      "rights": "third_party_notes",
+      "description": "运筹学第一章习题解答（2018-10-25，guidongnan 仓库作业/习题资料）；跳过第 5 题（原件缺失第二条约束右端项）。",
+      "count": 6
+    },
+    {
+      "id": "or_hw4_constrained",
+      "rights": "third_party_notes",
+      "description": "约束优化习题讲义（2021-06-03，guidongnan 仓库“第四次作业.pdf”）；跳过依赖未收录教材编号公式 (124)(125) 的 Exercise 4。",
+      "count": 4
+    },
+    {
+      "id": "or_recital2_net_dp",
+      "rights": "third_party_notes",
+      "description": "第二次习题课讲义（网络流与动态规划，guidongnan 仓库）；跳过依赖未定义公式 (63) 的 Exercise 2.3。",
+      "count": 5
+    },
+    {
+      "id": "or_recital3_ucp",
+      "rights": "third_party_notes",
+      "description": "第三次习题课讲义（线搜索、牛顿/拟牛顿、共轭梯度与折线法，guidongnan 仓库）。",
+      "count": 7
+    }
+  ],
+  "known_notes": [
+    "2021 回忆稿第 1 题明确缺原始数值；第 2、3 题原表述缺必要条件，不据回忆补造原卷；第 4、6 题明确写出标准光滑与正则性条件。",
+    "非索引出版教材 opt_for_data.pdf（Wright & Recht）、纯收敛性定理讲义 recital_v1.pdf 及无独立封闭题面的 3 份课程实验报告未录入题库。",
+    "ch1_sol.pdf 第 2 题原件手写解答误将约束 x1+x2<=8 写为 x1+2x2+x3=8，题库按原题面重新求解并标注 origin=ai。"
+  ],
+  "stats": {
+    "total": 38,
+    "quarantined": 0,
+    "taxonomy_nodes": 20,
+    "by_origin": {
+      "official": 0,
+      "community": 21,
+      "ai": 17
+    },
+    "by_type": {
+      "proof": 19,
+      "single": 5,
+      "solve": 14
+    },
+    "by_difficulty": {
+      "1": 2,
+      "2": 8,
+      "3": 12,
+      "4": 14,
+      "5": 2
+    },
+    "exam_years": [
+      2018,
+      2021,
+      2023,
+      2025
+    ]
+  },
+  "files": {
+    "questions": "courses/MATH3011/questions.jsonl",
+    "taxonomy": "courses/MATH3011/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "8429d7d7c397b37b212a0c19793f0ede7605986d2ac3d84bfcf0c2c3ee36b8fa",
+    "taxonomy": "6d6c10f0b5e186252c29b97ea53c4a6326f52195c52f439a1ed8c1558d8ddfdb"
+  }
+}
