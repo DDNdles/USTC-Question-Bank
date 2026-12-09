@@ -4,11 +4,27 @@ on:
   push:
     branches: [main]
     tags: ["v*"]
+  workflow_call:
+    inputs:
+      release_tag:
+        description: "Optional tag to mirror Release assets & notes"
+        required: false
+        default: ""
+        type: string
   workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Optional tag to mirror Release assets & notes"
+        required: false
+        default: ""
+        type: string
 
 concurrency:
   group: mirror-ustc-gitlab
   cancel-in-progress: false
+
+permissions:
+  contents: read
 
 jobs:
   mirror:
@@ -33,3 +49,54 @@ jobs:
           git -c "http.https://git.ustc.edu.cn/.extraHeader=Authorization: Basic ${AUTH}" \
             push https://git.ustc.edu.cn/zzl_stella05/USTC-Question-Bank.git \
             refs/remotes/origin/main:refs/heads/main "+refs/tags/*:refs/tags/*"
+
+      - name: Resolve mirror tag
+        id: taginfo
+        run: |
+          TAG="${{ inputs.release_tag }}"
+          if [ -z "$TAG" ] && [ "${{ github.ref_type }}" = "tag" ]; then
+            TAG="${{ github.ref_name }}"
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build release assets for GitLab Release
+        if: ${{ steps.taginfo.outputs.tag != '' && secrets.USTC_GITLAB_TOKEN != '' }}
+        env:
+          TAG: ${{ steps.taginfo.outputs.tag }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git checkout "$TAG"
+          python -m pip install --quiet build
+          rm -rf dist
+          mkdir -p dist
+          python scripts/build_sqlite.py -o dist/ustc-question-bank.sqlite
+          python -m build --outdir dist
+          (cd dist && sha256sum ustc-question-bank.sqlite *.whl *.tar.gz > SHA256SUMS.txt)
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json body -q .body > /tmp/gitlab_release_notes.md || true
+
+      - name: Sync GitLab project description and Release assets
+        env:
+          USTC_GITLAB_TOKEN: ${{ secrets.USTC_GITLAB_TOKEN }}
+          TAG: ${{ steps.taginfo.outputs.tag }}
+        run: |
+          if [ -z "$USTC_GITLAB_TOKEN" ]; then
+            exit 0
+          fi
+          if [ -n "$TAG" ]; then
+            NOTES_ARG=""
+            if [ -s /tmp/gitlab_release_notes.md ]; then
+              NOTES_ARG="--notes-file /tmp/gitlab_release_notes.md"
+            fi
+            python scripts/sync_gitlab_release.py \
+              --tag "$TAG" \
+              --assets-dir dist \
+              --github-repo-url "https://github.com/${GITHUB_REPOSITORY}" \
+              $NOTES_ARG
+          else
+            python scripts/sync_gitlab_release.py \
+              --github-repo-url "https://github.com/${GITHUB_REPOSITORY}"
+          fi

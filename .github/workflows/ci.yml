@@ -5,21 +5,69 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Validate datasets, taxonomy, checksums, and assets
-        run: python scripts/validate.py
+      - name: Run dataset validation, sync check, unit tests, and SQLite smoke build
+        id: checks
+        env:
+          BASE_REF: ${{ github.base_ref }}
+          IS_PR: ${{ github.event_name == 'pull_request' }}
+          PR_NUMBER: ${{ github.event.pull_request.number || 0 }}
+        run: |
+          set +e
+          python scripts/validate.py
+          VALIDATE_RC=$?
 
-      - name: Run Python library tests
-        run: python -m unittest discover -s tests -v
+          python scripts/sync_bank.py --check
+          SYNC_RC=$?
 
-      - name: Smoke test SQLite FTS5 build
-        run: python scripts/build_sqlite.py -o dist/ustc-question-bank.sqlite
+          python -m unittest discover -s tests -v
+          TEST_RC=$?
+
+          python scripts/build_sqlite.py -o dist/ustc-question-bank.sqlite
+          SQLITE_RC=$?
+          set -e
+
+          if [ "$IS_PR" = "true" ]; then
+            git fetch origin "$BASE_REF" --depth=50 || true
+            python scripts/pr_summary.py \
+              --base "origin/${BASE_REF}" \
+              --head HEAD \
+              --pr-number "$PR_NUMBER" \
+              --validate-rc "$VALIDATE_RC" \
+              --sync-rc "$SYNC_RC" \
+              --test-rc "$TEST_RC" \
+              --sqlite-rc "$SQLITE_RC" \
+              --out-md dist/pr_summary.md \
+              --out-meta dist/pr_meta.json
+            cat dist/pr_summary.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+          if [ "$VALIDATE_RC" -ne 0 ] || [ "$SYNC_RC" -ne 0 ] || [ "$TEST_RC" -ne 0 ] || [ "$SQLITE_RC" -ne 0 ]; then
+            echo "::error::Checks failed (validate=$VALIDATE_RC, sync=$SYNC_RC, test=$TEST_RC, sqlite=$SQLITE_RC)"
+            exit 1
+          fi
+
+      - name: Upload PR summary artifact
+        if: ${{ always() && github.event_name == 'pull_request' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: pr-summary
+          path: |
+            dist/pr_summary.md
+            dist/pr_meta.json
+          if-no-files-found: ignore
+          retention-days: 3

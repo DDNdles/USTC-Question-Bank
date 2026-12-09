@@ -1,0 +1,228 @@
+name: Release Question Bank
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version bump (patch, minor, major) or explicit X.Y.Z"
+        required: true
+        default: "patch"
+        type: string
+      release_notes:
+        description: "Optional custom Release Notes (auto-generated if blank)"
+        required: false
+        default: ""
+        type: string
+      update_readme:
+        description: "Update README.md course summary table"
+        required: false
+        default: true
+        type: boolean
+      sync_gitlab:
+        description: "Mirror commit, tag, description, and Release assets to USTC GitLab"
+        required: false
+        default: true
+        type: boolean
+  push:
+    tags:
+      - "v[0-9]+.[0-9]+.[0-9]+*"
+
+concurrency:
+  group: release-question-bank
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  prepare_and_release:
+    runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.meta.outputs.tag }}
+    steps:
+      - name: Checkout full history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install release build dependencies
+        run: python -m pip install --quiet fonttools build
+
+      - name: Cache open-source hero fonts
+        if: ${{ github.event_name == 'workflow_dispatch' }}
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/ustc-qbank-fonts
+          key: hero-fonts-v1
+
+      - name: Ensure open-source hero fonts
+        if: ${{ github.event_name == 'workflow_dispatch' }}
+        env:
+          FONT_DIR: ${{ runner.temp }}/ustc-qbank-fonts
+        run: |
+          mkdir -p "$FONT_DIR"
+          fetch_if_missing() {
+            local fname="$1"
+            local url="$2"
+            if [ ! -s "$FONT_DIR/$fname" ]; then
+              echo "Downloading $fname ..."
+              curl -fsSL --retry 3 "$url" -o "$FONT_DIR/$fname"
+            fi
+          }
+          fetch_if_missing "NotoSans-Regular.ttf" "https://github.com/notofonts/noto-fonts/raw/main/hinted/ttf/NotoSans/NotoSans-Regular.ttf"
+          fetch_if_missing "NotoSans-Bold.ttf" "https://github.com/notofonts/noto-fonts/raw/main/hinted/ttf/NotoSans/NotoSans-Bold.ttf"
+          fetch_if_missing "SourceCodePro-Regular.ttf" "https://github.com/adobe-fonts/source-code-pro/raw/release/TTF/SourceCodePro-Regular.ttf"
+          fetch_if_missing "SourceCodePro-Bold.ttf" "https://github.com/adobe-fonts/source-code-pro/raw/release/TTF/SourceCodePro-Bold.ttf"
+          fetch_if_missing "NotoSansCJKsc-VF.ttf" "https://github.com/notofonts/noto-cjk/raw/main/Sans/Variable/TTF/NotoSansCJKsc-VF.ttf"
+
+      - name: Bump version, sync metadata, and render hero SVGs
+        id: bump
+        if: ${{ github.event_name == 'workflow_dispatch' }}
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+          UPDATE_README: ${{ inputs.update_readme }}
+          USTC_QBANK_FONT_DIR: ${{ runner.temp }}/ustc-qbank-fonts
+        run: |
+          PREV_TAG=$(git describe --tags --abbrev=0 --match 'v*' 2>/dev/null || echo "")
+          echo "prev_tag=$PREV_TAG" >> "$GITHUB_OUTPUT"
+
+          README_FLAG=""
+          if [ "$UPDATE_README" = "true" ]; then
+            README_FLAG="--update-readme"
+          fi
+          python scripts/sync_bank.py \
+            --version "$INPUT_VERSION" \
+            --updated-at today \
+            $README_FLAG \
+            --json > /tmp/sync_res.json
+          cat /tmp/sync_res.json
+
+          NEW_VER=$(python -c "import json; print(json.load(open('/tmp/sync_res.json'))['version'])")
+          echo "new_tag=v${NEW_VER}" >> "$GITHUB_OUTPUT"
+
+          python scripts/render_hero.py
+
+      - name: Validate datasets and run tests
+        run: |
+          python scripts/validate.py
+          python -m unittest discover -s tests -v
+
+      - name: Commit version bump and push tag
+        if: ${{ github.event_name == 'workflow_dispatch' }}
+        env:
+          NEW_TAG: ${{ steps.bump.outputs.new_tag }}
+        run: |
+          if git rev-parse "$NEW_TAG" >/dev/null 2>&1; then
+            echo "::error::Tag $NEW_TAG already exists!"
+            exit 1
+          fi
+          META_JSON=$(python -c "import json; m=json.load(open('manifest.json', encoding='utf-8')); print(m['stats']['courses'], format(m['stats']['questions'], ','))")
+          COURSES_N=$(echo "$META_JSON" | awk '{print $1}')
+          QUESTIONS_N=$(echo "$META_JSON" | awk '{print $2}')
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add manifest.json README.md .github/assets/hero.svg .github/assets/hero-dark.svg courses/*/meta.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Release ${NEW_TAG} (${COURSES_N} courses, ${QUESTIONS_N} questions)"
+            git push origin HEAD:main
+          fi
+
+          git tag -a "$NEW_TAG" -m "Release ${NEW_TAG} (${COURSES_N} courses, ${QUESTIONS_N} questions)"
+          git push origin "$NEW_TAG"
+
+      - name: Resolve release metadata and build distribution artifacts
+        id: meta
+        env:
+          DISPATCH_TAG: ${{ steps.bump.outputs.new_tag }}
+          PREV_TAG: ${{ steps.bump.outputs.prev_tag }}
+          CUSTOM_NOTES: ${{ inputs.release_notes }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            TAG="$DISPATCH_TAG"
+          else
+            TAG="${GITHUB_REF_NAME}"
+            PREV_TAG=$(git describe --tags --abbrev=0 --match 'v*' "${TAG}^" 2>/dev/null || echo "")
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+          rm -rf dist
+          mkdir -p dist
+          python scripts/build_sqlite.py -o dist/ustc-question-bank.sqlite
+          python -m build --outdir dist
+          (cd dist && sha256sum ustc-question-bank.sqlite *.whl *.tar.gz > SHA256SUMS.txt)
+          cat dist/SHA256SUMS.txt
+
+          python - <<'PY'
+          import json, os, pathlib, subprocess
+
+          tag = os.environ.get("DISPATCH_TAG") or os.environ.get("GITHUB_REF_NAME")
+          prev = os.environ.get("PREV_TAG", "").strip()
+          custom = os.environ.get("CUSTOM_NOTES", "").strip()
+          m = json.loads(pathlib.Path("manifest.json").read_text(encoding="utf-8"))
+          st = m["stats"]
+          by_orig = st["by_origin"]
+          sums = pathlib.Path("dist/SHA256SUMS.txt").read_text(encoding="utf-8").strip()
+
+          if custom:
+              notes = custom
+          else:
+              diff_summary = ""
+              if prev:
+                  out = subprocess.check_output(
+                      ["git", "diff", "--stat", f"{prev}..{tag}", "--", "courses/"],
+                      text=True,
+                      encoding="utf-8",
+                      errors="replace",
+                  ).strip()
+                  if out:
+                      diff_summary = f"### 课程数据变更（`{prev}..{tag}`）\n```text\n{out}\n```\n"
+              notes = (
+                  f"## Release {tag}\n\n"
+                  f"- **全库总计**：`{st['courses']}` courses / `{st['questions']:,}` questions"
+                  f"（`official={by_orig['official']:,}`, `community={by_orig['community']:,}`, "
+                  f"`ai={by_orig['ai']:,}`, `quarantined={st['quarantined']:,}`）\n"
+                  f"- **更新日期**：`{m['updated_at']}`\n\n"
+                  f"{diff_summary}"
+                  f"### 产物校验（`SHA256SUMS.txt`）\n```text\n{sums}\n```\n"
+              )
+          pathlib.Path("/tmp/release_notes.md").write_text(notes, encoding="utf-8")
+          PY
+
+      - name: Update GitHub repository description and publish Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_ADMIN_TOKEN: ${{ secrets.GH_PAT }}
+          TAG: ${{ steps.meta.outputs.tag }}
+        run: |
+          DESC=$(python -c "import json; m=json.load(open('manifest.json', encoding='utf-8')); print(f'中国科学技术大学本科课程结构化题库底座（USTC Question Bank）：Markdown + LaTeX 题干与分步解析、知识点树与可信分级（{m[\"stats\"][\"courses\"]} courses, {m[\"stats\"][\"questions\"]:,} questions）')")
+          TITLE=$(python -c "import json, os; m=json.load(open('manifest.json', encoding='utf-8')); print(f'{os.environ[\"TAG\"]} ({m[\"stats\"][\"courses\"]} courses, {m[\"stats\"][\"questions\"]:,} questions)')")
+          if [ -n "$GH_ADMIN_TOKEN" ]; then
+            GH_TOKEN="$GH_ADMIN_TOKEN" gh repo edit "$GITHUB_REPOSITORY" --description "$DESC"
+          else
+            gh repo edit "$GITHUB_REPOSITORY" --description "$DESC" || echo "::warning::Skipping GitHub repository description update (set GH_PAT secret if GITHUB_TOKEN lacks administration:write)."
+          fi
+
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --title "$TITLE" --notes-file /tmp/release_notes.md --draft=false
+            gh release upload "$TAG" dist/ustc-question-bank.sqlite dist/*.whl dist/*.tar.gz dist/SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create "$TAG" dist/ustc-question-bank.sqlite dist/*.whl dist/*.tar.gz dist/SHA256SUMS.txt \
+              --repo "$GITHUB_REPOSITORY" \
+              --title "$TITLE" \
+              --notes-file /tmp/release_notes.md
+          fi
+
+  mirror_gitlab:
+    needs: prepare_and_release
+    if: ${{ needs.prepare_and_release.result == 'success' && (github.event_name == 'push' || inputs.sync_gitlab) }}
+    uses: ./.github/workflows/mirror-ustc-gitlab.yml
+    with:
+      release_tag: ${{ needs.prepare_and_release.outputs.tag }}
+    secrets: inherit

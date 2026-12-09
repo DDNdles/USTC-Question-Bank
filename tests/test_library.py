@@ -20,205 +20,25 @@ class TestQuestionBank(unittest.TestCase):
         cls.bank = QuestionBank(ROOT)
 
     def test_courses_and_totals(self) -> None:
+        manifest_courses = self.bank.manifest["courses"]
+        self.assertGreaterEqual(len(manifest_courses), 96)
+        self.assertEqual(self.bank.course_codes, [c["code"] for c in manifest_courses])
+        for entry in manifest_courses:
+            cb = self.bank[entry["code"]]
+            self.assertEqual(len(cb), entry["total"], entry["code"])
+            self.assertEqual(
+                len(cb.query(exclude_quarantined=True)),
+                entry["total"] - entry["quarantined"],
+                entry["code"],
+            )
+        expected_total = self.bank.manifest["stats"]["questions"]
+        expected_quar = self.bank.manifest["stats"]["quarantined"]
+        self.assertGreaterEqual(expected_total, 32815)
+        self.assertEqual(len(self.bank.all_questions()), expected_total)
         self.assertEqual(
-            self.bank.course_codes,
-            [
-                "001548",
-                "MATH1006",
-                "MATH1007",
-                "MATH1009",
-                "CS1003",
-                "PHYS1001A",
-                "PHYS1002A",
-                "PHYS1004A",
-                "210070",
-                "STAT2002",
-                "PHYS1003A",
-                "210050",
-                "023181",
-                "EE2003",
-                "MATH1001",
-                "MATH1002",
-                "PHYS1001B",
-                "PHYS1002B",
-                "MATH1004",
-                "MATH1005",
-                "MATH1010",
-                "PHYS1004H",
-                "PHYS1004C",
-                "PHYS1004B",
-                "PHYS1001H",
-                "019161",
-                "019163",
-                "019165",
-                "019166",
-                "CS1003L",
-                "CS1002A",
-                "MARX1012",
-                "229001",
-                "MATH1003",
-                "MATH1008",
-                "PHYS1005A",
-                "PHYS1005B",
-                "PHYS1003B",
-                "MARX1011",
-                "MARX1010",
-                "MARX1013",
-                "MARX1014",
-                "009501",
-                "PHYS1010",
-                "019011",
-                "019012",
-                "019047",
-                "022392",
-                "022057",
-                "001506",
-                "001505",
-                "MATH3008",
-                "MATH3002",
-                "MATH3007",
-                "MATH3001",
-                "017063",
-                "017129",
-                "001101",
-                "001122",
-                "MATH2004",
-                "011103",
-                "210045",
-                "MATH2003",
-                "MATH2001",
-                "011146",
-                "022148",
-                "022062",
-                "MATH3004",
-                "MATH3003",
-                "MATH3009",
-                "MATH3010",
-                "017144",
-                "010214",
-                "010177",
-                "CS2002",
-                "011144",
-                "011174",
-                "011145",
-                "011163",
-                "010159",
-                "010196",
-                "010205",
-                "010197",
-                "011147",
-                "011119",
-                "011186",
-                "011705",
-                "002001",
-                "022012",
-                "004040",
-                "006174",
-                "022171",
-                "022075",
-                "022007",
-                "022169",
-                "022166",
-            ],
+            len(self.bank.all_questions(exclude_quarantined=True)),
+            expected_total - expected_quar,
         )
-        self.assertEqual(len(self.bank["001548"]), 571)
-        self.assertEqual(len(self.bank["MATH1006"]), 554)
-        self.assertEqual(len(self.bank["MATH1007"]), 569)
-        self.assertEqual(len(self.bank["MATH1009"]), 885)
-        self.assertEqual(len(self.bank["CS1003"]), 1533)
-        self.assertEqual(len(self.bank["PHYS1001A"]), 253)
-        self.assertEqual(len(self.bank["PHYS1002A"]), 351)
-        self.assertEqual(len(self.bank["PHYS1004A"]), 121)
-        self.assertEqual(len(self.bank["210070"]), 347)
-        self.assertEqual(len(self.bank["STAT2002"]), 431)
-        self.assertEqual(len(self.bank["PHYS1003A"]), 228)
-        self.assertEqual(len(self.bank["210050"]), 512)
-        self.assertEqual(len(self.bank["023181"]), 407)
-        self.assertEqual(len(self.bank["EE2003"]), 505)
-        self.assertEqual(len(self.bank["MATH1001"]), 169)
-        self.assertEqual(len(self.bank["MATH1002"]), 299)
-        self.assertEqual(len(self.bank["PHYS1001B"]), 379)
-        self.assertEqual(len(self.bank["PHYS1002B"]), 276)
-        self.assertEqual(len(self.bank["MATH1004"]), 171)
-        self.assertEqual(len(self.bank["MATH1005"]), 166)
-        self.assertEqual(len(self.bank["MATH1010"]), 131)
-        self.assertEqual(len(self.bank["PHYS1004H"]), 131)
-        self.assertEqual(len(self.bank["PHYS1004C"]), 151)
-        self.assertEqual(len(self.bank["PHYS1004B"]), 151)
-        self.assertEqual(len(self.bank["PHYS1001H"]), 78)
-        self.assertEqual(len(self.bank["019161"]), 132)
-        self.assertEqual(len(self.bank["019163"]), 86)
-        self.assertEqual(len(self.bank["019165"]), 328)
-        self.assertEqual(len(self.bank["019166"]), 252)
-        self.assertEqual(len(self.bank["CS1003L"]), 191)
-        self.assertEqual(len(self.bank["CS1002A"]), 232)
-        self.assertEqual(len(self.bank["MARX1012"]), 1227)
-        self.assertEqual(len(self.bank["229001"]), 431)
-        self.assertEqual(len(self.bank["MATH1003"]), 247)
-        self.assertEqual(len(self.bank["MATH1008"]), 270)
-        self.assertEqual(len(self.bank["PHYS1005A"]), 165)
-        self.assertEqual(len(self.bank["PHYS1005B"]), 156)
-        self.assertEqual(len(self.bank["PHYS1003B"]), 147)
-        self.assertEqual(len(self.bank["MARX1011"]), 511)
-        self.assertEqual(len(self.bank["MARX1010"]), 1106)
-        self.assertEqual(len(self.bank["MARX1013"]), 681)
-        self.assertEqual(len(self.bank["MARX1014"]), 285)
-        self.assertEqual(len(self.bank["009501"]), 236)
-        self.assertEqual(len(self.bank["PHYS1010"]), 716)
-        self.assertEqual(len(self.bank["019011"]), 1559)
-        self.assertEqual(len(self.bank["019012"]), 99)
-        self.assertEqual(len(self.bank["019047"]), 193)
-        self.assertEqual(len(self.bank["022392"]), 293)
-        self.assertEqual(len(self.bank["022057"]), 198)
-        self.assertEqual(len(self.bank["001506"]), 182)
-        self.assertEqual(len(self.bank["001505"]), 173)
-        self.assertEqual(len(self.bank["MATH3008"]), 305)
-        self.assertEqual(len(self.bank["MATH3002"]), 239)
-        self.assertEqual(len(self.bank["MATH3007"]), 241)
-        self.assertEqual(len(self.bank["MATH3001"]), 255)
-        self.assertEqual(len(self.bank["017063"]), 84)
-        self.assertEqual(len(self.bank["017129"]), 204)
-        self.assertEqual(len(self.bank["001101"]), 141)
-        self.assertEqual(len(self.bank["001122"]), 103)
-        self.assertEqual(len(self.bank["MATH2004"]), 241)
-        self.assertEqual(len(self.bank["011103"]), 120)
-        self.assertEqual(len(self.bank["210045"]), 140)
-        self.assertEqual(len(self.bank["MATH2003"]), 67)
-        self.assertEqual(len(self.bank["MATH2001"]), 556)
-        self.assertEqual(len(self.bank["011146"]), 340)
-        self.assertEqual(len(self.bank["022148"]), 687)
-        self.assertEqual(len(self.bank["022062"]), 306)
-        self.assertEqual(len(self.bank["MATH3004"]), 293)
-        self.assertEqual(len(self.bank["MATH3003"]), 196)
-        self.assertEqual(len(self.bank["MATH3009"]), 497)
-        self.assertEqual(len(self.bank["MATH3010"]), 66)
-        self.assertEqual(len(self.bank["017144"]), 748)
-        self.assertEqual(len(self.bank["010214"]), 394)
-        self.assertEqual(len(self.bank["010177"]), 157)
-        self.assertEqual(len(self.bank["CS2002"]), 403)
-        self.assertEqual(len(self.bank["011144"]), 733)
-        self.assertEqual(len(self.bank["011174"]), 426)
-        self.assertEqual(len(self.bank["011145"]), 1238)
-        self.assertEqual(len(self.bank["011163"]), 226)
-        self.assertEqual(len(self.bank["010159"]), 853)
-        self.assertEqual(len(self.bank["010196"]), 220)
-        self.assertEqual(len(self.bank["010205"]), 95)
-        self.assertEqual(len(self.bank["010197"]), 152)
-        self.assertEqual(len(self.bank["011147"]), 177)
-        self.assertEqual(len(self.bank["011119"]), 556)
-        self.assertEqual(len(self.bank["011186"]), 330)
-        self.assertEqual(len(self.bank["011705"]), 286)
-        self.assertEqual(len(self.bank["002001"]), 248)
-        self.assertEqual(len(self.bank["022012"]), 57)
-        self.assertEqual(len(self.bank["004040"]), 336)
-        self.assertEqual(len(self.bank["006174"]), 232)
-        self.assertEqual(len(self.bank["022171"]), 58)
-        self.assertEqual(len(self.bank["022075"]), 14)
-        self.assertEqual(len(self.bank["022007"]), 20)
-        self.assertEqual(len(self.bank["022169"]), 13)
-        self.assertEqual(len(self.bank["022166"]), 297)
-        self.assertEqual(len(self.bank.all_questions()), 32815)
-        self.assertEqual(len(self.bank.all_questions(exclude_quarantined=True)), 32653)
 
     def test_lookup_by_id(self) -> None:
         q = self.bank.get("MATH1006-tb-1.1.1")
@@ -547,7 +367,7 @@ class TestQuestionBank(unittest.TestCase):
         phys = self.bank["PHYS1001A"]
         with_figs = phys.query(has_figures=True, exclude_quarantined=False)
         self.assertEqual(len(with_figs), 86)
-        self.assertEqual(len(phys.query(has_figures=True)), 86)
+        self.assertEqual(len(phys.query(has_figures=True)), sum(1 for q in with_figs if not q.quarantined))
         for q in with_figs:
             for fg in (*q.stem_figures, *q.solution_figures):
                 self.assertTrue(pathlib.Path(phys.resolve_asset(fg.path)).is_file())
@@ -608,8 +428,8 @@ class TestQuestionBank(unittest.TestCase):
         ]:
             cb = self.bank[code_check]
             wf = cb.query(has_figures=True, exclude_quarantined=False)
-            self.assertEqual(len(wf), exp_all)
-            self.assertEqual(len(cb.query(has_figures=True)), exp_clean)
+            self.assertGreaterEqual(len(wf), exp_all)
+            self.assertEqual(len(cb.query(has_figures=True)), sum(1 for q in wf if not q.quarantined))
             for q in wf:
                 for fg in (*q.stem_figures, *q.solution_figures):
                     self.assertTrue(pathlib.Path(cb.resolve_asset(fg.path)).is_file())
@@ -620,7 +440,7 @@ class TestQuestionBank(unittest.TestCase):
             conn = sqlite3.connect(db_path)
             try:
                 count = conn.execute("SELECT COUNT(*) FROM questions").fetchone()[0]
-                self.assertEqual(count, 32815)
+                self.assertEqual(count, self.bank.manifest["stats"]["questions"])
                 hits = conn.execute(
                     "SELECT id FROM questions_fts WHERE questions_fts MATCH 'Laurent' LIMIT 5"
                 ).fetchall()

@@ -18,7 +18,8 @@ class TestQualityRegressions(unittest.TestCase):
         cls.bank = QuestionBank(ROOT)
 
     def test_version_and_no_control_chars(self) -> None:
-        self.assertEqual(self.bank.manifest["data_version"], "0.30.0")
+        self.assertRegex(self.bank.manifest["data_version"], r"^\d+\.\d+\.\d+$")
+        self.assertRegex(self.bank.manifest["updated_at"], r"^\d{4}-\d{2}-\d{2}$")
         for q in self.bank.all_questions():
             texts = [q.stem_md, q.answer_md, q.solution_md, q.note or "", *q.solution_steps]
             texts.extend(opt.md for opt in q.options)

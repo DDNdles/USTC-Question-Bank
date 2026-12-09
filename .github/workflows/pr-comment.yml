@@ -1,0 +1,115 @@
+name: PR Summary Comment
+
+on:
+  workflow_run:
+    workflows: ["Validate Question Bank"]
+    types: [completed]
+
+permissions:
+  pull-requests: write
+  actions: read
+
+jobs:
+  comment:
+    if: ${{ github.event.workflow_run.event == 'pull_request' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download PR summary artifact
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const path = require('path');
+            const { owner, repo } = context.repo;
+            const runId = context.payload.workflow_run.id;
+
+            const arts = await github.rest.actions.listWorkflowRunArtifacts({
+              owner,
+              repo,
+              run_id: runId,
+            });
+            const target = arts.data.artifacts.find((a) => a.name === 'pr-summary');
+            if (!target) {
+              core.info('No pr-summary artifact found; skipping comment.');
+              return;
+            }
+
+            const zipResp = await github.rest.actions.downloadArtifact({
+              owner,
+              repo,
+              artifact_id: target.id,
+              archive_format: 'zip',
+            });
+            const tmpDir = '/tmp/pr_summary_art';
+            fs.mkdirSync(tmpDir, { recursive: true });
+            const zipPath = path.join(tmpDir, 'art.zip');
+            fs.writeFileSync(zipPath, Buffer.from(zipResp.data));
+
+            const { execFileSync } = require('child_process');
+            execFileSync('unzip', ['-o', zipPath, '-d', tmpDir]);
+
+            const mdPath = path.join(tmpDir, 'pr_summary.md');
+            const metaPath = path.join(tmpDir, 'pr_meta.json');
+            if (!fs.existsSync(mdPath) || !fs.existsSync(metaPath)) return;
+
+            const body = fs.readFileSync(mdPath, 'utf8');
+            const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
+            const prNumber = meta.pr_number || context.payload.workflow_run.pull_requests?.[0]?.number;
+            if (!prNumber) {
+              core.info('Could not resolve PR number.');
+              return;
+            }
+
+            const marker = '<!-- ustc-qbank-pr-summary -->';
+            const comments = await github.paginate(github.rest.issues.listComments, {
+              owner,
+              repo,
+              issue_number: prNumber,
+              per_page: 100,
+            });
+            const existing = comments.find(
+              (c) => c.user?.type === 'Bot' && (c.body || '').includes(marker)
+            );
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner,
+                repo,
+                comment_id: existing.id,
+                body,
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner,
+                repo,
+                issue_number: prNumber,
+                body,
+              });
+            }
+
+            // Sync CI labels cleanly
+            const managedLabels = ['ci:data-change', 'ci:sync-needed', 'ci:sensitive-paths'];
+            const desired = new Set(meta.labels_add || []);
+            const currentRes = await github.rest.issues.listLabelsOnIssue({
+              owner,
+              repo,
+              issue_number: prNumber,
+            });
+            const currentNames = new Set(currentRes.data.map((l) => l.name));
+
+            for (const lbl of managedLabels) {
+              if (desired.has(lbl) && !currentNames.has(lbl)) {
+                await github.rest.issues.addLabels({
+                  owner,
+                  repo,
+                  issue_number: prNumber,
+                  labels: [lbl],
+                });
+              } else if (!desired.has(lbl) && currentNames.has(lbl)) {
+                await github.rest.issues.removeLabel({
+                  owner,
+                  repo,
+                  issue_number: prNumber,
+                  name: lbl,
+                });
+              }
+            }

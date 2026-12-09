@@ -1,0 +1,165 @@
+name: Errata Check and Auto Quarantine
+
+on:
+  issues:
+    types: [opened, edited, labeled]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  check_errata:
+    if: >-
+      github.event_name == 'issues' &&
+      (github.event.action == 'opened' || github.event.action == 'edited') &&
+      (contains(github.event.issue.labels.*.name, 'errata') || startsWith(github.event.issue.title, '[勘误]'))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify question ID against dataset
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          python - <<'PY'
+          import os, pathlib
+          pathlib.Path('/tmp/issue_body.md').write_text(os.environ.get('ISSUE_BODY', ''), encoding='utf-8')
+          PY
+          python scripts/errata_issue.py check \
+            --body-file /tmp/issue_body.md \
+            --out-md /tmp/errata_check.md
+
+      - name: Post or update verification comment
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const body = fs.readFileSync('/tmp/errata_check.md', 'utf8');
+            const marker = '<!-- ustc-qbank-errata-check -->';
+            const { owner, repo } = context.repo;
+            const issue_number = context.payload.issue.number;
+
+            const comments = await github.paginate(github.rest.issues.listComments, {
+              owner,
+              repo,
+              issue_number,
+              per_page: 100,
+            });
+            const existing = comments.find(
+              (c) => c.user?.type === 'Bot' && (c.body || '').includes(marker)
+            );
+            if (existing) {
+              await github.rest.issues.updateComment({ owner, repo, comment_id: existing.id, body });
+            } else {
+              await github.rest.issues.createComment({ owner, repo, issue_number, body });
+            }
+
+  auto_quarantine:
+    if: >-
+      (github.event_name == 'issues' && github.event.action == 'labeled' && github.event.label.name == 'confirm-quarantine') ||
+      (github.event_name == 'issue_comment' && github.event.issue.pull_request == null && contains(github.event.comment.body, '/quarantine') && (github.event.comment.author_association == 'OWNER' || github.event.comment.author_association == 'MEMBER' || github.event.comment.author_association == 'COLLABORATOR'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Authorize maintainer trigger
+        id: auth
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const username = context.actor;
+            const perm = await github.rest.repos.getCollaboratorPermissionLevel({
+              owner,
+              repo,
+              username,
+            });
+            const level = perm.data.permission;
+            if (!['admin', 'maintain', 'write'].includes(level)) {
+              core.setFailed(`User ${username} permission '${level}' cannot trigger auto-quarantine.`);
+              return;
+            }
+            if (context.eventName === 'issue_comment') {
+              const txt = (context.payload.comment.body || '').trim();
+              if (!/^\/quarantine(?:\s+[A-Za-z0-9._-]+)?(?:\s|$)/m.test(txt)) {
+                core.setOutput('run_quarantine', 'false');
+                return;
+              }
+            }
+            core.setOutput('run_quarantine', 'true');
+
+      - uses: actions/checkout@v4
+        if: ${{ steps.auth.outputs.run_quarantine == 'true' }}
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        if: ${{ steps.auth.outputs.run_quarantine == 'true' }}
+        with:
+          python-version: "3.12"
+
+      - name: Quarantine question, sync hashes, and validate
+        id: apply
+        if: ${{ steps.auth.outputs.run_quarantine == 'true' }}
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          COMMENT_BODY: ${{ github.event.comment.body || '' }}
+        run: |
+          python - <<'PY'
+          import os, pathlib, re
+          pathlib.Path('/tmp/issue_body.md').write_text(os.environ.get('ISSUE_BODY', ''), encoding='utf-8')
+          cbody = os.environ.get('COMMENT_BODY', '')
+          m = re.search(r'(?m)^/quarantine\s+([A-Za-z0-9]+-[A-Za-z0-9._-]+)', cbody)
+          pathlib.Path('/tmp/override_qid.txt').write_text(m.group(1) if m else '', encoding='utf-8')
+          PY
+          OVERRIDE_QID=$(cat /tmp/override_qid.txt)
+          python scripts/errata_issue.py quarantine \
+            --body-file /tmp/issue_body.md \
+            --issue-number "$ISSUE_NUMBER" \
+            --override-qid "$OVERRIDE_QID" \
+            --out-json /tmp/quar_res.json
+
+          python scripts/validate.py
+          python -m unittest discover -s tests -v
+
+          QID=$(python -c "import json; print(json.load(open('/tmp/quar_res.json'))['qid'])")
+          echo "qid=$QID" >> "$GITHUB_OUTPUT"
+
+      - name: Create or update quarantine PR
+        if: ${{ steps.auth.outputs.run_quarantine == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          QID: ${{ steps.apply.outputs.qid }}
+        run: |
+          BRANCH="errata/quarantine-issue-${ISSUE_NUMBER}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git diff --quiet; then
+            echo "No file changes required (question already quarantined with this issue note)."
+            exit 0
+          fi
+
+          git checkout -B "$BRANCH"
+          git add -A
+          git commit -m "chore(errata): quarantine ${QID} (Closes #${ISSUE_NUMBER})"
+          git push origin "$BRANCH" --force-with-lease
+
+          PR_URL=$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$BRANCH" --state open --json url -q '.[0].url')
+          if [ -z "$PR_URL" ]; then
+            PR_URL=$(gh pr create \
+              --repo "$GITHUB_REPOSITORY" \
+              --base main \
+              --head "$BRANCH" \
+              --title "chore(errata): quarantine ${QID} (#${ISSUE_NUMBER})" \
+              --body "Automated quarantine triggered by Issue #${ISSUE_NUMBER} for \`${QID}\`.\n\n- Set \`quality.quarantined = true\` and appended \`[Issue #${ISSUE_NUMBER}]\` note\n- Recomputed \`meta.json\`, \`manifest.json\`, and \`README.md\`\n- Passed \`scripts/validate.py\` and \`unittest\`\n\nCloses #${ISSUE_NUMBER}")
+          fi
+          gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body "已自动生成隔离修复 PR：${PR_URL}"
