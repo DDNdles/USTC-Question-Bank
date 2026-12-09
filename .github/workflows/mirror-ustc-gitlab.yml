@@ -64,11 +64,15 @@ jobs:
           python-version: "3.12"
 
       - name: Build release assets for GitLab Release
-        if: ${{ steps.taginfo.outputs.tag != '' && secrets.USTC_GITLAB_TOKEN != '' }}
+        if: ${{ steps.taginfo.outputs.tag != '' }}
         env:
           TAG: ${{ steps.taginfo.outputs.tag }}
           GH_TOKEN: ${{ github.token }}
+          USTC_GITLAB_TOKEN: ${{ secrets.USTC_GITLAB_TOKEN }}
         run: |
+          if [ -z "$USTC_GITLAB_TOKEN" ]; then
+            exit 0
+          fi
           git checkout "$TAG"
           python -m pip install --quiet build
           rm -rf dist
