@@ -7,22 +7,23 @@
   "category": "professional",
   "description": "中国科学技术大学《复变函数B》（课号 001548）结构化题库，收录 2003–2026 年历年期末/期中真题、复习讲义例题、公开复习题库，以及严镇军《复变函数》（第 2 版）与《数学物理方法》书末习题。",
   "stats": {
-    "total": 571,
+    "total": 586,
     "quarantined": 0,
     "taxonomy_nodes": 35,
     "by_origin": {
-      "official": 229,
+      "official": 240,
       "community": 26,
-      "ai": 316
+      "ai": 320
     },
     "by_type": {
       "blank": 41,
-      "solve": 530
+      "proof": 2,
+      "solve": 543
     },
     "by_difficulty": {
       "1": 13,
-      "2": 105,
-      "3": 216,
+      "2": 112,
+      "3": 224,
       "4": 178,
       "5": 59
     },
@@ -46,15 +47,15 @@
   "batches": [
     {
       "id": "complex_b",
-      "count": 225,
+      "count": 234,
       "rights": "third_party_exam",
-      "description": "2003–2026 年 14 套期末真题（含 2019-2020 补考）"
+      "description": "2003–2026 年 14 套期末真题（含 2019-2020 补考）及 2015–2016、2016–2017 B 卷差异题"
     },
     {
       "id": "complex_b_midterm",
-      "count": 3,
+      "count": 9,
       "rights": "third_party_exam",
-      "description": "2023 秋期中考试（含 Q1/Q5/Q6）"
+      "description": "2022、2023 秋期中测验（2023 含 Q1/Q5/Q6；2022 共 6 题含附加题，原件仅有手写参考答案，题干由解答还原）"
     },
     {
       "id": "jiangyi_examples",
@@ -99,7 +100,7 @@
     "taxonomy": "courses/001548/taxonomy.json"
   },
   "sha256": {
-    "questions": "0042fff53453fdf6a7e51943d99e2273f28d5feb457822b87aa844a322139842",
+    "questions": "bf6434e1e69acc76f783ce96c602209b2549eff8d9957b1d2355648237b56da2",
     "taxonomy": "3ad9d35e865c3c994901b9c4a25ad066f68a968c7924cbbd456bcdb7f07e6fcf"
   }
 }

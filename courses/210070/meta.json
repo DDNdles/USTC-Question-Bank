@@ -5,35 +5,38 @@
   "name_en": "Data Structures and Algorithms",
   "department": "计算机科学与技术学院",
   "category": "common",
-  "description": "中国科学技术大学《数据结构及其算法》（课号 210070 / CS2502A）结构化题库，收录 2008–2024 年期末真题、《数据结构》试卷A、三位助教习题课讲义及六次课程作业共 347 题，包含 C/C++ 代码围栏与 17 张树/图/AOE 网/存储结构配图。",
+  "description": "中国科学技术大学《数据结构及其算法》（课号 210070，确认合并别名 CS2502A）结构化题库，共收录 559 题：整合 2003–2024 年多套真题、CS2502A 索引 2022/2023 练习卷、复习模拟卷（一）（二）、远古数据结构试卷 B 与综合训练题、2022 秋回忆版完整题及课内作业与习题课精选题。",
   "stats": {
-    "total": 347,
+    "total": 559,
     "quarantined": 0,
     "taxonomy_nodes": 46,
     "by_origin": {
-      "official": 70,
-      "community": 142,
-      "ai": 135
+      "official": 192,
+      "community": 155,
+      "ai": 212
     },
     "by_type": {
-      "blank": 51,
+      "blank": 142,
       "multi": 1,
       "proof": 1,
-      "single": 152,
-      "solve": 142
+      "single": 209,
+      "solve": 206
     },
     "by_difficulty": {
-      "1": 38,
-      "2": 116,
-      "3": 127,
-      "4": 55,
-      "5": 11
+      "1": 142,
+      "2": 190,
+      "3": 154,
+      "4": 61,
+      "5": 12
     },
     "exam_years": [
+      2003,
       2008,
       2009,
       2017,
       2018,
+      2022,
+      2023,
       2024
     ]
   },
@@ -42,26 +45,62 @@
       "id": "ds1_exams",
       "count": 174,
       "rights": "third_party_exam",
-      "description": "四学年期末真题（2008–2010、2017–2019）、2024 秋期末及《数据结构》试卷A（6 套）"
+      "description": "2008–2024 年 210070 课程 6 套数据结构真题（含 2008/2009/2017/2018/2024 期末及无年代真题卷，174 题）"
     },
     {
       "id": "ds1_drill",
       "count": 173,
       "rights": "third_party_notes",
-      "description": "2-4-6-8 / 3-5-7-9 / 10.24 三份习题课讲义及於俊班六次课程作业（9 组）"
+      "description": "210070 数据结构课程作业与多章习题课讲义练习（173 题）"
+    },
+    {
+      "id": "cs2502a_exams",
+      "count": 53,
+      "rights": "third_party_exam",
+      "description": "CS2502A（已确认别名）书架索引收录的 2022–2023 学年《数据结构》练习题（35 题）与 2023 年课程练习/模拟卷（去重重叠选择题后 18 题）（共 53 题）"
+    },
+    {
+      "id": "ds1_sim_exams",
+      "count": 52,
+      "rights": "third_party_exam",
+      "description": "210070 书架索引收录的《数据结构》复习模拟试卷（一）（28 题）与（二）（24 题）（共 52 题）"
+    },
+    {
+      "id": "ds1_ancient_exams",
+      "count": 43,
+      "rights": "third_party_exam",
+      "description": "210070 书架索引《远古数据结构期末.pdf》未入库完整试卷部分：《数据结构》试卷 B（已去重与试卷 A 重叠的 6 题）与 2003.1 期终考试试题（共 43 题）"
+    },
+    {
+      "id": "ds1_zonghe_drill",
+      "count": 22,
+      "rights": "third_party_notes",
+      "description": "210070 书架索引《远古数据结构期末.pdf》所附《综合训练题》（含官方参考答案暨评分标准，已去重 2008 期末重复题，共 22 题）"
+    },
+    {
+      "id": "ds1_recall_2022",
+      "count": 4,
+      "rights": "third_party_exam",
+      "description": "210070 书架索引收录的 2022 年秋《数据结构及其算法》期末回忆版中题面完整可作答题目（4 题）"
+    },
+    {
+      "id": "ds1_xik1207",
+      "count": 38,
+      "rights": "third_party_notes",
+      "description": "210070 书架索引《习题课 12.07.pdf》（第六~九章习题课）去重且题干完整之练习（38 题）"
     }
   ],
   "known_notes": [
-    "四学年期末真题（2008–2010、2017–2019）主要采用开源四学年答案汇编（origin=community）；《数据结构》试卷A 采用卷面手写批注（origin=community）；习题课讲义采用讲稿自带解答（origin=official）；2024 秋期末与六次作业由模型独立求解（origin=ai）。",
-    "图与树类题目已将节点、有向/无向边及邻接表/邻接矩阵结构化转录为 Markdown 文本或表格；对 17 道含关键图示的真题与作业（含 100~119 链表存储映像、哈夫曼树选项及二分图判定），额外配齐灰度 WebP 或矢量化 SVG 存入 courses/210070/assets/。",
-    "2008-2009 期末第二-4 题原卷图 1 与邻接矩阵及参考答案 DFS 序列存在局部冲突，已在 quality.note 如实注明。"
+    "CS2502A 为 210070 已确认别名，其书架索引（2022–2023 练习题、2023 模拟题及解答）已按去重原则并入本库（批次 cs2502a_exams），未另设重复课程目录。",
+    "已跳过 2023 卷中与 2022 卷完全重复的选择题（I.1~4, I.6）、《远古数据结构期末.pdf》中缺页断图或字迹被涂改遮挡的题目（2005.11.23 半残卷、2003.1 缺清晰边权的二.3、一.6 矛盾题及综合题六）、《习题课12.07》中缺选项的回忆选择题与重复作业题、以及《2022秋回忆版》中仅剩考点的题目。",
+    "部分学生回忆/讲义答案中的代码或结论（如 2022 IV.3(1) 指针笔误、习题课 12.07 第七章 20 题强连通分量笔误、2003.1 一.7 最少二度结点数等）已独立推演并修正。"
   ],
   "files": {
     "questions": "courses/210070/questions.jsonl",
     "taxonomy": "courses/210070/taxonomy.json"
   },
   "sha256": {
-    "questions": "672280915f4f50c3eabe16b5ed4730cdceb72e47ace63377c6e140ef431b14ca",
+    "questions": "79b6e11a4d0a8ecba22cec4f50cef36d1a8620e7cf09c2d71cd3c7637ca8bd7d",
     "taxonomy": "5d92b032f29625b74fc8a9dda1caaf389906e180c742a7f7f8d33f5d46c3be70"
   }
 }

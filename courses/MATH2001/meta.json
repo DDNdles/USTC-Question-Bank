@@ -7,23 +7,23 @@
   "category": "professional",
   "description": "中国科学技术大学《计算方法》（课号 MATH2001）结构化题库，收录 2005–2025 学年20 套期末与模拟真题（366 题，已剔除与 2023–2024 第二学期期末同卷重复的回忆版残题），以及 2023 春、2025 春课程作业（含答案，181 题）与练习题（9 题），去重后共 556 题，其中 312 题附官方参考解答（origin=official）、244 题由模型独立求解与验算。",
   "stats": {
-    "total": 556,
+    "total": 578,
     "quarantined": 0,
     "taxonomy_nodes": 49,
     "by_origin": {
-      "official": 312,
-      "community": 0,
-      "ai": 244
+      "official": 319,
+      "community": 12,
+      "ai": 247
     },
     "by_type": {
       "blank": 147,
-      "proof": 78,
-      "solve": 331
+      "proof": 88,
+      "solve": 343
     },
     "by_difficulty": {
-      "1": 30,
-      "2": 126,
-      "3": 218,
+      "1": 31,
+      "2": 135,
+      "3": 230,
       "4": 136,
       "5": 46
     },
@@ -54,9 +54,9 @@
     },
     {
       "id": "num_hw",
-      "count": 190,
+      "count": 212,
       "rights": "third_party_notes",
-      "description": "计算方法 2023 春、2025 春课程作业（含答案，181 题）与练习题（9 题）"
+      "description": "计算方法 2023 春、2025 春课程作业（含答案，191 题）与练习题（两套共 21 题）"
     }
   ],
   "known_notes": [
@@ -68,7 +68,7 @@
     "taxonomy": "courses/MATH2001/taxonomy.json"
   },
   "sha256": {
-    "questions": "6c7048047564a70a6730743e2728f9208d7ebdc059fafb8db5f0ac331b296f90",
+    "questions": "cffc05710a0887388c5bafed07b4857c99b4153b1cd76b818d001bc2cf5e36a7",
     "taxonomy": "58e8adb7c6e1d429f880ca73a0273cfba6d4538062abad4d517829b9281f46db"
   }
 }

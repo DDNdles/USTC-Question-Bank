@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "code": "EE3005",
+  "name": "现代通信原理",
+  "name_en": "Modern Communication Principles",
+  "department": "电子工程与信息科学系（信息科学技术学院）",
+  "category": "professional",
+  "description": "中国科学技术大学《现代通信原理》（EE3005），收录《现代通信实验指导书 V1.03》（Mr-Philo 公开仓库）中可独立作答的 5 道题（实验二 A 律 13 折线 PCM 编译码例题 1 题、实验六 FSK 传输实验思考题 3 题与实验报告对比题 1 题）。答案与解析由模型独立推导。",
+  "batches": [
+    {
+      "id": "ee3005_lab_guide",
+      "rights": "third_party_notes",
+      "description": "现代通信实验指导书 V1.03（Mr-Philo 公开仓库）实验二例 3（1 题）与实验六 FSK 传输实验思考题及实验报告题（4 题），共 5 题。",
+      "count": 5
+    }
+  ],
+  "known_notes": [
+    "也西书架为本课程收录的其余资源为复习重点笔记（划重点.pdf，仅含章节考点纲要，无独立题干）、Mr-Philo 实验一至五实验报告与指导书、ly382965 ASK 综合实验代码与报告，以及评课社区同源 ASK 课程设计报告与 MATLAB 代码附件，均不含除已收录题目外带完整独立题面的试题；公开点评中的期末考点清单缺少具体题面，未录入。",
+    "实验指导书中的其余内容为 MATLAB 编程例程（含例 1-1 至例 2-4、抽样与量化代码实现）及硬件/示波器测量步骤（含特定测试点 TPi03/TPi04 观测要求），不是脱离实验板可独立作答的习题，未录入。"
+  ],
+  "stats": {
+    "total": 5,
+    "quarantined": 0,
+    "taxonomy_nodes": 5,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 5
+    },
+    "by_type": {
+      "solve": 5
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 4,
+      "3": 1,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "files": {
+    "questions": "courses/EE3005/questions.jsonl",
+    "taxonomy": "courses/EE3005/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "e0a26d074a174b46709af1af2753f03587a4cbd7b2a091511c550ba606a195ac",
+    "taxonomy": "56eeb6b86ef43238b1c50135543ed21b7eada9e3509fca443b8fecdab1fdb65c"
+  }
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290" width="420" height="290" font-family="'Noto Sans SC','Microsoft YaHei',Arial,sans-serif" font-size="15">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  
+  <text x="55" y="30" text-anchor="middle" font-style="italic">s<tspan dy="4" font-size="11">0</tspan><tspan dy="-4">(t)</tspan></text>
+  <line x1="80" y1="125" x2="80" y2="20" stroke="#222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="70" y1="75" x2="365" y2="75" stroke="#222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="375" y="80" font-style="italic">t</text>
+  <text x="65" y="40" text-anchor="end" font-size="13">+1</text>
+  <text x="68" y="80" text-anchor="end" font-size="13">0</text>
+  <text x="65" y="118" text-anchor="end" font-size="13">&#8722;1</text>
+  <polyline points="80,75 80,35 160,35 160,115 240,115 240,35 320,35 320,75" fill="none" stroke="#1f5aa6" stroke-width="2.4"/>
+  <text x="164" y="71" font-style="italic" font-size="13">T</text>
+  <text x="244" y="71" font-style="italic" font-size="13">2T</text>
+  <text x="324" y="71" font-style="italic" font-size="13">3T</text>
+  <text x="55" y="175" text-anchor="middle" font-style="italic">s<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">(t)</tspan></text>
+  <line x1="80" y1="270" x2="80" y2="165" stroke="#222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="70" y1="220" x2="365" y2="220" stroke="#222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="375" y="225" font-style="italic">t</text>
+  <text x="65" y="185" text-anchor="end" font-size="13">+1</text>
+  <text x="68" y="225" text-anchor="end" font-size="13">0</text>
+  <text x="65" y="263" text-anchor="end" font-size="13">&#8722;1</text>
+  <polyline points="80,220 80,260 160,260 160,180 240,180 240,260 320,260 320,220" fill="none" stroke="#b03a2e" stroke-width="2.4"/>
+  <text x="164" y="216" font-style="italic" font-size="13">T</text>
+  <text x="244" y="216" font-style="italic" font-size="13">2T</text>
+  <text x="324" y="216" font-style="italic" font-size="13">3T</text>
+
+</svg>

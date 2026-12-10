@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001139",
+  "nodes": [
+    { "id": "mm.graph", "parent_id": null, "level": 1, "name": "图与网络模型", "chapter_ref": null },
+    { "id": "mm.graph.seam", "parent_id": "mm.graph", "level": 2, "name": "接缝裁剪与动态规划", "chapter_ref": "hw_1 选项1" },
+    { "id": "mm.graph.dijkstra", "parent_id": "mm.graph", "level": 2, "name": "带权图与 Dijkstra 最短路径", "chapter_ref": "hw_1 选项2" },
+    { "id": "mm.graph.centrality", "parent_id": "mm.graph", "level": 2, "name": "网络中心性与关键节点", "chapter_ref": "hw_1 选项3" },
+    { "id": "mm.matrix", "parent_id": null, "level": 1, "name": "矩阵分解模型", "chapter_ref": null },
+    { "id": "mm.matrix.svd", "parent_id": "mm.matrix", "level": 2, "name": "SVD 与低秩近似", "chapter_ref": "hw_2 选项1" },
+    { "id": "mm.matrix.rpca", "parent_id": "mm.matrix", "level": 2, "name": "低秩与稀疏分解", "chapter_ref": "hw_2 选项2" },
+    { "id": "mm.matrix.nmf", "parent_id": "mm.matrix", "level": 2, "name": "非负矩阵分解", "chapter_ref": "hw_2 选项3" },
+    { "id": "mm.fit", "parent_id": null, "level": 1, "name": "数据拟合模型", "chapter_ref": null },
+    { "id": "mm.fit.parametric", "parent_id": "mm.fit", "level": 2, "name": "参数化曲线与插值节点", "chapter_ref": "hw_3 选项1" },
+    { "id": "mm.fit.spline", "parent_id": "mm.fit", "level": 2, "name": "B 样条曲线", "chapter_ref": "hw_3 选项3" },
+    { "id": "mm.fit.nn", "parent_id": "mm.fit", "level": 2, "name": "神经网络分类", "chapter_ref": "hw_3 选项2" },
+    { "id": "mm.ode", "parent_id": null, "level": 1, "name": "微分方程模型", "chapter_ref": null },
+    { "id": "mm.ode.variational", "parent_id": "mm.ode", "level": 2, "name": "变分原理与 Poisson 方程", "chapter_ref": "hw_4 选项1/3" },
+    { "id": "mm.ode.sir", "parent_id": "mm.ode", "level": 2, "name": "传染病 SIR 模型", "chapter_ref": "hw_4 选项2" },
+    { "id": "mm.ode.population", "parent_id": "mm.ode", "level": 2, "name": "人口增长与随机生灭模型", "chapter_ref": "mm25 hw_4 选项1" },
+    { "id": "mm.ode.seir_sis", "parent_id": "mm.ode", "level": 2, "name": "SEIR 与 SIS 传染病模型", "chapter_ref": "mm25 hw_4 选项2" }
+  ]
+}

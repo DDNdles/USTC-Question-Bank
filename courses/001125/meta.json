@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "code": "001125",
+  "name": "数值代数",
+  "name_en": "Numerical Algebra",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学《数值代数》（课号 001125）结构化题库，收录 2022 秋期末考卷回忆版（6 题，第 6 题仅标「课本第一章 16 题」无题面已跳过）与 2023 秋期末考试卷（6 题），共 12 题，覆盖 4 个一级、8 个二级知识点；全部题目均由模型独立求解并经 SymPy/NumPy 核验（origin=ai）。",
+  "stats": {
+    "total": 12,
+    "quarantined": 0,
+    "taxonomy_nodes": 12,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 12
+    },
+    "by_type": {
+      "proof": 10,
+      "solve": 2
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 3,
+      "3": 8,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2022,
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "numalg_exams",
+      "count": 12,
+      "rights": "third_party_exam",
+      "description": "2022 秋、2023 秋《数值代数》期末试卷共 2 套（12 题：2022 秋 6 题、2023 秋 6 题）"
+    }
+  ],
+  "known_notes": [
+    "2022 秋期末考卷回忆版第 6 题原文仅写「课本第一章 16 题（20 分）」，既无完整题干亦未指明教材版本，依数据规范不补猜、已跳过。",
+    "2022 秋期末第 3 题第 (2) 问回忆稿写作「$X^{-1}A$ 没有 $0$ 分量」，按幂法收敛语义实指初始向量坐标 $X^{-1}u_0$ 没有 $0$ 分量；第 7 题回忆稿未写明矩阵 $A$ 对称或可对角化（一般亏损矩阵如 $J_3(0)$ 存在反例），已按可对角化情形给出证明并附反例说明。",
+    "两套试卷原件所附均为回忆注记或简短提示（如教材页码、方法方向），无正式答案或完整解答，全部 12 题均按 origin=ai 独立推导与验算。"
+  ],
+  "files": {
+    "questions": "courses/001125/questions.jsonl",
+    "taxonomy": "courses/001125/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "4febd3e31fa9b7f187fe80f9253b89b1c0ab992fa08fbbc40df99363c876032e",
+    "taxonomy": "6ca92476585ceec5edfc1ce5e6e3944aa1f8afdd4a9f26418f95fb4a6c3609c8"
+  }
+}

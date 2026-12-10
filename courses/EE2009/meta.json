@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "code": "EE2009",
+  "name": "数字信号处理A",
+  "name_en": "Digital Signal Processing A",
+  "department": "电子工程与信息科学系（信息科学技术学院）",
+  "category": "professional",
+  "description": "中国科学技术大学《数字信号处理A》（EE2009）结构化题库，收录评课社区（review-99351）提供的 2020 秋、2021–2022 秋（附社区参考解答及勘误修正）与 2023–2024 秋三套期末回忆试卷共 20 道大题，以及课程配套 7 份习题课课件（课件 1–7）中的 46 道独立完整习题，涵盖离散信号与卷积、采样定理、Z 变换与 DTFT、DFT/FFT 算法、数字滤波器结构、IIR 与 FIR 滤波器设计。",
+  "batches": [
+    {
+      "id": "dsp_2020f_final_recall",
+      "rights": "third_party_exam",
+      "description": "2020–2021 学年第一学期《数字信号处理》期末考试回忆版（icourse review-99351），共 6 道大题，全部经 SymPy/SciPy 独立求解并验算核对。",
+      "count": 6
+    },
+    {
+      "id": "dsp_2021f_final_recall",
+      "rights": "third_party_exam",
+      "description": "2021–2022 学年第一学期《数字信号处理》期末考试回忆版及配套非官方解答（icourse review-99351），共 6 道大题；其中第 2 题公式符号笔误与第 5 题 Nyquist 频点置零误写已独立重解修正。",
+      "count": 6
+    },
+    {
+      "id": "dsp_2023f_final_recall",
+      "rights": "third_party_exam",
+      "description": "2023–2024 学年第一学期《数字信号处理》期末考试回忆版（icourse review-99351），共 8 道大题，全部经 SymPy/SciPy 独立求解并验算核对。",
+      "count": 8
+    },
+    {
+      "id": "dsp_courseware_exercises",
+      "rights": "third_party_notes",
+      "description": "课程习题课课件（icourse review-99351 所附课件 1–7）中的 46 道独立可解习题（逐题核对原课件截图并与教材程佩青《数字信号处理教程》符号体系一致，经数值/符号验算确认）。",
+      "count": 46
+    }
+  ],
+  "known_notes": [
+    "2021–2022 秋《21秋答案.pdf》为学生社区参考解答，经逐题核验发现两处实质笔误并已在题库中修正：（1）第 2 题频域采样求周期延拓和误写作 a^n/(1-a^{-N})，应为 a^n/(1-a^N)（0<a<1）；（2）第 5 题 N=16 第四类线性相位高通 FIR 滤波器将 Nyquist 频点 k=8 置零（|H(8)|=0），导致通带端点 ω=π 处幅值为 0，修正为 |H(8)|=1 后实测阻带衰减达 29.07 dB 且通带平坦。",
+    "2020 秋期末第 4 题（fp=4000 Hz, Δf=2500 Hz, fs=20000 Hz）与 2021 秋期末第 4 题（fp=4800 Hz, Δf=3000 Hz, fs=24000 Hz）的归一化数字截止频率完全相同（ωp=0.4π, ωs=0.15π），因属于不同年份原卷而分别保留并互标 overlap_hint。",
+    "课件 3 第四题第 (1) 问与 2021 秋期末第 2 题完全同源，为避免重复，课件 3 保留完整第 (2) 问对比（有限长序列 a^n R_N(n) 的频域采样无混叠恢复），并在 overlap_hint 中注明与 2021 秋第 2 题关联。",
+    "课件 1 第 3 题第 (4) 小问原幻灯片写作 e^{j(8/3)πn} 却误判为无理数非周期，按严格数学定义 2π/ω0 = 3/4 为有理数，实为周期 N=3 的周期序列（可能为原题漏写 π 与否的印刷差异），题库按原表达式如实给出 N=3 并附勘误说明。",
+    "仅使用评课社区已索引条目 review-99351 所附 4 份试卷/答案 PDF 与 7 份习题课课件，未混入未索引的外部镜像资料。"
+  ],
+  "stats": {
+    "total": 66,
+    "quarantined": 0,
+    "taxonomy_nodes": 11,
+    "by_origin": {
+      "official": 0,
+      "community": 48,
+      "ai": 18
+    },
+    "by_type": {
+      "proof": 3,
+      "solve": 63
+    },
+    "by_difficulty": {
+      "1": 2,
+      "2": 25,
+      "3": 23,
+      "4": 16,
+      "5": 0
+    },
+    "exam_years": [
+      2020,
+      2021,
+      2023
+    ]
+  },
+  "files": {
+    "questions": "courses/EE2009/questions.jsonl",
+    "taxonomy": "courses/EE2009/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "ba6de776f8d1438db5a0d7e95e904b748c2ce2cefadbf349bd6a711834c6cc36",
+    "taxonomy": "c6a2f714f6d2a7f7dc965a18c5861db31f93b43b41a0840c98f7e19c23f4dfa7"
+  }
+}

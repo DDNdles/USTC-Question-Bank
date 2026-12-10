@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 170" width="460" height="170" font-family="'Noto Sans SC','Microsoft YaHei',Arial,sans-serif" font-size="15">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  
+  <rect x="100" y="25" width="240" height="125" rx="4" fill="#f9fbfd" stroke="#222" stroke-width="1.8"/>
+  <text x="65" y="52" text-anchor="middle" font-style="italic">x<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">(t)</tspan></text>
+  <line x1="90" y1="56" x2="365" y2="56" stroke="#222" stroke-width="1.8" marker-end="url(#arr)"/>
+  <text x="395" y="52" text-anchor="middle" font-style="italic">y<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">(t)</tspan></text>
+  <text x="65" y="112" text-anchor="middle" font-style="italic">x<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">(t)</tspan></text>
+  <line x1="90" y1="116" x2="175" y2="116" stroke="#222" stroke-width="1.8" marker-end="url(#arr)"/>
+  <rect x="175" y="93" width="82" height="46" rx="4" fill="#fff" stroke="#222" stroke-width="1.6"/>
+  <text x="216" y="112" text-anchor="middle" font-style="italic" font-size="14">d</text>
+  <line x1="204" y1="117" x2="228" y2="117" stroke="#222" stroke-width="1.2"/>
+  <text x="216" y="132" text-anchor="middle" font-style="italic" font-size="14">dt</text>
+  <line x1="257" y1="116" x2="365" y2="116" stroke="#222" stroke-width="1.8" marker-end="url(#arr)"/>
+  <text x="395" y="112" text-anchor="middle" font-style="italic">y<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">(t)</tspan></text>
+
+</svg>

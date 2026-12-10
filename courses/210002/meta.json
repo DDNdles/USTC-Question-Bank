@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "code": "210002",
+  "name": "操作系统",
+  "name_en": "Operating Systems",
+  "department": "计算机科学与技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《操作系统》（210002）结构化题库，收录课程复习练习题（15 大题拆分共 49 题）及知识点与例题复习小抄中的 10 道完整例题。",
+  "batches": [
+    {
+      "id": "os210002_review_drills",
+      "rights": "third_party_notes",
+      "description": "《操作系统复习练习题》（icourse #review-90545，6 页），含概念判断、事件分类、特权指令判别、简答、CPU 调度、并发交错、银行家算法、信号量、分页/TLB/置换与 UNIX inode/FAT 题目；原件无标答，均由模型独立求解并经 Python 验算。",
+      "count": 49
+    },
+    {
+      "id": "os210002_cheat_examples",
+      "rights": "third_party_notes",
+      "description": "《操作系统知识点与例题复习小抄》（icourse #review-75460，1-6.pdf 第 2 页）中的 10 道独立完整例题（权限位、多级索引、分页/二级页表、TLB、信号量与 CSCAN 磁盘调度）；纯知识点摘要未入库。",
+      "count": 10
+    }
+  ],
+  "known_notes": [
+    "依据课程定位，210002 不与 011174 / 011705 混并，独立建库。",
+    "同组其余 3 份小抄（OS小抄5.pdf 实为 Stallings 教材课后概念问答与笔记，A4纸.pdf 与 操作系统小抄.pdf 为纯知识点笔记）不含独立闭环习题，不强行改写为题目。",
+    "复习练习题第 8 题伪代码模板每处给出 3 行横线，实际同步仅需前 2 行与后 2 行（P(emptyCar)/P(mutex) 与 V(mutex)/V(fullCar)）；第 13 题按题干“返回指令处重新执行”计入重访 TLB 与内存时间。"
+  ],
+  "stats": {
+    "total": 59,
+    "quarantined": 0,
+    "taxonomy_nodes": 18,
+    "by_origin": {
+      "official": 0,
+      "community": 10,
+      "ai": 49
+    },
+    "by_type": {
+      "single": 30,
+      "solve": 29
+    },
+    "by_difficulty": {
+      "1": 26,
+      "2": 20,
+      "3": 12,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "files": {
+    "questions": "courses/210002/questions.jsonl",
+    "taxonomy": "courses/210002/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "57e45cbe3411e864b3e73821e0af00e2887180cd64730b1e28259dfcdc4a0a5b",
+    "taxonomy": "872c9d695929b5d75440785119b0fdb9716baa04637ada63bc733748c70a49a4"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001046",
+  "nodes": [
+    {
+      "id": "nana.interp",
+      "parent_id": null,
+      "level": 1,
+      "name": "插值与逼近",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.interp.lagrange",
+      "parent_id": "nana.interp",
+      "level": 2,
+      "name": "Lagrange 插值与误差估计",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.interp.divdiff",
+      "parent_id": "nana.interp",
+      "level": 2,
+      "name": "差商与 Newton 插值",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.interp.hermite",
+      "parent_id": "nana.interp",
+      "level": 2,
+      "name": "Hermite 插值",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.interp.spline",
+      "parent_id": "nana.interp",
+      "level": 2,
+      "name": "样条函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.approx",
+      "parent_id": null,
+      "level": 1,
+      "name": "最佳逼近",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.approx.uniform",
+      "parent_id": "nana.approx",
+      "level": 2,
+      "name": "最佳一致逼近",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.approx.l2",
+      "parent_id": "nana.approx",
+      "level": 2,
+      "name": "最佳平方逼近",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.approx.fourier",
+      "parent_id": "nana.approx",
+      "level": 2,
+      "name": "三角逼近与傅里叶级数",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.approx.pw",
+      "parent_id": "nana.approx",
+      "level": 2,
+      "name": "分段多项式逼近与投影",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.quad",
+      "parent_id": null,
+      "level": 1,
+      "name": "数值积分",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.quad.newton_cotes",
+      "parent_id": "nana.quad",
+      "level": 2,
+      "name": "Newton–Cotes 与复合求积公式",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.quad.interpolatory",
+      "parent_id": "nana.quad",
+      "level": 2,
+      "name": "插值型求积与误差估计",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.quad.gauss",
+      "parent_id": "nana.quad",
+      "level": 2,
+      "name": "Gauss 求积与代数精度",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.quad.orthopoly",
+      "parent_id": "nana.quad",
+      "level": 2,
+      "name": "正交多项式",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.ode",
+      "parent_id": null,
+      "level": 1,
+      "name": "常微分方程数值解",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.ode.onestep",
+      "parent_id": "nana.ode",
+      "level": 2,
+      "name": "单步法与 Runge–Kutta 方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.ode.multistep",
+      "parent_id": "nana.ode",
+      "level": 2,
+      "name": "线性多步法",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.ode.stability",
+      "parent_id": "nana.ode",
+      "level": 2,
+      "name": "稳定性与刚性问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "nana.ode.bvp",
+      "parent_id": "nana.ode",
+      "level": 2,
+      "name": "两点边值问题与有限差分",
+      "chapter_ref": null
+    }
+  ]
+}

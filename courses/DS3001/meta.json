@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "code": "DS3001",
+  "name": "数据分析及实践",
+  "name_en": "Data Analysis and Practice",
+  "department": "人工智能与数据科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学《数据分析及实践》（DS3001）题库，收录 2025 春完整期末试卷全部 20 题、2024 春期末回忆中题面完整的 2 题，以及 2026 春期末公开回忆中可以独立作答的 4 道简答题。",
+  "batches": [
+    {
+      "id": "dap_2025s_final",
+      "rights": "third_party_exam",
+      "description": "2025 春期末完整试卷（单选 10 题、简答 5 题、计算 5 题），原卷无答案，全部独立求解并经计算复核。",
+      "count": 20
+    },
+    {
+      "id": "dap_2024s_final_recall",
+      "rights": "third_party_exam",
+      "description": "2024 春期末学生回忆中题面完整的 2 道题目（感知机原始形式 PPT 原题与数据类型定义简答题）。",
+      "count": 2
+    },
+    {
+      "id": "dap_2026s_final_recall",
+      "rights": "third_party_exam",
+      "description": "2026 春期末学生回忆，题面明确的四道简答题。",
+      "count": 4
+    }
+  ],
+  "known_notes": [
+    "2025 春期末单选第 4 题选项 C「犯第一类错误的错误率即为置信度」在标准数理统计中应为显著性水平 $\\alpha$（置信度为 $1-\\alpha$），但经核对 2021 课程讲义原话确有「$\\alpha$ 错误（弃真）的犯错率即为置信度」的表述，故按课程讲义口径选 C 并在解析中注明统计术语差异。",
+    "2025 春期末计算第 5 题（ARIMA(1,2,1)）依据课程讲义所用的加号形式 $w_t=\\phi_1 w_{t-1}+\\epsilon_t+\\theta_1\\epsilon_{t-1}$ 与残差定义 $\\epsilon_t=w_t-\\hat w_t$ 逐期递推，得 $\\hat y_7=536.308$。",
+    "2024 春期末部分回忆中的其余条目多为知识点清单、只有考点或所附「类似题」课件截图，与 2025 简答第 2 题重复的「特征工程流程」亦未重复计入；仅收录明确标为原题且题面完整的 2 题。",
+    "公开回忆（2026 春）中的其余条目多为知识点、题型或缺计算数据，未当作完整题录入；review-102091 的复习讲义与模拟题属学生整理笔记，用于核对课程概念口径，未冒充真题录入。"
+  ],
+  "stats": {
+    "total": 26,
+    "quarantined": 0,
+    "taxonomy_nodes": 19,
+    "by_origin": {
+      "official": 0,
+      "community": 1,
+      "ai": 25
+    },
+    "by_type": {
+      "single": 10,
+      "solve": 16
+    },
+    "by_difficulty": {
+      "1": 7,
+      "2": 15,
+      "3": 3,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "files": {
+    "questions": "courses/DS3001/questions.jsonl",
+    "taxonomy": "courses/DS3001/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "4fb3c6906af987e960438f251b0c8a148e9ca73c88928bb1af631ea77c6cdcb3",
+    "taxonomy": "f6167188a5343ed1798b1d0f2417ac74cd45a1760258f97429611e752e9d0b18"
+  }
+}

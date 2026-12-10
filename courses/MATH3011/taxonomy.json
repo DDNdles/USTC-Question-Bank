@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "course_code": "MATH3011",
+  "nodes": [
+    {
+      "id": "or.lp",
+      "parent_id": null,
+      "level": 1,
+      "name": "线性规划",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.lp.polyhedra",
+      "parent_id": "or.lp",
+      "level": 2,
+      "name": "多面体与极点极方向",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.lp.simplex",
+      "parent_id": "or.lp",
+      "level": 2,
+      "name": "单纯形法与主元消去",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.lp.duality",
+      "parent_id": "or.lp",
+      "level": 2,
+      "name": "对偶理论与互补松弛",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.net",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络流规划",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.net.shortest_path",
+      "parent_id": "or.net",
+      "level": 2,
+      "name": "最短路与 Dijkstra 算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.net.max_flow",
+      "parent_id": "or.net",
+      "level": 2,
+      "name": "最大流最小割与最小成本流",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.dp",
+      "parent_id": null,
+      "level": 1,
+      "name": "动态规划",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.dp.model",
+      "parent_id": "or.dp",
+      "level": 2,
+      "name": "动态规划建模与递推求解",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.ucp",
+      "parent_id": null,
+      "level": 1,
+      "name": "无约束与凸优化算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.ucp.linesearch",
+      "parent_id": "or.ucp",
+      "level": 2,
+      "name": "线搜索与梯度下降",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.ucp.newton_qn",
+      "parent_id": "or.ucp",
+      "level": 2,
+      "name": "牛顿法、拟牛顿法与共轭梯度",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.ucp.trust_region",
+      "parent_id": "or.ucp",
+      "level": 2,
+      "name": "信赖域与折线法",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.ucp.nonsmooth",
+      "parent_id": "or.ucp",
+      "level": 2,
+      "name": "次梯度、近端梯度与 ADMM",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.nlp",
+      "parent_id": null,
+      "level": 1,
+      "name": "非线性规划",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.nlp.kkt",
+      "parent_id": "or.nlp",
+      "level": 2,
+      "name": "KKT 条件与二阶最优性",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.nlp.sqp",
+      "parent_id": "or.nlp",
+      "level": 2,
+      "name": "序列二次规划与精确罚函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.nlp.alm",
+      "parent_id": "or.nlp",
+      "level": 2,
+      "name": "等式约束与增广拉格朗日函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.nlp.qp_penalty",
+      "parent_id": "or.nlp",
+      "level": 2,
+      "name": "二次规划与罚函数算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "or.nlp.model",
+      "parent_id": "or.nlp",
+      "level": 2,
+      "name": "最优化建模与局部近似",
+      "chapter_ref": null
+    }
+  ]
+}

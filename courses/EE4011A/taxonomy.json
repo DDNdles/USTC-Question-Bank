@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "course_code": "EE4011A",
+  "nodes": [
+    {
+      "id": "dip.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "绪论",
+      "chapter_ref": "第1章"
+    },
+    {
+      "id": "dip.vision",
+      "parent_id": null,
+      "level": 1,
+      "name": "视觉与图像基础",
+      "chapter_ref": "第2章"
+    },
+    {
+      "id": "dip.vision.perception",
+      "parent_id": "dip.vision",
+      "level": 2,
+      "name": "亮度感知：同时对比度与马赫带",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.vision.distance",
+      "parent_id": "dip.vision",
+      "level": 2,
+      "name": "像素间距离（欧氏、街区、棋盘）",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.vision.color",
+      "parent_id": "dip.vision",
+      "level": 2,
+      "name": "彩色模型与伪彩色映射",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.transform",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像变换",
+      "chapter_ref": "第3章"
+    },
+    {
+      "id": "dip.transform.dft",
+      "parent_id": "dip.transform",
+      "level": 2,
+      "name": "离散傅里叶变换（DFT）",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.transform.dct",
+      "parent_id": "dip.transform",
+      "level": 2,
+      "name": "离散余弦变换（DCT）",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.transform.other",
+      "parent_id": "dip.transform",
+      "level": 2,
+      "name": "Hadamard、Walsh、Haar 变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.transform.klt",
+      "parent_id": "dip.transform",
+      "level": 2,
+      "name": "KLT 与均方误差",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.enhance",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像增强",
+      "chapter_ref": "第4章"
+    },
+    {
+      "id": "dip.enhance.gray",
+      "parent_id": "dip.enhance",
+      "level": 2,
+      "name": "灰度变换与对比度增强",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.enhance.hist",
+      "parent_id": "dip.enhance",
+      "level": 2,
+      "name": "直方图均衡化",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.enhance.smooth",
+      "parent_id": "dip.enhance",
+      "level": 2,
+      "name": "空间平滑滤波（均值、中值）",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.enhance.sharpen",
+      "parent_id": "dip.enhance",
+      "level": 2,
+      "name": "锐化与高频增强",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.restore",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像恢复",
+      "chapter_ref": "第5章"
+    },
+    {
+      "id": "dip.restore.inverse",
+      "parent_id": "dip.restore",
+      "level": 2,
+      "name": "逆滤波",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.restore.wiener",
+      "parent_id": "dip.restore",
+      "level": 2,
+      "name": "维纳滤波",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.restore.psf",
+      "parent_id": "dip.restore",
+      "level": 2,
+      "name": "运动模糊点扩展函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.restore.geo",
+      "parent_id": "dip.restore",
+      "level": 2,
+      "name": "几何变换与灰度插值",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.recon",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像重建",
+      "chapter_ref": "第6章"
+    },
+    {
+      "id": "dip.recon.proj",
+      "parent_id": "dip.recon",
+      "level": 2,
+      "name": "投影定理与傅里叶重建",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.compress",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像压缩",
+      "chapter_ref": "第7章"
+    },
+    {
+      "id": "dip.compress.huffman",
+      "parent_id": "dip.compress",
+      "level": 2,
+      "name": "哈夫曼编码与信源熵",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.compress.arith",
+      "parent_id": "dip.compress",
+      "level": 2,
+      "name": "算术编码",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.compress.redundancy",
+      "parent_id": "dip.compress",
+      "level": 2,
+      "name": "图像冗余与可压缩性",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.compress.transform",
+      "parent_id": "dip.compress",
+      "level": 2,
+      "name": "变换编码方案",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.deep",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像处理中的神经网络基础",
+      "chapter_ref": null
+    }
+  ]
+}

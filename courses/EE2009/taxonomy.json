@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "course_code": "EE2009",
+  "nodes": [
+    {
+      "id": "dsp.signal",
+      "parent_id": null,
+      "level": 1,
+      "name": "离散时间信号与变换",
+      "chapter_ref": "第1–2章"
+    },
+    {
+      "id": "dsp.signal.conv_lti",
+      "parent_id": "dsp.signal",
+      "level": 2,
+      "name": "离散序列、卷积和与LTI系统",
+      "chapter_ref": "第1章"
+    },
+    {
+      "id": "dsp.signal.sampling",
+      "parent_id": "dsp.signal",
+      "level": 2,
+      "name": "采样定理与模拟/数字域转换",
+      "chapter_ref": "第1章"
+    },
+    {
+      "id": "dsp.signal.z_dtft",
+      "parent_id": "dsp.signal",
+      "level": 2,
+      "name": "Z变换、DTFT与系统稳定性/最小相位",
+      "chapter_ref": "第2章"
+    },
+    {
+      "id": "dsp.transform",
+      "parent_id": null,
+      "level": 1,
+      "name": "离散傅里叶变换与快速算法",
+      "chapter_ref": "第3–4章"
+    },
+    {
+      "id": "dsp.transform.dft",
+      "parent_id": "dsp.transform",
+      "level": 2,
+      "name": "DFT/DFS性质、频域采样与圆周卷积",
+      "chapter_ref": "第3章"
+    },
+    {
+      "id": "dsp.transform.fft",
+      "parent_id": "dsp.transform",
+      "level": 2,
+      "name": "基2/基4与复合数FFT算法",
+      "chapter_ref": "第4章"
+    },
+    {
+      "id": "dsp.filter",
+      "parent_id": null,
+      "level": 1,
+      "name": "数字滤波器结构与设计",
+      "chapter_ref": "第5–7章"
+    },
+    {
+      "id": "dsp.filter.structure",
+      "parent_id": "dsp.filter",
+      "level": 2,
+      "name": "数字滤波器网络结构与线性相位结构",
+      "chapter_ref": "第5章"
+    },
+    {
+      "id": "dsp.filter.iir",
+      "parent_id": "dsp.filter",
+      "level": 2,
+      "name": "IIR数字滤波器设计（模拟原型与双线性/冲激不变）",
+      "chapter_ref": "第6章"
+    },
+    {
+      "id": "dsp.filter.fir",
+      "parent_id": "dsp.filter",
+      "level": 2,
+      "name": "FIR数字滤波器设计（窗函数法与频率抽样法）",
+      "chapter_ref": "第7章"
+    }
+  ]
+}

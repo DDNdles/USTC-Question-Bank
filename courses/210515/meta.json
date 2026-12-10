@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "code": "210515",
+  "name": "电子线路",
+  "name_en": "Electronic Circuits",
+  "department": "物理学院 / 电子工程与信息科学系",
+  "category": "professional",
+  "description": "中国科学技术大学《电子线路》（课号 210515，试卷科目常印作“电子电路”）结构化题库，收录经 SHA-256 去重后的 4 套独立真题试卷共 55 题：2017–2018 秋季期末 A 卷（13 题）、2018–2019 春季期末卷（18 题）、2020–2021 春季期末卷（10 题）及未标年份往年试卷（14 题）。全库 32 幅电路原理图已全部依据原卷矢量重绘为紧凑 SVG，所有解答与电路方程均由模型独立推导并经符号与数值复核（origin=ai）。",
+  "batches": [
+    {
+      "id": "ec210515_2017f",
+      "rights": "third_party_exam",
+      "description": "2017–2018 学年第一学期《电子电路》期末考试试卷（A），共 13 题（5 道填空 + 8 道电路分析与设计大题）；对应评课社区 course/4856/#review-96687 与同源镜像 course/22050/#review-54440（SHA-256 一致，已去重）。",
+      "count": 13
+    },
+    {
+      "id": "ec210515_2018s",
+      "rights": "third_party_exam",
+      "description": "2018–2019 学年第二学期《电子电路》期末考试试卷，共 18 题（10 道单选 + 8 道电路计算与振荡分析大题）；对应评课社区 course/4856/#review-96687 与同源镜像 course/22050/#review-54440（SHA-256 一致，已去重）。",
+      "count": 18
+    },
+    {
+      "id": "ec210515_2020s",
+      "rights": "third_party_exam",
+      "description": "2020–2021 学年第二学期《电子电路》期末考试试卷，共 10 题（全部为电路分析、反馈、功放与振荡大题）；对应评课社区 course/4856/#review-96687 与同源镜像 course/22050/#review-54440（SHA-256 一致，已去重）。",
+      "count": 10
+    },
+    {
+      "id": "ec210515_past_84996",
+      "rights": "third_party_exam",
+      "description": "《电子线路往年题》（评课社区 course/4853/#review-84996），共 14 题（7 道选择填空 + 7 道电路、BJT/MOS、运放滤波与矩形波发生器大题）。",
+      "count": 14
+    }
+  ],
+  "known_notes": [
+    "评课社区 course/22050/#review-54440 的两份附件（20171217_final_A.pdf、往年考试试卷.pdf）及同帖另附的 final.pdf，经 SHA-256 校验分别与 course/4856/#review-96687 的 2017-2018 第一学期、2018-2019 第二学期、2020-2021 第二学期三份电子线路试卷字节完全一致，已去重仅录入一次。",
+    "review-84996 附件《习题课6.3.pdf》、review-26141《电子线路总结.pdf》及 review-83788《gy的线性电子线路总结.pdf》《gy的线电学习笔记.pdf》均为手写或整理的知识点梳理与复习笔记（其中《习题课6.3》引用了《电子线路往年题》中的样卷题号），不含额外独立完整试题，未单独录入。",
+    "210515 与 023181（线性电子线路）为不同课号与考试体系（210515 试卷包含一阶/直流电路、受控源、安全用电与信号基础等），未合并。",
+    "《电子线路往年题》第八题（210515-past.q8）原卷图面将运放 + 与 - 输入端印刷对调，已在 quality.note 与解析中注明字面极性与命题本意滞回振荡器极性；第一大题第 6 小题原卷同时使用了角频率符号 ω_L1 与单位 Hz，解析中已予以说明。"
+  ],
+  "stats": {
+    "total": 55,
+    "quarantined": 0,
+    "taxonomy_nodes": 32,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 55
+    },
+    "by_type": {
+      "blank": 12,
+      "single": 10,
+      "solve": 33
+    },
+    "by_difficulty": {
+      "1": 12,
+      "2": 15,
+      "3": 14,
+      "4": 14,
+      "5": 0
+    },
+    "exam_years": [
+      2017,
+      2019,
+      2021
+    ]
+  },
+  "files": {
+    "questions": "courses/210515/questions.jsonl",
+    "taxonomy": "courses/210515/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "07fa338837052e988bf5bc80f5fad0ccb843034786b3bc694153c4f2cf8c2285",
+    "taxonomy": "e2c03660a83afc3065bfe1b2efc80bfb461ec947c5e36da02520995399b7c8bf"
+  }
+}

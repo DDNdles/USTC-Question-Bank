@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 245" width="380" height="245">
+  <rect width="380" height="245" fill="#ffffff"/>
+  <!-- Top +E_CC rail -->
+  <line x1="100" y1="25" x2="320" y2="25" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="320" cy="25" r="3.2" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <text x="328" y="29" text-anchor="start" font-size="13" font-family="serif" font-style="italic" fill="#111">+E<tspan dy="3" font-size="9">CC</tspan></text>
+  <!-- R1 (base bias for T1) -->
+  <line x1="100" y1="25" x2="100" y2="48.5" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="95.0" y="48.5" width="10" height="28" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <line x1="100" y1="76.5" x2="100" y2="100" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="88" y="66.5" text-anchor="end" font-size="13" font-family="serif" font-style="italic" fill="#111">R<tspan dy="3" font-size="9">1</tspan></text>
+  <!-- R2 (T1 collector) -->
+  <line x1="150" y1="25" x2="150" y2="34.5" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="145.0" y="34.5" width="10" height="28" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <line x1="150" y1="62.5" x2="150" y2="82" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="138" y="52.5" text-anchor="end" font-size="13" font-family="serif" font-style="italic" fill="#111">R<tspan dy="3" font-size="9">2</tspan></text>
+  <!-- R4 (T2 collector) -->
+  <line x1="215" y1="25" x2="215" y2="29.5" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="210.0" y="29.5" width="10" height="28" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <line x1="215" y1="57.5" x2="215" y2="62" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="203" y="47.5" text-anchor="end" font-size="13" font-family="serif" font-style="italic" fill="#111">R<tspan dy="3" font-size="9">4</tspan></text>
+  <circle cx="150" cy="25" r="2.6" fill="#111"/>
+  <circle cx="215" cy="25" r="2.6" fill="#111"/>
+  <!-- T1 transistor -->
+  <line x1="126" y1="100" x2="137" y2="100" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="137" y1="88" x2="137" y2="112" stroke="#111" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="137" y1="95" x2="150" y2="86" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="150" y1="86" x2="150" y2="82" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="137" y1="105" x2="150" y2="114" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="150" y1="114" x2="150" y2="118" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <polygon points="149.9,113.9 141.3,112.2 145.3,106.5" fill="#111"/>
+  <text x="155" y="104" text-anchor="start" font-size="13" font-family="serif" font-style="italic" fill="#111">T<tspan dy="3" font-size="9">1</tspan></text>
+  <circle cx="150" cy="78" r="2.6" fill="#111"/>
+  <!-- T1 base & C1 & input rs, us -->
+  <line x1="100" y1="100" x2="126" y2="100" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="100" cy="100" r="2.6" fill="#111"/>
+  <line x1="55" y1="100" x2="75.0" y2="100" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="75.0" y1="91" x2="75.0" y2="109" stroke="#111" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="80.0" y1="91" x2="80.0" y2="109" stroke="#111" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="80.0" y1="100" x2="100" y2="100" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="77.5" y="87" text-anchor="middle" font-size="13" font-family="serif" font-style="italic" fill="#111">C<tspan dy="3" font-size="9">1</tspan></text>
+  <polyline points="30,100 55,100" fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="30" y1="100" x2="30" y2="112.5" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="25.0" y="112.5" width="10" height="28" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <line x1="30" y1="140.5" x2="30" y2="171.5" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="18" y="130.5" text-anchor="end" font-size="13" font-family="serif" font-style="italic" fill="#111">r<tspan dy="3" font-size="9">s</tspan></text>
+  <line x1="30" y1="193.5" x2="30" y2="220" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="30" cy="182.5" r="11" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <text x="30" y="180.5" text-anchor="middle" font-size="11" font-family="sans-serif" fill="#111">+</text>
+  <text x="30" y="190.5" text-anchor="middle" font-size="11" font-family="sans-serif" fill="#111">−</text>
+  <text x="15" y="186.5" text-anchor="end" font-size="13" font-family="serif" font-style="italic" fill="#111">u<tspan dy="3" font-size="9">s</tspan></text>
+  <!-- T2 transistor -->
+  <line x1="150" y1="78" x2="202" y2="78" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="202" y1="66" x2="202" y2="90" stroke="#111" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="202" y1="73" x2="215" y2="64" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="215" y1="64" x2="215" y2="60" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="202" y1="83" x2="215" y2="92" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="215" y1="92" x2="215" y2="96" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <polygon points="214.9,91.9 206.3,90.2 210.3,84.5" fill="#111"/>
+  <text x="220" y="82" text-anchor="start" font-size="13" font-family="serif" font-style="italic" fill="#111">T<tspan dy="3" font-size="9">2</tspan></text>
+  <!-- C2 & output RL, uo -->
+  <circle cx="215" cy="58" r="2.6" fill="#111"/>
+  <line x1="215" y1="58" x2="247.5" y2="58" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="247.5" y1="49" x2="247.5" y2="67" stroke="#111" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="252.5" y1="49" x2="252.5" y2="67" stroke="#111" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="252.5" y1="58" x2="315" y2="58" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="250.0" y="45" text-anchor="middle" font-size="13" font-family="serif" font-style="italic" fill="#111">C<tspan dy="3" font-size="9">2</tspan></text>
+  <circle cx="290" cy="58" r="2.6" fill="#111"/>
+  <line x1="315" y1="58" x2="315" y2="122.0" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="310.0" y="122.0" width="10" height="28" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <line x1="315" y1="150.0" x2="315" y2="220" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="303" y="140.0" text-anchor="end" font-size="13" font-family="serif" font-style="italic" fill="#111">R<tspan dy="3" font-size="9">L</tspan></text>
+  <text x="345" y="112" text-anchor="middle" font-size="13" font-family="serif" fill="#111">+</text>
+  <text x="345" y="136" text-anchor="middle" font-size="13" font-family="serif" font-style="italic" fill="#111">u<tspan dy="3" font-size="9">o</tspan></text>
+  <text x="345" y="160" text-anchor="middle" font-size="13" font-family="serif" fill="#111">−</text>
+  <!-- T1 emitter branch & R3 -->
+  <line x1="150" y1="118" x2="150" y2="165.0" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="145.0" y="165.0" width="10" height="28" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <line x1="150" y1="193.0" x2="150" y2="220" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="163" y="183.0" text-anchor="start" font-size="13" font-family="serif" font-style="italic" fill="#111">R<tspan dy="3" font-size="9">3</tspan></text>
+  <!-- AC feedback R5 (clear of T2 emitter wire at x=215) -->
+  <circle cx="150" cy="132" r="2.6" fill="#111"/>
+  <line x1="150" y1="132" x2="164.0" y2="132" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="164.0" y="127.0" width="28" height="10" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <line x1="192.0" y1="132" x2="290" y2="132" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="178.0" y="121" text-anchor="middle" font-size="13" font-family="serif" font-style="italic" fill="#111">R<tspan dy="3" font-size="9">5</tspan></text>
+  <line x1="290" y1="132" x2="290" y2="58" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- T2 emitter branch: tap dot at (215, 152) ABOVE R6 (167..195) -->
+  <line x1="215" y1="96" x2="215" y2="167.0" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="210.0" y="167.0" width="10" height="28" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <line x1="215" y1="195.0" x2="215" y2="220" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="203" y="185.0" text-anchor="end" font-size="13" font-family="serif" font-style="italic" fill="#111">R<tspan dy="3" font-size="9">6</tspan></text>
+  <!-- Junction dot on T2 emitter lead above R6 -->
+  <circle cx="215" cy="152" r="2.6" fill="#111"/>
+  <!-- CE bypass branch right of R6 -->
+  <polyline points="215,152 255,152 255,182.5" fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="246" y1="182.5" x2="264" y2="182.5" stroke="#111" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="246" y1="187.5" x2="264" y2="187.5" stroke="#111" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="255" y1="187.5" x2="255" y2="220" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="267" y="189.0" text-anchor="start" font-size="13" font-family="serif" font-style="italic" fill="#111">C<tspan dy="3" font-size="9">E</tspan></text>
+  <!-- DC feedback R7 branch left of R3 -->
+  <line x1="100" y1="100" x2="100" y2="152" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="100" y1="152" x2="110.0" y2="152" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="110.0" y="147.0" width="28" height="10" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <line x1="138.0" y1="152" x2="215" y2="152" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="124.0" y="170" text-anchor="middle" font-size="13" font-family="serif" font-style="italic" fill="#111">R<tspan dy="3" font-size="9">7</tspan></text>
+  <!-- Ground rail -->
+  <line x1="30" y1="220" x2="315" y2="220" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="150" cy="220" r="2.6" fill="#111"/>
+  <circle cx="215" cy="220" r="2.6" fill="#111"/>
+  <circle cx="255" cy="220" r="2.6" fill="#111"/>
+  <line x1="215" y1="220" x2="215" y2="230" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="205" y1="230" x2="225" y2="230" stroke="#111" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "code": "AI3002",
+  "name": "人工智能与机器学习基础",
+  "name_en": "Fundamentals of Artificial Intelligence and Machine Learning",
+  "department": "人工智能与数据科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学《人工智能与机器学习基础》（AI3002）课程实验题库，收录 2026 秋 Lab1/Lab2/Lab3 公开实验指南及 Lab1 讲解中可以独立作答的 18 道子问题，涵盖线性探测、正则化与近端算子、ReLU 嵌套构造与梯度消失、无监督聚类指标与 PCA、多分类混淆矩阵、Bagging/SAMME 集成学习与经纬度球面损失。题目按指南讨论的问题改写，不是考试真题。",
+  "batches": [
+    {
+      "id": "aiml26_lab1_guide",
+      "rights": "third_party_community",
+      "description": "2026 秋 Lab1 的三份公开学生实验指南（线性探测实验分析、数据扩增报告、非线性与生成式基准对照）中可独立作答的理论与方法问题。",
+      "count": 8
+    },
+    {
+      "id": "aiml26_lab1_pptx",
+      "rights": "third_party_community",
+      "description": "Lab1 助教实验讲解验收问答中与既有题不重复的分类评价指标问题（F1 与准确率在类别不平衡下的差异）。",
+      "count": 1
+    },
+    {
+      "id": "aiml26_lab2_guide",
+      "rights": "third_party_community",
+      "description": "2026 秋 Lab2 实验指南（神经网络与无监督聚类）中的 ReLU 嵌套表达、深层梯度消失、聚类评价指标、PCA 距离保真性与 FCM/GMM/AP 比较问题。",
+      "count": 5
+    },
+    {
+      "id": "aiml26_lab3_guide",
+      "rights": "third_party_community",
+      "description": "2026 秋 Lab3 实验指南（决策树、SVM 与集成学习）中的三分类混淆矩阵指标、Bootstrap 袋外概率、SAMME 权重更新与概率融合策略问题。",
+      "count": 4
+    }
+  ],
+  "known_notes": [
+    "来源是学生撰写的实验指南与助教实验讲解，不是课程官方发布的考试或笔试作业题；题面按指南讨论的问题重新表述。",
+    "指南中依赖课程数据集、需要部署大模型或长时间训练的实验内容（网格搜索结果、层数对比、神经网络与 sklearn 对照、Qwen 直接输出坐标等）没有作为题目收录。",
+    "《人工智能与机器学习基础笔记.pdf》、手写《LAB2》笔记、《AIML_重蹈覆辙.pdf》手册、《附加实验与探究设计思路汇总.md》及《gomoku》代码仓库均无独立完整题面，未强行改写为题目。",
+    "Lab1 讲解验收问答的第 1、2 题（为何用正则化、线性回归解析解满秩问题）与现有 aiml26_lab1_guide 批次题目重合，未重复收录。",
+    "aiml26_lab1_guide 第 8 题经纬度和占比、aiml26_lab3_guide 第 1 题三分类混淆矩阵取自实验指南数值，部分小算例数值为自拟。"
+  ],
+  "stats": {
+    "total": 18,
+    "quarantined": 0,
+    "taxonomy_nodes": 25,
+    "by_origin": {
+      "official": 0,
+      "community": 2,
+      "ai": 16
+    },
+    "by_type": {
+      "solve": 18
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 7,
+      "3": 11,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "files": {
+    "questions": "courses/AI3002/questions.jsonl",
+    "taxonomy": "courses/AI3002/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "4899d60fff32e4e1878379843f0bf4623d8765f1627402f0309d1333e8ad9e1a",
+    "taxonomy": "6648978922988876fb7ba1142f6a36ceb02f36e832841aa771c4eced8b13ef1f"
+  }
+}

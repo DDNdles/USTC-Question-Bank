@@ -1,0 +1,279 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001549",
+  "nodes": [
+    {
+      "id": "mpeb.setup",
+      "parent_id": null,
+      "level": 1,
+      "name": "方程建立与定解问题",
+      "chapter_ref": "第1章"
+    },
+    {
+      "id": "mpeb.setup.derivation",
+      "parent_id": "mpeb.setup",
+      "level": 2,
+      "name": "三类方程的推导",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.setup.classification",
+      "parent_id": "mpeb.setup",
+      "level": 2,
+      "name": "二阶方程分类与通解",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.setup.conditions",
+      "parent_id": "mpeb.setup",
+      "level": 2,
+      "name": "定解条件与物理意义",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.setup.wellposed",
+      "parent_id": "mpeb.setup",
+      "level": 2,
+      "name": "适定性与叠加原理",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.separation",
+      "parent_id": null,
+      "level": 1,
+      "name": "分离变量法",
+      "chapter_ref": "第2章"
+    },
+    {
+      "id": "mpeb.separation.cartesian",
+      "parent_id": "mpeb.separation",
+      "level": 2,
+      "name": "直角坐标分离变量",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.separation.polar",
+      "parent_id": "mpeb.separation",
+      "level": 2,
+      "name": "极坐标与圆/扇形域",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.separation.eigenvalue",
+      "parent_id": "mpeb.separation",
+      "level": 2,
+      "name": "本征值问题与正交展开",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.separation.inhomogeneous",
+      "parent_id": "mpeb.separation",
+      "level": 2,
+      "name": "非齐次方程与非齐次边界齐次化",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.ode",
+      "parent_id": null,
+      "level": 1,
+      "name": "常微分方程与本征理论",
+      "chapter_ref": "第2章"
+    },
+    {
+      "id": "mpeb.ode.secondorder",
+      "parent_id": "mpeb.ode",
+      "level": 2,
+      "name": "二阶线性常微分方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.ode.euler",
+      "parent_id": "mpeb.ode",
+      "level": 2,
+      "name": "欧拉方程与变系数化简",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.ode.sturm",
+      "parent_id": "mpeb.ode",
+      "level": 2,
+      "name": "施图姆-刘维尔理论",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.transform",
+      "parent_id": null,
+      "level": 1,
+      "name": "积分变换",
+      "chapter_ref": "第4章"
+    },
+    {
+      "id": "mpeb.transform.fourier",
+      "parent_id": "mpeb.transform",
+      "level": 2,
+      "name": "傅里叶变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.transform.laplace",
+      "parent_id": "mpeb.transform",
+      "level": 2,
+      "name": "拉普拉斯变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.transform.convolution",
+      "parent_id": "mpeb.transform",
+      "level": 2,
+      "name": "卷积定理与δ函数变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.green",
+      "parent_id": null,
+      "level": 1,
+      "name": "基本解与格林函数",
+      "chapter_ref": "第5章"
+    },
+    {
+      "id": "mpeb.green.fundamental",
+      "parent_id": "mpeb.green",
+      "level": 2,
+      "name": "基本解方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.green.green",
+      "parent_id": "mpeb.green",
+      "level": 2,
+      "name": "格林函数构造与积分公式",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.green.images",
+      "parent_id": "mpeb.green",
+      "level": 2,
+      "name": "镜像法",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.special",
+      "parent_id": null,
+      "level": 1,
+      "name": "特殊函数",
+      "chapter_ref": "第3章"
+    },
+    {
+      "id": "mpeb.special.bessel",
+      "parent_id": "mpeb.special",
+      "level": 2,
+      "name": "贝塞尔函数与柱坐标问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.special.legendre",
+      "parent_id": "mpeb.special",
+      "level": 2,
+      "name": "勒让德函数与球坐标问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.special.spherical",
+      "parent_id": "mpeb.special",
+      "level": 2,
+      "name": "球谐函数与一般球面问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.wave",
+      "parent_id": null,
+      "level": 1,
+      "name": "波动方程",
+      "chapter_ref": "第1–2章"
+    },
+    {
+      "id": "mpeb.wave.dalembert",
+      "parent_id": "mpeb.wave",
+      "level": 2,
+      "name": "达朗贝尔公式与无界初值问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.wave.traveling",
+      "parent_id": "mpeb.wave",
+      "level": 2,
+      "name": "行波与半无界延拓",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.wave.duhamel",
+      "parent_id": "mpeb.wave",
+      "level": 2,
+      "name": "齐次化原理（冲量原理）",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.wave.highdim",
+      "parent_id": "mpeb.wave",
+      "level": 2,
+      "name": "高维波动方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.heat",
+      "parent_id": null,
+      "level": 1,
+      "name": "热传导方程",
+      "chapter_ref": "第2,4章"
+    },
+    {
+      "id": "mpeb.heat.cauchy",
+      "parent_id": "mpeb.heat",
+      "level": 2,
+      "name": "无界空间热传导初值问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.heat.bounded",
+      "parent_id": "mpeb.heat",
+      "level": 2,
+      "name": "有界域热传导与反应扩散问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.heat.steady",
+      "parent_id": "mpeb.heat",
+      "level": 2,
+      "name": "稳态温度分布",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.potential",
+      "parent_id": null,
+      "level": 1,
+      "name": "位势方程",
+      "chapter_ref": "第2,3,5章"
+    },
+    {
+      "id": "mpeb.potential.laplace",
+      "parent_id": "mpeb.potential",
+      "level": 2,
+      "name": "拉普拉斯方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.potential.poisson",
+      "parent_id": "mpeb.potential",
+      "level": 2,
+      "name": "泊松方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "mpeb.potential.boundary",
+      "parent_id": "mpeb.potential",
+      "level": 2,
+      "name": "边值问题与坐标伸缩",
+      "chapter_ref": null
+    }
+  ]
+}
