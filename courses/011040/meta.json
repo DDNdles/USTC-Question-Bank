@@ -7,23 +7,23 @@
   "category": "professional",
   "description": "计院《图论》：基础作业和公开历年考试回忆的独立数学解，覆盖计数、连通、生成树、匹配、最短路、网络流、平面图与矩阵；不混入数院研究生图论。",
   "stats": {
-    "total": 103,
+    "total": 146,
     "quarantined": 0,
     "taxonomy_nodes": 20,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 103
+      "ai": 146
     },
     "by_type": {
-      "proof": 63,
-      "solve": 40
+      "proof": 87,
+      "solve": 59
     },
     "by_difficulty": {
       "1": 8,
       "2": 33,
-      "3": 44,
-      "4": 16,
+      "3": 81,
+      "4": 22,
       "5": 2
     },
     "exam_years": [
@@ -66,7 +66,7 @@
     "taxonomy": "courses/011040/taxonomy.json"
   },
   "sha256": {
-    "questions": "91185f04da51a8d6302590ad4efcf934f4405281cc9e51234ed3e638baa55dc2",
+    "questions": "fac0c6464203e9e31a14929ce0c814219725240684eff745d9b049620c248775",
     "taxonomy": "23538b3056f25d5bd76a1848fe6af3380d2fae42e21e97fa97c7cbf3c852e407"
   }
 }
