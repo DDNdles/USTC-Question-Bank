@@ -13,11 +13,11 @@
   "stats": {
     "courses": 135,
     "questions": 35029,
-    "quarantined": 167,
+    "quarantined": 178,
     "by_origin": {
-      "official": 19725,
-      "community": 2169,
-      "ai": 13135
+      "official": 19707,
+      "community": 2185,
+      "ai": 13137
     }
   },
   "courses": [
@@ -397,9 +397,9 @@
         "meta": "courses/STAT2002/meta.json"
       },
       "sha256": {
-        "questions": "59f5de6f9524a4cd5b5e02d369cd0a79ea71ecac03b6a28a2950fd69727f3cff",
+        "questions": "5ccf771c8fadcfe156699769d0ab70e46c63a2464b321042228165608ccd9da4",
         "taxonomy": "667d86c6930d39052c519697d4dbf924e5b9456d4565b45c61ca6fbfebbcfe44",
-        "meta": "f356b4774cb563ff4cb7b42b2135e10dcd5b60e4b804b563fe37b70e658591a0"
+        "meta": "2a4134ecd597441b62fa628a98ec317a87d6fb7234db2fa0eb53034df734c2ab"
       }
     },
     {
@@ -1288,11 +1288,11 @@
       "department": "马克思主义学院",
       "category": "common",
       "total": 512,
-      "quarantined": 2,
+      "quarantined": 13,
       "by_origin": {
-        "official": 367,
-        "community": 61,
-        "ai": 84
+        "official": 349,
+        "community": 77,
+        "ai": 86
       },
       "exam_years": [],
       "paths": {
@@ -1301,9 +1301,9 @@
         "meta": "courses/MARX1011/meta.json"
       },
       "sha256": {
-        "questions": "8c7225a9e513b08968d991b6dd2073edd3604f768d5b97d811a7e30893dc9a79",
+        "questions": "dda97f7182f885ab31037d89ebf90c3ffe1eb8148050ac2164fffc9349f4903b",
         "taxonomy": "067546b1fae52a3f94da1c1e9aaa1f31d2e443e856924f52eba540749d4d8e0f",
-        "meta": "3b5dcaf1fc06ebe1721ba4261e56e0398a008e49c0be3100e4ca8d3996d55760"
+        "meta": "be4829fc942ed8b57cbb5cc6c2775b12d4e8218de7bf6c71c74ce0b90fdbcf67"
       }
     },
     {
@@ -3614,9 +3614,9 @@
         "meta": "courses/EE4011A/meta.json"
       },
       "sha256": {
-        "questions": "f8b2ebf4a38ece61b5dcd3c180a2e5a2bc0b29e189754214031309b22f018f9d",
+        "questions": "9ec5a1dc87e4ab95195173026258d2f8b2f0b6cc6b60eac7157b53b62fecb902",
         "taxonomy": "f5451062230bbe0e7df61455e6a6af47be638a83d33aa7bc7845ddb7fb057379",
-        "meta": "f8a64b1e814d0ce31dd3ebc8bbc78e3fe484378e435b0758ad2e6a9bed84ce72"
+        "meta": "7858cffa96b09dd114bd9d9cdac46b3dcbcda7513fd9d07cff6e8451e6484ae2"
       }
     },
     {
