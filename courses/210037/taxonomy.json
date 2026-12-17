@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210037",
+  "nodes": [
+    {
+      "id": "lg.logic",
+      "name": "命题逻辑与谓词推理",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    },
+    {
+      "id": "lg.set",
+      "name": "集合、幂集与笛卡尔积",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    },
+    {
+      "id": "lg.relation",
+      "name": "二元关系与偏序",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    },
+    {
+      "id": "lg.count",
+      "name": "计数与递推",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    },
+    {
+      "id": "lg.graph",
+      "name": "平面性、连通性与哈密顿回路",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    },
+    {
+      "id": "lg.tree",
+      "name": "树与同构",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    }
+  ]
+}

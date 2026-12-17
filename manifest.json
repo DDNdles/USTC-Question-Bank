@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 137,
-    "questions": 35113,
+    "courses": 138,
+    "questions": 35129,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 13715
+      "ai": 13731
     }
   },
   "courses": [
@@ -4278,6 +4278,31 @@
         "questions": "426e0e15c2dcd82bd7179839d2a40c97add0c5d5075b572694a8f8310320f648",
         "taxonomy": "fb24381926e1984156c3314551480b58c6f6e07753f8b37f50c877ace816a3b1",
         "meta": "e5c4056df01b99c91d16715988ad0538e36d9d2bf655bd89a15ef4d0fd932e1c"
+      }
+    },
+    {
+      "code": "210037",
+      "name": "数理逻辑与图论",
+      "name_en": "Mathematical Logic and Graph Theory",
+      "department": "网络空间安全学院",
+      "category": "professional",
+      "total": 16,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 16
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/210037/questions.jsonl",
+        "taxonomy": "courses/210037/taxonomy.json",
+        "meta": "courses/210037/meta.json"
+      },
+      "sha256": {
+        "questions": "e6cfa1be1b5122ba0a098d3d7897d53f82e4fe3aa9b4a189ac923ec471500cb6",
+        "taxonomy": "336ff489bfc99de71efa284f5f9fe7b7cf927e1ba80cb6213037262b1b631166",
+        "meta": "52a4e791c40409a62f495a2e3a52ae47651142d344a42ce1504d89d3d4d730ce"
       }
     }
   ]
