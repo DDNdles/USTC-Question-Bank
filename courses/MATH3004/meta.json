@@ -11,9 +11,9 @@
     "quarantined": 0,
     "taxonomy_nodes": 32,
     "by_origin": {
-      "official": 44,
+      "official": 36,
       "community": 0,
-      "ai": 203
+      "ai": 211
     },
     "by_type": {
       "blank": 20,
@@ -66,7 +66,7 @@
     "taxonomy": "courses/MATH3004/taxonomy.json"
   },
   "sha256": {
-    "questions": "49b8d045c8da714479fe5c69e2155a64199c1bbcb6cdc690b07f8bde59793fcb",
+    "questions": "41176f51b018119296c9fee3633403f7b4d624e741b4e3d9be9d7170d678d11b",
     "taxonomy": "4a8db535ade8a181d40d629df514bd4b5c59774800ad486a8bad54cf0437686f"
   }
 }

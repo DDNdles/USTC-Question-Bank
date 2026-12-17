@@ -15,9 +15,9 @@
     "questions": 34756,
     "quarantined": 299,
     "by_origin": {
-      "official": 15808,
+      "official": 15722,
       "community": 3863,
-      "ai": 15085
+      "ai": 15171
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 1,
       "by_origin": {
-        "official": 438,
+        "official": 435,
         "community": 14,
-        "ai": 60
+        "ai": 63
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "600744743859e05661a981549dacb298d4870e3ec9269a68c9e61912c800c6df",
+        "questions": "4796d5aa7e7c3debb68f56c012872c55e6574c2ba4b543750fdcf2c600a4797a",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "2e004568275b98feb8bf03d03c2cc7bf8dfb46d23386dc9c8bdcabbe231891f1"
+        "meta": "6560f56fcdd75665756902ef843536cedf2ea004deb778cdc5ead2a46cc44b15"
       }
     },
     {
@@ -1315,9 +1315,9 @@
       "total": 1122,
       "quarantined": 2,
       "by_origin": {
-        "official": 75,
+        "official": 0,
         "community": 334,
-        "ai": 713
+        "ai": 788
       },
       "exam_years": [],
       "paths": {
@@ -1326,9 +1326,9 @@
         "meta": "courses/MARX1010/meta.json"
       },
       "sha256": {
-        "questions": "05bbb7915b73664d6cd111a681b63c065b6624bab13913ef7ac50ba3c988fe88",
+        "questions": "b28bbf609ae56019806b45af805bfd88f75d286d732004a431814497c60dbf48",
         "taxonomy": "3d574d04a227e5e130b55f2e754dcc3c55d10ebc0ca43f221f662b0b9dc39332",
-        "meta": "886ca56c16c82f4c427beb56b64c5aa5a3670430589a51e8a585af1b5c4ea8af"
+        "meta": "18760ab63c7639b85f94cea501a0517311329364172738372ab2ababce0ff47a"
       }
     },
     {
@@ -2247,9 +2247,9 @@
       "total": 247,
       "quarantined": 0,
       "by_origin": {
-        "official": 44,
+        "official": 36,
         "community": 0,
-        "ai": 203
+        "ai": 211
       },
       "exam_years": [
         2016,
@@ -2270,9 +2270,9 @@
         "meta": "courses/MATH3004/meta.json"
       },
       "sha256": {
-        "questions": "49b8d045c8da714479fe5c69e2155a64199c1bbcb6cdc690b07f8bde59793fcb",
+        "questions": "41176f51b018119296c9fee3633403f7b4d624e741b4e3d9be9d7170d678d11b",
         "taxonomy": "4a8db535ade8a181d40d629df514bd4b5c59774800ad486a8bad54cf0437686f",
-        "meta": "88c5056a295fb9b5efae1d42a8e04fa0bedbedd60df4673fba1a241c47e7f246"
+        "meta": "4ff72d261b23f668ca12ce356572016d5e7f4bf3d93d61f9e215b6246f6aca47"
       }
     },
     {
@@ -4133,9 +4133,9 @@
         "meta": "courses/017139/meta.json"
       },
       "sha256": {
-        "questions": "86fbf37609dff2f3babd48e8df19004fa8ce7d7ed3468112faece76357fd0435",
+        "questions": "92c6a938b8cc25cda11fad821676efe41bb35789fee07ce18834972dd4b3af7b",
         "taxonomy": "1c57df820b0dd17b591fbed262d736a40d584bd51d71fe5f334add4742bd144d",
-        "meta": "86959800df9a9f8045c0e9fd7b7c84a58f136f8ba17d0a44712dce06e521b1d3"
+        "meta": "df6bb52cfbb713e3090be62320fcd918c36602b577c1a503fd6cfa98abf230cc"
       }
     },
     {

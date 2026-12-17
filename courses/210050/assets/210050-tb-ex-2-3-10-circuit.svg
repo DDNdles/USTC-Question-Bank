@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="315" viewBox="0 0 690 315"><title>Combinational network: inputs A, B, C and one output Y</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<rect x="130" y="38" width="78" height="40" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="169.0" y="63" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">AND</text>
+<text x="82" y="54" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">A</text>
+<path d="M95 49 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="82" y="72" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">B</text>
+<path d="M95 67 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="92" y="106" width="76" height="40" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="130.0" y="131" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NOT</text>
+<text x="44" y="131" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">A</text>
+<path d="M57 126 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="92" y="185" width="76" height="40" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="130.0" y="210" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">OR</text>
+<text x="44" y="201" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">B</text>
+<path d="M57 196 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="44" y="219" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">C</text>
+<path d="M57 214 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="312" y="125" width="90" height="40" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="357.0" y="150" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NAND</text>
+<rect x="312" y="225" width="90" height="40" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="357.0" y="250" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">AND</text>
+<text x="264" y="260" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">B</text>
+<path d="M277 255 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<path d="M168 126 H227 V135 H312 M168 205 H227 V155 H312 M227 205 V235 H312" stroke="#23445c" stroke-width="2" fill="none"/>
+<circle cx="227" cy="205" r="3.4" fill="#23445c"/>
+<rect x="520" y="128" width="80" height="40" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="560.0" y="153" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">OR</text>
+<path d="M208 58 H454 V137 H520 M402 145 H520 M402 245 H454 V159 H520 M600 148 H655" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="668" y="153" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Y</text>
+<text x="345" y="292" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Repeated input labels denote the same signal.</text>
+</svg>
