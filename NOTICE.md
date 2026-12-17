@@ -191,7 +191,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 
 | `001705` 微分几何(H) | `dgh_22_spliu_public_hw` | `third_party_notes` | 刘世平[2022 秋教师课程归档](http://staff.ustc.edu.cn/~spliu/Teach_DG2022.html)12份手写作业的数学题独立重述、自解和逐题重复映射；第31次课堂讲义仅用于核记法。不转载作业原文、图、答案或 PDF；[完整题号与来源](courses/001705/COVERAGE.md#刘世平-2022-秋教师手写作业)。 |
 
-| `001702` 实分析(H) | `realh_23s_midterm`、`realh_23s_final`、`realh_20s_midterm`、`realh_21s_midterm`、`realh_21s_final`、`realh_19s_midterm`、`realh_19s_final` | `third_party_exam` | [荣誉课索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001702.json)的 2019、2021、2023 两卷及 2020 实为春期中的公开题本；独立复述与推导。[逐题覆盖与课号归属](courses/001702/COVERAGE.md)。不转载试卷或已有评分参考。 |
+| `001702` 实分析(H) | `realh_23s_midterm`、`realh_23s_final`、`realh_20s_midterm`、`realh_21s_midterm`、`realh_21s_final`、`realh_19s_midterm`、`realh_19s_final`、`realh_16s_midterm`、`realh_16s_final`、`realh_17s_midterm`、`realh_25s_midterm` | `third_party_exam` | [荣誉课索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001702.json)的 2016、2019、2021、2023 春公开两卷、2017/2020 春期中及 2025 春期中回忆；独立复述与推导。[逐题覆盖与课号归属](courses/001702/COVERAGE.md)。不转载试卷或已有评分参考。 |
 
 ## 3. Downstream Usage Responsibility
 
