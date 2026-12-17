@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 121,
-    "questions": 34428,
+    "courses": 122,
+    "questions": 34431,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12516
+      "ai": 12519
     }
   },
   "courses": [
@@ -3807,6 +3807,33 @@
         "questions": "6e9035cce7754edfb57ca21d93d0b31277807cdf95ad975f5fe14c40e0b44a8d",
         "taxonomy": "1b8eb140eaa2b9afe81ca29dab895d4bccee1c8947ade080dc6c1942c3faee82",
         "meta": "5c4e0d3236d158102986a91696eda0120f37496edf22603a688f5838128bd821"
+      }
+    },
+    {
+      "code": "001706",
+      "name": "泛函分析(H)",
+      "name_en": "Functional Analysis (H)",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 3,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 3
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/001706/questions.jsonl",
+        "taxonomy": "courses/001706/taxonomy.json",
+        "meta": "courses/001706/meta.json"
+      },
+      "sha256": {
+        "questions": "39d6d75e69ee154c0abe7b245d5e602216bc0c7675de28f945deec1a9ca99372",
+        "taxonomy": "f3378e437ebb87a18a61397a3133021e2ed5dc59b3f266b51fd47107f8c312d3",
+        "meta": "f9551c553d1773f0225442946863d6b3f0736066be46796f61a8f742b1dd5edb"
       }
     }
   ]

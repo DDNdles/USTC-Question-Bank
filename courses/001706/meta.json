@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "001706",
+  "name": "泛函分析(H)",
+  "name_en": "Functional Analysis (H)",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "2025 荣誉版期末选题与独立解析，涵盖积分方程、Hilbert 空间收敛以及 Banach 空间直和。",
+  "batches": [
+    {
+      "id": "fah_2025_final",
+      "rights": "third_party_exam",
+      "description": "夜析课程索引列出的 2025 泛函分析荣誉版期末",
+      "count": 3
+    }
+  ],
+  "known_notes": [
+    "本卷与 MATH3004 普通版 2025 期末卷不同；不合并课号。",
+    "卷首未直接标学期；原第四题次问未限定直和性质，本条分别讨论。",
+    "不转载原卷、扫描件、图或既有解答。",
+    "为避免与 MATH3004 重录，仅选一、二、四题；第三题与普通版旧题高度相近，五、六题已有等价题。"
+  ],
+  "stats": {
+    "total": 3,
+    "quarantined": 0,
+    "taxonomy_nodes": 2,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 3
+    },
+    "by_type": {
+      "proof": 3
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 2,
+      "3": 0,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2025
+    ]
+  },
+  "files": {
+    "questions": "courses/001706/questions.jsonl",
+    "taxonomy": "courses/001706/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "39d6d75e69ee154c0abe7b245d5e602216bc0c7675de28f945deec1a9ca99372",
+    "taxonomy": "f3378e437ebb87a18a61397a3133021e2ed5dc59b3f266b51fd47107f8c312d3"
+  }
+}
