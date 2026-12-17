@@ -7,24 +7,24 @@
   "category": "professional",
   "description": "中国科学技术大学《拓扑学》结构化题库，包含2016–2025年间的期中、期末试题，含2022秋华罗庚班期中与2024秋期中附解答。",
   "stats": {
-    "total": 107,
+    "total": 85,
     "quarantined": 0,
     "taxonomy_nodes": 28,
     "by_origin": {
       "official": 8,
       "community": 0,
-      "ai": 99
+      "ai": 77
     },
     "by_type": {
-      "blank": 33,
-      "proof": 56,
+      "blank": 15,
+      "proof": 52,
       "solve": 18
     },
     "by_difficulty": {
-      "1": 4,
-      "2": 21,
-      "3": 48,
-      "4": 28,
+      "1": 1,
+      "2": 12,
+      "3": 39,
+      "4": 27,
       "5": 6
     },
     "exam_years": [
@@ -39,7 +39,7 @@
   "batches": [
     {
       "id": "top_exams",
-      "count": 107,
+      "count": 85,
       "rights": "third_party_exam",
       "description": "2016–2025年间的9套拓扑学期中、期末试卷，含2024秋期中附解答。"
     }
@@ -53,7 +53,7 @@
     "taxonomy": "courses/MATH3003/taxonomy.json"
   },
   "sha256": {
-    "questions": "0a4d48df867daa197251fda0df515d6ea1bbc5fb39c779f1250d2eca3db0c2b7",
+    "questions": "23461c5748e604a041867e2335949beeabc3edb3f89166a426d3a07b7002db60",
     "taxonomy": "6032df0f4ecc87e7f7c3edf355b60626c6fd09641e89fd063d3b96389ec8c4dc"
   }
 }
