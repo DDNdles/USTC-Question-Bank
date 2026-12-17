@@ -395,3 +395,21 @@ Oscar Levin [第4版 §1.2 Implications](https://discrete.openmathbooks.org/dmoi
 | [Additional 6](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ex-logic-implications-7) | 5 | `229001-levin4-implications-additional-06` | 第(1)(2)与 `229001-levin4-review-05`(4)可精确复核；`229001-levin4-proofs-add-11`只作三种证明骨架。10代入、8反驳逆命题及集合关系均新。 |
 
 Practice 5原号25个选项判断，Additional 6原号24个编号或主任务，合计11原号49个目标，均保留新记录；前条中的部分复用不算整题重复。第4附加题按正/逆两个原主任务计，多种改写均保留。结合前一批，§1.2 四处明确题目均已对账，自由提问单列；不宣称整章或全书完成。
+
+## Levin 4e §1.1 Mathematical Statements：Preview 与 Reading
+
+Oscar Levin [第4版 §1.1 原文](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html)与[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)，[也西补充参考索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。原题和中文派生保留 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），不是科大试卷，也不是代码 MIT。中文独立重述、合题和改排为改动；不搬原图、互动控件或教材答案。
+
+| 原位 | 可答目标 | 对账 | 核对说明 |
+| --- | ---: | --- | --- |
+| [Preview · Investigate](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#sec_logic-statements-3-2) | 1 | `229001-levin4-statements-preview-bridge` | 三位 T/F/T，逐条回验。旧两人关系谜或四人视线谜的命题条件不同，不做整复。 |
+| [Preview · Try it 1.1.2](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#ip_sec_logic-statements) | 1 | `229001-levin4-statements-preview-bridge` | 假设1号说谎，2号和3号为真话者恰两位，使1号话反而为真。 |
+| [Preview Worksheet 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#pa-logic-statements-vs-sentences) | 5 | `229001-levin4-statements-preview-statement-vs-sentence` | 只选3、5，分别是正确和错误但均为命题的断言。 |
+| [Preview Worksheet 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#pa-logic-statements-tf-and) | 4 | `229001-levin4-statements-preview-and` | 选1、4；第四按同一评价者，拒绝混合场景和“半真”。 |
+| [Preview Worksheet 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#pa-logic-statements-tf-if-then) | 4 | `229001-levin4-statements-preview-if-counterexample` | 选四项中的2；只用分类与全称反例的逻辑，不评真实影片。 |
+| [Preview Worksheet 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#pa-logic-statement-tf-or-all) | 4 | `229001-levin4-statements-preview-bridge` | 同桥谜第3号话的四个理由；仅1成立，三个源位置合一条。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rq-logic-statements-connective-type) | 4 | `229001-levin4-statements-reading-connectives` | 原四公式与合取、蕴含、析取、否定配对。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rq-logic-statements-free-vars) | 4 | `229001-levin4-statements-reading-free-variable` | 选四项中的2、3，区分自由变元、全称闭包及代10/5。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rq-logic-statements-q) | 0 | 开放提问 | 读者提交自己的疑问，没有统一客观解。 |
+
+8个客观原位、27个可答问题或逐选项判断；1项开放意见另外注明，不计数学题。桥上三位守卫的3个原位完整同条，余每原位独立记录，故一共6条新记录。Practice 和 Additional 尚不在本批。
