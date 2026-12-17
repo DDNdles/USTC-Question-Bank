@@ -144,13 +144,35 @@
 | 22 | 4 | `001673-izquierdo-td5-ex22` | 二元正合与任意生成单位理想族的胶合；不主张一般族末差映射满射 |
 | 23 | 4 | `001673-izquierdo-td5-ex23` | (1)(2a,b)(3)：四个作答点；TD6 第 9 题三项完全同源任务，后批复用本条，TD6 最末 m/Spec 读作素理想 p |
 
+## TD6：全部 16 个原编号
+
+[教师 TD6 公开原件](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD6.pdf)，3 页，SHA-256 `da16389bb73ee1504c70941baf91cd096f1d47a3e909ce4687205c7130a4f25c`。15 个新记录，另 1 个整组复用。第 6 题的第 (1) 问在第 1 页开始，第 (2) 至 (7) 问延续到第 2 页。
+
+| 原题号 | PDF 页 | 题库 ID | 覆盖 |
+| --- | --- | --- | --- |
+| 1 | 1 | `001673-izquierdo-td6-ex01` | 两问：反周期模的旋转矩阵平凡化，非自由，快速衰减模中的截面 |
+| 2 | 1 | `001673-izquierdo-td6-ex02` | 两问：指数与范数否定自由，并构造到二元自由模的截面 |
+| 3 | 1 | `001673-izquierdo-td6-ex03` | 主左理想的投射性与左消去理想的幂等生成 |
+| 4 | 1 | `001673-izquierdo-td6-ex04` | 按可借用的自由直和项迭代，求得自由秩 |
+| 5 | 1 | `001673-izquierdo-td6-ex05` | 两问：商模投射迫使主理想，布尔环反例及所有局部秩 |
+| 6 | 1–2 | `001673-izquierdo-td6-ex06` | 七问：Hom 左正合、三条内射判据、域、两个标量环、可除性、有限生成群、实数群的分裂 |
+| 7 | 2 | `001673-izquierdo-td6-ex07` | 三问：张量积、基变换、沿平坦代数限制标量 |
+| 8 | 2 | `001673-izquierdo-td6-ex08` | (1)(2a–d)：理想判据及整环/PID 条件；两个指定的无挠非平坦模 |
+| 9 | 2 | `001673-izquierdo-td5-ex23` | 与 TD5 第 23 完全相同，复用原 ID；(1)(2a,b)(3)，保留素理想 m/Spec 的记号误植说明 |
+| 10 | 3 | `001673-izquierdo-td6-ex10` | 证明 Prüfer 群不可分解；TD5 第 9 的相关群不含此任务 |
+| 11 | 3 | `001673-izquierdo-td6-ex11` | 坐标轴纤维积与幂等元，证明不可分解 |
+| 12 | 3 | `001673-izquierdo-td6-ex12` | 两问：有限维简单模和有限维除代数 |
+| 13 | 3 | `001673-izquierdo-td6-ex13` | 子模与商模及非分裂反例；原卷 M''' 与 M'' 统一为同一个商模 |
+| 14 | 3 | `001673-izquierdo-td6-ex14` | 正则左模判别半单环 |
+| 15 | 3 | `001673-izquierdo-td6-ex15` | 除环上的唯一简单模、基与半单性 |
+| 16 | 3 | `001673-izquierdo-td6-ex16` | 任意维数的群代数模；特征整除群阶时用增广反例 |
+
 ## 其他索引材料：来源已核，尚未逐题补齐
 
-教师 TD 文件已经逐份取得，以下仅给原编号范围与已确认旧条，不把整个系列的 156 组当已回答。
+教师 TD 文件已经逐份取得，以下仅给原编号范围与已确认旧条；教师系列共 156 组，TD1–TD6 已核完其中 123 组。
 
 | 原件 | 页 / 编号 | 已有覆盖 |
 | --- | --- | --- |
-| [TD6](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD6.pdf) | 3 页 / 1–16 | 第 9 组与 TD5 第 23 完全同题，已有精确映射；其余待逐题解答 |
 | [TD7](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD7.pdf) | 4 页 / 1–18 | 待逐题解答 |
 | [TD8](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD8.pdf) | 2 页 / 1–15 | 待逐题解答 |
 | CFMath 学生笔记 | 13 个正文小节，另有目录 | [§2.11](https://cfmath-notes.pages.dev/cours/algebre-iv/diego-izquierdo/section2-11.html) 明示一题：乘积环两个投影模为非自由投射模。尚待单独入录；其余为笔记叙述，不作编号练习。 |
