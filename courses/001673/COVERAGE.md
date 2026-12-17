@@ -114,14 +114,43 @@
 | 15 | 4 | `001673-izquierdo-td4-ex15` | 生成元及核；原印‘生成 A’按映射核任务理解为‘生成 M’ |
 | 16 | 4 | `001673-izquierdo-td4-ex16` | 循环模消去理想与生成元无关 |
 
+## TD5：全部 23 个原编号
+
+[教师 TD5 公开原件](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD5.pdf)，4 页，SHA-256 `e1a93ddc02e80b5e96751718d544c0c9b462f39abd0247ad07b8b94dcc17e798`。23 组均给独立解答；第 13 的 15 个张量和第 18 的 11 个局部化分别列值与理由，不作为额外整数题号。第 23 与 TD6 第 9 相同，后批不重录。
+
+| 原题号 | PDF 页 | 题库 ID | 覆盖 |
+| --- | --- | --- | --- |
+| 1 | 1 | `001673-izquierdo-td5-ex01` | 有限生成模条件，非仅是 TD4 第 11(3) 问的自由性条件 |
+| 2 | 1 | `001673-izquierdo-td5-ex02` | (1–3)：缩减生成集、非有限子模、有限生成的扩张 |
+| 3 | 1 | `001673-izquierdo-td5-ex03` | (1i–iii)(2i–ii)：伴随矩阵及最大加权子式反证 |
+| 4 | 1 | `001673-izquierdo-td5-ex04` | 有限生成幂等理想 |
+| 5 | 1 | `001673-izquierdo-td5-ex05` | 有限代数整性（生成族不必是基） |
+| 6 | 1 | `001673-izquierdo-td5-ex06` | 最大子式证明；原文零环为边界反例 |
+| 7 | 1 | `001673-izquierdo-td5-ex07` | 极大理想各幂之交；Rees 环证明 |
+| 8 | 2 | `001673-izquierdo-td5-ex08` | 利用截面取核投影 |
+| 9 | 2 | `001673-izquierdo-td5-ex09` | (1–4)：主分量、子群分类、Noether/Artin；原印 n∈Z 的商理应取 n≥0 |
+| 10 | 2 | `001673-izquierdo-td5-ex10` | 短正合两次；中间同调是第三个条件 |
+| 11 | 2 | `001673-izquierdo-td5-ex11` | 核与像稳定及无限维反例 |
+| 12 | 2 | `001673-izquierdo-td5-ex12` | 模版 Hilbert 基定理，非 TD3 第 5 问形式幂级数定理 |
+| 13 | 2–3 | `001673-izquierdo-td5-ex13` | 原 (1–15) 各张量、指定标量域/环及普遍性分别计算 |
+| 14 | 3 | `001673-izquierdo-td5-ex14` | (1–2)：任意直和成立、直积给抽象也不同构的反例 |
+| 15 | 3 | `001673-izquierdo-td5-ex15` | 双模作用与结合律 |
+| 16 | 3 | `001673-izquierdo-td5-ex16` | 三个自然映射的单、满分别判别；双无限维有三个明确反例 |
+| 17 | 3 | `001673-izquierdo-td5-ex17` | (1–3)：非零、被 2 与 X 双重消去、生成子模精确消去理想 |
+| 18 | 3–4 | `001673-izquierdo-td5-ex18` | (i–xi) 各局部化；(iii) 小数环复用 TD2 第 4 和 TD3 第 16(7) 的识别；(vii) 用允许含 0 的普遍性质为零环 |
+| 19 | 4 | `001673-izquierdo-td5-ex19` | (1–3)：Noether/PID/UFD 保留，各自假设明列 |
+| 20 | 4 | `001673-izquierdo-td5-ex20` | (1–2)：中间环及非局部化反例（排任意底代数同构） |
+| 21 | 4 | `001673-izquierdo-td5-ex21` | 连续函数芽的全局代表和零分式判别 |
+| 22 | 4 | `001673-izquierdo-td5-ex22` | 二元正合与任意生成单位理想族的胶合；不主张一般族末差映射满射 |
+| 23 | 4 | `001673-izquierdo-td5-ex23` | (1)(2a,b)(3)：四个作答点；TD6 第 9 题三项完全同源任务，后批复用本条，TD6 最末 m/Spec 读作素理想 p |
+
 ## 其他索引材料：来源已核，尚未逐题补齐
 
 教师 TD 文件已经逐份取得，以下仅给原编号范围与已确认旧条，不把整个系列的 156 组当已回答。
 
 | 原件 | 页 / 编号 | 已有覆盖 |
 | --- | --- | --- |
-| [TD5](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD5.pdf) | 4 页 / 1–23 | 待逐题解答 |
-| [TD6](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD6.pdf) | 3 页 / 1–16 | 待逐题解答 |
+| [TD6](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD6.pdf) | 3 页 / 1–16 | 第 9 组与 TD5 第 23 完全同题，已有精确映射；其余待逐题解答 |
 | [TD7](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD7.pdf) | 4 页 / 1–18 | 待逐题解答 |
 | [TD8](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD8.pdf) | 2 页 / 1–15 | 待逐题解答 |
 | CFMath 学生笔记 | 13 个正文小节，另有目录 | [§2.11](https://cfmath-notes.pages.dev/cours/algebre-iv/diego-izquierdo/section2-11.html) 明示一题：乘积环两个投影模为非自由投射模。尚待单独入录；其余为笔记叙述，不作编号练习。 |
