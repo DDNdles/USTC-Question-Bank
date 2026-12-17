@@ -283,3 +283,34 @@ Oscar Levin [第4版 §1.4 原文](https://discrete.openmathbooks.org/dmoi4/sec_
 | [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#matching-proof-firstline) | `229001-levin4-proofs-practice-bijection-firstlines` | 双射与等势的三个证明起手配对。 |
 
 边界：Preview 7个可定位节点，含四张供判断的候选，并将例盘、一般命题、反例说明与4项评判共计7个可答目标；Reading 3个客观目标、另1条开放提问；Practice 6个原编号、10个目标（1、1、1、1、3、3）。合计16个客观定位、20个可答目标，另有开放提问1个。相关小问合成6条新记录、2个 Practice 编号整复旧子证明，皆按表逐位对应。§1.4 的 Additional Exercises 22个编号不在本批，不主张整节完成。
+
+## Levin 4e §1.4 Proofs：Additional Exercises 全22原号
+
+Oscar Levin [第4版 Additional Exercises 原文](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。本批是补充教材题，不是科大真题。原题和中文派生保留 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），非代码 MIT；独立中文改写和排版为改动，不附源图或教材答案。
+
+| 原号 | 可答目标 | 对账 | 位置说明 |
+| ---: | ---: | --- | --- |
+| [1](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-2) | 4 | `229001-levin4-proofs-add-01` | 按原问题独立改述及证明。 |
+| [2](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-3) | 7 | `229001-levin4-proofs-add-02` | 按原问题独立改述及证明。 |
+| [3](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-4) | 3 | `229001-levin4-proofs-add-03` | 每条同时回应方法、首尾及原邀请的中间证明；按三条陈述计。 |
+| [4](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-5) | 2 | `229001-levin4-proofs-add-04` | (1) 同本节 Worksheet 候选2的偶性证明可专用，但(2) 新需证明逆命题失败，所以保留全组。 |
+| [5](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-6) | 2 | `229001-drill-outline-04`、`229001-levin4-review-10`（整复） | 整复两旧证明：(1) 在前条的抽屉通证取40物品6类，$\lceil40/6\rceil=7$。(2) 后条第(3)精确给四同或四异门槛10；在六类仍是避四异最多3类、避四同每类最多3；9枚取3+3+3；10起保证。 |
+| [6](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-7) | 2 | `229001-levin4-proofs-preview-validity`（整复） | 整复两方向：把 Worksheet 候选2的整因数偶性证明用 $a=3,b=n$ 得 $n$ 偶推出 $3n$ 偶；用候选4（若 $3$ 奇且 $3n$ 偶则 $n$ 偶），或候选1的逆否，得反向。 |
+| [7](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-8) | 1 | `MATH1006-tb-1.1.3`（整复） | 第(2)是原题 $\sqrt{3}$ 的完整既约分数反证：若 $a^2=3b^2$，则 $3\mid a$，代回又 $3\mid b$，矛盾。 |
+| [8](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-9) | 2 | `229001-levin4-proofs-add-08` | 按原问题独立改述及证明。 |
+| [9](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-10) | 1 | `229001-levin4-proofs-preview-validity`（整复） | 整复 Worksheet 候选2的偶因子论证，取 $a=5,b=n$：若 $n=2u$ 则 $5n=2(5u)$ 偶。此即“$5n$ 奇则 $n$ 奇”的逆否，明确逆否证明。 |
+| [10](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-11) | 1 | `229001-levin4-proofs-add-10` | 按原问题独立改述及证明。 |
+| [11](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-12) | 3 | `229001-levin4-proofs-add-11` | 章末旧 `229001-levin4-review-05`(4)只要求否定/逆/逆否；本题新增三种证明的开头、目标与结尾，不假释Solitary。 |
+| [12](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-13) | 3 | `229001-levin4-proofs-add-12` | 三项原邮资命题均证。导语未明问全部金额，仍另将库存足够时的可达金额补出，不另增目标。 |
+| [13](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-14) | 2 | `229001-levin4-proofs-add-13` | 明确分列等式充要的两个方向。 |
+| [14](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-15) | 1 | `229001-levin4-proofs-add-14` | 原未标底；底10初等证明，底e由Hermite，底7反例说明一般断言不成立。 |
+| [15](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-16) | 1 | `229001-levin4-proofs-add-15` | 旧 `229001-tb-open-03` 只写模4余2，不作原余3的完整题替代。 |
+| [16](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-17) | 1 | `229001-levin4-proofs-add-16` | 按原问题独立改述及证明。 |
+| [17](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-18) | 1 | `229001-levin4-proofs-add-17` | 区分前向合法与末尾真不能安全逆推，作为一个综合诊断。 |
+| [18](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-19) | 3 | `229001-levin4-proofs-add-18` | 按原问题独立改述及证明。 |
+| [19](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-20) | 1 | `011040-sakura-ch1-04`（整复） | 实旧解证明一般互识人数重复，用20点。全认识者与孤立者不共存，度数0–19缺至少一档，20点必有同度；题设若主持人认识其他19人，则更直接没有0度。 |
+| [20](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-21) | 1 | `229001-levin4-proofs-add-20` | 原读编号差4；若读作中间夹四项（差5），给足60却避开差5的反例。 |
+| [21](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-22) | 1 | `229001-levin4-proofs-add-21` | 必要奇偶性和充分构造，保一个充要目标；n=1为空可铺。 |
+| [22](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-23) | 1 | `229001-levin4-proofs-add-22` | 旧 `011040-hwp-pr-l2-5-6` 只限8×8；补一般偶数同色、奇数面积及不同角要求。 |
+
+合计22个原编号、44个数学目标（17条新记录对37个目标，5组完全复用对7个目标）。第17题的多句提示同属一个论证辨析；第3题的中段按对应三条陈述一并作答，邮资导语探索不另计。结合前一批，§1.4 这四处的明确数学题均有对应说明，Reading 的自选疑问单列；不据此宣称全章或全书覆盖。

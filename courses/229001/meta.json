@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 501,
+    "total": 518,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 259,
       "community": 0,
-      "ai": 242
+      "ai": 259
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 262
+      "solve": 279
     },
     "by_difficulty": {
       "1": 24,
-      "2": 143,
-      "3": 187,
+      "2": 152,
+      "3": 195,
       "4": 114,
       "5": 33
     },
@@ -95,6 +95,12 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §1.4 Proofs 的 Preview、客观 Reading 与 Practice；6条新独立记录，2个编号的证明整复旧条并补排序；Additional 独立待核。派生 CC BY-NC-SA 4.0。",
       "count": 6
+    },
+    {
+      "id": "dmath_levin4_proofs_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §1.4 Proofs 的 Additional Exercises 全22原号，44个目标；17条新题、5组用可靠旧证明精确专用。派生CC BY-NC-SA 4.0。",
+      "count": 17
     }
   ],
   "known_notes": [
@@ -105,14 +111,15 @@
     "本批核对公开 2021、2023、2024 来源；2023 期中第6题跨年复用2024期末第7题、两条误标第7题的旧练习去除考试标记并隔离。2025及作业讲义侧的证据状态分别见 COVERAGE.md。",
     "本批作业三第1题以手核边表替代原图，最小生成树总权34；二第6题与四、五文件的文字/日期差异按原样注明。作业原号及跨课复用见 COVERAGE.md。",
     "Levin 第4版§1.3的明确客观阅读、Practice、Preview及Additional诸项已逐位对账；Reading 3为读者自主提问，不作固定解。§1.6的后续章末题尚属另批。",
-    "Levin第4版§1.6 Chapter Review的11个原号按旧1–4及新5–11完整对应；这不表示第1章其他小节的所有题库资料已覆盖。"
+    "Levin第4版§1.6 Chapter Review的11个原号按旧1–4及新5–11完整对应；这不表示第1章其他小节的所有题库资料已覆盖。",
+    "Levin 第4版 §1.4 Proofs 的明确任务分两批覆盖：Preview/Reading/Practice 已对账，Additional 22个原编号另分17新与5复覆盖；Reading最后是自由提问。未声称本书其他节或科大作业已齐。"
   ],
   "files": {
     "questions": "courses/229001/questions.jsonl",
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "e4f054e965194babc9d00a2ccc53681d00965ff08d8339451c3a0bb28b794cde",
+    "questions": "fe9faa5e3840d2e9b0a3e90f8f608cdd00ea58a404a8d14d2963a441fb51358c",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }
