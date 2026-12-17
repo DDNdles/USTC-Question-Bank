@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "code": "MATH4001",
+  "name": "回归分析",
+  "name_en": "Regression Analysis",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "线性回归的估计、假设检验、诊断与预测。",
+  "stats": {
+    "total": 17,
+    "quarantined": 0,
+    "taxonomy_nodes": 4,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 17
+    },
+    "by_type": {
+      "proof": 4,
+      "solve": 13
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 7,
+      "3": 9,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2016,
+      2022
+    ]
+  },
+  "batches": [
+    {
+      "id": "regression_2016_final",
+      "count": 9,
+      "rights": "third_party_exam",
+      "description": "也西书架所列数院 2016 期末，两页问答 4 题、计算 5 题。"
+    },
+    {
+      "id": "regression_2022_midterm",
+      "count": 8,
+      "rights": "third_party_exam",
+      "description": "2022 年 5 月 6 日数院期中 A 卷，简答 I、IV、V 和计算 1、2、4、5、6。"
+    }
+  ],
+  "known_notes": [
+    "原卷增广矩阵的中心交叉积印作 1951.818；依 22 行原始成绩重算为 1950.727273，故改用原表导出的精确统计量。",
+    "2016 卷扫描页未见学期，年份及卷别按也西书架标注。2022 卷面课号为 00136301，按书架索引归入 MATH4001。",
+    "2022 简答 II、III 依赖图形，未收录；计算 3 的残差平方和与该点残差、杠杆值不相容，未收录。计算 4(b) 所给顺序平方和不足以确定检验结果。",
+    "两卷均为数学条件的独立重述和推导，未转载原始文件或参考答案。"
+  ],
+  "files": {
+    "questions": "courses/MATH4001/questions.jsonl",
+    "taxonomy": "courses/MATH4001/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "df50ccbeb5bc14a969513f336a9765f08c36b5c6fa0ba4a4d0ce6f0391e8d609",
+    "taxonomy": "b40afbc0b7f46d329c825fef72f988b83cde322be06a879aa415ec973ccd298b"
+  }
+}

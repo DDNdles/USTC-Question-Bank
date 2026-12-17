@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 124,
-    "questions": 34441,
+    "courses": 125,
+    "questions": 34458,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12529
+      "ai": 12546
     }
   },
   "courses": [
@@ -3888,6 +3888,34 @@
         "questions": "55667c20201b70d6565c5db65033a9049d4e59546a456974fd49655163705e2b",
         "taxonomy": "bfedf503d9c752f9686888aca5f9f4bdbc71ed825ec1c04c5ac3c9d6dbbc1904",
         "meta": "0f4784b985ebede5dc56bda61c8002a5278aea8acd6ab1bd98af81df1262464f"
+      }
+    },
+    {
+      "code": "MATH4001",
+      "name": "回归分析",
+      "name_en": "Regression Analysis",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 17,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 17
+      },
+      "exam_years": [
+        2016,
+        2022
+      ],
+      "paths": {
+        "questions": "courses/MATH4001/questions.jsonl",
+        "taxonomy": "courses/MATH4001/taxonomy.json",
+        "meta": "courses/MATH4001/meta.json"
+      },
+      "sha256": {
+        "questions": "df50ccbeb5bc14a969513f336a9765f08c36b5c6fa0ba4a4d0ce6f0391e8d609",
+        "taxonomy": "b40afbc0b7f46d329c825fef72f988b83cde322be06a879aa415ec973ccd298b",
+        "meta": "6749c1f36d7d0df474dcd5c5a1b9cba38c124938db8dc3d39cede388488fbc9b"
       }
     }
   ]

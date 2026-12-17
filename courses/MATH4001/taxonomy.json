@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "course_code": "MATH4001",
+  "nodes": [
+    {
+      "id": "reg.ols",
+      "parent_id": null,
+      "level": 1,
+      "name": "最小二乘估计与共线性",
+      "chapter_ref": null
+    },
+    {
+      "id": "reg.test",
+      "parent_id": null,
+      "level": 1,
+      "name": "线性假设检验",
+      "chapter_ref": null
+    },
+    {
+      "id": "reg.proj",
+      "parent_id": null,
+      "level": 1,
+      "name": "正交投影与分布",
+      "chapter_ref": null
+    },
+    {
+      "id": "reg.pred",
+      "parent_id": null,
+      "level": 1,
+      "name": "线性预测与约束回归",
+      "chapter_ref": null
+    }
+  ]
+}
