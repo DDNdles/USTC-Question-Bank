@@ -60,30 +60,36 @@
       "count": 1,
       "rights": "third_party_notes",
       "description": "Stéphane Nonnenmacher 集合论复习附页唯一独立练习 Exercice 1（六个集合的可数性）；非考试。"
+    },
+    {
+      "id": "analyse4_nonnenmacher_2024_lecture",
+      "count": 14,
+      "rights": "third_party_notes",
+      "description": "Stéphane Nonnenmacher 2024版183页讲义，15个编号及2个明确留作练习任务逐号对账；14条新、1组跨课复用、两对共享记录。不是考试。"
     }
   ],
   "known_notes": [
     "不是数学分析 A3/B3 的别名，按也西书架的中法班课号 001672 归档。",
-    "已逐项核对也西六份考试（五期末与2024-05-22小测）、三份考前清单及集合论复习的独立题；讲义、录像和iPad课堂材料状态另见 COVERAGE.md。",
+    "也西六份考试、三份考前清单、集合论复习独立题和 Nonnenmacher 2024版讲义独立练习已逐号对账；其余课堂材料的状态另见 COVERAGE.md。",
     "仅独立数学重述、推导与自画相图；不转载原始 PDF、发行方题面或教师答案文本。"
   ],
   "stats": {
-    "total": 45,
+    "total": 59,
     "quarantined": 0,
     "taxonomy_nodes": 3,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 45
+      "ai": 59
     },
     "by_type": {
-      "solve": 45
+      "solve": 59
     },
     "by_difficulty": {
       "1": 0,
-      "2": 8,
-      "3": 17,
-      "4": 9,
+      "2": 12,
+      "3": 25,
+      "4": 11,
       "5": 11
     },
     "exam_years": [
@@ -99,7 +105,7 @@
     "taxonomy": "courses/001672/taxonomy.json"
   },
   "sha256": {
-    "questions": "3e4d249ca22256b5d9f8cf81e64a295b614fffe491a5a6594feb236a49d72ed6",
+    "questions": "69d00f6fd54ffcd3441f6ad8671da8e4ac46acc4e568bccf3b1b039835990306",
     "taxonomy": "9e4f7c18df7f42d91c8ea8bd63d59d09ea3e735c05eb12d8c4617e0fcca6e740"
   }
 }
