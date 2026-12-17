@@ -29,6 +29,27 @@
       "level": 1,
       "name": "气体化学反应",
       "chapter_ref": null
+    },
+    {
+      "id": "tdb.ensemble",
+      "parent_id": null,
+      "level": 1,
+      "name": "统计分布与配分函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "tdb.radiation",
+      "parent_id": null,
+      "level": 1,
+      "name": "光子气体与黑体辐射",
+      "chapter_ref": null
+    },
+    {
+      "id": "tdb.models",
+      "parent_id": null,
+      "level": 1,
+      "name": "离散统计模型",
+      "chapter_ref": null
     }
   ]
 }

@@ -5,27 +5,29 @@
   "name_en": "Thermodynamics and Statistical Physics B",
   "department": "物理学院",
   "category": "professional",
-  "description": "热力学基本量、不可逆过程、热机循环、相平衡与气体反应。",
+  "description": "热力学基本量、不可逆过程、热机循环、相平衡、气体反应与基本统计物理模型。",
   "stats": {
-    "total": 10,
+    "total": 16,
     "quarantined": 0,
-    "taxonomy_nodes": 4,
+    "taxonomy_nodes": 7,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 10
+      "ai": 16
     },
     "by_type": {
-      "solve": 10
+      "solve": 16
     },
     "by_difficulty": {
       "1": 2,
-      "2": 3,
-      "3": 4,
+      "2": 4,
+      "3": 9,
       "4": 1,
       "5": 0
     },
     "exam_years": [
+      2022,
+      2023,
       2026
     ]
   },
@@ -35,19 +37,33 @@
       "rights": "third_party_exam",
       "description": "2026 春期中回忆整理（标注 2026-04-23），核对与现库去重后 10 组。",
       "count": 10
+    },
+    {
+      "id": "thermostat_b_2022f_review_recollection",
+      "rights": "third_party_exam",
+      "description": "也西所列评课来源页的 2022 秋期末学生公开回忆：第 1、3、5、6 题可核数学任务；不使用登录附件。",
+      "count": 4
+    },
+    {
+      "id": "thermostat_b_2023s_review_recollection",
+      "rights": "third_party_exam",
+      "description": "也西所列讲义文章来源页的 2023 春期末公开考后补记：两道无编号题的条件化数学解，非完整卷。",
+      "count": 2
     }
   ],
   "known_notes": [
     "来源首面明确为回忆版，题面和数值可能与现场有出入，未当正式试卷；题次沿用整理稿。",
     "按也西书架用课号 022063，与 022062 热力学与统计物理A 区分。第 2 题同种气体联通的熵变与 PHYS1002A-exam-2026s-quiz-04 的第 (2) 小问重合，未重复录入。",
-    "关于热源与不可逆性、杆的初温场及反应后的体积，分别标明条件缺口或给出题设不足时的结论。"
+    "关于热源与不可逆性、杆的初温场及反应后的体积，分别标明条件缺口或给出题设不足时的结论。",
+    "2022 秋回忆第 2、4 题只留下模型名称或求解主题，未重建题面；2023 春的两道考后简述只在明确附加假设后解答，不能算完整期末卷。",
+    "逐题来源、重复及条件边界见 COVERAGE.md；未登录的讲义和笔记、非索引材料均未计入。"
   ],
   "files": {
     "questions": "courses/022063/questions.jsonl",
     "taxonomy": "courses/022063/taxonomy.json"
   },
   "sha256": {
-    "questions": "2778c57a3c58a8e798143cf22ba113248d337b4083d8c7c6e040596f88c5fa2a",
-    "taxonomy": "2a3c4145ddb2031536fa658d51ebc25e7ab022f53c3c077e27101fa892f46912"
+    "questions": "c2b36737a9951a5c8269efafb4668e7ca117a10aac8e5abc24617327a63253dc",
+    "taxonomy": "e6571fa5508304ecfb00a0b2f70167944fcb3130ce00be5561748b303477f48f"
   }
 }

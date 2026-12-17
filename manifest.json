@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34695,
+    "questions": 34701,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12783
+      "ai": 12789
     }
   },
   "courses": [
@@ -4061,14 +4061,16 @@
       "name_en": "Thermodynamics and Statistical Physics B",
       "department": "物理学院",
       "category": "professional",
-      "total": 10,
+      "total": 16,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 10
+        "ai": 16
       },
       "exam_years": [
+        2022,
+        2023,
         2026
       ],
       "paths": {
@@ -4077,9 +4079,9 @@
         "meta": "courses/022063/meta.json"
       },
       "sha256": {
-        "questions": "2778c57a3c58a8e798143cf22ba113248d337b4083d8c7c6e040596f88c5fa2a",
-        "taxonomy": "2a3c4145ddb2031536fa658d51ebc25e7ab022f53c3c077e27101fa892f46912",
-        "meta": "113147ab9f6e08c231032af8be25653a0f2b4c7ccfe19dfdeccf615e8689c30d"
+        "questions": "c2b36737a9951a5c8269efafb4668e7ca117a10aac8e5abc24617327a63253dc",
+        "taxonomy": "e6571fa5508304ecfb00a0b2f70167944fcb3130ce00be5561748b303477f48f",
+        "meta": "b0bc7f48a814766ee9e467866fc7dbcb604b243df9689d2c45fe19efb48fb772"
       }
     },
     {
