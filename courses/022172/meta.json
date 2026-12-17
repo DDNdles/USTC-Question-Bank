@@ -5,27 +5,28 @@
   "name_en": "Time and Space",
   "department": "天文学系",
   "category": "professional",
-  "description": "狭义相对论、静态时空中的引力红移、曲面几何与膨胀宇宙。",
+  "description": "狭义相对论、曲面几何与宇宙学；原卷、学生回忆、AI 模拟分别归档，见 COVERAGE.md。",
   "stats": {
-    "total": 4,
+    "total": 10,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 4
+      "ai": 10
     },
     "by_type": {
-      "solve": 4
+      "solve": 10
     },
     "by_difficulty": {
       "1": 0,
       "2": 0,
-      "3": 3,
+      "3": 9,
       "4": 1,
       "5": 0
     },
     "exam_years": [
+      2023,
       2025
     ]
   },
@@ -35,19 +36,31 @@
       "rights": "third_party_exam",
       "description": "也西书架收录的 2025 秋期末（卷面日期 2026-01-18），全 4 组。",
       "count": 4
+    },
+    {
+      "id": "timespace_2023f_recollection",
+      "rights": "third_party_exam",
+      "description": "2023 秋学生回忆重排稿；两组安全数学重述，另一条只给抽象课堂原理，不还原原情境。",
+      "count": 3
+    },
+    {
+      "id": "timespace_2022f_ai_simulation",
+      "rights": "third_party_notes",
+      "description": "2022 秋 AI 模拟的独立数学练习。上游首页明确 Gemini 3 生成，不是试卷；重复数学任务交叉引用。",
+      "count": 3
     }
   ],
   "known_notes": [
-    "试卷按 2025 秋学期归档，实际考试在 2026 年 1 月 18 日。采用公开试卷档案的来源链接，不附原文件或参考答案。",
-    "站点另列 2023 秋回忆稿和 2022 秋 AI 生成练习；两份均未作为原卷录入。",
-    "第 4 题明确区分一般 Robertson–Walker 几何、平直模型及只含尘埃物质的平直模型。"
+    "2025秋公开档案与卷面对应，实际考试日期 2026-01-18，四题十问。源PDF为题面，无附解。",
+    "2023为学生回忆重排，题一只登记安全抽象的独立概念练习和排除状态，不恢复原情境；2022明示AI模拟，仅作练习，非真题。",
+    "登录附件未读正文，不与公开卷擅自归并；详见 COVERAGE.md。仅独立数学重述，不转载原图文或文件。"
   ],
   "files": {
     "questions": "courses/022172/questions.jsonl",
     "taxonomy": "courses/022172/taxonomy.json"
   },
   "sha256": {
-    "questions": "6156c15a49890cdb3493b47f5b631e075920502ccaf3252dd478388fcc118b6c",
+    "questions": "d6666856292bf5add42141689bdf1ee4f31fb7799fba557bb9bc3973aa47d716",
     "taxonomy": "9977d5b461fe9d39dd9596e5dae295a9c3c44be0d82a42321ef54a22baeba5cf"
   }
 }
