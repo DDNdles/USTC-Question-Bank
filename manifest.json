@@ -15,9 +15,9 @@
     "questions": 34757,
     "quarantined": 299,
     "by_origin": {
-      "official": 16096,
+      "official": 15933,
       "community": 3863,
-      "ai": 14798
+      "ai": 14961
     }
   },
   "courses": [
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "e463ebee3ad9c740c799c2fd799041439047394793a8fea857750081d506bdf4",
+        "questions": "92b3050c44177a766672bf64abd245edb2b4aa57c1bd49291edc2bea42e4273e",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "20d761dde21f14c006284bd6e3966faf9c14cc053e70c0fe05453816658a5236"
+        "meta": "58b15ab6665e51107dc717f0e76e750917bd3e3ac4cd7e2ec3194d108ec8d710"
       }
     },
     {
@@ -1315,9 +1315,9 @@
       "total": 1122,
       "quarantined": 2,
       "by_origin": {
-        "official": 293,
+        "official": 150,
         "community": 334,
-        "ai": 495
+        "ai": 638
       },
       "exam_years": [],
       "paths": {
@@ -1326,9 +1326,9 @@
         "meta": "courses/MARX1010/meta.json"
       },
       "sha256": {
-        "questions": "d51c7a4de288d81e34d95478733eb1f7543900f21a3d79d5e4dcafefad3a0441",
+        "questions": "84c6ed5270aab6bcaa6431385533ddb9e920024eea053f13131f5d018fef93f7",
         "taxonomy": "3d574d04a227e5e130b55f2e754dcc3c55d10ebc0ca43f221f662b0b9dc39332",
-        "meta": "8881d632ee00cbf4dfbacf6e163f7393f44286bf862d6a7e65d828c5ce5a98dc"
+        "meta": "d6f29918ac6107604506358062358fa5fb10b571dfa16b8071f5df60236094a3"
       }
     },
     {
@@ -2247,9 +2247,9 @@
       "total": 248,
       "quarantined": 0,
       "by_origin": {
-        "official": 110,
+        "official": 90,
         "community": 0,
-        "ai": 138
+        "ai": 158
       },
       "exam_years": [
         2016,
@@ -2270,9 +2270,9 @@
         "meta": "courses/MATH3004/meta.json"
       },
       "sha256": {
-        "questions": "c66403f49937562440b6f7783e2741f66040433226a2c66590cca5a8cadfe131",
+        "questions": "57daa107416d21e1fab0804eb14b7739c2a94f6ee07a0086ad6b1e58ca5b16a7",
         "taxonomy": "4a8db535ade8a181d40d629df514bd4b5c59774800ad486a8bad54cf0437686f",
-        "meta": "fb1a148c02ab8283dae51b1d6f98263ec3d4ca2f318c06e5dea7a07fb5826000"
+        "meta": "ae7da2eec62389f9eb41973cee7a9d4000ce4eb41d206afa3e8177d8da9a3a62"
       }
     },
     {

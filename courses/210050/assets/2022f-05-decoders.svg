@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="705" height="325" viewBox="0 0 705 325"><title>Two-bit multiplier: active-low minterm outputs</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="352" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Two-bit multiplier: active-low minterm outputs</text>
+<rect x="26" y="51" width="267" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="159" y="74" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">Both 138s: address = M₀N₁N₀</text>
+<path d="M293 68 H324" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="327" y="51" width="352" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="503" y="74" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">select low/high bank by M₁ → L₀ … L₁₅</text>
+<rect x="26" y="106" width="267" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="159" y="129" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">L₅, L₇, L₁₃, L₁₅</text>
+<path d="M293 123 H324" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="327" y="106" width="352" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="503" y="129" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NAND → P₀</text>
+<rect x="26" y="161" width="267" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="159" y="184" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">L₆, L₇, L₉, L₁₁, L₁₃, L₁₄</text>
+<path d="M293 178 H324" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="327" y="161" width="352" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="503" y="184" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NAND → P₁</text>
+<rect x="26" y="216" width="267" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="159" y="239" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">L₁₀, L₁₁, L₁₄ ;  L₁₅ tied to both inputs</text>
+<path d="M293 233 H324" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="327" y="216" width="352" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="503" y="239" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">first NAND → P₂ ;  last NAND → P₃</text>
+<text x="353" y="307" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">At address i, only Lᵢ is LOW. See the steps for a limited-fan-in NAND implementation.</text>
+</svg>
