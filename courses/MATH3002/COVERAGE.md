@@ -209,3 +209,70 @@
 | PSet14-2 | 2 | 1 | `MATH3002-wang18s-pset14-2-q02` | McShane 下确界公式；空域退化单记。 |
 | PSet14-2 | 3 | 1 | `MATH3002-wang18s-pset14-2-q03` | 凸性给单调右导代表；原括号的二阶结论不假定整个邻域都可导。 |
 | PSet14-2 | 4 | 1 | `MATH3002-wang18s-pset14-2-q04` | (i) 原为阅读 Lec27 p. 6 首引理，(ii) 按要求用 Lebesgue 微分定理另证。 |
+
+## 王作勤 2018 春普通实分析｜讲义明确任务
+
+逐份核查教师目录的 28 份正式讲义。下表只把讲义上有可确定数学命题且明确留下的练习、核查或补证纳入。**10 组独立新题**；此前已经完整解答的位置给精确链接，不另录。边注的短步骤合入其主论证或在表内答明，不把陈述、已展示的教案例或阅读标签充数。讨论课单独对账；行政材料不纳，不转载任何扫描和版面。
+
+| 教师讲义 | PDF 页数 | PDF SHA-256 |
+| --- | ---: | --- |
+| [Lec01](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec01.pdf) | 7 | `16170860785283eed02bd19d3d8e9b8a5bcf4d230f951b522afc20c9472eaa5e` |
+| [Lec02](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec02.pdf) | 4 | `76d5c5fcd89f8d6b1a585337765bb04b6e9a153bbcf673f1f75144e3dc408716` |
+| [Lec03](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec03.pdf) | 6 | `724c74348243a32378b4ba22e51df2184762bc607c331bd40ab6282c31917a81` |
+| [Lec04](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec04.pdf) | 4 | `68d18c226f5b0605d43e81e6c6636fa95bd12eb7a93152a39287bb2438dd4881` |
+| [Lec05](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec05.pdf) | 5 | `883b25e1e44599af86945b4fb88f8f1385d26381ff5a8eb6a18261836da01100` |
+| [Lec06](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec06.pdf) | 4 | `720689d1ab8e3964c22d44b512a580cfa77af7467038bea1e7f5aa1062f62590` |
+| [Lec07](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec07.pdf) | 7 | `2d2f62b30cc3554142e8e8638076ba27ea8baa3e47cadbf1157b572084effc5a` |
+| [Lec08](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec08.pdf) | 5 | `4fff71efcccfc0f9d89b8b01e216a250b69b811ab52fc22c03af6274b65f62ae` |
+| [Lec09](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec09.pdf) | 6 | `fd365988b2e7d9d4eabd87ad4c298f283ad983bbb601016948c590d0dd73ed51` |
+| [Lec10](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec10.pdf) | 3 | `d92498a298e4f002f1f557c83db2a1f8a9a2916c32db95ba243897269e62829e` |
+| [Lec11](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec11.pdf) | 6 | `0e5b0d419ca6e82fefd4af2b6bc538a90f30d0d8aba3c7684085df0e72f794fa` |
+| [Lec12](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec12.pdf) | 4 | `4b33be2ba6a86e2ffb19491a96caefc837afa10f48cd1908c01d68022f236e1b` |
+| [Lec13](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec13.pdf) | 6 | `fedd3132b9bfd5e19b54408fbaf4f83161d0287421eac7c180e67bab2ef4b449` |
+| [Lec14](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec14.pdf) | 4 | `41973dfaa990e6a556086b0c07bba2d7ccf5c4c7ed1633c945e9dd45f411d13a` |
+| [Lec15](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec15.pdf) | 6 | `adebc0c2305b76fe71348d0205a53e003e42623073636a3bb2f9ace419d0cf7a` |
+| [Lec16](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec16.pdf) | 5 | `103cafb8099bef4a27f8985b137cb4c7dab78aa4f76be8217d57e5ad9dc9f6ad` |
+| [Lec17](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec17.pdf) | 5 | `49660b279c20b7d5b4da0d75604c1902caf14efb4869006b42f6a519d6601175` |
+| [Lec18](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec18.pdf) | 5 | `4336e3b55137ba2134608339d464504e7cb855dce9788924b52b7c2475b82fb7` |
+| [Lec19](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec19.pdf) | 11 | `b5b801b3b5c5fdcd8333bd46f3865e62023b9639074a69c5afb9ccf74fde5e8c` |
+| [Lec20](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec20.pdf) | 5 | `7b5091f9afb39042037d77346676fc5f33b643554cc8b7cebc8424da32997adb` |
+| [Lec21](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec21.pdf) | 5 | `8051d646c341a98779533662657310d304b42c6d0d61e9b465d30a81a79e9c10` |
+| [Lec22](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec22.pdf) | 5 | `a26587c4db8d60e8fb4f471006ece736508a8da77136f5343f760d36e349965d` |
+| [Lec23](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec23.pdf) | 5 | `dd946a2dd787b826e2b6cecf4909457827e4323c0bcabe5cc051bf2484b5d27f` |
+| [Lec24](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec24.pdf) | 7 | `67769f8b4a4031f2fcb9d650d9e084f5ff7b17ae5570cf89a4a8b3eb3d5f4399` |
+| [Lec25](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec25.pdf) | 6 | `6bc8a050bc3a5164ea4c60baff03121f4451ed47b5d3ae7e8aac5997a1e9eca9` |
+| [Lec26](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec26.pdf) | 7 | `5c2c5dbb2293ccef0cf8a8ade5c14e37882b3962aa3e9c9097037b538e2efbd2` |
+| [Lec27](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec27.pdf) | 6 | `f970d036bd0281a04963a92bc3c2d79733c499b23353d00d25af4e0f378d3384` |
+| [Lec28](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec28.pdf) | 4 | `b49c2f42d8a9b160bea854fc590bc25721861b1b31a5e6a5b63b569062363cc3` |
+
+| 原讲次和 PDF 页 | 对账结果 | 范围说明 |
+| --- | --- | --- |
+| [Lec02 p. 2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec02.pdf#page=2) | 整复 `MATH3002-wang18s-pset1-2-q04` | 第 (ii) 问的初等集格点逼近已答。 |
+| [Lec03 p. 1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec03.pdf#page=1) | `MATH3002-wang18s-lec03-jordan-gap` | 页中明示 why/check。保留原外测度等号，区分字面外伸和裁剪订正。 |
+| [Lec07 p. 2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec07.pdf#page=2) | 整复 `MATH3002-exam-2022-m-10` | 第一型 Borel–Cantelli；PSet4-1 第1题也指向此证明。 |
+| [Lec08 p. 3](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec08.pdf#page=3) | 整复 `MATH3002-wang18s-pset4-2-q02` | 阶梯函数几乎处处逼近。 |
+| [Lec08 p. 5](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec08.pdf#page=5) | 关联／短补步 `MATH3002-wang18s-pset4-2-q03` | 是作业所指阅读证明；作业另答向任意度量空间推广并补上无界延拓步骤。 |
+| [Lec09 p. 2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec09.pdf#page=2) | 整复 `MATH3002-wang18s-pset5-1-q01` | 检查非负简单积分的表示无关。 |
+| [Lec09 p. 5](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec09.pdf#page=5) | 整复 `MATH3002-wang18s-pset5-1-q04` | 第 (vi) 问独立证明非负积分可加，未借后续单调收敛定理。 |
+| [Lec09 p. 6](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec09.pdf#page=6) | `MATH3002-wang18s-lec09-basel-step` | 原页明确 Check；Basel 级数另见 MATH1003-exam-2019f-f2-01 第2问，仅复用级数值，不替代积分检查。 |
+| [Lec13 p. 2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec13.pdf#page=2) | 整复 `MATH3002-wang18s-pset7-1-q02` | 上下 Darboux 阶梯极限的相等判别。 |
+| [Lec15 p. 5](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec15.pdf#page=5) | 整复 `MATH3002-wang18s-pset8-1-q02` | 有限控制集中的指标收敛，第 (vi) 问。 |
+| [Lec15 p. 6](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec15.pdf#page=6) | `MATH3002-wang18s-lec15-dirac-incomplete` | 原页例子后明示 why；参考测度是 Dirac，不能以“Borel–Lebesgue 测度不完备”的旧原题代换。 |
+| [Lec16 p. 2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec16.pdf#page=2) | 整复 `MATH3002-wang18s-pset8-2-q01` | 抽象可测函数的指标、运算、连续复合及上/下极限四款全部覆盖。 |
+| [Lec16 p. 3](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec16.pdf#page=3) | 整复 `MATH3002-wang18s-pset8-2-q02` | 本页给抽象 MCT 陈述和证法提示，作业有完整证明。 |
+| [Lec17 p. 4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec17.pdf#page=4) | `MATH3002-wang18s-lec17-rectangle-premeasure` | 讲义明确要求 well-definedness 以及验证前测度；无需为这一步增设 σ 有限条件。 |
+| [Lec21 p. 2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec21.pdf#page=2) | `MATH3002-wang18s-lec21-multi-holder` | 原页箭头只标证明乘积式；上行有限 Minkowski 已作为已知。001672-2024s-mid-ex4(1) 的三因子 r=1 以及 001702-16s-final-02 的两因子范围均为局部相似。 |
+| [Lec21 p. 4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec21.pdf#page=4) | `MATH3002-wang18s-lec21-linfty-nonseparable` | 原页明确 exercise。普通旧 C_b 不可分题仅相似，不能作为同一函数空间的整组复用。 |
+| [Lec22 p. 2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec22.pdf#page=2) | 整复 `MATH3002-wang18s-pset11-2-q02` + `MATH3004-drill-rec-03` | 反平行四边形只对应作业第 (i) 问；旧解给出 Lᵖ[0,1] 的显式反例。一般空间有两块不交有限正测集时，将两指标各归一至范数 1，便得 2·2^(2/p)≠4；一原子空间不能断言同一失败。 |
+| [Lec22 p. 5](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec22.pdf#page=5) | `MATH3002-wang18s-lec22-dual-complete` | 原页在定义范数后明示可补证完备性；PSet12-1 #1 主要是对偶和范数定义，不能代替此结论。 |
+| [Lec23 p. 5](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec23.pdf#page=5) | `MATH3002-wang18s-lec23-lp-dual-gluing` | 讲义 Step 3 明写缺若干细节并问读者能否写全；不能只讨论 q 有限。 |
+| [Lec24 p. 4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec24.pdf#page=4) | 整复 `MATH3002-wang18s-pset13-1-q04` | 有限有符号测度绝对连续的 ε–δ 判据，是同一留证。 |
+| [Lec24 p. 7](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec24.pdf#page=7) | 关联／短补步 `MATH3002-wang18s-pset13-1-q02` | 页边问如何选对两个 σ 有限正测度都有限的互斥片：各取递增的有限测度穷尽 Eₙ、Fₙ，取 Eₙ∩Fₙ 的相邻差；对局部绝对连续项、奇异项求和的检查已由本题第 (iii)/(iv) 问覆盖。 |
+| [Lec25 p. 4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec25.pdf#page=4) | 整复 `MATH3002-wang18s-pset13-2-q01` | 两个微分结论均已独立证明。 |
+| [Lec26 p. 2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec26.pdf#page=2) | 关联／短补步 `MATH3002-wang18s-lec26-right-jump-measure` | 页边左连续旁问已在 p. 3 同一原子组回答；反方向 Stieltjes 构造对应 PSet9-2 #2。 |
+| [Lec26 p. 3](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec26.pdf#page=3) | `MATH3002-wang18s-lec26-right-jump-measure` | 讲义右侧 Check 指原子测度的外正则性，同时保留局部有限这一同句条件，并指明前行过强等同。 关联 p2 的左连续 Think，用同一原子例作答，不另立编号。 |
+| [Lec26 p. 4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec26.pdf#page=4) | 整复 `MATH3002-wang18s-pset14-1-q01` | 总变差的代数性质和区间可加性。 |
+| [Lec27 p. 3](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec27.pdf#page=3) | `MATH3002-wang18s-lec27-lipschitz-step-functional` | 同一个构造的两处 Check 合成一组；不另收后面已给证的 Riesz 表示。 |
+| [Lec27 p. 6](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec27.pdf#page=6) | 关联／短补步 `MATH3002-wang18s-pset14-2-q04` | 原页已有引理证明；按微分定理另证确是作业题要求，不重复记入讲义。 |
+
+仅讲解的常规实例、未标为练习的已证命题及不形成独立命题的随手提问均不作为新题。例如 Lec15 p. 6 同页的补全测度命题只标“略去证明”，没有另外留下练习；Lec21 p. 2 的有限和 Minkowski 是提示的已知结论，留下核查的是紧接的乘积不等式。
