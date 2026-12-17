@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 141,
-    "questions": 35380,
+    "questions": 35393,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 13982
+      "ai": 13995
     }
   },
   "courses": [
@@ -3808,14 +3808,15 @@
       "name_en": "Mathematical Statistics",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 18,
+      "total": 31,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 18
+        "ai": 31
       },
       "exam_years": [
+        2018,
         2024,
         2025
       ],
@@ -3825,9 +3826,9 @@
         "meta": "courses/MATH3005/meta.json"
       },
       "sha256": {
-        "questions": "4501d8b2ca0c935d5eaf54c8a79a2b02851edaa61da1ad4e4553369e2e702c29",
+        "questions": "9a754d3555cdcf82aa75eef2f2c44a2006952b2f21e70099f3d3fc33825fbb9f",
         "taxonomy": "12e62e58a2b908ec995a1c8f6d20e04d8407ceeeb538b9ca0d9c105da81ef240",
-        "meta": "e23bd4959d17855e4e4e455202438d45011c49f07ebabb23d18bff47a27d681d"
+        "meta": "70c327be9fe71cafc5b8e7b5681d8dfe0fa0f12d1a9217cee21b643e05c358fc"
       }
     },
     {
