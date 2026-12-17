@@ -113,6 +113,27 @@
       "level": 2,
       "name": "群环与多项式环",
       "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules.exact",
+      "parent_id": "alg4.modules",
+      "level": 2,
+      "name": "短正合列与交换图",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules.free",
+      "parent_id": "alg4.modules",
+      "level": 2,
+      "name": "自由模与生成关系",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules.torsion",
+      "parent_id": "alg4.modules",
+      "level": 2,
+      "name": "挠群与可除群",
+      "chapter_ref": null
     }
   ]
 }

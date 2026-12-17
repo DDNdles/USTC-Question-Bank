@@ -5,26 +5,26 @@
   "name_en": "Algebra IV",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "《代数IV》环与模习题。TD1–TD3 的 68 组原编号已逐题对账（含跨课复用），另保留 TD4 两个既有题组。",
+  "description": "《代数IV》环与模习题。教师 TD1–TD4 的 84 组原编号已逐题对账，含精确复用、原题细分与独立解答。",
   "stats": {
-    "total": 69,
+    "total": 84,
     "quarantined": 0,
-    "taxonomy_nodes": 16,
+    "taxonomy_nodes": 19,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 69
+      "ai": 84
     },
     "by_type": {
-      "proof": 45,
-      "solve": 24
+      "proof": 56,
+      "solve": 28
     },
     "by_difficulty": {
       "1": 2,
-      "2": 23,
-      "3": 26,
-      "4": 15,
-      "5": 3
+      "2": 27,
+      "3": 33,
+      "4": 18,
+      "5": 4
     },
     "exam_years": []
   },
@@ -52,19 +52,25 @@
       "count": 15,
       "rights": "third_party_notes",
       "description": "Diego Izquierdo TD3，16 个原题组中 15 个新记录，另 1 个整题跨课复用；末题 25 项逐项作答。"
+    },
+    {
+      "id": "alg4_izquierdo_td4_complete",
+      "count": 15,
+      "rights": "third_party_notes",
+      "description": "Diego Izquierdo TD4；新增 15 条，复用 2(3) 与第 3 题的两个旧条目，合计覆盖 16 组原编号。"
     }
   ],
   "known_notes": [
     "教师主页标注两年在科大授课，但习题单未区分年份，条目不猜填年份或学期。",
     "采用保幺同态约定，零环的单位等于零，零环不视作整环或域。原件误植与边界条件分开解释。",
-    "已逐题核完 TD1–TD3；TD4–TD8 及 CFMath 辅助笔记按覆盖表分别标注。"
+    "已逐题核完 TD1–TD4；TD5–TD8 及 CFMath 辅助笔记按覆盖表分别标注。"
   ],
   "files": {
     "questions": "courses/001673/questions.jsonl",
     "taxonomy": "courses/001673/taxonomy.json"
   },
   "sha256": {
-    "questions": "3875426c45716612a3a5094b9dcc3eae7459b3b0e93e8ea76d53211e2dd5c371",
-    "taxonomy": "881b8c0b5c2c3a2aacbe492b96be83453ce8443373276a1dbf46fc8809696844"
+    "questions": "4e389667ba25566adecd41a4bd1c9dd69499649645388d15787dbb77e9ff5c37",
+    "taxonomy": "f110ed54810fbe2dda8c97a794f85900afe50ce93f2c1bf4606b2bdcfeeb3ca1"
   }
 }

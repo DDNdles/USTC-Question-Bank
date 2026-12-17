@@ -91,13 +91,35 @@
 | 15 | 3 | `MATH2004-exam-undated-x-22` | 整题复用：旧解已在 Q[X] 用平移和 Eisenstein 判别证明；不重录 |
 | 16 | 3–4 | `001673-izquierdo-td3-ex16` | 25 项逐项判断并有理由。包括跨课 (10–11) `MATH3001-exam-2020-f-04` (ii/i)，及 TD1 的商结构、TD2 第 2、23 题和本单已有证明等可复用部分 |
 
+## TD4：全部 16 个原编号
+
+[教师 TD4 公开原件](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD4.pdf)，4 页，SHA-256 `8ef84fbcdef5b81912cc4a47421b9cd177ebb30ab9b9933fee6ee7abed007534`。第 2(3) 与第 3 题复用两个原有条目（逐字节不改）；第 2(1–2) 合一条独立记录，其他空缺各补原题组，共新增 15 条。此批没有复制图，交换图所需的起终点与复合条件均在数学叙述中写清楚。
+
+| 原题号 | PDF 页 | 题库 ID | 覆盖 |
+| --- | --- | --- | --- |
+| 1 | 1 | `001673-izquierdo-td4-ex01` | 左乘表示，单位与单射均核 |
+| 2 | 1 | `001673-izquierdo-td4-ex02-1-2`、`001673-izquierdo-td4-ex02-3` | (1–2) 两组新解，(3) 按原有 ID 精确复用 |
+| 3 | 1 | `001673-izquierdo-td4-ex03` | 整组既有：交换关系及逆仍是模同态 |
+| 4 | 1 | `001673-izquierdo-td4-ex04` | (1–2) 拉回存在、唯一、核与单射 |
+| 5 | 1–2 | `001673-izquierdo-td4-ex05` | (1–2) 推出存在、唯一、余核与满射 |
+| 6 | 2 | `001673-izquierdo-td4-ex06` | 乘 n 的短正合列不分裂 |
+| 7 | 2 | `001673-izquierdo-td4-ex07` | 两种作用的子模、商模及分裂分别判定 |
+| 8 | 2–3 | `001673-izquierdo-td4-ex08` | (1–3) 六项复合列、五引理、蛇引理含连接和端点条件 |
+| 9 | 3 | `001673-izquierdo-td4-ex09` | (1–3) 挠子群、可除商、排除补；并涵盖题面抽象同构读法 |
+| 10 | 3 | `001673-izquierdo-td4-ex10` | 自由理想秩与非零因子充要 |
+| 11 | 3 | `001673-izquierdo-td4-ex11` | (1–4) 无关、两种生成性、自由条件、自动 K 线性 |
+| 12 | 4 | `001673-izquierdo-td4-ex12` | (1–3) 从自由子模与商到自由模、直和/有限直积、模 6 的非自由因子；CFMath 一般投射模练习不算已覆盖 |
+| 13 | 4 | `001673-izquierdo-td4-ex13` | (1–3) 符号阶乘法；商中等式应读为所选序列商类 |
+| 14 | 4 | `001673-izquierdo-td4-ex14` | (1–4) 原族极大、受限单射的延拓证明及 2 进序列非自由 |
+| 15 | 4 | `001673-izquierdo-td4-ex15` | 生成元及核；原印‘生成 A’按映射核任务理解为‘生成 M’ |
+| 16 | 4 | `001673-izquierdo-td4-ex16` | 循环模消去理想与生成元无关 |
+
 ## 其他索引材料：来源已核，尚未逐题补齐
 
 教师 TD 文件已经逐份取得，以下仅给原编号范围与已确认旧条，不把整个系列的 156 组当已回答。
 
 | 原件 | 页 / 编号 | 已有覆盖 |
 | --- | --- | --- |
-| [TD4](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD4.pdf) | 4 页 / 1–16 | 2(3) → `001673-izquierdo-td4-ex02-3`；3 → `001673-izquierdo-td4-ex03`；其余待逐题 |
 | [TD5](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD5.pdf) | 4 页 / 1–23 | 待逐题解答 |
 | [TD6](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD6.pdf) | 3 页 / 1–16 | 待逐题解答 |
 | [TD7](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD7.pdf) | 4 页 / 1–18 | 待逐题解答 |
