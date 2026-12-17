@@ -503,3 +503,19 @@ Oscar Levin [第4版原题](https://discrete.openmathbooks.org/dmoi4/sec_gt-intr
 | [16](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-17) | 3 | `229001-levin4-graph21-add-16` | 原九幅图分别改记为数学边表或相同的组合结构；另有原最后两个点边集。无标签同构、固定标签相等以及两最终点边集的关系分清。 |
 
 第9–16号八个原号、32个按指定输出或判定计的目标，新增6条覆盖30项，2原号完整复用。结合前批，§2.1 Additional 16个原号齐，§2.1 其他三块明确数学题亦另有对账；个人疑问只单列，不宣称整章或全书齐。
+
+## Levin 4e §2.2 Trees：Preview 与 Reading
+
+Oscar Levin [作者第4版网页](https://discrete.openmathbooks.org/dmoi4/sec_trees.html)、[同版原PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西补充来源](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。也西固定条目 openbook-229001-levin-dmoi4 指此PDF，2,401,424字节、SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，作者同一 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可；本批范围内网页与PDF明确练习的数学条件一致。独立中文改述、图的邻接数据表达及排版为改动，非代码MIT、非科大试卷；不付原图、控件或原有解析。
+
+| 原位 | 可答目标 | 对账 | 对账说明 |
+| --- | ---: | --- | --- |
+| [Preview · Investigate](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#sec_trees-3-2) | 3 | `229001-levin4-graph22-preview-two-extrema` | PDF p.137（印页117）的原7点图仅改成邻接数据；两种具体生成树构造、6边两个最优性、一般不是巧合均答。 |
+| [Preview Worksheet 1](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#pa-gt-trees-1) | 4 | `011040-eng-source-2-05`（整复） | PDF p.138–139（印页118–119）四个原填答为7、是树、7、是树。旧解的森林边数式及连通极小等号证完全适用；可取8点路径作为两次构造。连通至少7边，等号恰树；无圈最多7边，等号时分量必为1，所以两构造所得都是树。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#rq-gt-tree-facts) | 4 | `229001-levin4-graph22-reading-tree-facts` | PDF p.145（印页125）。前3项分别证唯一路、删边断开、添边成圈；恰两个叶子的说法用10点星反证。删边断开可精确用 `210037-archive-final-iv-05` 作为子证，整组仍独立作答。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#rs-rq-gt-trees-edgecount) | 1 | `011040-eng-source-2-05`（整复） | PDF p.145（印页125）。树是单一连通分量的森林，现有已证公式 $m=n-c$ 代20点、$c=1$ 得19。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#rq-gt-trees-q) | 0 | 开放提问 | 可自选仍有疑问的内容，无客观统一答句。 |
+
+正文随文检查另记：[7点的树能否有7或5条边](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#sec_trees-4-14)两者都不行，`011040-eng-source-2-05`专用给 $7-1=6$；[同父兄弟为何不相邻](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#subsec-rooted-trees-8) 因若相邻就与共同父点成三角圈，也可用 `229001-tb-open-13` 的根距奇偶证明：它们同层，邻点必异层奇偶。这是正文确认，不冒作新正式组。
+
+本批4个客观正式原位、12数学目标（2新记录7目标、2精确旧复5目标），另1项自由提问和上列随文核对，均不增正式题数。Practice、Additional 另批；不把此时网页与PDF一致推广到随后可能不同的练习。
