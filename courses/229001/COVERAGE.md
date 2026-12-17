@@ -607,3 +607,19 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_g
 | [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#ww-gt-planar-euler-gen) | 2 | `229001-levin4-graph23-reading-face-range`（一般欧拉式，两版整复） | 网页 $c=4$；可在四个互不相交的小圆盘内各画一条边，$(v,e,f)=(8,4,1)$，再在每个圆盘画一个三角形替代边，得 $(12,12,5)$，两图均得 $v-e+f=5$。PDF $c=7$；同样可画七条彼此分离的边给 $(14,7,1)$，再画七个分离三角形给 $(21,21,8)$，均得8。一般式 $v-e+f=c+1$ 由链接中的固定嵌入生成森林证明，不要求各分量恰好画在别的分量之外。 |
 
 本批7个客观原位、47个目标，正文2新记录（11目标），Practice 5组用已证论证专用并逐项给出两版答案（36目标，其中1组用同批正文解、4组用既有真解）。同号网页/PDF不重复计原号。Practice 5将每版构造与公式作为一项复合任务，两个实例和数值仍分别给出。Additional Exercises 另批。
+
+## Levin 4e §2.3 Planar Graphs：Additional Exercises 1–7
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=158) p.158–159（印页138–139），七个原号数学一致，第7题跨页并明确印有可答附加问。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、证明、嵌入的作图规则和编排为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-2) | 1 | `229001-levin4-graph23-reading-face-range`（整复） | 按已证一般式，若 $v=6,e=10$，则 $f=e-v+c+1=5+c\ge6$，不能是5。这里未假设连通。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-3) | 3 | `229001-levin4-graph23-add-02` | 次数和得10边；删唯一通用顶点确定其余图同构型，以三角面中加点给平面实现，连通欧拉式给6面。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-4) | 1 | `229001-hw7-14`（连通式专用，整复） | 若原7点10边连通图真有平面嵌入，应有 $f=2-7+10=5$，不是4。 |
+| [Additional 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-5) | 1 | `229001-levin4-graph23-add-04` | 网页与固定PDF均只写10个顶点，边数前无单列数值。给存在性充要范围 $9\le e\le24$ 与整区间构造；若将10同时读为边数则十点圈是例子。没有断言范围内每个图都平面。 |
+| [Additional 5](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-6) | 1 | `229001-exam-2023f-f-07`（整复） | 旧证已给连通简单平面图必有度至多5的点，直接排除每点度6。原题的奇数面条件还可由 $e=3v$ 和连通欧拉式推出 $f=2+2v$，为偶数，独立矛盾。 |
+| [Additional 6](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-7) | 1 | `229001-levin4-graph23-add-06` | 12面、11点，球面/凸语境由欧拉及面边双计数得最后一面为五边形；非同一拓扑型另按欧拉特征。旧 `229001-tb-open-14` 只有计面边次数的共同工具且数据不同，不替全组。 |
+| [Additional 7](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-8) | 4 | `229001-levin4-graph23-add-07` | 保留正八面体平面构造和三计数、截角二十面体三计数和可复画的平面嵌入附加问、第三种面配置的顶点度矛盾。旧 `229001-levin4-graph23-body-platonic-counts` 只覆盖八面体计数，不覆盖绘制或余问。 |
+
+本批7个正式原号、12个可答目标；4新（9目标，含第7题截角二十面体可复画嵌入）及3整复（3目标）。网页和作者PDF此段同一原号只计一次。Additional 8–15 留另批。

@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 605,
+    "total": 609,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 259,
       "community": 0,
-      "ai": 346
+      "ai": 350
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 366
+      "solve": 370
     },
     "by_difficulty": {
       "1": 24,
-      "2": 208,
-      "3": 225,
+      "2": 209,
+      "3": 228,
       "4": 115,
       "5": 33
     },
@@ -197,6 +197,12 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §2.3 Planar Graphs：正文两处明确Investigate + Practice五原号；2新记录、5双版题组演算复用（其中1组同批专用）。作者PDF与网页Practice不同处均对应保留；派生CC BY-NC-SA 4.0。",
       "count": 2
+    },
+    {
+      "id": "dmath_levin4_graph23_additional_01_07",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.3 Planar Graphs：Additional #1–7，作者页与固定PDF四新三复，七原号、十二作答目标（含第7题图形附加问）；派生CC BY-NC-SA 4.0。",
+      "count": 4
     }
   ],
   "known_notes": [
@@ -219,7 +225,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "126990e337d62e2bcba73884b630ee0cdbf75eef576d9ce811cd1ace01f99cd3",
+    "questions": "75405502db71454aebd12db0c2c0cb19661a64f7cd053e602794da291d5af1dc",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }
