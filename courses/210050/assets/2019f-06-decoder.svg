@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="250" viewBox="0 0 700 250"><title>Fault indicators via an active-low decoder</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="350" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Three faults, two indicators</text>
+<rect x="35" y="68" width="189" height="117" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="131" y="110" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">3-to-8 decoder</text>
+<text x="131" y="138" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">A₂A₁A₀ = ABC</text>
+<text x="131" y="164" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#152f42">enabled</text>
+<path d="M224 92 H395" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="302" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">Y′₁, Y′₂, Y′₄, Y′₇</text>
+<rect x="395" y="72" width="127" height="39" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="459" y="99" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">4-input NAND</text>
+<path d="M522 92 H581" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="615" y="99" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Z₁</text>
+<path d="M224 161 H395" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="302" y="151" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">Y′₃, Y′₅, Y′₆, Y′₇</text>
+<rect x="395" y="141" width="127" height="39" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="459" y="168" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">4-input NAND</text>
+<path d="M522 161 H581" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="615" y="168" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Z₂</text>
+<text x="347" y="225" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">Z₁: odd number of faults.   Z₂: two or more faults.</text>
+</svg>

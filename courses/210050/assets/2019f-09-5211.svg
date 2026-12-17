@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="340" viewBox="0 0 750 340"><title>5211 BCD synchronous JK counter logic</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="375" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">JK connections for the specified 5211 decade sequence</text>
+<rect x="34" y="43" width="265" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="166" y="66" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">J = Q₁;    K = Q₁</text>
+<path d="M299 60 H380" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="383" y="43" width="104" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="435" y="65" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">JK FF</text>
+<path d="M487 60 H560" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="591" y="65" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Q₃</text>
+<rect x="34" y="97" width="265" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="166" y="120" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">J = Q₀;    K = Q₁</text>
+<path d="M299 114 H380" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="383" y="97" width="104" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="435" y="119" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">JK FF</text>
+<path d="M487 114 H560" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="591" y="119" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Q₂</text>
+<rect x="34" y="151" width="265" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="166" y="174" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">J = Q₂Q₀;    K = 1</text>
+<path d="M299 168 H380" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="383" y="151" width="104" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="435" y="173" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">JK FF</text>
+<path d="M487 168 H560" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="591" y="173" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Q₁</text>
+<rect x="34" y="205" width="265" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="166" y="228" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">J = 1;    K = Q₁ + Q₂′</text>
+<path d="M299 222 H380" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="383" y="205" width="104" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="435" y="227" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">JK FF</text>
+<path d="M487 222 H560" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="591" y="227" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Q₀</text>
+<text x="371" y="277" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Carry C = Q₃ Q₁ on the ten specified states.</text>
+<text x="371" y="312" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">All flip-flops share CLK; the six unused codes are not assigned by the problem.</text>
+</svg>

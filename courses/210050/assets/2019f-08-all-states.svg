@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="373" viewBox="0 0 770 373"><title>Complete switchable counter state transition diagrams</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="385" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Complete transitions (decimal labels for four-bit Q)</text>
+<text x="20" y="65" text-anchor="start" font-family="sans-serif" font-size="20" fill="#152f42">M = 0</text>
+<text x="20" y="106" text-anchor="start" font-family="sans-serif" font-size="17" fill="#152f42">3 → 4 → 5 → 6 → 3</text>
+<text x="20" y="152" text-anchor="start" font-family="sans-serif" font-size="17" fill="#152f42">0 → 1 → 2 → 3</text>
+<text x="20" y="198" text-anchor="start" font-family="sans-serif" font-size="17" fill="#152f42">7 → 3</text>
+<text x="20" y="244" text-anchor="start" font-family="sans-serif" font-size="17" fill="#152f42">8 → 9 → 10 → 11 → 12 → 13 → 14 → 3</text>
+<text x="20" y="290" text-anchor="start" font-family="sans-serif" font-size="17" fill="#152f42">15 → 3</text>
+<text x="393" y="65" text-anchor="start" font-family="sans-serif" font-size="20" fill="#152f42">M = 1</text>
+<text x="393" y="106" text-anchor="start" font-family="sans-serif" font-size="17" fill="#152f42">3 → 4 → 5 → 6 → 7 → 8 → 9 → 3</text>
+<text x="393" y="152" text-anchor="start" font-family="sans-serif" font-size="17" fill="#152f42">0 → 1 → 2 → 3</text>
+<text x="393" y="198" text-anchor="start" font-family="sans-serif" font-size="17" fill="#152f42">10 → 11 → 3</text>
+<text x="393" y="244" text-anchor="start" font-family="sans-serif" font-size="17" fill="#152f42">12 → 13 → 3</text>
+<text x="393" y="290" text-anchor="start" font-family="sans-serif" font-size="17" fill="#152f42">14 → 15 → 3</text>
+<text x="381" y="343" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">First row: main cycle. Other rows include every unused starting state.</text>
+</svg>
