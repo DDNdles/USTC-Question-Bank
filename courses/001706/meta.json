@@ -42,6 +42,12 @@
       "rights": "third_party_exam",
       "description": "2021 秋期末，卷头未给实际日期；教师黄文",
       "count": 7
+    },
+    {
+      "id": "fah_lyu_lecture_exercises",
+      "rights": "third_party_notes",
+      "description": "吕长乐 67 页公开讲义的三项明确留白：投影、积空间对偶、伴随值域。按 PDF 及印刷页码定位。",
+      "count": 3
     }
   ],
   "known_notes": [
@@ -49,26 +55,27 @@
     "卷首未直接标学期；原第四题次问未限定直和性质，本条分别讨论。",
     "不转载原卷、扫描件、图或既有解答。",
     "全部七份公开期末的 48 个原大题有覆盖映射；2016 秋原卷和 2017 秋可用旧解存于 MATH3004，但不合并课号。有关缺字、反例及交叉复用见 COVERAGE.md。",
-    "2025 卷第 III、V 新解；第 I、II、IV 保留旧本课记录，第 VI 复用 2016 秋同题。"
+    "2025 卷第 III、V 新解；第 I、II、IV 保留旧本课记录，第 VI 复用 2016 秋同题。",
+    "吕长乐的公开讲义只录入明确留给读者的三项数学任务；已证示例、引用的数学分析练习和非公开课程材料不计为新题。"
   ],
   "stats": {
-    "total": 34,
+    "total": 37,
     "quarantined": 0,
     "taxonomy_nodes": 2,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 34
+      "ai": 37
     },
     "by_type": {
-      "proof": 26,
+      "proof": 29,
       "solve": 8
     },
     "by_difficulty": {
       "1": 0,
       "2": 6,
-      "3": 0,
-      "4": 23,
+      "3": 2,
+      "4": 24,
       "5": 5
     },
     "exam_years": [
@@ -85,7 +92,7 @@
     "taxonomy": "courses/001706/taxonomy.json"
   },
   "sha256": {
-    "questions": "e45c9d013f0d318c833d3c0e497b05979a56a57e638b8a7dabac00ad21bbef9f",
+    "questions": "77ea36592de6b6cb4b484f484f79378bd427e8e286c73823b76aeb59f1cfe51a",
     "taxonomy": "f3378e437ebb87a18a61397a3133021e2ed5dc59b3f266b51fd47107f8c312d3"
   }
 }
