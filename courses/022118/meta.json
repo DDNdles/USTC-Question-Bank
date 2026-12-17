@@ -5,23 +5,23 @@
   "name_en": "Solid State Physics B",
   "department": "物理学院",
   "category": "professional",
-  "description": "固体物理 B 的期末回忆题选编，涉及晶体结构、衍射、晶格振动、热性质及能带。",
+  "description": "固体物理 B 期末学生回忆和 A/B 共享讲义中的数学练习，分别归档。",
   "stats": {
-    "total": 19,
+    "total": 34,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 19
+      "ai": 34
     },
     "by_type": {
-      "solve": 19
+      "solve": 34
     },
     "by_difficulty": {
       "1": 3,
       "2": 9,
-      "3": 4,
+      "3": 19,
       "4": 3,
       "5": 0
     },
@@ -35,19 +35,25 @@
       "rights": "third_party_exam",
       "description": "2026 春郑奇靖班期末回忆整理。材料列 16 道简答、3 道大题，正式卷简答题数和顺序未经核实。",
       "count": 19
+    },
+    {
+      "id": "solid_b_shared_course_math",
+      "rights": "third_party_notes",
+      "description": "也西老师目录直属习题及少量显式思考题的独立数学补解；不是 B 独占作业或考试。共同解见覆盖表。不转载题文、图、讲义及教材。",
+      "count": 15
     }
   ],
   "known_notes": [
-    "来源第 2 页明确注明为回忆整理，且称实际简答 15 道而记录了 16 道，顺序也不同；以整理稿题次索引，不当作原卷或正式评分依据。",
-    "独立归入固体物理 B（022118），不并入固体物理 A（002001）。第 2(1) 的一般一维单原子链色散与 002001-exam-2026s-f-07 重合，未重录。",
-    "凡回忆材料未充分给定数值或物理假设，题解仅给条件化结论，未补猜原卷条件或实验数据。"
+    "回忆稿称实际简答15而记16，且顺序不同；按回忆稿编号。不视为正式原卷。",
+    "2026回忆第2(1)同002001-exam-2026s-f-07，不重录。需要的三份数学示意独立制作。",
+    "共享教师目录单列数学归档，不把 A 旧同题当 B 新题、不擅改其他课程。另有四个登录资料仍待核，2024公开回忆非也西独立索引。详见 COVERAGE.md。"
   ],
   "files": {
     "questions": "courses/022118/questions.jsonl",
     "taxonomy": "courses/022118/taxonomy.json"
   },
   "sha256": {
-    "questions": "0b63473b71768579a36dfb265c946378a0c234b8a1944976789f7e3008fa333c",
+    "questions": "b072c7520b09767d2f7a2787606026b87bf8b9c5668c102f4725669bc55df1ac",
     "taxonomy": "e031f379f360e616941c409044debe30b4377e5d4690368b658a0fca949b34ea"
   }
 }
