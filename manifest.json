@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 145,
-    "questions": 35430,
+    "questions": 35444,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 14032
+      "ai": 14046
     }
   },
   "courses": [
@@ -4481,12 +4481,12 @@
       "name_en": "Algebra III (Sino-French Program)",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 8,
+      "total": 22,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 8
+        "ai": 22
       },
       "exam_years": [],
       "paths": {
@@ -4495,9 +4495,9 @@
         "meta": "courses/001683/meta.json"
       },
       "sha256": {
-        "questions": "9b9d72a287d7ecccb7440fff6b5ab48f6fa1d4126b2259ed78a594e77daabc19",
-        "taxonomy": "6e56e644130a420e06bc51cb26f553a1cb6133c718fd7dfa712e1579b8f76484",
-        "meta": "dff1de259288fa05411721091a957ca49aa112949b38fc1202aeca2380bf668e"
+        "questions": "b66e40a94aca153cfe8e7cab6c0f3c6ff4a941caa2afa98013f9985946706ebb",
+        "taxonomy": "de490f2703f5cb3eb6c71d4b5ba2083c4644e22c13de51d81a7e906980b86954",
+        "meta": "7b3022f11d8482ac5232f85ae1992070c06d48042e8f80fc0d3cbf32080975d6"
       }
     }
   ]
