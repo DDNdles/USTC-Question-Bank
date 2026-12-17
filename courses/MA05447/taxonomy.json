@@ -22,6 +22,20 @@
       "parent_id": null,
       "level": 1,
       "chapter_ref": null
+    },
+    {
+      "id": "ma05447.regularity",
+      "name": "正则性、计数与移除",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ma05447.ramsey",
+      "name": "Ramsey 理论与嵌入",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
     }
   ]
 }

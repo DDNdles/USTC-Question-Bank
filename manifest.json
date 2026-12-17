@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35503,
+    "questions": 35518,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 14105
+      "ai": 14120
     }
   },
   "courses": [
@@ -4558,12 +4558,12 @@
       "name_en": "Extremal and Probabilistic Graph Theory",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 6,
+      "total": 21,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 6
+        "ai": 21
       },
       "exam_years": [],
       "paths": {
@@ -4572,9 +4572,9 @@
         "meta": "courses/MA05447/meta.json"
       },
       "sha256": {
-        "questions": "f3325c8a94264061965ad2dcf76e7aec214e44e98eb10edb7bf813220a53b884",
-        "taxonomy": "bee79cf5f64bdd9a936dba4d53c9e5ef4b5eec1921c7241fa56a01b15ac505d8",
-        "meta": "4165e3b1941a2260b01313ed95ee29f4733db1e0ef55cee61a323382a875d218"
+        "questions": "5ee32d1f79371b163635ddf3e78f7f5ddcd5af6c46501624917cbcfc0c23eec7",
+        "taxonomy": "46f251313d0e6a2e9e91b11866fea0ddce974f7d39c42efbafdba021b7c9bf77",
+        "meta": "27a4fad32cc2319a865874a9c316c342f5ac1ae848e915c9ccab68ed6be63fb1"
       }
     }
   ]
