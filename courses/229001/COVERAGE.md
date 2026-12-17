@@ -413,3 +413,25 @@ Oscar Levin [第4版 §1.1 原文](https://discrete.openmathbooks.org/dmoi4/sec_
 | [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rq-logic-statements-q) | 0 | 开放提问 | 读者提交自己的疑问，没有统一客观解。 |
 
 8个客观原位、27个可答问题或逐选项判断；1项开放意见另外注明，不计数学题。桥上三位守卫的3个原位完整同条，余每原位独立记录，故一共6条新记录。Practice 和 Additional 尚不在本批。
+
+## Levin 4e §1.1 Mathematical Statements：Practice 与 Additional
+
+Oscar Levin [第4版 §1.1 原文](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西补充教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)；本批为教材练习，不是科大试卷。数学原题与中文派生部分按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），非代码 MIT。独立中文改写、部分示例替换及排版为改动；歌曲中的原句不引用、不翻译、不转载，互动控件、源图和教材解析也未搬入。
+
+| 原位 | 可答目标 | 对账 | 核对说明 |
+| --- | ---: | --- | --- |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#ww-statements-classify) | 3 | `229001-levin4-statements-practice-01` | 用新造句分别模拟合取、单一断言及命令；原歌词未复制或翻译。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#ww-statements-classify-type) | 5 | `229001-levin4-statements-practice-02` | 按原命题逻辑外层标签，给量化句的单一断言分类并明确严格一阶语法下非原子；原来源实例不复制。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#ww-statements-favnum) | 6 | `229001-levin4-statements-practice-03` | 保留六个具体代入，不假称知道个人偏好。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rs-statements-quant-translate) | 4 | `229001-levin4-rules-add-13`（整复） | 按同一人/时刻论域及谓词重命名，依次为 $\exists x\forall y$、$\forall x\exists y$、$\forall y\exists x$、$\exists y\forall x$，四配对为旧实解的完整前段。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rs-statements-quant-neg) | 4 | `229001-levin4-statements-practice-05` | 原单选正确为第1，四个备选的不同量词作用均独立核对。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rs-statements-quant-interpretation) | 5 | `229001-levin4-statements-practice-06` | 原第五选项说明逻辑非等价（有一个解释分离），不是任意解释都必一真一假。 |
+| [Practice 7](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#ww-statements-quant1) | 3 | `229001-levin4-statements-practice-07` | 样本点为假只直接否定全称；`229001-levin4-proofs-add-01` 的一般判据可参考，指定代入与额外全域奇性另算。 |
+| [Practice 8](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#ww-statements-quant2) | 3 | `229001-levin4-statements-practice-08` | 样本点为真只直接建立存在；一般判据同前，给指定输入及额外反例。 |
+| [Practice 9](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rs-statements-quant-free-variables) | 4 | `229001-levin4-statements-practice-09` | 原四选中正确3、4；保留两个绑定作用域。 |
+| [Practice 10](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#ww-statements-binary-pred) | 4 | `229001-levin4-statements-practice-10` | 原四行按x行y列，分别核F/T/T/F，纯数学数据无原图。 |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#exercises_intro-statements-2) | 6 | `229001-levin4-statements-additional-01` | 末段的两个不同事实分成两个可答目标。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#exercises_intro-statements-3) | 5 | `229001-levin4-statements-additional-02` | 五个符号任务，区分互斥与由否定析取得到的其他奇偶公式。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#exercises_intro-statements-4) | 3 | `229001-levin4-statements-additional-03` | 三组各保按相同式子的真假论域和说明，(c)用闭区间。 |
+
+Practice 10原号、41个逐选项或原问目标（第5虽为单选，四个备选逻辑都逐项核对），Additional 3原号、14个目标（第三题有3组真假论域，每组两例），合计13原号55个目标。12新记录覆盖51项，1组旧解完整复用涵盖4项。结合前一批，§1.1 的上述明确题位齐全；开放意见单列，只对这版原题范围说完成，不把教材他章或仓库全来源标为齐。

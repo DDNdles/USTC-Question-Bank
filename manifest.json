@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35592,
+    "questions": 35604,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 14194
+      "ai": 14206
     }
   },
   "courses": [
@@ -1092,12 +1092,12 @@
       "name_en": "Discrete Mathematics",
       "department": "计算机科学与技术学院",
       "category": "common",
-      "total": 556,
+      "total": 568,
       "quarantined": 14,
       "by_origin": {
         "official": 259,
         "community": 0,
-        "ai": 297
+        "ai": 309
       },
       "exam_years": [
         2020,
@@ -1112,9 +1112,9 @@
         "meta": "courses/229001/meta.json"
       },
       "sha256": {
-        "questions": "ecc89afa4185a6fef5326fe237f8b3c427d6f31cd2912b6ad914605b1b9a3e28",
+        "questions": "82ba0f57f04c793bededac5441b9fbbe4c866ef0a65a184db6ebaef59be0e37a",
         "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d",
-        "meta": "4a73f28b2f3d0246be8334d46329236550409c975d9df884331eb19517639988"
+        "meta": "500276b099d485e0f8e2407cfa444ffb6032aa8e8d5e65f92113b8dd3e97552b"
       }
     },
     {
