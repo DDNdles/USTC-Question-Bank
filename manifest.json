@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34577,
+    "questions": 34580,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12665
+      "ai": 12668
     }
   },
   "courses": [
@@ -3896,12 +3896,12 @@
       "name_en": "Regression Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 17,
+      "total": 20,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 17
+        "ai": 20
       },
       "exam_years": [
         2016,
@@ -3913,9 +3913,9 @@
         "meta": "courses/MATH4001/meta.json"
       },
       "sha256": {
-        "questions": "df50ccbeb5bc14a969513f336a9765f08c36b5c6fa0ba4a4d0ce6f0391e8d609",
-        "taxonomy": "b40afbc0b7f46d329c825fef72f988b83cde322be06a879aa415ec973ccd298b",
-        "meta": "6749c1f36d7d0df474dcd5c5a1b9cba38c124938db8dc3d39cede388488fbc9b"
+        "questions": "8ead77e5496b02f357b7b9b29823d6f6576fbcd1a74133c4aaedb62fa18574e4",
+        "taxonomy": "05576be69dc80a20396542b4cfd6326e594e03b4bd7a1c8df5303dad7f59589f",
+        "meta": "453b5fada00c07aab930e01dbd1d0a8966893972293248d9e7d37c5e0a2cadad"
       }
     },
     {

@@ -29,6 +29,13 @@
       "level": 1,
       "name": "线性预测与约束回归",
       "chapter_ref": null
+    },
+    {
+      "id": "reg.diag",
+      "parent_id": null,
+      "level": 1,
+      "name": "模型诊断与响应变换",
+      "chapter_ref": null
     }
   ]
 }

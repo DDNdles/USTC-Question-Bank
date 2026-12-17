@@ -7,22 +7,22 @@
   "category": "professional",
   "description": "线性回归的估计、假设检验、诊断与预测。",
   "stats": {
-    "total": 17,
+    "total": 20,
     "quarantined": 0,
-    "taxonomy_nodes": 4,
+    "taxonomy_nodes": 5,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 17
+      "ai": 20
     },
     "by_type": {
       "proof": 4,
-      "solve": 13
+      "solve": 16
     },
     "by_difficulty": {
       "1": 0,
-      "2": 7,
-      "3": 9,
+      "2": 8,
+      "3": 11,
       "4": 1,
       "5": 0
     },
@@ -40,23 +40,24 @@
     },
     {
       "id": "regression_2022_midterm",
-      "count": 8,
+      "count": 11,
       "rights": "third_party_exam",
-      "description": "2022 年 5 月 6 日数院期中 A 卷，简答 I、IV、V 和计算 1、2、4、5、6。"
+      "description": "2022 年 5 月 6 日数院期中 A 卷。公开扫描的全部题号（简答 I–V、计算 1–6）已对账；计算 3 数值冲突，保留诊断。"
     }
   ],
   "known_notes": [
     "原卷增广矩阵的中心交叉积印作 1951.818；依 22 行原始成绩重算为 1950.727273，故改用原表导出的精确统计量。",
     "2016 卷扫描页未见学期，年份及卷别按也西书架标注。2022 卷面课号为 00136301，按书架索引归入 MATH4001。",
-    "2022 简答 II、III 依赖图形，未收录；计算 3 的残差平方和与该点残差、杠杆值不相容，未收录。计算 4(b) 所给顺序平方和不足以确定检验结果。",
-    "两卷均为数学条件的独立重述和推导，未转载原始文件或参考答案。"
+    "2022 简答 II、III 从原图可区分的特征用文字重述；计算 3 确认题设数值不自洽，不能推断强影响。计算 4(b) 所给顺序平方和不足以确定检验结果。",
+    "两卷均为数学条件的独立重述和推导，未转载原始文件或参考答案。",
+    "已覆盖两套公开扫描里可见的全部 20 个题号；2022 原页脚分母为 12，但归档 PDF 只见印刷页 1–9。逐题及其他资料状态见 COVERAGE.md。"
   ],
   "files": {
     "questions": "courses/MATH4001/questions.jsonl",
     "taxonomy": "courses/MATH4001/taxonomy.json"
   },
   "sha256": {
-    "questions": "df50ccbeb5bc14a969513f336a9765f08c36b5c6fa0ba4a4d0ce6f0391e8d609",
-    "taxonomy": "b40afbc0b7f46d329c825fef72f988b83cde322be06a879aa415ec973ccd298b"
+    "questions": "8ead77e5496b02f357b7b9b29823d6f6576fbcd1a74133c4aaedb62fa18574e4",
+    "taxonomy": "05576be69dc80a20396542b4cfd6326e594e03b4bd7a1c8df5303dad7f59589f"
   }
 }
