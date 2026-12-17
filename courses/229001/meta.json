@@ -7,22 +7,22 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 588,
+    "total": 589,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 259,
       "community": 0,
-      "ai": 329
+      "ai": 330
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 349
+      "solve": 350
     },
     "by_difficulty": {
       "1": 24,
-      "2": 201,
+      "2": 202,
       "3": 215,
       "4": 115,
       "5": 33
@@ -167,6 +167,12 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §2.2 Trees：Preview、客观Reading四原位（网页与作者PDF此处任务一致），2独立新解、2旧解专用，两个正文随文检查仅覆盖账。派生CC BY-NC-SA 4.0。",
       "count": 2
+    },
+    {
+      "id": "dmath_levin4_graph22_practice",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.2 Trees：作者网页与固定PDF Practice 同样五原号，不同题项和数据分别作答；1独立新解、4旧解两版专用。派生CC BY-NC-SA 4.0。",
+      "count": 1
     }
   ],
   "known_notes": [
@@ -189,7 +195,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "fba8cec12b93949164557837ca0d466a13eb968f9ace4dd4734d45da8e2b7804",
+    "questions": "0d31f6a258881fe96fe5c8a1ace8595ad4473947d32dde2dcef2f7f69cc9dafb",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }

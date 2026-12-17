@@ -519,3 +519,17 @@ Oscar Levin [作者第4版网页](https://discrete.openmathbooks.org/dmoi4/sec_t
 正文随文检查另记：[7点的树能否有7或5条边](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#sec_trees-4-14)两者都不行，`011040-eng-source-2-05`专用给 $7-1=6$；[同父兄弟为何不相邻](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#subsec-rooted-trees-8) 因若相邻就与共同父点成三角圈，也可用 `229001-tb-open-13` 的根距奇偶证明：它们同层，邻点必异层奇偶。这是正文确认，不冒作新正式组。
 
 本批4个客观正式原位、12数学目标（2新记录7目标、2精确旧复5目标），另1项自由提问和上列随文核对，均不增正式题数。Practice、Additional 另批；不把此时网页与PDF一致推广到随后可能不同的练习。
+
+## Levin 4e §2.2 Trees：Practice 五原号，网页及PDF变体
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_trees.html)，并与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=145) p.145–146（印页125–126）核对。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 与网页相同。只解网页实际显示的题项及固定PDF印出的对应变体，不搜索或枚举随机题库。独立中文数学转述、解法和编排为改动，非代码MIT、非科大试卷；不复制题库代码、控件或答案模板。
+
+| 作者原号（网页锚） | 两版可答目标 | 对账 | 网页 / PDF 各自答案 |
+| --- | ---: | --- | --- |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ww-gt-treeTF) | 10 | `229001-levin4-graph22-practice-tree-claims` | 网页判断依次为真、真、假、真、假；PDF 判断依次为真、假、假、假、真。PDF第一项单独可用 `229001-tb-open-13` 的根距奇偶证明；其余分别按对应条件作答。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ww-gt-forest-components) | 2 | `011040-eng-source-2-05`（两版整复） | 森林有 $c=n-m$ 个分量。网页 $(n,m)=(50,44)$，得6；PDF $(30,21)$，得9。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ww-gt-spanning-tree) | 4 | `011040-eng-source-2-05`（两版整复） | 每棵生成树保留 $n-1$ 条边，故同一图不论选哪棵，最少和最多删除数都为 $m-(n-1)$。网页 $(12,17)$，两空均6；PDF $(22,29)$，两空均8。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ww-gt-tree-avgdeg) | 2 | `011040-eng-source-2-05`、`011040-cs-2019f-final-4-2`（合用，两版整复） | 单一树有 $n-1$ 条边，度和是 $2(n-1)$，两版都由给定平均度反推顶点数：网页 $2-2/n=1.96$，$n=50$；PDF $2-2/n=1.992$，$n=250$。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ww-gt-tree-degree-seq) | 4 | `011040-sakura-ch2-02`（两版整复） | 固定四个非叶度数 $d_i$，已证叶数 $2+\sum_i(d_i-2)$，故每版最少和最多相同。网页 $(10,7,4,2)$ 得17；PDF $(8,6,5,3)$ 得16。分别按所列顺序排成四点路径，给四点各接 $(9,5,2,1)$ 或 $(7,4,3,2)$ 个新叶即实际达到；也见 `011040-sakura-ch2-08` 的一般树度数构造。 |
+
+本批5个正式原号，两版一共22个可答目标；1新记录（两版共10目标）加4整复（两版共12目标）。同号的两种题项或数字不增原号，仍各自给解。Additional Exercises另批。
