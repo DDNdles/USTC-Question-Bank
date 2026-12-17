@@ -5,27 +5,27 @@
   "name_en": "Differential Geometry",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《微分几何》（课号 MATH3009）结构化题库，收录 2017–2025 秋17 套期中/期末真题（含 H 班与普通班，198 题）以及微分几何习题课讲义与黄天一助教习题课（299 题）共 497 题，其中 347 题附原卷或讲义参考解答（origin=official）、150 题由模型独立求解与推导。",
+  "description": "微分几何课程题库，包括普通班与荣誉班考试、微分几何习题课讲义和助教习题课。考试题按每份可核实的卷面大题编排。",
   "stats": {
-    "total": 415,
+    "total": 390,
     "quarantined": 2,
     "taxonomy_nodes": 38,
     "by_origin": {
-      "official": 333,
-      "community": 0,
-      "ai": 82
+      "official": 291,
+      "community": 15,
+      "ai": 84
     },
     "by_type": {
       "blank": 4,
-      "proof": 267,
-      "solve": 144
+      "proof": 253,
+      "solve": 133
     },
     "by_difficulty": {
       "1": 9,
-      "2": 74,
-      "3": 172,
-      "4": 151,
-      "5": 9
+      "2": 71,
+      "3": 158,
+      "4": 144,
+      "5": 8
     },
     "exam_years": [
       2017,
@@ -41,27 +41,27 @@
   "batches": [
     {
       "id": "dg_exams",
-      "count": 116,
+      "count": 95,
       "rights": "third_party_exam",
-      "description": "2017–2025 秋微分几何 17 套期中/期末真题（含 H 班与普通班，198 题）"
+      "description": "2017–2025 年普通班与荣誉班期中、期末试题；同一原卷与其手写解只计一次。"
     },
     {
       "id": "dg_drill",
-      "count": 299,
+      "count": 295,
       "rights": "third_party_notes",
       "description": "微分几何习题课讲义（197 题）与黄天一助教一/三/五/七次习题课（102 题）"
     }
   ],
   "known_notes": [
-    "2019/2020/2025 秋期中、2024 秋期末与两份习题课讲义共 347 题附原卷或讲义参考解答（origin=official）；其余 13 套无标答期中/期末真题（含多套 H 班试卷）共 150 题由模型独立推导（origin=ai）。",
-    "已对照原卷修复 2017H 期末 5(2)、2019 期末 3(1)/4(4)、2020H 期中 6(2)（核实手写实为 $K\\equiv 0$）、2023 期中 7（补全 Enneper 曲面方程）及曲线收缩流梯度估计共 6 题；仅 2017H 期末 5(3)（原卷注暂缺）与 2024H 期末 6.7.2(c)（回忆版注忘记）保持隔离（quarantined=2）。"
+    "资料站列在 2024 年名下的未署名手写解与 2023–2024 学年第一学期期末原卷八题完全相同，已作为后者的参考资料，不据此认定另考过一次。2017 普通班源文件虽名 final，卷首实为期中。",
+    "2017 秋荣誉班期末第5题(3)、2024 秋荣誉班期末回忆稿6.7(2c)均缺原题；与可核实的同题分问一同保存并标明缺载。"
   ],
   "files": {
     "questions": "courses/MATH3009/questions.jsonl",
     "taxonomy": "courses/MATH3009/taxonomy.json"
   },
   "sha256": {
-    "questions": "47d3bdca14c33bd054d4805446afa58e4928358ea7ce52f64c5a306753be9924",
+    "questions": "ae475b80a20dab960bffde5b683a2de5b0c9107dad41c55930262e7f686d3373",
     "taxonomy": "ada19ee35cd8f733afcdbf7a68a661a7d9595039afbe138534e9850d9a3ad964"
   }
 }

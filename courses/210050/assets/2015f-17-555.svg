@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="330" viewBox="0 0 690 330"><title>555 voltage-controlled astable circuit</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="352" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Voltage-controlled oscillator</text>
+<rect x="318" y="75" width="175" height="158" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="408" y="155" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#152f42">555</text>
+<text x="332" y="111" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">7</text>
+<text x="332" y="174" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">6</text>
+<text x="332" y="206" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">2</text>
+<text x="477" y="119" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">3</text>
+<text x="477" y="182" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">5</text>
+<text x="348" y="95" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">4</text>
+<text x="463" y="95" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">8</text>
+<text x="406" y="224" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">1</text>
+<text x="109" y="61" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Vcc = 12 V</text>
+<path d="M165 55 H463 V75 M348 55 V75 M165 55 V66" stroke="#23445c" stroke-width="2" fill="none"/>
+<circle cx="348" cy="55" r="3.4" fill="#23445c"/>
+<rect x="156" y="66" width="18" height="28" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="105" y="85" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">R₁ = 5 kΩ</text>
+<path d="M165 94 V124 M165 106 H318" stroke="#23445c" stroke-width="2" fill="none"/>
+<circle cx="165" cy="106" r="3.4" fill="#23445c"/>
+<rect x="156" y="124" width="18" height="30" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="105" y="145" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">R₂ = 5 kΩ</text>
+<path d="M165 154 V226 M165 169 H318 M262 169 V201 H318" stroke="#23445c" stroke-width="2" fill="none"/>
+<circle cx="165" cy="169" r="3.4" fill="#23445c"/>
+<circle cx="262" cy="169" r="3.4" fill="#23445c"/>
+<path d="M146 226 H184 M146 234 H184 M165 234 V266 H406 V233 M400 274 H412 M394 266 H418" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="90" y="234" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">C = 0.1 μF</text>
+<path d="M493 114 H600" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="620" y="119" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">vₒ</text>
+<path d="M600 177 H494" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="624" y="183" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">vCO</text>
+<text x="345" y="308" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Pins 2 and 6 share the capacitor node.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="355" viewBox="0 0 660 355"><title>Seven-state synchronous counter transition diagram</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<path d="M358.02 58.48 L473.02 89.19" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M513.04 123.75 L533.07 172.41" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M520.67 216.70 L450.08 265.79" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M396.45 282.92 L264.55 282.92" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M210.74 266.36 L140.15 217.27" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M126.55 173.33 L146.58 124.68" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M186.02 89.45 L301.02 58.74" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="308.0" y="36.0" width="44" height="30" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="330.0" y="57.0" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">001</text>
+<rect x="480.00292614296654" y="81.93424417323452" width="44" height="30" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="502.00292614296654" y="102.93424417323452" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">011</text>
+<rect x="522.4841406800012" y="185.14755394267036" width="44" height="30" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="544.4841406800012" y="206.14755394267036" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">111</text>
+<rect x="403.4544226058628" y="267.91820188409514" width="44" height="30" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="425.4544226058628" y="288.91820188409514" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">110</text>
+<rect x="212.54557739413724" y="267.91820188409514" width="44" height="30" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="234.54557739413724" y="288.91820188409514" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">100</text>
+<rect x="93.51585931999881" y="185.14755394267036" width="44" height="30" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="115.51585931999881" y="206.14755394267036" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">010</text>
+<rect x="135.99707385703343" y="81.93424417323453" width="44" height="30" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="157.99707385703343" y="102.93424417323453" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">101</text>
+<text x="330" y="170" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Q₃ Q₂ Q₁</text>
+<text x="330" y="196" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">one arrow per falling edge</text>
+<text x="330" y="336" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">000 is not part of the seven-state cycle.</text>
+</svg>

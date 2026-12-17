@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34854,
+    "questions": 34829,
     "quarantined": 294,
     "by_origin": {
-      "official": 17410,
-      "community": 3489,
-      "ai": 13955
+      "official": 17307,
+      "community": 3504,
+      "ai": 14018
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 0,
       "by_origin": {
-        "official": 449,
+        "official": 448,
         "community": 23,
-        "ai": 40
+        "ai": 41
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "8b35508e256ebbe986c42e3292ec877f0ac722ec10513cf9484188e893ff9035",
+        "questions": "d54b413149753e2a9450ce169f881b7c7d4cc8e34d40eb4df1579e3e3d26ad2d",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "5e47ffbc06003d473c7d036095381d14238a9799139bff893d2088ee17cd3d21"
+        "meta": "bf6bb8c9f2fc703510c1ad0ba4ac9279c82d3914992998f2fb302ed280c33c81"
       }
     },
     {
@@ -1367,9 +1367,9 @@
       "total": 285,
       "quarantined": 1,
       "by_origin": {
-        "official": 196,
+        "official": 136,
         "community": 1,
-        "ai": 88
+        "ai": 148
       },
       "exam_years": [],
       "paths": {
@@ -1378,9 +1378,9 @@
         "meta": "courses/MARX1014/meta.json"
       },
       "sha256": {
-        "questions": "86b66e1536243d77bf0dc35901068f1a55d025dcb4466fd6f0bfcbf60dbf98f9",
+        "questions": "f659339fe1bac2330a063443e3a342b27400051cf797a0ae539aef86a8d167e3",
         "taxonomy": "ce9c284dbefbddc5de6ed7ee3ea3d0a41f81e4951fc93dc4ea90a3e949c13553",
-        "meta": "74f733f6f53fa9f042d0685f15be743470074f1607529e331f3a6f4e56c270d4"
+        "meta": "d66bcfa7bd4c0693d57129448f5c9c28b9ced012ddc6208d7b2a3c010e706db8"
       }
     },
     {
@@ -2313,12 +2313,12 @@
       "name_en": "Differential Geometry",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 415,
+      "total": 390,
       "quarantined": 2,
       "by_origin": {
-        "official": 333,
-        "community": 0,
-        "ai": 82
+        "official": 291,
+        "community": 15,
+        "ai": 84
       },
       "exam_years": [
         2017,
@@ -2336,9 +2336,9 @@
         "meta": "courses/MATH3009/meta.json"
       },
       "sha256": {
-        "questions": "47d3bdca14c33bd054d4805446afa58e4928358ea7ce52f64c5a306753be9924",
+        "questions": "ae475b80a20dab960bffde5b683a2de5b0c9107dad41c55930262e7f686d3373",
         "taxonomy": "ada19ee35cd8f733afcdbf7a68a661a7d9595039afbe138534e9850d9a3ad964",
-        "meta": "24da35616491166801eb0432f14db73cc73bccabf086b857868b17ae568f5000"
+        "meta": "e50052a6b3b253095d8898357ef6a14044b678277de569d5232765ced7567fc3"
       }
     },
     {
