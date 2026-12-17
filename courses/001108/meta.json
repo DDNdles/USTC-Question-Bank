@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "001108",
+  "name": "数学实验",
+  "name_en": "Mathematical Experiments",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "《数学实验》2023 秋首批 5 道作业练习，涉及达布和、三圆柱蒙特卡洛体积、素数筛法与计数。配独立推导和可复核数值，不是考试题。",
+  "stats": {
+    "total": 5,
+    "quarantined": 0,
+    "taxonomy_nodes": 7,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 5
+    },
+    "by_type": {
+      "solve": 5
+    },
+    "by_difficulty": {
+      "1": 1,
+      "2": 2,
+      "3": 2,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "mathlab_ma2023_selected",
+      "count": 5,
+      "rights": "third_party_notes",
+      "description": "也西书架索引 Tiankai Ma 的 2023 秋课程 Notebook：Q1.3 两小题、Q2.2、Q5.1 和 Q5.2 的统计部分。"
+    }
+  ],
+  "known_notes": [
+    "Q1.1 的题面与代码截断多项式不一致，Q1.2 的无限点集未给有限绘图范围，不推测原作业意图；本批跳过。",
+    "Q2.1 未固定迭代公式及轮数，绘图和项目型任务不在本批范围。Q5.2 只录入能独立作答的素数计数任务。"
+  ],
+  "files": {
+    "questions": "courses/001108/questions.jsonl",
+    "taxonomy": "courses/001108/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "fa9d03de447047ab726e154a60bc9ad9e9f1652ef2e3120b6045226b318f4e47",
+    "taxonomy": "4c9ad406222ce81e205aaeb027dfaf1127c1a453db4a770b8f5592340cde105e"
+  }
+}

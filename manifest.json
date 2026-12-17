@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 116,
-    "questions": 34393,
+    "courses": 117,
+    "questions": 34398,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12481
+      "ai": 12486
     }
   },
   "courses": [
@@ -3672,6 +3672,33 @@
         "questions": "3c2e149a0d40bae3c464bd62f0ed31a854b047995b03ab408185b5249f3d35ed",
         "taxonomy": "3145e63fac57201d269f4a1be700c606d0ece40fb010d4798cc38ab86e087d8c",
         "meta": "ebd914094e70521111d37160b2c8905fbee79c7ad7af931d72147fb2b9e7bc4c"
+      }
+    },
+    {
+      "code": "001108",
+      "name": "数学实验",
+      "name_en": "Mathematical Experiments",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 5,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 5
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/001108/questions.jsonl",
+        "taxonomy": "courses/001108/taxonomy.json",
+        "meta": "courses/001108/meta.json"
+      },
+      "sha256": {
+        "questions": "fa9d03de447047ab726e154a60bc9ad9e9f1652ef2e3120b6045226b318f4e47",
+        "taxonomy": "4c9ad406222ce81e205aaeb027dfaf1127c1a453db4a770b8f5592340cde105e",
+        "meta": "317d3cce6db02ded1162a46cae020488a3e19e6ee57b3a563cb28bd33abe3f6d"
       }
     }
   ]

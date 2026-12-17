@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001108",
+  "nodes": [
+    {
+      "id": "lab.integral",
+      "parent_id": null,
+      "level": 1,
+      "name": "数值积分",
+      "chapter_ref": null
+    },
+    {
+      "id": "lab.integral.sums",
+      "parent_id": "lab.integral",
+      "level": 2,
+      "name": "达布和、梯形与积分函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "lab.sim",
+      "parent_id": null,
+      "level": 1,
+      "name": "数值模拟",
+      "chapter_ref": null
+    },
+    {
+      "id": "lab.sim.mc",
+      "parent_id": "lab.sim",
+      "level": 2,
+      "name": "蒙特卡洛估计",
+      "chapter_ref": null
+    },
+    {
+      "id": "lab.prime",
+      "parent_id": null,
+      "level": 1,
+      "name": "计算数论",
+      "chapter_ref": null
+    },
+    {
+      "id": "lab.prime.alg",
+      "parent_id": "lab.prime",
+      "level": 2,
+      "name": "素数判定与筛法",
+      "chapter_ref": null
+    },
+    {
+      "id": "lab.prime.stats",
+      "parent_id": "lab.prime",
+      "level": 2,
+      "name": "素数计数与分布",
+      "chapter_ref": null
+    }
+  ]
+}
