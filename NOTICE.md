@@ -130,6 +130,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `001108` 数学实验 | `mathlab_ma2023_selected` | `third_party_notes` | Tiankai Ma（© 2023），[数学实验作业 Notebook](https://github.com/tiankaima/Notebooks/tree/efc03b2b6431d78b834daf1df04d7aba1928447d/2023Fall.001108.01)，由也西书架索引。[作者自有内容声明为 CC BY-NC 4.0](https://github.com/tiankaima/Notebooks/blob/efc03b2b6431d78b834daf1df04d7aba1928447d/README.md#license)；本批按其数学任务独立重述，解析独立推导，不转载原文、代码或图。 |
 | `001673` 代数IV | `alg4_izquierdo_td1_td4` | `third_party_notes` | Diego Izquierdo，[USTC Rings and Modules](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/teaching/#course-at-ustc-rings-and-modules-2023-and-2024) 所公布的 TD1、TD4，经也西书架课程索引确认。未见原件再分发许可；仅独立重述数学条件及结论并撰写解析，不转载原文或扫描件。 |
 | `001705` 微分几何(H) | `dgh_24m`, `dgh_21f`, `dgh_18f` | `third_party_exam` | [夜析导航课程索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001705.json)列出的 [2024 秋期中](https://ustcmathexam.github.io/USTC/2024DGHmid.pdf)、[2021 秋期末](https://ustcmathexam.github.io/USTC/2021DGHfinal.pdf)、[2018 秋期末](https://ustcmathexam.github.io/USTC/2018DGHfinal.pdf)。未见原卷再分发许可，仅使用数学条件并独立推导，不转载原文、扫描件及既有解答。 |
+| `001704` 近世代数(H) | `algh_25s_final` | `third_party_exam` | [夜析导航课程索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001704.json)列出的 [2025 春期末](https://ustcmathexam.github.io/USTC/2025alg2Hfinal.pdf)。未见原卷再分发许可，仅使用数学条件并独立推导，不转载原文、扫描件及既有解答。 |
 
 ## 3. Downstream Usage Responsibility
 

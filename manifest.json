@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 119,
-    "questions": 34415,
+    "courses": 120,
+    "questions": 34423,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12503
+      "ai": 12511
     }
   },
   "courses": [
@@ -3753,6 +3753,33 @@
         "questions": "f1faa6c894cb36755805a3aec32f70db93b7be534a0c2fb24aa281fa2033068a",
         "taxonomy": "f5dea983327c1aefd365f5b84bc4b1f879e05a861a5744fd277c199d83f6e026",
         "meta": "b69074276ee7b462bc8c58efeec22460928c6b7dd4a6b1a1d5daa2634cc9d7be"
+      }
+    },
+    {
+      "code": "001704",
+      "name": "近世代数(H)",
+      "name_en": "Abstract Algebra (H)",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 8,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 8
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/001704/questions.jsonl",
+        "taxonomy": "courses/001704/taxonomy.json",
+        "meta": "courses/001704/meta.json"
+      },
+      "sha256": {
+        "questions": "99cb65b4f3e18d7eb30006eb87159216bc0142c22bfc8f3aec103773bd0d5c32",
+        "taxonomy": "586fa5afc6b7f34f949fc049b8850a9e0325d928ead6509e932222358fdc8cdd",
+        "meta": "c63977e39265ce100611791178c09e026319a93b355299385f1594f157fac192"
       }
     }
   ]

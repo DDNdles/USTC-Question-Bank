@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "001704",
+  "name": "近世代数(H)",
+  "name_en": "Abstract Algebra (H)",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "2025 春期末选题，涵盖群同态、域扩张及有限生成交换群。",
+  "batches": [
+    {
+      "id": "algh_25s_final",
+      "rights": "third_party_exam",
+      "description": "夜析导航索引之 2025 春季期末试卷选题",
+      "count": 8
+    }
+  ],
+  "known_notes": [
+    "仅选录核对过的子题，不代表整卷或课程全覆盖。",
+    "原卷无再分发许可，本库不收录原始文件、试卷原文、原图或已有解答。",
+    "第二题原提示的余弦符号有误，见题目质检说明。"
+  ],
+  "stats": {
+    "total": 8,
+    "quarantined": 0,
+    "taxonomy_nodes": 3,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 8
+    },
+    "by_type": {
+      "proof": 3,
+      "solve": 5
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 4,
+      "3": 3,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2025
+    ]
+  },
+  "files": {
+    "questions": "courses/001704/questions.jsonl",
+    "taxonomy": "courses/001704/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "99cb65b4f3e18d7eb30006eb87159216bc0142c22bfc8f3aec103773bd0d5c32",
+    "taxonomy": "586fa5afc6b7f34f949fc049b8850a9e0325d928ead6509e932222358fdc8cdd"
+  }
+}
