@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "code": "022059",
+  "name": "量子力学B",
+  "name_en": "Quantum Mechanics B",
+  "department": "物理学院",
+  "category": "professional",
+  "description": "可独立作答的量子力学 B 回忆题，涉及表象、演化、谐振子、全同粒子及角动量。",
+  "stats": {
+    "total": 7,
+    "quarantined": 0,
+    "taxonomy_nodes": 4,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 7
+    },
+    "by_type": {
+      "solve": 7
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 1,
+      "3": 6,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "qm_b_2025f_mid_recollection",
+      "rights": "third_party_exam",
+      "description": "2025 秋期中手写回忆重排版。仅录 1(1)(3)(4)、3、4、5。",
+      "count": 4
+    },
+    {
+      "id": "qm_b_2025f_final_recollection",
+      "rights": "third_party_exam",
+      "description": "2025 秋期末手写回忆重排版。仅录 3、4(1)、5。",
+      "count": 3
+    }
+  ],
+  "known_notes": [
+    "两份公开材料首页均注明是评课社区手写回忆的重排，不是正式原卷；题次对应回忆整理稿。按 022059 归档，不并入量子力学 A（022148）。",
+    "期中第 2 题缺失，第 1(2) 的根号范围疑误，未收。期末第 1、2、6、7 题有材料数据、记号或物理定义疑点，第 4(2) 的两个算符未定义，未猜补。",
+    "题面仅重述可核的数学条件；未转载排版原文、原文件或答案。"
+  ],
+  "files": {
+    "questions": "courses/022059/questions.jsonl",
+    "taxonomy": "courses/022059/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "accd5e66cb917870913324475a532efcab741413f56c0c623be89c2911828e06",
+    "taxonomy": "ebb08528c7d659eda1d8008145009158fc8cfe97debb6f731aa96d391f806b6b"
+  }
+}

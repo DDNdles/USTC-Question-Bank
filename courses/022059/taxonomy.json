@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "course_code": "022059",
+  "nodes": [
+    {
+      "id": "qmb.rep",
+      "parent_id": null,
+      "level": 1,
+      "name": "量子态与表象",
+      "chapter_ref": null
+    },
+    {
+      "id": "qmb.dyn",
+      "parent_id": null,
+      "level": 1,
+      "name": "时间演化与海森堡绘景",
+      "chapter_ref": null
+    },
+    {
+      "id": "qmb.osc",
+      "parent_id": null,
+      "level": 1,
+      "name": "谐振子",
+      "chapter_ref": null
+    },
+    {
+      "id": "qmb.ang",
+      "parent_id": null,
+      "level": 1,
+      "name": "自旋与轨道角动量",
+      "chapter_ref": null
+    }
+  ]
+}

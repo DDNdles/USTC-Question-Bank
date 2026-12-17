@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 133,
-    "questions": 34556,
+    "courses": 134,
+    "questions": 34563,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12644
+      "ai": 12651
     }
   },
   "courses": [
@@ -4129,6 +4129,33 @@
         "questions": "b3e24073724297acda1801823990d6f0f186c02b1c08c05b9e88e9273be891ad",
         "taxonomy": "481648f6da7bf1e327c04c5dc7c9b87f4c7a8abc959641c2c37a83180fbe2e83",
         "meta": "5e271027e95b08d6bf916de4eb15813def691fbceeb3ca6c515627dc734b6ddb"
+      }
+    },
+    {
+      "code": "022059",
+      "name": "量子力学B",
+      "name_en": "Quantum Mechanics B",
+      "department": "物理学院",
+      "category": "professional",
+      "total": 7,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 7
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/022059/questions.jsonl",
+        "taxonomy": "courses/022059/taxonomy.json",
+        "meta": "courses/022059/meta.json"
+      },
+      "sha256": {
+        "questions": "accd5e66cb917870913324475a532efcab741413f56c0c623be89c2911828e06",
+        "taxonomy": "ebb08528c7d659eda1d8008145009158fc8cfe97debb6f731aa96d391f806b6b",
+        "meta": "472facc71dbf7654f188006b435d9c3b935f3ce5c940edee6943a540ec803bc2"
       }
     }
   ]
