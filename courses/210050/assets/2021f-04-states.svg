@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220"><title>Three-flip-flop modulo-six graph</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="360" y="24" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">States Q₂Q₁Q₀ / output C</text>
+<rect x="35" y="57" width="77" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="73" y="80" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">000/0</text>
+<path d="M112 75 H141" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="143" y="57" width="77" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="181" y="80" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">001/0</text>
+<path d="M220 75 H249" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="251" y="57" width="77" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="289" y="80" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">010/0</text>
+<path d="M328 75 H357" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="359" y="57" width="77" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="397" y="80" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">011/0</text>
+<path d="M436 75 H465" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="467" y="57" width="77" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="505" y="80" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">100/0</text>
+<path d="M544 75 H573" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="575" y="57" width="77" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="613" y="80" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">101/1</text>
+<path d="M652 75 H678 V119 H18 V75 H32" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="360" y="166" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Other states: 110/0 → 111/1 → 010/0.</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 250" width="370" height="250" role="img" aria-labelledby="t d">
+<title id="t">Fundamental domain with diagonal AD</title><desc id="d">Vertices A and B form the top edge, C and D the bottom edge. Arrows identify AB with CD, and AC with BD.</desc>
+<rect x="0" y="0" width="370" height="250" fill="white"/>
+<path d="M128 42 L328 42 L228 215 Z" fill="#dcecf9"/>
+<path d="M128 42 L28 215 L228 215 Z" fill="#fff1d0"/>
+<g stroke="#202c37" stroke-width="2.6" fill="none" stroke-linejoin="round"><path d="M128 42 H328 L228 215 H28 Z"/><path d="M128 42 L228 215"/></g>
+<g fill="none" stroke="#005a96" stroke-width="3"><path d="m221 36 10 6-10 6 m-100 161 10 6-10 6"/></g>
+<g fill="none" stroke="#943b00" stroke-width="2.8"><path d="m77 119 0 11 10-5 m-15 3 0 11 10-5 m195-15 0 11 10-5 m-15 3 0 11 10-5"/></g>
+<g fill="#152431" font-family="sans-serif" font-weight="bold" font-size="20"><text x="111" y="32">A</text><text x="335" y="49">B</text><text x="10" y="237">C</text><text x="231" y="237">D</text></g>
+</svg>
