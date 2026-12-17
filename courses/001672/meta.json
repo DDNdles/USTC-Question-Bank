@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "001672",
+  "name": "分析IV",
+  "name_en": "Analysis IV",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中科大中法班分析 IV 历年试题选编，涵盖概率极限定理与常微分方程。",
+  "batches": [
+    {
+      "id": "analyse4_2023_final",
+      "rights": "third_party_exam",
+      "description": "Igor Kortchemski 公布的 USTC 2022–2023 学年 2023-07-14 期末选题",
+      "count": 5
+    }
+  ],
+  "known_notes": [
+    "不是数学分析(A3/B3)的别名，按也西书架的中法班课号 001672 归档。",
+    "仅选入本卷五组核对题；未转载法文原文、原始 PDF 或教师另附答案。"
+  ],
+  "stats": {
+    "total": 5,
+    "quarantined": 0,
+    "taxonomy_nodes": 2,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 5
+    },
+    "by_type": {
+      "solve": 5
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 4,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2023
+    ]
+  },
+  "files": {
+    "questions": "courses/001672/questions.jsonl",
+    "taxonomy": "courses/001672/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "55667c20201b70d6565c5db65033a9049d4e59546a456974fd49655163705e2b",
+    "taxonomy": "bfedf503d9c752f9686888aca5f9f4bdbc71ed825ec1c04c5ac3c9d6dbbc1904"
+  }
+}
