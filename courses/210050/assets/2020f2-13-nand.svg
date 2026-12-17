@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="685" height="260" viewBox="0 0 685 260"><title>Four three-input NAND gates</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="342" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Four three-input NANDs: fitness-test decision</text>
+<text x="87" y="79" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">A, B, C</text>
+<path d="M135 73 H187" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="190" y="56" width="112" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="246" y="78" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NAND</text>
+<path d="M302 73 H347 V118 H449" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="87" y="140" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">A, B, D</text>
+<path d="M135 134 H187" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="190" y="117" width="112" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="246" y="139" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NAND</text>
+<path d="M302 134 H360 V133 H449" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="87" y="201" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">A, C, D</text>
+<path d="M135 195 H187" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="190" y="178" width="112" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="246" y="200" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NAND</text>
+<path d="M302 195 H373 V148 H449" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="451" y="104" width="114" height="58" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="508" y="139" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NAND</text>
+<path d="M565 133 H610" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="632" y="140" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Y</text>
+<text x="342" y="240" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">A must pass, and at least two of B, C, D must pass.</text>
+</svg>

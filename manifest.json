@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34788,
+    "questions": 34777,
     "quarantined": 298,
     "by_origin": {
-      "official": 16565,
-      "community": 3792,
-      "ai": 14431
+      "official": 16481,
+      "community": 3789,
+      "ai": 14507
     }
   },
   "courses": [
@@ -444,8 +444,8 @@
       "quarantined": 1,
       "by_origin": {
         "official": 448,
-        "community": 17,
-        "ai": 47
+        "community": 14,
+        "ai": 50
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "92b4bcd0bd329f6a613b49b6299d33410256f8708c246b11bd60d04843ba5c94",
+        "questions": "d9748e6d037e2c217379b45ddaee41885f51654d1b1084e8bf31d9a877c67e42",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "4007d9b6d38380e4f5f1e5b8575161d41c27c167c5a51cc6938e6b7820e97b4e"
+        "meta": "a63d5ad90c61149e89e53cdc540c1c034549e417a319eabe6d100907d601fded"
       }
     },
     {
@@ -1312,12 +1312,12 @@
       "name_en": "Outline of Modern and Contemporary Chinese History",
       "department": "马克思主义学院",
       "category": "common",
-      "total": 1108,
+      "total": 1112,
       "quarantined": 1,
       "by_origin": {
-        "official": 706,
+        "official": 657,
         "community": 260,
-        "ai": 142
+        "ai": 195
       },
       "exam_years": [],
       "paths": {
@@ -1326,9 +1326,9 @@
         "meta": "courses/MARX1010/meta.json"
       },
       "sha256": {
-        "questions": "cac50fb202354ed269af763375eaa92688b19c4f1a91540c41c780b416bc59e6",
+        "questions": "d6503a04ac3b9ea2ea528b14aac394ade257be76cac5426e1e62bfa5b02bc735",
         "taxonomy": "3d574d04a227e5e130b55f2e754dcc3c55d10ebc0ca43f221f662b0b9dc39332",
-        "meta": "40278d97ca566ddbf82a4f2f1a8cba8b1ad4b4f6faa2e662695d834983ed8fd2"
+        "meta": "99db159c8161cc8be3f6ad512e40dec8fd936a6ad466d986f6d80b915366b4f0"
       }
     },
     {
@@ -2313,12 +2313,12 @@
       "name_en": "Differential Geometry",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 298,
+      "total": 283,
       "quarantined": 2,
       "by_origin": {
-        "official": 54,
+        "official": 19,
         "community": 47,
-        "ai": 197
+        "ai": 217
       },
       "exam_years": [
         2017,
@@ -2336,9 +2336,9 @@
         "meta": "courses/MATH3009/meta.json"
       },
       "sha256": {
-        "questions": "3b96a6e8b16466963d3ad47a92dd6ca8eb4305339957389a799669149c99453c",
+        "questions": "c0d8c9b8ab2d2ca2674b6bd21823afa9805ca32d6a61a77cdd6c51c27e616dc0",
         "taxonomy": "ada19ee35cd8f733afcdbf7a68a661a7d9595039afbe138534e9850d9a3ad964",
-        "meta": "2ba35269d494bcc3b9205c7cc24b9153e7df7e4656646c52aa9eed944416a33e"
+        "meta": "8062ffcffc50bd2fa8350875888525aba0097c36ebb24e21bd1ef600c659ef61"
       }
     },
     {
@@ -3882,9 +3882,9 @@
         "meta": "courses/001707e/meta.json"
       },
       "sha256": {
-        "questions": "e3f27e22b72ef8ccde408887d280722874dd1aebf88b539840f01159a53b12ec",
+        "questions": "e9380e96b1415eaf8d91bd064c625a9a0722fcba316acee4cb695d24cf347660",
         "taxonomy": "65ce72b18b691426f9913954a5bc827acea2187c89f9afb957596f23f82715fe",
-        "meta": "58a46af4857cde30a588222fe85b9230e4f2de3e7670aafa382762c8ffabafd8"
+        "meta": "7128ea481da39d4059f14d36d1601a9576ed38ea366f3cfb3e93d7a8d0dedd59"
       }
     },
     {

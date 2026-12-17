@@ -12,8 +12,8 @@
     "taxonomy_nodes": 51,
     "by_origin": {
       "official": 448,
-      "community": 17,
-      "ai": 47
+      "community": 14,
+      "ai": 50
     },
     "by_type": {
       "blank": 24,
@@ -68,7 +68,7 @@
     "taxonomy": "courses/210050/taxonomy.json"
   },
   "sha256": {
-    "questions": "92b4bcd0bd329f6a613b49b6299d33410256f8708c246b11bd60d04843ba5c94",
+    "questions": "d9748e6d037e2c217379b45ddaee41885f51654d1b1084e8bf31d9a877c67e42",
     "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253"
   }
 }
