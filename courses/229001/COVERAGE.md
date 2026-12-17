@@ -237,3 +237,23 @@ Practice 4 两列完全一致，故等价。Practice 5 只在 P、Q 同为假时
 | [#17](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-18) | 2 | `229001-levin4-rules-add-17` | 两个否定正规化。 |
 
 本批共22个源位置（5处Preview提示、17组Additional），48个按原要求可作答目标。服装的四个相连提示合为一个记录，所以19个对账组＝16新记录（45个目标）＋3处精确复用（3个目标）。与前批客观阅读及Practice合计，本节的明确客观作答位置至此全部有账；个人提出疑问及正文已经演示的普通例子不是新训练题。本批不包含§1.6章末剩余题，更不是整个教材已覆盖。
+
+## Levin 4e §1.6 Chapter Review：章末复习11个原号对账
+
+[作者第4版主页](https://discrete.openmathbooks.org/dmoi4.html)、[本章复习原文](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc)、[也西课外补充来源索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)；此处只核章末原练习，不是科大试卷。作者 Oscar Levin，[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)明示原题及中文派生部分按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），不适用代码 MIT。中文转述、必要选编与新排版为改动，证明独立完成，未复制原图或说明段。
+
+| 原号 | 对账 | 核对说明 |
+| ---: | --- | --- |
+| [1](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#tt) | `229001-levin4-review-01`（原条复核） | §1.6的原真值表，旧有答案与原公式对得上。 |
+| [2](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-3) | `229001-levin4-review-02`（原条复核） | 由假条件式和已知中间事实推出其余两人断言，旧解完整。 |
+| [3](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-4) | `229001-levin4-review-03`（原条复核） | 两式等价，旧代换证明齐；若要同题在§1.3要求的真值表，已在该批覆盖账补足。 |
+| [4](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-5) | `229001-levin4-review-04`（原条复核） | 两个同前件的条件合成为一个合取后件，旧推理完整。 |
+| [5](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-6) | `229001-levin4-review-05` | 9个原编号小问，各自写否定、逆命题和逆否式；第7小项保留嵌套量词作用域。 |
+| [6](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-7) | `229001-levin4-review-06` | 4个原小问分别判原句、否定、逆否、逆的真假。 |
+| [7](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-8) | `229001-levin4-review-07` | 4个原小问分别用词语、符号和零元判据。 |
+| [8](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-9) | `229001-levin4-review-08` | 2个化简，显式处理嵌套否定与量词。 |
+| [9](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-10) | `229001-levin4-review-09` | 正反2个证明，各标直接证明或逆否证明。 |
+| [10](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-11) | `229001-levin4-review-10` | 3个计数问题，最小保证门槛与尖锐构造。 |
+| [11](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-12) | `229001-levin4-review-11` | 原1个综合问，通常排除自见，否则另给一致反模型。 |
+
+原章末复习共11个编号，1–4的旧条已逐题验明、未重录，5–11共7条新记录及25个原列小问。第5题的9个原编号每个要求三类写法，均在一条完整题解内。§1.6章末覆盖完成；不因此宣称第1章其他小节或整本教材已覆盖。
