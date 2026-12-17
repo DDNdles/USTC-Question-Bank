@@ -7,24 +7,24 @@
   "category": "common",
   "description": "中国科学技术大学《电磁学C》（课号 PHYS1004C）结构化题库，收录 2017–2025 学年期中、期末与公共题共 11 卷 151 题，覆盖 32 个二级知识点，其中 42 题附原卷/评分细则（origin=official）、40 题来自公开学生整理含解本（origin=community）、69 题由模型独立求解，并附 98 题次（39 幅去重）灰度 WebP 配图。",
   "stats": {
-    "total": 151,
+    "total": 147,
     "quarantined": 1,
     "taxonomy_nodes": 46,
     "by_origin": {
-      "official": 42,
+      "official": 38,
       "community": 40,
       "ai": 69
     },
     "by_type": {
       "blank": 2,
       "proof": 10,
-      "solve": 139
+      "solve": 135
     },
     "by_difficulty": {
       "1": 2,
-      "2": 24,
-      "3": 72,
-      "4": 46,
+      "2": 22,
+      "3": 71,
+      "4": 45,
       "5": 7
     },
     "exam_years": [
@@ -39,7 +39,7 @@
   "batches": [
     {
       "id": "emc_exams",
-      "count": 151,
+      "count": 147,
       "rights": "third_party_exam",
       "description": "2017–2025 学年 11 卷电磁学(C)期中/期末真题及公共题（151 题）"
     }
@@ -54,7 +54,7 @@
     "taxonomy": "courses/PHYS1004C/taxonomy.json"
   },
   "sha256": {
-    "questions": "913888c4195d1cdca486d36c2c15696ce6f33c6892d9a72d33e45e9394dc56ae",
+    "questions": "be2300af08494c1046b45f5b69100d866bbe253a6defa0d130ee95938ca20a84",
     "taxonomy": "fbee754f07cd08cd5f0ddfdd4c8f312dcf17ba76de258fad058114043406329b"
   }
 }

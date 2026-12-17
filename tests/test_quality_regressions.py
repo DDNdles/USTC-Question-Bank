@@ -94,6 +94,33 @@ class TestQualityRegressions(unittest.TestCase):
         self.assertEqual(self.bank.get("PHYS1005A-exam-2026-f-01").answer_md, "B")
         self.assertEqual(self.bank.get("PHYS1005A-exam-2026-f-03").answer_md, "B")
 
+    def test_topology_2022_fall_grouped_picture_claims(self) -> None:
+        # The scanned fall paper has ten judgments in question 1; question 2
+        # independently asks for a proof/counterexample for any one of them.
+        judgments = self.bank.get("MATH3003-exam-2022s-m-01")
+        choose_one = self.bank.get("MATH3003-exam-2022s-m-11")
+        expected = ["对", "错", "错", "对", "对", "对", "错", "错", "错", "错"]
+        self.assertEqual(judgments.answer_md, "依次为：" + "、".join(expected) + "。")
+        self.assertEqual(
+            re.findall(r"(?m)^\((\d+)\) ([对错])。", judgments.solution_md),
+            [(str(i), verdict) for i, verdict in enumerate(expected, 1)],
+        )
+        picture_paths = [
+            "assets/MATH3003-exam-2022s-m-01-fig1.webp",
+            "assets/MATH3003-exam-2022s-m-02-fig1.webp",
+        ]
+        for question in (judgments, choose_one):
+            self.assertEqual(question.source_term, "2022-2023-1")
+            self.assertEqual([fig.path for fig in question.stem_figures], picture_paths)
+            self.assertIn("杯子", question.stem_figures[0].alt)
+            self.assertIn("迪西", question.stem_figures[1].alt)
+            for path in picture_paths:
+                self.assertTrue(pathlib.Path(self.bank["MATH3003"].resolve_asset(path)).is_file())
+        claims = re.findall(r"(?m)^(\d+)\. (.+)$", judgments.stem_md)
+        self.assertEqual([n for n, _ in claims], [str(i) for i in range(1, 11)])
+        self.assertEqual(claims, re.findall(r"(?m)^(\d+)\. (.+)$", choose_one.stem_md))
+        self.assertIn("任选", choose_one.stem_md)
+
     def test_new12_courses_quality_invariants(self) -> None:
         new_codes = [
             "022392", "022057", "001506", "001505", "MATH3008", "MATH3002",
@@ -125,10 +152,6 @@ class TestQualityRegressions(unittest.TestCase):
         self.assertEqual(self.bank.get("MATH2001-hw23-01").source_kind, "notes")
         self.assertEqual(self.bank.get("011146-hw-01").source_kind, "notes")
         self.assertEqual(self.bank.get("022148-hw-01").source_kind, "notes")
-        self.assertEqual(self.bank.get("MATH3003-exam-2022s-m-01").answer_md, "正确")
-        self.assertEqual(self.bank.get("MATH3003-exam-2022s-m-02").answer_md, "错误")
-        self.assertEqual(len(self.bank.get("MATH3003-exam-2022s-m-01").stem_figures), 1)
-        self.assertEqual(len(self.bank.get("MATH3003-exam-2022s-m-02").stem_figures), 1)
         self.assertFalse(self.bank.get("MATH3009-exam-2017f-f2-08").quarantined)
         self.assertEqual(self.bank.get("CS2002-tb-260").answer_origin, "official")
         self.assertEqual(self.bank.get("CS2002-exam-2024-f-04").answer_md, "B")

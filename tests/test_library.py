@@ -377,15 +377,15 @@ class TestQuestionBank(unittest.TestCase):
             ("PHYS1004A", 58, 56),
             ("210070", 17, 17),
             ("STAT2002", 1, 1),
-            ("PHYS1003A", 20, 20),
+            ("PHYS1003A", 21, 21),
             ("210050", 362, 362),
             ("023181", 319, 319),
             ("EE2003", 20, 20),
             ("PHYS1001B", 145, 145),
             ("PHYS1002B", 30, 30),
             ("PHYS1004H", 37, 37),
-            ("PHYS1004C", 98, 98),
-            ("PHYS1004B", 65, 65),
+            ("PHYS1004C", 94, 94),
+            ("PHYS1004B", 61, 61),
             ("PHYS1001H", 14, 14),
             ("019161", 4, 4),
             ("019165", 5, 5),
@@ -433,6 +433,33 @@ class TestQuestionBank(unittest.TestCase):
             for q in wf:
                 for fg in (*q.stem_figures, *q.solution_figures):
                     self.assertTrue(pathlib.Path(cb.resolve_asset(fg.path)).is_file())
+
+    def test_grouped_electromagnetism_figures_and_subparts(self) -> None:
+        # The scan repeats each figure alongside several fragments of one
+        # problem. Keep one diagram per original question and every subpart.
+        import hashlib
+        import xml.etree.ElementTree as ET
+
+        for course, prefix in [("PHYS1004B", "f"), ("PHYS1004C", "f2")]:
+            bank = self.bank[course]
+            for first, nsub in [(1, 3), (4, 2), (6, 2)]:
+                q = self.bank.get(f"{course}-exam-2021f-{prefix}-{first:02d}")
+                self.assertEqual(len(q.stem_figures), 1)
+                for i in range(1, nsub + 1):
+                    self.assertIn(f"（{i}）", q.stem_md)
+                    self.assertIn(f"（{i}）", q.answer_md)
+                fig = q.stem_figures[0]
+                path = pathlib.Path(bank.resolve_asset(fig.path))
+                self.assertTrue(path.is_file())
+                self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), fig.sha256)
+                if first in (1, 6):
+                    self.assertEqual(path.suffix, ".svg")
+                    svg = ET.parse(path).getroot()
+                    self.assertEqual(svg.get("viewBox"), "0 0 640 300")
+                    words = " ".join(svg.itertext())
+                    required = ["+Q", "−Q", "radius a", "radius b", "ω"] if first == 1 else ["h(t)", "R", "U", "v", "Lower plate fixed"]
+                    for label in required:
+                        self.assertIn(label, words)
 
     def test_build_sqlite_and_fts(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

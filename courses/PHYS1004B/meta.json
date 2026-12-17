@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《电磁学B》（课号 PHYS1004B）结构化题库，收录 2019–2024 年 4 套真题（含 2019-2020 春季及 2021 秋 A/B/C 公共题）与 3 份春季习题课讲稿共 151 题，覆盖 28 个二级知识点，其中 96 题附原卷/讲义参考解答（origin=official）、55 题由模型独立求解，并附 64 题次（42 幅去重）灰度 WebP 配图。",
   "stats": {
-    "total": 151,
+    "total": 147,
     "quarantined": 0,
     "taxonomy_nodes": 40,
     "by_origin": {
-      "official": 96,
+      "official": 92,
       "community": 0,
       "ai": 55
     },
     "by_type": {
       "blank": 8,
       "proof": 12,
-      "solve": 131
+      "solve": 127
     },
     "by_difficulty": {
       "1": 0,
-      "2": 30,
-      "3": 66,
+      "2": 28,
+      "3": 64,
       "4": 49,
       "5": 6
     },
@@ -35,7 +35,7 @@
   "batches": [
     {
       "id": "emb_exams",
-      "count": 46,
+      "count": 42,
       "rights": "third_party_exam",
       "description": "2019–2021 年 4 套电磁学(B)期中/期末及公共真题（46 题）"
     },
@@ -56,7 +56,7 @@
     "taxonomy": "courses/PHYS1004B/taxonomy.json"
   },
   "sha256": {
-    "questions": "63ab1dc0aa744bc23860cd1642d4c3215970ae126735caa2eb0a92ccc30fd50a",
+    "questions": "9d6dc65ab22fbe4ba8e5dd6359bfc26a56b1a4439181f064dea0a3b6a23593a1",
     "taxonomy": "3128dce431cbb28e9aadf20665a863b662aaab9d9056a133ea3269e1aed50621"
   }
 }

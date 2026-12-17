@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 35024,
-    "quarantined": 181,
+    "questions": 35004,
+    "quarantined": 214,
     "by_origin": {
-      "official": 19592,
-      "community": 2264,
-      "ai": 13168
+      "official": 19477,
+      "community": 2294,
+      "ai": 13233
     }
   },
   "courses": [
@@ -810,10 +810,10 @@
       "name_en": "Electromagnetism (C)",
       "department": "物理学院",
       "category": "common",
-      "total": 151,
+      "total": 147,
       "quarantined": 1,
       "by_origin": {
-        "official": 42,
+        "official": 38,
         "community": 40,
         "ai": 69
       },
@@ -831,9 +831,9 @@
         "meta": "courses/PHYS1004C/meta.json"
       },
       "sha256": {
-        "questions": "913888c4195d1cdca486d36c2c15696ce6f33c6892d9a72d33e45e9394dc56ae",
+        "questions": "be2300af08494c1046b45f5b69100d866bbe253a6defa0d130ee95938ca20a84",
         "taxonomy": "fbee754f07cd08cd5f0ddfdd4c8f312dcf17ba76de258fad058114043406329b",
-        "meta": "53fffac45431bfdf4963cc6817c985d10efc0c861f340dc1d2aebf511f1162ac"
+        "meta": "855efeb5395198aea08fe90c0ce828471e9ddbd9c65242ac9b9564cf92f68a17"
       }
     },
     {
@@ -842,10 +842,10 @@
       "name_en": "Electromagnetism (B)",
       "department": "物理学院",
       "category": "common",
-      "total": 151,
+      "total": 147,
       "quarantined": 0,
       "by_origin": {
-        "official": 96,
+        "official": 92,
         "community": 0,
         "ai": 55
       },
@@ -859,9 +859,9 @@
         "meta": "courses/PHYS1004B/meta.json"
       },
       "sha256": {
-        "questions": "63ab1dc0aa744bc23860cd1642d4c3215970ae126735caa2eb0a92ccc30fd50a",
+        "questions": "9d6dc65ab22fbe4ba8e5dd6359bfc26a56b1a4439181f064dea0a3b6a23593a1",
         "taxonomy": "3128dce431cbb28e9aadf20665a863b662aaab9d9056a133ea3269e1aed50621",
-        "meta": "2e17f5315fb19fb023a4cd106022d6a1d430b4c8edd1177110f9684e864a79f1"
+        "meta": "acfb4116e8c67f60949e20118b2c5c80961521a9b731f404f24b0680ff0fa597"
       }
     },
     {
@@ -1287,12 +1287,12 @@
       "name_en": "Basic Principles of Marxism",
       "department": "马克思主义学院",
       "category": "common",
-      "total": 512,
-      "quarantined": 13,
+      "total": 513,
+      "quarantined": 46,
       "by_origin": {
-        "official": 235,
-        "community": 156,
-        "ai": 121
+        "official": 128,
+        "community": 186,
+        "ai": 199
       },
       "exam_years": [],
       "paths": {
@@ -1301,9 +1301,9 @@
         "meta": "courses/MARX1011/meta.json"
       },
       "sha256": {
-        "questions": "f8610594ba0c41b3cba9b2927b988942e4c931ca3cc971215ed874858efb7a7d",
+        "questions": "41e8c0c79aa9cf3d973fbf9e467f803d4a682a83c4e4e8768a56858b57f316ad",
         "taxonomy": "067546b1fae52a3f94da1c1e9aaa1f31d2e443e856924f52eba540749d4d8e0f",
-        "meta": "77c08ace4e8c457a3ec355a75e043f888a0803866aeacbb382a186d18bfa59d4"
+        "meta": "dc378557fc717ca8368233410cdc5cb403f324b51f8cd8f4516f73bc0f59b481"
       }
     },
     {
@@ -1651,12 +1651,12 @@
       "name_en": "Complex Variables (A)",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 173,
+      "total": 169,
       "quarantined": 0,
       "by_origin": {
         "official": 17,
         "community": 0,
-        "ai": 156
+        "ai": 152
       },
       "exam_years": [
         2005,
@@ -1676,9 +1676,9 @@
         "meta": "courses/001505/meta.json"
       },
       "sha256": {
-        "questions": "27bfe9a57a5ce2b696b42335081dd9d846772ce2a64405d420e3f4866abf2261",
+        "questions": "c4ef158a5bbb2e1a24a27ac4c17c5e50d981622f9c4ac134f60026ecc23752d4",
         "taxonomy": "a9fca43372b8ea5d4baaafbbbcc5ddb7ee5715f407f958d7c495bb5321855e27",
-        "meta": "05baaa8562ab541a79abdd82f6e3aac671edec746b10b34d377d7cd46f0de580"
+        "meta": "505029a2731e60fa49397df126ea7ca21052fe84514c0006c3e6a08b0f0d8b66"
       }
     },
     {
@@ -2283,12 +2283,12 @@
       "name_en": "Topology",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 196,
+      "total": 187,
       "quarantined": 0,
       "by_origin": {
         "official": 40,
         "community": 0,
-        "ai": 156
+        "ai": 147
       },
       "exam_years": [
         2016,
@@ -2304,9 +2304,9 @@
         "meta": "courses/MATH3003/meta.json"
       },
       "sha256": {
-        "questions": "ea01694c3e81347cdc374f7e466a901aea066d463a423f79dee210b41c28134d",
+        "questions": "033d154ea47d1705fa943cf71b0a9ac5d20789479d3d68c4c786633fc89e1442",
         "taxonomy": "6032df0f4ecc87e7f7c3edf355b60626c6fd09641e89fd063d3b96389ec8c4dc",
-        "meta": "3929463c302d8afd2e3f9d294181a1fa3008bd9e8d0dbc8d858e8ed87c805948"
+        "meta": "816731440cb89085bf32595e9bd9d96624c2aa06c374400c126f438a77339117"
       }
     },
     {

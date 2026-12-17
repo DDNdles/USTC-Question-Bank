@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300"><rect width="640" height="300" fill="white"/><g fill="none" stroke="#234260" stroke-width="2"><ellipse cx="200" cy="70" rx="134" ry="35"/><ellipse cx="200" cy="70" rx="67" ry="17" stroke="#ad492e"/>
+<path d="M66 70v148a134 35 0 0 0 268 0V70 M66 218a134 35 0 0 1 268 0" stroke="#315577"/>
+<path d="M133 70v148a67 17 0 0 0 134 0V70 M133 218a67 17 0 0 1 134 0" stroke="#ad492e" stroke-dasharray="6 4"/>
+<path d="M200 266V18 m-4 8 4-8 4 8" stroke="#414141" stroke-dasharray="5 3"/>
+<path d="M200 70h61 m-6-3 6 3-6 3 M200 70l-109 -19 m7 -2 -7 2 5 5 M43 70v148 m-5-148h10 m-10 148h10"/>
+
+</g><g fill="#182634" font-size="18" font-family="sans-serif"><text x="226" y="62">a</text><text x="120" y="49">b</text><text x="17" y="151">h</text><text x="211" y="27">+z, ω</text><text x="354" y="111" fill="#ac432b">Inner shell: +Q, radius a</text><text x="354" y="152" fill="#315577">Outer shell: −Q, radius b</text><text x="354" y="198">Both shells rotate together</text></g></svg>

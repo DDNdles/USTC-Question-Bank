@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="296" viewBox="0 0 960 296" role="img" aria-labelledby="title desc"><title id="title">Four conformal images of the half-disk</title><desc id="desc">Shading shows the right half-disk, lower-left quadrant, upper half-plane and unit disk. Corresponding points are in orange.</desc><rect width="960" height="296" fill="white"/>
+<g transform="translate(115,145)">
+<text x="0" y="-109" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#142b41">1   z</text>
+<rect x="-84" y="-82" width="168" height="160" rx="3" fill="#f8fafb" stroke="#b5bec5"/>
+<path d="M0 -52 A52 52 0 0 1 0 52 Z" fill="#dbf4ee"/>
+<path d="M-82 0L82 0" fill="none" stroke="#8c9da5" stroke-width="1"/>
+<path d="M0 -81L0 77" fill="none" stroke="#8c9da5" stroke-width="1"/>
+<path d="M0 -52 A52 52 0 0 1 0 52 Z" fill="none" stroke="#137464" stroke-width="2.2"/>
+<circle cx="26" cy="0" r="4.6" fill="#bd490e" stroke="white" stroke-width="1.1"/>
+<text x="0" y="102" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#142b41">Re z &gt; 0,  |z| &lt; 2</text>
+<text x="0" y="127" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#142b41">●  1</text>
+</g>
+<path d="M220 145h26m-7 -5 7 5-7 5" fill="none" stroke="#405a6b" stroke-width="2"/>
+<g transform="translate(355,145)">
+<text x="0" y="-109" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#142b41">2   ζ</text>
+<rect x="-84" y="-82" width="168" height="160" rx="3" fill="#f8fafb" stroke="#b5bec5"/>
+<path d="M-84 0H0V78H-84Z" fill="#dbf4ee"/>
+<path d="M-82 0L82 0" fill="none" stroke="#8c9da5" stroke-width="1"/>
+<path d="M0 -81L0 77" fill="none" stroke="#8c9da5" stroke-width="1"/>
+<path d="M-84 0L0 0" fill="none" stroke="#137464" stroke-width="2.2"/>
+<path d="M0 0L0 78" fill="none" stroke="#137464" stroke-width="2.2"/>
+<circle cx="-25" cy="33" r="4.6" fill="#bd490e" stroke="white" stroke-width="1.1"/>
+<text x="0" y="102" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#142b41">Re ζ &lt; 0,  Im ζ &lt; 0</text>
+<text x="0" y="127" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#142b41">●  (−3−4i)/5</text>
+</g>
+<path d="M460 145h26m-7 -5 7 5-7 5" fill="none" stroke="#405a6b" stroke-width="2"/>
+<g transform="translate(595,145)">
+<text x="0" y="-109" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#142b41">3   η</text>
+<rect x="-84" y="-82" width="168" height="160" rx="3" fill="#f8fafb" stroke="#b5bec5"/>
+<path d="M-84 -82H84V0H-84Z" fill="#dbf4ee"/>
+<path d="M-82 0L82 0" fill="none" stroke="#8c9da5" stroke-width="1"/>
+<path d="M0 -81L0 77" fill="none" stroke="#8c9da5" stroke-width="1"/>
+<path d="M-84 0L84 0" fill="none" stroke="#137464" stroke-width="2.2"/>
+<circle cx="-12" cy="-40" r="4.6" fill="#bd490e" stroke="white" stroke-width="1.1"/>
+<text x="0" y="102" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#142b41">Im η &gt; 0</text>
+<text x="0" y="127" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#142b41">●  (−7+24i)/25</text>
+</g>
+<path d="M700 145h26m-7 -5 7 5-7 5" fill="none" stroke="#405a6b" stroke-width="2"/>
+<g transform="translate(835,145)">
+<text x="0" y="-109" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#142b41">4   w</text>
+<rect x="-84" y="-82" width="168" height="160" rx="3" fill="#f8fafb" stroke="#b5bec5"/>
+<circle r="54" fill="#dbf4ee" stroke="#137464" stroke-width="2.2"/>
+<path d="M-82 0L82 0" fill="none" stroke="#8c9da5" stroke-width="1"/>
+<path d="M0 -81L0 77" fill="none" stroke="#8c9da5" stroke-width="1"/>
+<circle cx="0" cy="-18" r="4.6" fill="#bd490e" stroke="white" stroke-width="1.1"/>
+<text x="0" y="102" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#142b41">|w| &lt; 1</text>
+<text x="0" y="127" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#142b41">●  i/3</text>
+</g>
+</svg>
