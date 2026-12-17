@@ -533,3 +533,21 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_t
 | [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ww-gt-tree-degree-seq) | 4 | `011040-sakura-ch2-02`（两版整复） | 固定四个非叶度数 $d_i$，已证叶数 $2+\sum_i(d_i-2)$，故每版最少和最多相同。网页 $(10,7,4,2)$ 得17；PDF $(8,6,5,3)$ 得16。分别按所列顺序排成四点路径，给四点各接 $(9,5,2,1)$ 或 $(7,4,3,2)$ 个新叶即实际达到；也见 `011040-sakura-ch2-08` 的一般树度数构造。 |
 
 本批5个正式原号，两版一共22个可答目标；1新记录（两版共10目标）加4整复（两版共12目标）。同号的两种题项或数字不增原号，仍各自给解。Additional Exercises另批。
+
+## Levin 4e §2.2 Trees：Additional Exercises 1–9
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_trees.html)及[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=146) p.146–147（印页126–127）此九个原号的客观数学条件及方法相同；网页另有部分提示，不增题。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文数学转述、解法和编排为改动，不分发原文或组件；非代码MIT、非科大试卷。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-2) | 4 | `229001-levin4-graph22-add-01` | 四个边集依次给圈、路径、星、不连通图，分别判否、是、是、否。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ex-tree-deg-seq) | 4 | `229001-levin4-graph22-add-02` | 区分题给度序列的所有实现与可选实现；依次必是、不可能、有时是、不可能。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-4) | 4 | `229001-levin4-graph22-add-03` | 依次不可能、有时是、不可能、必是；旧 `011040-sakura-ch2-08` 只涵盖树的度数能否实现，不代替判断有无非树实现。 |
+| [Additional 4](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-5) | 1 | `229001-levin4-graph22-practice-tree-claims`（网页版第5项整复） | 同一条件 $v=e+1$ 并不保证是树；原解已构造三角形与孤点，4点3边但有圈且不连通。 |
+| [Additional 5](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-6) | 1 | `011040-eng-source-2-05`（整复） | 沿旧解的生成树下界作反证：若连通，生成树需 $v-1$ 条边，所以 $e\ge v-1$；与给出的 $v>e+1$ 矛盾。 |
+| [Additional 6](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-7) | 1 | `011040-eng-source-2-05`（整复） | 有圈。若此连通图无圈，则是单一分量的森林，旧等式给 $e=v-1$，与 $e>v-1$ 不合。 |
+| [Additional 7](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ex-forest) | 3 | `011040-eng-source-2-05`（整复） | 无圈图的每个连通分量均为树；有 $m$ 个分量、共 $v$ 点时边数为 $v-m$；按作者非空顶点集的定义 $m\ge1$，边数若大于 $v-1$ 则不可能为森林，必含圈。此问不需要连通。若另准零顶点空图，则 $v=e=0$ 是字面上的反例；这并非教材定义（§2.1 Definition 2.1.2）所允许的图。 |
+| [Additional 8](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-9) | 2 | `229001-levin4-graph22-add-08` | 两方向指定逆否，分别截取相异路径的首个分合、使用圈上边与余路。旧 `229001-levin4-graph22-reading-tree-facts` 仅覆盖树内唯一路这个相关方向。 |
+| [Additional 9](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-10) | 1 | `229001-levin4-graph22-add-09` | 保留题目要求的顶点数最小反例、删叶后复染。旧 `229001-tb-open-13` 用根距奇偶证同结论，但不替代指定证明法。 |
+
+本批9个正式原号、21个可答目标；5新（15目标）加4整复（6目标）。作者网页及固定PDF的相同原号只计一次。Additional 10–16 不混入。
