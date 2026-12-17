@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34855,
-    "quarantined": 295,
+    "questions": 34845,
+    "quarantined": 297,
     "by_origin": {
-      "official": 17157,
-      "community": 3520,
-      "ai": 14178
+      "official": 17094,
+      "community": 3538,
+      "ai": 14213
     }
   },
   "courses": [
@@ -441,7 +441,7 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 512,
-      "quarantined": 0,
+      "quarantined": 1,
       "by_origin": {
         "official": 448,
         "community": 23,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "94862eb1024fcd1cc5ea3df0bdd040daa8487d9906734636da5b703102d41fe7",
+        "questions": "7a6d12419b9643b2cf2c8a17fb1de552d85f41e492a76cc1277b3a0b19a86c91",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "a23d9a3117a590b6db6072f24a87f1c0263177bed39c143c6cbd8622ce06849b"
+        "meta": "36175ab56ffe20c99391f61bb33679f555b01f4a88865f796136d37d77bbc69b"
       }
     },
     {
@@ -1365,11 +1365,11 @@
       "department": "马克思主义学院",
       "category": "common",
       "total": 285,
-      "quarantined": 2,
+      "quarantined": 3,
       "by_origin": {
-        "official": 24,
-        "community": 2,
-        "ai": 259
+        "official": 0,
+        "community": 3,
+        "ai": 282
       },
       "exam_years": [],
       "paths": {
@@ -1378,9 +1378,9 @@
         "meta": "courses/MARX1014/meta.json"
       },
       "sha256": {
-        "questions": "56b9762e0c68f8ea5ad5a9efc7d06adda76aba795a25d396f5160cec32de45f2",
+        "questions": "d0974feafa64716db67875caa0692bd9394ee7f4d2dd5efc11b07c9c5736d913",
         "taxonomy": "ce9c284dbefbddc5de6ed7ee3ea3d0a41f81e4951fc93dc4ea90a3e949c13553",
-        "meta": "45268d9d530d4f5089563e8963b280e9bc7cd1ed7ee780e0c12a44a5961f1df6"
+        "meta": "6358a604132db7af3d3e340369109edd30633f943d076a02b1c2cde557a7b0a2"
       }
     },
     {
@@ -2313,12 +2313,12 @@
       "name_en": "Differential Geometry",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 370,
+      "total": 360,
       "quarantined": 2,
       "by_origin": {
-        "official": 253,
-        "community": 30,
-        "ai": 87
+        "official": 214,
+        "community": 47,
+        "ai": 99
       },
       "exam_years": [
         2017,
@@ -2336,9 +2336,9 @@
         "meta": "courses/MATH3009/meta.json"
       },
       "sha256": {
-        "questions": "170acb44680bfa113f496bf912eade46c6d6de127ccbded36dc0a50d46b99dab",
+        "questions": "ca1c3f435417464365cf1f5b1eacb6579728d315bd3300e09891cdb04090d9d0",
         "taxonomy": "ada19ee35cd8f733afcdbf7a68a661a7d9595039afbe138534e9850d9a3ad964",
-        "meta": "b88356d33f8e5ea0a1d1fec530bbe68aa4cb7fd0517e355334e81aff40028a12"
+        "meta": "b1c880d746da131a0b5e26c5f016ff40a3e921f072d70612d660eb86003d9136"
       }
     },
     {

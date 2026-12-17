@@ -7,24 +7,24 @@
   "category": "professional",
   "description": "微分几何课程题库，包括普通班与荣誉班考试、微分几何习题课讲义和助教习题课。考试题按每份可核实的卷面大题编排。",
   "stats": {
-    "total": 370,
+    "total": 360,
     "quarantined": 2,
     "taxonomy_nodes": 38,
     "by_origin": {
-      "official": 253,
-      "community": 30,
-      "ai": 87
+      "official": 214,
+      "community": 47,
+      "ai": 99
     },
     "by_type": {
       "blank": 4,
-      "proof": 238,
-      "solve": 128
+      "proof": 231,
+      "solve": 125
     },
     "by_difficulty": {
       "1": 9,
-      "2": 71,
-      "3": 151,
-      "4": 133,
+      "2": 67,
+      "3": 148,
+      "4": 130,
       "5": 6
     },
     "exam_years": [
@@ -47,7 +47,7 @@
     },
     {
       "id": "dg_drill",
-      "count": 275,
+      "count": 265,
       "rights": "third_party_notes",
       "description": "微分几何习题课讲义（197 题）与黄天一助教一/三/五/七次习题课（102 题）"
     }
@@ -61,7 +61,7 @@
     "taxonomy": "courses/MATH3009/taxonomy.json"
   },
   "sha256": {
-    "questions": "170acb44680bfa113f496bf912eade46c6d6de127ccbded36dc0a50d46b99dab",
+    "questions": "ca1c3f435417464365cf1f5b1eacb6579728d315bd3300e09891cdb04090d9d0",
     "taxonomy": "ada19ee35cd8f733afcdbf7a68a661a7d9595039afbe138534e9850d9a3ad964"
   }
 }

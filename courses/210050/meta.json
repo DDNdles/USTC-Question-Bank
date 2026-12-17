@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《数字逻辑电路》（课号 210050）结构化题库，收录 2015–2023 学年共 8 套期末真题与 06 班模拟卷（92 题），以及阎石、王红《数字电子技术基础（第六版）学习辅导与习题解答》第 1–8 章例题（66 题）、教材习题解答（227 题）与 7 套自测试卷（127 题），全库共 512 题、覆盖 42 个二级知识点，其中 449 题附原卷/原书参考解答（origin=official）、23 题来自 2019–2020 及 2020–2021 助教手写答案版（origin=community）、40 题由模型独立求解并配分步解析。",
   "stats": {
     "total": 512,
-    "quarantined": 0,
+    "quarantined": 1,
     "taxonomy_nodes": 51,
     "by_origin": {
       "official": 448,
@@ -68,7 +68,7 @@
     "taxonomy": "courses/210050/taxonomy.json"
   },
   "sha256": {
-    "questions": "94862eb1024fcd1cc5ea3df0bdd040daa8487d9906734636da5b703102d41fe7",
+    "questions": "7a6d12419b9643b2cf2c8a17fb1de552d85f41e492a76cc1277b3a0b19a86c91",
     "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253"
   }
 }
