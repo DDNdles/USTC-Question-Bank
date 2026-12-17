@@ -60,6 +60,12 @@
       "count": 30,
       "rights": "third_party_notes",
       "description": "刘世平2025秋教师课程主页 14 份可读作业 PDF、40 个原编号，新30记录、10整组复用；HW9原链404，待可靠原件。"
+    },
+    {
+      "id": "dgh_22_spliu_public_hw",
+      "count": 15,
+      "rights": "third_party_notes",
+      "description": "刘世平2022秋同课归档的12份手写作业、23个原编号：独立新15条、整组复用8条；配套课堂讲义仅作为第31次作业的解题上下文。"
     }
   ],
   "known_notes": [
@@ -69,24 +75,24 @@
     "2025 教师第9次作业原链404，未取得原件；2022 教师归档和需登录附件未计本批。教师习题不冒作考试。"
   ],
   "stats": {
-    "total": 51,
+    "total": 66,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 51
+      "ai": 66
     },
     "by_type": {
-      "proof": 25,
-      "solve": 26
+      "proof": 32,
+      "solve": 34
     },
     "by_difficulty": {
       "1": 1,
       "2": 10,
-      "3": 12,
-      "4": 21,
-      "5": 7
+      "3": 15,
+      "4": 29,
+      "5": 11
     },
     "exam_years": [
       2017,
@@ -102,7 +108,7 @@
     "taxonomy": "courses/001705/taxonomy.json"
   },
   "sha256": {
-    "questions": "dd8aeedb197d96e3e0579e42eb0f6351ed5b6558710fb98f62e66a3bf29cd8fc",
+    "questions": "484a7764278bd39519869ddca8184c8e7e9577775044136c92979dbed5290207",
     "taxonomy": "f5dea983327c1aefd365f5b84bc4b1f879e05a861a5744fd277c199d83f6e026"
   }
 }

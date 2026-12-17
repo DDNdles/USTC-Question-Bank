@@ -103,3 +103,50 @@
 - `hw_15_2025.pdf`：`80ea6784c4bb74a6c3f20fd6780d7a1fbaa35a65d6cfb19992f96795b741e0c4`
 
 教师首页另链 [2022 秋同课旧归档](http://staff.ustc.edu.cn/~spliu/Teach_DG2022.html)，是独立学期，不计入这批 2025 作业的完整度。评课社区需登录的材料仍没有经过正文核对。
+
+## 刘世平 2022 秋教师手写作业
+
+[2022 秋教师课程归档](http://staff.ustc.edu.cn/~spliu/Teach_DG2022.html)里，逐份目核了所列 **12 份直接可取的手写作业、14 页、23 个原编号**，保留全部小问。其中 **15 条新题、8 个整组由已有普通记录覆盖**，部分相同小问另注明。课次是站点原编号，不补造没有公开原件的番号；2025 年的资料和 404 缺口不计于此。
+
+[第31次课堂讲义](http://staff.ustc.edu.cn/~spliu/2022DG/lecture31.pdf)只用于确定回指的 Herglotz 证明环境、标架与法向，不作为第13份作业或新增题源。教师页上另列的 [PC] 教材题号、没有直接题本的课次、课堂口头题和登录材料，不纳入已核正文。本节不重传任何手写题面、配图或讲义 PDF。
+
+| 原公开文件 | PDF 页 | 原题号 | 独立题目 / 复用映射 |
+| --- | --- | --- | --- |
+| [HW14](http://staff.ustc.edu.cn/~spliu/2022DG/hw14.pdf) | 1 | 1 | 两例逐问复用 `MATH3009-drill-lec-147`、`MATH3009-drill-lec-148`：正螺面与对数旋转面同 $K$ 不等距，正螺面与悬链面同 $K,H$ 不刚体重合。两片是否刚体重合也可由是否含直母线直接区分。 |
+| [HW16](http://staff.ustc.edu.cn/~spliu/2022DG/hw16.pdf) | 1 | 〈1〉 | `001705-22f-spliu-hw16-q1`。曲率张量的坐标表达，保留手稿的指标与曲率号。 |
+| [HW16](http://staff.ustc.edu.cn/~spliu/2022DG/hw16.pdf) | 1 | 〈2〉 | `001705-22f-spliu-hw16-q2`。六个不同的度量联络系数。 |
+| [HW16](http://staff.ustc.edu.cn/~spliu/2022DG/hw16.pdf) | 1 | 〈3〉 | `001705-22f-spliu-hw16-q3`。由度量逐项展开 $4(EG-F^2)R_{1212}$。 |
+| [HW16](http://staff.ustc.edu.cn/~spliu/2022DG/hw16.pdf) | 1 | 〈4〉 | 复用 `MATH3009-drill-lec-99` 的第二种 Codazzi 证明。手写第二式末行字形含混；按前列方程和第2问系数推出 $L_v=HE_v$、$N_u=HG_u$。 |
+| [HW18](http://staff.ustc.edu.cn/~spliu/2022DG/hw18.pdf) | 1 | 1 | 复用 `001705-25f-spliu-hw07-q3` 第(ii)开头的平滑主正交标架构造。 |
+| [HW18](http://staff.ustc.edu.cn/~spliu/2022DG/hw18.pdf) | 1 | 2 | 复用 `MATH3009-drill-lec-131` 的一般旋转面标架和一形式，取其两个母线分量为 $u,f(u)$。 |
+| [HW18](http://staff.ustc.edu.cn/~spliu/2022DG/hw18.pdf) | 1 | 3 | `001705-22f-spliu-hw18-q3`。两个坐标导向量本身已是单位标架轴，得到平坦性；仅正交不足。 |
+| [HW23](http://staff.ustc.edu.cn/~spliu/2022DG/hw23.pdf) | 1 | 1 | `001705-22f-spliu-hw23-q1`。去顶点圆锥的测地线段最多/最少条数，按扇角和全部提升计数。 |
+| [HW23](http://staff.ustc.edu.cn/~spliu/2022DG/hw23.pdf) | 1 | 2 | 复用 `MATH3009-drill-lec-173`、`MATH3009-drill-lec-174` 的旋转面纬圈平行场与首尾夹角，取 $g(u)=u$。 |
+| [HW26](http://staff.ustc.edu.cn/~spliu/2022DG/hw26.pdf) | 1 | 1 | `001705-22f-spliu-hw26-q1`。三问并保留：旋转带全曲率、闭母线零积分、整个悬链面。 |
+| [HW27](http://staff.ustc.edu.cn/~spliu/2022DG/hw27.pdf) | 1 | 1 | 复用 `001705-25f-spliu-hw13-q4` 的负曲率存在性。在闭曲面的常用约定下成立；若只要求紧而允许有边界，平面圆盘是反例。 |
+| [HW27](http://staff.ustc.edu.cn/~spliu/2022DG/hw27.pdf) | 1 | 2 | `001705-22f-spliu-hw27-q2`。三价六边面条件的 Euler 示性数。 |
+| [HW28](http://staff.ustc.edu.cn/~spliu/2022DG/hw28.pdf) | 1 | 1 | `001705-22f-spliu-hw28-q1`。保留两问：单位法向、Gauss 像及其有向面积积分（不用 Gauss–Bonnet）。 |
+| [HW28](http://staff.ustc.edu.cn/~spliu/2022DG/hw28.pdf) | 1–2 | 2 | `001705-22f-spliu-hw28-q2`。按手稿两问给净转角公式及孤立零点指数等于 $(f,g)$ 的绕数。 |
+| [HW29](http://staff.ustc.edu.cn/~spliu/2022DG/hw29.pdf) | 1 | 1 | `001705-22f-spliu-hw29-q1`。2022 手稿无紧闭假设，与 `001705-25f-spliu-hw14-q2` 部分重合；给局部正主曲率证明及反法向的字面反例。 |
+| [HW30](http://staff.ustc.edu.cn/~spliu/2022DG/hw30.pdf) | 1 | 1 | 四个 Stokes 积分全部复用 `001705-25f-spliu-hw15-q1`，保留第一式的两套符号。 |
+| [HW31](http://staff.ustc.edu.cn/~spliu/2022DG/hw31.pdf) | 1 | 1 | `001705-22f-spliu-hw31-q1`。以同次教师讲义 PDF 第2–8页恢复配对法向和 Herglotz 上下文；重做切向消项及反向等距分支。 |
+| [HW31](http://staff.ustc.edu.cn/~spliu/2022DG/hw31.pdf) | 1–2 | 2 | `001705-22f-spliu-hw31-q2`。相同 Gauss 方向的高斯曲率给卵形面相差平移；提示续于第二页，不另立题。 |
+| [HW32](http://staff.ustc.edu.cn/~spliu/2022DG/hw32.pdf) | 1 | 1 | `001705-22f-spliu-hw32-q1`。以支撑函数与球面梯度恢复法线参数下的位置。 |
+| [HW32](http://staff.ustc.edu.cn/~spliu/2022DG/hw32.pdf) | 1 | 2 | `001705-22f-spliu-hw32-q2`。`MATH3009-drill-hyt-61` 和 `MATH3009-drill-hyt-62` 分别已覆盖基本形式与必要性；原(ii)还问实现与唯一性，给出 Gauss–Codazzi 的反向和全域条件。 |
+| [HW33](http://staff.ustc.edu.cn/~spliu/2022DG/hw33.pdf) | 1 | 1 | 复用 `MATH3009-drill-hyt-63`：渐近 Chebyshev 四边形面积严格小于 $2\pi$（Hazzidakis）。 |
+| [HW33](http://staff.ustc.edu.cn/~spliu/2022DG/hw33.pdf) | 1 | 2 | `001705-22f-spliu-hw33-q2`。按原提示保留 $M_+=\{K\ge0\}$、方向重数与对径包含关系；得到 $4\pi$ 下界。 |
+
+可取文件 SHA-256：
+- `hw14.pdf`：`052c32a88a6ea039a6f5a9055cfc0a65365f4ca47bdd4ccea2507b9fe373a82d`
+- `hw16.pdf`：`74b09ca7b1dcf38f72fc75692b28be87f0204f81fabcc4f8144d7e63f6ae2936`
+- `hw18.pdf`：`b2d2ea9f05351c6ad5446621bd817ab0e03fc4a3196d44495743227d12b439d3`
+- `hw23.pdf`：`469495382dcd85a8d715e72e5edf9438cc2b5b2a32657c001c1dd09d9c8b5b49`
+- `hw26.pdf`：`cd84553dc8cff964f0a0f66ca5b4d724a893afd5bc638e5b0f5c0391224e8bc4`
+- `hw27.pdf`：`ab7fc20f4ab1d75f358bf7e8b3343817f4c220c44f4eb70d3eccb76ec05790b3`
+- `hw28.pdf`：`480490b38dbbf361821de2aba2b1205eb33e4816e4dc48f08ecabba08d27c981`
+- `hw29.pdf`：`f0db999a4bda7c20337836e163350a06723f597835e8d84be09c85d732c31b1d`
+- `hw30.pdf`：`5015bdf77796afa32dc0b1c8730148af603a8cc29e9e98cde6391ad80bf3e683`
+- `hw31.pdf`：`1ca3558d1f1183aee5e0611a6099021f1097a65d0f3826899eb54cdb64b57a9c`
+- `hw32.pdf`：`806994830319203cbe17e98b70c89367aff307e0f0ae317eacde3d15863ebf5c`
+- `hw33.pdf`：`c5724894c6ff3064ac21e4737b84aa47839544cf083427ebd6452d994932e787`
+- `lecture31.pdf`（课堂引用）：`7ebf7f552e93d0de025c4f364a762a5a980bab4405597f8fbbd8f87166728d5a`
