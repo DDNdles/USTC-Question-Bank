@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260"><title>Five-state cycle and locked component for a JK counter</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="360" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">State transitions: every arrow consumes one clock edge</text>
+<rect x="64" y="55" width="59" height="33" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="93" y="78" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">011</text>
+<path d="M123 71 H186" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="192" y="55" width="59" height="33" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="221" y="78" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">100</text>
+<path d="M251 71 H314" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="320" y="55" width="59" height="33" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="349" y="78" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">101</text>
+<path d="M379 71 H442" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="448" y="55" width="59" height="33" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="477" y="78" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">110</text>
+<path d="M507 71 H570" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="576" y="55" width="59" height="33" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="605" y="78" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">111</text>
+<path d="M635 71 H672 V115 H39 V71 H61" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="112" y="166" width="57" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="141" y="190" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">001</text>
+<rect x="335" y="166" width="57" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="364" y="190" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">000</text>
+<rect x="558" y="166" width="57" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="587" y="190" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">010</text>
+<path d="M170 183 H330" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M558 183 H395" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M347 166 V142 H380 V162" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="360" y="237" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">000 has a self-loop; 001 and 010 do not enter the five-state cycle.</text>
+</svg>
