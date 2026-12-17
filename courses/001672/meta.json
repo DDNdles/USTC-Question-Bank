@@ -5,7 +5,7 @@
   "name_en": "Analysis IV",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中科大中法班分析 IV，涵盖概率极限定理与常微分方程；期末原卷及考前问题分来源计数。",
+  "description": "中科大中法班分析 IV，涵盖测度与积分、概率极限定理及常微分方程；期中/期末与考前问题分来源计数。",
   "batches": [
     {
       "id": "analyse4_2023_final",
@@ -30,36 +30,49 @@
       "count": 4,
       "rights": "third_party_exam",
       "description": "2021–2022学年期末原卷，卷首日号误印；30个原编号（含1个设定项），两个同题定理引用既有。"
+    },
+    {
+      "id": "analyse4_2024_final",
+      "count": 4,
+      "rights": "third_party_exam",
+      "description": "2023–2024 学年期末原卷，2024-07-05，30个原作答项中四条课程定理复用，余26项归4组。"
+    },
+    {
+      "id": "analyse4_2024_partial",
+      "count": 4,
+      "rights": "third_party_exam",
+      "description": "教师2026页面给作示例的2024-05-22实考小测，22个原编号归4组，不是2026考题。"
     }
   ],
   "known_notes": [
     "不是数学分析 A3/B3 的别名，按也西书架的中法班课号 001672 归档。",
-    "已逐项核对 2020–2021、2021–2022、2022–2023 三份期末与 2022–2023 考前清单；其他索引来源见 COVERAGE.md。",
+    "已逐项核对 2020–21 至 2023–24 的四份期末、2024-05-22 原小测、2022–23 考前清单；其他索引来源见 COVERAGE.md。",
     "仅独立数学重述、推导与自画相图；不转载原始 PDF、发行方题面或教师答案文本。"
   ],
   "stats": {
-    "total": 30,
+    "total": 38,
     "quarantined": 0,
-    "taxonomy_nodes": 2,
+    "taxonomy_nodes": 3,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 30
+      "ai": 38
     },
     "by_type": {
-      "solve": 30
+      "solve": 38
     },
     "by_difficulty": {
       "1": 0,
       "2": 7,
-      "3": 15,
-      "4": 5,
-      "5": 3
+      "3": 17,
+      "4": 7,
+      "5": 7
     },
     "exam_years": [
       2021,
       2022,
-      2023
+      2023,
+      2024
     ]
   },
   "files": {
@@ -67,7 +80,7 @@
     "taxonomy": "courses/001672/taxonomy.json"
   },
   "sha256": {
-    "questions": "0a6c9735b4076954ec4e7f1a1e3a2b7cf6cff7a5141e20a65a08e1999c649ad6",
-    "taxonomy": "bfedf503d9c752f9686888aca5f9f4bdbc71ed825ec1c04c5ac3c9d6dbbc1904"
+    "questions": "ffa130aabbb548a92f3ca85bbe44a715d01dcd95a89a64dda31b40b3d29729c3",
+    "taxonomy": "9e4f7c18df7f42d91c8ea8bd63d59d09ea3e735c05eb12d8c4617e0fcca6e740"
   }
 }
