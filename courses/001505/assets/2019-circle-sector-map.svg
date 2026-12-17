@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="296" viewBox="0 0 960 296" role="img" aria-labelledby="title desc"><title id="title">Conformal map of the intersecting-circle domain</title><desc id="desc">From left: circular lune, sector between angles pi/6 and pi/2, left half-plane, open unit disk. Marked interior point is mapped to zero with positive derivative.</desc><rect width="960" height="296" fill="white" />
+<g transform="translate(115,145)">
+<text x="0" y="-109" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#142b41">1   z</text>
+<rect x="-84" y="-82" width="168" height="160" rx="3" fill="#f8fafb" stroke="#b5bec5" />
+<path d="M-32 55 A64 64 0 1 1 32 55 A32 32 0 0 0 -32 55Z" fill="#dbf4ee" stroke="#137464" stroke-width="2" /><path d="M-82 55H82" stroke="#8c9da5" fill="none" stroke-width="1" /><path d="M0 -81V77" stroke="#8c9da5" fill="none" stroke-width="1" /><circle cx="0" cy="0" r="4.6" fill="#bd490e" stroke="white" stroke-width="1.1" />
+<text x="0" y="102" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#142b41">|z| &gt; 1,  |z−√3i| &lt; 2</text>
+<text x="0" y="127" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#142b41">●  √3i</text>
+</g>
+<path d="M220 145h26m-7 -5 7 5-7 5" fill="none" stroke="#405a6b" stroke-width="2" />
+<g transform="translate(355,145)">
+<text x="0" y="-109" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#142b41">2   W</text>
+<rect x="-84" y="-82" width="168" height="160" rx="3" fill="#f8fafb" stroke="#b5bec5" />
+<path d="M-48 55V-82H84V-21.21Z" fill="#dbf4ee" /><path d="M-82 55H82" stroke="#8c9da5" fill="none" stroke-width="1" /><path d="M-48 -81V77" stroke="#8c9da5" fill="none" stroke-width="1" /><path d="M-48 -82V55L84 -21.21" stroke="#137464" fill="none" stroke-width="2" /><circle cx="-28" cy="20" r="4.6" fill="#bd490e" stroke="white" stroke-width="1.1" />
+<text x="0" y="102" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#142b41">π/6 &lt; arg W &lt; π/2</text>
+<text x="0" y="127" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#142b41">●  exp(iπ/3)</text>
+</g>
+<path d="M460 145h26m-7 -5 7 5-7 5" fill="none" stroke="#405a6b" stroke-width="2" />
+<g transform="translate(595,145)">
+<text x="0" y="-109" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#142b41">3   ζ = W³</text>
+<rect x="-84" y="-82" width="168" height="160" rx="3" fill="#f8fafb" stroke="#b5bec5" />
+<path d="M-84 -82H0V78H-84Z" fill="#dbf4ee" /><path d="M-82 0H82" stroke="#8c9da5" fill="none" stroke-width="1" /><path d="M0 -81V77" stroke="#8c9da5" fill="none" stroke-width="1" /><path d="M0 -82V78" stroke="#137464" fill="none" stroke-width="2" /><circle cx="-40" cy="0" r="4.6" fill="#bd490e" stroke="white" stroke-width="1.1" />
+<text x="0" y="102" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#142b41">Re ζ &lt; 0</text>
+<text x="0" y="127" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#142b41">●  −1</text>
+</g>
+<path d="M700 145h26m-7 -5 7 5-7 5" fill="none" stroke="#405a6b" stroke-width="2" />
+<g transform="translate(835,145)">
+<text x="0" y="-109" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#142b41">4   w</text>
+<rect x="-84" y="-82" width="168" height="160" rx="3" fill="#f8fafb" stroke="#b5bec5" />
+<circle r="54" fill="#dbf4ee" stroke="#137464" stroke-width="2.2" />
+<path d="M-82 0L82 0" fill="none" stroke="#8c9da5" stroke-width="1" />
+<path d="M0 -81L0 77" fill="none" stroke="#8c9da5" stroke-width="1" />
+<circle cx="0" cy="0" r="4.6" fill="#bd490e" stroke="white" stroke-width="1.1" />
+<text x="0" y="102" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#142b41">|w| &lt; 1</text>
+<text x="0" y="127" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#142b41">●  0</text>
+</g>
+</svg>

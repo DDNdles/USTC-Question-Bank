@@ -384,7 +384,7 @@ class TestQuestionBank(unittest.TestCase):
             ("PHYS1001B", 145, 145),
             ("PHYS1002B", 30, 30),
             ("PHYS1004H", 37, 37),
-            ("PHYS1004C", 90, 90),
+            ("PHYS1004C", 86, 86),
             ("PHYS1004B", 61, 61),
             ("PHYS1001H", 14, 14),
             ("019161", 4, 4),
@@ -439,6 +439,14 @@ class TestQuestionBank(unittest.TestCase):
         # problem. Keep one diagram per original question and every subpart.
         import hashlib
         import xml.etree.ElementTree as ET
+
+        coax = self.bank.get("PHYS1004C-exam-2023f-m-15")
+        self.assertEqual(len(coax.stem_figures), 1)
+        self.assertIn("25 分", coax.stem_md)
+        self.assertNotIn("接七", coax.stem_md)
+        for part in range(1, 6):
+            self.assertIn(f"（{part}）", coax.stem_md)
+            self.assertIn(f"（{part}）", coax.answer_md)
 
         for course, prefix in [("PHYS1004B", "f"), ("PHYS1004C", "f2"), ("PHYS1004C", "f")]:
             bank = self.bank[course]
