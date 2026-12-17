@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34969,
+    "questions": 34959,
     "quarantined": 247,
     "by_origin": {
-      "official": 18100,
+      "official": 18083,
       "community": 3445,
-      "ai": 13424
+      "ai": 13431
     }
   },
   "courses": [
@@ -1340,9 +1340,9 @@
       "total": 681,
       "quarantined": 8,
       "by_origin": {
-        "official": 620,
+        "official": 603,
         "community": 0,
-        "ai": 61
+        "ai": 78
       },
       "exam_years": [
         2022
@@ -1353,9 +1353,9 @@
         "meta": "courses/MARX1013/meta.json"
       },
       "sha256": {
-        "questions": "f92f22fe8065debacd909d9b315275a0ce3ef0990cd45e9ce647572474dc68b4",
+        "questions": "e6cf03b4f8b4bea10a762840b2b0f21db433f2949619251639beebd73ccb2360",
         "taxonomy": "ecef5f1bb033a580543ad199468bbe0ab15f33666ba086c716251c13728e9935",
-        "meta": "e0332d7d4a8e8803cbc9054cceadda19aa8666262121d35b49dae39020d84d97"
+        "meta": "d9d03f372bb27e345bf51ba51035808a2c2931c9c3b97c05d7a93c96af6b8303"
       }
     },
     {
@@ -1725,12 +1725,12 @@
       "name_en": "Real Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 231,
+      "total": 228,
       "quarantined": 3,
       "by_origin": {
         "official": 40,
         "community": 0,
-        "ai": 191
+        "ai": 188
       },
       "exam_years": [
         2015,
@@ -1751,9 +1751,9 @@
         "meta": "courses/MATH3002/meta.json"
       },
       "sha256": {
-        "questions": "522676d9aa2277efa4266e04fcc472028f09289986fa498a7246ab96af771419",
+        "questions": "0cd2d896ba0741856688b49316c8947f0176ea7d8023a4f2009d98dd669c4a27",
         "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7",
-        "meta": "b98905d9c52cc45d92b7dbf04ec2ac91f879df07b27e4c4a3649036b10bded44"
+        "meta": "e00e6d1ec04867b0a1cb432d69f6df8d3bbd0b774395d4a8daa0720803390a7d"
       }
     },
     {
@@ -3072,23 +3072,25 @@
       "name_en": "Foundations of Celestial Mechanics and Astrometry",
       "department": "物理学院",
       "category": "professional",
-      "total": 13,
+      "total": 6,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 13
+        "ai": 6
       },
-      "exam_years": [],
+      "exam_years": [
+        2026
+      ],
       "paths": {
         "meta": "courses/022169/meta.json",
         "taxonomy": "courses/022169/taxonomy.json",
         "questions": "courses/022169/questions.jsonl"
       },
       "sha256": {
-        "meta": "c752b2639ae73d5ae7970e13a064e6a1f1c368624e28ae284e5a2cfcf9ec7e38",
+        "meta": "6b1ae2ebdbab53927bc5f39b0f9a0dcaf7d06ab05b4f8f8e9f6319f05a56b10c",
         "taxonomy": "b1766b46f01e3510f868953bfa88d1c3e0fe7d599d2712287f0474cc5ed2001d",
-        "questions": "a63d33808a6d9312bda1757e2ec22126c9fbe20ef5e1be53ca87f17d0db96a4b"
+        "questions": "01ebf3b20ab136d7a95faff2c05a679b373d54d18653dc8cb1aadd5de2662071"
       }
     },
     {

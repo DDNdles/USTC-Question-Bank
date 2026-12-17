@@ -423,7 +423,7 @@ class TestQuestionBank(unittest.TestCase):
             ("002001", 19, 19),
             ("004040", 2, 2),
             ("006174", 55, 53),
-            ("022169", 5, 5),
+            ("022169", 2, 2),
             ("022166", 3, 3),
         ]:
             cb = self.bank[code_check]
