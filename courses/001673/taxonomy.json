@@ -134,6 +134,34 @@
       "level": 2,
       "name": "挠群与可除群",
       "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules.finite",
+      "parent_id": "alg4.modules",
+      "level": 2,
+      "name": "有限生成模与有限代数",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules.noether",
+      "parent_id": "alg4.modules",
+      "level": 2,
+      "name": "Noether 与 Artin 模",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules.tensor",
+      "parent_id": "alg4.modules",
+      "level": 2,
+      "name": "张量积与标量扩张",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.rings.localization",
+      "parent_id": "alg4.rings",
+      "level": 2,
+      "name": "局部化与局部判别",
+      "chapter_ref": null
     }
   ]
 }
