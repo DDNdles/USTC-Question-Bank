@@ -551,3 +551,19 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_t
 | [Additional 9](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-10) | 1 | `229001-levin4-graph22-add-09` | 保留题目要求的顶点数最小反例、删叶后复染。旧 `229001-tb-open-13` 用根距奇偶证同结论，但不替代指定证明法。 |
 
 本批9个正式原号、21个可答目标；5新（15目标）加4整复（6目标）。作者网页及固定PDF的相同原号只计一次。Additional 10–16 不混入。
+
+## Levin 4e §2.2 Trees：Additional Exercises 10–16
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_trees.html)及[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=147) p.147–148（印页127–128）此七个原号的客观数学条件及方法相同；网页另有部分提示，不增题。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文数学转述、解法和编排为改动，不分发原文或组件；非代码MIT、非科大试卷。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 10](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-11) | 4 | `229001-levin4-graph22-add-10` | 按四个原列小题，逐点列有根关系、核换根时孩子数和孙辈数、给非根点通式和另一树例；原图只独立记边。 |
+| [Additional 11](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-12) | 1 | `229001-levin4-graph22-add-11` | 两祖先在根到共同后代的同一路上，按先后即得；采用作者包含自身的后代定义。 |
+| [Additional 12](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-13) | 3 | `229001-levin4-graph22-add-12` | 同一四点完全图给路径与星两个反例；边数相同是 `011040-eng-source-2-05` 的树边数特用，但不能覆盖另两问。 |
+| [Additional 13](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-14) | 3 | `229001-levin4-graph22-add-13` | 边表重述原图，左三选乘右八选找全24棵，并给六个同构类的证明、边集见证及分组计数。 |
+| [Additional 14](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-15) | 1 | `229001-exam-2023f-f-05`（整复） | 取七边的简单圈 $C_7$，是旧证的唯一圈情形；从唯一圈删任一条边仍连通无圈，得到7个互异生成树。反过来，任何生成树须有6条边，故恰好遗漏这7边之一，无其他。 |
+| [Additional 15](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-16) | 1 | `229001-levin4-graph22-add-15` | 用任一额外边把原图的一棵生成树扩成单圈子图，沿圈至少有三种删边结果；旧 `229001-exam-2023f-f-05` 只给单圈工具，不代替在任意非树连通图中的构造。 |
+| [Additional 16](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-17) | 2 | `229001-levin4-graph22-add-16` | 连通口径下，必选边当且仅当桥；圈图无桥，三角形接一叶恰一桥。若原图非连通则无生成树，不能混淆这一定义所指的实际存在。 |
+
+本批7个正式原号、15个可答目标；6新（14目标）加1整复（1目标）。作者网页与固定PDF的相同原号只计一次。结合此前覆盖的 Preview、客观 Reading、双版本 Practice、Additional 1–9，本节正式可答范围至此核齐：25个原号、70个核对目标，其中14新记录、11完整复用（Practice同号两版的客观选项各解，原号只算一次；个人开放提问和正文随文检查另列）。这不是全书覆盖。
