@@ -5,7 +5,7 @@
   "name_en": "Stochastic Processes A",
   "department": "统计与金融系",
   "category": "professional",
-  "description": "随机过程 A 试题选编，覆盖泊松与更新过程、分枝过程、马尔可夫链、布朗运动和鞅。",
+  "description": "随机过程 A 两套 2017 春季公开卷的逐题覆盖；同题关联既有条目，详情见 COVERAGE.md。",
   "stats": {
     "total": 19,
     "quarantined": 0,
@@ -35,28 +35,27 @@
     {
       "id": "stoch_a_2017s_final",
       "rights": "third_party_exam",
-      "description": "2017-06-12 春季期末，去重后 12 组。",
+      "description": "2017-06-12 春季期末（卷面半开卷），12 条独立记录；二、三沿用既有题与对账补解。",
       "count": 12
     },
     {
       "id": "stoch_a_2017s_mid",
       "rights": "third_party_exam",
-      "description": "2017-05-08 春季期中，去重后 7 组。",
+      "description": "2017-05-08 春季期中，7 条独立记录；其余同题及解释按题号对账。",
       "count": 7
     }
   ],
   "known_notes": [
-    "据也西书架用 017131 归档，和随机过程B、017129 实用随机过程、MATH3006 应用随机过程为独立课程。",
-    "两套原卷各两页；保留题次，选择题改为直接论证或计算，题面独立重述。",
-    "期中卫星模型明确区分并行补位与单服务通道。",
-    "为避免重复，期末一.1 仅录第一空，二和三未重录；期中一.1、2、4、5、6、7 不重录，五仅录长期分布。相关题在 017144（其中骰子题明确标为 A 卷，其他有同型题）。"
+    "也西仅收录该课程两套公开卷，每套两页。按 017131 归档，与随机过程 B、017129 实用随机过程、MATH3006 应用随机过程区别。",
+    "两份卷的 27 题组与 45 个计明确填空的作答项均逐项对账；8 组引用既有题，其中期末二、期中一.6 的完整说明见 COVERAGE.md。",
+    "期中五按并行补位与单服务通道分别求生灭链及长期分布，条件未明确处不猜原意。仅数学重述和独立解，不转载扫描、原选项、版式或原解答。"
   ],
   "files": {
     "questions": "courses/017131/questions.jsonl",
     "taxonomy": "courses/017131/taxonomy.json"
   },
   "sha256": {
-    "questions": "cd86fa7ec7b1146da768cc23b9f35477b58b9e994cb2dacee7c22a9ee45cf7a0",
+    "questions": "a5726049dbf893a9ac32fdf8d44c81f525358ed30ceffeef50c63b0be86713e0",
     "taxonomy": "df5150ed3200da11e6a95488ca61e4247edd8de552ca4bdc9da6e1ef841fee1c"
   }
 }
