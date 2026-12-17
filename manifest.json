@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 35053,
-    "quarantined": 166,
+    "questions": 35052,
+    "quarantined": 167,
     "by_origin": {
-      "official": 19798,
-      "community": 2108,
-      "ai": 13147
+      "official": 19757,
+      "community": 2150,
+      "ai": 13145
     }
   },
   "courses": [
@@ -1287,11 +1287,11 @@
       "name_en": "Basic Principles of Marxism",
       "department": "马克思主义学院",
       "category": "common",
-      "total": 510,
-      "quarantined": 1,
+      "total": 511,
+      "quarantined": 2,
       "by_origin": {
-        "official": 433,
-        "community": 0,
+        "official": 392,
+        "community": 42,
         "ai": 77
       },
       "exam_years": [],
@@ -1301,9 +1301,9 @@
         "meta": "courses/MARX1011/meta.json"
       },
       "sha256": {
-        "questions": "e9223b74309dba479a634b7aac883816e900131796a0cc8a288df7391b6d3747",
+        "questions": "c04750ad22844a05e5944040a65abbebb32b84d16586feed676c647b6c71071b",
         "taxonomy": "067546b1fae52a3f94da1c1e9aaa1f31d2e443e856924f52eba540749d4d8e0f",
-        "meta": "fd30799b41212cc34d753399e5acb65f0391eefea40c7ed847efafb3dcd0d624"
+        "meta": "8d24469bef6a6fc61bb5e9b62ce069048cd2ae24fd6fd3223a28cc8c8b4051ed"
       }
     },
     {
@@ -1762,12 +1762,12 @@
       "name_en": "Probability Theory",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 241,
+      "total": 239,
       "quarantined": 2,
       "by_origin": {
         "official": 18,
         "community": 0,
-        "ai": 223
+        "ai": 221
       },
       "exam_years": [
         2013,
@@ -1789,9 +1789,9 @@
         "meta": "courses/MATH3007/meta.json"
       },
       "sha256": {
-        "questions": "460c0d2e030e9acf95f4658f280b76ceca4eddd814ba0ded75395faf87efdd8c",
+        "questions": "25eebc06fd4d9b106270054fd0e39cddb00e6fd36be13017669b11b21772b320",
         "taxonomy": "8bcbb167e8a45a6cbdb0de108504d8967f876c57452ed4e03339bd136536a8c5",
-        "meta": "9b98e8725bdcde08b7f14b685a705323292806840cd8a12462f48fc0b9146977"
+        "meta": "a94d2cfbaddad832bca0e5281ca66e8c8082cf16ef71d2a4621e1fdfcdc6eb99"
       }
     },
     {
