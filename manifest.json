@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 35002,
+    "questions": 34966,
     "quarantined": 223,
     "by_origin": {
-      "official": 19336,
-      "community": 2367,
-      "ai": 13299
+      "official": 19196,
+      "community": 2468,
+      "ai": 13302
     }
   },
   "courses": [
@@ -810,12 +810,12 @@
       "name_en": "Electromagnetism (C)",
       "department": "物理学院",
       "category": "common",
-      "total": 133,
+      "total": 129,
       "quarantined": 1,
       "by_origin": {
-        "official": 25,
+        "official": 18,
         "community": 33,
-        "ai": 75
+        "ai": 78
       },
       "exam_years": [
         2017,
@@ -831,9 +831,9 @@
         "meta": "courses/PHYS1004C/meta.json"
       },
       "sha256": {
-        "questions": "f14f1f7a5cfdc1d5df0e83f7fe6a424bff893ab3958064b8e2a1bac84c2be17c",
+        "questions": "94a3790ed97095773df03f66311ca8835862b3f61017b5fe003591f10a0466cb",
         "taxonomy": "fbee754f07cd08cd5f0ddfdd4c8f312dcf17ba76de258fad058114043406329b",
-        "meta": "12fd1103aa18181343ab5106ca15cd26644e77225aa0d3dd5d7cd029ed79de1c"
+        "meta": "d11f0ff75818be2585a664247d7ea15c513b07d63c00865ebf346245f4332e3a"
       }
     },
     {
@@ -1066,8 +1066,8 @@
       "total": 1227,
       "quarantined": 3,
       "by_origin": {
-        "official": 1140,
-        "community": 60,
+        "official": 1039,
+        "community": 161,
         "ai": 27
       },
       "exam_years": [
@@ -1081,9 +1081,9 @@
         "meta": "courses/MARX1012/meta.json"
       },
       "sha256": {
-        "questions": "990ca8dcde38e23419e82e4bbde152e059bd4e1e78bf0edd0c39d36eaf944bbb",
+        "questions": "b38f4a3af11c682ef27297d2c8b4fcef9bd2c2aa64949afae7f425fbc103731e",
         "taxonomy": "03db05ace11fc72ca97e50ac6f8a29e47b0a57a3a47a58490de03a467eab872e",
-        "meta": "9eb3154dcbb4c6f9831df5b7b51d471920e8ff6cc5c2e3ba1fef2135da5d5419"
+        "meta": "0c80e6bf891d709863accdfd0143e489467ec0f4e1aaaf86fb1bee75060916ef"
       }
     },
     {
@@ -2283,10 +2283,10 @@
       "name_en": "Topology",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 187,
+      "total": 155,
       "quarantined": 0,
       "by_origin": {
-        "official": 40,
+        "official": 8,
         "community": 0,
         "ai": 147
       },
@@ -2304,9 +2304,9 @@
         "meta": "courses/MATH3003/meta.json"
       },
       "sha256": {
-        "questions": "033d154ea47d1705fa943cf71b0a9ac5d20789479d3d68c4c786633fc89e1442",
+        "questions": "55feafbab11512e22502a832764dd069b600423ba8e142091e16f572995e4161",
         "taxonomy": "6032df0f4ecc87e7f7c3edf355b60626c6fd09641e89fd063d3b96389ec8c4dc",
-        "meta": "816731440cb89085bf32595e9bd9d96624c2aa06c374400c126f438a77339117"
+        "meta": "6a582720b5b7f4af2cb89ef716bedc3995e8693103159794d4316915fc503acf"
       }
     },
     {

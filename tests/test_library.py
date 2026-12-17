@@ -384,7 +384,7 @@ class TestQuestionBank(unittest.TestCase):
             ("PHYS1001B", 145, 145),
             ("PHYS1002B", 30, 30),
             ("PHYS1004H", 37, 37),
-            ("PHYS1004C", 83, 83),
+            ("PHYS1004C", 80, 80),
             ("PHYS1004B", 61, 61),
             ("PHYS1001H", 14, 14),
             ("019161", 4, 4),
@@ -439,6 +439,10 @@ class TestQuestionBank(unittest.TestCase):
         # problem. Keep one diagram per original question and every subpart.
         import hashlib
         import xml.etree.ElementTree as ET
+
+        loop = self.bank.get("PHYS1004C-exam-2017s-f-05")
+        self.assertIn(r"a/\sqrt7", loop.answer_md)
+        self.assertIn("small loop: S, r", pathlib.Path(self.bank["PHYS1004C"].resolve_asset(loop.stem_figures[0].path)).read_text(encoding="utf-8"))
 
         for first in (1, 4, 7):
             item = self.bank.get(f"PHYS1004C-exam-2018s-f-{first:02d}")
