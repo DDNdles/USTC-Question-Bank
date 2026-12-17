@@ -18,33 +18,47 @@
       "count": 9,
       "rights": "third_party_notes",
       "description": "2022–2023 考前课程问题14号逐项映射；新增9条，5号交叉引用该学年正式卷的4条对应记录。"
+    },
+    {
+      "id": "analyse4_2021_final",
+      "count": 6,
+      "rights": "third_party_exam",
+      "description": "2020–2021学年期末原卷，卷首2021-07-13；32个原作答项，其中两条课程定理交叉复用。"
+    },
+    {
+      "id": "analyse4_2022_final",
+      "count": 4,
+      "rights": "third_party_exam",
+      "description": "2021–2022学年期末原卷，卷首日号误印；30个原编号（含1个设定项），两个同题定理引用既有。"
     }
   ],
   "known_notes": [
     "不是数学分析 A3/B3 的别名，按也西书架的中法班课号 001672 归档。",
-    "本批完成 2022–2023 正式卷与该学年考前问题（课题交叉引用），其他索引来源的核查状态见 COVERAGE.md。",
+    "已逐项核对 2020–2021、2021–2022、2022–2023 三份期末与 2022–2023 考前清单；其他索引来源见 COVERAGE.md。",
     "仅独立数学重述、推导与自画相图；不转载原始 PDF、发行方题面或教师答案文本。"
   ],
   "stats": {
-    "total": 20,
+    "total": 30,
     "quarantined": 0,
     "taxonomy_nodes": 2,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 20
+      "ai": 30
     },
     "by_type": {
-      "solve": 20
+      "solve": 30
     },
     "by_difficulty": {
       "1": 0,
-      "2": 6,
-      "3": 11,
-      "4": 2,
-      "5": 1
+      "2": 7,
+      "3": 15,
+      "4": 5,
+      "5": 3
     },
     "exam_years": [
+      2021,
+      2022,
       2023
     ]
   },
@@ -53,7 +67,7 @@
     "taxonomy": "courses/001672/taxonomy.json"
   },
   "sha256": {
-    "questions": "400ae3d807b81983e1b060a498bb049cba52c799f3fe93289ad1a3b256ec8e21",
+    "questions": "0a6c9735b4076954ec4e7f1a1e3a2b7cf6cff7a5141e20a65a08e1999c649ad6",
     "taxonomy": "bfedf503d9c752f9686888aca5f9f4bdbc71ed825ec1c04c5ac3c9d6dbbc1904"
   }
 }
