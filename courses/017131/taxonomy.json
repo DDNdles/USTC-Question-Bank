@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "course_code": "017131",
+  "nodes": [
+    {
+      "id": "sta.pp",
+      "parent_id": null,
+      "level": 1,
+      "name": "泊松过程与更新",
+      "chapter_ref": null
+    },
+    {
+      "id": "sta.mc",
+      "parent_id": null,
+      "level": 1,
+      "name": "离散马尔可夫链",
+      "chapter_ref": null
+    },
+    {
+      "id": "sta.ct",
+      "parent_id": null,
+      "level": 1,
+      "name": "连续时间马尔可夫链",
+      "chapter_ref": null
+    },
+    {
+      "id": "sta.bm",
+      "parent_id": null,
+      "level": 1,
+      "name": "布朗运动与鞅",
+      "chapter_ref": null
+    },
+    {
+      "id": "sta.gf",
+      "parent_id": null,
+      "level": 1,
+      "name": "母函数与分枝过程",
+      "chapter_ref": null
+    }
+  ]
+}
