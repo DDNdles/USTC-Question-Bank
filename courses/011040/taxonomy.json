@@ -71,6 +71,76 @@
       "level": 2,
       "name": "生成树计数",
       "chapter_ref": null
+    },
+    {
+      "id": "gt.tree.alg",
+      "parent_id": "gt.tree",
+      "level": 2,
+      "name": "最小生成树与度量近似",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.alg",
+      "parent_id": null,
+      "level": 1,
+      "name": "图论算法、结构与应用",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.alg.huff",
+      "parent_id": "gt.alg",
+      "level": 2,
+      "name": "Huffman 编码",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.alg.shortest",
+      "parent_id": "gt.alg",
+      "level": 2,
+      "name": "最短路径",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.alg.match",
+      "parent_id": "gt.alg",
+      "level": 2,
+      "name": "二分图匹配",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.alg.flow",
+      "parent_id": "gt.alg",
+      "level": 2,
+      "name": "网络流与割",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.alg.sched",
+      "parent_id": "gt.alg",
+      "level": 2,
+      "name": "排课和边着色",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.alg.tourn",
+      "parent_id": "gt.alg",
+      "level": 2,
+      "name": "竞赛图",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.alg.planar",
+      "parent_id": "gt.alg",
+      "level": 2,
+      "name": "平面嵌入与图着色",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.alg.matrix",
+      "parent_id": "gt.alg",
+      "level": 2,
+      "name": "关联矩阵与圈空间",
+      "chapter_ref": null
     }
   ]
 }
