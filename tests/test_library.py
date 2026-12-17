@@ -265,7 +265,10 @@ class TestQuestionBank(unittest.TestCase):
         q_xg = self.bank.get("MARX1014-exam-2022f-f-01")
         self.assertEqual(q_xg.course_code, "MARX1014")
         self.assertEqual(q_xg.answer_origin, "ai")
-        self.assertEqual(q_xg.source_year, 2022)
+        self.assertIsNone(q_xg.source_year)
+        self.assertIn("2023期末题", q_xg.source_ref)
+        self.assertIn("2022秋", q_xg.source_ref)
+        self.assertIn("8选4", q_xg.source_ref)
 
         q_ed = self.bank.get("009501-mock-01")
         self.assertEqual(q_ed.course_code, "009501")

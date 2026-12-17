@@ -11,9 +11,9 @@
     "quarantined": 1,
     "taxonomy_nodes": 48,
     "by_origin": {
-      "official": 212,
-      "community": 0,
-      "ai": 73
+      "official": 196,
+      "community": 1,
+      "ai": 88
     },
     "by_type": {
       "blank": 15,
@@ -26,9 +26,7 @@
       "4": 52,
       "5": 0
     },
-    "exam_years": [
-      2022
-    ]
+    "exam_years": []
   },
   "batches": [
     {
@@ -53,7 +51,7 @@
     "taxonomy": "courses/MARX1014/taxonomy.json"
   },
   "sha256": {
-    "questions": "4dbf9a99470b9b22dbcda96edabf56101ceff7c455cb8751d137dbdcd6086fcc",
+    "questions": "86b66e1536243d77bf0dc35901068f1a55d025dcb4466fd6f0bfcbf60dbf98f9",
     "taxonomy": "ce9c284dbefbddc5de6ed7ee3ea3d0a41f81e4951fc93dc4ea90a3e949c13553"
   }
 }
