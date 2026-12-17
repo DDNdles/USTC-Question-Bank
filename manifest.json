@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34663,
+    "questions": 34680,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12751
+      "ai": 12768
     }
   },
   "courses": [
@@ -3924,12 +3924,12 @@
       "name_en": "Computer Graphics",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 20,
+      "total": 37,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 20
+        "ai": 37
       },
       "exam_years": [
         2025
@@ -3940,9 +3940,9 @@
         "meta": "courses/001065/meta.json"
       },
       "sha256": {
-        "questions": "e94642a0d477d5924da7c36008053113e11c0b8681f71c2b4635bb3173bb22cc",
+        "questions": "d103a25da841ac9867b9db4c4d87eb4646c491e3092f801b82511c4419ad88a8",
         "taxonomy": "b6ad332553011f37a75d856a548f394f497d8930e41f2091dc151fa0aa3988c6",
-        "meta": "660d48fe5c102665775dfce843c35aa2fbc5ec35ed9560ce7f4cf970f9dc3194"
+        "meta": "a14fd49adb27af64aa6accb53181f6ed8696287aa1a12e013c1cc5ba70d01e14"
       }
     },
     {

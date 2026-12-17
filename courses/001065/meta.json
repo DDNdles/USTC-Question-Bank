@@ -5,24 +5,24 @@
   "name_en": "Computer Graphics",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "计算机图形学试题选编，覆盖图形流水线、几何处理、光照与物理模拟。",
+  "description": "计算机图形学 2025 期末与 2020/2025 课程作业；试题、开放题及项目算法问答区分，逐项目见 COVERAGE.md。",
   "stats": {
-    "total": 20,
+    "total": 37,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 20
+      "ai": 37
     },
     "by_type": {
       "blank": 8,
-      "solve": 12
+      "solve": 29
     },
     "by_difficulty": {
       "1": 7,
       "2": 6,
-      "3": 6,
+      "3": 23,
       "4": 1,
       "5": 0
     },
@@ -34,20 +34,33 @@
     {
       "id": "graphics_2025s_final",
       "rights": "third_party_exam",
-      "description": "也西书架收录的 2024–2025 学年春季期末，客观知识与技术问答共 20 题。",
-      "count": 20
+      "description": "2024–2025 春季期末，20 技术题和 1 开放反思；未将反思写成唯一标答。",
+      "count": 21
+    },
+    {
+      "id": "graphics_2025_coursework_math",
+      "rights": "third_party_notes",
+      "description": "2025公开课程任务的独立算法解，区分必做、任选路线及选做；不是考试。",
+      "count": 12
+    },
+    {
+      "id": "graphics_2020_coursework_math",
+      "rights": "third_party_notes",
+      "description": "2020公开课程任务中未被2025同类记录覆盖的独立算法解；公共任务链接对账。",
+      "count": 4
     }
   ],
   "known_notes": [
-    "按也西书架课程号 001065 归档；题目用独立表述，未附原卷或答案。",
-    "卷末课程体会与意见题不属于可统一核验的技术题，未收录。"
+    "2025期末21个题号全部登记；课程反思仅给写作思路、不编造考生经历。",
+    "2025作业0–10、2020作业0–9仅记独立算法问题，并区分必做/任选/选做。项目验证为算法检验，不假装已运行框架或已提交项目。",
+    "2020仓库根有MIT，不替第三方教学素材、学生报告等发放许可；2025无已确认的全仓复用授权。未转载素材、原文、框架代码、提交或教师评测。"
   ],
   "files": {
     "questions": "courses/001065/questions.jsonl",
     "taxonomy": "courses/001065/taxonomy.json"
   },
   "sha256": {
-    "questions": "e94642a0d477d5924da7c36008053113e11c0b8681f71c2b4635bb3173bb22cc",
+    "questions": "d103a25da841ac9867b9db4c4d87eb4646c491e3092f801b82511c4419ad88a8",
     "taxonomy": "b6ad332553011f37a75d856a548f394f497d8930e41f2091dc151fa0aa3988c6"
   }
 }
