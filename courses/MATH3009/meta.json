@@ -7,24 +7,24 @@
   "category": "professional",
   "description": "中国科学技术大学《微分几何》（课号 MATH3009）结构化题库，收录 2017–2025 秋17 套期中/期末真题（含 H 班与普通班，198 题）以及微分几何习题课讲义与黄天一助教习题课（299 题）共 497 题，其中 347 题附原卷或讲义参考解答（origin=official）、150 题由模型独立求解与推导。",
   "stats": {
-    "total": 491,
+    "total": 471,
     "quarantined": 2,
     "taxonomy_nodes": 38,
     "by_origin": {
       "official": 347,
       "community": 0,
-      "ai": 144
+      "ai": 124
     },
     "by_type": {
       "blank": 8,
-      "proof": 303,
-      "solve": 180
+      "proof": 294,
+      "solve": 169
     },
     "by_difficulty": {
       "1": 11,
-      "2": 79,
-      "3": 211,
-      "4": 177,
+      "2": 77,
+      "3": 195,
+      "4": 175,
       "5": 13
     },
     "exam_years": [
@@ -41,7 +41,7 @@
   "batches": [
     {
       "id": "dg_exams",
-      "count": 192,
+      "count": 172,
       "rights": "third_party_exam",
       "description": "2017–2025 秋微分几何 17 套期中/期末真题（含 H 班与普通班，198 题）"
     },
@@ -61,7 +61,7 @@
     "taxonomy": "courses/MATH3009/taxonomy.json"
   },
   "sha256": {
-    "questions": "cf1c97fb2a97913e640926f0f67863c8bb548b879188ecb96133ab81daa0a8fb",
+    "questions": "ab53ad0829870f58c5e1842609235bd909f066997d1a9cd17f609bd0f0fad848",
     "taxonomy": "ada19ee35cd8f733afcdbf7a68a661a7d9595039afbe138534e9850d9a3ad964"
   }
 }

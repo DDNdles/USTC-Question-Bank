@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34930,
+    "questions": 34910,
     "quarantined": 294,
     "by_origin": {
-      "official": 17618,
+      "official": 17522,
       "community": 3488,
-      "ai": 13824
+      "ai": 13900
     }
   },
   "courses": [
@@ -1340,9 +1340,9 @@
       "total": 681,
       "quarantined": 57,
       "by_origin": {
-        "official": 178,
+        "official": 82,
         "community": 4,
-        "ai": 499
+        "ai": 595
       },
       "exam_years": [
         2022
@@ -1353,9 +1353,9 @@
         "meta": "courses/MARX1013/meta.json"
       },
       "sha256": {
-        "questions": "18925b24b1801dd8ecbb8326e6dfb23b4b71fb8668624f2215bb8553d01aa311",
+        "questions": "90cf7af1feddb6eb93d5daff6a3c3d64e1e593e9f59bd8a81d7b156ebb2930db",
         "taxonomy": "ecef5f1bb033a580543ad199468bbe0ab15f33666ba086c716251c13728e9935",
-        "meta": "0709da7bee7289aa8fcb7a3e8c1da2e066672031b401735a6e67bdaac8bae091"
+        "meta": "667f0f2014442ddd6f921c64bbb94d865de7853386d2e6541e8263fabf145444"
       }
     },
     {
@@ -2315,12 +2315,12 @@
       "name_en": "Differential Geometry",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 491,
+      "total": 471,
       "quarantined": 2,
       "by_origin": {
         "official": 347,
         "community": 0,
-        "ai": 144
+        "ai": 124
       },
       "exam_years": [
         2017,
@@ -2338,9 +2338,9 @@
         "meta": "courses/MATH3009/meta.json"
       },
       "sha256": {
-        "questions": "cf1c97fb2a97913e640926f0f67863c8bb548b879188ecb96133ab81daa0a8fb",
+        "questions": "ab53ad0829870f58c5e1842609235bd909f066997d1a9cd17f609bd0f0fad848",
         "taxonomy": "ada19ee35cd8f733afcdbf7a68a661a7d9595039afbe138534e9850d9a3ad964",
-        "meta": "c77b792d712a64b6296a4337c5e7cb8aced7bec3f1119ab4a462f520a85dbf4e"
+        "meta": "8cc59b39761ac9e6aa4c158a3a0c63cc1386dcc14a46b17ee4d4544965601ca4"
       }
     },
     {
@@ -4210,9 +4210,9 @@
         "meta": "courses/CS4012/meta.json"
       },
       "sha256": {
-        "questions": "154ebad9b7667728d082c305f3e34a2a586f45906aa370d2f507e82147898f22",
+        "questions": "d80694221dbcb7937602663638e49a286befd31d65c7fc9a71f372fd3294bd37",
         "taxonomy": "d473bbd52755bd71a25cc76258da23c94c2a2170b105be31be45f8e80cf2a7d9",
-        "meta": "9d93cc4b814c622abd3d2ffd0cba7726b7c436c3ae5b46f5e6149faaf6e1c8a9"
+        "meta": "afc9124b5c4d2e25b8c452c793e71b32d7ddd2f24280a676a3d13f0ab903342a"
       }
     }
   ]
