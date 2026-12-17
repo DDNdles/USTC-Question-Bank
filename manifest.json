@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34852,
+    "questions": 34889,
     "quarantined": 166,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12940
+      "ai": 12977
     }
   },
   "courses": [
@@ -3655,12 +3655,12 @@
       "name_en": "Graph Theory",
       "department": "计算机科学与技术学院",
       "category": "professional",
-      "total": 146,
+      "total": 183,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 146
+        "ai": 183
       },
       "exam_years": [
         2018,
@@ -3677,9 +3677,9 @@
         "meta": "courses/011040/meta.json"
       },
       "sha256": {
-        "questions": "fac0c6464203e9e31a14929ce0c814219725240684eff745d9b049620c248775",
+        "questions": "4e9244290fb08fa0e9d10c8d629c474efb859636ceb023341b18ca58f1879ae6",
         "taxonomy": "23538b3056f25d5bd76a1848fe6af3380d2fae42e21e97fa97c7cbf3c852e407",
-        "meta": "7a37493032321e2a8eb688624c1b1b9eb89c1b75f51e4f98c6b51ba8ed6fbf15"
+        "meta": "99d13fe698ba5f718cfbf4278022885e1a6c7e8cdb5203158a2284f8b55c2d8f"
       }
     },
     {
