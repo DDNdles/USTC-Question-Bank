@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="372" viewBox="0 0 730 372"><title>Edge order for two sampling clocks</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="365" y="20" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Edge order for two sampling clocks</text>
+<text x="37" y="59" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">CLK₁</text>
+<path d="M75 67 H110.29 V43 H145.59 V67 H180.88 V43 H216.18 V67 H251.47 V43 H286.76 V67 H322.06 V43 H357.35 V67 H392.65 V43 H427.94 V67 H463.24 V43 H498.53 V67 H533.82 V43 H569.12 V67 H604.41 V43 H639.71 V67 H681" stroke="#304952" stroke-width="2" fill="none"/>
+<text x="37" y="111" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">CLK₂</text>
+<path d="M75 119 H126.18 V95 H267.35 V119 H408.53 V95 H549.71 V119 H681" stroke="#9a532a" stroke-width="2" fill="none"/>
+<text x="37" y="163" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Q₀</text>
+<path d="M75 171 H126.18 V147 H408.53 V171 H681" stroke="#27786a" stroke-width="2" fill="none"/>
+<text x="37" y="215" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Q₁</text>
+<path d="M75 223 H180.88 V199 H463.24 V223 H681" stroke="#806799" stroke-width="2" fill="none"/>
+<text x="37" y="267" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Q₂</text>
+<path d="M75 275 H251.47 V251 H533.82 V275 H681" stroke="#384f78" stroke-width="2" fill="none"/>
+<text x="37" y="319" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Y</text>
+<path d="M75 303 H463.24 V327 H533.82 V303 H681" stroke="#3d7160" stroke-width="2" fill="none"/>
+</svg>

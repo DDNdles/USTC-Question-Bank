@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="235" viewBox="0 0 650 235"><title>Three-state buffer and pulled-down NOR node</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="325" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Functional reconstruction of the clipped CMOS diagram</text>
+<rect x="100" y="68" width="148" height="57" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="174" y="93" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">3-state buffer</text>
+<text x="174" y="113" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#152f42">enable = NOT C</text>
+<path d="M45 92 H100 M248 92 H325 V134 H425 M325 92 V182" stroke="#23445c" stroke-width="2" fill="none"/>
+<circle cx="325" cy="92" r="3.4" fill="#23445c"/>
+<text x="30" y="96" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">B</text>
+<text x="344" y="84" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">D</text>
+<text x="329" y="203" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">100 kΩ to GND</text>
+<rect x="425" y="83" width="104" height="66" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="477" y="122" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NOR</text>
+<text x="362" y="98" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">A</text>
+<path d="M379 94 H425 M529 116 H586" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="601" y="122" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">F</text>
+</svg>
