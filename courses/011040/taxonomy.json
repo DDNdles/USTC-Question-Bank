@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "course_code": "011040",
+  "nodes": [
+    {
+      "id": "gt.basic",
+      "parent_id": null,
+      "level": 1,
+      "name": "有限图的基本计数",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.basic.degree",
+      "parent_id": "gt.basic",
+      "level": 2,
+      "name": "度数、边数与握手引理",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.basic.bip",
+      "parent_id": "gt.basic",
+      "level": 2,
+      "name": "二分图",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.paths",
+      "parent_id": null,
+      "level": 1,
+      "name": "路径、圈与连通性",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.paths.cycle",
+      "parent_id": "gt.paths",
+      "level": 2,
+      "name": "圈的存在与长度",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.paths.path",
+      "parent_id": "gt.paths",
+      "level": 2,
+      "name": "路径与端点邻点",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.paths.conn",
+      "parent_id": "gt.paths",
+      "level": 2,
+      "name": "连通分量",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.tree",
+      "parent_id": null,
+      "level": 1,
+      "name": "树和生成树",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.tree.degree",
+      "parent_id": "gt.tree",
+      "level": 2,
+      "name": "树的度序列和叶子",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.tree.span",
+      "parent_id": "gt.tree",
+      "level": 2,
+      "name": "生成树计数",
+      "chapter_ref": null
+    }
+  ]
+}

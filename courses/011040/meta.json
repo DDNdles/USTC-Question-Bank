@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "code": "011040",
+  "name": "图论",
+  "name_en": "Graph Theory",
+  "department": "计算机科学与技术学院",
+  "category": "professional",
+  "description": "《图论》首批结构化练习：选录 13 道有完整数学题面的作业题，覆盖基本计数、连通性和生成树，配独立分步解答。未收录历年试卷。",
+  "stats": {
+    "total": 13,
+    "quarantined": 0,
+    "taxonomy_nodes": 10,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 13
+    },
+    "by_type": {
+      "proof": 11,
+      "solve": 2
+    },
+    "by_difficulty": {
+      "1": 2,
+      "2": 9,
+      "3": 2,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "gt_sakura_core_facts",
+      "count": 13,
+      "rights": "third_party_notes",
+      "description": "也西书架索引 sakura0423/USTC_Graph_Theory，Ch1–2 中题面完整且可独立重述的数学题。"
+    }
+  ],
+  "known_notes": [
+    "上游为同学作业整理，题面仅重述数学内容，不转录第三方试卷或课本正文；不使用上游解答或图。",
+    "依题号可回查源页；未收录其他章节、缺图题、条件不全题和授权未核实的试卷。"
+  ],
+  "files": {
+    "questions": "courses/011040/questions.jsonl",
+    "taxonomy": "courses/011040/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "3c2e149a0d40bae3c464bd62f0ed31a854b047995b03ab408185b5249f3d35ed",
+    "taxonomy": "3145e63fac57201d269f4a1be700c606d0ece40fb010d4798cc38ab86e087d8c"
+  }
+}
