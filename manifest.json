@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34967,
+    "questions": 34986,
     "quarantined": 226,
     "by_origin": {
       "official": 18796,
       "community": 2861,
-      "ai": 13310
+      "ai": 13329
     }
   },
   "courses": [
@@ -3769,14 +3769,18 @@
       "name_en": "Abstract Algebra (H)",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 3,
+      "total": 22,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 3
+        "ai": 22
       },
       "exam_years": [
+        2020,
+        2021,
+        2023,
+        2024,
         2025
       ],
       "paths": {
@@ -3785,9 +3789,9 @@
         "meta": "courses/001704/meta.json"
       },
       "sha256": {
-        "questions": "8290ded0a1373aabd5f1d40b8d66f0de3d69bdc649bbb98e9ee421494e91135a",
-        "taxonomy": "586fa5afc6b7f34f949fc049b8850a9e0325d928ead6509e932222358fdc8cdd",
-        "meta": "a53e38865f6ba062adc6c1726604bf814b62e0096a098eaf7ef8867f7b55ca8a"
+        "questions": "b28021c284607709ea3c6e28fa5151b0b60ab63b96c9af5e27958a249510c861",
+        "taxonomy": "ca8902a34eb7f95b866465220dfc33aa85b8bd8b953628a77f08dd71aee62026",
+        "meta": "e8c3fb415bc6af7a08fb5812677e065f7ae217bf7667234976c36bf9720e0de9"
       }
     },
     {

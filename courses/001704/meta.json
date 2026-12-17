@@ -5,40 +5,76 @@
   "name_en": "Abstract Algebra (H)",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "2025 春期末选题，涵盖群同态、域扩张及有限生成交换群。",
+  "description": "五个公开试卷文件、六场近世代数(H)考试，按 22 个原题组收录全部分问，并保留两份回忆版的身份。",
   "batches": [
     {
       "id": "algh_25s_final",
       "rights": "third_party_exam",
-      "description": "夜析导航索引之 2025 春季期末试卷选题",
+      "description": "2025 春期末原卷四个编号均已对账；保留原有第一至第三大题的记录。",
+      "count": 4
+    },
+    {
+      "id": "algh_24s_mid_recall",
+      "rights": "third_party_exam",
+      "description": "2024-05-12 期中回忆版，合订 PDF 第 1 页，原编号 1–4。",
+      "count": 4
+    },
+    {
+      "id": "algh_24s_final_recall",
+      "rights": "third_party_exam",
+      "description": "2024-06-22 期末回忆版，合订 PDF 第 2 页，原编号 5–8。",
+      "count": 4
+    },
+    {
+      "id": "algh_23s_final",
+      "rights": "third_party_exam",
+      "description": "2023 春期末原卷 I–III（5、4、2 个小问）。",
       "count": 3
+    },
+    {
+      "id": "algh_20s_final",
+      "rights": "third_party_exam",
+      "description": "2020 春期末 I–III（3、7、6 个小问），保留源稿的学生整理属性。",
+      "count": 3
+    },
+    {
+      "id": "algh_21_mid",
+      "rights": "third_party_exam",
+      "description": "2021 期中 I–IV，卷面未注明学期、索引未核定版别。",
+      "count": 4
     }
   ],
   "known_notes": [
-    "选录原卷第一、二、三大题；每条保留本大题的全部小问，未收入第四大题。",
-    "原卷无再分发许可，本库不收录原始文件、试卷原文、原图或已有解答。",
-    "第二题原提示的余弦符号有误，见题目质检说明。"
+    "2025 期末 I–IV 全覆盖；原先三个记录的 ID、题面和解答保持不变。",
+    "2024 文件第 1 页是 5 月 12 日期中回忆，第 2 页是 6 月 22 日期末回忆；分别建批并保留原编号 1–4 与 5–8。",
+    "2021 期中未注明学期，索引未核定版别。第 III 题处理等号与最小子域定义间的原印冲突。",
+    "未见公开试卷逐份再分发许可；仅保留原出处、独立数学重述与独立解答，不收原文件、原图、原文或他人解答。",
+    "跨课号相同记录及待核讲义在 COVERAGE.md 中对账，不计作五个公开试卷文件的新增题目。"
   ],
   "stats": {
-    "total": 3,
+    "total": 22,
     "quarantined": 0,
-    "taxonomy_nodes": 3,
+    "taxonomy_nodes": 5,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 3
+      "ai": 22
     },
     "by_type": {
-      "solve": 3
+      "solve": 22
     },
     "by_difficulty": {
       "1": 0,
-      "2": 1,
-      "3": 1,
-      "4": 1,
-      "5": 0
+      "2": 2,
+      "3": 6,
+      "4": 5,
+      "5": 9
     },
     "exam_years": [
+      2020,
+      2021,
+      2023,
+      2024,
       2025
     ]
   },
@@ -47,7 +83,7 @@
     "taxonomy": "courses/001704/taxonomy.json"
   },
   "sha256": {
-    "questions": "8290ded0a1373aabd5f1d40b8d66f0de3d69bdc649bbb98e9ee421494e91135a",
-    "taxonomy": "586fa5afc6b7f34f949fc049b8850a9e0325d928ead6509e932222358fdc8cdd"
+    "questions": "b28021c284607709ea3c6e28fa5151b0b60ab63b96c9af5e27958a249510c861",
+    "taxonomy": "ca8902a34eb7f95b866465220dfc33aa85b8bd8b953628a77f08dd71aee62026"
   }
 }
