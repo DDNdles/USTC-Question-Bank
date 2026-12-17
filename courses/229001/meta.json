@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 527,
+    "total": 535,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 259,
       "community": 0,
-      "ai": 268
+      "ai": 276
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 288
+      "solve": 296
     },
     "by_difficulty": {
       "1": 24,
-      "2": 161,
-      "3": 195,
+      "2": 167,
+      "3": 197,
       "4": 114,
       "5": 33
     },
@@ -107,6 +107,12 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §1.5 Proofs about Discrete Structures：Investigate、Preview Worksheet、客观 Reading 和 Practice，9条新解、1个原位复用，两原位保留各自条件及任务后合组。Additional 另计。派生CC BY-NC-SA 4.0。",
       "count": 9
+    },
+    {
+      "id": "dmath_levin4_structures_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §1.5 Additional Exercises 12原号26目标。8条新记录保9个原号（三/四分原号合行），3个原号精确复用。派生CC BY-NC-SA 4.0。",
+      "count": 8
     }
   ],
   "known_notes": [
@@ -118,14 +124,15 @@
     "本批作业三第1题以手核边表替代原图，最小生成树总权34；二第6题与四、五文件的文字/日期差异按原样注明。作业原号及跨课复用见 COVERAGE.md。",
     "Levin 第4版§1.3的明确客观阅读、Practice、Preview及Additional诸项已逐位对账；Reading 3为读者自主提问，不作固定解。§1.6的后续章末题尚属另批。",
     "Levin第4版§1.6 Chapter Review的11个原号按旧1–4及新5–11完整对应；这不表示第1章其他小节的所有题库资料已覆盖。",
-    "Levin 第4版 §1.4 Proofs 的明确任务分两批覆盖：Preview/Reading/Practice 已对账，Additional 22个原编号另分17新与5复覆盖；Reading最后是自由提问。未声称本书其他节或科大作业已齐。"
+    "Levin 第4版 §1.4 Proofs 的明确任务分两批覆盖：Preview/Reading/Practice 已对账，Additional 22个原编号另分17新与5复覆盖；Reading最后是自由提问。未声称本书其他节或科大作业已齐。",
+    "Levin 4e §1.5 Proofs about Discrete Structures 已分两批对账 Preview、Reading、Practice、Additional 的明确数学题；Reading最后一问只邀自选疑问，正文已有解的例不计。"
   ],
   "files": {
     "questions": "courses/229001/questions.jsonl",
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "e8422ea8c10143d892474c368d0150ed038f8ee6ca822ee51870e6851d88ffe0",
+    "questions": "a498b21c496126af47f488d287cc7da4f9c9fc8d6464b5f9884af74126eb569c",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }

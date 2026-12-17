@@ -335,3 +335,24 @@ Oscar Levin [第4版 Proofs about Discrete Structures](https://discrete.openmath
 | [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#parsons-logic-structures-function-image) | 1 | `229001-levin4-structures-practice-preimage-inclusion` | 原像关系的六步排序；不加入函数可逆前提。 |
 
 11个客观母位、25个可答目标，另1项自由提问。合计9条新记录（24个目标，Practice #1和#3两原位合一条）和1组真复用（1目标）；Worksheet 内嵌答题栏不重复计独立母位。本批不包含 §1.5 Additional Exercises 12个原编号，已完成的正文示例也不作为新布置。
+
+## Levin 4e §1.5：Additional Exercises 12个原号
+
+Oscar Levin [第4版 Additional 原文](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西补充教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。同版 PDF 的本批在 PDF p.114–115（印页94–95）。这是外部教材参考，不是科大试卷。原题与中文派生保留 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），不适用代码 MIT；独立中文转述、分组与格式为改动，不转载源图或已有解析。
+
+| 原号 | 可答目标 | 对账 | 核对说明 |
+| --- | ---: | --- | --- |
+| [1](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-2) | 2 | `229001-sol-tb-77` | 精确专用已证的格刻画 $a\vee b=b\iff a\le b$：普通包含的幂集格里，并就是最小上界（同时包含两集的最小集合）。同节首包 Worksheet #2 的(2)(3)(4)也给普通包含的两个方向。 |
+| [2](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-3) | 2 | `229001-sol-tb-77` | 精确专用同一格刻画：改用逆包含次序，此时交为并算子。取 $a=B,b=A$，于是 $a\preccurlyeq b\iff B\supseteq A$，$a\vee b=b\iff B\cap A=A$；两个方向均由旧证。 |
+| [3](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-4) | 1 | `229001-levin4-structures-add-03-04` | 任取原两集的元素，分别进并再进第三集；与第4原号合组但独立答。 |
+| [4](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-5) | 1 | `229001-levin4-structures-add-03-04` | 同一结论的反方向，按元素来自并的哪一支分别处理；仍保第4原锚。 |
+| [5](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-6) | 1 | `229001-sol-tb-04` | 整复旧充要题中的至少这一方向。旧显示的多余等号不引用：若 $A\setminus B=A$，则 $A\cap B=(A\setminus B)\cap B=\varnothing$，末步直接由差集定义。 |
+| [6](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-7) | 1 | `229001-levin4-structures-add-06` | 相等的两个差集交为空，均为空后用双包含。 |
+| [7](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-8) | 2 | `229001-levin4-structures-add-07` | 交集的像只需一个共同见证；另给严格常值例。 |
+| [8](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-9) | 3 | `229001-levin4-structures-add-08` | 像和并的两个包含各证，再得平等。 |
+| [9](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#ex-inv-image) | 7 | `229001-levin4-structures-add-09` | 平方原像三计算，加两种像/原像复合包含及两严格例；保特锚 ex-inv-image。 |
+| [10](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-11) | 1 | `229001-levin4-structures-add-10` | 用任意X,Y中逐元素的原像资格等价证交；不能只链旧测度题把公式当已知。 |
+| [11](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-12) | 1 | `229001-levin4-structures-add-11` | 用任意X,Y中逐元素的原像资格等价证并；不是像的并。 |
+| [12](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-13) | 4 | `229001-levin4-structures-add-12` | 依次整除、实序、垂直、相似，分别证明或反例。 |
+
+12个原编号共26个目标，其中3原号精确复用、涵盖5个目标；其余9原号的21个目标以8条新记录完整作答（第3、第4各自的证明保留在同一条）。结合上一批，本节明确题位已分开对账；自由提问与正文已解示例不另计，不宣称其他章节或全书无缺。
