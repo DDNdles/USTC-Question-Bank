@@ -7,24 +7,24 @@
   "category": "common",
   "description": "中国科学技术大学《线性代数(A1)》（课号 MATH1004）结构化题库，收录 2014–2026 年共 13 套期中/期末真题（含《线性代数(A)历年真题》合集 2018 春期中 B 套）171 题，覆盖 36 个二级知识点，其中 113 题附原卷参考答案（origin=official）、23 题来自公开学生整理参考解答（origin=community）、35 题由模型独立推导并配分步解析。",
   "stats": {
-    "total": 171,
-    "quarantined": 1,
+    "total": 164,
+    "quarantined": 0,
     "taxonomy_nodes": 47,
     "by_origin": {
       "official": 113,
       "community": 23,
-      "ai": 35
+      "ai": 28
     },
     "by_type": {
-      "blank": 34,
+      "blank": 32,
       "proof": 50,
-      "solve": 87
+      "solve": 82
     },
     "by_difficulty": {
       "1": 1,
-      "2": 29,
-      "3": 74,
-      "4": 56,
+      "2": 25,
+      "3": 72,
+      "4": 55,
       "5": 11
     },
     "exam_years": [
@@ -41,7 +41,7 @@
   "batches": [
     {
       "id": "laa1_exams",
-      "count": 171,
+      "count": 164,
       "rights": "third_party_exam",
       "description": "2014–2026 年 13 套线性代数(A1)期中/期末真题（171 题）"
     }
@@ -56,7 +56,7 @@
     "taxonomy": "courses/MATH1004/taxonomy.json"
   },
   "sha256": {
-    "questions": "0399cdeade90b8c93dc69ab3dab00d4ecf1ed13044aef22007989f905ca9c4f3",
+    "questions": "faedc099d5b5e101255ba9a6fbd3e876521247f6f25059e976fe072e16cc73f9",
     "taxonomy": "1ae57c0bb8bda78daef4a225c99f15a94a6cae6b46180d85273458b5f794f82e"
   }
 }
