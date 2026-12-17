@@ -36,6 +36,34 @@
       "level": 1,
       "name": "热力过程与循环效率",
       "chapter_ref": null
+    },
+    {
+      "id": "physchem1.solution",
+      "parent_id": null,
+      "level": 1,
+      "name": "溶液热力学与相平衡",
+      "chapter_ref": null
+    },
+    {
+      "id": "physchem1.solution.mu",
+      "parent_id": "physchem1.solution",
+      "level": 2,
+      "name": "化学势、偏摩尔量和活度",
+      "chapter_ref": null
+    },
+    {
+      "id": "physchem1.solution.colligative",
+      "parent_id": "physchem1.solution",
+      "level": 2,
+      "name": "稀溶液与依数性",
+      "chapter_ref": null
+    },
+    {
+      "id": "physchem1.solution.phase",
+      "parent_id": "physchem1.solution",
+      "level": 2,
+      "name": "溶液相平衡与蒸气压",
+      "chapter_ref": null
     }
   ]
 }
