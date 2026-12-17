@@ -12,30 +12,38 @@
       "rights": "third_party_exam",
       "description": "2024 秋 003154.04 第一次测验公开题本，原13号，独立新增12组（9选择＋3计算）；其余编号仅在账本泛化标记，未收录。",
       "count": 12
+    },
+    {
+      "id": "physchem1_2024f_quiz2",
+      "rights": "third_party_exam",
+      "description": "第二次测验：15 原组/18 个可答任务，含两组原附加不定项；p.3 与 p.4 各有一个原印13，p.4的次序仍是14后13。15组均新增独立解。",
+      "count": 15
     }
   ],
   "known_notes": [
     "课程代码以校方课程记录和卷面班号 003154.04 双核，普通物化 I 不并入同名其他课程。",
-    "题条只用课程级链接；独立改写允许项的任务和答案，不发布原题本、图片或解析。"
+    "题条只用课程级链接；独立改写允许项的任务和答案，不发布原题本、图片或解析。",
+    "第二次测验第10题跨 p.2–3，原附加只有11、12；保留两个原13及卷面顺序。第二次测验亦只给课程级出处，不发布原卷或解析。"
   ],
   "stats": {
-    "total": 12,
+    "total": 27,
     "quarantined": 0,
     "taxonomy_nodes": 5,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 12
+      "ai": 27
     },
     "by_type": {
-      "single": 9,
-      "solve": 3
+      "multi": 2,
+      "single": 19,
+      "solve": 6
     },
     "by_difficulty": {
       "1": 0,
-      "2": 4,
-      "3": 7,
-      "4": 1,
+      "2": 9,
+      "3": 13,
+      "4": 5,
       "5": 0
     },
     "exam_years": [
@@ -47,7 +55,7 @@
     "taxonomy": "courses/003154/taxonomy.json"
   },
   "sha256": {
-    "questions": "38b8daa9c71af53c8b407bfcd26d965bd382675d8cc29baa50fde8ac3d3183fe",
+    "questions": "e7120fb0c5b23d05bbdd0739382ffc1f7daa2d569f3280e111ab871eade1e55e",
     "taxonomy": "e07bdf5cfac30cf322143e9514ce7ebc764eb893cb601e54a2f0622d8435a0a3"
   }
 }

@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 141,
-    "questions": 35329,
+    "questions": 35344,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 13931
+      "ai": 13946
     }
   },
   "courses": [
@@ -4369,12 +4369,12 @@
       "name_en": "Physical Chemistry I",
       "department": "化学物理系",
       "category": "professional",
-      "total": 12,
+      "total": 27,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 12
+        "ai": 27
       },
       "exam_years": [
         2024
@@ -4385,9 +4385,9 @@
         "meta": "courses/003154/meta.json"
       },
       "sha256": {
-        "questions": "38b8daa9c71af53c8b407bfcd26d965bd382675d8cc29baa50fde8ac3d3183fe",
+        "questions": "e7120fb0c5b23d05bbdd0739382ffc1f7daa2d569f3280e111ab871eade1e55e",
         "taxonomy": "e07bdf5cfac30cf322143e9514ce7ebc764eb893cb601e54a2f0622d8435a0a3",
-        "meta": "c2f1361a4328a4f7066f321646345244e1d2088b4ac4119f6e04558a475aa52b"
+        "meta": "f5546b0ae7165f464eaa4f6bb55e307fc14f31172df1ae25c28251ce4935aa55"
       }
     }
   ]
