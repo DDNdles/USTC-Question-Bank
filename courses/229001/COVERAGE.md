@@ -469,3 +469,20 @@ Oscar Levin [第4版 §2.1 Practice](https://discrete.openmathbooks.org/dmoi4/se
 | [5](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#ww-gt-subgraph) | 4 | `229001-levin4-graph21-practice-05` | 四项最大值6、7、1、3；原定义P_n有n条边，诱导子图不能任意去边。 |
 
 五个原号、11个可答目标。两组图的八张原图只用于复核题设，数学边表及答案已完整，原图数不等于题数。新增3条（7个目标），完整复用2组（4个目标）。本批不含 §2.1 Additional。
+
+## Levin 4e §2.1 Problems and Definitions：Additional 第1–8号
+
+Oscar Levin [第4版 §2.1 Additional](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及[也西补充来源](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。本批是教材题，非科大试卷。原题与中文派生按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），非代码 MIT。所有图仅写为数学关系与独立标签，未引原图、素材或交互程序。
+
+| 原号 | 目标 | 对账 | 说明 |
+| ---: | ---: | --- | --- |
+| [1](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-2) | 2 | `229001-levin4-graph21-add-01` | 同时保留计数45及完全图数学模型。 |
+| [2](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-3) | 2 | `229001-levin4-graph21-add-02` | 两友构造五圈，三友奇度和不可能；后者使用旧握手结论只局部。 |
+| [3](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-4) | 2 | `229001-levin4-graph21-reading-graph-same`（整复） | 整复已发阅读的两个不同构见证：$K_{2,3}$ 与五圈加弦均5点6边、度序列同为 $(3,3,2,2,2)$，有无三角形不同。原举 $(1,2,2,3,4)$ 为示例而非限制；若强行固定这个度序列，度4点是全邻点，删去它余点度为 $(0,1,1,2)$ 只可能是一孤点和三点路，故此固定例反而唯一。 |
+| [4](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-5) | 3 | `229001-levin4-graph21-add-04` | 两数学边表同标签不同边而同构，给逐边映射。 |
+| [5](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-6) | 3 | `229001-levin4-graph21-add-05` | 检验给定失败映射、另求正确映射、第三图不相同构，三问均保。 |
+| [6](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-7) | 3 | `229001-levin4-graph21-add-06` | 简单图K10、二部K5,5、任意10点树，分别给上界及达成。第(1)项同本批第1题的完全图计数，第(3)项可专用 `011040-eng-source-2-05` 的森林边数式(分量数取1)；二部上界与取等另证。 |
+| [7](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-8) | 4 | `229001-levin4-graph21-add-07` | 四图依次按K2,3、C6、C7及K1,8的独立构造核实，指出交叉不是额外顶点。 |
+| [8](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-9) | 1 | `229001-hw7-07`（整复） | 整复二部图无奇圈的必要性，用旧题的沿圈每步换部证明奇 $n$ 不行；对该特殊图说明充分性：偶 $n$ 沿 $C_n$ 交替分部，闭合边也跨部，故恰偶 $n$。这里不依赖旧详解中未特指共前缀的最短路拼接。 |
+
+本批第1–8号共20个数学目标；6条新记录涵盖17目标，两整复涵盖3目标。第3号的图例与度例在账明确，未重录同一见证；第9–16号尚不在本批。
