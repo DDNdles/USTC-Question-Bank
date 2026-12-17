@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34589,
+    "questions": 34617,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12677
+      "ai": 12705
     }
   },
   "courses": [
@@ -4087,12 +4087,12 @@
       "name_en": "Foundations of Financial Economics",
       "department": "统计与金融系",
       "category": "professional",
-      "total": 10,
+      "total": 38,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 10
+        "ai": 38
       },
       "exam_years": [],
       "paths": {
@@ -4101,9 +4101,9 @@
         "meta": "courses/017139/meta.json"
       },
       "sha256": {
-        "questions": "31b7aabf5fc34451a10f859c06f841386128d78b3b4b51c4b5de02d6744a5934",
+        "questions": "d5630f62a0327029d556a90516832fb57a7e74387f9b65b99d6c45d2fff5929e",
         "taxonomy": "1c57df820b0dd17b591fbed262d736a40d584bd51d71fe5f334add4742bd144d",
-        "meta": "a5377eb94c65448a1c3d7317ec9e48100e76fc2c62036e865dc4a1142dd4d70c"
+        "meta": "fe0236ef042de71ec0f27af97f27af93bc04a2f51569659d365c5769c721bceb"
       }
     },
     {
