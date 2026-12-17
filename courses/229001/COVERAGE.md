@@ -314,3 +314,24 @@ Oscar Levin [第4版 Additional Exercises 原文](https://discrete.openmathbooks
 | [22](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-23) | 1 | `229001-levin4-proofs-add-22` | 旧 `011040-hwp-pr-l2-5-6` 只限8×8；补一般偶数同色、奇数面积及不同角要求。 |
 
 合计22个原编号、44个数学目标（17条新记录对37个目标，5组完全复用对7个目标）。第17题的多句提示同属一个论证辨析；第3题的中段按对应三条陈述一并作答，邮资导语探索不另计。结合前一批，§1.4 这四处的明确数学题均有对应说明，Reading 的自选疑问单列；不据此宣称全章或全书覆盖。
+
+## Levin 4e §1.5：Preview、Reading、Practice
+
+Oscar Levin [第4版 Proofs about Discrete Structures](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西补充教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。这是外部教材参考，不是科大试卷。原题与中文派生按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），不适用代码 MIT；独立中文转述、分组与新排版为改动，未复制原图、课堂/教材解或互动控件。
+
+| 原位 | 可答目标 | 对账 | 核对说明 |
+| --- | ---: | --- | --- |
+| [Preview · Investigate](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#logic-structures-intro-2) | 1 | `229001-tb-open-12` | 握手奇偶同一解法，精确换本题条件：15人每人3，度和45为奇数；但每次握手贡献2，矛盾。一边两端的通证另完整见 `011040-cs-2019f-final-4-2`。 |
+| [Preview Worksheet 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#pa-logic-structure-1) | 6 | `229001-levin4-structures-preview-subset-examples` | 三个原小段各两目标，包括具体子集和并、两种对照样例及各自包含关系。 |
+| [Preview Worksheet 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#pa-logic-structure-2) | 4 | `229001-levin4-structures-preview-union-claims` | 四项判真假及给定反例；第(3)精确用 `229001-tb-open-05`，第(4)可用 `229001-sol-tb-77` 的格并刻画专用，不代替整组。 |
+| [Preview Worksheet 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#pa-logic-structure-3) | 7 | `229001-levin4-structures-preview-image-calcs` | 计算三个像/并集、再两项并与像，并举例或证明不能给反例。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#rq-logic-structures-injective) | 1 | `229001-levin4-structures-reading-injective` | 单射定义；区分函数的唯一输出条件和集合大小。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#rq-logic-structures-chasing) | 1 | `229001-levin4-structures-reading-chasing` | 逐元素方法的应用选择，说明集合包含起手。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#rq-logic-structures-q) | 0 | 开放提问 | 读者自选疑问，不充作客观题。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#mc-logic-strucutres-first-line-direct) | 1 | `229001-levin4-structures-practice-intersection-direct` | 原锚点拼写保持。等交前提下选任意B元素作自然起手。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#mc-logic-structures-contradiction) | 1 | `229001-levin4-structures-practice-intersection-contradiction` | 反设一交集元不属于A，不误认成反向包含失败。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#parsons-subset-proof-intersection) | 1 | `229001-levin4-structures-practice-intersection-direct` | 保留原题的包含写法（与原1等式条件等价），给四步；同记录但答题目标不同。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#parsons-logic-structures-set-equality) | 1 | `229001-levin4-structures-practice-absorption` | 准确给十步，两次方向声明均计排序卡，末步双包含。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#parsons-logic-structures-function-image) | 1 | `229001-levin4-structures-practice-preimage-inclusion` | 原像关系的六步排序；不加入函数可逆前提。 |
+
+11个客观母位、25个可答目标，另1项自由提问。合计9条新记录（24个目标，Practice #1和#3两原位合一条）和1组真复用（1目标）；Worksheet 内嵌答题栏不重复计独立母位。本批不包含 §1.5 Additional Exercises 12个原编号，已完成的正文示例也不作为新布置。
