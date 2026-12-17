@@ -13,11 +13,11 @@
   "stats": {
     "courses": 135,
     "questions": 35028,
-    "quarantined": 178,
+    "quarantined": 180,
     "by_origin": {
-      "official": 19707,
-      "community": 2185,
-      "ai": 13136
+      "official": 19681,
+      "community": 2201,
+      "ai": 13146
     }
   },
   "courses": [
@@ -184,7 +184,7 @@
       "department": "计算机科学与技术学院",
       "category": "common",
       "total": 1533,
-      "quarantined": 0,
+      "quarantined": 2,
       "by_origin": {
         "official": 1231,
         "community": 188,
@@ -204,9 +204,9 @@
         "meta": "courses/CS1003/meta.json"
       },
       "sha256": {
-        "questions": "6dd15d8a7fb4f1e4f38a1b687d38c8eebecfeab56f695028b88188a0284d1c3f",
+        "questions": "a422471a4a89ee515ac641b55f3316a04d5f8483b990e30853ca55a0eb9f6eb7",
         "taxonomy": "46fa2b6f45eaacfac22a15a73debdc51f2dca04a5202afc6c1c8adc16858c663",
-        "meta": "c5fa654968e0aa2e4186542efb5c117cadca9ffd23dfb84653900979419db05f"
+        "meta": "3f422a740eec556a55c09bfe36eaa0e5add0b4162e16d263be5e7656e47d054e"
       }
     },
     {
@@ -1290,9 +1290,9 @@
       "total": 512,
       "quarantined": 13,
       "by_origin": {
-        "official": 349,
-        "community": 77,
-        "ai": 86
+        "official": 323,
+        "community": 93,
+        "ai": 96
       },
       "exam_years": [],
       "paths": {
@@ -1301,9 +1301,9 @@
         "meta": "courses/MARX1011/meta.json"
       },
       "sha256": {
-        "questions": "dda97f7182f885ab31037d89ebf90c3ffe1eb8148050ac2164fffc9349f4903b",
+        "questions": "6b648f7480ae498b159b7de6d906ae8f1504692ac4571d2175ed0dfb6c503254",
         "taxonomy": "067546b1fae52a3f94da1c1e9aaa1f31d2e443e856924f52eba540749d4d8e0f",
-        "meta": "be4829fc942ed8b57cbb5cc6c2775b12d4e8218de7bf6c71c74ce0b90fdbcf67"
+        "meta": "6c09c56a19808c5c9c1cc64bef1dc4786bcf1514e4f475d81bc565d982480f6c"
       }
     },
     {
