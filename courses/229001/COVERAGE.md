@@ -375,3 +375,23 @@ Oscar Levin [第4版 §1.2 Implications](https://discrete.openmathbooks.org/dmoi
 旧标说明：`229001-levin4-rules-01` 对应[实际原锚](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-imp)；`229001-levin4-rules-02` 对应[实际原锚](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-false)；`229001-levin4-rules-03` 对应[实际原锚](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt2)。三条旧引文将小节印作 §1.2，但原 URL、题式和作者实际小节均为 §1.3 Rules of Logic；只在本账标记，不重写旧题或原出处字段，也不计为当前 §1.2 的已覆盖题。
 
 本批7个客观原提示另1项自由提问：4条新记录（相同甜点场景的2原位在同一记录分答）、2个原位整复。按每选项分别核对的口径，一共有24项客观判断或回答（1+4+4+5+5+4+1），不是24道独立题。Practice 与 Additional 原题另批，故不宣称整节已覆盖。
+
+## Levin 4e §1.2 Implications：Practice 与 Additional
+
+Oscar Levin [第4版 §1.2 Implications](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西补充教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。本批是教材练习，非科大试卷。原题与中文派生材料按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），非代码 MIT。独立中文转述和编排为修改，不搬原图、控件或教材解析。
+
+| 原练习 | 可答目标 | 对账 | 核对说明 |
+| --- | ---: | --- | --- |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ww-statements-shape-color) | 5 | `229001-levin4-implications-practice-01` | 五项真值依次不定、不定、假、真、真；每个图形只有一色是第三项所需条件。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ww-statements-shape-color-f-conv) | 4 | `229001-levin4-implications-practice-02` | 四项假、真、真、假。原公开 WeBWorK 键也确认第三项是双假双条件故为真；不沿误读。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ww-statements-conv-cont) | 6 | `229001-levin4-implications-practice-03` | 六项分类区别句法与语义：第1项在句法不属两要求之一，但逻辑上与逆命题等价。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ww-statements-rephrase) | 5 | `229001-levin4-implications-practice-04` | 只判断方向，不试图证实题设谓词。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ww-statements-rephrase2) | 5 | `229001-levin4-implications-practice-05` | 原五句按方向分类，不把仅当倒读。 |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ex-logic-implications-2) | 4 | `229001-levin4-implications-additional-01` | 保留四式及量词次序，按原只翻译。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ex-logic-implications-3) | 5 | `229001-levin4-implications-additional-02` | 原五个子问逐一答，区分不同信息量。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ex-logic-implications-4) | 7 | `229001-levin4-implications-additional-03` | 七句逐一忠实方向，只做翻译不把其中必要条件当真实建议。 |
+| [Additional 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ex-logic-implications-5) | 2 | `229001-levin4-implications-additional-04` | 原文请尽量改写，给两个方向各五种；语言只指许可，无因果主张。 |
+| [Additional 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ex-logic-implications-6) | 1 | `229001-levin4-implications-additional-05` | 旧 `229001-levin4-review-05`(5)只处理命题变换。本条点态必要、充分两向并给连续但不可导反例。 |
+| [Additional 6](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ex-logic-implications-7) | 5 | `229001-levin4-implications-additional-06` | 第(1)(2)与 `229001-levin4-review-05`(4)可精确复核；`229001-levin4-proofs-add-11`只作三种证明骨架。10代入、8反驳逆命题及集合关系均新。 |
+
+Practice 5原号25个选项判断，Additional 6原号24个编号或主任务，合计11原号49个目标，均保留新记录；前条中的部分复用不算整题重复。第4附加题按正/逆两个原主任务计，多种改写均保留。结合前一批，§1.2 四处明确题目均已对账，自由提问单列；不宣称整章或全书完成。
