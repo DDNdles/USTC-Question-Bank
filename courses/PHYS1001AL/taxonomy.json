@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "course_code": "PHYS1001AL",
+  "nodes": [
+    {
+      "id": "mechal.rel",
+      "parent_id": null,
+      "level": 1,
+      "name": "狭义相对论",
+      "chapter_ref": null
+    },
+    {
+      "id": "mechal.rel.fourvec",
+      "parent_id": "mechal.rel",
+      "level": 2,
+      "name": "四动量、不变质量与快度",
+      "chapter_ref": null
+    }
+  ]
+}

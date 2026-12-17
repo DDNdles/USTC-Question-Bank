@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 139,
-    "questions": 35316,
+    "courses": 140,
+    "questions": 35317,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 13918
+      "ai": 13919
     }
   },
   "courses": [
@@ -4334,6 +4334,33 @@
         "questions": "5b89d53615a612894d281d6c9f354ff09540c46d7e0ac81ef4a15428e2b7d1c0",
         "taxonomy": "0fa7fa479133b910b6684c86cdff16df0499befceaa8b263adab5ac0b4f12490",
         "meta": "c0df58379362b601839561700b6624d64b27b21fa9b7aab123e86794b728657e"
+      }
+    },
+    {
+      "code": "PHYS1001AL",
+      "name": "力学A(L)",
+      "name_en": "Mechanics A (Long Course)",
+      "department": "物理学院",
+      "category": "common",
+      "total": 1,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 1
+      },
+      "exam_years": [
+        2024
+      ],
+      "paths": {
+        "questions": "courses/PHYS1001AL/questions.jsonl",
+        "taxonomy": "courses/PHYS1001AL/taxonomy.json",
+        "meta": "courses/PHYS1001AL/meta.json"
+      },
+      "sha256": {
+        "questions": "062d0daf14e210c49f5fd8ddd9c294fd4f3cd56fe6869f3aa916153ebb33b171",
+        "taxonomy": "2e989ac20f4ea61c9f586bfbf114c6cadce44940b5f9d5542409e573565eff7f",
+        "meta": "3e33aaa67be5f77d355a4420172f8713e3740975192e580e9780a97c5df84df7"
       }
     }
   ]
