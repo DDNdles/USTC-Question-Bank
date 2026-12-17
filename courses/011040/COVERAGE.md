@@ -117,3 +117,75 @@
 | [习题 1 与另两学习附件](https://icourse.club/course/1458/#review-87263)、[图论导引习题解答](https://icourse.club/course/20656/#review-55209) | 入口需登录；前者在索引分作业与学习资料两条，不能重复计为两部原题集；后者即使可看也不能推断原书再分发。 |
 | [复习提纲](https://icourse.club/course/20656/#review-80457)、[手算整理](https://icourse.club/course/1458/#review-88778) | 需要登录、可能只是学生总结；原题与许可证都未经本批核验。 |
 | [sakura0423](https://github.com/sakura0423/USTC_Graph_Theory)、[hwp-lab](https://github.com/hwp-lab/USTC-Courses-Data/tree/main/Graph%20Theory)、[Enguikong](https://github.com/Enguikong/Graph_theory) | sakura Ch1–2 的 13 条保留。hwp 目录的「答案1」Ch1–10 与 sakura 作业内容 Git blobs 相同，不再计新；hwp 额外 2025 习题课、eastwind 笔记/题解及 Ch6–10 PDF 待逐份核。Enguikong 的试卷目录与 sakura exam 共用整棵树，2018/2019/2020 试卷及答案不重复；其 2022 九周作业和资料目录中的外部题面待另批逐件核。公开仓库的代码／原创笔记许可不当然涵盖转载试卷、教材或外部图。 |
+
+## 作业及课件阶段一：完整核对 Sakura Ch1–2 两个文件
+
+[也西所列 Sakura 作业目录](https://github.com/sakura0423/USTC_Graph_Theory/tree/b89671f4229908542ced08e4be9e191b1beabd23/homework) 与 [HWP 答案1](https://github.com/hwp-lab/USTC-Courses-Data/tree/e0587609c17f9402d0ceb82b40fcb1ef30b1765d/Graph%20Theory/%E7%AD%94%E6%A1%881) 中十个 Ch1–10 Markdown 逐章下载所得字节及 SHA-256 完全相同。HWP 的「答案1」不是另一份题；其独立习题课是另一个文档系列，不能用这次镜像核对声称独立课件全已录。只采用有独立题意的数学条件，不复制题文、原图、上游推导或商业教材。保存学校索引和原号供查核，不把学生整理认作校方授权原题。
+
+本阶段对两个完整 Markdown 逐项查勘：共 **32 个原编号组**（Ch1 20、Ch2 12，含合并小问）。其中 17 组补入数学解、13 组旧课条目已收、Ch1.26 复用本课 2020 卷、Ch1.27 没有完整题设。Ch1.14 组内另有部分任务跨源复用。源题印刷条件有错的题保留字面反例与明确条件的正确结论；不把改正条件冒充源文本。
+
+### [Ch1](https://github.com/sakura0423/USTC_Graph_Theory/blob/b89671f4229908542ced08e4be9e191b1beabd23/homework/Ch1.md) 的 20 个编号
+
+原始 UTF-8 文件 SHA-256 210333e1a95532321ef1d3b64f06da6d017e851598ee9e0cba2481fde00a4f2d。给完整 ID，如 011040-sakura-ch1-03。
+
+| 原号 | 对应 ID／状态 |
+|---|---|
+| 1 | 011040-sakura-ch1-01，已收简单图边数上限。 |
+| 3 | 011040-sakura-ch1-03，原整理说 11 类并略图，补完整分类和代表边表。 |
+| 4、5 | 011040-sakura-ch1-04、011040-sakura-ch1-05，旧解覆盖；HWP 第1次习题课 pp5–8 同号。度数重复题也见离散数学，本课沿用旧 ID。 |
+| 7(1)、7(2) | 011040-sakura-ch1-07，两个输出同条，按实际分部计边。 |
+| 8、9 | 011040-sakura-ch1-08、011040-sakura-ch1-09，原有；HWP 第1次习题课 pp9–12 是同题重述。 |
+| 10(1)、10(2) | 011040-sakura-ch1-10，自补图模 4 条件、五点两个同构类均独立证明。 |
+| 11 | 011040-sakura-ch1-11，构造对任意维数都成立的二分反例，区分只对给定维数的星图方案。 |
+| 12 | 011040-sakura-ch1-12，原范围内 $n=N-1$ 取四圈判假，$n\le N-2$ 用邻接和差证明。 |
+| 13 | 011040-sakura-ch1-13，旧有平均度界。 |
+| 14(1)、14(2) | 011040-sakura-ch1-14 证明首列和必要不等式并说明握手；原(1)第二列 $(6,6,5,4,3,3,1)$ 精确对应 011040-cs-2019f-final-4-1 的第二列，(2)偶性对应 011040-cs-2019f-final-4-2。原(1)首列是 7 开头，不等同该卷以 6 开头的另一列。 |
+| 15 | 011040-sakura-ch1-15，最大二部割保留至少一半关联边；若“无环”解释成森林，直接取原图。 |
+| 16 | 011040-sakura-ch1-16，旧有；HWP 第1次习题课 pp14–15 同题。 |
+| 18 | 011040-sakura-ch1-18，原号 $\ge$ 的极端例与严格边界。不把原答的非严格不等式当矛盾。 |
+| 19(1)、19(2) | 011040-sakura-ch1-19，原有删边界与删点反例，两输出均在同条。 |
+| 20* | 011040-sakura-ch1-20。Sakura 原字“整数”不足，给单边图反例；[HWP 第1次习题课](https://github.com/hwp-lab/USTC-Courses-Data/blob/e0587609c17f9402d0ceb82b40fcb1ef30b1765d/Graph%20Theory/%E4%B9%A0%E9%A2%98%E8%AF%BE%EF%BC%88%E7%AD%94%E6%A1%883%EF%BC%89/2025%E5%9B%BE%E8%AE%BA%E7%AC%AC1%E6%AC%A1%E4%B9%A0%E9%A2%98%E8%AF%BE.pdf#page=16)同号明确是“偶数”，据此另证明偶度版本。 |
+| 24 | 011040-sakura-ch1-24，旧有；HWP 第1次习题课 pp21–22 同题。 |
+| 26 | 011040-cs-2020f-final-1，六点距离矩阵的 12 条有权边完全相同，题目均求 1 出发到其他各点的最短路径。可取 1–6、6–2、1–5、5–3、5–4 构成一棵最短路径树；不复用原整理中暂定标签写错的两格。 |
+| 27 | 只有角色名与七步解，无原题关于载量和允许同岸组合的完整条件，不按熟悉的故事猜题。 |
+
+### [Ch2](https://github.com/sakura0423/USTC_Graph_Theory/blob/b89671f4229908542ced08e4be9e191b1beabd23/homework/Ch2.md) 的 12 个编号
+
+原始 UTF-8 文件 SHA-256 ceae368e88407d285704fd33a40e9d20093e2f834cd8a252365f6769d836eea6。第 6 题的两个“方法”是同一题，不另编号。
+
+| 原号 | 对应 ID／状态 |
+|---|---|
+| 2 | 011040-sakura-ch2-02，旧有，亦对应计院 2018 回忆第 4(1)。 |
+| 3 | 011040-sakura-ch2-03，两叶树是路；不是求最大度极值的另一问题。 |
+| 4 | 011040-sakura-ch2-04，从最大度点的分支逐个取叶，含单点情形。 |
+| 6 | 011040-sakura-ch2-06，用直径与接点独立证明中心数目及邻接。 |
+| 8、11 | 011040-sakura-ch2-08、011040-sakura-ch2-11，分别为树度数序列充要判断和 $K_{2,3}$ 生成树计数，均旧有。 |
+| 14 | 011040-sakura-ch2-14，以数学边表代原图，Kruskal 得 22；[HWP 习题课 p25 同权图](https://github.com/hwp-lab/USTC-Courses-Data/blob/e0587609c17f9402d0ceb82b40fcb1ef30b1765d/Graph%20Theory/%E4%B9%A0%E9%A2%98%E8%AF%BE%EF%BC%88%E7%AD%94%E6%A1%883%EF%BC%89/2025%E5%9B%BE%E8%AE%BA%E7%AC%AC1%E6%AC%A1%E4%B9%A0%E9%A2%98%E8%AF%BE.pdf#page=25)还要求 Prim，同条追加，从 $a$ 出发亦得 22。 |
+| 15 | 011040-sakura-ch2-15，Kruskal 保原分支的生成森林及包括孤点初始化的复杂度。 |
+| 20 | 011040-sakura-ch2-20，九个权之和确为 0.94，树与前缀码按合并序列给出，WPL 2.86，不改权值；可另归一求均长。 |
+| 22 | 011040-sakura-ch2-22，最深兄弟叶可取最小二权的存在性；HWP 第1次习题课 pp32–33 同号，不采用先假定算法最优的上游思路。 |
+| 23 | 011040-sakura-ch2-23，以最优树收缩／展开和归纳证明算法最优。 |
+| 25 | 011040-sakura-ch2-25，Sakura 的 $n\ge3$ 包含 HWP 第1次习题课 pp34–35 的较窄 $n>3$；一般不保证删除的一对相邻，和 2021 的 2 连通题不同。 |
+
+### 下一阶段文件队列，未记成已覆盖
+
+Sakura 与 HWP「答案1」同源剩下 8 份文件的 53 个可定位编号如下，空标题、辅解小标题和章节概括不当原题。这里只是总盘点，不纳入 Ch1–2 的处理数。
+
+| 文件 | 可见原号及已知复用线索 |
+|---|---|
+| [Ch3](https://github.com/sakura0423/USTC_Graph_Theory/blob/b89671f4229908542ced08e4be9e191b1beabd23/homework/Ch3.md) | 1,2,3,4,6,7,10,13,26；1、2 与计院 2020 卷 III 同任务（2 将删点记号误作删边），其它尚需完整解和核图。独立空 Markdown 标题不计。 |
+| [Ch4](https://github.com/sakura0423/USTC_Graph_Theory/blob/b89671f4229908542ced08e4be9e191b1beabd23/homework/Ch4.md) | 2,3,6,20；20 的单位距离界由 011040-cs-2024f-final-3 覆盖。 |
+| [Ch5](https://github.com/sakura0423/USTC_Graph_Theory/blob/b89671f4229908542ced08e4be9e191b1beabd23/homework/Ch5.md) | 1,2,7,9,13,14,15,16,17,19；完美匹配、König 定理与现有考试题有复用，需按原号／小问结账。 |
+| [Ch6](https://github.com/sakura0423/USTC_Graph_Theory/blob/b89671f4229908542ced08e4be9e191b1beabd23/homework/Ch6.md) | 1,3,4,8,9,11,14,16,21,22；含实际图例，不能以同名理论替代结果。 |
+| [Ch7](https://github.com/sakura0423/USTC_Graph_Theory/blob/b89671f4229908542ced08e4be9e191b1beabd23/homework/Ch7.md) | 7,8,9,10,14,16,19,20；路径是 Ch7，文首误写 CH6。 |
+| [Ch8](https://github.com/sakura0423/USTC_Graph_Theory/blob/b89671f4229908542ced08e4be9e191b1beabd23/homework/Ch8.md) | 2,3,4,6。 |
+| [Ch9](https://github.com/sakura0423/USTC_Graph_Theory/blob/b89671f4229908542ced08e4be9e191b1beabd23/homework/Ch9.md) | 1,2,3,4,9.5；有数字异于 2020 实例的弧容量，不草率去重。 |
+| [Ch10](https://github.com/sakura0423/USTC_Graph_Theory/blob/b89671f4229908542ced08e4be9e191b1beabd23/homework/Ch10.md) | 10.10,10.18,10.13，按原文件的顺序。 |
+
+HWP 第一次独立 PDF（SHA-256 035f041a0ef523207cf5b7bcdf75c57c5790b70bf22905a3e3b78e3bb947b341）有 20 个练习号：1.4、1.5、1.8、1.9、1.16、1.20、1.22、1.24；2.13、2.14、2.17、2.19、2.22、2.25；3.8、3.9、3.15、3.25、3.27、3.28。上面只使用 Ch1–2 同号任务和异文（含 Prim）；1.22、2.13、2.17、2.19 及全部独立 Ch3 号仍需课件批核对；后段课程复习概要不是额外练习。第二次与第三次课件、eastwind 笔记、其他独立讲义，及 Enguikong 2022 作业目录另留后批，不把课件例、HWP 答案1、同次考试参考答案或商业教材转载者的图算成新题。登录资源仍留前表状态。
+
+
+同一[独立习题课目录](https://github.com/hwp-lab/USTC-Courses-Data/tree/e0587609c17f9402d0ceb82b40fcb1ef30b1765d/Graph%20Theory/%E4%B9%A0%E9%A2%98%E8%AF%BE%EF%BC%88%E7%AD%94%E6%A1%883%EF%BC%89)的后两册已作页别索引，仍待完整资料批，不计入本次答案数：
+
+- 第2次 65 页，独立编号所在 p4–43：4.7、4.11、4.12；5.2、5.4、5.6、5.15、5.16、5.19、5.20；6.3、6.5、6.16、6.17、6.22（源文件 15 组，p44–65 是回顾或例子）。部分题与 Sakura 后段同号或是考试题；原书和课件的不同实例、词句差异须逐项核。
+- 第3次 15 页，p7–15 图层可见 30 组：Ch7 的 2、4、6、8、9、14、16、17、18；Ch8 的 2、3、5、6、7、13、14；Ch9 的 1、2、4、5、9、10、12、17；Ch10 的 3、6、8、9、10、20。p1–7 上半的讲授摘要不计练习。编号重复不直接判同题，例如课件 9.2 是残量路径增广，与 2019 VI(2) 同；而 Sakura Ch9.2 是另一条割流关系。其余不按文字提取缺公式来猜题，需核原图层、跨源关系与可用权限。

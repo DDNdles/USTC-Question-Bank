@@ -7,23 +7,23 @@
   "category": "professional",
   "description": "计院《图论》：基础作业和公开历年考试回忆的独立数学解，覆盖计数、连通、生成树、匹配、最短路、网络流、平面图与矩阵；不混入数院研究生图论。",
   "stats": {
-    "total": 86,
+    "total": 103,
     "quarantined": 0,
     "taxonomy_nodes": 20,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 86
+      "ai": 103
     },
     "by_type": {
-      "proof": 50,
-      "solve": 36
+      "proof": 63,
+      "solve": 40
     },
     "by_difficulty": {
       "1": 8,
-      "2": 31,
-      "3": 34,
-      "4": 11,
+      "2": 33,
+      "3": 44,
+      "4": 16,
       "5": 2
     },
     "exam_years": [
@@ -48,18 +48,25 @@
       "rights": "third_party_exam",
       "description": "计院 2018–2025 可公开核对的七届回忆／排版记录（2023 数院卷不混；2024 残页与文字回忆合账，2021 镜像合账）；独立数学重述与解析，不复用原图。",
       "count": 73
+    },
+    {
+      "id": "gt_sakura_hw_ch1_ch2_checked",
+      "rights": "third_party_notes",
+      "description": "同源文档 Sakura Ch1–2 与 HWP 答案1 逐项核查；补录独立数学任务17条，HWP 第1次课件仅作同号条件或算法的补证。",
+      "count": 17
     }
   ],
   "known_notes": [
     "上游为同学作业整理，题面仅重述数学内容，不转录第三方试卷或课本正文；不使用上游解答或图。",
-    "公开计院回忆卷按每源逐项对账见 COVERAGE.md；缺图、缺权或不同回忆冲突不复原成原题。未核的作业、课件和登录材料不计覆盖。"
+    "公开计院回忆卷按每源逐项对账见 COVERAGE.md；缺图、缺权或不同回忆冲突不复原成原题。未核的作业、课件和登录材料不计覆盖。",
+    "Sakura Ch1–2 共32个源号逐项对账：作业 17 条新增，13号已有，Ch1.26复用计院2020卷，Ch1.27仅存七步解而无原题设。Ch1.14的重合小问按2019公开计院卷交叉链接；其它章节、课件独立题和登录资源未当全覆盖。"
   ],
   "files": {
     "questions": "courses/011040/questions.jsonl",
     "taxonomy": "courses/011040/taxonomy.json"
   },
   "sha256": {
-    "questions": "f4144dad4d48a2b9c55b5c595c252148198d351a56790dcf877398ce64adc107",
+    "questions": "91185f04da51a8d6302590ad4efcf934f4405281cc9e51234ed3e638baa55dc2",
     "taxonomy": "23538b3056f25d5bd76a1848fe6af3380d2fae42e21e97fa97c7cbf3c852e407"
   }
 }
