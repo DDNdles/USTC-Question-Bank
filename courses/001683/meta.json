@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "code": "001683",
+  "name": "代数III",
+  "name_en": "Algebra III (Sino-French Program)",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学数学科学学院中法数学英才班主讲《代数III》（001683），与另列的001683EX习题课、001673代数IV分开。此批为法语课程整理讲义中明确有作答义务的练习，不冒称考试。",
+  "batches": [
+    {
+      "id": "alg3_cfmath_rosso_text_exercises",
+      "rights": "third_party_notes",
+      "description": "CFMath收录的Marc Rosso法语课程讲义，封面材料范围2020年9月–2021年11月。185页明确练习九组十四项目：首次独立收八组、另一组精确复用。",
+      "count": 8
+    }
+  ],
+  "known_notes": [
+    "讲义是课程整理材料，不从封面整理时间推断考试年、学期或某题作业日期。",
+    "只独立重述数学事实及证明，不转载原讲义文字、图或排版；只记录明确练习，不把课内已证定理和例解算作新题。",
+    "另一份Keller讲义和独立习题课001683EX不属于当前批次。"
+  ],
+  "stats": {
+    "total": 8,
+    "quarantined": 0,
+    "taxonomy_nodes": 3,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 8
+    },
+    "by_type": {
+      "solve": 8
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 6,
+      "4": 2,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "files": {
+    "questions": "courses/001683/questions.jsonl",
+    "taxonomy": "courses/001683/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "9b9d72a287d7ecccb7440fff6b5ab48f6fa1d4126b2259ed78a594e77daabc19",
+    "taxonomy": "6e56e644130a420e06bc51cb26f553a1cb6133c718fd7dfa712e1579b8f76484"
+  }
+}

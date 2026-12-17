@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 144,
-    "questions": 35422,
+    "courses": 145,
+    "questions": 35430,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 14024
+      "ai": 14032
     }
   },
   "courses": [
@@ -4473,6 +4473,31 @@
         "questions": "6b14e1f00c85ab9094e6f3263e0e0c286ad58731d15684b3e5643759e33f3163",
         "taxonomy": "371dcc2eb781425ff5e403cca41d875865389856ae0e0572f08dd0ed49d2327f",
         "meta": "5c6d96b4f8cdf49d9bdf9897ffe2197274a2f6a1037c2e898413aea19739c400"
+      }
+    },
+    {
+      "code": "001683",
+      "name": "代数III",
+      "name_en": "Algebra III (Sino-French Program)",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 8,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 8
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/001683/questions.jsonl",
+        "taxonomy": "courses/001683/taxonomy.json",
+        "meta": "courses/001683/meta.json"
+      },
+      "sha256": {
+        "questions": "9b9d72a287d7ecccb7440fff6b5ab48f6fa1d4126b2259ed78a594e77daabc19",
+        "taxonomy": "6e56e644130a420e06bc51cb26f553a1cb6133c718fd7dfa712e1579b8f76484",
+        "meta": "dff1de259288fa05411721091a957ca49aa112949b38fc1202aeca2380bf668e"
       }
     }
   ]

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001683",
+  "nodes": [
+    {
+      "id": "alg3.groups",
+      "name": "群作用与半直积",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "alg3.linear-groups",
+      "name": "线性群与经典矩阵",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "alg3.tensor",
+      "name": "张量积与分次代数",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    }
+  ]
+}
