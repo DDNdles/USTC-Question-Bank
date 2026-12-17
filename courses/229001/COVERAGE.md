@@ -203,3 +203,37 @@
 Practice 4 两列完全一致，故等价。Practice 5 只在 P、Q 同为假时两前提同真，该行结论为真，故有效；与旧逆否证明一致。
 
 新增范围为 Reading 1–2 与 Practice 4–9 的8个可答位置：6新记录（12作答目标）、2旧题证明＋账中完整复用（4作答目标）。另保留旧Practice 1–3和无固定答案的Reading 3，不计新增。本节前置五处[Preview](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#sec_logic-rules-3-2)和17组[Additional Exercises](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules)另待逐题对账；§1.6章末其余题也不在本次，不能据本行称全书或全节已覆盖。
+
+## Levin 4e §1.3 Rules of Logic：Preview 与 Additional Exercises
+
+[作者第4版主页](https://discrete.openmathbooks.org/dmoi4.html)、[实际§1.3版面](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html)、[也西课外补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)与前批同源，非校内真题。题面按中文重写、选编、合组和格式调整；原书 Oscar Levin 署名及[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)的 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享）继续保留在派生部分，不适用代码MIT。只取公开明示的数学条件与目标，独立制作真值表、反模型与解。
+
+| Section Preview 原定位 | 对账 | 独立内容 |
+| --- | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#sec_logic-rules-3-2) | `229001-levin4-rules-preview-puzzle` | 全体服装线索及最终唯一组合。 |
+| [Try it 1.3.2](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ip_sec_logic-prop) | `229001-levin4-rules-preview-puzzle` | 只用今日的领结事实和一条条件，先推出不可同时穿两件的断言。 |
+| [Preview Activity 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#pa_logic-prop-translate) | `229001-levin4-rules-preview-puzzle` | 联合条件与否定后件的符号化。 |
+| [Preview Activity 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#pa_logic-prop-translate-2) | `229001-levin4-rules-preview-puzzle` | unless的必要条件方向。 |
+| [Preview Activity 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#pa_logic-prop-equiv) | `229001-levin4-rules-preview-03` | 蕴涵与析取的全部三种同真赋值。 |
+
+| Additional 原号 | 原目标数 | 对账 | 说明 |
+| --- | ---: | --- | --- |
+| [#1](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-2) | 2 | `229001-levin4-rules-add-01` | 两证言同时真与“两人都为诚实者”不能混同；给完整表。 |
+| [#2](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-3) | 2 | `229001-levin4-rules-add-02` | 全表检验身份真值与对应话语真假一致。 |
+| [#3](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-4) | 5 | `229001-levin4-rules-add-03` | 生日/蛋糕五问。 |
+| [#4](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-5) | 3 | `229001-levin4-rules-add-04` | 符号化、判断三句同真、配料必然性；给不同可行配置。 |
+| [#5](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-6) | 1 | `229001-tb-open-01`（整复） | 旧证由蕴涵消去与德摩根，精确覆盖原等价命题。 |
+| [#6](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-7) | 4 | `229001-levin4-rules-add-06` | 四式；第(3)括号平衡，第(4)自然语言否定范围另辨。 |
+| [#7](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-8) | 3 | `229001-levin4-rules-add-07` | 两次符号化简＋两张完整真值表作复验。 |
+| [#8](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-9) | 3 | `229001-levin4-rules-add-08` | 三个假行、反例必要条件及5657的原条件推理。 |
+| [#9](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-10) | 1 | `229001-levin4-rules-add-09` | 原一个综合问题，解包含三句符号化、逐句否定及结论。 |
+| [#10](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-11) | 1 | `CS2002-tb-15`（整复） | 旧列两Hilbert公理实例，逐一应用所需是三次MP。原问只要有效性：当前件P真，经两个真条件式有Q真、R真；P假时P→R真。 |
+| [#11](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-12) | 1 | `229001-levin4-rules-add-11` | 逻辑等价与双条件重言式逐赋值双向。 |
+| [#12](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-13) | 1 | `CS2002-tb-92`（整复） | 旧题第一个方向完整涵盖；新Reading 2亦给全前提合取推出结论的重言式判定。 |
+| [#13](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-14) | 5 | `229001-levin4-rules-add-13` | 四项翻译和全部蕴涵/反例分析，正向两处有现成子证明。 |
+| [#14](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-15) | 2 | `229001-levin4-rules-add-14` | 非空域全称推出存在；反方向在同节Practice #9(2)已有反模型，整组不重复。 |
+| [#15](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-16) | 3 | `229001-levin4-rules-add-15` | 三项逻辑否定；第(1)原网页提示误用全称，正确为存在。 |
+| [#16](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-17) | 4 | `229001-levin4-rules-add-16` | 四项；公式中嵌套否定与“别的”“严格在……之间”都保留。 |
+| [#17](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-18) | 2 | `229001-levin4-rules-add-17` | 两个否定正规化。 |
+
+本批共22个源位置（5处Preview提示、17组Additional），48个按原要求可作答目标。服装的四个相连提示合为一个记录，所以19个对账组＝16新记录（45个目标）＋3处精确复用（3个目标）。与前批客观阅读及Practice合计，本节的明确客观作答位置至此全部有账；个人提出疑问及正文已经演示的普通例子不是新训练题。本批不包含§1.6章末剩余题，更不是整个教材已覆盖。
