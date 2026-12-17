@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title description">
+  <title id="title">Weighted transition graph of the seven-state Markov chain</title>
+  <desc id="description">Closed classes A and C flank transient class D. The fifteen arrows, including three self-loops, are labeled with their one-step probabilities.</desc>
+  <rect width="900" height="420" fill="#fff"/>
+  <rect x="31" y="48" width="340" height="344" rx="22" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="398" y="48" width="181" height="344" rx="22" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+  <rect x="608" y="48" width="260" height="344" rx="22" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2"/>
+  <g fill="#172554" font-family="system-ui,sans-serif" font-size="19" font-weight="650" text-anchor="middle">
+    <text x="201" y="77" text-anchor="middle" font-family="sans-serif">A · closed</text>
+    <text x="488" y="77" text-anchor="middle" font-family="sans-serif">D · transient</text>
+    <text x="738" y="77" text-anchor="middle" font-family="sans-serif">C · closed</text>
+  </g>
+  <g fill="none" stroke="#334155" stroke-width="2.5">
+    <path id="p12" d="M119 151 C82 197 82 241 119 287"/>
+    <path id="p21" d="M145 287 C178 246 178 192 145 151"/>
+    <path id="p13" d="M150 143 L271 213"/>
+    <path id="p23" d="M150 292 Q204 242 271 226"/>
+    <path id="p32" d="M275 238 Q220 310 151 307"/>
+    <path id="p42" d="M443 139 C391 171 405 380 230 368 Q161 362 141 326" stroke-dasharray="7 4"/>
+    <path id="p43" d="M441 129 Q382 135 307 208" stroke-dasharray="7 4"/>
+    <path id="p45" d="M452 148 C433 198 433 244 451 296"/>
+    <path id="p54" d="M475 297 C503 243 503 197 475 149"/>
+    <path id="p55" d="M446 331 C390 373 493 389 474 338"/>
+    <path id="p57" d="M485 316 L677 316" stroke-dasharray="7 4"/>
+    <path id="p66" d="M711 120 C775 62 805 166 721 142"/>
+    <path id="p67" d="M691 155 C656 207 656 255 691 297"/>
+    <path id="p76" d="M711 298 C747 248 747 205 711 155"/>
+    <path id="p77" d="M721 319 C803 288 780 384 712 333"/>
+  </g>
+  <g fill="#334155">
+    <polygon id="tip-p12" points="119.00,287.00 108.83,281.06 115.38,275.80"/>
+    <polygon id="tip-p21" points="145.00,151.00 155.17,156.94 148.63,162.20"/>
+    <polygon id="tip-p13" points="271.00,213.00 259.38,211.13 263.58,203.86"/>
+    <polygon id="tip-p23" points="271.00,226.00 261.28,232.64 259.33,224.47"/>
+    <polygon id="tip-p32" points="151.00,307.00 162.17,303.28 161.81,311.67"/>
+    <polygon id="tip-p42" points="141.00,326.00 150.01,333.58 142.67,337.66"/>
+    <polygon id="tip-p43" points="307.00,208.00 311.95,197.32 317.81,203.34"/>
+    <polygon id="tip-p45" points="451.00,296.00 443.43,286.98 451.37,284.23"/>
+    <polygon id="tip-p54" points="475.00,149.00 484.17,156.39 476.91,160.62"/>
+    <polygon id="tip-p55" points="474.00,338.00 481.78,346.84 473.90,349.77"/>
+    <polygon id="tip-p57" points="677.00,316.00 666.00,320.20 666.00,311.80"/>
+    <polygon id="tip-p66" points="721.00,142.00 732.73,140.98 730.42,149.06"/>
+    <polygon id="tip-p67" points="691.00,297.00 680.73,291.24 687.18,285.86"/>
+    <polygon id="tip-p76" points="711.00,155.00 720.84,161.47 714.02,166.38"/>
+    <polygon id="tip-p77" points="712.00,333.00 723.32,336.24 718.28,342.96"/>
+  </g>
+  <g fill="#0f172a" font-family="system-ui,sans-serif" font-size="16" text-anchor="middle">
+    <rect x="71" y="207" width="26" height="17" rx="4" fill="#fff"/><text x="84" y="220" text-anchor="middle" font-family="sans-serif" font-size="14">1/3</text><rect x="162" y="207" width="26" height="17" rx="4" fill="#fff"/><text x="175" y="220" text-anchor="middle" font-family="sans-serif" font-size="14">1/2</text>
+    <rect x="205" y="159" width="26" height="17" rx="4" fill="#fff"/><text x="218" y="172" text-anchor="middle" font-family="sans-serif" font-size="14">2/3</text><rect x="202" y="241" width="26" height="17" rx="4" fill="#fff"/><text x="215" y="254" text-anchor="middle" font-family="sans-serif" font-size="14">1/2</text><rect x="227" y="283" width="26" height="17" rx="4" fill="#fff"/><text x="240" y="296" text-anchor="middle" font-family="sans-serif" font-size="14">1</text>
+    <rect x="300" y="348" width="26" height="17" rx="4" fill="#fff"/><text x="313" y="361" text-anchor="middle" font-family="sans-serif" font-size="14">1/3</text><rect x="376" y="150" width="26" height="17" rx="4" fill="#fff"/><text x="389" y="163" text-anchor="middle" font-family="sans-serif" font-size="14">1/3</text>
+    <rect x="412" y="208" width="26" height="17" rx="4" fill="#fff"/><text x="425" y="221" text-anchor="middle" font-family="sans-serif" font-size="14">1/3</text><rect x="497" y="207" width="26" height="17" rx="4" fill="#fff"/><text x="510" y="220" text-anchor="middle" font-family="sans-serif" font-size="14">1/2</text>
+    <rect x="439" y="358" width="26" height="17" rx="4" fill="#fff"/><text x="452" y="371" text-anchor="middle" font-family="sans-serif" font-size="14">1/4</text><rect x="569" y="294" width="26" height="17" rx="4" fill="#fff"/><text x="582" y="307" text-anchor="middle" font-family="sans-serif" font-size="14">1/4</text>
+    <rect x="765" y="114" width="26" height="17" rx="4" fill="#fff"/><text x="778" y="127" text-anchor="middle" font-family="sans-serif" font-size="14">2/5</text><rect x="638" y="213" width="26" height="17" rx="4" fill="#fff"/><text x="651" y="226" text-anchor="middle" font-family="sans-serif" font-size="14">3/5</text>
+    <rect x="740" y="213" width="26" height="17" rx="4" fill="#fff"/><text x="753" y="226" text-anchor="middle" font-family="sans-serif" font-size="14">3/4</text><rect x="767" y="333" width="26" height="17" rx="4" fill="#fff"/><text x="780" y="346" text-anchor="middle" font-family="sans-serif" font-size="14">1/4</text>
+  </g>
+  <g fill="#fff" stroke="#1e293b" stroke-width="2.5">
+    <circle cx="132" cy="132" r="21"/><circle cx="132" cy="305" r="21"/><circle cx="292" cy="225" r="21"/>
+    <circle cx="463" cy="130" r="21"/><circle cx="463" cy="317" r="21"/>
+    <circle cx="700" cy="137" r="21"/><circle cx="700" cy="316" r="21"/>
+  </g>
+  <g fill="#0f172a" font-family="system-ui,sans-serif" font-size="17" font-weight="700" text-anchor="middle">
+    <text x="132" y="138" text-anchor="middle" font-family="sans-serif">1</text><text x="132" y="311" text-anchor="middle" font-family="sans-serif">2</text><text x="292" y="231" text-anchor="middle" font-family="sans-serif">3</text>
+    <text x="463" y="136" text-anchor="middle" font-family="sans-serif">4</text><text x="463" y="323" text-anchor="middle" font-family="sans-serif">5</text>
+    <text x="700" y="143" text-anchor="middle" font-family="sans-serif">6</text><text x="700" y="322" text-anchor="middle" font-family="sans-serif">7</text>
+  </g>
+</svg>
