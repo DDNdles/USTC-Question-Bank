@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 136,
-    "questions": 34756,
-    "quarantined": 299,
+    "questions": 34747,
+    "quarantined": 300,
     "by_origin": {
-      "official": 15722,
-      "community": 3863,
-      "ai": 15171
+      "official": 15703,
+      "community": 3861,
+      "ai": 15183
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 1,
       "by_origin": {
-        "official": 435,
+        "official": 433,
         "community": 14,
-        "ai": 63
+        "ai": 65
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "4796d5aa7e7c3debb68f56c012872c55e6574c2ba4b543750fdcf2c600a4797a",
+        "questions": "8d34f308d2bec75186eb5a817176f9e5e0c7b3fbfb265221e1aa370e72daf2d2",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "6560f56fcdd75665756902ef843536cedf2ea004deb778cdc5ead2a46cc44b15"
+        "meta": "5d23f27a37c28bb1f0f0be2ba0d5556534402b91876bb3c4f592d7f6db5a345d"
       }
     },
     {
@@ -2244,12 +2244,12 @@
       "name_en": "Functional Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 247,
-      "quarantined": 0,
+      "total": 238,
+      "quarantined": 1,
       "by_origin": {
-        "official": 36,
+        "official": 19,
         "community": 0,
-        "ai": 211
+        "ai": 219
       },
       "exam_years": [
         2016,
@@ -2270,9 +2270,9 @@
         "meta": "courses/MATH3004/meta.json"
       },
       "sha256": {
-        "questions": "41176f51b018119296c9fee3633403f7b4d624e741b4e3d9be9d7170d678d11b",
+        "questions": "9646239b7f50831c340b596b3bdac71df3a04f32116590a9b8cf6ff0524d01ba",
         "taxonomy": "4a8db535ade8a181d40d629df514bd4b5c59774800ad486a8bad54cf0437686f",
-        "meta": "4ff72d261b23f668ca12ce356572016d5e7f4bf3d93d61f9e215b6246f6aca47"
+        "meta": "c51d5d48b8820d1d22c32948fc1106c532d534327ff26fd035c9e1fae5499e32"
       }
     },
     {
@@ -3303,8 +3303,8 @@
       "quarantined": 1,
       "by_origin": {
         "official": 0,
-        "community": 8,
-        "ai": 20
+        "community": 6,
+        "ai": 22
       },
       "exam_years": [
         2019,
@@ -3317,9 +3317,9 @@
         "meta": "courses/017165/meta.json"
       },
       "sha256": {
-        "questions": "3ef6846a47140981ea638eb1873778f9ada59a68ee9b6e1c2c742eb599370572",
+        "questions": "08ee71b6d071fa1548191dfae08608a87582473384452647cd32114d22068c81",
         "taxonomy": "5cdf1473f139d83e0d6479586b25f86ad1b79c69741ca5fbaf95f04222c2ddad",
-        "meta": "50de03b039fa4f45bfa0f314b99b5d01fa951eb02167e3f5b2341d74d616f266"
+        "meta": "028f89d7f25bfbdc1d024109b4e3006b5301a6bd4e8780df8c3d74fd8380557a"
       }
     },
     {
