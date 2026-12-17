@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 120,
-    "questions": 34423,
+    "courses": 121,
+    "questions": 34428,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12511
+      "ai": 12516
     }
   },
   "courses": [
@@ -3780,6 +3780,33 @@
         "questions": "99cb65b4f3e18d7eb30006eb87159216bc0142c22bfc8f3aec103773bd0d5c32",
         "taxonomy": "586fa5afc6b7f34f949fc049b8850a9e0325d928ead6509e932222358fdc8cdd",
         "meta": "c63977e39265ce100611791178c09e026319a93b355299385f1594f157fac192"
+      }
+    },
+    {
+      "code": "MATH3005",
+      "name": "数理统计",
+      "name_en": "Mathematical Statistics",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 5,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 5
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/MATH3005/questions.jsonl",
+        "taxonomy": "courses/MATH3005/taxonomy.json",
+        "meta": "courses/MATH3005/meta.json"
+      },
+      "sha256": {
+        "questions": "6e9035cce7754edfb57ca21d93d0b31277807cdf95ad975f5fe14c40e0b44a8d",
+        "taxonomy": "1b8eb140eaa2b9afe81ca29dab895d4bccee1c8947ade080dc6c1942c3faee82",
+        "meta": "5c4e0d3236d158102986a91696eda0120f37496edf22603a688f5838128bd821"
       }
     }
   ]
