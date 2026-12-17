@@ -12,10 +12,10 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 35058,
+    "questions": 35053,
     "quarantined": 166,
     "by_origin": {
-      "official": 19803,
+      "official": 19798,
       "community": 2108,
       "ai": 13147
     }
@@ -1290,9 +1290,9 @@
       "total": 510,
       "quarantined": 1,
       "by_origin": {
-        "official": 438,
+        "official": 433,
         "community": 0,
-        "ai": 72
+        "ai": 77
       },
       "exam_years": [],
       "paths": {
@@ -1301,9 +1301,9 @@
         "meta": "courses/MARX1011/meta.json"
       },
       "sha256": {
-        "questions": "43730150ed68e86a7f68ccbf647ace695c744c6d2ef04fb0c1e77660400188f3",
+        "questions": "e9223b74309dba479a634b7aac883816e900131796a0cc8a288df7391b6d3747",
         "taxonomy": "067546b1fae52a3f94da1c1e9aaa1f31d2e443e856924f52eba540749d4d8e0f",
-        "meta": "1f503f94dcccc836f53ddb611cddbace890b4d928824b0a4227434c1eb779cac"
+        "meta": "fd30799b41212cc34d753399e5acb65f0391eefea40c7ed847efafb3dcd0d624"
       }
     },
     {
@@ -3769,12 +3769,12 @@
       "name_en": "Abstract Algebra (H)",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 8,
+      "total": 3,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 8
+        "ai": 3
       },
       "exam_years": [
         2025
@@ -3785,9 +3785,9 @@
         "meta": "courses/001704/meta.json"
       },
       "sha256": {
-        "questions": "99cb65b4f3e18d7eb30006eb87159216bc0142c22bfc8f3aec103773bd0d5c32",
+        "questions": "8290ded0a1373aabd5f1d40b8d66f0de3d69bdc649bbb98e9ee421494e91135a",
         "taxonomy": "586fa5afc6b7f34f949fc049b8850a9e0325d928ead6509e932222358fdc8cdd",
-        "meta": "c63977e39265ce100611791178c09e026319a93b355299385f1594f157fac192"
+        "meta": "a53e38865f6ba062adc6c1726604bf814b62e0096a098eaf7ef8867f7b55ca8a"
       }
     },
     {

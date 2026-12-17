@@ -11,31 +11,30 @@
       "id": "algh_25s_final",
       "rights": "third_party_exam",
       "description": "夜析导航索引之 2025 春季期末试卷选题",
-      "count": 8
+      "count": 3
     }
   ],
   "known_notes": [
-    "仅选录核对过的子题，不代表整卷或课程全覆盖。",
+    "选录原卷第一、二、三大题；每条保留本大题的全部小问，未收入第四大题。",
     "原卷无再分发许可，本库不收录原始文件、试卷原文、原图或已有解答。",
     "第二题原提示的余弦符号有误，见题目质检说明。"
   ],
   "stats": {
-    "total": 8,
+    "total": 3,
     "quarantined": 0,
     "taxonomy_nodes": 3,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 8
+      "ai": 3
     },
     "by_type": {
-      "proof": 3,
-      "solve": 5
+      "solve": 3
     },
     "by_difficulty": {
       "1": 0,
-      "2": 4,
-      "3": 3,
+      "2": 1,
+      "3": 1,
       "4": 1,
       "5": 0
     },
@@ -48,7 +47,7 @@
     "taxonomy": "courses/001704/taxonomy.json"
   },
   "sha256": {
-    "questions": "99cb65b4f3e18d7eb30006eb87159216bc0142c22bfc8f3aec103773bd0d5c32",
+    "questions": "8290ded0a1373aabd5f1d40b8d66f0de3d69bdc649bbb98e9ee421494e91135a",
     "taxonomy": "586fa5afc6b7f34f949fc049b8850a9e0325d928ead6509e932222358fdc8cdd"
   }
 }
