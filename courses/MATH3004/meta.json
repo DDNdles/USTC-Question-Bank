@@ -7,24 +7,24 @@
   "category": "professional",
   "description": "中国科学技术大学《泛函分析》（课号 MATH3004）结构化题库，收录 2016–2026 年19 套期中/期末真题（含 2016/2017 H 班期末与 2022 期末（uexam 版）H 班卷，172 题）、殷保群班《实变函数与泛函分析习题集》（68 题）及泛函分析习题课讲义与作业（53 题）共 293 题，其中 125 题附原卷或习题集参考解答（origin=official）、168 题由模型独立推导与证明。",
   "stats": {
-    "total": 248,
+    "total": 247,
     "quarantined": 0,
     "taxonomy_nodes": 32,
     "by_origin": {
-      "official": 90,
+      "official": 44,
       "community": 0,
-      "ai": 158
+      "ai": 203
     },
     "by_type": {
-      "blank": 21,
+      "blank": 20,
       "proof": 173,
-      "single": 19,
-      "solve": 35
+      "single": 16,
+      "solve": 38
     },
     "by_difficulty": {
       "1": 4,
       "2": 57,
-      "3": 105,
+      "3": 104,
       "4": 79,
       "5": 3
     },
@@ -51,7 +51,7 @@
     },
     {
       "id": "fa_drill",
-      "count": 121,
+      "count": 120,
       "rights": "third_party_notes",
       "description": "殷保群班《实变函数与泛函分析习题集》（68 题）与泛函分析习题课讲义/作业（53 题）"
     }
@@ -66,7 +66,7 @@
     "taxonomy": "courses/MATH3004/taxonomy.json"
   },
   "sha256": {
-    "questions": "57daa107416d21e1fab0804eb14b7739c2a94f6ee07a0086ad6b1e58ca5b16a7",
+    "questions": "49b8d045c8da714479fe5c69e2155a64199c1bbcb6cdc690b07f8bde59793fcb",
     "taxonomy": "4a8db535ade8a181d40d629df514bd4b5c59774800ad486a8bad54cf0437686f"
   }
 }
