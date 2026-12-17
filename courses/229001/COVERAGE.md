@@ -640,3 +640,21 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_g
 | [Additional 15](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-16) | 2 | `229001-levin4-graph23-add-15` | 第二幅图只加五条内圈边，出现三角形，25边时按三边界计数不出矛盾；删内圈边得已证非平面子图。 |
 
 本批8个正式原号、10个可答目标；5新（6目标）及3整复（4目标）。结合此前的 Preview/Reading、两个正文 Investigate、双版本 Practice 与 Additional 1–7，本节29个客观原位、84个题内目标已对账，共14新记录、13组全复用（工作纸三个原位合入一个新记录，双版本Practice不重复计原号）。个人开放提问另列；这不是全书覆盖。
+
+## Levin 4e §2.4 Euler Trails and Circuits：Preview 与 Reading
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=161)。Investigate 在PDF p.161（印页141），六图活动p.162（印页142），有序对p.163（印页143），Reading p.165（印页145）。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、图的边规则与解法为改动；非代码MIT、非科大试卷，不附原图或控件。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Preview Investigate](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#sec_gt-paths-14-2) | 1 | `229001-levin4-graph24-preview-octahedron-spider` | 正八面体跨面取对偶立方体图，八点度3；不是原几何体顶点度4的问题。 |
+| [网页 Worksheet 1 / PDF 无号分类](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#pa-gt-paths-1) | 6 | `229001-levin4-graph24-preview-six-graphs` | 六图分别无、有迹无回路、两者均有、有迹无回路、两者均有、无。四个存在例另外给逐边走法。图容器 `PA-gt-paths-2` 同属本项。 |
+| [网页 Worksheet 2 / PDF Worksheet 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#pa-gt-paths-2) | 7 | `229001-levin4-graph24-preview-six-graphs` | 六个按非增排序的度序列及两版都明确提出的度数奇偶猜想。G5与 `229001-levin4-graph22-preview-two-extrema` 是同一图，旧求生成树，不移作这两问的解；欧拉判据局部可用 `011040-eng-source-6-07`。 |
+| [网页 Worksheet 3 / PDF Worksheet 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#pa-gt-paths-3) | 13 | `229001-levin4-graph24-preview-oriented-incidences` | 有序边对一组、配对填写的六个度数与出现次数行、第(b)的4次、以及末(c)五条选择逐判（仅2、5）。固定PDF保同题句但未列选句，五条具体选项取网页显示；不重复计题号。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#rq-gt-paths-vs-circuits) | 1 | `011040-eng-source-6-07`（整复） | 旧解明确回路为闭合的逐边一次行走，因而必同时是欧拉迹。不可能存在只具回路却无迹的图。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#rq-gt-paths-trees) | 2 | `011040-sakura-ch2-02`、`011040-sakura-ch6-01`、`011040-sakura-ch2-03`、`011040-eng-source-6-07`（合用整复） | 非平凡树至少两片叶，度1皆为奇。若能沿遍每条边，最多两个奇度点，故恰两叶；两片叶的树是路径，沿路径走即充分。非平凡树绝无欧拉回路；若采已证算法的零边约定，单点树有平凡的闭欧拉迹/回路，若要求非零行走则排除这项。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#rq-gt-paths-q) | 0 | 开放提问 | 读者自选仍有疑问的问题，无标准答。 |
+
+正文讲解的七桥例不额外计题：`229001-levin4-graph21-preview-bridges` 已用同一四个地点和七座桥（包括平行边）的边表、四奇点和进出配对，完整回答为何无迹。
+
+本批6个客观原位、30个目标；3新记录27目标（六图分类与度序列保留各原位后合一）、2整复3目标。每个顶点的度数与出现次数按一对计目标而非两个字段；网页/PDF同题原号不重复计。另1个开放反馈，Practice与Additional后续单批。
