@@ -22,6 +22,13 @@
       "level": 1,
       "parent_id": null,
       "chapter_ref": null
+    },
+    {
+      "id": "ms.sample",
+      "name": "抽样分布与枢轴量",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
     }
   ]
 }
