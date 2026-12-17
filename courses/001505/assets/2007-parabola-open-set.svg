@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="329" viewBox="0 0 530 329" role="img" aria-labelledby="title desc">
+<title id="title">Open parabolic region</title><desc id="desc">The green region is left of the dashed parabola x=(1-y²)/2. Its vertex (1/2,0) and axis crossings (0,1) and (0,-1) are excluded.</desc>
+<rect width="530" height="329" fill="white"/>
+<path d="M35 19.0 H163.25 Q500.75,154.00 163.25,289.00 H35Z" fill="#d6f2e8"/>
+<g fill="none" stroke="#617485"><path d="M35 154H490m-8 -4 8 4-8 4"/><path d="M305 289V17m-4 8 4-8 4 8"/></g>
+<path d="M163.25,19.00 Q500.75,154.00 163.25,289.00" fill="none" stroke="#0a705d" stroke-width="2.8" stroke-dasharray="7 5"/>
+<g stroke="#0a705d" stroke-width="2" fill="white"><circle cx="332" cy="154" r="4"/><circle cx="305" cy="100" r="4"/><circle cx="305" cy="208" r="4"/></g>
+<g font-family="DejaVu Sans, sans-serif" fill="#163846" font-size="14"><text x="495" y="158">x</text><text x="315" y="26">y</text><text x="343" y="149">(1/2, 0)</text><text x="318" y="101">(0, 1)</text><text x="318" y="213">(0, −1)</text><text x="60" y="128">x &lt; (1 − y²)/2</text><text x="115" y="313">Dashed boundary excluded; shading continues left.</text></g>
+</svg>

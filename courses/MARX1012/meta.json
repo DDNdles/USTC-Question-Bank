@@ -8,12 +8,12 @@
   "description": "中国科学技术大学《思想道德与法治》（课号 MARX1012）结构化题库，全量收录 2021 秋 / 2024 秋 / 2025 年德法机考题库（1,137 题）、2022–2025 思政与无纸化考试试题（29 题）、2023 版复习与教材提纲（38 题）及课后思考题（23 题）共 1,227 题，覆盖 18 个二级知识点，其中 1,195 题附题库/教材标准答案（origin=official）、9 题为社区整理参考解答（origin=community）、23 题由模型独立推导。",
   "stats": {
     "total": 1227,
-    "quarantined": 0,
+    "quarantined": 3,
     "taxonomy_nodes": 25,
     "by_origin": {
-      "official": 1195,
-      "community": 9,
-      "ai": 23
+      "official": 1140,
+      "community": 60,
+      "ai": 27
     },
     "by_type": {
       "blank": 72,
@@ -24,8 +24,8 @@
     "by_difficulty": {
       "1": 295,
       "2": 847,
-      "3": 72,
-      "4": 13,
+      "3": 73,
+      "4": 12,
       "5": 0
     },
     "exam_years": [
@@ -69,7 +69,7 @@
     "taxonomy": "courses/MARX1012/taxonomy.json"
   },
   "sha256": {
-    "questions": "3d9d3460634a633b13a8a7cadf3fe0e23008b5cba91a2fbaae92dd2b8de281f0",
+    "questions": "990ca8dcde38e23419e82e4bbde152e059bd4e1e78bf0edd0c39d36eaf944bbb",
     "taxonomy": "03db05ace11fc72ca97e50ac6f8a29e47b0a57a3a47a58490de03a467eab872e"
   }
 }

@@ -384,7 +384,7 @@ class TestQuestionBank(unittest.TestCase):
             ("PHYS1001B", 145, 145),
             ("PHYS1002B", 30, 30),
             ("PHYS1004H", 37, 37),
-            ("PHYS1004C", 86, 86),
+            ("PHYS1004C", 83, 83),
             ("PHYS1004B", 61, 61),
             ("PHYS1001H", 14, 14),
             ("019161", 4, 4),
@@ -440,6 +440,13 @@ class TestQuestionBank(unittest.TestCase):
         import hashlib
         import xml.etree.ElementTree as ET
 
+        for first in (1, 4, 7):
+            item = self.bank.get(f"PHYS1004C-exam-2018s-f-{first:02d}")
+            self.assertEqual(len(item.stem_figures), 1)
+            for part in (1, 2, 3):
+                self.assertIn(f"（{part}）", item.stem_md)
+                self.assertIn(f"（{part}）", item.answer_md)
+        self.assertIn("静止", self.bank.get("PHYS1004C-exam-2018s-f-07").stem_figures[0].alt)
         coax = self.bank.get("PHYS1004C-exam-2023f-m-15")
         self.assertEqual(len(coax.stem_figures), 1)
         self.assertIn("25 分", coax.stem_md)

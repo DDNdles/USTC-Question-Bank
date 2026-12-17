@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 35011,
-    "quarantined": 220,
+    "questions": 35002,
+    "quarantined": 223,
     "by_origin": {
-      "official": 19400,
-      "community": 2316,
-      "ai": 13295
+      "official": 19336,
+      "community": 2367,
+      "ai": 13299
     }
   },
   "courses": [
@@ -810,12 +810,12 @@
       "name_en": "Electromagnetism (C)",
       "department": "物理学院",
       "category": "common",
-      "total": 139,
+      "total": 133,
       "quarantined": 1,
       "by_origin": {
-        "official": 34,
+        "official": 25,
         "community": 33,
-        "ai": 72
+        "ai": 75
       },
       "exam_years": [
         2017,
@@ -831,9 +831,9 @@
         "meta": "courses/PHYS1004C/meta.json"
       },
       "sha256": {
-        "questions": "3051990fbe6b4d340bfd47c5811546ac185ce15110aaaa3400d8d938a56187fd",
+        "questions": "f14f1f7a5cfdc1d5df0e83f7fe6a424bff893ab3958064b8e2a1bac84c2be17c",
         "taxonomy": "fbee754f07cd08cd5f0ddfdd4c8f312dcf17ba76de258fad058114043406329b",
-        "meta": "4b0ac3c17ce0502295c8ccdc1c1f833a122b98576b91ea36d0300b0af118cd90"
+        "meta": "12fd1103aa18181343ab5106ca15cd26644e77225aa0d3dd5d7cd029ed79de1c"
       }
     },
     {
@@ -1064,11 +1064,11 @@
       "department": "马克思主义学院",
       "category": "common",
       "total": 1227,
-      "quarantined": 0,
+      "quarantined": 3,
       "by_origin": {
-        "official": 1195,
-        "community": 9,
-        "ai": 23
+        "official": 1140,
+        "community": 60,
+        "ai": 27
       },
       "exam_years": [
         2022,
@@ -1081,9 +1081,9 @@
         "meta": "courses/MARX1012/meta.json"
       },
       "sha256": {
-        "questions": "3d9d3460634a633b13a8a7cadf3fe0e23008b5cba91a2fbaae92dd2b8de281f0",
+        "questions": "990ca8dcde38e23419e82e4bbde152e059bd4e1e78bf0edd0c39d36eaf944bbb",
         "taxonomy": "03db05ace11fc72ca97e50ac6f8a29e47b0a57a3a47a58490de03a467eab872e",
-        "meta": "01df44ffa859da4e80d94868b7516e2cab727167822be76f6e810d30b1e1b524"
+        "meta": "9eb3154dcbb4c6f9831df5b7b51d471920e8ff6cc5c2e3ba1fef2135da5d5419"
       }
     },
     {
@@ -1651,12 +1651,12 @@
       "name_en": "Complex Variables (A)",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 159,
+      "total": 156,
       "quarantined": 0,
       "by_origin": {
         "official": 16,
         "community": 0,
-        "ai": 143
+        "ai": 140
       },
       "exam_years": [
         2005,
@@ -1676,9 +1676,9 @@
         "meta": "courses/001505/meta.json"
       },
       "sha256": {
-        "questions": "69189b97e24089a14bedfe0807c11f1b239d65d84d8ae3f3fd1d2b57f08b1963",
+        "questions": "5e65dba727a62614f65247cb6ffbf3419cb745736e6827e3674d2ce57c2f9ccc",
         "taxonomy": "a9fca43372b8ea5d4baaafbbbcc5ddb7ee5715f407f958d7c495bb5321855e27",
-        "meta": "203c94a6f9e51766cb5a1064107425b520bf2ae4d45ddd7aef2537202515c5b0"
+        "meta": "d09b1eb03839510c14556d8ebafa81a5ace9ee0519cc06f1dd685656ed65ffa9"
       }
     },
     {
