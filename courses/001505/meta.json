@@ -7,25 +7,25 @@
   "category": "professional",
   "description": "中国科学技术大学《复变函数A》（课号 001505）结构化题库，收录 2005–2024 年历年期末真题共 10 套（173 题），覆盖 23 个二级知识点，其中 17 题附 2019–2020 学年第一学期原卷参考答案（origin=official）、156 题由模型独立推导并配分步解析。",
   "stats": {
-    "total": 165,
+    "total": 159,
     "quarantined": 0,
     "taxonomy_nodes": 31,
     "by_origin": {
       "official": 16,
       "community": 0,
-      "ai": 149
+      "ai": 143
     },
     "by_type": {
       "blank": 38,
       "proof": 13,
-      "solve": 114
+      "solve": 108
     },
     "by_difficulty": {
       "1": 2,
       "2": 26,
-      "3": 49,
-      "4": 61,
-      "5": 27
+      "3": 48,
+      "4": 57,
+      "5": 26
     },
     "exam_years": [
       2005,
@@ -43,7 +43,7 @@
   "batches": [
     {
       "id": "cva_exams",
-      "count": 165,
+      "count": 159,
       "rights": "third_party_exam",
       "description": "2005–2024 年复变函数A 10 套历年期末真题及参考答案（173 题）"
     }
@@ -57,7 +57,7 @@
     "taxonomy": "courses/001505/taxonomy.json"
   },
   "sha256": {
-    "questions": "5ccd8366da0c99efcc44f947c15c754417380b2a8afa1db60d27f46c1afd87d7",
+    "questions": "69189b97e24089a14bedfe0807c11f1b239d65d84d8ae3f3fd1d2b57f08b1963",
     "taxonomy": "a9fca43372b8ea5d4baaafbbbcc5ddb7ee5715f407f958d7c495bb5321855e27"
   }
 }

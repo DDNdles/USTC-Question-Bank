@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34994,
-    "quarantined": 215,
+    "questions": 34988,
+    "quarantined": 220,
     "by_origin": {
-      "official": 19413,
-      "community": 2314,
-      "ai": 13267
+      "official": 19400,
+      "community": 2316,
+      "ai": 13272
     }
   },
   "courses": [
@@ -1288,11 +1288,11 @@
       "department": "马克思主义学院",
       "category": "common",
       "total": 515,
-      "quarantined": 47,
+      "quarantined": 52,
       "by_origin": {
-        "official": 69,
-        "community": 213,
-        "ai": 233
+        "official": 56,
+        "community": 215,
+        "ai": 244
       },
       "exam_years": [],
       "paths": {
@@ -1301,9 +1301,9 @@
         "meta": "courses/MARX1011/meta.json"
       },
       "sha256": {
-        "questions": "288a5f2646ed18a5d37aa739000fef3207af4368a926c6231fb776a7331be017",
+        "questions": "6f8cb625a56318d30d3c3e8df8fee7e57bb51bd69472e2a0d27cd359b21ca9fe",
         "taxonomy": "067546b1fae52a3f94da1c1e9aaa1f31d2e443e856924f52eba540749d4d8e0f",
-        "meta": "7b331340d91d2ee2627fba6b78ee67c918cbe0d7ae743b70c8be4ca8ed5e878c"
+        "meta": "55c3034bec082fc4d768b975287d33afe7c00e506b526e8c2f770292790da2e9"
       }
     },
     {
@@ -1651,12 +1651,12 @@
       "name_en": "Complex Variables (A)",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 165,
+      "total": 159,
       "quarantined": 0,
       "by_origin": {
         "official": 16,
         "community": 0,
-        "ai": 149
+        "ai": 143
       },
       "exam_years": [
         2005,
@@ -1676,9 +1676,9 @@
         "meta": "courses/001505/meta.json"
       },
       "sha256": {
-        "questions": "5ccd8366da0c99efcc44f947c15c754417380b2a8afa1db60d27f46c1afd87d7",
+        "questions": "69189b97e24089a14bedfe0807c11f1b239d65d84d8ae3f3fd1d2b57f08b1963",
         "taxonomy": "a9fca43372b8ea5d4baaafbbbcc5ddb7ee5715f407f958d7c495bb5321855e27",
-        "meta": "e700b5129c333df0faf5151fdfed53e4dce48827f01031ff171c76d2d798677b"
+        "meta": "203c94a6f9e51766cb5a1064107425b520bf2ae4d45ddd7aef2537202515c5b0"
       }
     },
     {

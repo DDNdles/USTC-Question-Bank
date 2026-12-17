@@ -8,12 +8,12 @@
   "description": "中国科学技术大学《马克思主义基本原理》（课号 MARX1011）结构化题库，收录期末回忆试题、教材课后习题与复习资料、考研辨析题和材料分析题。",
   "stats": {
     "total": 515,
-    "quarantined": 47,
+    "quarantined": 52,
     "taxonomy_nodes": 27,
     "by_origin": {
-      "official": 69,
-      "community": 213,
-      "ai": 233
+      "official": 56,
+      "community": 215,
+      "ai": 244
     },
     "by_type": {
       "multi": 7,
@@ -58,7 +58,7 @@
     "taxonomy": "courses/MARX1011/taxonomy.json"
   },
   "sha256": {
-    "questions": "288a5f2646ed18a5d37aa739000fef3207af4368a926c6231fb776a7331be017",
+    "questions": "6f8cb625a56318d30d3c3e8df8fee7e57bb51bd69472e2a0d27cd359b21ca9fe",
     "taxonomy": "067546b1fae52a3f94da1c1e9aaa1f31d2e443e856924f52eba540749d4d8e0f"
   }
 }
