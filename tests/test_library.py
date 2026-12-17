@@ -384,7 +384,7 @@ class TestQuestionBank(unittest.TestCase):
             ("PHYS1001B", 145, 145),
             ("PHYS1002B", 30, 30),
             ("PHYS1004H", 37, 37),
-            ("PHYS1004C", 94, 94),
+            ("PHYS1004C", 90, 90),
             ("PHYS1004B", 61, 61),
             ("PHYS1001H", 14, 14),
             ("019161", 4, 4),
@@ -440,7 +440,7 @@ class TestQuestionBank(unittest.TestCase):
         import hashlib
         import xml.etree.ElementTree as ET
 
-        for course, prefix in [("PHYS1004B", "f"), ("PHYS1004C", "f2")]:
+        for course, prefix in [("PHYS1004B", "f"), ("PHYS1004C", "f2"), ("PHYS1004C", "f")]:
             bank = self.bank[course]
             for first, nsub in [(1, 3), (4, 2), (6, 2)]:
                 q = self.bank.get(f"{course}-exam-2021f-{prefix}-{first:02d}")
@@ -458,6 +458,9 @@ class TestQuestionBank(unittest.TestCase):
                     self.assertEqual(svg.get("viewBox"), "0 0 640 300")
                     words = " ".join(svg.itertext())
                     required = ["+Q", "−Q", "radius a", "radius b", "ω"] if first == 1 else ["h(t)", "R", "U", "v", "Lower plate fixed"]
+                    if first == 6 and (course, prefix) == ("PHYS1004C", "f"):
+                        required = ["V", "λ", "h(t)", "Lower plate fixed", "R"]
+                        self.assertIn("输出功率", q.answer_md)
                     for label in required:
                         self.assertIn(label, words)
 

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300"><rect width="640" height="300" fill="white"/><g fill="none" stroke="#234260" stroke-width="2"><ellipse cx="192" cy="92" rx="126" ry="23" fill="#f1e3dc"/><ellipse cx="192" cy="207" rx="126" ry="23" fill="#e0eaf4"/>
+<path d="M318 92h183v35 M501 178v29H318 M481 140h40 M489 155h24 M501 127v13 M501 155v23"/>
+<path d="M192 92V24 m-5 9 5-9 5 9 M192 207H79 m8-4 -8 4 8 4 M42 92v115 M36 92h12 M36 207h12"/>
+</g><g fill="#182634" font-family="sans-serif" font-size="18"><text x="205" y="39">λ</text><text x="8" y="157">h(t)</text><text x="118" y="198">R</text><text x="527" y="138">+</text><text x="527" y="167">−</text><text x="551" y="155">V</text><text x="115" y="260">L: Lower plate fixed</text><text x="245" y="61">M: upper plate moves up</text></g></svg>
