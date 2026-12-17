@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34580,
+    "questions": 34589,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12668
+      "ai": 12677
     }
   },
   "courses": [
@@ -4137,15 +4137,16 @@
       "name_en": "Quantum Mechanics B",
       "department": "物理学院",
       "category": "professional",
-      "total": 7,
+      "total": 16,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 7
+        "ai": 16
       },
       "exam_years": [
-        2025
+        2025,
+        2026
       ],
       "paths": {
         "questions": "courses/022059/questions.jsonl",
@@ -4153,9 +4154,9 @@
         "meta": "courses/022059/meta.json"
       },
       "sha256": {
-        "questions": "accd5e66cb917870913324475a532efcab741413f56c0c623be89c2911828e06",
+        "questions": "0ea2ae1ad549fccd96f8b7474ce04528e2022b3bbafa0702601ab70e64c6d0f7",
         "taxonomy": "ebb08528c7d659eda1d8008145009158fc8cfe97debb6f731aa96d391f806b6b",
-        "meta": "472facc71dbf7654f188006b435d9c3b935f3ce5c940edee6943a540ec803bc2"
+        "meta": "e7b0f12cfb91209b750e3fe0ad5abcb6b3877e855f78aa1ee7cdbd0b5940b901"
       }
     },
     {

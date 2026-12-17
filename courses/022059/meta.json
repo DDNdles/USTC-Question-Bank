@@ -5,28 +5,29 @@
   "name_en": "Quantum Mechanics B",
   "department": "物理学院",
   "category": "professional",
-  "description": "可独立作答的量子力学 B 回忆题，涉及表象、演化、谐振子、全同粒子及角动量。",
+  "description": "来自量子力学 B 公开排版稿的题目与独立解答，检索范围、回忆题条件解及缺项见 COVERAGE.md。",
   "stats": {
-    "total": 7,
+    "total": 16,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 7
+      "ai": 16
     },
     "by_type": {
-      "solve": 7
+      "solve": 16
     },
     "by_difficulty": {
       "1": 0,
       "2": 1,
-      "3": 6,
-      "4": 0,
+      "3": 12,
+      "4": 3,
       "5": 0
     },
     "exam_years": [
-      2025
+      2025,
+      2026
     ]
   },
   "batches": [
@@ -39,21 +40,27 @@
     {
       "id": "qm_b_2025f_final_recollection",
       "rights": "third_party_exam",
-      "description": "2025 秋期末手写回忆重排版。仅录 3、4(1)、5。",
-      "count": 3
+      "description": "2025 秋期末手写回忆重排版；第1、2、7为明示假设的条件解，第4(2)的算符仍待核。",
+      "count": 7
+    },
+    {
+      "id": "qm_b_2026f_mid_unknown",
+      "rights": "third_party_exam",
+      "description": "2026 秋期中公开排版稿，未核原卷或回忆属性。三小问复用既有条目（含量子力学 A 的通解），逐项见 COVERAGE.md。",
+      "count": 5
     }
   ],
   "known_notes": [
-    "两份公开材料首页均注明是评课社区手写回忆的重排，不是正式原卷；题次对应回忆整理稿。按 022059 归档，不并入量子力学 A（022148）。",
-    "期中第 2 题缺失，第 1(2) 的根号范围疑误，未收。期末第 1、2、6、7 题有材料数据、记号或物理定义疑点，第 4(2) 的两个算符未定义，未猜补。",
-    "题面仅重述可核的数学条件；未转载排版原文、原文件或答案。"
+    "2025两份公开材料首页明确是评课社区手写回忆重排；2026秋期中来源版别未核。按 022059 独立归档，不与量子力学 A（022148）混合。",
+    "2025期中第2题在来源中缺失，第1(2)式误排；期末第4(2)缺算符定义，第1、2、7仅给条件解。题号、重复、权限及待补见 COVERAGE.md。",
+    "仅用可核的数学条件独立重述和求解，未转载原图、排版原文、文件或解答。"
   ],
   "files": {
     "questions": "courses/022059/questions.jsonl",
     "taxonomy": "courses/022059/taxonomy.json"
   },
   "sha256": {
-    "questions": "accd5e66cb917870913324475a532efcab741413f56c0c623be89c2911828e06",
+    "questions": "0ea2ae1ad549fccd96f8b7474ce04528e2022b3bbafa0702601ab70e64c6d0f7",
     "taxonomy": "ebb08528c7d659eda1d8008145009158fc8cfe97debb6f731aa96d391f806b6b"
   }
 }
