@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="715" height="360" viewBox="0 0 715 360"><title>Four-bit gated transfer network (functional netlist)</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="358" y="23" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Data pair at each selector; COMP chooses data 0 or 1</text>
+<rect x="20" y="55" width="271" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="155" y="78" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">0: A₁      1: NOT A₁</text>
+<path d="M291 72 H334" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="337" y="55" width="125" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="400" y="77" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">select COMP</text>
+<path d="M462 72 H500" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="503" y="55" width="114" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="561" y="77" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">AND Z′</text>
+<text x="668" y="77" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Y1</text>
+<path d="M617 72 H647" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="20" y="115" width="271" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="155" y="138" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">0: A₂      1: A₂</text>
+<path d="M291 132 H334" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="337" y="115" width="125" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="400" y="137" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">select COMP</text>
+<path d="M462 132 H500" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="503" y="115" width="114" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="561" y="137" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">AND Z′</text>
+<text x="668" y="137" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Y2</text>
+<path d="M617 132 H647" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="20" y="175" width="271" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="155" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">0: A₃      1: A₂ XOR A₃</text>
+<path d="M291 192 H334" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="337" y="175" width="125" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="400" y="197" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">select COMP</text>
+<path d="M462 192 H500" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="503" y="175" width="114" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="561" y="197" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">AND Z′</text>
+<text x="668" y="197" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Y3</text>
+<path d="M617 192 H647" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="20" y="235" width="271" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="155" y="258" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">0: A₄      1: NOR(A₂,A₃,A₄)</text>
+<path d="M291 252 H334" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="337" y="235" width="125" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="400" y="257" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">select COMP</text>
+<path d="M462 252 H500" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="503" y="235" width="114" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="561" y="257" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">AND Z′</text>
+<text x="668" y="257" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Y4</text>
+<path d="M617 252 H647" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="358" y="326" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">Equivalent rebuilt network for valid BCD input; A₁ is the least-significant bit.</text>
+</svg>

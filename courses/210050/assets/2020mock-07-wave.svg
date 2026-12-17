@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="216" viewBox="0 0 730 216"><title>Ideal master-slave output with asynchronous clear</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="365" y="20" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Ideal master-slave output with asynchronous clear</text>
+<text x="37" y="59" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">CLK</text>
+<path d="M75 43 H213.46 V67 H259.62 V43 H398.08 V67 H444.23 V43 H582.69 V67 H628.85 V43 H681" stroke="#304952" stroke-width="2" fill="none"/>
+<text x="37" y="111" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">A</text>
+<path d="M75 119 H121.15 V95 H153.46 V119 H467.31 V95 H501.92 V119 H522.69 V95 H555.00 V119 H681" stroke="#9a532a" stroke-width="2" fill="none"/>
+<text x="37" y="163" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Q</text>
+<path d="M75 171 H213.46 V147 H259.62 V171 H582.69 V147 H628.85 V171 H681" stroke="#27786a" stroke-width="2" fill="none"/>
+</svg>

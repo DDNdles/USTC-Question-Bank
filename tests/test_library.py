@@ -254,7 +254,11 @@ class TestQuestionBank(unittest.TestCase):
 
         q_mch = self.bank.get("MARX1010-debate-001")
         self.assertEqual(q_mch.course_code, "MARX1010")
-        self.assertEqual(q_mch.answer_origin, "official")
+        # The scanned question was retained, but the explanation is newly written.
+        self.assertEqual(q_mch.answer_origin, "ai")
+        self.assertIn("独立", q_mch.answer_origin_detail)
+        self.assertEqual(q_mch.answer_md, "ACD")
+        self.assertIn("251", q_mch.source_ref)
 
         q_mg = self.bank.get("MARX1013-tb-001")
         self.assertEqual(q_mg.course_code, "MARX1013")
