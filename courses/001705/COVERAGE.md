@@ -36,5 +36,70 @@
 ## 其他索引来源状态
 
 - 作者公开的 [2025 HW11](http://staff.ustc.edu.cn/~spliu/2025DG/hw_11_2025.pdf) 第1、2题与 2024 附作业前两题逐问相同；[2025 HW12](http://staff.ustc.edu.cn/~spliu/2025DG/hw_12_2025.pdf) 第1题与附作业第3题相同，均复用上表。两个教师 PDF 的 SHA-256 分别为 `70ca508c40052411d4955af3ecfb9f8983a5a77c31c145ec66cd808fc4be65b3` 与 `87535cf5ab8136d8e0ed8db2a7020e44b63e75c665d0b1536146f50ce6381ab9`；HW12 第2题并不在该附录内。
-- [刘世平教师课程主页](http://staff.ustc.edu.cn/~spliu/Teaching.html)：2025 秋课件和作业是独立来源，另核原题、近重复及失效项，不计入上面两个批次的完成范围。
+- [刘世平教师课程主页](http://staff.ustc.edu.cn/~spliu/Teaching.html)：2025 秋作业为独立来源，具体对账见下文。
 - 2023 秋期末（2024-01）、课程作业附件和两份手写笔记在也西索引中有评课社区入口，需要登录；未确认原附件正文，不标作已读、已覆盖。
+
+## 2025 秋教师公开作业：14 份可取文件、40 个原编号
+
+[刘世平教师课程页](http://staff.ustc.edu.cn/~spliu/Teach_DG2025.html)列出 HW1–15。逐份按原 PDF 题号核对 14 份可取文件，40 个原编号中，新建 30 条独立解析记录、10 个整组用现有题号精确对应；新增组有局部重合时逐问注明。HW9 的[教师原链接](http://staff.ustc.edu.cn/~spliu/2025DG/hw_9_2025.pdf)核得 HTTP 404，没有可靠原件；不猜题数、不补题、不把这份算作覆盖。
+
+| 教师文件 | 原编号 | 题库映射 |
+| --- | --- | --- |
+| [HW1](http://staff.ustc.edu.cn/~spliu/2025DG/hw1.pdf) | 1 | `001705-25f-spliu-hw01-q1`。两种结合的三重积都作答（旧 Lagrange 题仅部分重叠）。 |
+| [HW1](http://staff.ustc.edu.cn/~spliu/2025DG/hw1.pdf) | 2 | `001705-25f-spliu-hw01-q2`。独立重述与解答，原任务完整保留。 |
+| [HW1](http://staff.ustc.edu.cn/~spliu/2025DG/hw1.pdf) | 3 | 复用 `MATH3009-drill-lec-02`、`MATH3009-drill-lec-11`、`MATH3009-drill-lec-12`：非零方向恒定及三重积两向。 |
+| [HW2](http://staff.ustc.edu.cn/~spliu/2025DG/hw2_2025.pdf) | 1 | `001705-25f-spliu-hw02-q1`。独立重述与解答，原任务完整保留。 |
+| [HW2](http://staff.ustc.edu.cn/~spliu/2025DG/hw2_2025.pdf) | 2 | `001705-25f-spliu-hw02-q2`。独立重述与解答，原任务完整保留。 |
+| [HW2](http://staff.ustc.edu.cn/~spliu/2025DG/hw2_2025.pdf) | 3 | `001705-25f-spliu-hw02-q3`。独立重述与解答，原任务完整保留。 |
+| [HW2](http://staff.ustc.edu.cn/~spliu/2025DG/hw2_2025.pdf) | 4 | `001705-25f-spliu-hw02-q4`。三条指定曲线，椭圆只是部分重复。 |
+| [HW2](http://staff.ustc.edu.cn/~spliu/2025DG/hw2_2025.pdf) | 5 | `001705-25f-spliu-hw02-q5`。复辐角、连续对数、一般参数和实/极坐标全部作答。 |
+| [HW3](http://staff.ustc.edu.cn/~spliu/2025DG/hw3_2025.pdf) | 1 | `001705-25f-spliu-hw03-q1`。通式及指定三次曲线，明确 a=0 时挠率未定义。 |
+| [HW3](http://staff.ustc.edu.cn/~spliu/2025DG/hw3_2025.pdf) | 2 | `001705-25f-spliu-hw03-q2`。独立重述与解答，原任务完整保留。 |
+| [HW4](http://staff.ustc.edu.cn/~spliu/2025DG/hw4_2025.pdf) | 1 | `001705-25f-spliu-hw04-q1`。独立重述与解答，原任务完整保留。 |
+| [HW4](http://staff.ustc.edu.cn/~spliu/2025DG/hw4_2025.pdf) | 2 | 复用 `MATH3009-exam-2020f-m-08`、`MATH3009-exam-2020f-m-10`（也见 `MATH3009-drill-lec-41`、`MATH3009-drill-lec-42`）；恒定角速度对应圆柱螺旋线含零螺距圆周的约定。 |
+| [HW4](http://staff.ustc.edu.cn/~spliu/2025DG/hw4_2025.pdf) | 3 | `001705-25f-spliu-hw04-q3`。独立重述与解答，原任务完整保留。 |
+| [HW4](http://staff.ustc.edu.cn/~spliu/2025DG/hw4_2025.pdf) | 4 | `001705-25f-spliu-hw04-q4`。带原题的极点条件辨析。 |
+| [HW4](http://staff.ustc.edu.cn/~spliu/2025DG/hw4_2025.pdf) | 5 | `001705-25f-spliu-hw04-q5`。独立重述与解答，原任务完整保留。 |
+| [HW4](http://staff.ustc.edu.cn/~spliu/2025DG/hw4_2025.pdf) | 6 | `001705-25f-spliu-hw04-q6`。独立重述与解答，原任务完整保留。 |
+| [HW5](http://staff.ustc.edu.cn/~spliu/2025DG/hw_5_2025.pdf) | 1 | `001705-25f-spliu-hw05-q1`。第(i)重叠旧 Rodrigues 判别，第(ii)(iii)为完整教师组额外条件。 |
+| [HW6](http://staff.ustc.edu.cn/~spliu/2025DG/hw_6_2025.pdf) | 1 | 复用 `MATH3009-exam-2025f-m-09` 的等温坐标公式 $r_{uu}+r_{vv}=2EHn$；直接推出和向量的法向性及其为零等价于 $H=0$。 |
+| [HW6](http://staff.ustc.edu.cn/~spliu/2025DG/hw_6_2025.pdf) | 2 | 复用 `MATH3009-exam-2025f-m-10`–`12`：同一螺面/悬链关联族的参数可由全局取负按题源约定重写，相位变量互换。 |
+| [HW6](http://staff.ustc.edu.cn/~spliu/2025DG/hw_6_2025.pdf) | 3 | `001705-25f-spliu-hw06-q3`。(i)(v)新解；(ii)–(iv)复用 `MATH3009-exam-2020f-m-11`–`13`（空间反射不改变主线与渐近线）。 |
+| [HW6](http://staff.ustc.edu.cn/~spliu/2025DG/hw_6_2025.pdf) | 4 | `001705-25f-spliu-hw06-q4`。(ii)(iii)新解；(i)复用 `MATH3009-exam-2019f-m-03`。 |
+| [HW6](http://staff.ustc.edu.cn/~spliu/2025DG/hw_6_2025.pdf) | 5 | `001705-25f-spliu-hw06-q5`。(i)新解；(ii)–(v)复用 `MATH3009-exam-2020f-m-14`–`16`。 |
+| [HW7](http://staff.ustc.edu.cn/~spliu/2025DG/hw_7_2025.pdf) | 1 | `001705-25f-spliu-hw07-q1`。(5)新解；(1–4)见 `MATH3009-drill-lec-70`、`72`、`73` 及 `MATH3009-exam-2017f-f-11`–`13`。 |
+| [HW7](http://staff.ustc.edu.cn/~spliu/2025DG/hw_7_2025.pdf) | 2 | 复用 `MATH3009-drill-lec-64`、`MATH3009-drill-lec-65`。 |
+| [HW7](http://staff.ustc.edu.cn/~spliu/2025DG/hw_7_2025.pdf) | 3 | `001705-25f-spliu-hw07-q3`。(ii)(iii)新解；(i)见 `MATH3009-drill-lec-54`。 |
+| [HW8](http://staff.ustc.edu.cn/~spliu/2025DG/hw_8_2025.pdf) | 1 | 复用 `MATH3009-drill-hyt-76`。直母线上 II(r_v,r_v)=0，故「母线为主方向」等价于「母线为零主方向，沿母线法向不变」。 |
+| [HW8](http://staff.ustc.edu.cn/~spliu/2025DG/hw_8_2025.pdf) | 2 | `001705-25f-spliu-hw08-q2`。旧题只求 I、K；这里要主曲率及两族曲线。 |
+| [HW10](http://staff.ustc.edu.cn/~spliu/2025DG/hw_10_2025.pdf) | 1 | `001705-25f-spliu-hw10-q1`。(i)(ii)新解；(iii)曲率公式可对 `MATH3009-exam-2020f-m-15`、`16`，此处也按教师指定给活动标架求导。 |
+| [HW10](http://staff.ustc.edu.cn/~spliu/2025DG/hw_10_2025.pdf) | 2 | `001705-25f-spliu-hw10-q2`。结论旧见 `MATH3009-exam-2024f-m-16`，这里给原题指定的正交活动标架方法。 |
+| [HW11](http://staff.ustc.edu.cn/~spliu/2025DG/hw_11_2025.pdf) | 1 | 复用 `001705-24f-hw09-q1` 及其已标出的(i–iii)逐问映射；教师文件与附录同题。 |
+| [HW11](http://staff.ustc.edu.cn/~spliu/2025DG/hw_11_2025.pdf) | 2 | 复用 `001705-24f-hw09-q2` 及其已标出的(i–v)逐问映射；使用按原定义重算后的 Darboux 符号。 |
+| [HW12](http://staff.ustc.edu.cn/~spliu/2025DG/hw_12_2025.pdf) | 1 | 复用 `001705-24f-hw09-q3`：小测地圆四阶余项与三种常曲率恒等式，教师文件与附录逐问同源。 |
+| [HW12](http://staff.ustc.edu.cn/~spliu/2025DG/hw_12_2025.pdf) | 2 | `001705-25f-spliu-hw12-q2`。独立重述与解答，原任务完整保留。 |
+| [HW13](http://staff.ustc.edu.cn/~spliu/2025DG/hw_13_2025.pdf) | 1 | `001705-25f-spliu-hw13-q1`。覆盖原图两叶箭头，独立文字化。 |
+| [HW13](http://staff.ustc.edu.cn/~spliu/2025DG/hw_13_2025.pdf) | 2 | `001705-25f-spliu-hw13-q2`。独立重述与解答，原任务完整保留。 |
+| [HW13](http://staff.ustc.edu.cn/~spliu/2025DG/hw_13_2025.pdf) | 3 | 旋转参数及曲率复用 `MATH3009-exam-2024f-f2-13`、`MATH3009-exam-2024f-f2-14`，唯一闭测地线只用纠正后的 `001705-24f-q6-11c`。 |
+| [HW13](http://staff.ustc.edu.cn/~spliu/2025DG/hw_13_2025.pdf) | 4 | `001705-25f-spliu-hw13-q4`。独立重述与解答，原任务完整保留。 |
+| [HW14](http://staff.ustc.edu.cn/~spliu/2025DG/hw_14_2025.pdf) | 1 | `001705-25f-spliu-hw14-q1`。补足球面平行场与角度积分；旧 `MATH3009-drill-lec-197` 的公式带多余因子，不能直接复用作完整证明。 |
+| [HW14](http://staff.ustc.edu.cn/~spliu/2025DG/hw_14_2025.pdf) | 2 | `001705-25f-spliu-hw14-q2`。在原极值问题中保留闭性与定向的作用。 |
+| [HW15](http://staff.ustc.edu.cn/~spliu/2025DG/hw_15_2025.pdf) | 1 | `001705-25f-spliu-hw15-q1`。四个积分结论和第一式的符号约定齐。 |
+
+可取文件 SHA-256：
+- `hw1.pdf`：`5638f3eb4b63beb3bcb935101a5b50e8bdb2986338d9ee135e386d6a02f56fa3`
+- `hw2_2025.pdf`：`25e5a592888bf434c68869b824d67f13f9074ec00d2b474b6238e83fea5719e7`
+- `hw3_2025.pdf`：`d5e74d7bde39974adfa12d1550441632158df4ea6ea0c9cb1df6883b65dbeeed`
+- `hw4_2025.pdf`：`d8c453eddacb44231b926bc391ad42c18963f6343bc8f7c6fafeec1d668c8cf7`
+- `hw_5_2025.pdf`：`57841f9699b58c734e8799cf041c70e97b88e09b90ff84999ff2c4aa1ce2aa24`
+- `hw_6_2025.pdf`：`5628369d3897b52a90e9dc74d31d036932ffec02f9380a62bbffe2579f5852c5`
+- `hw_7_2025.pdf`：`25b773fe4f3cfb33144da2378cbcf1b6822678b2f0ce46111f807a0eb6fde02a`
+- `hw_8_2025.pdf`：`2650b4c71e622fe2bcc0549787a5a901c5513816721f83de1796c189d88682a0`
+- `hw_10_2025.pdf`：`5c693c341571f5c45cd1bd28507bd378346c9ef309c4a5864828f25359a1d651`
+- `hw_11_2025.pdf`：`70ca508c40052411d4955af3ecfb9f8983a5a77c31c145ec66cd808fc4be65b3`
+- `hw_12_2025.pdf`：`87535cf5ab8136d8e0ed8db2a7020e44b63e75c665d0b1536146f50ce6381ab9`
+- `hw_13_2025.pdf`：`70e365fbdfcf6dcec70530eab4bdfbe03916b53b6bb9c1dd4694b69ab471f695`
+- `hw_14_2025.pdf`：`59def799cf0e4c1dcdf79b8dc28a42ce47c03e284ab61766b5e6eee960bc5dd9`
+- `hw_15_2025.pdf`：`80ea6784c4bb74a6c3f20fd6780d7a1fbaa35a65d6cfb19992f96795b741e0c4`
+
+教师首页另链 [2022 秋同课旧归档](http://staff.ustc.edu.cn/~spliu/Teach_DG2022.html)，是独立学期，不计入这批 2025 作业的完整度。评课社区需登录的材料仍没有经过正文核对。

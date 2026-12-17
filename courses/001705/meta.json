@@ -5,7 +5,7 @@
   "name_en": "Differential Geometry (H)",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "七份公开微分几何(H)试卷按原题及跨课号既有条目对账；本课保留旧条，补实际错解的独立解析及公开附录第九次作业。",
+  "description": "七份公开微分几何(H)试卷和附录按原题对账；教师2025秋14份可读公开作业40原编号，新录30组并复用10组。",
   "batches": [
     {
       "id": "dgh_24m",
@@ -54,32 +54,39 @@
       "count": 3,
       "rights": "third_party_notes",
       "description": "2024 秋期末回忆 PDF 公开附录第九次作业，第1(i)、第2(i)及第3题独立录入；其他明确小问复用已录题。"
+    },
+    {
+      "id": "dgh_25_spliu_public_hw",
+      "count": 30,
+      "rights": "third_party_notes",
+      "description": "刘世平2025秋教师课程主页 14 份可读作业 PDF、40 个原编号，新30记录、10整组复用；HW9原链404，待可靠原件。"
     }
   ],
   "known_notes": [
     "完整题号映射见 COVERAGE.md。可用跨课号记录不重复录入；确有错误或缺失论证的普通旧解另给独立正确解，不改原行。",
     "2017 期末第5(3)题源标暂缺；2024 期末回忆第6.7(2)(c)原文忘记。不重构缺失题面；课件与需登录附件另核。",
-    "未见公开文件逐份再分发许可；只给出处、独立数学重述和独立解答，不复制试卷、原图和附答案。"
+    "未见公开文件逐份再分发许可；只给出处、独立数学重述和独立解答，不复制试卷、原图和附答案。",
+    "2025 教师第9次作业原链404，未取得原件；2022 教师归档和需登录附件未计本批。教师习题不冒作考试。"
   ],
   "stats": {
-    "total": 22,
+    "total": 52,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 22
+      "ai": 52
     },
     "by_type": {
-      "proof": 12,
-      "solve": 10
+      "proof": 25,
+      "solve": 27
     },
     "by_difficulty": {
       "1": 2,
-      "2": 6,
-      "3": 6,
-      "4": 5,
-      "5": 3
+      "2": 10,
+      "3": 12,
+      "4": 21,
+      "5": 7
     },
     "exam_years": [
       2017,
@@ -95,7 +102,7 @@
     "taxonomy": "courses/001705/taxonomy.json"
   },
   "sha256": {
-    "questions": "19af3d8f0090922c7cbcd6d4361c30511a7282d3fc505af69ea5972afce920a6",
+    "questions": "506bcf70fbd7a9e9f6bfd53c2737e8852c131b4af016a7f79a32b8310cbb8a1c",
     "taxonomy": "f5dea983327c1aefd365f5b84bc4b1f879e05a861a5744fd277c199d83f6e026"
   }
 }

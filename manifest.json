@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34959,
+    "questions": 34989,
     "quarantined": 247,
     "by_origin": {
       "official": 18083,
       "community": 3445,
-      "ai": 13431
+      "ai": 13461
     }
   },
   "courses": [
@@ -3742,12 +3742,12 @@
       "name_en": "Differential Geometry (H)",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 22,
+      "total": 52,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 22
+        "ai": 52
       },
       "exam_years": [
         2017,
@@ -3763,9 +3763,9 @@
         "meta": "courses/001705/meta.json"
       },
       "sha256": {
-        "questions": "19af3d8f0090922c7cbcd6d4361c30511a7282d3fc505af69ea5972afce920a6",
+        "questions": "506bcf70fbd7a9e9f6bfd53c2737e8852c131b4af016a7f79a32b8310cbb8a1c",
         "taxonomy": "f5dea983327c1aefd365f5b84bc4b1f879e05a861a5744fd277c199d83f6e026",
-        "meta": "6a1e73c760b93ea674b201b9d3510fea5afc5468e5d17c35c0f27516ea1462d2"
+        "meta": "f4c0fc8dedf2c29e0ba74bacedd0ecb2f70958ec2e1cca527badcd6749f1fcad"
       }
     },
     {
