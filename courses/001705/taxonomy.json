@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001705",
+  "nodes": [
+    {
+      "id": "dg.forms",
+      "name": "微分与外积",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    },
+    {
+      "id": "dg.curves",
+      "name": "曲线与 Frenet 标架",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    },
+    {
+      "id": "dg.metrics",
+      "name": "曲面度量与曲率",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    },
+    {
+      "id": "dg.convex",
+      "name": "凸曲面",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    }
+  ]
+}

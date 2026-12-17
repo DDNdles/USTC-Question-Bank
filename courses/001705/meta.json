@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "code": "001705",
+  "name": "微分几何(H)",
+  "name_en": "Differential Geometry (H)",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "选录微分形式、空间曲线、曲面度量与凸曲面的独立解析。",
+  "batches": [
+    {
+      "id": "dgh_24m",
+      "rights": "third_party_exam",
+      "description": "2024 秋季期中公开整理卷选录（导航收录）",
+      "count": 3
+    },
+    {
+      "id": "dgh_21f",
+      "rights": "third_party_exam",
+      "description": "2021 秋季期末公开整理卷选录（导航收录）",
+      "count": 1
+    },
+    {
+      "id": "dgh_18f",
+      "rights": "third_party_exam",
+      "description": "2018 秋季期末公开整理卷选录（导航收录）",
+      "count": 4
+    }
+  ],
+  "known_notes": [
+    "仅选录核对过的题，不代表整卷或课程全覆盖。",
+    "原卷无再分发许可，本库不收录原始文件、试卷原文、原图或已有解答。",
+    "2021 期末第三题对 A(r) 的文字描述为半径，与其公式中的面积含义不符；未录入该题。2024 期中 6.1(2) 的明显坐标笔误已注明。"
+  ],
+  "stats": {
+    "total": 8,
+    "quarantined": 0,
+    "taxonomy_nodes": 4,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 8
+    },
+    "by_type": {
+      "proof": 3,
+      "solve": 5
+    },
+    "by_difficulty": {
+      "1": 2,
+      "2": 5,
+      "3": 1,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2018,
+      2021,
+      2024
+    ]
+  },
+  "files": {
+    "questions": "courses/001705/questions.jsonl",
+    "taxonomy": "courses/001705/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "f1faa6c894cb36755805a3aec32f70db93b7be534a0c2fb24aa281fa2033068a",
+    "taxonomy": "f5dea983327c1aefd365f5b84bc4b1f879e05a861a5744fd277c199d83f6e026"
+  }
+}
