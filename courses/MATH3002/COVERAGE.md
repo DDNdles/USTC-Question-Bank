@@ -128,3 +128,35 @@
 | PSet8-2 | 2 | 1 | `MATH3002-wang18s-pset8-2-q02` | Lec16 明确是一般测度空间；沿其简单下夹定义直接证 MCT，不援用本讲由它推出的 Fatou。 |
 | PSet8-2 | 3 | 1 | 复用 `MATH3002-exam-2023-m-07` + `MATH3002-exam-2024-m-06` | 第一条旧题完整给抽象测度的第一 Borel–Cantelli。第二条旧题在 [0,1) 逐行列所有等长半开区间，每项测度 1/n→0，每点每行恰出现一次，所以无穷次落入；按此前后答案共同覆盖原两问。 |
 | PSet8-2 | 4 | 1 | `MATH3002-wang18s-pset8-2-q04` | 推前测度可数可加，以及非负可测与 L¹ 两类积分换元均证。 |
+
+## 王作勤 2018 春普通实分析｜第9–10周作业
+
+四张教师公开作业各1页。16 个手稿编号中，**15 个可答原题组全部独立录入**（14 个必做、PSet9-1 第4题为独立任选），另 1 处纯阅读单记。原题含多个小问时全部覆盖；不把局部重合算成整组复用。
+
+题本的明显误印与定义约定按原号分别写出字面读法和订正。原稿 Due 是作业交付时间，不是考试日期。未转载题册扫描、图形、答案或讲义。
+
+| 作业 | 原稿 Due | 页数 | PDF SHA-256 |
+| --- | --- | ---: | --- |
+| [PSet9-1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet9-1.pdf) | 5月7日课前 | 1 | `4881a183106b113339f9a2109de7c57db42301b8f25ab3050b7be650e96d5b24` |
+| [PSet9-2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet9-2.pdf) | 5月7日课前 | 1 | `6938d886a03b43e16271d8b6ba2888f6cd8b09a660db91fa98327b1e870e9cb1` |
+| [PSet10-1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet10-1.pdf) | 5月14日课前 | 1 | `dbc286e54da7efdeb434e2c96e90a0ca5197a9f10cf95504bfc42c90201fd8c7` |
+| [PSet10-2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet10-2.pdf) | 5月14日课前 | 1 | `67ae5be6caeb7e92bfebb7d2cc5951b62333f39ec1d6dd05e8c18901caf0f446` |
+
+| 作业 | 原编号 | PDF 页 | 独立题／整复 | 逐号说明 |
+| --- | --- | ---: | --- | --- |
+| PSet9-1 | 1 | 1 | `MATH3002-wang18s-pset9-1-q01` | 原假设 μ*(A) 有限，B 可无穷；避免 ∞−∞ 未定义。 |
+| PSet9-1 | 2 | 1 | `MATH3002-wang18s-pset9-1-q02` | 用原定义的 Carathéodory 同外测度包及全空间有限，不擅改规则条件。 |
+| PSet9-1 | 3 | 1 | `MATH3002-wang18s-pset9-1-q03` | 三个原小问依次支配、有限集唯一及 σ 有限全域唯一。原末箭头的应用：若两因子测度均 σ 有限，矩形代数的乘积前测度也 σ 有限，由第(3)项得乘积测度唯一。 |
+| PSet9-1 | 4 | 1 | `MATH3002-wang18s-pset9-1-q04` | 独立任选仍完整作答。有限实端点时无全集所以不是布尔代数；无穷端点读法下给生成与两种计数延拓。 |
+| PSet9-2 | 1 | 1 | `MATH3002-wang18s-pset9-2-q01` | 每球有限不等于全域有限；先有限测度夹逼，再固定中心大球逐层取得开放外包，未假定可分或闭球紧。 |
+| PSet9-2 | 2 | 1 | `MATH3002-wang18s-pset9-2-q02` | 影像确为原式 b−a。F≡0 反例、正确 Stieltjes 增量及度量外测性全答。 |
+| PSet9-2 | 3 | 1 | `MATH3002-wang18s-pset9-2-q03` | 覆盖成本是区间长度开平方，测试 [0,1] 给不满足 Carathéodory 分割。 |
+| PSet9-2 | 4 | 1 | `MATH3002-wang18s-pset9-2-q04` | 伸缩/平移、零维计数可测性、实线一维 Lebesgue 三个子问全覆盖。 |
+| PSet10-1 | 1 | 1 | 仅阅读，不计题 | 纯阅读课程笔记页9–11，未要求产出，单记不入题数。 |
+| PSet10-1 | 2 | 1 | `MATH3002-wang18s-pset10-1-q02` | Dirac、两 Radon 相加、欧氏每原点球有限三项都用逐项正则性论证。 |
+| PSet10-1 | 3 | 1 | `MATH3002-wang18s-pset10-1-q03` | 亲核原测度为余可数取1、可数取0（不是无穷）；σ 代数、紧支函数、可加性及积分全答。 |
+| PSet10-1 | 4 | 1 | `MATH3002-wang18s-pset10-1-q04` | 正锥泛函构造、常数平移扩张、差的正性、两个 Riesz 正测度表示四问保留。 |
+| PSet10-2 | 1 | 1 | `MATH3002-wang18s-pset10-2-q01` | Young/Hölder/Minkowski 等号条件都答，原课特别问的 p=1 说明不同。 |
+| PSet10-2 | 2 | 1 | `MATH3002-wang18s-pset10-2-q02` | 实函数的参数导数及 f=0 位置定义，顺带注明复值需取实部。 |
+| PSet10-2 | 3 | 1 | `MATH3002-wang18s-pset10-2-q03` | q<0 的逆 Hölder、p 次幂相加不等式，以及中项为绝对值和的 Lᵖ 拟范数的双边界全保留。 |
+| PSet10-2 | 4 | 1 | `MATH3002-wang18s-pset10-2-q04` | (i)高清确是 p→p₀⁻ 左极限，(ii)–(iv)附有限测度常数、嵌入逆否与乘积界。 |
