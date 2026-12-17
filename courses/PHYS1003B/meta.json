@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《光学B》（课号 PHYS1003B）结构化题库，收录《交叉学科基础物理教程·光学》教材习题与杨又维《光学B习题解答》（75 题）、《Optics 光学讲义》与复习讲义（62 题）及2022 春光学B 期末真题（10 题）共 147 题，覆盖 17 个二级知识点，其中 102 题附原书/讲义解答（origin=official）、45 题由模型独立求解，并附 23 题次（18 幅去重）灰度 WebP 配图。",
   "stats": {
     "total": 147,
-    "quarantined": 0,
+    "quarantined": 1,
     "taxonomy_nodes": 23,
     "by_origin": {
       "official": 102,
@@ -61,7 +61,7 @@
     "taxonomy": "courses/PHYS1003B/taxonomy.json"
   },
   "sha256": {
-    "questions": "8370e67d4ba7f8d46989c186995b7a4ce12ee11a2518fb0d86716a4bd8f3004b",
+    "questions": "a6b21d8453f918adafb7d1cc589a0cde201c6a7cb01118672aba706920fd3548",
     "taxonomy": "56b3cd9617c49bfeafe8a24a54ebb2fd7a07e827f21484433cfe6460954504f0"
   }
 }
