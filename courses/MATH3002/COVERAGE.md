@@ -64,3 +64,35 @@
 | PSet4-2 | 2 | 1 | `MATH3002-wang18s-pset4-2-q02` | Lec08 的 step 是区间/盒阶梯函数，而非任意简单函数；以盒逼近再用第一 Borel–Cantelli。 |
 | PSet4-2 | 3 | 1 | `MATH3002-wang18s-pset4-2-q03` | 不是纯阅读：需回答一般度量空间的定理和证明。对任意度量保留闭集距离比，有界至无界处不假定闭球紧，独立给修补。 |
 | PSet4-2 | 4 | 1 | `MATH3002-wang18s-pset4-2-q04` | 四个阈值距离小问逐一解，记录 q 可无穷且非齐次；普通库其他依测度距离不混。 |
+
+## 王作勤 2018 春普通实分析｜第5–6周作业
+
+四张教师公开作业各 1 页、16 个原题组：**15 条独立新录、1 个整组复用**。PSet5-1 第4题 (4)–(6) 明列不必交，仍全部并入同组作答；不把选做删掉或另作原编号。各 Due 是作业提交时间，不是考试日期。
+
+[第9讲](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec09.pdf#page=4)提供非负上下积分的定义（允许可测简单函数上夹取无穷）与支撑用语的依据，讲义不当成这一批额外作业。所有题解独立推导；不复制手写题册、原图或讲义答案。
+
+| 作业 | 原稿 Due | 页数 | PDF SHA-256 |
+| --- | --- | ---: | --- |
+| [PSet5-1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet5-1.pdf) | 4月2日课前 | 1 | `5762fb494b2d5b2e6aade8b871146a9bc46b7de374ea28b2be44634aa310f67e` |
+| [PSet5-2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet5-2.pdf) | 4月2日课前 | 1 | `6567ea04318ca58dbb3ca6663552379aa4163e4dd146f453a3526314dddafce1` |
+| [PSet6-1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet6-1.pdf) | 4月16日课前 | 1 | `52152a4e34b939717d6253b99fc9c1bd674d92c51a524e98aac04e7c8d3d1e6c` |
+| [PSet6-2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet6-2.pdf) | 4月16日课前 | 1 | `e9f8b3f90a92a3d22f70431382dc886c7056e0cfba427bcef070c9eac204e1f3` |
+
+| 作业 | 原编号 | PDF 页 | 独立题／整复 | 逐号说明 |
+| --- | --- | ---: | --- | --- |
+| PSet5-1 | 1 | 1 | `MATH3002-wang18s-pset5-1-q01` | 原稿未写系数符号，结合非负积分讲义处理；若作任意带号和，明确说明 ∞−∞ 何时无定义。 |
+| PSet5-1 | 2 | 1 | `MATH3002-wang18s-pset5-1-q02` | 零测集上积分即使有无穷函数值仍为零，并说明 a.e. 相同的积分不变。 |
+| PSet5-1 | 3 | 1 | `MATH3002-wang18s-pset5-1-q03` | 两问均在实线；旧 MATH3002-exam-2015-m-02 覆盖后一问，前一问另需上极限为无穷而不只是无穷远不衰减。 |
+| PSet5-1 | 4 | 1 | `MATH3002-wang18s-pset5-1-q04` | 原一组六问，(4)–(6) 为题内任选。明确 (3)(4) 下积分、(5) 支撑指非零集，并遵指定路径完成 (6)，不借待证的通用加法。 |
+| PSet5-2 | 1 | 1 | `MATH3002-wang18s-pset5-2-q01` | 两项分别要求递减且首项可积、与全列上确界可积，均保留。 |
+| PSet5-2 | 2 | 1 | `MATH3002-wang18s-pset5-2-q02` | 有限总积分收敛时的局部结论及无穷总积分反例皆有；普通 2016-m-06(a) 只覆盖前半。 |
+| PSet5-2 | 3 | 1 | `MATH3002-wang18s-pset5-2-q03` | 原要求禁止用单调收敛先证 Fatou；前半用简单下夹和集合从下连续，后半再由 Fatou 证单调。 |
+| PSet5-2 | 4 | 1 | `MATH3002-wang18s-pset5-2-q04` | 保留全部矩相同的原假设；用原提示 Fatou 防止 f>1，再用二阶矩；也附直接有限矩证。 |
+| PSet6-1 | 1 | 1 | `MATH3002-wang18s-pset6-1-q01` | 复值积分定义与绝对可积等价，线性、共轭、模界三个子问全部给出。 |
+| PSet6-1 | 2 | 1 | `MATH3002-wang18s-pset6-1-q02` | 三种 L¹ 逼近均证：简单、盒阶梯、可选紧支的连续函数。 |
+| PSet6-1 | 3 | 1 | `MATH3002-wang18s-pset6-1-q03` | 同一任意可测域，集合递增和递减的积分极限两项。 |
+| PSet6-1 | 4 | 1 | `MATH3002-wang18s-pset6-1-q04` | 原 F_k 两个严格号均保留，f=1 反例，再证改半开后的层、原 E_k 严格尾判据及两径向阈值。 |
+| PSet6-2 | 1 | 1 | 复用 `MATH3002-exam-2016-m2-07` | 旧条末段对 g_n+g−|f_n−f| 应用 Fatou，已完整证明同一 L¹ 收敛；该旧条预给的 f、f_n 可积在本题由共同满测集上取极限 |f|≤g 且 |f_n|≤g_n 立即推出，亦回答原题可积性。 |
+| PSet6-2 | 2 | 1 | `MATH3002-wang18s-pset6-2-q02` | 用原提示 min(f_n,f)，不是把可能发散的 ∫f_n 单独取极限。 |
+| PSet6-2 | 3 | 1 | `MATH3002-wang18s-pset6-2-q03` | 完整写 Cauchy/收敛定义，选稀子列加可和坏集，范数估计与 Fatou 给完备性。 |
+| PSet6-2 | 4 | 1 | `MATH3002-wang18s-pset6-2-q04` | 原要求全实线每一点都不逐点收敛，不能只用固定 [0,1] 内的旧例。 |
