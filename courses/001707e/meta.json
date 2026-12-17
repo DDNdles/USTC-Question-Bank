@@ -11,7 +11,7 @@
       "id": "topoh_e_2025f_final",
       "rights": "third_party_exam",
       "description": "夜析课程索引所列 2025–2026 学年第一学期期末 A 卷选题",
-      "count": 5
+      "count": 2
     }
   ],
   "known_notes": [
@@ -19,22 +19,22 @@
     "与普通课 MATH3003 已收录题目核对后选编；不转载原卷、原图或卷内评分参考。"
   ],
   "stats": {
-    "total": 5,
+    "total": 2,
     "quarantined": 0,
     "taxonomy_nodes": 3,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 5
+      "ai": 2
     },
     "by_type": {
-      "proof": 2,
-      "solve": 3
+      "proof": 1,
+      "solve": 1
     },
     "by_difficulty": {
       "1": 0,
       "2": 0,
-      "3": 5,
+      "3": 2,
       "4": 0,
       "5": 0
     },
@@ -47,7 +47,7 @@
     "taxonomy": "courses/001707e/taxonomy.json"
   },
   "sha256": {
-    "questions": "81ed8b8bf3a337f582ee8bbdbd2f118836f870b05bc02955fdf95e303dfce0af",
+    "questions": "55dfc025fd7871a96bead83be92682f4b739243d677cf8a7ef331cf0b34075e5",
     "taxonomy": "250a9580acca9138a0859e34dca422671d5ee951e36e98692ede4cca90d129b6"
   }
 }

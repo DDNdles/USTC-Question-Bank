@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 35062,
+    "questions": 35058,
     "quarantined": 166,
     "by_origin": {
-      "official": 19804,
+      "official": 19803,
       "community": 2108,
-      "ai": 13150
+      "ai": 13147
     }
   },
   "courses": [
@@ -1287,10 +1287,10 @@
       "name_en": "Basic Principles of Marxism",
       "department": "马克思主义学院",
       "category": "common",
-      "total": 511,
+      "total": 510,
       "quarantined": 1,
       "by_origin": {
-        "official": 439,
+        "official": 438,
         "community": 0,
         "ai": 72
       },
@@ -1301,9 +1301,9 @@
         "meta": "courses/MARX1011/meta.json"
       },
       "sha256": {
-        "questions": "321f603877e70d8f289c6f4e1912b0a7509a970b875cd850177ab61eaeb921eb",
+        "questions": "43730150ed68e86a7f68ccbf647ace695c744c6d2ef04fb0c1e77660400188f3",
         "taxonomy": "067546b1fae52a3f94da1c1e9aaa1f31d2e443e856924f52eba540749d4d8e0f",
-        "meta": "cd585bd09aa949c57a8fff7c424e21bcf85f30442b3f20126a05493b1996b960"
+        "meta": "1f503f94dcccc836f53ddb611cddbace890b4d928824b0a4227434c1eb779cac"
       }
     },
     {
@@ -3850,12 +3850,12 @@
       "name_en": "Honors Topology (English)",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 5,
+      "total": 2,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 5
+        "ai": 2
       },
       "exam_years": [
         2025
@@ -3866,9 +3866,9 @@
         "meta": "courses/001707e/meta.json"
       },
       "sha256": {
-        "questions": "81ed8b8bf3a337f582ee8bbdbd2f118836f870b05bc02955fdf95e303dfce0af",
+        "questions": "55dfc025fd7871a96bead83be92682f4b739243d677cf8a7ef331cf0b34075e5",
         "taxonomy": "250a9580acca9138a0859e34dca422671d5ee951e36e98692ede4cca90d129b6",
-        "meta": "6981c1cc5fd5126fe2fbeaa216d522757edf8a3644667a37713087ffdb5b1a01"
+        "meta": "9e6c0813bc5202ef90a1975169f79453708ac3cbfdbda527a40153bf1e9b22e4"
       }
     },
     {
