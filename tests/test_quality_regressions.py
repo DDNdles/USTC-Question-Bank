@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import pathlib
 import re
 import unittest
@@ -16,6 +17,23 @@ class TestQualityRegressions(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
         cls.bank = QuestionBank(ROOT)
+
+    def test_real_analysis_workbook_source_and_qm_exam_groups(self) -> None:
+        def rows(code: str) -> dict:
+            path = ROOT / "courses" / code / "questions.jsonl"
+            return {r["id"]: r for r in map(json.loads, path.read_text(encoding="utf-8").splitlines())}
+        real = [r for r in rows("MATH3002").values() if r["source"]["batch"] == "real_hw"]
+        self.assertEqual(len(real), 40)
+        for r in real:
+            self.assertIn(r["answer"]["origin"], {"community", "ai"})
+            self.assertIn("Weiyu-USTC/USTCmath-stat", r["source"]["url"])
+        quantum = rows("022059")
+        for qn, parts in ((1, 4), (5, 2)):
+            r = quantum[f"022059-2026f-m-{qn:02d}"]
+            self.assertEqual(len(r["solution"]["steps"]), parts)
+            for i in range(1, parts + 1):
+                self.assertIn(f"{i}. ", r["stem"]["md"])
+                self.assertIn(f"({i})", r["answer"]["md"])
 
     def test_version_and_no_control_chars(self) -> None:
         self.assertRegex(self.bank.manifest["data_version"], r"^\d+\.\d+\.\d+$")

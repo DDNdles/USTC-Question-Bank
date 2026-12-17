@@ -299,7 +299,7 @@ class TestQuestionBank(unittest.TestCase):
             ("001506-exam-2001f-f-01", "001506", "ai", 2001),
             ("001505-exam-2005-f-01", "001505", "ai", 2005),
             ("MATH3008-exam-2011-f-01", "MATH3008", "ai", 2011),
-            ("MATH3002-hw-01", "MATH3002", "official", None),
+            ("MATH3002-hw-01", "MATH3002", "community", None),
             ("MATH3007-exam-2023-m-01", "MATH3007", "official", 2023),
             ("MATH3001-exam-2023-f-01", "MATH3001", "official", 2023),
             ("017063-exam-2021-m-01", "017063", "ai", 2021),

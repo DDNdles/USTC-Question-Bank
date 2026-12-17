@@ -5,15 +5,15 @@
   "name_en": "Real Analysis",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《实分析》（课号 MATH3002）结构化题库，收录 2015–2026 年20 套期中/期末真题（199 题）及 2007–2008 学年《实变函数习题答案》（40 题）共 239 题，覆盖 29 个二级知识点，其中 40 题附课程习题解答（origin=official）、199 题由模型独立证明与求解。",
+  "description": "中国科学技术大学《实分析》（MATH3002）题库覆盖测度、可测函数、Lebesgue 积分、有界变差与绝对连续；收录 2015–2026 年 20 套试卷，按原卷大题编排，并收录 2007–2008 学年第二学期公开习题解答中的 40 道题。",
   "stats": {
     "total": 187,
     "quarantined": 1,
     "taxonomy_nodes": 37,
     "by_origin": {
-      "official": 40,
-      "community": 0,
-      "ai": 147
+      "official": 0,
+      "community": 39,
+      "ai": 148
     },
     "by_type": {
       "blank": 1,
@@ -46,7 +46,7 @@
       "id": "real_exams",
       "count": 147,
       "rights": "third_party_exam",
-      "description": "2015–2026 年实分析 20 套期中/期末真题（199 题）"
+      "description": "2015–2026 年 20 套实分析期中、期末卷；同一大题的分问合并保留。"
     },
     {
       "id": "real_hw",
@@ -56,15 +56,15 @@
     }
   ],
   "known_notes": [
-    "2007–2008 学年第二学期《实变函数习题答案》（batch=real_hw，40 题）附官方参考解答标记为 origin=official；2015–2026 年 20 套实分析期中/期末真题（199 题）由模型独立证明与求解（origin=ai）。",
-    "已对照原卷恢复并重证 2 题，剩余 3 题因原卷缺条件保持 quality.quarantined=true。"
+    "试题答案为独立推导；作业可追溯到公开的《实变函数习题答案》（06 级数科院本科），原文件未声明校方或教材编者审定。作业原解的错误已注明或更正。",
+    "2014–2015 学年期末第 8 题依原卷保留缺条件标记；不能把所需补充假设当成原卷已给条件。"
   ],
   "files": {
     "questions": "courses/MATH3002/questions.jsonl",
     "taxonomy": "courses/MATH3002/taxonomy.json"
   },
   "sha256": {
-    "questions": "5202ebfba7435a57d24728096edcf82ab774f577ff522066fe825b784bbbf94b",
+    "questions": "03d3e7f4acce6ba92080b43955c60313d8a9824af06655d417ade2e1b89751b2",
     "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7"
   }
 }

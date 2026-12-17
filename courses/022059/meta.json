@@ -46,7 +46,7 @@
     {
       "id": "qm_b_2026f_mid_unknown",
       "rights": "third_party_exam",
-      "description": "2026 秋期中公开排版稿，未核原卷或回忆属性。三小问复用既有条目（含量子力学 A 的通解），逐项见 COVERAGE.md。",
+      "description": "2026 秋期中公开排版稿，未核原卷或回忆属性。原题14个小问按5道大题完整收录，三问的平行条目另见 COVERAGE.md。",
       "count": 5
     }
   ],
@@ -60,7 +60,7 @@
     "taxonomy": "courses/022059/taxonomy.json"
   },
   "sha256": {
-    "questions": "a2f81f83be7b41efd879bf941b0499d2c137290bed413ea4d2390a5678e925e7",
+    "questions": "c1b2000e37ad2ffbe707eed8364a12c8965cfa45cf7b0e4d3511e5e04f6cd1d1",
     "taxonomy": "ebb08528c7d659eda1d8008145009158fc8cfe97debb6f731aa96d391f806b6b"
   }
 }
