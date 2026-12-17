@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="325" viewBox="0 0 740 325"><title>Half-adder reconstructed from stated gate connections</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="370" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NAND half-adder: functional connections from the stated netlist</text>
+<text x="104" y="87" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">A, NOT B</text>
+<path d="M164 81 H218" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="222" y="64" width="140" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="292" y="87" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NAND → u</text>
+<text x="104" y="162" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NOT A, B</text>
+<path d="M164 156 H218" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="222" y="139" width="140" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="292" y="162" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NAND → v</text>
+<text x="104" y="237" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">A, B</text>
+<path d="M164 231 H218" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="222" y="214" width="140" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="292" y="237" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NAND → w</text>
+<path d="M362 81 H447 V104 H492" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M362 156 H466 V124 H492" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="495" y="92" width="132" height="46" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="561" y="121" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NAND(u,v)</text>
+<path d="M627 115 H677" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="701" y="121" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">S</text>
+<path d="M362 231 H492" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="495" y="210" width="132" height="42" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="561" y="236" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NOT(w)</text>
+<path d="M627 231 H677" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="701" y="237" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">C</text>
+<text x="365" y="295" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOT gates on the two labeled input signals are included in the schematic.</text>
+</svg>
