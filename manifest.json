@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 136,
-    "questions": 34779,
+    "questions": 34754,
     "quarantined": 299,
     "by_origin": {
-      "official": 16243,
+      "official": 16096,
       "community": 3863,
-      "ai": 14673
+      "ai": 14795
     }
   },
   "courses": [
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "fe836c0a3faf93896b2f472fabf7e87be6d1d8fbe5cd01f807d6e03c2623107d",
+        "questions": "e463ebee3ad9c740c799c2fd799041439047394793a8fea857750081d506bdf4",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "61b7d3e76b52db04292227bb5a642aa2186fa498867f185d77ce319740e47912"
+        "meta": "20d761dde21f14c006284bd6e3966faf9c14cc053e70c0fe05453816658a5236"
       }
     },
     {
@@ -1315,9 +1315,9 @@
       "total": 1122,
       "quarantined": 2,
       "by_origin": {
-        "official": 425,
+        "official": 293,
         "community": 334,
-        "ai": 363
+        "ai": 495
       },
       "exam_years": [],
       "paths": {
@@ -1326,9 +1326,9 @@
         "meta": "courses/MARX1010/meta.json"
       },
       "sha256": {
-        "questions": "8e68f191977bdd84f8ad11fca9ae8cac7b9047d641e049544c68d234930bad14",
+        "questions": "d51c7a4de288d81e34d95478733eb1f7543900f21a3d79d5e4dcafefad3a0441",
         "taxonomy": "3d574d04a227e5e130b55f2e754dcc3c55d10ebc0ca43f221f662b0b9dc39332",
-        "meta": "464665a806bce1f210f5833719d2d2ab7d6735303568135667c83b2c5b1adaa5"
+        "meta": "8881d632ee00cbf4dfbacf6e163f7393f44286bf862d6a7e65d828c5ce5a98dc"
       }
     },
     {
@@ -2244,12 +2244,12 @@
       "name_en": "Functional Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 273,
+      "total": 248,
       "quarantined": 0,
       "by_origin": {
-        "official": 125,
+        "official": 110,
         "community": 0,
-        "ai": 148
+        "ai": 138
       },
       "exam_years": [
         2016,
@@ -2270,9 +2270,9 @@
         "meta": "courses/MATH3004/meta.json"
       },
       "sha256": {
-        "questions": "c65df1c6bdcbd418450037585ffd6bd3d04f1ca31ae909be9116f25da3d03151",
+        "questions": "c66403f49937562440b6f7783e2741f66040433226a2c66590cca5a8cadfe131",
         "taxonomy": "4a8db535ade8a181d40d629df514bd4b5c59774800ad486a8bad54cf0437686f",
-        "meta": "925d878521e047768c9d2f22dfdf89e2c5db54c67b2f8e65816a46bcc3c3bdc5"
+        "meta": "fb1a148c02ab8283dae51b1d6f98263ec3d4ca2f318c06e5dea7a07fb5826000"
       }
     },
     {

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="320" viewBox="0 0 660 320"><title>Transistor switch connectivity in circuit 6(a)</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="330" y="24" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Circuit 6(a): source and sink paths; ideal MOS switches</text>
+<text x="410" y="59" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">VDD</text>
+<path d="M410 65 V85" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="325" y="86" width="170" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="410" y="109" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">PMOS T₁: gate A</text>
+<path d="M410 121 V147" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="325" y="147" width="170" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="410" y="170" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">PMOS T₂: gate X</text>
+<path d="M410 182 V213 H507" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="537" y="219" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Y₁</text>
+<circle cx="410" cy="211" r="3.4" fill="#23445c"/>
+<path d="M410 211 V235" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="325" y="235" width="170" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="410" y="258" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NMOS T₃: gate X</text>
+<path d="M410 270 V287 H430 M390 287 H410" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="118" y="162" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">X = NOR(A,B)</text>
+<path d="M191 157 H322" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M247 157 V249 H322" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<circle cx="247" cy="157" r="3.4" fill="#23445c"/>
+</svg>
