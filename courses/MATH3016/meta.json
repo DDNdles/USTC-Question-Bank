@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "code": "MATH3016",
+  "name": "数理统计进阶",
+  "name_en": "Advanced Mathematical Statistics",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学数学科学学院数理统计进阶课程（20学时、1学分，与普通数理统计 MATH3005 分开）。2024考后整理与2025明确回忆均独立表达和求解，不冒称官方原卷。",
+  "batches": [
+    {
+      "id": "msa_2024f_final_review",
+      "rights": "third_party_exam",
+      "description": "2024秋，2025-01-03考试，公开考后整理两页，4组8问。",
+      "count": 4
+    },
+    {
+      "id": "msa_2025f_final_recall",
+      "rights": "third_party_exam",
+      "description": "2025秋，2026-01-08考试，原卷首明确MATH3016回忆版，一页4组9问。",
+      "count": 4
+    }
+  ],
+  "known_notes": [
+    "普通数理统计 MATH3005 是60学时、3学分；进阶是另课的20学时、1学分，合起来才满足相应荣誉认定。",
+    "2024来源版未在题首直接印代码，靠课程公开班档和归档附件对应；2025版明确印代码并自标回忆。两卷日期顺延到次年，按实际秋季归档而不改考试日。",
+    "2025回忆第3题原渐近式与假设不足处分别给反例及条件修订。源权利保留，不转载题本、原图、后附分位数表或既有解。"
+  ],
+  "stats": {
+    "total": 8,
+    "quarantined": 0,
+    "taxonomy_nodes": 3,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 8
+    },
+    "by_type": {
+      "solve": 8
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 5,
+      "5": 1
+    },
+    "exam_years": [
+      2024,
+      2025
+    ]
+  },
+  "files": {
+    "questions": "courses/MATH3016/questions.jsonl",
+    "taxonomy": "courses/MATH3016/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "e6c77b59d0cc6328ada28a9e090ab9fce7b0458bba82193a256cade643e37f62",
+    "taxonomy": "492c77470058023bd796721122a0a3fe80ae6cb4d754e8c1291e8f25700507d4"
+  }
+}

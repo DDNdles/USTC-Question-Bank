@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 141,
-    "questions": 35393,
+    "courses": 142,
+    "questions": 35401,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 13995
+      "ai": 14003
     }
   },
   "courses": [
@@ -4390,6 +4390,34 @@
         "questions": "6079321206b75ba25d5b6df6038ff472e1f937d04c64fbcc5869afaeac7191bf",
         "taxonomy": "650397329855887cc4cf6b3d24549ef98e84ec6469d1fd0d9619a01d59eed0b6",
         "meta": "29502e27c46c1210f216d4edcc1d24b60a9694b9b2eb138c261fda658b3f3dc5"
+      }
+    },
+    {
+      "code": "MATH3016",
+      "name": "数理统计进阶",
+      "name_en": "Advanced Mathematical Statistics",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 8,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 8
+      },
+      "exam_years": [
+        2024,
+        2025
+      ],
+      "paths": {
+        "questions": "courses/MATH3016/questions.jsonl",
+        "taxonomy": "courses/MATH3016/taxonomy.json",
+        "meta": "courses/MATH3016/meta.json"
+      },
+      "sha256": {
+        "questions": "e6c77b59d0cc6328ada28a9e090ab9fce7b0458bba82193a256cade643e37f62",
+        "taxonomy": "492c77470058023bd796721122a0a3fe80ae6cb4d754e8c1291e8f25700507d4",
+        "meta": "6372aaed6309a6ccbed01dc2f1526ce2d9fb7a907646b2fa119e4ffac9989aac"
       }
     }
   ]
