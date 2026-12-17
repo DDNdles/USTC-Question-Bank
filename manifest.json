@@ -13,7 +13,7 @@
   "stats": {
     "courses": 135,
     "questions": 34701,
-    "quarantined": 163,
+    "quarantined": 166,
     "by_origin": {
       "official": 19804,
       "community": 2108,
@@ -1093,7 +1093,7 @@
       "department": "计算机科学与技术学院",
       "category": "common",
       "total": 448,
-      "quarantined": 11,
+      "quarantined": 14,
       "by_origin": {
         "official": 259,
         "community": 0,
@@ -1112,9 +1112,9 @@
         "meta": "courses/229001/meta.json"
       },
       "sha256": {
-        "questions": "58997024943da3cecb9944a65849d9a010b2e867bd90c0b0407a18ad913c1404",
+        "questions": "d4d7a859e9c1dff22a52b8ae52ea9739b673476972d378c62612b06203561164",
         "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d",
-        "meta": "81d535a88a3bd99c2617fd4077ad42b9cb4f4ae056d8e9fd0a4223dd49fb6dbf"
+        "meta": "f1bca0262ef21f98a64ac9585ae625f9ae6f1053ec215e8259d4560e09b479a6"
       }
     },
     {

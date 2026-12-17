@@ -5,10 +5,10 @@
   "name_en": "Discrete Mathematics",
   "department": "计算机科学与技术学院",
   "category": "common",
-  "description": "中国科学技术大学《离散数学》（课号 229001）结构化题库，收录 2021–2025 学年期中/期末真题（69 题）与 2020/2024 秋课程作业（112 题）、《离散数学教程》及《组合数学引论》配套例题习题（203 题）、专题讲义（57 题）另收录开放教材命题逻辑练习（7 题），共 448 题，覆盖 23 个二级知识点，并附图 2.3.2 组合计数示意图、图 2.4.1 网格路径与正方体顶点置换群配图。",
+  "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
     "total": 448,
-    "quarantined": 11,
+    "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 259,
@@ -38,9 +38,9 @@
   "batches": [
     {
       "id": "dmath_paper",
-      "count": 181,
+      "count": 179,
       "rights": "third_party_exam",
-      "description": "2021–2025 学年期中/期末真题（69 题）与 2020/2024 秋课程作业（112 题）"
+      "description": "历年试卷排版/回忆及待核条目、2020/2024课程作业；公开题号与条件核对见 COVERAGE.md。"
     },
     {
       "id": "dmath_solved",
@@ -59,21 +59,27 @@
       "count": 7,
       "rights": "third_party_textbook",
       "description": "Oscar Levin 开放教材第 4 版：命题逻辑练习与章末复习选题，CC BY-NC-SA 4.0（7 题；独立解析）"
+    },
+    {
+      "id": "dmath_unverified_exam_attribution",
+      "count": 2,
+      "rights": "third_party_notes",
+      "description": "旧库二项式恒等式，原误标为2023秋期中回忆第7题；题源无式，保留稳定ID并隔离，不计考试覆盖。"
     }
   ],
   "known_notes": [
-    "《离散数学教程》配套解答与《组合数学》第 1–10 章解答、开放教材及期末标答合计 255 题标记为 origin=official；无标答期中/期末、2024 秋作业与专题讲义由模型独立求解（176 题，origin=ai）。",
     "已对照作业参考解答与原书补充 11 题解答与 7 幅配图（含第 10.4 题矩阵与第 14.9 题去标记图），剩余 11 题因原教材与解答手册均缺输入图/坐标或参数而保持 quality.quarantined=true。",
     "全库第 10.3 题（K_4 关联矩阵）及全部 58 处双反斜杠 LaTeX 转义均已结构化修复，并裁剪导出《组合数学引论》图 2.3.2、图 2.4.1 与代数结构讲义 14 正方体示意图（3 张 WebP 存入 courses/229001/assets/）。",
     "已从 ustc_ds_undergraduate_course 补入 2020 秋《离散数学作业一》全部 10 题（229001-hw2020-01~10，origin=ai，经 Python/SymPy 独立验算）。",
-    "levin4_logic 为课外补充练习，不是校内真题；只录入 §1.2 Practice Problems 1–3 和 §1.6 Chapter Review 1–4，中文转述并独立求解。"
+    "levin4_logic 为课外补充练习，不是校内真题；只录入 §1.2 Practice Problems 1–3 和 §1.6 Chapter Review 1–4，中文转述并独立求解。",
+    "本批核对公开 2021、2023、2024 来源；2023 期中第6题跨年复用2024期末第7题、两条误标第7题的旧练习去除考试标记并隔离。2025及作业讲义侧的证据状态分别见 COVERAGE.md。"
   ],
   "files": {
     "questions": "courses/229001/questions.jsonl",
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "58997024943da3cecb9944a65849d9a010b2e867bd90c0b0407a18ad913c1404",
+    "questions": "d4d7a859e9c1dff22a52b8ae52ea9739b673476972d378c62612b06203561164",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }
