@@ -22,6 +22,20 @@
       "level": 1,
       "parent_id": null,
       "chapter_ref": null
+    },
+    {
+      "id": "th.foundations",
+      "name": "一般拓扑与分离性",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    },
+    {
+      "id": "th.quotient",
+      "name": "商拓扑与紧化",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
     }
   ]
 }

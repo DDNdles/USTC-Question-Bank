@@ -5,37 +5,44 @@
   "name_en": "Honors Topology (English)",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "荣誉英语班 2025 秋期末选题，覆盖连续延拓、穿孔曲面、覆盖空间及路径同伦。",
+  "description": "荣誉英语班 2025 秋期中与期末，逐组覆盖一般拓扑、商空间与紧化、连续延拓、穿孔曲面、覆盖空间及路径同伦。",
   "batches": [
     {
       "id": "topoh_e_2025f_final",
       "rights": "third_party_exam",
-      "description": "夜析课程索引所列 2025–2026 学年第一学期期末 A 卷选题",
+      "description": "2025–2026 学年第一学期期末 A 卷，三个原大题均在本课完整覆盖。",
+      "count": 3
+    },
+    {
+      "id": "topoh_e_2025f_midterm",
+      "rights": "third_party_exam",
+      "description": "2025–2026 学年第一学期期中，三原大题：两条独立记录及一组通过既有普通题分步复用。",
       "count": 2
     }
   ],
   "known_notes": [
     "卷面写 001707，考试日为 2026-01-21；根据[夜析课程索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001707e.json)和[2025 秋同课程助教页](https://xiaoshuo-lin.me/001707E.html)采用代码 001707e，以学期起始年 2025 标注。",
-    "与普通课 MATH3003 已收录题目核对后选编；不转载原卷、原图或卷内评分参考。"
+    "与普通课 MATH3003 已收录题目逐题对账，完整复用仅在数学任务均覆盖时标记；不转载原卷、原图或卷内评分参考。",
+    "两份 2025 秋原件都写 001707 且课程名明确为拓扑学(H)(英)，与同学期课程助教页、索引班型对应；其他年份的中文班或未证 E 班来源不混入。"
   ],
   "stats": {
-    "total": 2,
+    "total": 5,
     "quarantined": 0,
-    "taxonomy_nodes": 3,
+    "taxonomy_nodes": 5,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 2
+      "ai": 5
     },
     "by_type": {
-      "proof": 1,
-      "solve": 1
+      "proof": 2,
+      "solve": 3
     },
     "by_difficulty": {
       "1": 0,
       "2": 0,
-      "3": 2,
-      "4": 0,
+      "3": 3,
+      "4": 2,
       "5": 0
     },
     "exam_years": [
@@ -47,7 +54,7 @@
     "taxonomy": "courses/001707e/taxonomy.json"
   },
   "sha256": {
-    "questions": "55dfc025fd7871a96bead83be92682f4b739243d677cf8a7ef331cf0b34075e5",
-    "taxonomy": "250a9580acca9138a0859e34dca422671d5ee951e36e98692ede4cca90d129b6"
+    "questions": "e3f27e22b72ef8ccde408887d280722874dd1aebf88b539840f01159a53b12ec",
+    "taxonomy": "65ce72b18b691426f9913954a5bc827acea2187c89f9afb957596f23f82715fe"
   }
 }
