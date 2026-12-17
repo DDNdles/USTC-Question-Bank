@@ -257,3 +257,29 @@ Practice 4 两列完全一致，故等价。Practice 5 只在 P、Q 同为假时
 | [11](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-12) | `229001-levin4-review-11` | 原1个综合问，通常排除自见，否则另给一致反模型。 |
 
 原章末复习共11个编号，1–4的旧条已逐题验明、未重录，5–11共7条新记录及25个原列小问。第5题的9个原编号每个要求三类写法，均在一条完整题解内。§1.6章末覆盖完成；不因此宣称第1章其他小节或整本教材已覆盖。
+
+## Levin 4e §1.4 Proofs：Preview、Reading、Practice
+
+Oscar Levin [第4版 §1.4 原文](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html)与[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)；[也西补充教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)的资源是教材参考，非科大试卷。原题与中文派生部分按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，即署名、非商业、以相同方式共享，不适用代码 MIT。合并相关小问、独立中文改述及格式均为改动，未复制原图、原有解说段或交互控件。网页动态加载，使用第4版稳定原锚点而非网页整页散列。
+
+| 原位 | 对账 | 可复核的说明 |
+| --- | --- | --- |
+| [Preview · Investigate](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#logic-proofs-intro-2) | `229001-levin4-proofs-preview-sudoku` | 段中 [示范题](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#logic-proofs-intro-2-3) 已完整解出、只重述4格给数；[一般性命题](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#logic-proofs-intro-2-6) 独立证明角心同数。 |
+| [Preview · Try it 1.4.2](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#ip-logic-proofs) | `229001-levin4-proofs-preview-sudoku` | 专答反例尝试，给每个数的外角/中心次数恒等。 |
+| [Preview · 候选 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#PA-logic-proofs-3) | `229001-levin4-proofs-preview-validity` | 真，逆否式；两奇因数推出奇积。 |
+| [Preview · 候选 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#PA-logic-proofs-4) | `229001-levin4-proofs-preview-validity` | 只证逆命题，不证原目标。 |
+| [Preview · 候选 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#PA-logic-proofs-5) | `229001-levin4-proofs-preview-validity` | 真，反设偶积和两奇因数冲突。 |
+| [Preview · 候选 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#PA-logic-proofs-6) | `229001-levin4-proofs-preview-validity` | 真，假设该因子为奇时推出另一因子偶；补另一分支立即。 |
+| [Preview · 选择 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#pa-logic-proofs) | `229001-levin4-proofs-preview-validity` | 选1、3、4；四张卡是供此题判断，不计四道独立新题。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#rq-logic-proofs-direct) | `229001-levin4-proofs-reading-methods` | 任选一组六个不同数码，再证其中有偶数。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#rq-logic-proof-contrapositive) | `229001-levin4-proofs-reading-methods` | 任选一个没有偶数的数码集合，再推出大小不是6。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#rq-logic-proof-contradiction) | `229001-levin4-proofs-reading-methods` | 假设存在六元素且无偶数的数码集合。 |
+| [Reading 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#rq-logic-proof-q) | 开放提问 | 读者自行提出一个疑问，无固定数学解，不计新题或20个可答目标。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#proofs-xe-7xe) | `229001-levin4-review-09` | 整复旧第(2)问详解中已完整证明的逆否式；按原排序要求，先设 $n$ 偶，再写 $n=2j$ 给 $7n=2(7j)$，故 $7n$ 偶。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#proofs-7xe-xe) | `229001-levin4-review-09` | 整复旧第(1)问作为本题逆否；依次设 $n$ 奇，写 $n=2j+1$ 得 $7n=2(7j+3)+1$，推出 $7n$ 奇，再以逆否等价回原目标。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#proofs-odd-contrapositive) | `229001-levin4-proofs-practice-sum-parity` | 作答逆否，三步排出；保留此方法的原锚点。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#proofs-odd-contradiction) | `229001-levin4-proofs-practice-sum-parity` | 作答反证，假设与前题不同，明确顺序与矛盾。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#ww-proofs-firstline) | `229001-levin4-proofs-practice-firstlines` | 三个开头分类；保留原五边形480°并说明普通五边形为540°，不是证明假命题。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#matching-proof-firstline) | `229001-levin4-proofs-practice-bijection-firstlines` | 双射与等势的三个证明起手配对。 |
+
+边界：Preview 7个可定位节点，含四张供判断的候选，并将例盘、一般命题、反例说明与4项评判共计7个可答目标；Reading 3个客观目标、另1条开放提问；Practice 6个原编号、10个目标（1、1、1、1、3、3）。合计16个客观定位、20个可答目标，另有开放提问1个。相关小问合成6条新记录、2个 Practice 编号整复旧子证明，皆按表逐位对应。§1.4 的 Additional Exercises 22个编号不在本批，不主张整节完成。
