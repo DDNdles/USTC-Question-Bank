@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34970,
+    "questions": 34963,
     "quarantined": 239,
     "by_origin": {
-      "official": 18248,
-      "community": 3405,
-      "ai": 13317
+      "official": 18189,
+      "community": 3445,
+      "ai": 13329
     }
   },
   "courses": [
@@ -1066,8 +1066,8 @@
       "total": 1227,
       "quarantined": 8,
       "by_origin": {
-        "official": 95,
-        "community": 1098,
+        "official": 55,
+        "community": 1138,
         "ai": 34
       },
       "exam_years": [
@@ -1081,9 +1081,9 @@
         "meta": "courses/MARX1012/meta.json"
       },
       "sha256": {
-        "questions": "664168da26f60a26d4260be080fcddb9535d7eb0785748ffbc10374a25bbf9da",
+        "questions": "0aa3c3c186c71bbe06e0b7115242602efbe68185d72ddad028f8a3e5feda8d51",
         "taxonomy": "03db05ace11fc72ca97e50ac6f8a29e47b0a57a3a47a58490de03a467eab872e",
-        "meta": "b08e943d6ce43eba3670cb102844dd4173b3d12a6537cb80eccaf19990fadb95"
+        "meta": "b47c837eb4e0fd514e6624e6f8a656776fe7b4ef26cae91f141fb8d4ea687fc1"
       }
     },
     {
@@ -1260,12 +1260,12 @@
       "name_en": "Optics (B)",
       "department": "物理学院",
       "category": "common",
-      "total": 147,
+      "total": 138,
       "quarantined": 11,
       "by_origin": {
-        "official": 98,
+        "official": 79,
         "community": 0,
-        "ai": 49
+        "ai": 59
       },
       "exam_years": [
         2022
@@ -1276,9 +1276,9 @@
         "meta": "courses/PHYS1003B/meta.json"
       },
       "sha256": {
-        "questions": "4f403663c59d761621a086a744e7c5efcffb58ff7a1b993a681f1b9ea0c701ed",
+        "questions": "fe0d5da470e4f66f62ce105a15af10dddc8ec2eb87910960544c95f3465fe988",
         "taxonomy": "56b3cd9617c49bfeafe8a24a54ebb2fd7a07e827f21484433cfe6460954504f0",
-        "meta": "035ab921eaa6ae85fe723e735672b4c0fd9f46d1ac0d21867f40515a73c74572"
+        "meta": "b3af37dd938ff5c634cab4e83a56b7f38533c0022fd938abf8e590599d784138"
       }
     },
     {
@@ -1751,9 +1751,9 @@
         "meta": "courses/MATH3002/meta.json"
       },
       "sha256": {
-        "questions": "c9c35e57cae7360c47bcf44451521574210d8c8c0a49044794b53cfc5132a70e",
+        "questions": "be4c81f6c5b38b80895030d4b5d69f72eba60fe8865aaa4efe0baee382d941a9",
         "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7",
-        "meta": "75991a63fd118725f7362844a4ec416632e67f808fc9892976251177b6884379"
+        "meta": "29425c31baa32ac9a08c0ecc39dc6abd8b4e15649a76079d7720dbfdaca5e394"
       }
     },
     {
@@ -3881,12 +3881,12 @@
       "name_en": "Analysis IV",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 57,
+      "total": 59,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 57
+        "ai": 59
       },
       "exam_years": [
         2021,
@@ -3901,9 +3901,9 @@
         "meta": "courses/001672/meta.json"
       },
       "sha256": {
-        "questions": "ad8354f7855e67bd0318584f8b9d0c7c5b5c8d2734c414cf49b09be13ad3f4a2",
+        "questions": "daa0ac3f95da8e5dc9c03f638095a6e5b23ece24b6ce3638747204d8468945b0",
         "taxonomy": "9e4f7c18df7f42d91c8ea8bd63d59d09ea3e735c05eb12d8c4617e0fcca6e740",
-        "meta": "6c59af407ff7f4106514cc6256fe96f9ecfeebbbfcc82112ce1c720b9c71438f"
+        "meta": "8f046b73431ce11582c72320504a184a97f9a6429256a8b0497c1ccd3b1254d9"
       }
     },
     {

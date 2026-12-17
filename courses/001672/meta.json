@@ -63,9 +63,9 @@
     },
     {
       "id": "analyse4_nonnenmacher_2024_lecture",
-      "count": 14,
+      "count": 16,
       "rights": "third_party_notes",
-      "description": "Stéphane Nonnenmacher 2024版183页讲义，15个编号及2个明确留作练习任务逐号对账；14条新、1组跨课复用、两对共享记录。不是考试。"
+      "description": "Stéphane Nonnenmacher 2024版183页讲义，15个编号及2个明确留作练习任务逐号对账；16条独立讲义记录、1组跨课复用；共同使用数据的独立题号保留各自题面。不是考试。"
     }
   ],
   "known_notes": [
@@ -74,22 +74,22 @@
     "仅独立数学重述、推导与自画相图；不转载原始 PDF、发行方题面或教师答案文本。"
   ],
   "stats": {
-    "total": 57,
+    "total": 59,
     "quarantined": 0,
     "taxonomy_nodes": 3,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 57
+      "ai": 59
     },
     "by_type": {
-      "solve": 57
+      "solve": 59
     },
     "by_difficulty": {
       "1": 0,
       "2": 12,
-      "3": 24,
-      "4": 10,
+      "3": 25,
+      "4": 11,
       "5": 11
     },
     "exam_years": [
@@ -105,7 +105,7 @@
     "taxonomy": "courses/001672/taxonomy.json"
   },
   "sha256": {
-    "questions": "ad8354f7855e67bd0318584f8b9d0c7c5b5c8d2734c414cf49b09be13ad3f4a2",
+    "questions": "daa0ac3f95da8e5dc9c03f638095a6e5b23ece24b6ce3638747204d8468945b0",
     "taxonomy": "9e4f7c18df7f42d91c8ea8bd63d59d09ea3e735c05eb12d8c4617e0fcca6e740"
   }
 }
