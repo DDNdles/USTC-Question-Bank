@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 142,
-    "questions": 35401,
+    "courses": 143,
+    "questions": 35406,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 14003
+      "ai": 14008
     }
   },
   "courses": [
@@ -4418,6 +4418,33 @@
         "questions": "e6c77b59d0cc6328ada28a9e090ab9fce7b0458bba82193a256cade643e37f62",
         "taxonomy": "492c77470058023bd796721122a0a3fe80ae6cb4d754e8c1291e8f25700507d4",
         "meta": "6372aaed6309a6ccbed01dc2f1526ce2d9fb7a907646b2fa119e4ffac9989aac"
+      }
+    },
+    {
+      "code": "017146",
+      "name": "回归分析",
+      "name_en": "Regression Analysis (School of Management)",
+      "department": "管理学院",
+      "category": "professional",
+      "total": 5,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 5
+      },
+      "exam_years": [
+        2021
+      ],
+      "paths": {
+        "questions": "courses/017146/questions.jsonl",
+        "taxonomy": "courses/017146/taxonomy.json",
+        "meta": "courses/017146/meta.json"
+      },
+      "sha256": {
+        "questions": "0c35ffbb182147b6d4344a862f6e232142a333d9542795436283c170962eccec",
+        "taxonomy": "78a967db81c84771d68066fe54c5b71bca1446fbab2b93fb853f722cdd73114c",
+        "meta": "9245a7157f2be7368273deec847171de09660429019c2dedfbf6ddcf1bd99a2f"
       }
     }
   ]
