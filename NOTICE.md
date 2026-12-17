@@ -155,6 +155,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `001705` 微分几何(H) | `dgh_20m_corr` | `third_party_exam` | [也西来源：2020 秋《微分几何(H)》期中，公开手写整理卷](https://ustcmathexam.github.io/USTC/2020DGHmid.pdf)；只采用独立数学重述和解答，不转载原文件或现成解答。 |
 | `001705` 微分几何(H) | `dgh_24f_recall_corr` | `third_party_exam` | [也西来源：2024 秋《微分几何(H)》期末回忆卷](https://ustcmathexam.github.io/USTC/2024DGHfinal.pdf)；只采用独立数学重述和解答，不转载原文件或现成解答。 |
 | `001705` 微分几何(H) | `dgh_24f_hw09_public` | `third_party_notes` | [也西来源：2024 公开回忆 PDF 的第九次作业附录](https://ustcmathexam.github.io/USTC/2024DGHfinal.pdf)；只采用独立数学重述和解答，不转载原文件或现成解答。 |
+| `001705` 微分几何(H) | `dgh_25_spliu_public_hw` | `third_party_notes` | [也西教师索引所指刘世平 2025 秋课程页](http://staff.ustc.edu.cn/~spliu/Teach_DG2025.html)的 14 份可取作业。逐份原件链接见覆盖表。只独立数学表述和作答，不复制作业 PDF、图或原文。 |
 | `001704` 近世代数(H) | `algh_25s_final` | `third_party_exam` | [夜析导航课程索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001704.json)列出的 [2025 春期末](https://ustcmathexam.github.io/USTC/2025alg2Hfinal.pdf)。未见原卷再分发许可，仅使用数学条件并独立推导，不转载原文、扫描件及既有解答。 |
 | `001704` 近世代数(H) | `algh_24s_mid_recall` | `third_party_exam` | [也西书架所索引的 2024 春《近世代数(H)》期中](https://ustcmathexam.github.io/USTC/2024alg2Hfinal.pdf)；2024 合订文件中单独标记的回忆稿；未见逐份再分发许可，仅独立重述和推导，未复制卷面、原图或他人答案。 |
 | `001704` 近世代数(H) | `algh_24s_final_recall` | `third_party_exam` | [也西书架所索引的 2024 春《近世代数(H)》期末](https://ustcmathexam.github.io/USTC/2024alg2Hfinal.pdf)；2024 合订文件中单独标记的回忆稿；未见逐份再分发许可，仅独立重述和推导，未复制卷面、原图或他人答案。 |
