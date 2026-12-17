@@ -68,13 +68,35 @@
 | 28 | 5–6 | `001673-izquierdo-td2-ex28` | (1–3)：形式级数理想和两方向反例 |
 | 29 | 6 | `001673-izquierdo-td2-ex29` | (1–3)：Bézout、极小非零元素、PID |
 
+## TD3：16 个原编号（第 16 题含 25 项判断）
+
+[教师 TD3 公开原件](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD3.pdf)，4 页，SHA-256 `124a84826b37213ecfb0f17f3e5064a9a05400c64131325fcb898b9acfd8df43`。全 16 组中 15 新、1 整组跨课复用。末题 25 项都保留而不拆成 25 道新题；第 6(4) 只是教师陈述一个超出课程范围的结论，不算漏题。
+
+| 原题号 | PDF 页 | 题库 ID | 覆盖 |
+| --- | --- | --- | --- |
+| 1 | 1 | `001673-izquierdo-td3-ex01` | 用按 Y 次数的分次证严格链 |
+| 2 | 1 | `001673-izquierdo-td3-ex02` | (1–3)：分别证非 UFD、非 Noetherian、有限生成理想主 |
+| 3 | 1 | `001673-izquierdo-td3-ex03` | 无限变元；唯一分解与非 Noether 性分证 |
+| 4 | 1 | `001673-izquierdo-td3-ex04` | 充要条件为有限空间，空集也覆盖 |
+| 5 | 1 | `001673-izquierdo-td3-ex05` | 以首项系数理想处理无限消元和有限生成 |
+| 6 | 1 | `001673-izquierdo-td3-ex06` | (1) 精确复用 `001673-izquierdo-td1-ex06` (3)；本题新增 (2–3)；(4) 明说课外可证明，是备注不是作答指令 |
+| 7 | 1 | `001673-izquierdo-td3-ex07` | (1–3)：素理想乘积、商环特化、极小素理想有限 |
+| 8 | 1 | `001673-izquierdo-td3-ex08` | 先给有限生成判据，再给 Noether 充要条件 |
+| 9 | 2 | `001673-izquierdo-td3-ex09` | (1–2)；TD1 第 12(4)、14(3) 有域上特例，不覆盖任意基环的群环识别 |
+| 10 | 2 | `001673-izquierdo-td3-ex10` | (1–2)；延拓、整环充要与 Noether 充要三项均答 |
+| 11 | 2 | `001673-izquierdo-td3-ex11` | (1a–d)(2–4)；(1a) 原印不限制收缩非零，以 (X) 反例并给正确条件；给判定水平素何时极大的完整准则 |
+| 12 | 2 | `001673-izquierdo-td3-ex12` | (1–2)：有理根及 Q、R、C 三种分解 |
+| 13 | 2–3 | `001673-izquierdo-td3-ex13` | (1–2)：有理根和有理不可约分解 |
+| 14 | 3 | `001673-izquierdo-td3-ex14` | 四式逐个判定；四式数据独立验算 |
+| 15 | 3 | `MATH2004-exam-undated-x-22` | 整题复用：旧解已在 Q[X] 用平移和 Eisenstein 判别证明；不重录 |
+| 16 | 3–4 | `001673-izquierdo-td3-ex16` | 25 项逐项判断并有理由。包括跨课 (10–11) `MATH3001-exam-2020-f-04` (ii/i)，及 TD1 的商结构、TD2 第 2、23 题和本单已有证明等可复用部分 |
+
 ## 其他索引材料：来源已核，尚未逐题补齐
 
 教师 TD 文件已经逐份取得，以下仅给原编号范围与已确认旧条，不把整个系列的 156 组当已回答。
 
 | 原件 | 页 / 编号 | 已有覆盖 |
 | --- | --- | --- |
-| [TD3](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD3.pdf) | 4 页 / 1–16 | 待逐题解答及复用核定；16 含 25 项判断 |
 | [TD4](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD4.pdf) | 4 页 / 1–16 | 2(3) → `001673-izquierdo-td4-ex02-3`；3 → `001673-izquierdo-td4-ex03`；其余待逐题 |
 | [TD5](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD5.pdf) | 4 页 / 1–23 | 待逐题解答 |
 | [TD6](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD6.pdf) | 3 页 / 1–16 | 待逐题解答 |

@@ -99,6 +99,20 @@
       "level": 2,
       "name": "欧氏除法与主理想整环",
       "chapter_ref": null
+    },
+    {
+      "id": "alg4.ideals.noether",
+      "parent_id": "alg4.ideals",
+      "level": 2,
+      "name": "Noether 环与理想有限生成",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.rings.groupring",
+      "parent_id": "alg4.rings",
+      "level": 2,
+      "name": "群环与多项式环",
+      "chapter_ref": null
     }
   ]
 }
