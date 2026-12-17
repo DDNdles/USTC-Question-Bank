@@ -7,19 +7,19 @@
   "category": "professional",
   "description": "《数学实验》2023 秋课程 Notebook：达布和与蒙特卡洛、迭代逼近与素性测试、参数化动画、分形和移动最小二乘；为可核作业的独立解，不是考试题。",
   "stats": {
-    "total": 16,
+    "total": 15,
     "quarantined": 0,
     "taxonomy_nodes": 10,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 16
+      "ai": 15
     },
     "by_type": {
-      "solve": 16
+      "solve": 15
     },
     "by_difficulty": {
-      "1": 1,
+      "1": 0,
       "2": 2,
       "3": 8,
       "4": 5,
@@ -32,7 +32,7 @@
   "batches": [
     {
       "id": "mathlab_ma2023_selected",
-      "count": 5,
+      "count": 4,
       "rights": "third_party_notes",
       "description": "也西书架索引 Tiankai Ma 的 2023 秋课程 Notebook：Q1.3 两小题、Q2.2、Q5.1 和 Q5.2 的统计部分。"
     },
@@ -52,7 +52,7 @@
     "taxonomy": "courses/001108/taxonomy.json"
   },
   "sha256": {
-    "questions": "35ca7ff09fc9c4210175145d6d2361b58a8c136aa43c093efe830db3702117b5",
+    "questions": "6b3c58d563b1055eee42fa739426f9dfe7ead83f5e374e4f73bf6685d5bf6e11",
     "taxonomy": "e22f453362ad62f5f27ea8ab4b99b373f88ff458868974acbaccc3202aab4287"
   }
 }
