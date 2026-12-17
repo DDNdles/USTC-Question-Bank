@@ -5,7 +5,7 @@
   "name_en": "Honors Complex Analysis",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科大独立开设的荣誉复分析课程。现覆盖 2019 春期中、2015 春期末、2016 春期中及期末四份已核公开整理卷；逐组独立解答或完整复用，不与普通 MATH3008 合并。",
+  "description": "中国科大独立开设的荣誉复分析课程，覆盖已核2015、2016、2019、2021与2024公开卷或记录。逐原编号对账，不与普通 MATH3008 合并。",
   "batches": [
     {
       "id": "complexh_19s_midterm",
@@ -30,38 +30,53 @@
       "rights": "third_party_exam",
       "description": "2016 春期末学生公开整理题本；6原组，4独立新增和2完整复用；李思敏；季节来自档案对应课堂，卷面未印确切日期。",
       "count": 4
+    },
+    {
+      "id": "complexh_21s_final",
+      "rights": "third_party_exam",
+      "description": "2021 春期末公开整理题本，7原组，7新和0整复。卷面有教师和两小时，无确切日期。",
+      "count": 7
+    },
+    {
+      "id": "complexh_24s_final_record",
+      "rights": "third_party_exam",
+      "description": "2024 春期末期末记录版，8原组，4新和4整复。标题自称记录，日期印 2024-06-30，不据此认证为原始考试扫描。",
+      "count": 4
     }
   ],
   "known_notes": [
     "题本卷头明确 001701、复分析(H)、闭卷，未印具体考试日期；年份与学期来自卷面。",
     "课程归属另核对中国科大教务处 C9 课程对应表及招生办官方培养介绍；普通班旧题只在等价时作链接，不迁课。",
     "独立推导，未复制题本版式、原图或联系方式。",
-    "2015–2016 三份历史整理卷，19组均在COVERAGE.md逐题对账；2016春季来自教师公开档案及历史授课条目，而非纸面日期。"
+    "2015–2016 三份历史整理卷，19组均在COVERAGE.md逐题对账；2016春季来自教师公开档案及历史授课条目，而非纸面日期。",
+    "2021春期末公开整理卷、2024期末记录共15组，独立作答11组并精确整复4组。2021题III附独立数学图，没有把2024记录称为认证原卷。"
   ],
   "stats": {
-    "total": 17,
+    "total": 28,
     "quarantined": 0,
     "taxonomy_nodes": 7,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 17
+      "ai": 28
     },
     "by_type": {
-      "proof": 8,
-      "solve": 9
+      "proof": 15,
+      "solve": 13
     },
     "by_difficulty": {
       "1": 0,
       "2": 0,
       "3": 0,
-      "4": 16,
-      "5": 1
+      "4": 25,
+      "5": 3
     },
     "exam_years": [
       2015,
       2016,
-      2019
+      2019,
+      2021,
+      2024
     ]
   },
   "files": {
@@ -69,7 +84,7 @@
     "taxonomy": "courses/001701/taxonomy.json"
   },
   "sha256": {
-    "questions": "c66fe814280acab645a045af86b2ec8b09f7d99c8d8c5c404e76ed390d6b2154",
+    "questions": "a479c8891e572d053a9900fa050a7a8a27e15a55eccbc574ac54c58c63f657eb",
     "taxonomy": "0fa7fa479133b910b6684c86cdff16df0499befceaa8b263adab5ac0b4f12490"
   }
 }
