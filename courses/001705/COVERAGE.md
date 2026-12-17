@@ -6,13 +6,13 @@
 
 | 公开原件 | 原编号覆盖与题库对应 |
 | --- | --- |
-| [2017 秋末](https://ustcmathexam.github.io/USTC/2017DGHfinal.pdf)（2018-01-11，1页） | 可辨的 1(1)(2)、2(1)(2)、3 两度量、4、5(1)(2) 对应 `MATH3009-exam-2017f-f2-01`–`08`。第3题优先本课 `001705-17f-q03`（修正局部等距坐标）；5(3) 原件写“暂缺”，无可作答题面。5(2) 优先 `001705-17f-q05b`，给无闭性时的反例和闭曲面版本的独立证明。 |
-| [2018 秋末](https://ustcmathexam.github.io/USTC/2018DGHfinal.pdf)（2019-01-17，1页） | 1、3、5、7(2) 优先本课 `001705-18f-q01`、`q03`、`q05`、`q07b`；其余原 2、4、6、7(1)、7(3) 分别为 `MATH3009-exam-2018f-f2-02`、`04`、`06`、`07`、`09`。第4题以原图核实的负号为准；第6题所给对象是1-形式。 |
+| [2017 秋末](https://ustcmathexam.github.io/USTC/2017DGHfinal.pdf)（2018-01-11，1页） | 可辨的 1(1)(2)、2(1)(2)、3 两度量、4、5(1)(2) 对应 `MATH3009-exam-2017f-f2-01`–`08`。第3题优先本课 `001705-17f-q03`（修正局部等距坐标）；5(3) 原件写“暂缺”，无可作答题面。本课另将5(1)(2)合收于 `001705-17f-q05b`，给无闭性时的反例和闭曲面版本的独立证明。 |
+| [2018 秋末](https://ustcmathexam.github.io/USTC/2018DGHfinal.pdf)（2019-01-17，1页） | 1、3、5及完整7(1–3) 优先本课 `001705-18f-q01`、`q03`、`q05`、`q07b`；其余原 2、4、6、7(1)、7(3) 分别为 `MATH3009-exam-2018f-f2-02`、`04`、`06`、`07`、`09`。第4题以原图核实的负号为准；第6题所给对象是1-形式。 |
 | [2019 秋末](https://ustcmathexam.github.io/USTC/2019DGHfinal.pdf)（2020年1月，1页扫描） | I(1)(2)、II–VI 对应 `MATH3009-exam-2019f-f2-01`–`07`，没有附题；第V题优先本课 `001705-19f-q05`（补严谨的球面半球引理）。 |
 | [2020 秋中](https://ustcmathexam.github.io/USTC/2020DGHmid.pdf)（1页扫描） | I、II(1)(2)、V、VI(1)(2) 对应 `MATH3009-exam-2020f-m2-01`–`03`、`06`–`08`；III、IV 见本课 `001705-20m-q03`、`001705-20m-q04`（旧 `04` 主曲率分母误；旧 `05` 把普通乘积换成外积）。课程目录表格行与扫描卷头年份不符，以卷头 2020 秋为准。 |
-| [2021 秋末](https://ustcmathexam.github.io/USTC/2021DGHfinal.pdf)（2页，索引未核定版别） | I 用 `001705-21f-q01`；II(1)、III、V(2)、VI 用 `MATH3009-exam-2021f-f-02`、`04`、`07`、`08`（III 原印把 A(r) 当半径，应为测地圆盘面积；按字面平面已发散）。II(2)、IV、V(1) 优先本课 `001705-21f-q02b`、`q04`、`q05a`，分别补齐重参数、判断印反的不等式、补证闭嵌入曲面有椭圆点。 |
-| [2024 秋中](https://ustcmathexam.github.io/USTC/2024DGHmid.pdf)（试题第1–2页，第3–8页为解答） | 原 6.1(1)(2)、6.2 全组用 `001705-24m-q6-1a`、`q6-1b`、`q6-2`；6.3–6.6 用 `MATH3009-exam-2024f-m-06`–`16`。6.5 中 H/K 标签出入已在旧解说明；6.6(1) 的方向只在非零场上定义。 |
-| [2024 秋末回忆卷](https://ustcmathexam.github.io/USTC/2024DGHfinal.pdf)（试题第1–2页，第3–4页为作业，下文另录） | 原 6.7–6.11 现有可辨小问对应 `MATH3009-exam-2024f-f2-01`–`03`、`05`–`15`，不含回忆稿只写“忘记了”的 6.7(2)(c)。6.7(1)、6.9(2)、6.11(3) 优先本课 `001705-24f-q6-7a`、`q6-9b`、`q6-11c`：挠率反参不反号、局部与全局要区分、闭测地线证明修正。第5–11页为手写解答，不作新增题。 |
+| [2021 秋末](https://ustcmathexam.github.io/USTC/2021DGHfinal.pdf)（2页，索引未核定版别） | I 用 `001705-21f-q01`；II(1)、III、V(2)、VI 用 `MATH3009-exam-2021f-f-02`、`04`、`07`、`08`（III 原印把 A(r) 当半径，应为测地圆盘面积；按字面平面已发散）。本课按大题将 II(1)(2)、IV、V(1)(2) 合收于本课 `001705-21f-q02b`、`q04`、`q05a`，分别补齐重参数、判断印反的不等式、补证闭嵌入曲面有椭圆点。 |
+| [2024 秋中](https://ustcmathexam.github.io/USTC/2024DGHmid.pdf)（试题第1–2页，第3–8页为解答） | 原 6.1(1)(2) 合收于 `001705-24m-q6-1a`，6.2 全组用 `001705-24m-q6-2`；6.3–6.6 用 `MATH3009-exam-2024f-m-06`–`16`。6.5 中 H/K 标签出入已在旧解说明；6.6(1) 的方向只在非零场上定义。 |
+| [2024 秋末回忆卷](https://ustcmathexam.github.io/USTC/2024DGHfinal.pdf)（试题第1–2页，第3–4页为作业，下文另录） | 原 6.7–6.11 现有可辨小问对应 `MATH3009-exam-2024f-f2-01`–`03`、`05`–`15`，不含回忆稿只写“忘记了”的 6.7(2)(c)。6.7（除失载的2c）、6.9、6.11 全部可辨分问分别合收于本课 `001705-24f-q6-7a`、`q6-9b`、`q6-11c`：挠率反参不反号、局部与全局要区分、闭测地线证明修正。第5–11页为手写解答，不作新增题。 |
 
 文件哈希（SHA-256）：
 - `2017DGHfinal.pdf`：`58f5c0882947bdaf842b9c367b9202ec530f92aa03de9df76cca4947fbdccc24`
@@ -29,8 +29,8 @@
 
 | 原编号 | 逐问对应 |
 | --- | --- |
-| 1(i–iii) | (i) `001705-24f-hw09-q1` 另求完整经/纬线测地曲率；(ii)(iii) 由 `MATH3009-drill-lec-162` 一般式及悬链特例覆盖。 |
-| 2(i–v) | (i) `001705-24f-hw09-q2` 逐项校正 Darboux 标架下测地挠率符号；(ii)–(iv) 复用 `MATH3009-exam-2020f-m-17`–`19`，(v) 复用 `MATH3009-drill-lec-161`。 |
+| 1(i–iii) | `001705-24f-hw09-q1` 按原题合收 (i–iii)：经/纬线测地曲率和一般旋转面的 Clairaut 关系均在本题内作答。 |
+| 2(i–v) | `001705-24f-hw09-q2` 按原题合收 (i–v)：标架微分符号、形算子、主方向、曲率线判据及夹角导数均在本题内作答。 |
 | 3(i)(ii) | `001705-24f-hw09-q3` 包含周长更精确的四阶余项及三种常曲率的恒等式；没有把旧卷只覆盖的局部计算冒作完整对应。 |
 
 ## 其他索引来源状态
@@ -64,12 +64,12 @@
 | [HW5](http://staff.ustc.edu.cn/~spliu/2025DG/hw_5_2025.pdf) | 1 | `001705-25f-spliu-hw05-q1`。第(i)重叠旧 Rodrigues 判别，第(ii)(iii)为完整教师组额外条件。 |
 | [HW6](http://staff.ustc.edu.cn/~spliu/2025DG/hw_6_2025.pdf) | 1 | 复用 `MATH3009-exam-2025f-m-09` 的等温坐标公式 $r_{uu}+r_{vv}=2EHn$；直接推出和向量的法向性及其为零等价于 $H=0$。 |
 | [HW6](http://staff.ustc.edu.cn/~spliu/2025DG/hw_6_2025.pdf) | 2 | 复用 `MATH3009-exam-2025f-m-10`–`12`：同一螺面/悬链关联族的参数可由全局取负按题源约定重写，相位变量互换。 |
-| [HW6](http://staff.ustc.edu.cn/~spliu/2025DG/hw_6_2025.pdf) | 3 | `001705-25f-spliu-hw06-q3`。(i)(v)新解；(ii)–(iv)复用 `MATH3009-exam-2020f-m-11`–`13`（空间反射不改变主线与渐近线）。 |
-| [HW6](http://staff.ustc.edu.cn/~spliu/2025DG/hw_6_2025.pdf) | 4 | `001705-25f-spliu-hw06-q4`。(ii)(iii)新解；(i)复用 `MATH3009-exam-2019f-m-03`。 |
-| [HW6](http://staff.ustc.edu.cn/~spliu/2025DG/hw_6_2025.pdf) | 5 | `001705-25f-spliu-hw06-q5`。(i)新解；(ii)–(v)复用 `MATH3009-exam-2020f-m-14`–`16`。 |
-| [HW7](http://staff.ustc.edu.cn/~spliu/2025DG/hw_7_2025.pdf) | 1 | `001705-25f-spliu-hw07-q1`。(5)新解；(1–4)见 `MATH3009-drill-lec-70`、`72`、`73` 及 `MATH3009-exam-2017f-f-11`–`13`。 |
+| [HW6](http://staff.ustc.edu.cn/~spliu/2025DG/hw_6_2025.pdf) | 3 | `001705-25f-spliu-hw06-q3`。五问合收：等温、极小、平面曲率线、渐近方向和高斯映射。 |
+| [HW6](http://staff.ustc.edu.cn/~spliu/2025DG/hw_6_2025.pdf) | 4 | `001705-25f-spliu-hw06-q4`。三问合收：极小性、该曲面的曲率及极小曲面曲率符号。 |
+| [HW6](http://staff.ustc.edu.cn/~spliu/2025DG/hw_6_2025.pdf) | 5 | `001705-25f-spliu-hw06-q5`。五问合收，明确局部正则、曲率公式和非零常平均曲率的平行面构造。 |
+| [HW7](http://staff.ustc.edu.cn/~spliu/2025DG/hw_7_2025.pdf) | 1 | `001705-25f-spliu-hw07-q1`。五问合收，保留一般中心线与平面中心线两种条件。 |
 | [HW7](http://staff.ustc.edu.cn/~spliu/2025DG/hw_7_2025.pdf) | 2 | 复用 `MATH3009-drill-lec-64`、`MATH3009-drill-lec-65`。 |
-| [HW7](http://staff.ustc.edu.cn/~spliu/2025DG/hw_7_2025.pdf) | 3 | `001705-25f-spliu-hw07-q3`。(ii)(iii)新解；(i)见 `MATH3009-drill-lec-54`。 |
+| [HW7](http://staff.ustc.edu.cn/~spliu/2025DG/hw_7_2025.pdf) | 3 | `001705-25f-spliu-hw07-q3`。三问合收：一般点的正交坐标、无脐点的主坐标和全脐情形。 |
 | [HW8](http://staff.ustc.edu.cn/~spliu/2025DG/hw_8_2025.pdf) | 1 | 复用 `MATH3009-drill-hyt-76`。直母线上 II(r_v,r_v)=0，故「母线为主方向」等价于「母线为零主方向，沿母线法向不变」。 |
 | [HW8](http://staff.ustc.edu.cn/~spliu/2025DG/hw_8_2025.pdf) | 2 | `001705-25f-spliu-hw08-q2`。旧题只求 I、K；这里要主曲率及两族曲线。 |
 | [HW10](http://staff.ustc.edu.cn/~spliu/2025DG/hw_10_2025.pdf) | 1 | `001705-25f-spliu-hw10-q1`。(i)(ii)新解；(iii)曲率公式可对 `MATH3009-exam-2020f-m-15`、`16`，此处也按教师指定给活动标架求导。 |
@@ -78,7 +78,7 @@
 | [HW11](http://staff.ustc.edu.cn/~spliu/2025DG/hw_11_2025.pdf) | 2 | 复用 `001705-24f-hw09-q2` 及其已标出的(i–v)逐问映射；使用按原定义重算后的 Darboux 符号。 |
 | [HW12](http://staff.ustc.edu.cn/~spliu/2025DG/hw_12_2025.pdf) | 1 | 复用 `001705-24f-hw09-q3`：小测地圆四阶余项与三种常曲率恒等式，教师文件与附录逐问同源。 |
 | [HW12](http://staff.ustc.edu.cn/~spliu/2025DG/hw_12_2025.pdf) | 2 | `001705-25f-spliu-hw12-q2`。独立重述与解答，原任务完整保留。 |
-| [HW13](http://staff.ustc.edu.cn/~spliu/2025DG/hw_13_2025.pdf) | 1 | `001705-25f-spliu-hw13-q1`。覆盖原图两叶箭头，独立文字化。 |
+| [HW13](http://staff.ustc.edu.cn/~spliu/2025DG/hw_13_2025.pdf) | 1 | `001705-25f-spliu-hw13-q1`。参数轨迹重绘原图所需的双叶方向，另有独立文字说明。 |
 | [HW13](http://staff.ustc.edu.cn/~spliu/2025DG/hw_13_2025.pdf) | 2 | `001705-25f-spliu-hw13-q2`。独立重述与解答，原任务完整保留。 |
 | [HW13](http://staff.ustc.edu.cn/~spliu/2025DG/hw_13_2025.pdf) | 3 | 旋转参数及曲率复用 `MATH3009-exam-2024f-f2-13`、`MATH3009-exam-2024f-f2-14`，唯一闭测地线只用纠正后的 `001705-24f-q6-11c`。 |
 | [HW13](http://staff.ustc.edu.cn/~spliu/2025DG/hw_13_2025.pdf) | 4 | `001705-25f-spliu-hw13-q4`。独立重述与解答，原任务完整保留。 |

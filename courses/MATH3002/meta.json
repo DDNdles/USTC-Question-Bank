@@ -7,25 +7,25 @@
   "category": "professional",
   "description": "中国科学技术大学《实分析》（课号 MATH3002）结构化题库，收录 2015–2026 年20 套期中/期末真题（199 题）及 2007–2008 学年《实变函数习题答案》（40 题）共 239 题，覆盖 29 个二级知识点，其中 40 题附课程习题解答（origin=official）、199 题由模型独立证明与求解。",
   "stats": {
-    "total": 228,
+    "total": 225,
     "quarantined": 3,
     "taxonomy_nodes": 37,
     "by_origin": {
       "official": 40,
       "community": 0,
-      "ai": 188
+      "ai": 185
     },
     "by_type": {
       "blank": 1,
-      "proof": 156,
+      "proof": 153,
       "solve": 71
     },
     "by_difficulty": {
       "1": 4,
       "2": 38,
-      "3": 104,
+      "3": 102,
       "4": 70,
-      "5": 12
+      "5": 11
     },
     "exam_years": [
       2015,
@@ -44,7 +44,7 @@
   "batches": [
     {
       "id": "real_exams",
-      "count": 188,
+      "count": 185,
       "rights": "third_party_exam",
       "description": "2015–2026 年实分析 20 套期中/期末真题（199 题）"
     },
@@ -64,7 +64,7 @@
     "taxonomy": "courses/MATH3002/taxonomy.json"
   },
   "sha256": {
-    "questions": "0cd2d896ba0741856688b49316c8947f0176ea7d8023a4f2009d98dd669c4a27",
+    "questions": "1cc1058a737126f16d9272f479b047158f752206ba00357a793f08545ae728eb",
     "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7"
   }
 }

@@ -258,7 +258,9 @@ class TestQuestionBank(unittest.TestCase):
 
         q_mg = self.bank.get("MARX1013-tb-001")
         self.assertEqual(q_mg.course_code, "MARX1013")
-        self.assertEqual(q_mg.answer_origin, "official")
+        # This is a source-checked study-guide exercise, not an official USTC key.
+        self.assertEqual(q_mg.answer_origin, "community")
+        self.assertIn("2021", q_mg.source_ref)
 
         q_xg = self.bank.get("MARX1014-exam-2022f-f-01")
         self.assertEqual(q_xg.course_code, "MARX1014")

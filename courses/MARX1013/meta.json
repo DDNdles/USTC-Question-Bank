@@ -8,16 +8,16 @@
   "description": "中国科学技术大学《毛泽东思想和中国特色社会主义理论体系概论》（课号 MARX1013）结构化题库，收录 2021 年版教材笔记与课后习题（含考研真题）详解（342 题）、毛概简答题题库（123 题）、2022 春期末考场抄写版试题（17 题）及开卷资料与课程整理讲义（199 题）共 681 题，覆盖 35 个二级知识点，其中 636 题附教材/题库标准答案（origin=official）、45 题由模型整理作答。",
   "stats": {
     "total": 681,
-    "quarantined": 8,
+    "quarantined": 9,
     "taxonomy_nodes": 43,
     "by_origin": {
-      "official": 603,
-      "community": 0,
-      "ai": 78
+      "official": 469,
+      "community": 4,
+      "ai": 208
     },
     "by_type": {
-      "single": 5,
-      "solve": 676
+      "single": 6,
+      "solve": 675
     },
     "by_difficulty": {
       "1": 5,
@@ -53,7 +53,7 @@
     "taxonomy": "courses/MARX1013/taxonomy.json"
   },
   "sha256": {
-    "questions": "e6cf03b4f8b4bea10a762840b2b0f21db433f2949619251639beebd73ccb2360",
+    "questions": "37de3974b6c3dd24d554c997f445b6d3d15e1d432b518e1f97b8ca9a0a8e4910",
     "taxonomy": "ecef5f1bb033a580543ad199468bbe0ab15f33666ba086c716251c13728e9935"
   }
 }

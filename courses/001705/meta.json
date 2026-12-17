@@ -11,12 +11,12 @@
       "id": "dgh_24m",
       "rights": "third_party_exam",
       "description": "2024 秋季期中公开整理卷选录（导航收录）",
-      "count": 3
+      "count": 2
     },
     {
       "id": "dgh_21f",
       "rights": "third_party_exam",
-      "description": "2021 秋期末旧第一题原样保留；新增第二(2)、第四、第五(1)的经核独立解。",
+      "description": "2021 秋期末第一、二、四、五大题完整分问的独立解析。",
       "count": 4
     },
     {
@@ -35,7 +35,7 @@
       "id": "dgh_17f_corr",
       "count": 2,
       "rights": "third_party_exam",
-      "description": "2017 秋期末原第3及5(2)题，分别校正局部等距和不等式球面断言的适用条件。"
+      "description": "2017 秋期末原第3及第5题已知分问，明确局部等距和球面结论的条件。"
     },
     {
       "id": "dgh_20m_corr",
@@ -53,7 +53,7 @@
       "id": "dgh_24f_hw09_public",
       "count": 3,
       "rights": "third_party_notes",
-      "description": "2024 秋期末回忆 PDF 公开附录第九次作业，第1(i)、第2(i)及第3题独立录入；其他明确小问复用已录题。"
+      "description": "2024 秋期末回忆 PDF 公开附录第九次作业，原三道大题分别合收所在大题的全部小问。"
     },
     {
       "id": "dgh_25_spliu_public_hw",
@@ -69,20 +69,20 @@
     "2025 教师第9次作业原链404，未取得原件；2022 教师归档和需登录附件未计本批。教师习题不冒作考试。"
   ],
   "stats": {
-    "total": 52,
+    "total": 51,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 52
+      "ai": 51
     },
     "by_type": {
       "proof": 25,
-      "solve": 27
+      "solve": 26
     },
     "by_difficulty": {
-      "1": 2,
+      "1": 1,
       "2": 10,
       "3": 12,
       "4": 21,
@@ -102,7 +102,7 @@
     "taxonomy": "courses/001705/taxonomy.json"
   },
   "sha256": {
-    "questions": "506bcf70fbd7a9e9f6bfd53c2737e8852c131b4af016a7f79a32b8310cbb8a1c",
+    "questions": "dd8aeedb197d96e3e0579e42eb0f6351ed5b6558710fb98f62e66a3bf29cd8fc",
     "taxonomy": "f5dea983327c1aefd365f5b84bc4b1f879e05a861a5744fd277c199d83f6e026"
   }
 }
