@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 145,
-    "questions": 35444,
+    "courses": 146,
+    "questions": 35449,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 14046
+      "ai": 14051
     }
   },
   "courses": [
@@ -4498,6 +4498,33 @@
         "questions": "b66e40a94aca153cfe8e7cab6c0f3c6ff4a941caa2afa98013f9985946706ebb",
         "taxonomy": "de490f2703f5cb3eb6c71d4b5ba2083c4644e22c13de51d81a7e906980b86954",
         "meta": "7b3022f11d8482ac5232f85ae1992070c06d48042e8f80fc0d3cbf32080975d6"
+      }
+    },
+    {
+      "code": "EE2007",
+      "name": "运筹学A",
+      "name_en": "Operations Research A",
+      "department": "信息科学技术学院自动化系",
+      "category": "professional",
+      "total": 5,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 5
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/EE2007/questions.jsonl",
+        "taxonomy": "courses/EE2007/taxonomy.json",
+        "meta": "courses/EE2007/meta.json"
+      },
+      "sha256": {
+        "questions": "7e60d11a20e908b34248c9907964f6af35f98bed2121517ebc6905f5666f1d37",
+        "taxonomy": "10191fb763d77d342f26ec897469c98006731531f491666f6c217dad4ba0de02",
+        "meta": "1bbcee1ac71b465a68950970c2db2bcdcec32c0e30264ca37f1608a77585131c"
       }
     }
   ]
