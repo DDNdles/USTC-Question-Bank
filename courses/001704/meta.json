@@ -5,7 +5,7 @@
   "name_en": "Abstract Algebra (H)",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "五个公开试卷文件、六场近世代数(H)考试，按 22 个原题组收录全部分问，并保留两份回忆版的身份。",
+  "description": "五个公开试卷文件、六场近世代数(H)考试 22 个原题组，以及吕长乐公开讲义中 22 处显式任务（19 新记录、3 处精确复用）。",
   "batches": [
     {
       "id": "algh_25s_final",
@@ -42,6 +42,12 @@
       "rights": "third_party_exam",
       "description": "2021 期中 I–IV，卷面未注明学期、索引未核定版别。",
       "count": 4
+    },
+    {
+      "id": "algh_lyu_notes_public_complete",
+      "count": 19,
+      "rights": "third_party_notes",
+      "description": "吕长乐公开近世代数(H)讲义；22 个显式数学任务中新增19条，另外3处由同/跨课题库记录覆盖。"
     }
   ],
   "known_notes": [
@@ -49,24 +55,25 @@
     "2024 文件第 1 页是 5 月 12 日期中回忆，第 2 页是 6 月 22 日期末回忆；分别建批并保留原编号 1–4 与 5–8。",
     "2021 期中未注明学期，索引未核定版别。第 III 题处理等号与最小子域定义间的原印冲突。",
     "未见公开试卷逐份再分发许可；仅保留原出处、独立数学重述与独立解答，不收原文件、原图、原文或他人解答。",
-    "跨课号相同记录及待核讲义在 COVERAGE.md 中对账，不计作五个公开试卷文件的新增题目。"
+    "公开讲义独立建批并在 COVERAGE.md 对账：19 新录、3 精确复用；另一个已给出全证的课堂提示不计新任务。须登录的 134 页课堂笔记未确认正文。"
   ],
   "stats": {
-    "total": 22,
+    "total": 41,
     "quarantined": 0,
     "taxonomy_nodes": 5,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 22
+      "ai": 41
     },
     "by_type": {
-      "solve": 22
+      "proof": 12,
+      "solve": 29
     },
     "by_difficulty": {
       "1": 0,
-      "2": 2,
-      "3": 6,
+      "2": 10,
+      "3": 17,
       "4": 5,
       "5": 9
     },
@@ -83,7 +90,7 @@
     "taxonomy": "courses/001704/taxonomy.json"
   },
   "sha256": {
-    "questions": "b28021c284607709ea3c6e28fa5151b0b60ab63b96c9af5e27958a249510c861",
+    "questions": "604cbfa4142596a75afb6226fb4bc035db9fddce86e6a1a53286c0e828cb393e",
     "taxonomy": "ca8902a34eb7f95b866465220dfc33aa85b8bd8b953628a77f08dd71aee62026"
   }
 }
