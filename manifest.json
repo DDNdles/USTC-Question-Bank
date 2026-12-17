@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34968,
+    "questions": 34967,
     "quarantined": 226,
     "by_origin": {
-      "official": 18932,
-      "community": 2725,
-      "ai": 13311
+      "official": 18796,
+      "community": 2861,
+      "ai": 13310
     }
   },
   "courses": [
@@ -1066,8 +1066,8 @@
       "total": 1227,
       "quarantined": 6,
       "by_origin": {
-        "official": 775,
-        "community": 418,
+        "official": 639,
+        "community": 554,
         "ai": 34
       },
       "exam_years": [
@@ -1081,9 +1081,9 @@
         "meta": "courses/MARX1012/meta.json"
       },
       "sha256": {
-        "questions": "166e2c280a0a33d9c3e2ae75b30ecdba46738af0e6ba0eb8eac43cb137ff1082",
+        "questions": "9261decf8cee2f021add521c42d40d41d8deccf1d909c4d72c8af39f33da67c1",
         "taxonomy": "03db05ace11fc72ca97e50ac6f8a29e47b0a57a3a47a58490de03a467eab872e",
-        "meta": "21880b140aad34698a9aaac2f085792efac6e441d235f68f96d430a894699f92"
+        "meta": "d8a9e69fa7c8a3f5845979e55218282d99758ac83ce19dbe370b1c05dbde2a41"
       }
     },
     {
@@ -2283,12 +2283,12 @@
       "name_en": "Topology",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 108,
+      "total": 107,
       "quarantined": 0,
       "by_origin": {
         "official": 8,
         "community": 0,
-        "ai": 100
+        "ai": 99
       },
       "exam_years": [
         2016,
@@ -2304,9 +2304,9 @@
         "meta": "courses/MATH3003/meta.json"
       },
       "sha256": {
-        "questions": "3a3da4ae63cc8ac204b5f877ec045000572e81d78307a4c3583d51cde62925e5",
+        "questions": "0a4d48df867daa197251fda0df515d6ea1bbc5fb39c779f1250d2eca3db0c2b7",
         "taxonomy": "6032df0f4ecc87e7f7c3edf355b60626c6fd09641e89fd063d3b96389ec8c4dc",
-        "meta": "029303f75a03c4088993ce8e9b4908ed4deeeb3ece4d5a2f58a303e330c24ad5"
+        "meta": "d7f15f12526b68569ac6580d814e76011b0214da606c7ab867b54b44eceaa19c"
       }
     },
     {

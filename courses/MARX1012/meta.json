@@ -11,8 +11,8 @@
     "quarantined": 6,
     "taxonomy_nodes": 25,
     "by_origin": {
-      "official": 775,
-      "community": 418,
+      "official": 639,
+      "community": 554,
       "ai": 34
     },
     "by_type": {
@@ -69,7 +69,7 @@
     "taxonomy": "courses/MARX1012/taxonomy.json"
   },
   "sha256": {
-    "questions": "166e2c280a0a33d9c3e2ae75b30ecdba46738af0e6ba0eb8eac43cb137ff1082",
+    "questions": "9261decf8cee2f021add521c42d40d41d8deccf1d909c4d72c8af39f33da67c1",
     "taxonomy": "03db05ace11fc72ca97e50ac6f8a29e47b0a57a3a47a58490de03a467eab872e"
   }
 }
