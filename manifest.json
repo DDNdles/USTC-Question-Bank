@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34972,
+    "questions": 34970,
     "quarantined": 229,
     "by_origin": {
-      "official": 18390,
-      "community": 3267,
-      "ai": 13315
+      "official": 18329,
+      "community": 3324,
+      "ai": 13317
     }
   },
   "courses": [
@@ -1066,8 +1066,8 @@
       "total": 1227,
       "quarantined": 8,
       "by_origin": {
-        "official": 233,
-        "community": 960,
+        "official": 176,
+        "community": 1017,
         "ai": 34
       },
       "exam_years": [
@@ -1081,9 +1081,9 @@
         "meta": "courses/MARX1012/meta.json"
       },
       "sha256": {
-        "questions": "38b7959bb3cce51f61dadbaee2c47c30c58b251c291d2e95eba399e5c4ad3ddd",
+        "questions": "e0fa590b20008f19b840f6b0a90d0946eec6d3ef7ffdcba312fd765f27b26a76",
         "taxonomy": "03db05ace11fc72ca97e50ac6f8a29e47b0a57a3a47a58490de03a467eab872e",
-        "meta": "82917502bf81f464cafcdded0f27018e6e7402079138104fc7b27063e060ad72"
+        "meta": "429d84f9c0e8dadf9603a5bd56e70e2001a57e745dbf022195e4b86dc6400360"
       }
     },
     {
@@ -1263,9 +1263,9 @@
       "total": 147,
       "quarantined": 1,
       "by_origin": {
-        "official": 102,
+        "official": 98,
         "community": 0,
-        "ai": 45
+        "ai": 49
       },
       "exam_years": [
         2022
@@ -1276,9 +1276,9 @@
         "meta": "courses/PHYS1003B/meta.json"
       },
       "sha256": {
-        "questions": "e5dcd9febe970f89405607fa50beaf6869b2c220a85dc8ac41289e3cab74a46b",
+        "questions": "272822a318a4b54d3d9d22dd1b470e9d370659fe5d29bff66f4526aab12ce514",
         "taxonomy": "56b3cd9617c49bfeafe8a24a54ebb2fd7a07e827f21484433cfe6460954504f0",
-        "meta": "419416ec4180c059c6acedabc943a48952bb2a35dae939e9d06b7f4a4238f28e"
+        "meta": "1972f9c556594a6bbbb7f8564532691536f4a7b46b2d8590386207e2d9981007"
       }
     },
     {
@@ -3881,12 +3881,12 @@
       "name_en": "Analysis IV",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 59,
+      "total": 57,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 59
+        "ai": 57
       },
       "exam_years": [
         2021,
@@ -3901,9 +3901,9 @@
         "meta": "courses/001672/meta.json"
       },
       "sha256": {
-        "questions": "69d00f6fd54ffcd3441f6ad8671da8e4ac46acc4e568bccf3b1b039835990306",
+        "questions": "54d4089830abb69cc81302566ae8c59af277f16796498ee013eafbba1f9662e0",
         "taxonomy": "9e4f7c18df7f42d91c8ea8bd63d59d09ea3e735c05eb12d8c4617e0fcca6e740",
-        "meta": "946343cb9ddbc5adcd1b933c898b4c4e83776586e0460e8a85ca414d38c17083"
+        "meta": "3b7b4a8677a512cf54f074505d67e397b38e5f7cfcc18d83064645a15965bbb2"
       }
     },
     {

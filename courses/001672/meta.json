@@ -10,8 +10,8 @@
     {
       "id": "analyse4_2023_final",
       "rights": "third_party_exam",
-      "description": "Igor Kortchemski 教师页公布的 2022–2023 期末原卷（2023-07-14），30个原编号任务分11条记录。",
-      "count": 11
+      "description": "Igor Kortchemski 教师页公布的 2022–2023 期末原卷（2023-07-14），30个原编号任务：4道独立课程问、练习1–4及综合题5。",
+      "count": 9
     },
     {
       "id": "analyse4_2023_review",
@@ -74,22 +74,22 @@
     "仅独立数学重述、推导与自画相图；不转载原始 PDF、发行方题面或教师答案文本。"
   ],
   "stats": {
-    "total": 59,
+    "total": 57,
     "quarantined": 0,
     "taxonomy_nodes": 3,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 59
+      "ai": 57
     },
     "by_type": {
-      "solve": 59
+      "solve": 57
     },
     "by_difficulty": {
       "1": 0,
       "2": 12,
-      "3": 25,
-      "4": 11,
+      "3": 24,
+      "4": 10,
       "5": 11
     },
     "exam_years": [
@@ -105,7 +105,7 @@
     "taxonomy": "courses/001672/taxonomy.json"
   },
   "sha256": {
-    "questions": "69d00f6fd54ffcd3441f6ad8671da8e4ac46acc4e568bccf3b1b039835990306",
+    "questions": "54d4089830abb69cc81302566ae8c59af277f16796498ee013eafbba1f9662e0",
     "taxonomy": "9e4f7c18df7f42d91c8ea8bd63d59d09ea3e735c05eb12d8c4617e0fcca6e740"
   }
 }
