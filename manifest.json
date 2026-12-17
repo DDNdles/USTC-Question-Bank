@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 147,
-    "questions": 35497,
+    "courses": 148,
+    "questions": 35503,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 14099
+      "ai": 14105
     }
   },
   "courses": [
@@ -4550,6 +4550,31 @@
         "questions": "e01e9f2fd6192c8b959b034e19461f2d5f4787917f339662ed4df46a31f9d464",
         "taxonomy": "40e8b392fac4c41e481afbd134424d74d6ba49ddc1086b17a586d79cc8ed6742",
         "meta": "399ad6b81dfbde256a895677b88ad9a22889ba91aae56abb3dd4243dbef1e727"
+      }
+    },
+    {
+      "code": "MA05447",
+      "name": "极值与概率图论",
+      "name_en": "Extremal and Probabilistic Graph Theory",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 6,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 6
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/MA05447/questions.jsonl",
+        "taxonomy": "courses/MA05447/taxonomy.json",
+        "meta": "courses/MA05447/meta.json"
+      },
+      "sha256": {
+        "questions": "f3325c8a94264061965ad2dcf76e7aec214e44e98eb10edb7bf813220a53b884",
+        "taxonomy": "bee79cf5f64bdd9a936dba4d53c9e5ef4b5eec1921c7241fa56a01b15ac505d8",
+        "meta": "4165e3b1941a2260b01313ed95ee29f4733db1e0ef55cee61a323382a875d218"
       }
     }
   ]
