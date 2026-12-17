@@ -128,6 +128,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `229001` 离散数学 | `dmath_levin4_logic` | `third_party_textbook` | Oscar Levin, [*Discrete Mathematics: An Open Introduction*, 4th ed.](https://discrete.openmathbooks.org/dmoi4.html), [§1.2](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html) 与 [§1.6](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html)；选题、中文转述和排版为改动。该批派生题干按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 发布，不适用 MIT；解析为独立推导。 |
 | `011040` 图论 | `gt_sakura_core_facts` | `third_party_notes` | 题号与数学内容参考 sakura0423 的 [USTC Graph Theory 作业整理](https://github.com/sakura0423/USTC_Graph_Theory/tree/b89671f4229908542ced08e4be9e191b1beabd23/homework)，由也西书架图论课程页索引。上游仓库的 MIT 声明仅适用于作者有权授权的内容；本批独立重述数学题面并求解，不转载上游解答或试卷正文。 |
 | `001108` 数学实验 | `mathlab_ma2023_selected` | `third_party_notes` | Tiankai Ma（© 2023），[数学实验作业 Notebook](https://github.com/tiankaima/Notebooks/tree/efc03b2b6431d78b834daf1df04d7aba1928447d/2023Fall.001108.01)，由也西书架索引。[作者自有内容声明为 CC BY-NC 4.0](https://github.com/tiankaima/Notebooks/blob/efc03b2b6431d78b834daf1df04d7aba1928447d/README.md#license)；本批按其数学任务独立重述，解析独立推导，不转载原文、代码或图。 |
+| `001673` 代数IV | `alg4_izquierdo_td1_td4` | `third_party_notes` | Diego Izquierdo，[USTC Rings and Modules](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/teaching/#course-at-ustc-rings-and-modules-2023-and-2024) 所公布的 TD1、TD4，经也西书架课程索引确认。未见原件再分发许可；仅独立重述数学条件及结论并撰写解析，不转载原文或扫描件。 |
 
 ## 3. Downstream Usage Responsibility
 

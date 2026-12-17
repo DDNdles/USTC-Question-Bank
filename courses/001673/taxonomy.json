@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001673",
+  "nodes": [
+    {
+      "id": "alg4.rings",
+      "parent_id": null,
+      "level": 1,
+      "name": "环与环同态",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.rings.units",
+      "parent_id": "alg4.rings",
+      "level": 2,
+      "name": "单位和零因子",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.rings.modular",
+      "parent_id": "alg4.rings",
+      "level": 2,
+      "name": "整数剩余类环",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.ideals",
+      "parent_id": null,
+      "level": 1,
+      "name": "理想与环分解",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.ideals.integer",
+      "parent_id": "alg4.ideals",
+      "level": 2,
+      "name": "整数环的主理想",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.ideals.split",
+      "parent_id": "alg4.ideals",
+      "level": 2,
+      "name": "幂等元与直积分解",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules",
+      "parent_id": null,
+      "level": 1,
+      "name": "模的基本结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules.hom",
+      "parent_id": "alg4.modules",
+      "level": 2,
+      "name": "循环模与多项式模的同态",
+      "chapter_ref": null
+    }
+  ]
+}

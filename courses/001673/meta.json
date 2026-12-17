@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "001673",
+  "name": "代数IV",
+  "name_en": "Algebra IV",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "《代数IV》首批 9 道环与模练习，覆盖环单位、模整数环同态、幂等元分解、理想运算和模同态，附独立分步解答。",
+  "stats": {
+    "total": 9,
+    "quarantined": 0,
+    "taxonomy_nodes": 8,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 9
+    },
+    "by_type": {
+      "proof": 4,
+      "solve": 5
+    },
+    "by_difficulty": {
+      "1": 2,
+      "2": 4,
+      "3": 2,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "alg4_izquierdo_td1_td4",
+      "count": 9,
+      "rights": "third_party_notes",
+      "description": "也西书架索引 Diego Izquierdo 的 USTC 环与模练习单 TD1、TD4；选取题面完备的数学任务。"
+    }
+  ],
+  "known_notes": [
+    "教师主页标注两年在科大授课，但习题单未区分年份，条目不猜填年份或学期。",
+    "采用保幺环同态约定；第 2 题的零环边界不作为整环。未录入原文、图、原始 PDF 或官方解答。",
+    "仅首批选录，未宣称覆盖八份练习。"
+  ],
+  "files": {
+    "questions": "courses/001673/questions.jsonl",
+    "taxonomy": "courses/001673/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "a313f77bf16f3e645e4bc71be5a4c3dba32e82cbca37af7663a4094c69c2d4e2",
+    "taxonomy": "a628694a6f749961b56b153005d27e23889c8f6e0db7940c1052aa13348c5980"
+  }
+}

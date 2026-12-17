@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 117,
-    "questions": 34398,
+    "courses": 118,
+    "questions": 34407,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12486
+      "ai": 12495
     }
   },
   "courses": [
@@ -3699,6 +3699,31 @@
         "questions": "fa9d03de447047ab726e154a60bc9ad9e9f1652ef2e3120b6045226b318f4e47",
         "taxonomy": "4c9ad406222ce81e205aaeb027dfaf1127c1a453db4a770b8f5592340cde105e",
         "meta": "317d3cce6db02ded1162a46cae020488a3e19e6ee57b3a563cb28bd33abe3f6d"
+      }
+    },
+    {
+      "code": "001673",
+      "name": "代数IV",
+      "name_en": "Algebra IV",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 9,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 9
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/001673/questions.jsonl",
+        "taxonomy": "courses/001673/taxonomy.json",
+        "meta": "courses/001673/meta.json"
+      },
+      "sha256": {
+        "questions": "a313f77bf16f3e645e4bc71be5a4c3dba32e82cbca37af7663a4094c69c2d4e2",
+        "taxonomy": "a628694a6f749961b56b153005d27e23889c8f6e0db7940c1052aa13348c5980",
+        "meta": "4696c7014f8f22776bbfebcf87c301e28e69f0b2ba7b08b81e319fe560eca787"
       }
     }
   ]
