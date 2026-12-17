@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 126,
-    "questions": 34478,
+    "courses": 127,
+    "questions": 34485,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12566
+      "ai": 12573
     }
   },
   "courses": [
@@ -3943,6 +3943,34 @@
         "questions": "e94642a0d477d5924da7c36008053113e11c0b8681f71c2b4635bb3173bb22cc",
         "taxonomy": "b6ad332553011f37a75d856a548f394f497d8930e41f2091dc151fa0aa3988c6",
         "meta": "660d48fe5c102665775dfce843c35aa2fbc5ec35ed9560ce7f4cf970f9dc3194"
+      }
+    },
+    {
+      "code": "MATH3006",
+      "name": "应用随机过程",
+      "name_en": "Applied Stochastic Processes",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 7,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 7
+      },
+      "exam_years": [
+        2016,
+        2020
+      ],
+      "paths": {
+        "questions": "courses/MATH3006/questions.jsonl",
+        "taxonomy": "courses/MATH3006/taxonomy.json",
+        "meta": "courses/MATH3006/meta.json"
+      },
+      "sha256": {
+        "questions": "ab120cc262e94d0c9c3d0cd8749335b8ec698cda6c7005e1c90464443472986e",
+        "taxonomy": "b26034a88c9d9e3c7dfba579fb91c31be25ec1baa9da7d66a43e1cdf6f4405a9",
+        "meta": "aab61ad85bf3ec55b350608407a7be3fd024614ada8071341733fc10374dc6aa"
       }
     }
   ]

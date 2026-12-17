@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "code": "MATH3006",
+  "name": "应用随机过程",
+  "name_en": "Applied Stochastic Processes",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "离散时间马尔可夫链、布朗运动、鞅与随机微分方程。",
+  "stats": {
+    "total": 7,
+    "quarantined": 0,
+    "taxonomy_nodes": 4,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 7
+    },
+    "by_type": {
+      "proof": 2,
+      "solve": 5
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 4,
+      "4": 3,
+      "5": 0
+    },
+    "exam_years": [
+      2016,
+      2020
+    ]
+  },
+  "batches": [
+    {
+      "id": "applied_stochastic_2016_final",
+      "rights": "third_party_exam",
+      "description": "2016 年上学期期终卷，原卷四组。",
+      "count": 4
+    },
+    {
+      "id": "applied_stochastic_2020_mid",
+      "rights": "third_party_exam",
+      "description": "2020 春期中卷，原卷三组。",
+      "count": 3
+    }
+  ],
+  "known_notes": [
+    "按也西书架归入 MATH3006；不同于统计学专业的 017129 实用随机过程。",
+    "两份试卷按大题分组录入，共 7 组 24 个作答项；未转载原卷或题面原文，均独立求解。",
+    "2020 期中第 2 题明确首次到达从第 1 步计，并将访问次数按离散时间逐步计数。第 3 题采用相邻观察间隔独立同分布的常规假设。"
+  ],
+  "files": {
+    "questions": "courses/MATH3006/questions.jsonl",
+    "taxonomy": "courses/MATH3006/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "ab120cc262e94d0c9c3d0cd8749335b8ec698cda6c7005e1c90464443472986e",
+    "taxonomy": "b26034a88c9d9e3c7dfba579fb91c31be25ec1baa9da7d66a43e1cdf6f4405a9"
+  }
+}
