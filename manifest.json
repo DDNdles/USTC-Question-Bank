@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 131,
-    "questions": 34537,
+    "courses": 132,
+    "questions": 34547,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12625
+      "ai": 12635
     }
   },
   "courses": [
@@ -4079,6 +4079,31 @@
         "questions": "2778c57a3c58a8e798143cf22ba113248d337b4083d8c7c6e040596f88c5fa2a",
         "taxonomy": "2a3c4145ddb2031536fa658d51ebc25e7ab022f53c3c077e27101fa892f46912",
         "meta": "113147ab9f6e08c231032af8be25653a0f2b4c7ccfe19dfdeccf615e8689c30d"
+      }
+    },
+    {
+      "code": "017139",
+      "name": "金融经济学基础",
+      "name_en": "Foundations of Financial Economics",
+      "department": "统计与金融系",
+      "category": "professional",
+      "total": 10,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 10
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/017139/questions.jsonl",
+        "taxonomy": "courses/017139/taxonomy.json",
+        "meta": "courses/017139/meta.json"
+      },
+      "sha256": {
+        "questions": "31b7aabf5fc34451a10f859c06f841386128d78b3b4b51c4b5de02d6744a5934",
+        "taxonomy": "1c57df820b0dd17b591fbed262d736a40d584bd51d71fe5f334add4742bd144d",
+        "meta": "a5377eb94c65448a1c3d7317ec9e48100e76fc2c62036e865dc4a1142dd4d70c"
       }
     }
   ]

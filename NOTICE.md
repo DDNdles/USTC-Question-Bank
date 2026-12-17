@@ -142,6 +142,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `022172` 时间和空间 | `timespace_2025f_final` | `third_party_exam` | [也西书架](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/022172.json)收录的 [2025 秋期末](https://ustcphyexam.github.io/USTC/25FaTSFinal.pdf)（卷面日期 2026-01-18）。独立重述物理条件和推导；不附原试卷、卷面或参考解答。 |
 | `022118` 固体物理B | `solid_b_2026s_final_recollection` | `third_party_exam` | [也西书架](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/022118.json)所列[2026 春期末回忆整理](https://ustcphyexam.github.io/USTC/26SpSSPBFinalZQJ.pdf)。材料自述与现场简答数目、顺序有出入；只收录独立重述和解答，不附原文件。 |
 | `022063` 热力学与统计物理B | `thermostat_b_2026s_mid_recollection` | `third_party_exam` | [也西书架](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/022063.json)收录的[2026 春期中回忆版](https://ustcphyexam.github.io/USTC/26SpTDBMid.pdf)；材料自述表述及数值可能与正式卷有出入。独立重述和推导，未附试卷或图片。 |
+| `017139` 金融经济学基础 | `fin_econ_bodie_topic_variants` | `third_party_textbook` | 参照[也西书架](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/017139.json)所列[课程习题课件·题目版](https://github.com/RachelK9790715/USTC_Finance_Minor/blob/main/%E9%87%91%E8%9E%8D%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%9F%BA%E7%A1%80/%E8%AF%BE%E5%90%8E%E4%B9%A0%E9%A2%98_%E9%A2%98%E7%9B%AE%E7%89%88.pdf)的知识点，独立设计数值变式和解答。未见上游再分发许可，未转载教材习题、课件、图片或答案；保留上游权利。 |
 
 ## 3. Downstream Usage Responsibility
 

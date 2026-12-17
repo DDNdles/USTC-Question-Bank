@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "course_code": "017139",
+  "nodes": [
+    {
+      "id": "fe.ret",
+      "parent_id": null,
+      "level": 1,
+      "name": "收益、通胀与贴现",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.mv",
+      "parent_id": null,
+      "level": 1,
+      "name": "风险偏好与组合配置",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.idx",
+      "parent_id": null,
+      "level": 1,
+      "name": "指数模型与风险分解",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.capm",
+      "parent_id": null,
+      "level": 1,
+      "name": "资产定价与因子定价",
+      "chapter_ref": null
+    }
+  ]
+}
