@@ -15,8 +15,8 @@
     "questions": 34968,
     "quarantined": 226,
     "by_origin": {
-      "official": 18987,
-      "community": 2670,
+      "official": 18932,
+      "community": 2725,
       "ai": 13311
     }
   },
@@ -1066,8 +1066,8 @@
       "total": 1227,
       "quarantined": 6,
       "by_origin": {
-        "official": 830,
-        "community": 363,
+        "official": 775,
+        "community": 418,
         "ai": 34
       },
       "exam_years": [
@@ -1081,9 +1081,9 @@
         "meta": "courses/MARX1012/meta.json"
       },
       "sha256": {
-        "questions": "508dd5d9887f67b0d4bb68b070c1d5849c960b9c9ba29f3ed8e172ac1cf03647",
+        "questions": "166e2c280a0a33d9c3e2ae75b30ecdba46738af0e6ba0eb8eac43cb137ff1082",
         "taxonomy": "03db05ace11fc72ca97e50ac6f8a29e47b0a57a3a47a58490de03a467eab872e",
-        "meta": "272a17b74a1d2cbe5cef2110dd2c8101b358e1acb6230d43ed310e635634defa"
+        "meta": "21880b140aad34698a9aaac2f085792efac6e441d235f68f96d430a894699f92"
       }
     },
     {
@@ -1276,9 +1276,9 @@
         "meta": "courses/PHYS1003B/meta.json"
       },
       "sha256": {
-        "questions": "50f404b495fcb82ea9a9be2805f1dc737afe666031d203e6d96d51e777389f1d",
+        "questions": "4706520a49796cdb0ef18e710f1052d8d199bc198a933345ba951115f05c3e92",
         "taxonomy": "56b3cd9617c49bfeafe8a24a54ebb2fd7a07e827f21484433cfe6460954504f0",
-        "meta": "342c0dfd96ff2f6ba0677627e8b9ce5600089aa5dbe0332069e6b195a82cb8d9"
+        "meta": "a073aaadab1fff2997d43f43d1307581ad9d3700abb38a485fcd8d87a196249d"
       }
     },
     {
@@ -3729,9 +3729,9 @@
         "meta": "courses/001673/meta.json"
       },
       "sha256": {
-        "questions": "9d22ebcb2fe4d16f1fc0ebcaf8e9e14e214f6b9651137c7e70dd51cae7baafcf",
+        "questions": "c995cc518a62a20b556a5597c5c2188bd8c3761189dde75d412ebddaf2f66683",
         "taxonomy": "fbcdb3cdd00ab2142324257545cd80d12556e314895d5ac726d979e2d3ce4ea0",
-        "meta": "394bb4a1b68f27b44ddce15c62058528c325bb4576b0b3246077f4c554608264"
+        "meta": "95594c4ef90b55532ccae3b844ab383429ba3fdc10a99c234c5e1e445c7a7047"
       }
     },
     {
