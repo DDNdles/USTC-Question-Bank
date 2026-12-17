@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34933,
+    "questions": 34948,
     "quarantined": 166,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 13021
+      "ai": 13036
     }
   },
   "courses": [
@@ -3877,12 +3877,12 @@
       "name_en": "Analysis IV",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 5,
+      "total": 20,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 5
+        "ai": 20
       },
       "exam_years": [
         2023
@@ -3893,9 +3893,9 @@
         "meta": "courses/001672/meta.json"
       },
       "sha256": {
-        "questions": "55667c20201b70d6565c5db65033a9049d4e59546a456974fd49655163705e2b",
+        "questions": "400ae3d807b81983e1b060a498bb049cba52c799f3fe93289ad1a3b256ec8e21",
         "taxonomy": "bfedf503d9c752f9686888aca5f9f4bdbc71ed825ec1c04c5ac3c9d6dbbc1904",
-        "meta": "0f4784b985ebede5dc56bda61c8002a5278aea8acd6ab1bd98af81df1262464f"
+        "meta": "06ec8035bd0d1aa3f883b0c27f876270c9cd92e48ecde5c2f337a6dff76ad4c6"
       }
     },
     {
