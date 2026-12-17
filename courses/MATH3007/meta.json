@@ -7,23 +7,23 @@
   "category": "professional",
   "description": "中国科学技术大学《概率论》（数院，课号 MATH3007）结构化题库，收录 2013–2026 年23 套期中/期末真题（241 题），覆盖 29 个二级知识点，其中 2023/2024 期中 18 题附原卷参考解答（origin=official）、其余 223 题由模型独立推导与证明。",
   "stats": {
-    "total": 239,
+    "total": 232,
     "quarantined": 2,
     "taxonomy_nodes": 37,
     "by_origin": {
       "official": 18,
       "community": 0,
-      "ai": 221
+      "ai": 214
     },
     "by_type": {
-      "proof": 113,
-      "solve": 126
+      "proof": 112,
+      "solve": 120
     },
     "by_difficulty": {
       "1": 2,
-      "2": 23,
-      "3": 85,
-      "4": 69,
+      "2": 22,
+      "3": 80,
+      "4": 68,
       "5": 60
     },
     "exam_years": [
@@ -44,7 +44,7 @@
   "batches": [
     {
       "id": "prob_exams",
-      "count": 239,
+      "count": 232,
       "rights": "third_party_exam",
       "description": "2013–2026 年概率论（数院）23 套期中/期末真题（241 题）"
     }
@@ -58,7 +58,7 @@
     "taxonomy": "courses/MATH3007/taxonomy.json"
   },
   "sha256": {
-    "questions": "25eebc06fd4d9b106270054fd0e39cddb00e6fd36be13017669b11b21772b320",
+    "questions": "9b789b9c6224417b94023f5cf743b46cd0dce8d719cc3c46b664237469de6436",
     "taxonomy": "8bcbb167e8a45a6cbdb0de108504d8967f876c57452ed4e03339bd136536a8c5"
   }
 }

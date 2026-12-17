@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 35052,
+    "questions": 35040,
     "quarantined": 167,
     "by_origin": {
-      "official": 19757,
+      "official": 19750,
       "community": 2150,
-      "ai": 13145
+      "ai": 13140
     }
   },
   "courses": [
@@ -1762,12 +1762,12 @@
       "name_en": "Probability Theory",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 239,
+      "total": 232,
       "quarantined": 2,
       "by_origin": {
         "official": 18,
         "community": 0,
-        "ai": 221
+        "ai": 214
       },
       "exam_years": [
         2013,
@@ -1789,9 +1789,9 @@
         "meta": "courses/MATH3007/meta.json"
       },
       "sha256": {
-        "questions": "25eebc06fd4d9b106270054fd0e39cddb00e6fd36be13017669b11b21772b320",
+        "questions": "9b789b9c6224417b94023f5cf743b46cd0dce8d719cc3c46b664237469de6436",
         "taxonomy": "8bcbb167e8a45a6cbdb0de108504d8967f876c57452ed4e03339bd136536a8c5",
-        "meta": "a94d2cfbaddad832bca0e5281ca66e8c8082cf16ef71d2a4621e1fdfcdc6eb99"
+        "meta": "09a9e64143ffc58b7ce6def8d79c8306fb96b2034152c862ca7f0b6817bca3e8"
       }
     },
     {
@@ -2937,12 +2937,12 @@
       "name_en": "Computational Physics B",
       "department": "物理学院",
       "category": "professional",
-      "total": 336,
+      "total": 331,
       "quarantined": 0,
       "by_origin": {
-        "official": 128,
+        "official": 121,
         "community": 0,
-        "ai": 208
+        "ai": 210
       },
       "exam_years": [
         2021,
@@ -2957,9 +2957,9 @@
         "meta": "courses/004040/meta.json"
       },
       "sha256": {
-        "questions": "216c3d2925d68be8154070894ae0ff31f1fe28467cec5c4819a1994ab5291f2e",
+        "questions": "eb231959d67f1fdaa7cd9f1b4c179343a69db26e9c8b516c8ec2a81d3efa7fa7",
         "taxonomy": "53fe6bc44ed0f69666222feffa81858082f391f8baa8661fbdbc735793298fad",
-        "meta": "145b9f90faa411ff5297fb964d51d7ef3a4dc74637477000bb5a2443d7a71801"
+        "meta": "a9286161223c37de318e67455a16b4e38613fc147825a1d344264955c6eef7ac"
       }
     },
     {

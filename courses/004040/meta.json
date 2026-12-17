@@ -7,25 +7,25 @@
   "category": "professional",
   "description": "中国科学技术大学《计算物理B》（课号 004040）结构化题库，收录《2021FA–2025FA 期末试卷汇编》等真题（129 题）及总复习纲要与复习笔记（207 题）共 336 题，其中 128 题附《期末试卷汇编》完整参考解答（origin=official）、208 题由模型独立求解与校对（0 隔离）。",
   "stats": {
-    "total": 336,
+    "total": 331,
     "quarantined": 0,
     "taxonomy_nodes": 40,
     "by_origin": {
-      "official": 128,
+      "official": 121,
       "community": 0,
-      "ai": 208
+      "ai": 210
     },
     "by_type": {
       "blank": 34,
       "multi": 1,
-      "proof": 8,
+      "proof": 7,
       "single": 10,
-      "solve": 283
+      "solve": 279
     },
     "by_difficulty": {
       "1": 12,
-      "2": 122,
-      "3": 154,
+      "2": 121,
+      "3": 150,
       "4": 45,
       "5": 3
     },
@@ -40,7 +40,7 @@
   "batches": [
     {
       "id": "cpb_exams",
-      "count": 129,
+      "count": 124,
       "rights": "third_party_exam",
       "description": "计算物理B 2021FA–2025FA 期末试卷汇编（129 题）"
     },
@@ -60,7 +60,7 @@
     "taxonomy": "courses/004040/taxonomy.json"
   },
   "sha256": {
-    "questions": "216c3d2925d68be8154070894ae0ff31f1fe28467cec5c4819a1994ab5291f2e",
+    "questions": "eb231959d67f1fdaa7cd9f1b4c179343a69db26e9c8b516c8ec2a81d3efa7fa7",
     "taxonomy": "53fe6bc44ed0f69666222feffa81858082f391f8baa8661fbdbc735793298fad"
   }
 }
