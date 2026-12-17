@@ -57,6 +57,34 @@
       "level": 2,
       "name": "循环模与多项式模的同态",
       "chapter_ref": null
+    },
+    {
+      "id": "alg4.rings.integral",
+      "parent_id": "alg4.rings",
+      "level": 2,
+      "name": "代数整数与整性",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.rings.quotient",
+      "parent_id": "alg4.rings",
+      "level": 2,
+      "name": "商环与代数同态",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.ideals.radical",
+      "parent_id": "alg4.ideals",
+      "level": 2,
+      "name": "根理想与幂零元",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.ideals.prime",
+      "parent_id": "alg4.ideals",
+      "level": 2,
+      "name": "素理想与极大理想",
+      "chapter_ref": null
     }
   ]
 }

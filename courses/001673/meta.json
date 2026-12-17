@@ -5,25 +5,25 @@
   "name_en": "Algebra IV",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "《代数IV》首批 9 道环与模练习，覆盖环单位、模整数环同态、幂等元分解、理想运算和模同态，附独立分步解答。",
+  "description": "《代数IV》环与模习题。TD1 的 23 组原编号已逐题对账并给出独立解答；另保留 TD4 两个既有题组。",
   "stats": {
-    "total": 9,
+    "total": 26,
     "quarantined": 0,
-    "taxonomy_nodes": 8,
+    "taxonomy_nodes": 12,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 9
+      "ai": 26
     },
     "by_type": {
-      "proof": 4,
-      "solve": 5
+      "proof": 17,
+      "solve": 9
     },
     "by_difficulty": {
       "1": 2,
-      "2": 4,
-      "3": 2,
-      "4": 1,
+      "2": 9,
+      "3": 11,
+      "4": 4,
       "5": 0
     },
     "exam_years": []
@@ -34,19 +34,25 @@
       "count": 9,
       "rights": "third_party_notes",
       "description": "也西书架索引 Diego Izquierdo 的 USTC 环与模练习单 TD1、TD4；选取题面完备的数学任务。"
+    },
+    {
+      "id": "alg4_izquierdo_td1_complete",
+      "count": 17,
+      "rights": "third_party_notes",
+      "description": "Diego Izquierdo 的 TD1 官方习题：补齐首批未录的 17 个原题组。只独立表述数学与原创解答。"
     }
   ],
   "known_notes": [
     "教师主页标注两年在科大授课，但习题单未区分年份，条目不猜填年份或学期。",
-    "采用保幺环同态约定；第 2 题的零环边界不作为整环。未录入原文、图、原始 PDF 或官方解答。",
-    "仅首批选录，未宣称覆盖八份练习。"
+    "采用保幺同态约定，零环的单位等于零，零环不视作整环或域。原件误植与边界条件分开解释。",
+    "已逐题核完 TD1；TD2–TD8 及 CFMath 辅助笔记的待复核状态见覆盖表。"
   ],
   "files": {
     "questions": "courses/001673/questions.jsonl",
     "taxonomy": "courses/001673/taxonomy.json"
   },
   "sha256": {
-    "questions": "a313f77bf16f3e645e4bc71be5a4c3dba32e82cbca37af7663a4094c69c2d4e2",
-    "taxonomy": "a628694a6f749961b56b153005d27e23889c8f6e0db7940c1052aa13348c5980"
+    "questions": "919cfc95cf12100270d02058f8d4b871822101e2fcd2cea4ccca6215e4ed731f",
+    "taxonomy": "d7a8538dae79f084680a925e7c4977b0b3aa9311c77a1ff75bfdc2c6f5c12ed2"
   }
 }
