@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34980,
+    "questions": 34963,
     "quarantined": 248,
     "by_origin": {
-      "official": 17949,
+      "official": 17911,
       "community": 3449,
-      "ai": 13582
+      "ai": 13603
     }
   },
   "courses": [
@@ -1340,9 +1340,9 @@
       "total": 681,
       "quarantined": 9,
       "by_origin": {
-        "official": 469,
+        "official": 431,
         "community": 4,
-        "ai": 208
+        "ai": 246
       },
       "exam_years": [
         2022
@@ -1353,9 +1353,9 @@
         "meta": "courses/MARX1013/meta.json"
       },
       "sha256": {
-        "questions": "37de3974b6c3dd24d554c997f445b6d3d15e1d432b518e1f97b8ca9a0a8e4910",
+        "questions": "c3ac9b31616c275543dca6636cdc732850a4be2bb9e42b791d5711493663b878",
         "taxonomy": "ecef5f1bb033a580543ad199468bbe0ab15f33666ba086c716251c13728e9935",
-        "meta": "9e26cdca4405fa3c4c36a9c91805282cf4204ed4b3b1377d6686500dba95c914"
+        "meta": "1e305b55e600a45cbb0800a078c093e731863fa5206b2b360a16d2a3a501bf67"
       }
     },
     {
@@ -1725,12 +1725,12 @@
       "name_en": "Real Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 225,
+      "total": 214,
       "quarantined": 3,
       "by_origin": {
         "official": 40,
         "community": 0,
-        "ai": 185
+        "ai": 174
       },
       "exam_years": [
         2015,
@@ -1751,9 +1751,9 @@
         "meta": "courses/MATH3002/meta.json"
       },
       "sha256": {
-        "questions": "1cc1058a737126f16d9272f479b047158f752206ba00357a793f08545ae728eb",
+        "questions": "bd04f6ab3ab6216041dac04af2dcf24eb6c7b3008b27566ca15e93399a048b20",
         "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7",
-        "meta": "e445ff3f294c7bf67eb0f3f83d8229e0870b19d6e392887f09cf25586697c686"
+        "meta": "fd05000c47251467f5824e25fcaa07fb954db7423310f6c86daf979ae3d61ab9"
       }
     },
     {
@@ -3022,23 +3022,25 @@
       "name_en": "Introduction to Astrophysics",
       "department": "物理学院",
       "category": "professional",
-      "total": 14,
+      "total": 8,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 14
+        "ai": 8
       },
-      "exam_years": [],
+      "exam_years": [
+        2025
+      ],
       "paths": {
         "meta": "courses/022075/meta.json",
         "taxonomy": "courses/022075/taxonomy.json",
         "questions": "courses/022075/questions.jsonl"
       },
       "sha256": {
-        "meta": "16eb2fd9f67c3fb1b87c9394beb3999d5e56fd8d2910ec72f825a763979465a8",
+        "meta": "0331c76a70a63fb8c40a06caef96b40bb72cee78cd7ebf2cc7b4080de6d4195f",
         "taxonomy": "eb48df2d42d3f13c8bc8ac02cfb232cb401ca9a0e0da9270fa5967424d5b8fcc",
-        "questions": "8f48df9399920f6f6e9b01a1f65b5b10b860efc13328dc3c464668163f9e97ac"
+        "questions": "5e8282a2286f86c32441e6d270131eb3c2561163df8a52d096c2d40fc3a48392"
       }
     },
     {
