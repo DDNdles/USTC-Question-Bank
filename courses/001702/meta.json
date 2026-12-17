@@ -5,7 +5,7 @@
   "name_en": "Honors Real Analysis",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "独立的荣誉实分析课程。首批覆盖2023春期中、期末公开题本的20道原题，包括测度收敛、积分与有界变差；与 MATH3002 普通班区分。",
+  "description": "中国科大独立开设的荣誉实分析课程。已覆盖 2020 春期中、2021 春期中与期末、2023 春期中与期末的公开题本，逐原号登记独立题解或完整复用；与 MATH3002 普通班区分。",
   "batches": [
     {
       "id": "realh_23s_midterm",
@@ -18,34 +18,55 @@
       "rights": "third_party_exam",
       "description": "2023春期末10个原编号，独立新9、整组复用1。",
       "count": 9
+    },
+    {
+      "id": "realh_20s_midterm",
+      "rights": "third_party_exam",
+      "description": "2020 春期中公开题本 10 个原编号，独立新 8、整组复用 2。",
+      "count": 8
+    },
+    {
+      "id": "realh_21s_midterm",
+      "rights": "third_party_exam",
+      "description": "2021 期中（春季班）公开题本 7 个原编号，独立新 4、整组复用 3。",
+      "count": 4
+    },
+    {
+      "id": "realh_21s_final",
+      "rights": "third_party_exam",
+      "description": "2021 春期末公开题本 10 个原编号，独立新 9、整组复用 1。",
+      "count": 9
     }
   ],
   "known_notes": [
     "两份公开题本卷头均为2023春实分析H；也西荣誉课索引及同学期00170201班课记录对应。本校培养方案将普通与荣誉版分为60/80学时、3/4学分，不与MATH3002合并。 本校教务处的课程对应表第1页直接列课号001702、实分析(H)（出处链接见 COVERAGE.md）。",
     "两个题本未明确实际考试日；公开题本中已有少量参考答案或课堂出处提示，并非额外考试题，不复制原文。须登录附件未作为本批来源。",
-    "完整复用按原编号在COVERAGE.md登记，存量课程记录原样保留。"
+    "完整复用按原编号在COVERAGE.md登记，存量课程记录原样保留。",
+    "2020 文件名含 final，卷头明确是2020春期中；2021期中卷头只给年份、教师与期中，春季由任广斌班课记录与同年期末卷相符，不捏造考试日。原题错漏与字面边界逐原号记账。"
   ],
   "stats": {
-    "total": 14,
+    "total": 35,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 14
+      "ai": 35
     },
     "by_type": {
-      "proof": 11,
-      "solve": 3
+      "proof": 23,
+      "solve": 12
     },
     "by_difficulty": {
       "1": 0,
       "2": 0,
-      "3": 8,
-      "4": 6,
+      "3": 21,
+      "4": 14,
       "5": 0
     },
     "exam_years": [
+      2020,
+      2021,
       2023
     ]
   },
@@ -54,7 +75,7 @@
     "taxonomy": "courses/001702/taxonomy.json"
   },
   "sha256": {
-    "questions": "2e54989ad34589dd1139fa3c9899b3bea721cd309cbcd75b800afde7a5a637c0",
+    "questions": "538fb4665edf85a758ac0e9ba7f171e4cb044e7f9f1a1e0aeec6363c1c5c293d",
     "taxonomy": "fb24381926e1984156c3314551480b58c6f6e07753f8b37f50c877ace816a3b1"
   }
 }
