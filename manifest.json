@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34982,
+    "questions": 34968,
     "quarantined": 226,
     "by_origin": {
-      "official": 19098,
-      "community": 2566,
-      "ai": 13318
+      "official": 18987,
+      "community": 2670,
+      "ai": 13311
     }
   },
   "courses": [
@@ -1066,9 +1066,9 @@
       "total": 1227,
       "quarantined": 6,
       "by_origin": {
-        "official": 941,
-        "community": 259,
-        "ai": 27
+        "official": 830,
+        "community": 363,
+        "ai": 34
       },
       "exam_years": [
         2022,
@@ -1081,9 +1081,9 @@
         "meta": "courses/MARX1012/meta.json"
       },
       "sha256": {
-        "questions": "995b488169b70c408b40c9fc34773b242ce6acde2100e51a9ae01a2399ba408e",
+        "questions": "508dd5d9887f67b0d4bb68b070c1d5849c960b9c9ba29f3ed8e172ac1cf03647",
         "taxonomy": "03db05ace11fc72ca97e50ac6f8a29e47b0a57a3a47a58490de03a467eab872e",
-        "meta": "c2790d912574a4c9203651aa9b63caf13d7d8f4d270ca766a9e1627a020d3c47"
+        "meta": "272a17b74a1d2cbe5cef2110dd2c8101b358e1acb6230d43ed310e635634defa"
       }
     },
     {
@@ -1276,9 +1276,9 @@
         "meta": "courses/PHYS1003B/meta.json"
       },
       "sha256": {
-        "questions": "3659701881b24ad1ee5e07454a62ace0d65d67fb861febdf1c0b953e20a80d80",
+        "questions": "50f404b495fcb82ea9a9be2805f1dc737afe666031d203e6d96d51e777389f1d",
         "taxonomy": "56b3cd9617c49bfeafe8a24a54ebb2fd7a07e827f21484433cfe6460954504f0",
-        "meta": "0cb078b36c8f81b62287ac635ba53c2b7c1397808b7d85272ce5a58b1287be27"
+        "meta": "342c0dfd96ff2f6ba0677627e8b9ce5600089aa5dbe0332069e6b195a82cb8d9"
       }
     },
     {
@@ -2283,12 +2283,12 @@
       "name_en": "Topology",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 122,
+      "total": 108,
       "quarantined": 0,
       "by_origin": {
         "official": 8,
         "community": 0,
-        "ai": 114
+        "ai": 100
       },
       "exam_years": [
         2016,
@@ -2304,9 +2304,9 @@
         "meta": "courses/MATH3003/meta.json"
       },
       "sha256": {
-        "questions": "7e32c6d3af45c4ed54cc3dd6acf79c04e3579b4ceda4bb88b48a9c341231bd77",
+        "questions": "3a3da4ae63cc8ac204b5f877ec045000572e81d78307a4c3583d51cde62925e5",
         "taxonomy": "6032df0f4ecc87e7f7c3edf355b60626c6fd09641e89fd063d3b96389ec8c4dc",
-        "meta": "f750920798c2c5ddcfb83997abaa69b9e77d6c24ba4c35c311be6f5bb58ac1da"
+        "meta": "029303f75a03c4088993ce8e9b4908ed4deeeb3ece4d5a2f58a303e330c24ad5"
       }
     },
     {
@@ -3729,9 +3729,9 @@
         "meta": "courses/001673/meta.json"
       },
       "sha256": {
-        "questions": "a65750d69fdb1265d95fd24a39229c47e725694d01eb2e0a8770dcf1bf5bfdfa",
+        "questions": "9d22ebcb2fe4d16f1fc0ebcaf8e9e14e214f6b9651137c7e70dd51cae7baafcf",
         "taxonomy": "fbcdb3cdd00ab2142324257545cd80d12556e314895d5ac726d979e2d3ce4ea0",
-        "meta": "5afda0facd68ae9fa45f178845e0c889c2877b04644d9552cb44a290ce9db423"
+        "meta": "394bb4a1b68f27b44ddce15c62058528c325bb4576b0b3246077f4c554608264"
       }
     },
     {
