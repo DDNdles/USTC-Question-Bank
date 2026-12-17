@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 137,
-    "questions": 34747,
+    "questions": 34759,
     "quarantined": 334,
     "by_origin": {
       "official": 15601,
       "community": 3848,
-      "ai": 15298
+      "ai": 15310
     }
   },
   "courses": [
@@ -4253,14 +4253,15 @@
       "name_en": "Honors Real Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 44,
+      "total": 56,
       "quarantined": 0,
       "by_origin": {
         "official": 3,
         "community": 0,
-        "ai": 41
+        "ai": 53
       },
       "exam_years": [
+        2019,
         2020,
         2021,
         2023
@@ -4271,9 +4272,9 @@
         "meta": "courses/001702/meta.json"
       },
       "sha256": {
-        "questions": "c095365d657be84369240d1a8acc2e825de8a4307ad74f70b74b84ddab163f15",
+        "questions": "088e7a72a31799b3db449c04ad65e880e5390bd0d01adee230b88e138678ee5b",
         "taxonomy": "fb24381926e1984156c3314551480b58c6f6e07753f8b37f50c877ace816a3b1",
-        "meta": "a542efc0c27563159908f5bf1e7a864177f93cf02a21f2a7ed59003b3b4e11d5"
+        "meta": "c5ee7fe01cd4ee9f1bf3dd5e25e5fb2d3f93acc85a85d200ca5795f9d35d0098"
       }
     }
   ]
