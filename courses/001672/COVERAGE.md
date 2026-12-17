@@ -41,13 +41,13 @@
 
 两份均为 [Igor Kortchemski 教师页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)公开的中法班原卷，各3页。本批按原号对账，题面和解答用独立数学表达，新增相图不是扫描件。
 
-- [2020–2021 期末](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/USTC-AnalyseIV-examen-2020-2021.pdf)：2021-07-13，SHA-256 2ece74f8b4d94c0edd55c57370ad8bbd345a1f90a4e2e41267a247959960a38e。前两题未分编号，按2、3个明确作答项计；之后4、5、9、9，合32项。其中2项复用，余30项合6条。下表 new21 表示真实 ID 前缀 001672-2021s-final-。
+- [2020–2021 期末](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/USTC-AnalyseIV-examen-2020-2021.pdf)：2021-07-13，SHA-256 2ece74f8b4d94c0edd55c57370ad8bbd345a1f90a4e2e41267a247959960a38e。前两题未分编号，按2、3个明确作答项计；之后4、5、9、9，合32项。全部32项按原题归为6条，其中2项与其他卷／复习单的定理重合，但本卷题面和答案均独立完整。下表 new21 表示真实 ID 前缀 001672-2021s-final-。
 - [2021–2022 期末](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/USTC-AnalyseIV-examen-2021-2022.pdf)：按学年和年份索引；卷首日号异常印为“124/06/2022”，不猜日。SHA-256 fcb48e1b9bdc6efa2b2711e83f3bd3ea3057bf65f70b2c52f74729feb9024715。30个原编号（1+1+8+7+3+10），Ex4(2) 是给定定义、不需要作答，故29项需作答；两条课程陈述复用，其余27项合4条，其中 Ex3(5) 与 (7) 本卷重复使用一证明。下表 new22 表示真实 ID 前缀 001672-2022s-final-。
 
 | 年度、原位置 | 作答项和入库映射 |
 |---|---|
-| 2020–21 Ex1 p.1 | CLT → 001672-2023s-review-06；Lévy 连续性 → new21-ex1。 |
-| 2020–21 Ex2 p.1 | 局部 Cauchy–Lipschitz → 001672-2023s-final-cours3；Peano 与非唯一例 → new21-ex2。 |
+| 2020–21 Ex1 p.1 | CLT 与 Lévy 连续性 → new21-ex1（CLT 亦见 001672-2023s-review-06）。 |
+| 2020–21 Ex2 p.1 | 两定理与非唯一反例 → new21-ex2（Cauchy–Lipschitz 亦见 001672-2023s-final-cours3）。 |
 | 2020–21 Ex3(1–4) p.1 | new21-ex3：(1) 有序单纯形体积；(2) 到达区间事件；(3) 以指数间隔积分算点概率；(4) 泊松律，含零计数。 |
 | 2020–21 Ex4(1–5) pp.1–2 | new21-ex4：(1) 两极值的 CDF；(2–3) 一般母分布下最小值、最大值的弱去向；(4–5) 指数母分布下对数缩放的 CDF 与极限。 |
 | 2020–21 Ex5(1–9) p.2 | new21-ex5：(1) 正性；(2) 守恒量；(3) 全局定义；(4) 平衡；(5) 独立画相图；(6) 非平衡轨道过四区；(7) 周期；(8) 周期均值；(9) 非正初值的周期性。 |

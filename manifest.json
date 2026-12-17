@@ -13,10 +13,10 @@
   "stats": {
     "courses": 135,
     "questions": 34970,
-    "quarantined": 229,
+    "quarantined": 239,
     "by_origin": {
-      "official": 18329,
-      "community": 3324,
+      "official": 18248,
+      "community": 3405,
       "ai": 13317
     }
   },
@@ -1066,8 +1066,8 @@
       "total": 1227,
       "quarantined": 8,
       "by_origin": {
-        "official": 176,
-        "community": 1017,
+        "official": 95,
+        "community": 1098,
         "ai": 34
       },
       "exam_years": [
@@ -1081,9 +1081,9 @@
         "meta": "courses/MARX1012/meta.json"
       },
       "sha256": {
-        "questions": "e0fa590b20008f19b840f6b0a90d0946eec6d3ef7ffdcba312fd765f27b26a76",
+        "questions": "664168da26f60a26d4260be080fcddb9535d7eb0785748ffbc10374a25bbf9da",
         "taxonomy": "03db05ace11fc72ca97e50ac6f8a29e47b0a57a3a47a58490de03a467eab872e",
-        "meta": "429d84f9c0e8dadf9603a5bd56e70e2001a57e745dbf022195e4b86dc6400360"
+        "meta": "b08e943d6ce43eba3670cb102844dd4173b3d12a6537cb80eccaf19990fadb95"
       }
     },
     {
@@ -1261,7 +1261,7 @@
       "department": "物理学院",
       "category": "common",
       "total": 147,
-      "quarantined": 1,
+      "quarantined": 11,
       "by_origin": {
         "official": 98,
         "community": 0,
@@ -1276,9 +1276,9 @@
         "meta": "courses/PHYS1003B/meta.json"
       },
       "sha256": {
-        "questions": "272822a318a4b54d3d9d22dd1b470e9d370659fe5d29bff66f4526aab12ce514",
+        "questions": "4f403663c59d761621a086a744e7c5efcffb58ff7a1b993a681f1b9ea0c701ed",
         "taxonomy": "56b3cd9617c49bfeafe8a24a54ebb2fd7a07e827f21484433cfe6460954504f0",
-        "meta": "1972f9c556594a6bbbb7f8564532691536f4a7b46b2d8590386207e2d9981007"
+        "meta": "035ab921eaa6ae85fe723e735672b4c0fd9f46d1ac0d21867f40515a73c74572"
       }
     },
     {
@@ -3901,9 +3901,9 @@
         "meta": "courses/001672/meta.json"
       },
       "sha256": {
-        "questions": "54d4089830abb69cc81302566ae8c59af277f16796498ee013eafbba1f9662e0",
+        "questions": "ad8354f7855e67bd0318584f8b9d0c7c5b5c8d2734c414cf49b09be13ad3f4a2",
         "taxonomy": "9e4f7c18df7f42d91c8ea8bd63d59d09ea3e735c05eb12d8c4617e0fcca6e740",
-        "meta": "3b7b4a8677a512cf54f074505d67e397b38e5f7cfcc18d83064645a15965bbb2"
+        "meta": "6c59af407ff7f4106514cc6256fe96f9ecfeebbbfcc82112ce1c720b9c71438f"
       }
     },
     {
