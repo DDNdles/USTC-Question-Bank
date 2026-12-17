@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 137,
-    "questions": 34761,
+    "questions": 34754,
     "quarantined": 300,
     "by_origin": {
-      "official": 15703,
+      "official": 15682,
       "community": 3861,
-      "ai": 15197
+      "ai": 15211
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 1,
       "by_origin": {
-        "official": 433,
+        "official": 431,
         "community": 14,
-        "ai": 65
+        "ai": 67
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "8d34f308d2bec75186eb5a817176f9e5e0c7b3fbfb265221e1aa370e72daf2d2",
+        "questions": "805dec2bcf8edcd0b2f6a3ace42e27f01b2db9e2def4dd03677988d927cec564",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "5d23f27a37c28bb1f0f0be2ba0d5556534402b91876bb3c4f592d7f6db5a345d"
+        "meta": "b4179905f14e49e044ff0c73f104b272227794ec39f4176875716388a23e5746"
       }
     },
     {
@@ -2244,12 +2244,12 @@
       "name_en": "Functional Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 238,
+      "total": 231,
       "quarantined": 1,
       "by_origin": {
-        "official": 19,
+        "official": 0,
         "community": 0,
-        "ai": 219
+        "ai": 231
       },
       "exam_years": [
         2016,
@@ -2270,9 +2270,9 @@
         "meta": "courses/MATH3004/meta.json"
       },
       "sha256": {
-        "questions": "9646239b7f50831c340b596b3bdac71df3a04f32116590a9b8cf6ff0524d01ba",
+        "questions": "4e9dfa88ea1ea427bab9664dc8d8ff2e87161344b61f5cecfab63a62365d6afe",
         "taxonomy": "4a8db535ade8a181d40d629df514bd4b5c59774800ad486a8bad54cf0437686f",
-        "meta": "c51d5d48b8820d1d22c32948fc1106c532d534327ff26fd035c9e1fae5499e32"
+        "meta": "2c6c3ffbadd9c3dc57c4b8de342985934548384019d8c5199dae46017abebb4e"
       }
     },
     {
@@ -3942,9 +3942,9 @@
         "meta": "courses/MATH4001/meta.json"
       },
       "sha256": {
-        "questions": "8ead77e5496b02f357b7b9b29823d6f6576fbcd1a74133c4aaedb62fa18574e4",
+        "questions": "7b284db685b4a12e3ae3dfc051db81bde9e2667e0c05c53eb3a8df75cbe698d7",
         "taxonomy": "05576be69dc80a20396542b4cfd6326e594e03b4bd7a1c8df5303dad7f59589f",
-        "meta": "453b5fada00c07aab930e01dbd1d0a8966893972293248d9e7d37c5e0a2cadad"
+        "meta": "f02e0afd32b0f63892fd7a791e490fb00cb217f2fc5aef590bd0262f7d82a774"
       }
     },
     {
