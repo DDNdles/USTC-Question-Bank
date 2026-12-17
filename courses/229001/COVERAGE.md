@@ -486,3 +486,20 @@ Oscar Levin [第4版 §2.1 Additional](https://discrete.openmathbooks.org/dmoi4/
 | [8](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-9) | 1 | `229001-hw7-07`（整复） | 整复二部图无奇圈的必要性，用旧题的沿圈每步换部证明奇 $n$ 不行；对该特殊图说明充分性：偶 $n$ 沿 $C_n$ 交替分部，闭合边也跨部，故恰偶 $n$。这里不依赖旧详解中未特指共前缀的最短路拼接。 |
 
 本批第1–8号共20个数学目标；6条新记录涵盖17目标，两整复涵盖3目标。第3号的图例与度例在账明确，未重录同一见证；第9–16号尚不在本批。
+
+## Levin 4e §2.1 Problems and Definitions：Additional 第9–16号
+
+Oscar Levin [第4版原题](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西教材参考索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。教材题非科大真题。中文派生按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，即署名、非商业、相同方式共享，不适用代码 MIT；边表、数学关系和中文表述为独立改动，无原图、源解、版式或互动控件。
+
+| 原号 | 明确目标数 | 对账 | 说明 |
+| ---: | ---: | --- | --- |
+| [9](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-10) | 4 | `229001-levin4-graph21-add-09` | 四组条件和例/反例齐；第(4)只可用已发Additional#2的奇数度和推论，不复整条。 |
+| [10](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-11) | 4 | `229001-levin4-graph21-add-10` | 四真假和反例/证明齐；第(2)与此前 Practice#5 的完全图诱导结构有关，原组合非复。 |
+| [11](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-12) | 14 | `229001-levin4-graph21-add-11` | 按原五段解答，四组邻域、四个极值、两个全邻判断、两个孤点判断、两个集合定义，全保。 |
+| [12](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-13) | 3 | `229001-levin4-graph21-add-12` | 三个关系，给完全确定图的点边规则或不能为简单图的反例，无图复制。 |
+| [13](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-14) | 2 | `229001-levin4-graph21-add-13` | 两个尖锐边阈值、极端构造与小n边界；不只给充分上界。 |
+| [14](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-15) | 1 | `229001-sol-tb-33`（整复） | 整复旧真解：简单图的度位于0到n−1，而有孤点时不可能有度n−1的点；至少缺一档，抽屉原理给两个同度点。 |
+| [15](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exr-degree1handshake) | 1 | `011040-eng-source-2-05`、`011040-sakura-ch2-02`（整复） | 整复两个已证明的目标：第一条中的等号刻画 $m=n-c$，取连通分量数 $c=1$ 得图为树；第二条实证非平凡树至少两叶，故有1度点。也可直接用本题提示：总度 $2(n-1)<2n$ 迫有点度至多1，而连通且 $n>1$ 排除度0。 |
+| [16](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-17) | 3 | `229001-levin4-graph21-add-16` | 原九幅图分别改记为数学边表或相同的组合结构；另有原最后两个点边集。无标签同构、固定标签相等以及两最终点边集的关系分清。 |
+
+第9–16号八个原号、32个按指定输出或判定计的目标，新增6条覆盖30项，2原号完整复用。结合前批，§2.1 Additional 16个原号齐，§2.1 其他三块明确数学题亦另有对账；个人疑问只单列，不宣称整章或全书齐。
