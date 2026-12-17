@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34963,
-    "quarantined": 248,
+    "questions": 34936,
+    "quarantined": 246,
     "by_origin": {
-      "official": 17911,
+      "official": 17794,
       "community": 3449,
-      "ai": 13603
+      "ai": 13693
     }
   },
   "courses": [
@@ -1340,9 +1340,9 @@
       "total": 681,
       "quarantined": 9,
       "by_origin": {
-        "official": 431,
+        "official": 314,
         "community": 4,
-        "ai": 246
+        "ai": 363
       },
       "exam_years": [
         2022
@@ -1353,9 +1353,9 @@
         "meta": "courses/MARX1013/meta.json"
       },
       "sha256": {
-        "questions": "c3ac9b31616c275543dca6636cdc732850a4be2bb9e42b791d5711493663b878",
+        "questions": "e1d90ab35af859c26d7223ee04776b6b73ea99c261b9482e9e46cb9887a1393f",
         "taxonomy": "ecef5f1bb033a580543ad199468bbe0ab15f33666ba086c716251c13728e9935",
-        "meta": "1e305b55e600a45cbb0800a078c093e731863fa5206b2b360a16d2a3a501bf67"
+        "meta": "b6c1dbdce9e03511f0c58eefa4aa2936b6aa856e33a63722e230097455b5151e"
       }
     },
     {
@@ -1725,12 +1725,12 @@
       "name_en": "Real Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 214,
-      "quarantined": 3,
+      "total": 187,
+      "quarantined": 1,
       "by_origin": {
         "official": 40,
         "community": 0,
-        "ai": 174
+        "ai": 147
       },
       "exam_years": [
         2015,
@@ -1751,9 +1751,9 @@
         "meta": "courses/MATH3002/meta.json"
       },
       "sha256": {
-        "questions": "bd04f6ab3ab6216041dac04af2dcf24eb6c7b3008b27566ca15e93399a048b20",
+        "questions": "5202ebfba7435a57d24728096edcf82ab774f577ff522066fe825b784bbbf94b",
         "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7",
-        "meta": "fd05000c47251467f5824e25fcaa07fb954db7423310f6c86daf979ae3d61ab9"
+        "meta": "553d67468844d883caf215c0f0ebc3cab679d39a92abb3e1eaeb78dbd2fe4585"
       }
     },
     {
@@ -4104,9 +4104,9 @@
         "meta": "courses/022063/meta.json"
       },
       "sha256": {
-        "questions": "c2b36737a9951a5c8269efafb4668e7ca117a10aac8e5abc24617327a63253dc",
+        "questions": "9bfab6b3805426e2472f21319d8e4d4d87e9e09498d110ed8a1552bf815b8726",
         "taxonomy": "e6571fa5508304ecfb00a0b2f70167944fcb3130ce00be5561748b303477f48f",
-        "meta": "b0bc7f48a814766ee9e467866fc7dbcb604b243df9689d2c45fe19efb48fb772"
+        "meta": "25de586cd6824a29dfce0e19ccf360354ccc1ecc1697f72a612ff918932bc47d"
       }
     },
     {

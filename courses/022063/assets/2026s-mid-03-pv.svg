@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="345" viewBox="0 0 540 345" role="img"><title>Two ideal-gas cycles on normalized pressure-volume axes</title><rect width="540" height="345" fill="white"/>
+<path d="M 126 74 V 285" stroke="#ccd7dd" fill="none" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="122" y="306" font-family="sans-serif" font-size="17" fill="#132337">1</text>
+<path d="M 278 74 V 285" stroke="#ccd7dd" fill="none" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="274" y="306" font-family="sans-serif" font-size="17" fill="#132337">3</text>
+<path d="M 430 74 V 285" stroke="#ccd7dd" fill="none" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="426" y="306" font-family="sans-serif" font-size="17" fill="#132337">5</text>
+<path d="M 46 217 H 435" stroke="#ccd7dd" fill="none" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="24" y="222" font-family="sans-serif" font-size="17" fill="#132337">1</text>
+<path d="M 46 147 H 435" stroke="#ccd7dd" fill="none" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="24" y="152" font-family="sans-serif" font-size="17" fill="#132337">2</text>
+<path d="M 46 77 H 435" stroke="#ccd7dd" fill="none" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="24" y="82" font-family="sans-serif" font-size="17" fill="#132337">3</text>
+<path d="M 50 28 V 287 H 485" stroke="#243546" fill="none" stroke-width="2" />
+<path d="M 45 37 L 50 27 L 55 37 M 475 282 L 486 287 L 475 292" stroke="#243546" fill="none" stroke-width="2" />
+<text x="12" y="22" font-family="sans-serif" font-size="17" fill="#132337">p/p₁</text>
+<text x="482" y="308" font-family="sans-serif" font-size="17" fill="#132337">V/V₁</text>
+<text x="30" y="306" font-family="sans-serif" font-size="17" fill="#132337">0</text>
+<path d="M126 77 H278 V217" stroke="#15608a" fill="none" stroke-width="3.5" />
+<path d="M126 77 L430 217 H278" stroke="#b34528" fill="none" stroke-width="3.5" />
+<path d="M278 217 H126 V77" stroke="#25303b" fill="none" stroke-width="3.5" />
+<path d="M121 151 L126 140 L131 151" stroke="#25303b" fill="none" stroke-width="2.7" />
+<path d="M203 212 L192 217 L203 222" stroke="#25303b" fill="none" stroke-width="2.7" />
+<path d="M196 72 L207 77 L196 82" stroke="#15608a" fill="none" stroke-width="2.7" />
+<path d="M273 138 L278 149 L283 138" stroke="#15608a" fill="none" stroke-width="2.7" />
+<path d="M328 165 L338 175 L324 176" stroke="#b34528" fill="none" stroke-width="2.7" />
+<path d="M365 212 L354 217 L365 222" stroke="#b34528" fill="none" stroke-width="2.7" />
+<circle cx="126" cy="217" r="4" fill="#17232f"/>
+<text x="109" y="234" font-family="sans-serif" font-size="17" fill="#132337">a</text>
+<circle cx="126" cy="77" r="4" fill="#17232f"/>
+<text x="114" y="68" font-family="sans-serif" font-size="17" fill="#132337">b</text>
+<circle cx="278" cy="77" r="4" fill="#17232f"/>
+<text x="283" y="68" font-family="sans-serif" font-size="17" fill="#132337">c</text>
+<circle cx="278" cy="217" r="4" fill="#17232f"/>
+<text x="283" y="235" font-family="sans-serif" font-size="17" fill="#132337">d</text>
+<circle cx="430" cy="217" r="4" fill="#17232f"/>
+<text x="435" y="210" font-family="sans-serif" font-size="17" fill="#132337">c′</text>
+</svg>
