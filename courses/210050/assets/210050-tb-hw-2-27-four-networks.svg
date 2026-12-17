@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="825" height="845" viewBox="0 0 825 845"><title>Four NOR-only implementations with explicit named nets.</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="26" y="38" text-anchor="start" font-family="sans-serif" font-size="18" fill="#152f42">(1)</text>
+<text x="106" y="68" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">B, B</text>
+<path d="M112 63 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="50" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 63 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="68" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">B′</text>
+<text x="106" y="102" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">C, C</text>
+<path d="M112 97 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="84" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="102" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 97 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="102" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">C′</text>
+<text x="106" y="136" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">A, B</text>
+<path d="M112 131 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="118" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="136" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 131 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="136" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">P1</text>
+<text x="106" y="170" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">B′, C′</text>
+<path d="M112 165 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="152" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="170" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 165 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="170" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">P2</text>
+<text x="106" y="204" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">B, C</text>
+<path d="M112 199 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="186" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="204" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 199 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="204" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">P3</text>
+<text x="106" y="238" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">P1, P2, P3</text>
+<path d="M112 233 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="220" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 233 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="238" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">Y</text>
+<text x="436" y="38" text-anchor="start" font-family="sans-serif" font-size="18" fill="#152f42">(2)</text>
+<text x="516" y="68" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">A, A</text>
+<path d="M522 63 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="559" y="50" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="595" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M633 63 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="676" y="68" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">A′</text>
+<text x="516" y="102" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">B, B</text>
+<path d="M522 97 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="559" y="84" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="595" y="102" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M633 97 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="676" y="102" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">B′</text>
+<text x="516" y="136" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">C, C</text>
+<path d="M522 131 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="559" y="118" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="595" y="136" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M633 131 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="676" y="136" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">C′</text>
+<text x="516" y="170" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">A, C</text>
+<path d="M522 165 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="559" y="152" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="595" y="170" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M633 165 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="676" y="170" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">P1</text>
+<text x="516" y="204" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">A′, B, C′</text>
+<path d="M522 199 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="559" y="186" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="595" y="204" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M633 199 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="676" y="204" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">P2</text>
+<text x="516" y="238" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">B′, C</text>
+<path d="M522 233 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="559" y="220" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="595" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M633 233 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="676" y="238" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">P3</text>
+<text x="516" y="272" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">P1, P2, P3</text>
+<path d="M522 267 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="559" y="254" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="595" y="272" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M633 267 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="676" y="272" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">Y</text>
+<text x="26" y="435" text-anchor="start" font-family="sans-serif" font-size="18" fill="#152f42">(3)</text>
+<text x="106" y="465" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">A, A</text>
+<path d="M112 460 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="447" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="465" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 460 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="465" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">A′</text>
+<text x="106" y="499" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">B, B</text>
+<path d="M112 494 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="481" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="499" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 494 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="499" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">B′</text>
+<text x="106" y="533" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">C, C</text>
+<path d="M112 528 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="515" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="533" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 528 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="533" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">C′</text>
+<text x="106" y="567" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">D, D</text>
+<path d="M112 562 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="549" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="567" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 562 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="567" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">D′</text>
+<text x="106" y="601" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">A′, B′, C</text>
+<path d="M112 596 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="583" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="601" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 596 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="601" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">P1</text>
+<text x="106" y="635" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">A′, D′</text>
+<path d="M112 630 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="617" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="635" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 630 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="635" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">P2</text>
+<text x="106" y="669" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">B, C′, D</text>
+<path d="M112 664 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="651" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="669" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 664 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="669" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">P3</text>
+<text x="106" y="703" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">B′, D′</text>
+<path d="M112 698 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="685" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="703" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 698 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="703" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">P4</text>
+<text x="106" y="737" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">P1, P2, P3, P4</text>
+<path d="M112 732 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="149" y="719" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="185" y="737" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M223 732 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="266" y="737" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">Y</text>
+<text x="436" y="435" text-anchor="start" font-family="sans-serif" font-size="18" fill="#152f42">(4)</text>
+<text x="516" y="465" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">B, D</text>
+<path d="M522 460 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="559" y="447" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="595" y="465" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M633 460 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="676" y="465" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">P1</text>
+<text x="516" y="499" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">C, D</text>
+<path d="M522 494 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="559" y="481" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="595" y="499" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M633 494 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="676" y="499" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">P2</text>
+<text x="516" y="533" text-anchor="end" font-family="sans-serif" font-size="14" fill="#152f42">P1, P2</text>
+<path d="M522 528 h37" stroke="#23445c" stroke-width="2" fill="none"/>
+<rect x="559" y="515" width="74" height="26" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="595" y="533" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M633 528 h35" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="676" y="533" text-anchor="start" font-family="sans-serif" font-size="14" fill="#152f42">Y</text>
+<text x="412" y="820" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#152f42">Inputs listed beside each gate are separate pins. Repeated names are electrically connected.</text>
+</svg>
