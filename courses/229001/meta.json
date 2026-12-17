@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 466,
+    "total": 472,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 259,
       "community": 0,
-      "ai": 207
+      "ai": 213
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 227
+      "solve": 233
     },
     "by_difficulty": {
       "1": 24,
-      "2": 125,
-      "3": 170,
+      "2": 130,
+      "3": 171,
       "4": 114,
       "5": 33
     },
@@ -71,13 +71,19 @@
       "rights": "third_party_notes",
       "description": "也西公开课程目录的作业二至五 22 原编号任务，18 个新增及4个旧项复用；采用非版权数学条件重述与独立解，不附原稿/答案/图。作业一 10 项已在原批次。",
       "count": 18
+    },
+    {
+      "id": "dmath_levin4_rules_reading_practice",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin《离散数学：开放导论》4版 §1.3 阅读方法问1–2、Practice 4–9补录；6新增、2完整复用并补真值表，CC BY-NC-SA 4.0。",
+      "count": 6
     }
   ],
   "known_notes": [
     "已对照作业参考解答与原书补充 11 题解答与 7 幅配图（含第 10.4 题矩阵与第 14.9 题去标记图），剩余 11 题因原教材与解答手册均缺输入图/坐标或参数而保持 quality.quarantined=true。",
     "全库第 10.3 题（K_4 关联矩阵）及全部 58 处双反斜杠 LaTeX 转义均已结构化修复，并裁剪导出《组合数学引论》图 2.3.2、图 2.4.1 与代数结构讲义 14 正方体示意图（3 张 WebP 存入 courses/229001/assets/）。",
     "已从 ustc_ds_undergraduate_course 补入 2020 秋《离散数学作业一》全部 10 题（229001-hw2020-01~10，origin=ai，经 Python/SymPy 独立验算）。",
-    "levin4_logic 为课外补充练习，不是校内真题；只录入 §1.2 Practice Problems 1–3 和 §1.6 Chapter Review 1–4，中文转述并独立求解。",
+    "Levin第4版为课外补充练习，不是校内真题。旧批首次录入Rules of Logic的Practice 1–3及§1.6 Chapter Review 1–4；现作者第4版网页将Rules of Logic编为§1.3，旧批文件的§1.2位置仅是旧标，原题ID保留。新批另录阅读方法问和后续Practice，中文独立转述和求解。",
     "本批核对公开 2021、2023、2024 来源；2023 期中第6题跨年复用2024期末第7题、两条误标第7题的旧练习去除考试标记并隔离。2025及作业讲义侧的证据状态分别见 COVERAGE.md。",
     "本批作业三第1题以手核边表替代原图，最小生成树总权34；二第6题与四、五文件的文字/日期差异按原样注明。作业原号及跨课复用见 COVERAGE.md。"
   ],
@@ -86,7 +92,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "489911fd590961cf44d546d3d9d15e3cad07869101d7a255f8ecaaa825aebf26",
+    "questions": "590295510eb27dede397dcc9a451ac5f2bad741b7a3484f0eb0579890bddf1b9",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }

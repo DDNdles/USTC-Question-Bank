@@ -158,3 +158,48 @@
 **作业五第 3 题，要求的演绎定理论证。** 记 $H=x_1\to(x_1\to x_2)$。先在假设 $H$、$x_1$ 下由假言推理从二者得 $x_1\to x_2$，再与 $x_1$ 推出 $x_2$。由演绎定理消去假设 $x_1$，从单一假设 $H$ 可推出 $x_1\to x_2$；再次应用演绎定理消去 $H$，即得 $\vdash (x_1\to(x_1\to x_2))\to(x_1\to x_2)$。不把旧条目中的提示当此证明。
 
 **不计第二套题。** 同目录三至五的作业答案分别为 3／4／4 页扫描，是辅助文件，不另算原任务，不转载。两份数理逻辑、图论课件尚未逐页核题；图算法目录中有外校资料，代数结构作业目录是另一门课。本阶段不从这些目录凭标题补题。开放教材、商业教材习题解答和登录附件的边界仍按上方分别记录。
+
+## Levin 4e §1.3 Rules of Logic：阅读方法问及 Practice 补录
+
+[作者第4版主页](https://discrete.openmathbooks.org/dmoi4.html)／[本节原文](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html)，作者 Oscar Levin；[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)把它列为 `openbook-229001-levin-dmoi4` 补充参考，并非科大试卷。原作者[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)明示 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。本批对原题做中文转述、选编与格式重排；题干的原用途、署名、非商业及相同方式共享条款保留，派生部分仍为同一许可，不适用本仓库代码的 MIT。题解与真值表独立推导。只记录明确可答的问题，不转录网页界面、原选项干扰项或解答。
+
+实际作者4版页面现列§1.3；此前覆盖行里写作§1.2的就是同一Rules of Logic网页，不改变旧题原ID。以下复用补表均以列全真值赋值为准。
+
+| 类型与号 | 对账 | 说明 |
+| --- | --- | --- |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#rq-logic-prop-equiv) | `229001-levin4-rules-read-01` | 真值列逐行一致才等价；任一行不同可证不等价。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#rq-logic-prop-deduction) | `229001-levin4-rules-read-02` | 只查前提同真行、假结论构成反例；空行集真空有效。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#rq-logic-prop-q) | 无固定数学任务 | 原要求读者提出自己想问的问题；不为个人阅读反馈编唯一答案。 |
+| [Practice 1–3](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#practice-logic-rules) | `229001-levin4-rules-01` / `229001-levin4-rules-02` / `229001-levin4-rules-03` | 旧批三题仍保留原处；这批不重复。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-equiv) | `229001-levin4-review-03`（共用证明）＋本账真值表 | 两公式已在章末复习3的旧解以析取律证等价；源这处还要求判断前先填真值表，见下。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-deduction) | `CS2002-tb-66`（共用逆否及真值证明）＋本账真值表 | 由逆否式得到推理；源这处还要求列原前提与结论，不省略所需真值列。 |
+| [Practice Problems #6](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-deduction2) | `229001-levin4-rules-practice-06` | 原要求的完整真值表及推理有效性均保留。 |
+| [Practice Problems #7](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-deduction3) | `229001-levin4-rules-practice-07` | 原要求的完整真值表及推理有效性均保留。 |
+| [Practice Problems #8](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-deduction4) | `229001-levin4-rules-practice-08` | 原要求的完整真值表及推理有效性均保留。 |
+| [Practice Problems #9](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#rs-logic-quant-deduction) | `229001-levin4-rules-practice-09` | 原四个式逐一作普真性判断。 |
+
+**Practice 4 的等价式真值表。** 同一行按 $P,Q,R$ 赋值，对比两个公式的最终值。
+
+| P | Q | R | P→(Q∨R) | (P→Q)∨(P→R) |
+| --- | --- | --- | --- | --- |
+| T | T | T | T | T |
+| T | T | F | T | T |
+| T | F | T | T | T |
+| T | F | F | F | F |
+| F | T | T | T | T |
+| F | T | F | T | T |
+| F | F | T | T | T |
+| F | F | F | T | T |
+
+**Practice 5 的推理真值表。** 行内从同一组 $P,Q$ 求前提和结论。
+
+| P | Q | 前提 P→Q | 前提 ¬Q | 结论 ¬P |
+| --- | --- | --- | --- | --- |
+| T | T | T | F | F |
+| T | F | F | T | F |
+| F | T | T | F | T |
+| F | F | T | T | T |
+
+Practice 4 两列完全一致，故等价。Practice 5 只在 P、Q 同为假时两前提同真，该行结论为真，故有效；与旧逆否证明一致。
+
+新增范围为 Reading 1–2 与 Practice 4–9 的8个可答位置：6新记录（12作答目标）、2旧题证明＋账中完整复用（4作答目标）。另保留旧Practice 1–3和无固定答案的Reading 3，不计新增。本节前置五处[Preview](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#sec_logic-rules-3-2)和17组[Additional Exercises](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules)另待逐题对账；§1.6章末其余题也不在本次，不能据本行称全书或全节已覆盖。
