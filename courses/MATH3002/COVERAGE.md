@@ -276,3 +276,36 @@
 | [Lec27 p. 6](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec27.pdf#page=6) | 关联／短补步 `MATH3002-wang18s-pset14-2-q04` | 原页已有引理证明；按微分定理另证确是作业题要求，不重复记入讲义。 |
 
 仅讲解的常规实例、未标为练习的已证命题及不形成独立命题的随手提问均不作为新题。例如 Lec15 p. 6 同页的补全测度命题只标“略去证明”，没有另外留下练习；Lec21 p. 2 的有限和 Minkowski 是提示的已知结论，留下核查的是紧接的乘积不等式。
+
+## 王作勤 2018 春普通实分析｜讨论课明确问题与补充
+
+三份公开讨论讲记共39页。**5组**可完整读到数学任务且非整复：Recitation2 的回顾 #5、#9、页尾两道补充，Recitation3 的非中心极大函数三条（同一证明链下的三个编号）。这是课堂讨论或补充，并非另获完整正式试卷；即使原笔记有课堂解，库中仍只作独立题解，不转载扫描、公式排版或原文。另将可复用的作业／旧题与不能可靠还原原题的地方明确分开。
+
+| 公开讨论讲记 | PDF 页数 | PDF SHA-256 |
+| --- | ---: | --- |
+| [Recitation1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation1.pdf) | 10 | `a2240a575a7779bbc4d7ec8053c028c5b555d1828ce2e20297e5a4db22b438df` |
+| [Recitation2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf) | 13 | `2fe5d69a4b879445cda9c1160e8c51b9c1f09019f8cf72927cc4d8cc32b33193` |
+| [Recitation3](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation3.pdf) | 16 | `97d64bb2d5fdcb9bb382b436a10aa57b534894507fa8bc1a3f2bc81b93efd0c0` |
+
+| 讨论位置 | 原任务或材料 | 对账状态 | 说明 |
+| --- | --- | --- | --- |
+| [Recitation2 p. 5](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=5) | 编号 5 | `MATH3002-wang18s-recitation2-decimal-5410` | 讨论讲记 PDF p.5 明示编号 #5；页首栏目称 midterm，但未取得正式完整考试卷，仍标讨论来源。 |
+| [Recitation2 p. 6–7](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=6) | 编号 9（含预备引理） | `MATH3002-wang18s-recitation2-vitali-ui` | 讨论编号 #9 有完整明确的两个引理分支和三条可作答断言；原仅写度量空间、却在证明中调用 Baire，故把缺失条件与反例并列。 |
+| [Recitation2 p. 13](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=13) | 补充第 1 题 | `MATH3002-wang18s-recitation2-lp-factorization` | p.13 明标补充第1题及一般指数推广；不是单方向 Hölder。 |
+| [Recitation2 p. 13](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=13) | 补充第 2 题 | `MATH3002-wang18s-recitation2-convolution-c0` | p.13 明标补充第2题；保留原共轭指数均严格在 (1,∞) 的条件。 |
+| [Recitation3 p. 9–10](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation3.pdf#page=9) | 补充第 1–3 项 | `MATH3002-wang18s-recitation3-uncentered-levels` | Recitation3 pp.9–10 原补充的三条分编号按同一极大函数组保留；下一页积分换序不是第4项。 |
+| [Recitation1 p. 1–4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation1.pdf#page=1) | 作业复讲：第3-1第1、3、4题及选做；第3-2可测函数条件 | 复用 `MATH3002-wang18s-pset3-1-q01` + `MATH3002-wang18s-pset3-1-q03` + `MATH3002-wang18s-pset3-1-q04` + `MATH3002-wang18s-pset3-1-opt` + `MATH3002-wang18s-pset3-2-q01` + `MATH3002-wang18s-pset3-2-q02` + `MATH3002-wang18s-pset3-2-q03` | Borel 可测性、线性像、十进制不含6、正测集和含盒，以及已覆盖的可测表示；第3-1第2项原为纯读。 |
+| [Recitation1 p. 3](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation1.pdf#page=3) | #6 可测数列的有限收敛点集 | 复用 `001702-16s-midterm-01` | 直接对旧证明的 Cauchy 表示取补。若使用本页后面所写 limsup=liminf，还需两者都有限，不能把发散到无穷包括进来。 |
+| [Recitation1 p. 3–4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation1.pdf#page=3) | #7 外测度在递增集列上的连续性 | 复用 `001702-16s-midterm-02` | 旧题假设并集有界，但它所给的同外测度可测外包法不使用有界性：外测度有限时取开包交，外测度无穷时全空间就是同外测度外包；在各维度再以尾交递增，可测性不需要预先假设。 |
+| [Recitation1 p. 4–10](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation1.pdf#page=4) | 作业复讲：可测逆像、收敛与函数逼近 | 复用 `MATH3002-exam-2016-m2-01` + `MATH3002-exam-2024-m-02` + `MATH3002-exam-2022-m-10` + `MATH3002-wang18s-pset4-1-q02` + `MATH3002-wang18s-pset4-1-q03` + `MATH3002-wang18s-pset4-2-q01` + `MATH3002-wang18s-pset4-2-q02` + `MATH3002-wang18s-pset4-2-q03` + `MATH3002-wang18s-pset4-2-q04` | 讨论版重演作业概念与证法，题面按作业原位置登记，不另算试题。 |
+| [Recitation2 p. 6](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=6) | #7 几乎处处收敛与 Lᵖ 范数 | 复用 `MATH3002-wang18s-pset11-1-q03` | 用作业已有的变化控制/Fatou 证明；讨论稿的控制函数仍随序号变，不能直接当作固定支配函数。 |
+| [Recitation2 p. 8–9](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=8) | Darboux 逼近与线性换元 | 复用 `MATH3002-wang18s-pset7-1-q02` + `MATH3002-wang18s-pset7-2-q03` | 对应原作业逐题已有完整题干和可信解。 |
+| [Recitation2 p. 10–12](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=10) | 有限测度 Lᵖ 与反 Hölder/Minkowski | 复用 `MATH3002-wang18s-pset10-2-q03` + `MATH3002-wang18s-pset10-2-q04` | 讨论证明不作为新编号；有限域嵌入、指数反例和拟范数均见原作业。 |
+| [Recitation3 p. 1–4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation3.pdf#page=1) | 第13-1作业重解 | 复用 `MATH3002-wang18s-pset13-1-q01` + `MATH3002-wang18s-pset13-1-q02` + `MATH3002-wang18s-pset13-1-q03` + `MATH3002-wang18s-pset13-1-q04` | 原作业四个编号有符号测度与密度；讨论扫描首边残句不补造新题。 |
+| [Recitation3 p. 5–8](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation3.pdf#page=5) | 第13-2作业重解 | 复用 `MATH3002-wang18s-pset13-2-q01` + `MATH3002-wang18s-pset13-2-q02` + `MATH3002-wang18s-pset13-2-q03` + `MATH3002-wang18s-pset13-2-q04` | 微分定理及中心极大函数另与非中心补充区分。 |
+| [Recitation3 p. 11–13](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation3.pdf#page=11) | 第14-1作业重解 | 复用 `MATH3002-wang18s-pset14-1-q01` + `MATH3002-wang18s-pset14-1-q02` + `MATH3002-wang18s-pset14-1-q03` + `MATH3002-wang18s-pset14-1-q04` | 总变差、Dini、绝对连续和级数求导对应原作业。 |
+| [Recitation3 p. 14–16](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation3.pdf#page=14) | 第14-2作业重解 | 复用 `MATH3002-wang18s-pset14-2-q01` + `MATH3002-wang18s-pset14-2-q02` + `MATH3002-wang18s-pset14-2-q03` + `MATH3002-wang18s-pset14-2-q04` | Lipschitz、凸函数、光滑测试函数的题面见原作业。 |
+| [Recitation2 p. 1–4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=1) | 已经讲完的理论、估计和例证 | 不新增 | 范数的简单测试、积分 Minkowski、近似核的翻译与卷积是教学铺垫，未见另布原题号。讨论中 Young 的应用可参见 001672-2024s-mid-ex4(2)，不算该讨论新题。 |
+| [Recitation2 p. 5–6](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=5) | 回顾 #6 | 残缺待核 | 仅见调和步长的递推和收敛证明段，原独立题干及假设未在这个公开版本保存，不反推成正式考题。 |
+| [Recitation2 p. 6–7](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=6) | 回顾编号间隙 | 未见编号 | 同一段现存 #7、#9，未见 #8 或 #1–4 的原卷页；不据空号构造题目。 |
+| [Recitation3 p. 1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation3.pdf#page=1) | 页顶旧残句 | 残缺不计 | 在已能归入 PSet13-1 的正文之前，只剩不完整的英文起句，不作为一题。 |

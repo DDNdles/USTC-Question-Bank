@@ -7,24 +7,24 @@
   "category": "professional",
   "description": "中国科学技术大学普通《实分析》结构化题库（当前代码 MATH3002）。包含既有2015–2026期中/期末题与2007–2008《实变函数习题答案》，并增加2018春王作勤教师公开作业的逐题覆盖；未与实分析(H) 001702合并。",
   "stats": {
-    "total": 336,
+    "total": 341,
     "quarantined": 3,
     "taxonomy_nodes": 37,
     "by_origin": {
       "official": 40,
       "community": 0,
-      "ai": 296
+      "ai": 301
     },
     "by_type": {
       "blank": 1,
-      "proof": 263,
+      "proof": 268,
       "solve": 72
     },
     "by_difficulty": {
       "1": 4,
       "2": 38,
-      "3": 197,
-      "4": 86,
+      "3": 200,
+      "4": 88,
       "5": 11
     },
     "exam_years": [
@@ -95,6 +95,12 @@
       "rights": "third_party_notes",
       "description": "王作勤2018春公开手写讲义 Lec01–28 的明确练习、核查与补证：新增10组，另记完整解复用、相邻补步和不作为题库记录的课堂例证。",
       "count": 10
+    },
+    {
+      "id": "real_wang18s_recitations",
+      "rights": "third_party_notes",
+      "description": "王作勤2018春公开课堂讨论讲记3份：5组完整可独立作答任务，逐号区分已解作业复用、课堂素材、原题干残缺。",
+      "count": 5
     }
   ],
   "known_notes": [
@@ -106,14 +112,15 @@
     "王作勤2018春第7–8周作业逐原号映射见 COVERAGE.md。作业类型和课内任选保留，结构化年份、学期与考试类型留空。",
     "王作勤2018春第9–10周作业逐原号映射见 COVERAGE.md。作业类型和课内任选保留，结构化年份、学期与考试类型留空。",
     "王作勤2018春第11–14周作业逐原号映射见 COVERAGE.md。作业类型和课内任选保留，结构化年份、学期与考试类型留空。",
-    "2018春讲义的逐页来源、PDF指纹与明确可答位置见 COVERAGE.md。讨论资料另列，大纲、已证的普通讲解和行政资料不算新增题。"
+    "2018春讲义的逐页来源、PDF指纹与明确可答位置见 COVERAGE.md。讨论资料另列，大纲、已证的普通讲解和行政资料不算新增题。",
+    "2018春三份讨论讲记原件、题目、复讲与残缺位置见 COVERAGE.md，不表示复原或验证了正式期中原卷。"
   ],
   "files": {
     "questions": "courses/MATH3002/questions.jsonl",
     "taxonomy": "courses/MATH3002/taxonomy.json"
   },
   "sha256": {
-    "questions": "7b79c9baddf7d397f67759e13af18b2279a17959a4754c1e06dc942704c09b42",
+    "questions": "61aff1381965463d52ec04997dd42f90f119452557b183ac1a2c5f768b74889b",
     "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7"
   }
 }
