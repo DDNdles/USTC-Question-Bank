@@ -32,13 +32,48 @@
 | 22 | 5 | `001673-izquierdo-td1-ex22` | (1)(2a–d)(3a–c)(4)；循环性检查模 1 |
 | 23 | 5 | `001673-izquierdo-td1-ex23` | (1–2)；给出两个实例及最大阶证明 |
 
-## 其他索引材料：来源已核，题项未算入本批
+## TD2：全部 29 个编号
+
+[教师 TD2 公开原件](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD2.pdf)，6 页，SHA-256 `66eac10693a11872d0a42f656dcc3686d30136cceda799fa1a323247cb79b5c2`。28 条新增，加第 22 题的精确跨课复用覆盖全部 29 组；第 6、8、16 题的既有子任务在下表单列，不重复建立记录。此批不把只用于上下文的引述、已经给出的备注当成新题。
+
+| 原题号 | PDF 页 | 题库 ID | 覆盖 |
+| --- | --- | --- | --- |
+| 1 | 1 | `001673-izquierdo-td2-ex01` | 1–4：单位、元素分解、扩大环后相伴 |
+| 2 | 1 | `001673-izquierdo-td2-ex02` | 1–4：两组元素分解、四个素理想各自分解 |
+| 3 | 1 | `001673-izquierdo-td2-ex03` | 整环的 1 与商环再次编号的 1–3 均解 |
+| 4 | 2 | `001673-izquierdo-td2-ex04` | 有限小数环与具体最大公因子；因该环的单位而不唯一 |
+| 5 | 2 | `001673-izquierdo-td2-ex05` | 主理想整环的术语边界；相关但不等同于 `MATH3001-exam-2026-f-02` |
+| 6 | 2 | `001673-izquierdo-td2-ex06` | (1) 连续极大理想分类复用 `001673-izquierdo-td1-ex21` (2)；非主性及 (2) 光滑情形新增 |
+| 7 | 2 | `001673-izquierdo-td2-ex07` | 1–2：整数解、复系数多项式不存在解 |
+| 8 | 2 | `001673-izquierdo-td2-ex08` | (1) 带余除法、推出 PID、单位分别可复用 `229001-exam-2025f-m-06`、`229001-exam-2025f-m-07`、`MATH2004-exam-2023-m-01`；(2i–iv) 整组等价性仍新（其中 3 模 4 的素性方向可参 `229001-exam-2025f-m-08`）；另完整解 (3)(4a,b) |
+| 9 | 2 | `001673-izquierdo-td2-ex09` | 两平方充要条件，0 单列 |
+| 10 | 2 | `001673-izquierdo-td2-ex10` | 具体高斯整数分解 |
+| 11 | 2 | `001673-izquierdo-td2-ex11` | 奇偶两情形都计算整点方程 |
+| 12 | 2–3 | `001673-izquierdo-td2-ex12` | (1)(2i–iv)(3)(4a,b)；(2i) 原印把 Eisenstein 环写成高斯整数环，给字面反例并按实际环答 |
+| 13 | 3 | `001673-izquierdo-td2-ex13` | 正数范数值充要条件与 0 边界 |
+| 14 | 3 | `001673-izquierdo-td2-ex14` | 具体 Eisenstein 整数分解 |
+| 15 | 3 | `001673-izquierdo-td2-ex15` | (1–6)，含 (3) 所列四个同余结构；第四行印刷把差的结论写为和，给字面反例及正确差式 |
+| 16 | 3 | `001673-izquierdo-td2-ex16` | 欧氏性精确复用 `MATH3001-exam-2019-m-25`；其余整数方程新解 |
+| 17 | 4 | `001673-izquierdo-td2-ex17` | (1–6)：欧氏代表元、单位、非欧氏、弱除法、极大性、PID |
+| 18 | 4 | `001673-izquierdo-td2-ex18` | 最大非主理想证明 |
+| 19 | 4 | `001673-izquierdo-td2-ex19` | 两个整数不定方程的全解 |
+| 20 | 4 | `001673-izquierdo-td2-ex20` | 完整给出两 Bézout 系数 |
+| 21 | 4 | `001673-izquierdo-td2-ex21` | 两套 CRT，分别整数、多项式 |
+| 22 | 4 | `MATH3001-exam-2020-f-04` | 整题复用 `MATH3001-exam-2020-f-04` (ii)：旧解已给 UFD 非 PID 的 ℤ[X]、$a=2,b=X$ 且 $(2,X)\subsetneq(1)=(\gcd(2,X))$；没有新记录 |
+| 23 | 4 | `001673-izquierdo-td2-ex23` | 不可约而非唯一分解 |
+| 24 | 4 | `001673-izquierdo-td2-ex24` | 两个虚二次环分别判定 |
+| 25 | 5 | `001673-izquierdo-td2-ex25` | (1)(2a–d)(3)：整闭、欧氏性、虚二次非唯一分解环也整闭 |
+| 26 | 5 | `001673-izquierdo-td2-ex26` | (1–4)：非 UFD、A 中不可分解、B 中三素数的理想分解、整闭性比较 |
+| 27 | 5 | `001673-izquierdo-td2-ex27` | (1–3)：两个非唯一分解例、一个反驳普遍断言的欧氏反例 |
+| 28 | 5–6 | `001673-izquierdo-td2-ex28` | (1–3)：形式级数理想和两方向反例 |
+| 29 | 6 | `001673-izquierdo-td2-ex29` | (1–3)：Bézout、极小非零元素、PID |
+
+## 其他索引材料：来源已核，尚未逐题补齐
 
 教师 TD 文件已经逐份取得，以下仅给原编号范围与已确认旧条，不把整个系列的 156 组当已回答。
 
 | 原件 | 页 / 编号 | 已有覆盖 |
 | --- | --- | --- |
-| [TD2](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD2.pdf) | 6 页 / 1–29 | 待逐题解答 |
 | [TD3](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD3.pdf) | 4 页 / 1–16 | 待逐题解答及复用核定；16 含 25 项判断 |
 | [TD4](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD4.pdf) | 4 页 / 1–16 | 2(3) → `001673-izquierdo-td4-ex02-3`；3 → `001673-izquierdo-td4-ex03`；其余待逐题 |
 | [TD5](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD5.pdf) | 4 页 / 1–23 | 待逐题解答 |

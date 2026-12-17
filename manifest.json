@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 35004,
+    "questions": 35032,
     "quarantined": 166,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 13092
+      "ai": 13120
     }
   },
   "courses": [
@@ -3715,12 +3715,12 @@
       "name_en": "Algebra IV",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 26,
+      "total": 54,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 26
+        "ai": 54
       },
       "exam_years": [],
       "paths": {
@@ -3729,9 +3729,9 @@
         "meta": "courses/001673/meta.json"
       },
       "sha256": {
-        "questions": "919cfc95cf12100270d02058f8d4b871822101e2fcd2cea4ccca6215e4ed731f",
-        "taxonomy": "d7a8538dae79f084680a925e7c4977b0b3aa9311c77a1ff75bfdc2c6f5c12ed2",
-        "meta": "88656fc366406fedfe64a89bf8b320869c474de945b5f3181a5a7e54b2c4c9cb"
+        "questions": "183ad53be734b2bcc4be0ed8f6312e4ef5d57d988156d5eb82f95f3dd04b9f8f",
+        "taxonomy": "37ccc74d99e04547bdccca9916f50fa5a063ee8061b6160d9ed125251159b173",
+        "meta": "b60ef57e87743c9ad78cb9191e15dcfda8a42deb95706d2d0c94f4c733717fa1"
       }
     },
     {

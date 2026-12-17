@@ -85,6 +85,20 @@
       "level": 2,
       "name": "素理想与极大理想",
       "chapter_ref": null
+    },
+    {
+      "id": "alg4.rings.factorization",
+      "parent_id": "alg4.rings",
+      "level": 2,
+      "name": "不可约元与唯一分解",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.rings.euclidean",
+      "parent_id": "alg4.rings",
+      "level": 2,
+      "name": "欧氏除法与主理想整环",
+      "chapter_ref": null
     }
   ]
 }
