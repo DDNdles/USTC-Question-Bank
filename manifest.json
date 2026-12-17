@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34981,
-    "quarantined": 223,
+    "questions": 34948,
+    "quarantined": 226,
     "by_origin": {
-      "official": 19196,
-      "community": 2468,
-      "ai": 13317
+      "official": 19098,
+      "community": 2566,
+      "ai": 13284
     }
   },
   "courses": [
@@ -1064,10 +1064,10 @@
       "department": "马克思主义学院",
       "category": "common",
       "total": 1227,
-      "quarantined": 3,
+      "quarantined": 6,
       "by_origin": {
-        "official": 1039,
-        "community": 161,
+        "official": 941,
+        "community": 259,
         "ai": 27
       },
       "exam_years": [
@@ -1081,9 +1081,9 @@
         "meta": "courses/MARX1012/meta.json"
       },
       "sha256": {
-        "questions": "b38f4a3af11c682ef27297d2c8b4fcef9bd2c2aa64949afae7f425fbc103731e",
+        "questions": "995b488169b70c408b40c9fc34773b242ce6acde2100e51a9ae01a2399ba408e",
         "taxonomy": "03db05ace11fc72ca97e50ac6f8a29e47b0a57a3a47a58490de03a467eab872e",
-        "meta": "0c80e6bf891d709863accdfd0143e489467ec0f4e1aaaf86fb1bee75060916ef"
+        "meta": "c2790d912574a4c9203651aa9b63caf13d7d8f4d270ca766a9e1627a020d3c47"
       }
     },
     {
@@ -1276,9 +1276,9 @@
         "meta": "courses/PHYS1003B/meta.json"
       },
       "sha256": {
-        "questions": "a90ec4f77846d6339661808d39956915ecaba45d29c48a868c32ba5cf9edab80",
+        "questions": "3659701881b24ad1ee5e07454a62ace0d65d67fb861febdf1c0b953e20a80d80",
         "taxonomy": "56b3cd9617c49bfeafe8a24a54ebb2fd7a07e827f21484433cfe6460954504f0",
-        "meta": "08c12ba0e024c68157cc85b0ef3177a466bffc8becde5847f2ada1924e9bb30a"
+        "meta": "0cb078b36c8f81b62287ac635ba53c2b7c1397808b7d85272ce5a58b1287be27"
       }
     },
     {
@@ -2283,12 +2283,12 @@
       "name_en": "Topology",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 155,
+      "total": 122,
       "quarantined": 0,
       "by_origin": {
         "official": 8,
         "community": 0,
-        "ai": 147
+        "ai": 114
       },
       "exam_years": [
         2016,
@@ -2304,9 +2304,9 @@
         "meta": "courses/MATH3003/meta.json"
       },
       "sha256": {
-        "questions": "55feafbab11512e22502a832764dd069b600423ba8e142091e16f572995e4161",
+        "questions": "7e32c6d3af45c4ed54cc3dd6acf79c04e3579b4ceda4bb88b48a9c341231bd77",
         "taxonomy": "6032df0f4ecc87e7f7c3edf355b60626c6fd09641e89fd063d3b96389ec8c4dc",
-        "meta": "6a582720b5b7f4af2cb89ef716bedc3995e8693103159794d4316915fc503acf"
+        "meta": "f750920798c2c5ddcfb83997abaa69b9e77d6c24ba4c35c311be6f5bb58ac1da"
       }
     },
     {

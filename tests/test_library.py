@@ -483,6 +483,18 @@ class TestQuestionBank(unittest.TestCase):
                     for label in required:
                         self.assertIn(label, words)
 
+    def test_optics_interference_and_huygens_construction(self) -> None:
+        from xml.etree import ElementTree as ET
+
+        self.assertIn(r"\lambda/(2d)", self.bank.get("PHYS1003B-exam-2022s-f-08").answer_md)
+        q = self.bank.get("PHYS1003B-exam-2022s-f-10")
+        self.assertEqual((len(q.stem_figures), len(q.solution_figures)), (1, 1))
+        svg = ET.parse(self.bank["PHYS1003B"].resolve_asset(q.solution_figures[0].path)).getroot()
+        labels = " ".join(svg.itertext())
+        self.assertIn("nₑ < nₒ", labels)
+        self.assertIn("nₑ > nₒ", labels)
+        self.assertEqual(len(svg.findall(".//{http://www.w3.org/2000/svg}ellipse")), 2)
+
     def test_build_sqlite_and_fts(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             db_path = build_sqlite(pathlib.Path(tmp) / "qbank.sqlite", root=ROOT)
