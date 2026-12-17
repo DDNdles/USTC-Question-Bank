@@ -31,3 +31,36 @@
 | PSet2-2 | 2 | 1 | `MATH3002-wang18s-pset2-2-q02` | 四个条件、三组对称差均要求外测度；不给未假设有限测度的原集作 ∞−∞ 减法。 |
 | PSet2-2 | 3 | 1 | `MATH3002-wang18s-pset2-2-q03` | 一般可测 A（可无界或无限测度）的紧内正则，非 2-1 第4(2) 的一般有界内测度任务。 |
 | PSet2-2 | 4 | 1 | `MATH3002-wang18s-pset2-2-q04` | 原题是某一项有限，不要求第1项；另给无有限项时的无限尾集反例。 |
+
+## 王作勤 2018 春普通实分析｜第3–4周作业
+
+四张教师公开作业各 1 页。**16 个可答问题组**（15 个必做位置与 1 个独立选做位置），其中 **13 条新录、3 组整组复用**；另有 1 个原编号只要求阅读。PSet3-2 第4题的题内选做也完整覆盖，不算另一个同号题组。原稿标注 Due 是作业提交时间，不是考试日期。
+
+[第7讲](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec07.pdf#page=2)用于确认第一 Borel–Cantelli 的确切版本；[第8讲](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec08.pdf)用于核阶梯函数及 Tietze 的证明语境。这两讲不是这一批的额外题组。未转载手写图、作业册或讲义答案。
+
+| 作业 | 原稿 Due | 页数 | PDF SHA-256 |
+| --- | --- | ---: | --- |
+| [PSet3-1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet3-1.pdf) | 3月19日课前 | 1 | `a3de4780e8c99964f40c654af52a93acb9825a8d414735d8fad2a4441653f62e` |
+| [PSet3-2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet3-2.pdf) | 3月19日课前 | 1 | `8e7f9a688f0588f423f875ae624b72bbca0bed76cf607f45819d697e2f945522` |
+| [PSet4-1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet4-1.pdf) | 3月26日课前 | 1 | `50344d270e12fc7840d83a17978d62b0529bed4c37868294cf2fdae95216947c` |
+| [PSet4-2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet4-2.pdf) | 3月26日课前 | 1 | `d9e6c0a94392ecd66e65be09fec816f73efec1b70e87bdd561131bccb2d26567` |
+
+| 作业 | 原编号 | PDF 页 | 独立题／整复 | 逐号说明 |
+| --- | --- | ---: | --- | --- |
+| PSet3-1 | 1 | 1 | `MATH3002-wang18s-pset3-1-q01` | 既有阅读提示又明确要求证明一般欧氏空间 Borel 集可测，并非纯阅读。 |
+| PSet3-1 | 2 | 1 | 仅阅读，不计题 | 只要求阅读 Steinhaus 定理证明，不是下发的独立题，保留位置不进入题数。 |
+| PSet3-1 | 3 | 1 | `MATH3002-wang18s-pset3-1-q03` | 保留提示 Fσ；线性映射的紧集像为紧，零测像用 Lipschitz 覆盖，奇异情形也涵盖。 |
+| PSet3-1 | 4 | 1 | `MATH3002-wang18s-pset3-1-q04` | 按十进制前缀计数；双展开至多改变可数点，不影响零测结论。 |
+| PSet3-1 | 页尾选做 | 1 | `MATH3002-wang18s-pset3-1-opt` | 页尾独立选做明标不必交，仍入库；正测集合的和包含非退化盒。 |
+| PSet3-2 | 1 | 1 | `MATH3002-wang18s-pset3-2-q01` | 开集、闭集逆像和可测性三者等价；原题多个方向保留。 |
+| PSet3-2 | 2 | 1 | `MATH3002-wang18s-pset3-2-q02` | 严格大于、大于等于、相等集三项全证。 |
+| PSet3-2 | 3 | 1 | `MATH3002-wang18s-pset3-2-q03` | 复值可测采用实部虚部分别可测的原定义；用实平面开矩形基证等价。 |
+| PSet3-2 | 4 | 1 | 复用 `MATH3002-exam-2024-m-02` + `MATH3002-exam-2016-m2-01` | 必做 Lebesgue 可测集的逆像不一定可测，第一条有 Cantor 同胚反例。题内任选亦明确为 Borel 集的逆像（不是像）：第二条(a)以原像 σ 代数论证为真。两问均完整复用。 |
+| PSet4-1 | 1 | 1 | 复用 `MATH3002-exam-2022-m-10` | 题引讲义第2页；Lec07 第2页标的是第一 Borel–Cantelli，引理内容和证明均与旧条相同。 |
+| PSet4-1 | 2 | 1 | `MATH3002-wang18s-pset4-1-q02` | (i)(ii) 分别与 MATH3002-hw-22、MATH3002-exam-2023-f-08 重叠；(iii) 原指定的实线 f_n(x)=x、g_n(x)=1/n 反例同条作答，不把整组标成重复。 |
+| PSet4-1 | 3 | 1 | `MATH3002-wang18s-pset4-1-q03` | 近一致收敛两个推论同时给出，不添加有限测度条件。 |
+| PSet4-1 | 4 | 1 | 复用 `MATH3002-exam-2017-m-04` | 旧 Lusin 证明的第0/1步给任意可测域上的有限值简单函数与闭子集，末段有 Tietze 全空间延拓。有限测度只用于旧题后续的一般函数截断，不影响复用。 |
+| PSet4-2 | 1 | 1 | `MATH3002-wang18s-pset4-2-q01` | 原称 semisimple，允许可数个不交可测水平集；不误换成有限取值导致无界函数无法一致逼近。 |
+| PSet4-2 | 2 | 1 | `MATH3002-wang18s-pset4-2-q02` | Lec08 的 step 是区间/盒阶梯函数，而非任意简单函数；以盒逼近再用第一 Borel–Cantelli。 |
+| PSet4-2 | 3 | 1 | `MATH3002-wang18s-pset4-2-q03` | 不是纯阅读：需回答一般度量空间的定理和证明。对任意度量保留闭集距离比，有界至无界处不假定闭球紧，独立给修补。 |
+| PSet4-2 | 4 | 1 | `MATH3002-wang18s-pset4-2-q04` | 四个阈值距离小问逐一解，记录 q 可无穷且非齐次；普通库其他依测度距离不混。 |
