@@ -4,7 +4,7 @@
 
 - 2023-07-14 期末原卷：三页，30 个原编号（含第5大题的 Bonus），对应11条。保留旧5个 ID，Ex3(1) 在既有解中补图；首次补上13个原编号，合成6条。
 - 考前公布的14个课程问：9条独立复习记录，另5号交叉引用正式卷的4条；BC 陈述与另一个要求证明的号同用一条，保留任务强弱。复习单本身不算考试。
-- 2022–2023 批对应20条；随后增加2020–2021、2021–2022两份期末的10条。再加入2023–2024期末及2024小测的8条，本课程现38条，仍不是“全课程所有资料完成”。
+- 2022–2023 批对应20条；随后增加2020–2021、2021–2022两份期末的10条。再加入2023–2024期末及2024小测的8条、2025–2026期末及复习的7条，本课程现45条，仍不是“全课程所有资料完成”。
 
 ## 2023-07-14 期末原卷
 
@@ -87,7 +87,30 @@
 | Ex3(1–10) p.2 | mid-ex3：(1) 生成 Borel；(2) 交封闭；(3) 外测度；(4) 直接上界；(5) 有限覆盖计数；(6) 可数覆盖及任意小的增长因子；(7) 区间测度；(8) 二进胞上的充分判据；(9) 证明二进胞可测；(10) Borel 范围的唯一性。证明没有预先用待构造的长度测度。 |
 | Ex4(1–4) pp.2–3 | mid-ex4：(1) 三因子 Hölder 及符号；(2) Young 卷积及端点；(3) L¹ 卷积的一般符号；(4) 严格压缩与 Neumann 级数。 |
 
-## 2022–2023 文件与其他索引状态
+## 2025-2026 期末及补充复习源
+
+### 2026-07-10 期末原卷
+
+[教师页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)的 [2025–26 期末原卷](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/USTC-AnalyseIV-examen-2025-2026.pdf)（3页，SHA-256 dad24867ea2400b67545797fe1b197bdcdab2836675e34fdfef936f8e2613087），以及[同卷教师解答](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/USTC-AnalyseIV-examen-2025-2026-corrige.pdf)（15页，SHA-256 5f1a5364efb0e362fa51899f5128f01761ce43691b81c21d129795390c2bd8ab）。后者只核对，不另算一套题，不转载。
+
+31个原作答项（4课程+2+5+7+9+4，末4项为零分 Bonus）。课程4项与既有题相同；其余27项成5条。下表 “final26-” 对应 ID 前缀 **001672-2026s-final-**。
+
+| 原卷编号 | 小问及对应记录 |
+|---|---|
+| 课程(1–4), p.1 | (1) Borel–Cantelli 陈述及证明 → 001672-2023s-final-cours1；(2) 联合高斯独立判据 → 001672-2023s-review-08；(3) 最大解逃出紧集 → 001672-2023s-review-10；(4) Gronwall 陈述 → 001672-2023s-final-cours4。 |
+| Ex1(1–2), p.1 | final26-ex1：(1) 独立 Bernoulli 加权和的乘积特征函数；(2) 复合 Poisson 弱极限。 |
+| Ex2(1–5), pp.1–2 | final26-ex2：(1) L²；(2) 阈值时钟和子列；(3) 单调夹逼全列；(4) 任意整数阶矩一致有界；(5) 任意有限 Lᵖ 收敛。 |
+| Ex3(1–3), p.2 | final26-ex3：(1) 最大一阶系统；(2) d=1 显式解；(3a–e) 正性、下界、整数通过时刻、跨层下界和爆破矛盾，共7项。 |
+| Ex4(1–5), pp.2–3 | final26-ex4：(1) 一致连续非负可积函数趋零；(2) 最大解；(3a–b) 不变正性、统一上界与正向全局；(4) 正平衡和线性化；(5a–d) Lyapunov 非负性、导数、偏差可积、正向收敛，共9项。 |
+| Ex5 Bonus (1–3), p.3 | final26-ex5：(1) 两个比值的导数；(2a–b) 逆时间定义域与变回自治系统；(3) 爆破时两比值的极限，共4项；原卷明确0分。 |
+
+### 2023–24 / 2025–26 考前清单与集合论复习
+
+两个同课程清单：[2023–24](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/USTC-AnalyseIV-examen-2023-2024-cours.pdf)（1页，SHA-256 35e42747f5cda50354bb7443c5a9e6790f314b7bcb64aeb8b57c68bffa62cbdc）和 [2025–26](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/USTC-AnalyseIV-examen-2025-2026-cours.pdf)（1页，SHA-256 aa7c9e8aac090ec9c3da723767e00195d40f02c6b0cc1188c23d376f67e00e3d）。**两份各14个编号，不是期末原卷。** 两份的(1)–(13)各自都按本表“2022–2023 考前课程问题”的同号行复用，不增加记录；两份的(14)都是 Lyapunov 稳定与不稳定定理，统一 001672-2026s-review-14，与2022–23 清单的线性化稳定性(14)不同。上面的教师解答不算这些考前清单的另一份题集。
+
+[Stéphane Nonnenmacher 集合论复习](https://www.imo.universite-paris-saclay.fr/~stephane.nonnenmacher/enseign/Rappels_ensembles.pdf)（3页，SHA-256 f341e64750a89f8266234b3f21a651ce3716fc0b49c2eb7937b882e43b907fdb）中 p.1 的唯一独立 Exercice 1，六个集合的可数性统一到 001672-review-sets-ex1。说明用集合示意不是额外题，不搬图；该练习无考试身份。
+
+## 2022–2023 文件与其余教学材料
 
 | 角色 | 实际下载来源与 SHA-256 |
 |---|---|
@@ -97,8 +120,7 @@
 
 | 其余也西条目 | 当前状态 |
 |---|---|
-| [2025–2026 期末](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/USTC-AnalyseIV-examen-2025-2026.pdf) | 已取得公开原件，题目及同年解答分别定位；未计入本批。 |
-| [2023–2024 考前清单](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/USTC-AnalyseIV-examen-2023-2024-cours.pdf)、[2025–2026 考前清单](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/USTC-AnalyseIV-examen-2025-2026-cours.pdf) | 两者第1–13与本批同号数学任务相同；两份第14同为 Lyapunov 稳定/不稳定定理，与本批第14有别。先登记，不当作新试卷或重复入库。 |
-| 教师讲义（Kortchemski 16份）、CFMath 法语笔记、Nonnenmacher 测度积分概率讲义 | 教学资源索引公开，未逐页判定是否含可独立作答练习，未当作试卷或已录。 |
-| Nonnenmacher 集合论复习 | 已定位唯一独立 Exercice 1（可数性），但本批按两卷范围未收；是复习题，不能算新增考试题。 |
+| Kortchemski 16份手写教师讲义 | 独立练习须后续逐页区分，未纳入。 |
+| CFMath 法语笔记 | 索引目录及6个正文页已读，未定位独立标号题；不将此结果外推至教师讲义。 |
+| Nonnenmacher 183页测度积分概率讲义 | 已核到至少15组明确编号的练习及个别未编号的留证提示，单列后续逐题核查；**本批未录，不能视为无题**。 |
 | [Nonnenmacher 课堂录像与 iPad 笔记](https://www.imo.universite-paris-saclay.fr/~stephane.nonnenmacher/enseign/USTC_2026.html) | 录像6个链接、笔记5份（索引另注明03-03笔记链接404，未收）；未按逐帧/页核，不计原题。 |

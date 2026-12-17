@@ -42,37 +42,56 @@
       "count": 4,
       "rights": "third_party_exam",
       "description": "教师2026页面给作示例的2024-05-22实考小测，22个原编号归4组，不是2026考题。"
+    },
+    {
+      "id": "analyse4_2026_final",
+      "count": 5,
+      "rights": "third_party_exam",
+      "description": "2025–2026 学年2026-07-10期末31个原作答项（含零分附题）；4课程问跨卷复用，27项归5组。"
+    },
+    {
+      "id": "analyse4_2026_review",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "2023–2024和2025–2026两份考前课程问清单的共同第14题，前13题交叉复用，不算正式试卷。"
+    },
+    {
+      "id": "analyse4_sets_review",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "Stéphane Nonnenmacher 集合论复习附页唯一独立练习 Exercice 1（六个集合的可数性）；非考试。"
     }
   ],
   "known_notes": [
     "不是数学分析 A3/B3 的别名，按也西书架的中法班课号 001672 归档。",
-    "已逐项核对 2020–21 至 2023–24 的四份期末、2024-05-22 原小测、2022–23 考前清单；其他索引来源见 COVERAGE.md。",
+    "已逐项核对也西六份考试（五期末与2024-05-22小测）、三份考前清单及集合论复习的独立题；讲义、录像和iPad课堂材料状态另见 COVERAGE.md。",
     "仅独立数学重述、推导与自画相图；不转载原始 PDF、发行方题面或教师答案文本。"
   ],
   "stats": {
-    "total": 38,
+    "total": 45,
     "quarantined": 0,
     "taxonomy_nodes": 3,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 38
+      "ai": 45
     },
     "by_type": {
-      "solve": 38
+      "solve": 45
     },
     "by_difficulty": {
       "1": 0,
-      "2": 7,
+      "2": 8,
       "3": 17,
-      "4": 7,
-      "5": 7
+      "4": 9,
+      "5": 11
     },
     "exam_years": [
       2021,
       2022,
       2023,
-      2024
+      2024,
+      2026
     ]
   },
   "files": {
@@ -80,7 +99,7 @@
     "taxonomy": "courses/001672/taxonomy.json"
   },
   "sha256": {
-    "questions": "ffa130aabbb548a92f3ca85bbe44a715d01dcd95a89a64dda31b40b3d29729c3",
+    "questions": "3e4d249ca22256b5d9f8cf81e64a295b614fffe491a5a6594feb236a49d72ed6",
     "taxonomy": "9e4f7c18df7f42d91c8ea8bd63d59d09ea3e735c05eb12d8c4617e0fcca6e740"
   }
 }
