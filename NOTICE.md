@@ -133,6 +133,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `001704` 近世代数(H) | `algh_25s_final` | `third_party_exam` | [夜析导航课程索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001704.json)列出的 [2025 春期末](https://ustcmathexam.github.io/USTC/2025alg2Hfinal.pdf)。未见原卷再分发许可，仅使用数学条件并独立推导，不转载原文、扫描件及既有解答。 |
 | `MATH3005` 数理统计（数院） | `mstat_2025_final` | `third_party_exam` | [夜析导航课程索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/MATH3005.json)列出的 [2025 普通版期末](https://ustcmathexam.github.io/USTC/2025Mstatfinal.pdf)。与统计专业 `017063` 的 2025 卷不是同一卷；未见原卷再分发许可，仅用数学条件并独立推导。 |
 | `001706` 泛函分析(H) | `fah_2025_final` | `third_party_exam` | [夜析导航课程索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001706.json)列出的 [2025 荣誉版期末](https://ustcmathexam.github.io/USTC/2025FAHfinal.pdf)。原卷与普通版 `MATH3004` 区分；未见原卷再分发许可，独立推导，不转载原文或扫描件。 |
+| `001707e` 拓扑学(H)(英) | `topoh_e_2025f_final` | `third_party_exam` | [夜析课程索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001707e.json)列出的 [2025 秋期末 A 卷](https://ustcmathexam.github.io/USTC/2025topoHfinal.pdf)；卷面写 001707，[2025 秋助教课程页](https://xiaoshuo-lin.me/001707E.html)记 001707E。未见再分发许可，不转载试卷原文、扫描件及评分参考。 |
 
 ## 3. Downstream Usage Responsibility
 

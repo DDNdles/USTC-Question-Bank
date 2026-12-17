@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001707e",
+  "nodes": [
+    {
+      "id": "th.extend",
+      "name": "连续延拓",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    },
+    {
+      "id": "th.surfaces",
+      "name": "曲面与基本群",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    },
+    {
+      "id": "th.covering",
+      "name": "覆盖与路径同伦",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    }
+  ]
+}

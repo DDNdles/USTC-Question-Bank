@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 122,
-    "questions": 34431,
+    "courses": 123,
+    "questions": 34436,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12519
+      "ai": 12524
     }
   },
   "courses": [
@@ -3834,6 +3834,33 @@
         "questions": "39d6d75e69ee154c0abe7b245d5e602216bc0c7675de28f945deec1a9ca99372",
         "taxonomy": "f3378e437ebb87a18a61397a3133021e2ed5dc59b3f266b51fd47107f8c312d3",
         "meta": "f9551c553d1773f0225442946863d6b3f0736066be46796f61a8f742b1dd5edb"
+      }
+    },
+    {
+      "code": "001707e",
+      "name": "拓扑学(H)(英)",
+      "name_en": "Honors Topology (English)",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 5,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 5
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/001707e/questions.jsonl",
+        "taxonomy": "courses/001707e/taxonomy.json",
+        "meta": "courses/001707e/meta.json"
+      },
+      "sha256": {
+        "questions": "81ed8b8bf3a337f582ee8bbdbd2f118836f870b05bc02955fdf95e303dfce0af",
+        "taxonomy": "250a9580acca9138a0859e34dca422671d5ee951e36e98692ede4cca90d129b6",
+        "meta": "6981c1cc5fd5126fe2fbeaa216d522757edf8a3644667a37713087ffdb5b1a01"
       }
     }
   ]
