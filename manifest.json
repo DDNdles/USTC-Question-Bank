@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 137,
-    "questions": 34759,
+    "questions": 34747,
     "quarantined": 334,
     "by_origin": {
-      "official": 15616,
-      "community": 3861,
-      "ai": 15282
+      "official": 15601,
+      "community": 3848,
+      "ai": 15298
     }
   },
   "courses": [
@@ -364,9 +364,9 @@
       "total": 464,
       "quarantined": 1,
       "by_origin": {
-        "official": 327,
+        "official": 316,
         "community": 33,
-        "ai": 104
+        "ai": 115
       },
       "exam_years": [
         2003,
@@ -397,9 +397,9 @@
         "meta": "courses/STAT2002/meta.json"
       },
       "sha256": {
-        "questions": "5ccf771c8fadcfe156699769d0ab70e46c63a2464b321042228165608ccd9da4",
+        "questions": "6bad305667b6f4fea83e46d3cbeea400d9e6cfa74abddc33e2b91e70a0836c9e",
         "taxonomy": "667d86c6930d39052c519697d4dbf924e5b9456d4565b45c61ca6fbfebbcfe44",
-        "meta": "2a4134ecd597441b62fa628a98ec317a87d6fb7234db2fa0eb53034df734c2ab"
+        "meta": "392c8e9898c4033b50df3beca93b07135056b93d3a9b2d26dcc6b5ef7817f833"
       }
     },
     {
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 1,
       "by_origin": {
-        "official": 416,
+        "official": 409,
         "community": 14,
-        "ai": 82
+        "ai": 89
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "cea1afd533367a644fe02d82a9f938d6a232e6abed28acda5c610e64ad4b30ca",
+        "questions": "457f32bef943bddfee8d837829c45cf9bb971406a9d7279794ebbab78cdf90ef",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "01534db6e6f3cebed3749016de8f97e52fc27cc9720b54689f30b850f799d9ac"
+        "meta": "d9119a0be46b628639bc3bc8131ff9b9453244d8e2a4fd8d56cd2f2770e8c148"
       }
     },
     {
@@ -682,12 +682,12 @@
       "name_en": "Linear Algebra (A1)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 150,
+      "total": 133,
       "quarantined": 0,
       "by_origin": {
-        "official": 91,
-        "community": 23,
-        "ai": 36
+        "official": 94,
+        "community": 10,
+        "ai": 29
       },
       "exam_years": [
         2014,
@@ -705,9 +705,9 @@
         "meta": "courses/MATH1004/meta.json"
       },
       "sha256": {
-        "questions": "18c70c57938dffb0b842d6ab61734fe861955d13fc59e41f7e92fcea68b31a00",
+        "questions": "b4b49642320567c72b9c3e3b2868a9f1296dcf7ee6701065db8e79e939a3214b",
         "taxonomy": "1ae57c0bb8bda78daef4a225c99f15a94a6cae6b46180d85273458b5f794f82e",
-        "meta": "22fc94f91dd27ab1008fb6beb9fa38d875da39a75b2b3736797ad6598ed4d139"
+        "meta": "ff414fecbc7e33a082428b44f41d7c4be1e47fdab7b9fe39c4c4f19d13e5777c"
       }
     },
     {
@@ -4253,12 +4253,12 @@
       "name_en": "Honors Real Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 39,
+      "total": 44,
       "quarantined": 0,
       "by_origin": {
         "official": 3,
         "community": 0,
-        "ai": 36
+        "ai": 41
       },
       "exam_years": [
         2020,
@@ -4271,9 +4271,9 @@
         "meta": "courses/001702/meta.json"
       },
       "sha256": {
-        "questions": "a1bd64f351e75d1cef25c0ed6a0c6014774a72751d138c3442cf7157f21cc446",
+        "questions": "c095365d657be84369240d1a8acc2e825de8a4307ad74f70b74b84ddab163f15",
         "taxonomy": "fb24381926e1984156c3314551480b58c6f6e07753f8b37f50c877ace816a3b1",
-        "meta": "ba3baaf8d7d7e70e0536817b8c6c922c032b2d516fe54321ef9255b490b66b51"
+        "meta": "a542efc0c27563159908f5bf1e7a864177f93cf02a21f2a7ed59003b3b4e11d5"
       }
     }
   ]

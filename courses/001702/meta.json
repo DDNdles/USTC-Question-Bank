@@ -22,20 +22,20 @@
     {
       "id": "realh_20s_midterm",
       "rights": "third_party_exam",
-      "description": "2020 春期中公开题本 10 个原编号，独立新 8、整组复用 2。",
-      "count": 8
+      "description": "2020春期中10个原编号：本课9道题，另1道在等价定义域上已完整覆盖。",
+      "count": 9
     },
     {
       "id": "realh_21s_midterm",
       "rights": "third_party_exam",
-      "description": "2021 期中（春季班）公开题本 7 个原编号，独立新 4、整组复用 3。",
-      "count": 4
+      "description": "2021春期中7个原编号，各按实际问法完整保留。",
+      "count": 7
     },
     {
       "id": "realh_21s_final",
       "rights": "third_party_exam",
-      "description": "2021 春期末公开题本 10 个原编号，独立新 9、整组复用 1。",
-      "count": 9
+      "description": "2021春期末10个原编号，均可在本课逐题作答。",
+      "count": 10
     }
   ],
   "known_notes": [
@@ -45,22 +45,22 @@
     "2020 文件名含 final，卷头明确是2020春期中；2021期中卷头只给年份、教师与期中，春季由任广斌班课记录与同年期末卷相符，不捏造考试日。原题错漏与字面边界逐原号记账。"
   ],
   "stats": {
-    "total": 39,
+    "total": 44,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 3,
       "community": 0,
-      "ai": 36
+      "ai": 41
     },
     "by_type": {
-      "proof": 24,
-      "solve": 15
+      "proof": 27,
+      "solve": 17
     },
     "by_difficulty": {
       "1": 0,
       "2": 0,
-      "3": 25,
+      "3": 30,
       "4": 14,
       "5": 0
     },
@@ -75,7 +75,7 @@
     "taxonomy": "courses/001702/taxonomy.json"
   },
   "sha256": {
-    "questions": "a1bd64f351e75d1cef25c0ed6a0c6014774a72751d138c3442cf7157f21cc446",
+    "questions": "c095365d657be84369240d1a8acc2e825de8a4307ad74f70b74b84ddab163f15",
     "taxonomy": "fb24381926e1984156c3314551480b58c6f6e07753f8b37f50c877ace816a3b1"
   }
 }
