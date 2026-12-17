@@ -5,24 +5,24 @@
   "name_en": "Mathematical Experiments",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "《数学实验》2023 秋首批 5 道作业练习，涉及达布和、三圆柱蒙特卡洛体积、素数筛法与计数。配独立推导和可复核数值，不是考试题。",
+  "description": "《数学实验》2023 秋课程 Notebook：达布和与蒙特卡洛、迭代逼近与素性测试、参数化动画、分形和移动最小二乘；为可核作业的独立解，不是考试题。",
   "stats": {
-    "total": 5,
+    "total": 16,
     "quarantined": 0,
-    "taxonomy_nodes": 7,
+    "taxonomy_nodes": 10,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 5
+      "ai": 16
     },
     "by_type": {
-      "solve": 5
+      "solve": 16
     },
     "by_difficulty": {
       "1": 1,
       "2": 2,
-      "3": 2,
-      "4": 0,
+      "3": 8,
+      "4": 5,
       "5": 0
     },
     "exam_years": [
@@ -35,18 +35,24 @@
       "count": 5,
       "rights": "third_party_notes",
       "description": "也西书架索引 Tiankai Ma 的 2023 秋课程 Notebook：Q1.3 两小题、Q2.2、Q5.1 和 Q5.2 的统计部分。"
+    },
+    {
+      "id": "mathlab_ma2023_notebooks_verified",
+      "count": 11,
+      "rights": "third_party_notes",
+      "description": "2023秋各周 Notebook 和归档 L9/10/12 中可核的11项作业；自写算法/解答/视图，不转载学生代码或课程素材。"
     }
   ],
   "known_notes": [
-    "Q1.1 的题面与代码截断多项式不一致，Q1.2 的无限点集未给有限绘图范围，不推测原作业意图；本批跳过。",
-    "Q2.1 未固定迭代公式及轮数，绘图和项目型任务不在本批范围。Q5.2 只录入能独立作答的素数计数任务。"
+    "逐原题号、子任务及版本归并见 COVERAGE.md；既有5条ID保留。Q1.1 按题面证明近3无根；Q9.2 单个参数读法由同仓配套档案核对。",
+    "Q8.1 只标 skipped；Project 1 只有解题过程，无独立题面。两者不冒称完成。作者 README 仅声明其自有作品 CC BY-NC 4.0，不覆盖第三方。题库不转载原材料；题库动画按格式约定使用 WebP，不搬原 GIF。"
   ],
   "files": {
     "questions": "courses/001108/questions.jsonl",
     "taxonomy": "courses/001108/taxonomy.json"
   },
   "sha256": {
-    "questions": "fa9d03de447047ab726e154a60bc9ad9e9f1652ef2e3120b6045226b318f4e47",
-    "taxonomy": "4c9ad406222ce81e205aaeb027dfaf1127c1a453db4a770b8f5592340cde105e"
+    "questions": "35ca7ff09fc9c4210175145d6d2361b58a8c136aa43c093efe830db3702117b5",
+    "taxonomy": "e22f453362ad62f5f27ea8ab4b99b373f88ff458868974acbaccc3202aab4287"
   }
 }

@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34922,
+    "questions": 34933,
     "quarantined": 166,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 13010
+      "ai": 13021
     }
   },
   "courses": [
@@ -3688,12 +3688,12 @@
       "name_en": "Mathematical Experiments",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 5,
+      "total": 16,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 5
+        "ai": 16
       },
       "exam_years": [
         2023
@@ -3704,9 +3704,9 @@
         "meta": "courses/001108/meta.json"
       },
       "sha256": {
-        "questions": "fa9d03de447047ab726e154a60bc9ad9e9f1652ef2e3120b6045226b318f4e47",
-        "taxonomy": "4c9ad406222ce81e205aaeb027dfaf1127c1a453db4a770b8f5592340cde105e",
-        "meta": "317d3cce6db02ded1162a46cae020488a3e19e6ee57b3a563cb28bd33abe3f6d"
+        "questions": "35ca7ff09fc9c4210175145d6d2361b58a8c136aa43c093efe830db3702117b5",
+        "taxonomy": "e22f453362ad62f5f27ea8ab4b99b373f88ff458868974acbaccc3202aab4287",
+        "meta": "b3a022f7d5c14b0db29b933ff379bc6fc40c23bb5246c8fdd739fe5297c1126c"
       }
     },
     {

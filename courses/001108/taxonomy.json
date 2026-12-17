@@ -50,6 +50,27 @@
       "level": 2,
       "name": "素数计数与分布",
       "chapter_ref": null
+    },
+    {
+      "id": "lab.numeric",
+      "parent_id": null,
+      "level": 1,
+      "name": "数值方程与逼近",
+      "chapter_ref": null
+    },
+    {
+      "id": "lab.geometry",
+      "parent_id": null,
+      "level": 1,
+      "name": "几何作图与变形",
+      "chapter_ref": null
+    },
+    {
+      "id": "lab.fractal",
+      "parent_id": null,
+      "level": 1,
+      "name": "迭代系统与分形",
+      "chapter_ref": null
     }
   ]
 }
