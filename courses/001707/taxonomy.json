@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001707",
+  "nodes": [
+    {
+      "id": "topoh.foundations",
+      "name": "点集拓扑与紧致性",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    },
+    {
+      "id": "topoh.quotient",
+      "name": "商拓扑、拓扑群与紧化",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    },
+    {
+      "id": "topoh.algebraic",
+      "name": "曲面、覆叠与基本群",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    }
+  ]
+}
