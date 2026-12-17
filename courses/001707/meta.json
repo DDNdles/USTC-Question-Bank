@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "code": "001707",
+  "name": "拓扑学(H)",
+  "name_en": "Honors Topology",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "独立的中文荣誉课程。首批覆盖 2022 秋期末、2023 秋期中与期末的所有原大题组；与 MATH3003 和 001707e 分开。",
+  "batches": [
+    {
+      "id": "topoh_2022f_final",
+      "rights": "third_party_exam",
+      "description": "期末 A 卷，正式题本，卷头 001707；p1–2 都是正式题问。",
+      "count": 3
+    },
+    {
+      "id": "topoh_2023f_midterm",
+      "rights": "third_party_exam",
+      "description": "学生考后重排题本，首页课程码 001707；标题日期 11-09 是整理日期，卷头明示实际考试 11-08。p2 上方仍有题，后半及 p3 附的是作者答案。",
+      "count": 3
+    },
+    {
+      "id": "topoh_2023f_final",
+      "rights": "third_party_exam",
+      "description": "期末 A 卷，正式题本，卷头 001707；p1 是题问，p2–3 为参考答卷。",
+      "count": 3
+    }
+  ],
+  "known_notes": [
+    "2022 与 2023 秋期末两份正式卷头均印「拓扑学(H)」、课程号 001707；2023 秋期中考后重排也明确写 001707。三份只在公开索引的 001707e 桶中发现，按这些原件优先保留正式课程码。",
+    "学校招生材料列普通课 60 学时 / 3 学分、华罗庚英才班拓扑学(H) 80 学时 / 4 学分，故不并入 MATH3003；既有跨挂题仍留原位置。英语荣誉 001707e 已另按同学期课程页归档。",
+    "这批未纳入 2019、2021 整理件（只知原题本为英文、未同时核到原卷正式编号），也未纳入登录附件。公开答卷及原图不重新分发。"
+  ],
+  "stats": {
+    "total": 9,
+    "quarantined": 0,
+    "taxonomy_nodes": 3,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 9
+    },
+    "by_type": {
+      "proof": 4,
+      "solve": 5
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 7,
+      "5": 2
+    },
+    "exam_years": [
+      2022,
+      2023
+    ]
+  },
+  "files": {
+    "questions": "courses/001707/questions.jsonl",
+    "taxonomy": "courses/001707/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "73892558abe5605a2a477a523a67d23c2c22e821dec977a733244c1ad0d53b22",
+    "taxonomy": "9da64426db43bf5e34c3064503c58925fce7371e370b1abd8112470fb916f1eb"
+  }
+}
