@@ -435,3 +435,23 @@ Oscar Levin [第4版 §1.1 原文](https://discrete.openmathbooks.org/dmoi4/sec_
 | [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#exercises_intro-statements-4) | 3 | `229001-levin4-statements-additional-03` | 三组各保按相同式子的真假论域和说明，(c)用闭区间。 |
 
 Practice 10原号、41个逐选项或原问目标（第5虽为单选，四个备选逻辑都逐项核对），Additional 3原号、14个目标（第三题有3组真假论域，每组两例），合计13原号55个目标。12新记录覆盖51项，1组旧解完整复用涵盖4项。结合前一批，§1.1 的上述明确题位齐全；开放意见单列，只对这版原题范围说完成，不把教材他章或仓库全来源标为齐。
+
+## Levin 4e §2.1 Problems and Definitions：Preview 与 Reading
+
+Oscar Levin [第4版 §2.1 原文](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西补充教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。本批是教材参考，非科大真题。原题与中文派生按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），不适用代码 MIT；独立数学边表、中文转述、合题及排版为改动，不转载原图、原解析或交互控件。
+
+| 原位 | 图或问题目标 | 对账 | 对账说明 |
+| --- | ---: | --- | --- |
+| [Preview · Investigate](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#subsec-gt-intro-preview-2) | 1 | `229001-levin4-graph21-preview-bridges` | 四点、七桥，以独立边表保留平行桥。四个奇点使路线不可能。`011040-sakura-ch6-01`仅供同奇度方法（Herschel图不是本桥图）。 |
+| [Preview Worksheet 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#pa-gt-intro-1) | 8 | `229001-levin4-graph21-preview-four-graphs` | 四图各给点数、边数；全部图数据只用重新表示的邻接关系。 |
+| [Preview Worksheet 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#pa-gt-intro-2) | 4 | `229001-levin4-graph21-preview-four-graphs` | 四个降序度列，有重数。 |
+| [Preview Worksheet 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#pa-gt-intro-3) | 12 | `229001-levin4-graph21-preview-four-graphs` | 针对四图各核连通、含圈、删到生成树，附生成树构造。 |
+| [Preview Worksheet 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#pa-gt-intro-4) | 4 | `229001-levin4-graph21-preview-four-graphs` | 两个六圈加弦与路径显平面；Petersen 由围长、面长与Euler矛盾，不能只说图上有交叉。 |
+| [Preview Worksheet 5](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#pa-gt-intro-5) | 4 | `229001-levin4-graph21-preview-four-graphs` | 四图色数及上下界；Petersen 色数的一个旧表法可见 `011040-lecture-7-petersen-color`，只局部同题，本组另给外圈内星的显式染色。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#rq-gt-intro-same) | 1 | `229001-levin4-graph21-reading-graph-same` | 两个连通非同构例，同样5点6边，用有无三角形区分；另明确固定标签与同构的计数区别。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#ww-rq-gt-intro-edgecount) | 1 | `011040-cs-2019f-final-4-2`（整复） | 实旧题完整证明每条边贡献两次度；代入10点、每点度4，边数为10×4÷2=20。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#rq-gt-intro-q) | 0 | 开放提问 | 询问读者仍有何疑问，没有固定答案。 |
+
+[正文同构的一笔画问句](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#subsec-gt-intro-preview-4)与[紧接的等价说明](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#subsec-gt-intro-preview-6)均映到同一七桥题，不另计。五道预习共用的[四图数据](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#PA-gt-intro-2)改用独立邻接关系，不复制原矢量图。
+
+合计8个客观原位、35个按图或原问检查的目标；重复的“以上皆无”作为选择控件不另算一个图。另1项自由提问。3条新记录和1处完整旧解专用，Worksheet五原号同用图数据而各自完整作答。Practice 与 Additional 另批。

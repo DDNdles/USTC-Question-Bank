@@ -7,24 +7,24 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 568,
+    "total": 571,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 259,
       "community": 0,
-      "ai": 309
+      "ai": 312
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 329
+      "solve": 332
     },
     "by_difficulty": {
       "1": 24,
-      "2": 196,
-      "3": 201,
-      "4": 114,
+      "2": 197,
+      "3": 202,
+      "4": 115,
       "5": 33
     },
     "exam_years": [
@@ -137,6 +137,12 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §1.1 Mathematical Statements 的 Practice 10与Additional 3原号，55目标；12新51目标、1完整精确复用4目标。独立数学表达及派生CC BY-NC-SA 4.0，不复制歌词。",
       "count": 12
+    },
+    {
+      "id": "dmath_levin4_graph21_preview_reading",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.1 Problems and Definitions：Preview 六个原位和客观Reading两原位，3条独立记录（同四图共享数据的5个编号分答），1整复。另1自由疑问；Practice/Additional 另批。派生CC BY-NC-SA 4.0。",
+      "count": 3
     }
   ],
   "known_notes": [
@@ -158,7 +164,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "82ba0f57f04c793bededac5441b9fbbe4c866ef0a65a184db6ebaef59be0e37a",
+    "questions": "463537216304f4d9990089ea12063d9618a9f2245404b6b47edfcb89637c0391",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }
