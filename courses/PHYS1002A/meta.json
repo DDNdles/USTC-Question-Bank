@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《热学A》（课号 PHYS1002A）结构化题库，收录 2004–2026 年期中/期末/预考/免修考与三次小测真题、热学历年真题合订本及清华大学《大学物理》热学选择题库，并附 48 张灰度 WebP 与矢量化重绘 SVG 配图。",
   "stats": {
     "total": 351,
-    "quarantined": 2,
+    "quarantined": 3,
     "taxonomy_nodes": 45,
     "by_origin": {
       "official": 219,
@@ -74,7 +74,7 @@
     "taxonomy": "courses/PHYS1002A/taxonomy.json"
   },
   "sha256": {
-    "questions": "0abb1db93c14d54fe4aa193da10da28b0d1b4f0c51a6f1a9a323c94188bd3385",
+    "questions": "69b3d7cdb454c3927666fd879407d778c8d5c566a51b95edbee0050b893d3049",
     "taxonomy": "ca7a25046ae104c333b10a82b6d4e55e409ce1330f0cbcd318dfc7d6d282fbbe"
   }
 }

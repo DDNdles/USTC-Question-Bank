@@ -11,9 +11,9 @@
     "quarantined": 1,
     "taxonomy_nodes": 51,
     "by_origin": {
-      "official": 121,
+      "official": 120,
       "community": 16,
-      "ai": 91
+      "ai": 92
     },
     "by_type": {
       "blank": 41,
@@ -68,7 +68,7 @@
     "taxonomy": "courses/PHYS1003A/taxonomy.json"
   },
   "sha256": {
-    "questions": "4347d7d1092cbf4a4f3e85957923417f82d3f574bc371106f02fd3d5216f70e7",
+    "questions": "c7cbf33803a7b1846c2d76d379dbde8212f8364d7592a45dbe4935b843c2e068",
     "taxonomy": "8b371542d876f31cff3a824d8ceab0e5d2d1a855bf4e337d6eaf37771e5bebc6"
   }
 }

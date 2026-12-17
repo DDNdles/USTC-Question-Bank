@@ -7,23 +7,23 @@
   "category": "professional",
   "description": "中国科学技术大学《常微分方程》（课号 001101）结构化题库，收录 2016–2026 年7 套《常微分方程、偏微分方程》期中/期末/小测真题（69 题）及 2026 秋章俊彦班第 1–5 次课程作业（72 题）共 141 题，覆盖 28 个二级知识点，其中 77 题附官方解答（origin=official）、64 题由模型独立求解。",
   "stats": {
-    "total": 141,
+    "total": 137,
     "quarantined": 0,
     "taxonomy_nodes": 36,
     "by_origin": {
       "official": 77,
       "community": 0,
-      "ai": 64
+      "ai": 60
     },
     "by_type": {
-      "proof": 71,
-      "solve": 70
+      "proof": 69,
+      "solve": 68
     },
     "by_difficulty": {
       "1": 0,
       "2": 0,
       "3": 39,
-      "4": 70,
+      "4": 66,
       "5": 32
     },
     "exam_years": [
@@ -38,7 +38,7 @@
   "batches": [
     {
       "id": "ode_exams",
-      "count": 69,
+      "count": 65,
       "rights": "third_party_exam",
       "description": "2016–2026 年《常微分方程、偏微分方程》7 套常微分方程期中/期末/小测真题（69 题）"
     },
@@ -58,7 +58,7 @@
     "taxonomy": "courses/001101/taxonomy.json"
   },
   "sha256": {
-    "questions": "ec574bb69bb2b138694cb72c790a6baf380ca12127dcfd9b9f123a1b35e68cb5",
+    "questions": "48aab615f801a7e3db8ff46553067572ab3a669a756db4f8861059c779b5ab69",
     "taxonomy": "162a1ebd0fc4e5025c1a7fd35eacb77cfb69290e4bdf624cce41c40842150e58"
   }
 }

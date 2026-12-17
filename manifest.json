@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 35028,
-    "quarantined": 180,
+    "questions": 35024,
+    "quarantined": 181,
     "by_origin": {
-      "official": 19681,
-      "community": 2201,
-      "ai": 13146
+      "official": 19592,
+      "community": 2264,
+      "ai": 13168
     }
   },
   "courses": [
@@ -258,7 +258,7 @@
       "department": "物理学院",
       "category": "common",
       "total": 351,
-      "quarantined": 2,
+      "quarantined": 3,
       "by_origin": {
         "official": 219,
         "community": 13,
@@ -283,9 +283,9 @@
         "meta": "courses/PHYS1002A/meta.json"
       },
       "sha256": {
-        "questions": "0abb1db93c14d54fe4aa193da10da28b0d1b4f0c51a6f1a9a323c94188bd3385",
+        "questions": "69b3d7cdb454c3927666fd879407d778c8d5c566a51b95edbee0050b893d3049",
         "taxonomy": "ca7a25046ae104c333b10a82b6d4e55e409ce1330f0cbcd318dfc7d6d282fbbe",
-        "meta": "13f7248669123790e1e7c4605295a6b017f9509b50d7a081beeffe9a060c29fe"
+        "meta": "de31b7cbaa2a8b6c6b4f472adf2609bba89b07a9f553f0fc96d4603a9cf622fe"
       }
     },
     {
@@ -411,9 +411,9 @@
       "total": 228,
       "quarantined": 1,
       "by_origin": {
-        "official": 121,
+        "official": 120,
         "community": 16,
-        "ai": 91
+        "ai": 92
       },
       "exam_years": [
         2020,
@@ -429,9 +429,9 @@
         "meta": "courses/PHYS1003A/meta.json"
       },
       "sha256": {
-        "questions": "4347d7d1092cbf4a4f3e85957923417f82d3f574bc371106f02fd3d5216f70e7",
+        "questions": "c7cbf33803a7b1846c2d76d379dbde8212f8364d7592a45dbe4935b843c2e068",
         "taxonomy": "8b371542d876f31cff3a824d8ceab0e5d2d1a855bf4e337d6eaf37771e5bebc6",
-        "meta": "e4802413495cef911484818dc5979330b67ceb78167a4684dbe88c74599aaf9c"
+        "meta": "3a673475faa04a3e883360ed8aaea004e0bda8c59a3417b2a92903af376d00e3"
       }
     },
     {
@@ -632,9 +632,9 @@
         "meta": "courses/PHYS1001B/meta.json"
       },
       "sha256": {
-        "questions": "fad31b6eb9b317043443d5b5238d13b5b6b62975fc4aa5d80140c8e7be427e5b",
+        "questions": "d3bef2dc932ded86dc3bf98049355009c482e107d6f94d689141be326092e760",
         "taxonomy": "15eed523d72c7a377f71cdc1b5059cb2c63c768ff72343971d4ff5feb214d5ca",
-        "meta": "bbe3e205ecee8bbf3607e52b32bc6a2e8f84849c694d6ccb3d2234545cc136fa"
+        "meta": "a46f3ebee54b9aaaf46782da52e045cd746832227211e455417ca5f68a89ef3f"
       }
     },
     {
@@ -1290,9 +1290,9 @@
       "total": 512,
       "quarantined": 13,
       "by_origin": {
-        "official": 323,
-        "community": 93,
-        "ai": 96
+        "official": 235,
+        "community": 156,
+        "ai": 121
       },
       "exam_years": [],
       "paths": {
@@ -1301,9 +1301,9 @@
         "meta": "courses/MARX1011/meta.json"
       },
       "sha256": {
-        "questions": "6b648f7480ae498b159b7de6d906ae8f1504692ac4571d2175ed0dfb6c503254",
+        "questions": "f8610594ba0c41b3cba9b2927b988942e4c931ca3cc971215ed874858efb7a7d",
         "taxonomy": "067546b1fae52a3f94da1c1e9aaa1f31d2e443e856924f52eba540749d4d8e0f",
-        "meta": "6c09c56a19808c5c9c1cc64bef1dc4786bcf1514e4f475d81bc565d982480f6c"
+        "meta": "77c08ace4e8c457a3ec355a75e043f888a0803866aeacbb382a186d18bfa59d4"
       }
     },
     {
@@ -1900,12 +1900,12 @@
       "name_en": "Ordinary Differential Equations",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 141,
+      "total": 137,
       "quarantined": 0,
       "by_origin": {
         "official": 77,
         "community": 0,
-        "ai": 64
+        "ai": 60
       },
       "exam_years": [
         2016,
@@ -1921,9 +1921,9 @@
         "meta": "courses/001101/meta.json"
       },
       "sha256": {
-        "questions": "ec574bb69bb2b138694cb72c790a6baf380ca12127dcfd9b9f123a1b35e68cb5",
+        "questions": "48aab615f801a7e3db8ff46553067572ab3a669a756db4f8861059c779b5ab69",
         "taxonomy": "162a1ebd0fc4e5025c1a7fd35eacb77cfb69290e4bdf624cce41c40842150e58",
-        "meta": "c8db3b074a3acf9ff42ac26614bfc42ba4df9473fbdc20bc34121f677adf91f6"
+        "meta": "3a56a8d240a7f31f94ef1b44b143bc1c86067b986f27bca43d78197e161bad9e"
       }
     },
     {
