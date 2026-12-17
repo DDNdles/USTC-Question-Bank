@@ -36,6 +36,34 @@
       "parent_id": null,
       "level": 1,
       "chapter_ref": null
+    },
+    {
+      "id": "ma05447.spectral",
+      "name": "图的邻接谱",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ma05447.hamiltonian",
+      "name": "Hamilton 圈与闭包",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ma05447.cycles",
+      "name": "圈长、围长与路径旋转",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ma05447.finite-fields",
+      "name": "有限域上的极性与范数图",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
     }
   ]
 }

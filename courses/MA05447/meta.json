@@ -5,7 +5,7 @@
   "name_en": "Extremal and Probabilistic Graph Theory",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科大数学科学学院课程极值与概率图论（MA05447），以正式研究生培养方案和2020春同名同班教学记录定归属；不与MATH3015组合学进阶合并。现登记教师公开作业 HW1–HW3 的独立中文题解。",
+  "description": "中国科大数学科学学院课程极值与概率图论（MA05447），以正式研究生培养方案和2020春同名同班教学记录定归属；不与MATH3015组合学进阶合并。现登记教师公开作业 HW1–HW5 的独立中文题解。",
   "batches": [
     {
       "id": "extr_graph_jiema_2020s_hw1",
@@ -24,6 +24,18 @@
       "rights": "third_party_notes",
       "description": "马杰课程2020春公开作业HW3独立题解；卷头截止 2020-04-06（非考试），2页，9原位，有重复时在覆盖表登记。",
       "count": 9
+    },
+    {
+      "id": "extr_graph_jiema_2020s_hw4",
+      "rights": "third_party_notes",
+      "description": "马杰课程2020春公开作业HW4独立题解；卷头截止 2020-04-20（非考试），单页，7原号，有重复时在覆盖表登记。",
+      "count": 6
+    },
+    {
+      "id": "extr_graph_jiema_2020s_hw5",
+      "rights": "third_party_notes",
+      "description": "马杰课程2020春公开作业HW5独立题解；卷头截止 2020-05-04（非考试），单页，8原号，有重复时在覆盖表登记。",
+      "count": 7
     }
   ],
   "known_notes": [
@@ -31,23 +43,23 @@
     "教师个人表单的“课程号1”“本科生课程”与正式培养方案和同班档冲突。个人表单只佐证授课和期别；采用官方培养方案的MA05447与硕士层次及同班档。未将课程理论讲义例解作作业题。"
   ],
   "stats": {
-    "total": 21,
+    "total": 34,
     "quarantined": 0,
-    "taxonomy_nodes": 5,
+    "taxonomy_nodes": 9,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 21
+      "ai": 34
     },
     "by_type": {
-      "solve": 21
+      "solve": 34
     },
     "by_difficulty": {
       "1": 0,
       "2": 0,
       "3": 0,
-      "4": 15,
-      "5": 6
+      "4": 23,
+      "5": 11
     },
     "exam_years": []
   },
@@ -56,7 +68,7 @@
     "taxonomy": "courses/MA05447/taxonomy.json"
   },
   "sha256": {
-    "questions": "5ee32d1f79371b163635ddf3e78f7f5ddcd5af6c46501624917cbcfc0c23eec7",
-    "taxonomy": "46f251313d0e6a2e9e91b11866fea0ddce974f7d39c42efbafdba021b7c9bf77"
+    "questions": "658808f7170f349acc5fb40cf2184e7a0c4d3bd21189b740c69d66e8457bc8a5",
+    "taxonomy": "56ebe66dfc6d9ec9ca0d7b3b9ec8add629fb340f6769e92df20c0635f034a180"
   }
 }
