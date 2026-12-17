@@ -623,3 +623,20 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_g
 | [Additional 7](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-8) | 4 | `229001-levin4-graph23-add-07` | 保留正八面体平面构造和三计数、截角二十面体三计数和可复画的平面嵌入附加问、第三种面配置的顶点度矛盾。旧 `229001-levin4-graph23-body-platonic-counts` 只覆盖八面体计数，不覆盖绘制或余问。 |
 
 本批7个正式原号、12个可答目标；4新（9目标，含第7题截角二十面体可复画嵌入）及3整复（3目标）。网页和作者PDF此段同一原号只计一次。Additional 8–15 留另批。
+
+## Levin 4e §2.3 Planar Graphs：Additional Exercises 8–15
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=159) p.159–160（印页139–140）；第14题题干在p.159，图接p.160，原数学与网页一致。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、证明、边集合和编排为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 8](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-9) | 1 | `229001-levin4-graph23-add-08` | 严格取边数最少的反例；树直接满足，非树可删一条圈边并合两面，保不变量而减少边数。 |
+| [Additional 9](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-10) | 1 | `229001-levin4-graph23-add-09` | 严格取顶点数最少的反例；生成树叶点的所有非树关联边逐次删去，再删去叶点，保不变量而减少顶点。 |
+| [Additional 10](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-11) | 2 | `229001-levin4-graph23-reading-face-range`（整复） | 在固定平面嵌入中取生成森林：有 $v-c$ 边及一面；放回其余 $e-v+c$ 边，各增加一面，故 $v-e+f=c+1$。两个分量给3；$k$ 个分量给 $k+1$。无需把嵌套分量的外面视为同一个。 |
+| [Additional 11](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-12) | 1 | `229001-levin4-graph21-preview-four-graphs` G1 第（4）问（整复） | 实际旧题同一 Petersen 图，已按两个五圈、对应连边证明围长5；假设平面时 $v=10,e=15,f=7$，需要至少35条面边侧却只有30，完整回答。 |
+| [Additional 12](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-13) | 1 | `229001-levin4-graph23-add-12` | 未加 $v\ge3$ 的原句有两个小图反例；另证 $v\ge3$ 时含非连通情形。旧 `229001-exam-2024f-f-16` 的连通面边侧证只局部复用，不替代原句审校。 |
+| [Additional 13](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-14) | 1 | `229001-exam-2023f-f-07`（整复） | 原章节的图有至少一个顶点。任选一个连通分量，真旧证给出其中有度不超过5的顶点；该点在全图的度没有变。 |
+| [Additional 14](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exr-grotzsch-nonplanar) | 1 | `229001-levin4-graph23-add-14` | 第一幅图独立重述为11点20边的边规则，证明围长4及无桥，用假设的11面与40次边侧矛盾。 |
+| [Additional 15](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-16) | 2 | `229001-levin4-graph23-add-15` | 第二幅图只加五条内圈边，出现三角形，25边时按三边界计数不出矛盾；删内圈边得已证非平面子图。 |
+
+本批8个正式原号、10个可答目标；5新（6目标）及3整复（4目标）。结合此前的 Preview/Reading、两个正文 Investigate、双版本 Practice 与 Additional 1–7，本节29个客观原位、84个题内目标已对账，共14新记录、13组全复用（工作纸三个原位合入一个新记录，双版本Practice不重复计原号）。个人开放提问另列；这不是全书覆盖。
