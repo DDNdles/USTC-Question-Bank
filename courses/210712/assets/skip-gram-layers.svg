@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="250" viewBox="0 0 700 250" role="img"><title>Full softmax skip-gram: V inputs, N embedding coordinates, V context classes</title><rect width="700" height="250" fill="white"/>
+<rect x="21" y="64" width="168" height="126" rx="11" fill="#edf4fa" stroke="#476580" stroke-width="2"/>
+<text x="105" y="94" font-size="15" font-family="sans-serif" text-anchor="middle" fill="#203244">CENTER WORD</text>
+<text x="105" y="131" font-size="21" font-family="sans-serif" text-anchor="middle" fill="#203244">one-hot x</text>
+<text x="105" y="166" font-size="15" font-family="sans-serif" text-anchor="middle" fill="#203244">V inputs</text>
+<rect x="265" y="64" width="168" height="126" rx="11" fill="#edf4fa" stroke="#476580" stroke-width="2"/>
+<text x="349" y="94" font-size="15" font-family="sans-serif" text-anchor="middle" fill="#203244">EMBEDDING</text>
+<text x="349" y="131" font-size="21" font-family="sans-serif" text-anchor="middle" fill="#203244">h = Wᵀx</text>
+<text x="349" y="166" font-size="15" font-family="sans-serif" text-anchor="middle" fill="#203244">N coordinates</text>
+<rect x="509" y="64" width="168" height="126" rx="11" fill="#edf4fa" stroke="#476580" stroke-width="2"/>
+<text x="593" y="94" font-size="15" font-family="sans-serif" text-anchor="middle" fill="#203244">CONTEXT WORD</text>
+<text x="593" y="131" font-size="21" font-family="sans-serif" text-anchor="middle" fill="#203244">softmax(Uᵀh)</text>
+<text x="593" y="166" font-size="15" font-family="sans-serif" text-anchor="middle" fill="#203244">V probabilities</text>
+<path d="M192 126 h65 m-8 -5 l9 5 -9 5" fill="none" stroke="#1b6694" stroke-width="2.5"/>
+<text x="228" y="112" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#203244">W: V × N</text>
+<path d="M436 126 h65 m-8 -5 l9 5 -9 5" fill="none" stroke="#1b6694" stroke-width="2.5"/>
+<text x="472" y="112" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#203244">U: N × V</text>
+<text x="350" y="220" font-size="15" font-family="sans-serif" text-anchor="middle" fill="#203244">One context prediction per center–context training pair</text>
+</svg>
