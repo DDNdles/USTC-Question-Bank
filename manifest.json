@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 140,
-    "questions": 35317,
+    "courses": 141,
+    "questions": 35329,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 13919
+      "ai": 13931
     }
   },
   "courses": [
@@ -4361,6 +4361,33 @@
         "questions": "062d0daf14e210c49f5fd8ddd9c294fd4f3cd56fe6869f3aa916153ebb33b171",
         "taxonomy": "2e989ac20f4ea61c9f586bfbf114c6cadce44940b5f9d5542409e573565eff7f",
         "meta": "3e33aaa67be5f77d355a4420172f8713e3740975192e580e9780a97c5df84df7"
+      }
+    },
+    {
+      "code": "003154",
+      "name": "物理化学I",
+      "name_en": "Physical Chemistry I",
+      "department": "化学物理系",
+      "category": "professional",
+      "total": 12,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 12
+      },
+      "exam_years": [
+        2024
+      ],
+      "paths": {
+        "questions": "courses/003154/questions.jsonl",
+        "taxonomy": "courses/003154/taxonomy.json",
+        "meta": "courses/003154/meta.json"
+      },
+      "sha256": {
+        "questions": "38b8daa9c71af53c8b407bfcd26d965bd382675d8cc29baa50fde8ac3d3183fe",
+        "taxonomy": "e07bdf5cfac30cf322143e9514ce7ebc764eb893cb601e54a2f0622d8435a0a3",
+        "meta": "c2f1361a4328a4f7066f321646345244e1d2088b4ac4119f6e04558a475aa52b"
       }
     }
   ]
