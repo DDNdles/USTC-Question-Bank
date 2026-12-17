@@ -7,25 +7,25 @@
   "category": "common",
   "description": "中国科学技术大学《线性代数(A2)》（课号 MATH1005）结构化题库，收录 2014–2026 学年共 14 套期中/期末真题 166 题，覆盖 32 个二级知识点，其中 118 题附原卷参考答案与评分标准（origin=official）、48 题由模型独立推导并配分步解析。",
   "stats": {
-    "total": 166,
+    "total": 153,
     "quarantined": 1,
     "taxonomy_nodes": 44,
     "by_origin": {
-      "official": 118,
+      "official": 108,
       "community": 0,
-      "ai": 48
+      "ai": 45
     },
     "by_type": {
-      "blank": 37,
+      "blank": 31,
       "multi": 1,
-      "proof": 53,
-      "solve": 75
+      "proof": 51,
+      "solve": 70
     },
     "by_difficulty": {
       "1": 2,
-      "2": 20,
-      "3": 84,
-      "4": 49,
+      "2": 19,
+      "3": 77,
+      "4": 44,
       "5": 11
     },
     "exam_years": [
@@ -42,7 +42,7 @@
   "batches": [
     {
       "id": "laa2_exams",
-      "count": 166,
+      "count": 153,
       "rights": "third_party_exam",
       "description": "2014–2026 学年 14 套线性代数(A2)期中/期末真题（166 题）"
     }
@@ -57,7 +57,7 @@
     "taxonomy": "courses/MATH1005/taxonomy.json"
   },
   "sha256": {
-    "questions": "db4bdd3d38ce6556a29b57b9b547a15209ab2630baa0ab523635da24d0bca296",
+    "questions": "f35ad3818afd05fd64d57e82bc7abb0ee852fbef923fd4bdab26231f48da0ae5",
     "taxonomy": "90711d7c43a16a0da93019f8ab6e30b18bb4ca2f6d03171b3fb6bdcd8e0e1797"
   }
 }

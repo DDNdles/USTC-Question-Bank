@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 137,
-    "questions": 34759,
+    "questions": 34746,
     "quarantined": 336,
     "by_origin": {
-      "official": 15574,
+      "official": 15537,
       "community": 3848,
-      "ai": 15337
+      "ai": 15361
     }
   },
   "courses": [
@@ -364,9 +364,9 @@
       "total": 464,
       "quarantined": 3,
       "by_origin": {
-        "official": 297,
+        "official": 276,
         "community": 33,
-        "ai": 134
+        "ai": 155
       },
       "exam_years": [
         2003,
@@ -397,9 +397,9 @@
         "meta": "courses/STAT2002/meta.json"
       },
       "sha256": {
-        "questions": "7b4ef7897f4316a929437f4f22101a37a1544ea63584f48cfbd4ab59654f9b00",
+        "questions": "e91101a7f44a3e361d409d5cc0e1b98a5add709d11ddfee32fec6d8337878a99",
         "taxonomy": "667d86c6930d39052c519697d4dbf924e5b9456d4565b45c61ca6fbfebbcfe44",
-        "meta": "825c5464f871ba6e2bab8477d814f3dd57f230a3ca68cf84675f5bcce765aaa7"
+        "meta": "7ac4a6e05f270d8aa449893d04ea781d3269ddb4e8c62b6f68c6315bfbcb89e8"
       }
     },
     {
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 1,
       "by_origin": {
-        "official": 404,
+        "official": 398,
         "community": 14,
-        "ai": 94
+        "ai": 100
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "7515196a02e9737e76edfbe9ebba44562f91a12ebd9f5f9ce95b2515633bde93",
+        "questions": "0da85d089ab078d43aeccb6bb83fc97c48bde7996fe33bb987d8bd4adef3c1f0",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "aebd61ec54aaa944725abf79ff37436f8308f72fd638ce368d04122443a288a5"
+        "meta": "db773ad6bacd8c19e4a2ea73f8234eaaa57f7c8443c33f97f09eb65bbd211272"
       }
     },
     {
@@ -716,12 +716,12 @@
       "name_en": "Linear Algebra (A2)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 166,
+      "total": 153,
       "quarantined": 1,
       "by_origin": {
-        "official": 118,
+        "official": 108,
         "community": 0,
-        "ai": 48
+        "ai": 45
       },
       "exam_years": [
         2014,
@@ -739,9 +739,9 @@
         "meta": "courses/MATH1005/meta.json"
       },
       "sha256": {
-        "questions": "db4bdd3d38ce6556a29b57b9b547a15209ab2630baa0ab523635da24d0bca296",
+        "questions": "f35ad3818afd05fd64d57e82bc7abb0ee852fbef923fd4bdab26231f48da0ae5",
         "taxonomy": "90711d7c43a16a0da93019f8ab6e30b18bb4ca2f6d03171b3fb6bdcd8e0e1797",
-        "meta": "55d3c2c8e44fb8bb2e7e5b0f0c8bb0d126874eb04524e5e194adda0f886cceab"
+        "meta": "ef8a75b515ed3063a156c2ed51074cc218e46c17957dabf6bc7fe0a0c193ec38"
       }
     },
     {
