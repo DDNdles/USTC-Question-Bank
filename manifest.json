@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 132,
-    "questions": 34547,
+    "courses": 133,
+    "questions": 34556,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12635
+      "ai": 12644
     }
   },
   "courses": [
@@ -4104,6 +4104,31 @@
         "questions": "31b7aabf5fc34451a10f859c06f841386128d78b3b4b51c4b5de02d6744a5934",
         "taxonomy": "1c57df820b0dd17b591fbed262d736a40d584bd51d71fe5f334add4742bd144d",
         "meta": "a5377eb94c65448a1c3d7317ec9e48100e76fc2c62036e865dc4a1142dd4d70c"
+      }
+    },
+    {
+      "code": "EE3003",
+      "name": "微波技术基础",
+      "name_en": "Fundamentals of Microwave Technology",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 9,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 9
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/EE3003/questions.jsonl",
+        "taxonomy": "courses/EE3003/taxonomy.json",
+        "meta": "courses/EE3003/meta.json"
+      },
+      "sha256": {
+        "questions": "b3e24073724297acda1801823990d6f0f186c02b1c08c05b9e88e9273be891ad",
+        "taxonomy": "481648f6da7bf1e327c04c5dc7c9b87f4c7a8abc959641c2c37a83180fbe2e83",
+        "meta": "5e271027e95b08d6bf916de4eb15813def691fbceeb3ca6c515627dc734b6ddb"
       }
     }
   ]

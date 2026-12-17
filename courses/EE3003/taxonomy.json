@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "course_code": "EE3003",
+  "nodes": [
+    {
+      "id": "mw.tl",
+      "parent_id": null,
+      "level": 1,
+      "name": "传输线与反射",
+      "chapter_ref": null
+    },
+    {
+      "id": "mw.wg",
+      "parent_id": null,
+      "level": 1,
+      "name": "波导模式与截止",
+      "chapter_ref": null
+    },
+    {
+      "id": "mw.loss",
+      "parent_id": null,
+      "level": 1,
+      "name": "损耗与储能",
+      "chapter_ref": null
+    },
+    {
+      "id": "mw.net",
+      "parent_id": null,
+      "level": 1,
+      "name": "无源网络与散射参数",
+      "chapter_ref": null
+    }
+  ]
+}

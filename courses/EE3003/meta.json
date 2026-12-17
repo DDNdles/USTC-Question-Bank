@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "EE3003",
+  "name": "微波技术基础",
+  "name_en": "Fundamentals of Microwave Technology",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "理想传输线、空心波导、分布参数、储能与二端口网络的课堂数学练习。",
+  "stats": {
+    "total": 9,
+    "quarantined": 0,
+    "taxonomy_nodes": 4,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 9
+    },
+    "by_type": {
+      "proof": 1,
+      "solve": 8
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 6,
+      "3": 3,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "microwave_fundamentals_homework_topic_variants",
+      "rights": "third_party_notes",
+      "description": "以也西书架链接的 2022 作业资料知识点为参照，独立编写的 9 道课堂变式。",
+      "count": 9
+    }
+  ],
+  "known_notes": [
+    "仅参照通用基础电路与波导知识点，未把自拟练习冒称原作业或考试真题。",
+    "每条来源说明参照的上游知识点页码；不转载原作业、数字组合、图表、答案或实验工程。",
+    "未收录涉及实际雷达应用的作业条目。课堂题仅讨论低功率实验的理想数学模型或抽象无源网络。"
+  ],
+  "files": {
+    "questions": "courses/EE3003/questions.jsonl",
+    "taxonomy": "courses/EE3003/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "b3e24073724297acda1801823990d6f0f186c02b1c08c05b9e88e9273be891ad",
+    "taxonomy": "481648f6da7bf1e327c04c5dc7c9b87f4c7a8abc959641c2c37a83180fbe2e83"
+  }
+}
