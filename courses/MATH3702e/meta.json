@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "code": "MATH3702e",
+  "name": "复分析(H)(英)",
+  "name_en": "Honors Complex Analysis (English)",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学英语授课荣誉复分析。教师教学记录给出的正式班号为 MATH3702e.01，区别于普通复分析 MATH3008 和中文荣誉课 001701。",
+  "batches": [
+    {
+      "id": "honors_en_2026s_mid",
+      "rights": "third_party_exam",
+      "description": "2026英语荣誉卷期中公开题面仅 p.1，附页 p.2–5 不作题源；6原组9个任务，4独立新增、2份核验完整复用。",
+      "count": 4
+    },
+    {
+      "id": "honors_en_2026s_final",
+      "rights": "third_party_exam",
+      "description": "2026春英语荣誉卷期末公开题面两页，6原组14个任务，6独立新增。",
+      "count": 6
+    }
+  ],
+  "known_notes": [
+    "上游也西按 MATH3008 索引两条下载，哈希与标题准确匹配英文荣誉卷；按师资班档及卷面英文标记校正归属，未迁移或改写普通题库。",
+    "供查源识别的公开版不冒称经教务认证的原扫描；题面未印出确切考试日。独立推导，不转载附件答案。"
+  ],
+  "stats": {
+    "total": 10,
+    "quarantined": 0,
+    "taxonomy_nodes": 6,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 10
+    },
+    "by_type": {
+      "solve": 10
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 7,
+      "5": 3
+    },
+    "exam_years": [
+      2026
+    ]
+  },
+  "files": {
+    "questions": "courses/MATH3702e/questions.jsonl",
+    "taxonomy": "courses/MATH3702e/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "6b14e1f00c85ab9094e6f3263e0e0c286ad58731d15684b3e5643759e33f3163",
+    "taxonomy": "371dcc2eb781425ff5e403cca41d875865389856ae0e0572f08dd0ed49d2327f"
+  }
+}

@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 143,
-    "questions": 35412,
+    "courses": 144,
+    "questions": 35422,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 14014
+      "ai": 14024
     }
   },
   "courses": [
@@ -4446,6 +4446,33 @@
         "questions": "cf13dd928a53036e49a0265634f149173c99ae790a4fac270e0bb04becb056eb",
         "taxonomy": "78a967db81c84771d68066fe54c5b71bca1446fbab2b93fb853f722cdd73114c",
         "meta": "9380b0e13cdbadc2a233c65a7955100a7b7398aaad8b1775569319cd3b19b0d2"
+      }
+    },
+    {
+      "code": "MATH3702e",
+      "name": "复分析(H)(英)",
+      "name_en": "Honors Complex Analysis (English)",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 10,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 10
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/MATH3702e/questions.jsonl",
+        "taxonomy": "courses/MATH3702e/taxonomy.json",
+        "meta": "courses/MATH3702e/meta.json"
+      },
+      "sha256": {
+        "questions": "6b14e1f00c85ab9094e6f3263e0e0c286ad58731d15684b3e5643759e33f3163",
+        "taxonomy": "371dcc2eb781425ff5e403cca41d875865389856ae0e0572f08dd0ed49d2327f",
+        "meta": "5c6d96b4f8cdf49d9bdf9897ffe2197274a2f6a1037c2e898413aea19739c400"
       }
     }
   ]
