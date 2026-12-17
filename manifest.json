@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34809,
+    "questions": 34855,
     "quarantined": 295,
     "by_origin": {
       "official": 17157,
       "community": 3520,
-      "ai": 14132
+      "ai": 14178
     }
   },
   "courses": [
@@ -3744,12 +3744,12 @@
       "name_en": "Differential Geometry (H)",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 51,
+      "total": 66,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 51
+        "ai": 66
       },
       "exam_years": [
         2017,
@@ -3765,9 +3765,9 @@
         "meta": "courses/001705/meta.json"
       },
       "sha256": {
-        "questions": "dd8aeedb197d96e3e0579e42eb0f6351ed5b6558710fb98f62e66a3bf29cd8fc",
+        "questions": "484a7764278bd39519869ddca8184c8e7e9577775044136c92979dbed5290207",
         "taxonomy": "f5dea983327c1aefd365f5b84bc4b1f879e05a861a5744fd277c199d83f6e026",
-        "meta": "c1aaa793fab3322347b195df27155335ebfba206866a8b7cdd3f5b9d4bc43a33"
+        "meta": "ecc9248ec72cde1b1324c5ef187c4e032f7044c9e6ffabbbd7a53e7c8787f8e1"
       }
     },
     {
@@ -3834,14 +3834,19 @@
       "name_en": "Functional Analysis (H)",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 3,
+      "total": 34,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 3
+        "ai": 34
       },
       "exam_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
         2025
       ],
       "paths": {
@@ -3850,9 +3855,9 @@
         "meta": "courses/001706/meta.json"
       },
       "sha256": {
-        "questions": "39d6d75e69ee154c0abe7b245d5e602216bc0c7675de28f945deec1a9ca99372",
+        "questions": "e45c9d013f0d318c833d3c0e497b05979a56a57e638b8a7dabac00ad21bbef9f",
         "taxonomy": "f3378e437ebb87a18a61397a3133021e2ed5dc59b3f266b51fd47107f8c312d3",
-        "meta": "f9551c553d1773f0225442946863d6b3f0736066be46796f61a8f742b1dd5edb"
+        "meta": "38c23bcc440cedf47863bcbe1be47a88e3c6456125bb54bd81d77c9019963d4f"
       }
     },
     {
