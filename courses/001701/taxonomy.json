@@ -36,6 +36,20 @@
       "level": 1,
       "parent_id": null,
       "chapter_ref": null
+    },
+    {
+      "id": "complexh.series",
+      "name": "幂级数、Laurent 级数与一致收敛",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
+    },
+    {
+      "id": "complexh.conformal",
+      "name": "圆盘、半平面和一般共形映射",
+      "level": 1,
+      "parent_id": null,
+      "chapter_ref": null
     }
   ]
 }

@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 139,
-    "questions": 35250,
+    "questions": 35262,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 13852
+      "ai": 13864
     }
   },
   "courses": [
@@ -4311,14 +4311,16 @@
       "name_en": "Honors Complex Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 5,
+      "total": 17,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 5
+        "ai": 17
       },
       "exam_years": [
+        2015,
+        2016,
         2019
       ],
       "paths": {
@@ -4327,9 +4329,9 @@
         "meta": "courses/001701/meta.json"
       },
       "sha256": {
-        "questions": "b4055dbb7415abf90de9c87e89f824d185252d7043b073ce072c1accf132af84",
-        "taxonomy": "7adcebfa5d965817dadbae76b3568fd123d9785ad0aa8edd63f0541c6bf0b757",
-        "meta": "123657cef521ccb36c390756841a290306d217cbb090433b0d455180e7ead221"
+        "questions": "c66fe814280acab645a045af86b2ec8b09f7d99c8d8c5c404e76ed390d6b2154",
+        "taxonomy": "0fa7fa479133b910b6684c86cdff16df0499befceaa8b263adab5ac0b4f12490",
+        "meta": "e8b7475a5fa49b3e112e7b1d290b7a498fc7edd717f4d9ed007deb7bd4bfd185"
       }
     }
   ]
