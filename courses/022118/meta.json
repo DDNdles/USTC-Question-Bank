@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "022118",
+  "name": "固体物理B",
+  "name_en": "Solid State Physics B",
+  "department": "物理学院",
+  "category": "professional",
+  "description": "固体物理 B 的期末回忆题选编，涉及晶体结构、衍射、晶格振动、热性质及能带。",
+  "stats": {
+    "total": 19,
+    "quarantined": 0,
+    "taxonomy_nodes": 4,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 19
+    },
+    "by_type": {
+      "solve": 19
+    },
+    "by_difficulty": {
+      "1": 3,
+      "2": 9,
+      "3": 4,
+      "4": 3,
+      "5": 0
+    },
+    "exam_years": [
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "solid_b_2026s_final_recollection",
+      "rights": "third_party_exam",
+      "description": "2026 春郑奇靖班期末回忆整理。材料列 16 道简答、3 道大题，正式卷简答题数和顺序未经核实。",
+      "count": 19
+    }
+  ],
+  "known_notes": [
+    "来源第 2 页明确注明为回忆整理，且称实际简答 15 道而记录了 16 道，顺序也不同；以整理稿题次索引，不当作原卷或正式评分依据。",
+    "独立归入固体物理 B（022118），不并入固体物理 A（002001）。第 2(1) 的一般一维单原子链色散与 002001-exam-2026s-f-07 重合，未重录。",
+    "凡回忆材料未充分给定数值或物理假设，题解仅给条件化结论，未补猜原卷条件或实验数据。"
+  ],
+  "files": {
+    "questions": "courses/022118/questions.jsonl",
+    "taxonomy": "courses/022118/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "0b63473b71768579a36dfb265c946378a0c234b8a1944976789f7e3008fa333c",
+    "taxonomy": "e031f379f360e616941c409044debe30b4377e5d4690368b658a0fca949b34ea"
+  }
+}

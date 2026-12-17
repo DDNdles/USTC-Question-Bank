@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "course_code": "022118",
+  "nodes": [
+    {
+      "id": "ssb.cr",
+      "parent_id": null,
+      "level": 1,
+      "name": "晶体结构与衍射",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssb.ph",
+      "parent_id": null,
+      "level": 1,
+      "name": "晶格振动与热学",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssb.el",
+      "parent_id": null,
+      "level": 1,
+      "name": "电子结构与光学",
+      "chapter_ref": null
+    },
+    {
+      "id": "ssb.ap",
+      "parent_id": null,
+      "level": 1,
+      "name": "固体模型与近似",
+      "chapter_ref": null
+    }
+  ]
+}

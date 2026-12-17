@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 129,
-    "questions": 34508,
+    "courses": 130,
+    "questions": 34527,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12596
+      "ai": 12615
     }
   },
   "courses": [
@@ -4025,6 +4025,33 @@
         "questions": "6156c15a49890cdb3493b47f5b631e075920502ccaf3252dd478388fcc118b6c",
         "taxonomy": "9977d5b461fe9d39dd9596e5dae295a9c3c44be0d82a42321ef54a22baeba5cf",
         "meta": "462b08ffc914b54213a5d551b28b6be0f4f8ba60237d3f7e26a584f16f060e02"
+      }
+    },
+    {
+      "code": "022118",
+      "name": "固体物理B",
+      "name_en": "Solid State Physics B",
+      "department": "物理学院",
+      "category": "professional",
+      "total": 19,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 19
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/022118/questions.jsonl",
+        "taxonomy": "courses/022118/taxonomy.json",
+        "meta": "courses/022118/meta.json"
+      },
+      "sha256": {
+        "questions": "0b63473b71768579a36dfb265c946378a0c234b8a1944976789f7e3008fa333c",
+        "taxonomy": "e031f379f360e616941c409044debe30b4377e5d4690368b658a0fca949b34ea",
+        "meta": "54e212254d4def43604c5af8a3133b199753e26dc329cfb8668f6aa26d288a1d"
       }
     }
   ]
