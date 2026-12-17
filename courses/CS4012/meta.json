@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "code": "CS4012",
+  "name": "运筹学基础",
+  "name_en": "Fundamentals of Operations Research",
+  "department": "计算机科学与技术学院",
+  "category": "professional",
+  "description": "线性规划、运输和指派、目标规划、排队论与库存决策。",
+  "stats": {
+    "total": 14,
+    "quarantined": 0,
+    "taxonomy_nodes": 6,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 14
+    },
+    "by_type": {
+      "proof": 1,
+      "solve": 13
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 1,
+      "3": 8,
+      "4": 5,
+      "5": 0
+    },
+    "exam_years": [
+      2020,
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "or_basics_2020s_final_recollection",
+      "rights": "third_party_exam",
+      "description": "Hank Wang（RabbitWhite1）整理的 2020 春期末回忆版，原有 8 道大题，独立重述并给出解答。",
+      "count": 8
+    },
+    {
+      "id": "or_basics_2025s_final_photos",
+      "rights": "third_party_exam",
+      "description": "也西书架所列 2025 春试卷三页照片，按卷首 2024–2025 第二学期归档；第 1、2 页页脚标成 2023–2024。只计非重复的 6 组。",
+      "count": 6
+    }
+  ],
+  "known_notes": [
+    "按也西书架归入 CS4012（旧课号 011096），不同于 MATH3011 运筹学。",
+    "来源是回忆稿而不是正式原卷；上游仓库 MIT 仅涉及贡献者有权许可的原创表达和排版，不自动覆盖可能来自教师的题文。题面数据独立结构化，不附原始 PDF、图或原文。",
+    "2025 图版第 1、2 题的可核要求分别与 2020 回忆第 1、3 题重合，不再计数；第 1(1) 多出的 g 未定义。第 4 题月销售指标明确是最低值，和 2020 的贴近目标异文分别说明。",
+    "跨资料逐题状态见本课程 COVERAGE.md。"
+  ],
+  "files": {
+    "questions": "courses/CS4012/questions.jsonl",
+    "taxonomy": "courses/CS4012/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "154ebad9b7667728d082c305f3e34a2a586f45906aa370d2f507e82147898f22",
+    "taxonomy": "d473bbd52755bd71a25cc76258da23c94c2a2170b105be31be45f8e80cf2a7d9"
+  }
+}

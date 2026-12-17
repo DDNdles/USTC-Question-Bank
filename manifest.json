@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 134,
-    "questions": 34563,
+    "courses": 135,
+    "questions": 34577,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12651
+      "ai": 12665
     }
   },
   "courses": [
@@ -4156,6 +4156,34 @@
         "questions": "accd5e66cb917870913324475a532efcab741413f56c0c623be89c2911828e06",
         "taxonomy": "ebb08528c7d659eda1d8008145009158fc8cfe97debb6f731aa96d391f806b6b",
         "meta": "472facc71dbf7654f188006b435d9c3b935f3ce5c940edee6943a540ec803bc2"
+      }
+    },
+    {
+      "code": "CS4012",
+      "name": "运筹学基础",
+      "name_en": "Fundamentals of Operations Research",
+      "department": "计算机科学与技术学院",
+      "category": "professional",
+      "total": 14,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 14
+      },
+      "exam_years": [
+        2020,
+        2025
+      ],
+      "paths": {
+        "questions": "courses/CS4012/questions.jsonl",
+        "taxonomy": "courses/CS4012/taxonomy.json",
+        "meta": "courses/CS4012/meta.json"
+      },
+      "sha256": {
+        "questions": "154ebad9b7667728d082c305f3e34a2a586f45906aa370d2f507e82147898f22",
+        "taxonomy": "d473bbd52755bd71a25cc76258da23c94c2a2170b105be31be45f8e80cf2a7d9",
+        "meta": "9d93cc4b814c622abd3d2ffd0cba7726b7c436c3ae5b46f5e6149faaf6e1c8a9"
       }
     }
   ]

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "course_code": "CS4012",
+  "nodes": [
+    {
+      "id": "orb.lp",
+      "parent_id": null,
+      "level": 1,
+      "name": "线性规划与对偶",
+      "chapter_ref": null
+    },
+    {
+      "id": "orb.alloc",
+      "parent_id": null,
+      "level": 1,
+      "name": "运输与指派",
+      "chapter_ref": null
+    },
+    {
+      "id": "orb.goal",
+      "parent_id": null,
+      "level": 1,
+      "name": "目标规划与整数规划",
+      "chapter_ref": null
+    },
+    {
+      "id": "orb.queue",
+      "parent_id": null,
+      "level": 1,
+      "name": "有限容量排队",
+      "chapter_ref": null
+    },
+    {
+      "id": "orb.inv",
+      "parent_id": null,
+      "level": 1,
+      "name": "库存与数量折扣",
+      "chapter_ref": null
+    },
+    {
+      "id": "orb.game",
+      "parent_id": null,
+      "level": 1,
+      "name": "零和矩阵对策",
+      "chapter_ref": null
+    }
+  ]
+}
