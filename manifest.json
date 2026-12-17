@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 137,
-    "questions": 34768,
+    "questions": 34757,
     "quarantined": 336,
     "by_origin": {
-      "official": 15537,
-      "community": 3848,
-      "ai": 15383
+      "official": 15496,
+      "community": 3845,
+      "ai": 15416
     }
   },
   "courses": [
@@ -361,12 +361,12 @@
       "name_en": "Probability Theory and Mathematical Statistics",
       "department": "数学科学学院",
       "category": "common",
-      "total": 464,
+      "total": 465,
       "quarantined": 3,
       "by_origin": {
-        "official": 276,
-        "community": 33,
-        "ai": 155
+        "official": 260,
+        "community": 30,
+        "ai": 175
       },
       "exam_years": [
         2003,
@@ -397,9 +397,9 @@
         "meta": "courses/STAT2002/meta.json"
       },
       "sha256": {
-        "questions": "e91101a7f44a3e361d409d5cc0e1b98a5add709d11ddfee32fec6d8337878a99",
+        "questions": "74a446d40c692008ed922e3d69f8082e5f3f5cd543eabdc98a97b4849c14fecb",
         "taxonomy": "667d86c6930d39052c519697d4dbf924e5b9456d4565b45c61ca6fbfebbcfe44",
-        "meta": "7ac4a6e05f270d8aa449893d04ea781d3269ddb4e8c62b6f68c6315bfbcb89e8"
+        "meta": "903af3d74c0bcb3035540ca6b7ec1f33cbdc90662c85ebaa0f74d5f40cd76759"
       }
     },
     {
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 1,
       "by_origin": {
-        "official": 398,
+        "official": 395,
         "community": 14,
-        "ai": 100
+        "ai": 103
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "0da85d089ab078d43aeccb6bb83fc97c48bde7996fe33bb987d8bd4adef3c1f0",
+        "questions": "d69a571b76bfad4004318e66259553140085aa1eb91ba63f9c699cf775133720",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "db773ad6bacd8c19e4a2ea73f8234eaaa57f7c8443c33f97f09eb65bbd211272"
+        "meta": "5b874b3d418026e02680b94c49d8ca8f1a26c5d447cb3f7ce758696633b317b1"
       }
     },
     {
@@ -716,12 +716,12 @@
       "name_en": "Linear Algebra (A2)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 153,
+      "total": 136,
       "quarantined": 1,
       "by_origin": {
-        "official": 108,
+        "official": 86,
         "community": 0,
-        "ai": 45
+        "ai": 50
       },
       "exam_years": [
         2014,
@@ -739,9 +739,9 @@
         "meta": "courses/MATH1005/meta.json"
       },
       "sha256": {
-        "questions": "f35ad3818afd05fd64d57e82bc7abb0ee852fbef923fd4bdab26231f48da0ae5",
+        "questions": "03b50a598ea37b259237ba4b7d5afa41f504b577bd7006a352bb69134a968272",
         "taxonomy": "90711d7c43a16a0da93019f8ab6e30b18bb4ca2f6d03171b3fb6bdcd8e0e1797",
-        "meta": "ef8a75b515ed3063a156c2ed51074cc218e46c17957dabf6bc7fe0a0c193ec38"
+        "meta": "d49e96adb18d26e88a06a0459dd04c5579370a829d59bea704ee6c3dd480e885"
       }
     },
     {
@@ -4253,12 +4253,12 @@
       "name_en": "Honors Real Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 81,
+      "total": 86,
       "quarantined": 0,
       "by_origin": {
         "official": 3,
         "community": 0,
-        "ai": 78
+        "ai": 83
       },
       "exam_years": [
         2016,
@@ -4275,9 +4275,9 @@
         "meta": "courses/001702/meta.json"
       },
       "sha256": {
-        "questions": "cf62dc79cfcb7ca9e833c2530dc6d2c98aa6abf11dd45269c7f0a7f037c6e5f9",
+        "questions": "2eae9437edef2f2ed921962cda8d0f36629cc0cb12fa56e5df4ae4b6a8deaf37",
         "taxonomy": "fb24381926e1984156c3314551480b58c6f6e07753f8b37f50c877ace816a3b1",
-        "meta": "7aa27ea17e68c60aef91483c8bcf042c33003c4a0d4be2e230e5bf00ed63053a"
+        "meta": "ef33a0dfe89d7a61f06638bd3b1cfb10975ca952eb3af71e77f2c6beab235b0b"
       }
     }
   ]

@@ -52,26 +52,26 @@
     {
       "id": "realh_16s_midterm",
       "rights": "third_party_exam",
-      "description": "2016 春期中：5 原编号，独立新 3、整组复用 2。",
-      "count": 3
+      "description": "按原件题号保留本课4道完整题。另1道与普通课等价，见覆盖表。",
+      "count": 4
     },
     {
       "id": "realh_16s_final",
       "rights": "third_party_exam",
-      "description": "2016 春期末：7 原编号，独立新 5、整组复用 2。",
-      "count": 5
+      "description": "按原件题号保留本课6道完整题。另1道与普通课等价，见覆盖表。",
+      "count": 6
     },
     {
       "id": "realh_17s_midterm",
       "rights": "third_party_exam",
-      "description": "2017 春期中：8 原编号，独立新 7、整组复用 1。",
-      "count": 7
+      "description": "按原件题号保留本课8道完整题。",
+      "count": 8
     },
     {
       "id": "realh_25s_midterm",
       "rights": "third_party_exam",
-      "description": "2025 春期中回忆：9 原编号，独立新 7、整组复用 2。",
-      "count": 7
+      "description": "按原件题号保留本课9道完整题。",
+      "count": 9
     }
   ],
   "known_notes": [
@@ -83,22 +83,22 @@
     "2016 两份是包含完整试题的公开参考解答，飞絮期中两页排版同题；2019 飞絮期中与公开原件字节同一。2025 春期中明确为回忆，不当正式原卷。"
   ],
   "stats": {
-    "total": 81,
+    "total": 86,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 3,
       "community": 0,
-      "ai": 78
+      "ai": 83
     },
     "by_type": {
-      "proof": 49,
-      "solve": 32
+      "proof": 51,
+      "solve": 35
     },
     "by_difficulty": {
       "1": 0,
       "2": 0,
-      "3": 51,
+      "3": 56,
       "4": 30,
       "5": 0
     },
@@ -117,7 +117,7 @@
     "taxonomy": "courses/001702/taxonomy.json"
   },
   "sha256": {
-    "questions": "cf62dc79cfcb7ca9e833c2530dc6d2c98aa6abf11dd45269c7f0a7f037c6e5f9",
+    "questions": "2eae9437edef2f2ed921962cda8d0f36629cc0cb12fa56e5df4ae4b6a8deaf37",
     "taxonomy": "fb24381926e1984156c3314551480b58c6f6e07753f8b37f50c877ace816a3b1"
   }
 }

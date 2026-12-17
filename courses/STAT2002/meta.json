@@ -7,24 +7,24 @@
   "category": "common",
   "description": "中国科学技术大学《概率论与数理统计》（课号 STAT2002）结构化题库，收录 2002–2026 学年共 36 套期末与期中真题 431 题，覆盖 39 个二级知识点，其中 327 题附原卷/合集参考答案（origin=official），104 题由模型独立求解并配分步解析。",
   "stats": {
-    "total": 464,
+    "total": 465,
     "quarantined": 3,
     "taxonomy_nodes": 48,
     "by_origin": {
-      "official": 276,
-      "community": 33,
-      "ai": 155
+      "official": 260,
+      "community": 30,
+      "ai": 175
     },
     "by_type": {
       "blank": 132,
       "multi": 2,
-      "single": 125,
+      "single": 126,
       "solve": 205
     },
     "by_difficulty": {
       "1": 10,
       "2": 85,
-      "3": 208,
+      "3": 209,
       "4": 142,
       "5": 19
     },
@@ -55,7 +55,7 @@
   "batches": [
     {
       "id": "stat1_exams",
-      "count": 464,
+      "count": 465,
       "rights": "third_party_exam",
       "description": "2002–2026 学年共 39 套《概率论与数理统计》期中/期末真题"
     }
@@ -71,7 +71,7 @@
     "taxonomy": "courses/STAT2002/taxonomy.json"
   },
   "sha256": {
-    "questions": "e91101a7f44a3e361d409d5cc0e1b98a5add709d11ddfee32fec6d8337878a99",
+    "questions": "74a446d40c692008ed922e3d69f8082e5f3f5cd543eabdc98a97b4849c14fecb",
     "taxonomy": "667d86c6930d39052c519697d4dbf924e5b9456d4565b45c61ca6fbfebbcfe44"
   }
 }
