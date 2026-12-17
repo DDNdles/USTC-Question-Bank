@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "022063",
+  "name": "热力学与统计物理B",
+  "name_en": "Thermodynamics and Statistical Physics B",
+  "department": "物理学院",
+  "category": "professional",
+  "description": "热力学基本量、不可逆过程、热机循环、相平衡与气体反应。",
+  "stats": {
+    "total": 10,
+    "quarantined": 0,
+    "taxonomy_nodes": 4,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 10
+    },
+    "by_type": {
+      "solve": 10
+    },
+    "by_difficulty": {
+      "1": 2,
+      "2": 3,
+      "3": 4,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "thermostat_b_2026s_mid_recollection",
+      "rights": "third_party_exam",
+      "description": "2026 春期中回忆整理（标注 2026-04-23），核对与现库去重后 10 组。",
+      "count": 10
+    }
+  ],
+  "known_notes": [
+    "来源首面明确为回忆版，题面和数值可能与现场有出入，未当正式试卷；题次沿用整理稿。",
+    "按也西书架用课号 022063，与 022062 热力学与统计物理A 区分。第 2 题同种气体联通的熵变与 PHYS1002A-exam-2026s-quiz-04 的第 (2) 小问重合，未重复录入。",
+    "关于热源与不可逆性、杆的初温场及反应后的体积，分别标明条件缺口或给出题设不足时的结论。"
+  ],
+  "files": {
+    "questions": "courses/022063/questions.jsonl",
+    "taxonomy": "courses/022063/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "2778c57a3c58a8e798143cf22ba113248d337b4083d8c7c6e040596f88c5fa2a",
+    "taxonomy": "2a3c4145ddb2031536fa658d51ebc25e7ab022f53c3c077e27101fa892f46912"
+  }
+}
