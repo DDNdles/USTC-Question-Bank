@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 136,
-    "questions": 34747,
+    "courses": 137,
+    "questions": 34761,
     "quarantined": 300,
     "by_origin": {
       "official": 15703,
       "community": 3861,
-      "ai": 15183
+      "ai": 15197
     }
   },
   "courses": [
@@ -4245,6 +4245,33 @@
         "questions": "7da565830283e002836c7b871f19d8fa7ef66412aa8aa6145e381c6423e73465",
         "taxonomy": "9da64426db43bf5e34c3064503c58925fce7371e370b1abd8112470fb916f1eb",
         "meta": "cd9bcbe4c3628d56a216aff7e24a8d30b46290ef404de471d8b355a4e6f33b21"
+      }
+    },
+    {
+      "code": "001702",
+      "name": "实分析(H)",
+      "name_en": "Honors Real Analysis",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 14,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 14
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/001702/questions.jsonl",
+        "taxonomy": "courses/001702/taxonomy.json",
+        "meta": "courses/001702/meta.json"
+      },
+      "sha256": {
+        "questions": "2e54989ad34589dd1139fa3c9899b3bea721cd309cbcd75b800afde7a5a637c0",
+        "taxonomy": "fb24381926e1984156c3314551480b58c6f6e07753f8b37f50c877ace816a3b1",
+        "meta": "12e82da5b3bfcdfc0196f81795cd550b64094512bfc98ede85c482aefa7b467c"
       }
     }
   ]
