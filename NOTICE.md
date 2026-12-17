@@ -136,6 +136,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `001707e` 拓扑学(H)(英) | `topoh_e_2025f_final` | `third_party_exam` | [夜析课程索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001707e.json)列出的 [2025 秋期末 A 卷](https://ustcmathexam.github.io/USTC/2025topoHfinal.pdf)；卷面写 001707，[2025 秋助教课程页](https://xiaoshuo-lin.me/001707E.html)记 001707E。未见再分发许可，不转载试卷原文、扫描件及评分参考。 |
 | `001672` 分析IV | `analyse4_2023_final` | `third_party_exam` | [也西书架课程索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001672.json)收录的 [Igor Kortchemski: Analyse IV, Examen 2022–2023](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/USTC-AnalyseIV-examen-2022-2023.pdf)。独立重述数学条件和推导，未转载原始文件、法文原文或教师参考解答。 |
 | `MATH4001` 回归分析 | `regression_2016_final`、`regression_2022_midterm` | `third_party_exam` | [也西书架](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/MATH4001.json)所列数院[2016 期末](https://ustcmathexam.github.io/USTC/2016Wregression.pdf)与[2022 期中 A 卷](https://ustcmathexam.github.io/USTC/2022Sregressionmid.pdf)。仅重述数学条件，独立推导；2016 成绩表重算为汇总量，不附原卷或答案。 |
+| `001065` 计算机图形学 | `graphics_2025s_final` | `third_party_exam` | [也西书架](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001065.json)收录的 [2025 春季期末](https://ustcmathexam.github.io/USTC/2025CGfinal.pdf)。独立重述技术条件与推导，未转载试卷原文、版面或参考答案。 |
 
 ## 3. Downstream Usage Responsibility
 

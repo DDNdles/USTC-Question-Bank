@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "001065",
+  "name": "计算机图形学",
+  "name_en": "Computer Graphics",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "计算机图形学试题选编，覆盖图形流水线、几何处理、光照与物理模拟。",
+  "stats": {
+    "total": 20,
+    "quarantined": 0,
+    "taxonomy_nodes": 4,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 20
+    },
+    "by_type": {
+      "blank": 8,
+      "solve": 12
+    },
+    "by_difficulty": {
+      "1": 7,
+      "2": 6,
+      "3": 6,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "graphics_2025s_final",
+      "rights": "third_party_exam",
+      "description": "也西书架收录的 2024–2025 学年春季期末，客观知识与技术问答共 20 题。",
+      "count": 20
+    }
+  ],
+  "known_notes": [
+    "按也西书架课程号 001065 归档；题目用独立表述，未附原卷或答案。",
+    "卷末课程体会与意见题不属于可统一核验的技术题，未收录。"
+  ],
+  "files": {
+    "questions": "courses/001065/questions.jsonl",
+    "taxonomy": "courses/001065/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "e94642a0d477d5924da7c36008053113e11c0b8681f71c2b4635bb3173bb22cc",
+    "taxonomy": "b6ad332553011f37a75d856a548f394f497d8930e41f2091dc151fa0aa3988c6"
+  }
+}

@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 125,
-    "questions": 34458,
+    "courses": 126,
+    "questions": 34478,
     "quarantined": 163,
     "by_origin": {
       "official": 19804,
       "community": 2108,
-      "ai": 12546
+      "ai": 12566
     }
   },
   "courses": [
@@ -3916,6 +3916,33 @@
         "questions": "df50ccbeb5bc14a969513f336a9765f08c36b5c6fa0ba4a4d0ce6f0391e8d609",
         "taxonomy": "b40afbc0b7f46d329c825fef72f988b83cde322be06a879aa415ec973ccd298b",
         "meta": "6749c1f36d7d0df474dcd5c5a1b9cba38c124938db8dc3d39cede388488fbc9b"
+      }
+    },
+    {
+      "code": "001065",
+      "name": "计算机图形学",
+      "name_en": "Computer Graphics",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 20,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 20
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/001065/questions.jsonl",
+        "taxonomy": "courses/001065/taxonomy.json",
+        "meta": "courses/001065/meta.json"
+      },
+      "sha256": {
+        "questions": "e94642a0d477d5924da7c36008053113e11c0b8681f71c2b4635bb3173bb22cc",
+        "taxonomy": "b6ad332553011f37a75d856a548f394f497d8930e41f2091dc151fa0aa3988c6",
+        "meta": "660d48fe5c102665775dfce843c35aa2fbc5ec35ed9560ce7f4cf970f9dc3194"
       }
     }
   ]

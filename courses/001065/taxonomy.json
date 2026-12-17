@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001065",
+  "nodes": [
+    {
+      "id": "cg.gl",
+      "parent_id": null,
+      "level": 1,
+      "name": "编程与图形流水线",
+      "chapter_ref": null
+    },
+    {
+      "id": "cg.geo",
+      "parent_id": null,
+      "level": 1,
+      "name": "几何变换与网格",
+      "chapter_ref": null
+    },
+    {
+      "id": "cg.render",
+      "parent_id": null,
+      "level": 1,
+      "name": "光栅化与光照",
+      "chapter_ref": null
+    },
+    {
+      "id": "cg.sim",
+      "parent_id": null,
+      "level": 1,
+      "name": "物理模拟与方程",
+      "chapter_ref": null
+    }
+  ]
+}
