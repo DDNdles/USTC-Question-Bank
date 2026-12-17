@@ -160,3 +160,52 @@
 | PSet10-2 | 2 | 1 | `MATH3002-wang18s-pset10-2-q02` | 实函数的参数导数及 f=0 位置定义，顺带注明复值需取实部。 |
 | PSet10-2 | 3 | 1 | `MATH3002-wang18s-pset10-2-q03` | q<0 的逆 Hölder、p 次幂相加不等式，以及中项为绝对值和的 Lᵖ 拟范数的双边界全保留。 |
 | PSet10-2 | 4 | 1 | `MATH3002-wang18s-pset10-2-q04` | (i)高清确是 p→p₀⁻ 左极限，(ii)–(iv)附有限测度常数、嵌入逆否与乘积界。 |
+
+## 王作勤 2018 春普通实分析｜第11–14周作业
+
+七张教师公开手写作业各1页，共 **28 个原编号必做题和第13–1页尾 2 道独立选做**，本批 30 组均独立作答，没有整组重复。教师课程索引在该段只发布 PSet12-1，**未见 PSet12-2**，故不猜题、不声称覆盖它。
+
+11-2 第4题 (i) 阅读教材，(ii) 要求证明；14-2 第4题 (i) 阅读讲义，(ii) 要求另证。两处阅读只在所属原号登记，不另计题。作业日期并非考试日期；不转载扫描、题本版面或讲义。补充读法来自教师公开讲义 [Lec24 pp. 2、4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec24.pdf#page=2)、[Lec25 p. 4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec25.pdf#page=4)、[Lec27 p. 6](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec27.pdf#page=6)。
+
+| 作业 | 原稿 Due | 页数 | PDF SHA-256 |
+| --- | --- | ---: | --- |
+| [PSet11-1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet11-1.pdf) | 5月21日课前 | 1 | `9f6ba28631dc05fdba4fd6826cf516cb7f1ad1c457816d386edade37c38aa1ea` |
+| [PSet11-2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet11-2.pdf) | 5月21日课前 | 1 | `29af58260ba6244c5ac8b06e43da7b9ef2b851a3b6c4adb2ba44b3bde0288e04` |
+| [PSet12-1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet12-1.pdf) | 5月28日课前 | 1 | `9284a5f843614c778ba96fb1603b68b09cc40daa6970838aeaac2db1ac83b5a4` |
+| [PSet13-1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet13-1.pdf) | 6月4日课前 | 1 | `47defe0c4dfca29138ed5ac596cb04a3176cac930fcdca1ded23a2f302b71087` |
+| [PSet13-2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet13-2.pdf) | 6月4日课前 | 1 | `ad2870d8aee224a87ec32ad52b34d59ede128fcaf01ca6aa1cddec07bd687b8c` |
+| [PSet14-1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet14-1.pdf) | 6月11日课前 | 1 | `793ba25716ef8677a0979aaff620179af21d5dc259e49ee752f2753dfda19cb0` |
+| [PSet14-2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet14-2.pdf) | 6月11日课前 | 1 | `01cf84aaa47016363e3b9ed9b6f92354503503912f167971dafd02ca811dd435` |
+
+| 作业 | 原编号 | PDF 页 | 独立题／整复 | 逐号说明 |
+| --- | --- | ---: | --- | --- |
+| PSet11-1 | 1 | 1 | `MATH3002-wang18s-pset11-1-q01` | 低高阶空间的和、交及插值不等式；含 r=∞ 的边界。 |
+| PSet11-1 | 2 | 1 | `MATH3002-wang18s-pset11-1-q02` | 有界、无界本质上确界分支分别处理。 |
+| PSet11-1 | 3 | 1 | `MATH3002-wang18s-pset11-1-q03` | 保留几乎处处收敛与范数趋同的双向论证。 |
+| PSet11-1 | 4 | 1 | `MATH3002-wang18s-pset11-1-q04` | 有限测域上的嵌入不等于低阶范数完备；用截断反例。 |
+| PSet11-2 | 1 | 1 | `MATH3002-wang18s-pset11-2-q01` | 复内积的约定、Cauchy–Schwarz 及诱导范数。 |
+| PSet11-2 | 2 | 1 | `MATH3002-wang18s-pset11-2-q02` | (i) 可对照 MATH3004-drill-rec-03；(ii) 实／复极化反推为独立要求。 |
+| PSet11-2 | 3 | 1 | `MATH3002-wang18s-pset11-2-q03` | 连续函数空间（L² 距离）与 ℓ∞ 的非空闭凸不达距例分别证明。 |
+| PSet11-2 | 4 | 1 | `MATH3002-wang18s-pset11-2-q04` | (i) 原为阅读教材 pp. 266–271；(ii) 完全正交系的 Parseval 等式独立证明。 |
+| PSet12-1 | 1 | 1 | `MATH3002-wang18s-pset12-1-q01` | 线性泛函空间、算子范数及其范数性质。 |
+| PSet12-1 | 2 | 1 | `MATH3002-wang18s-pset12-1-q02` | 固定 g 的配对范数含 p=∞ 情形；不把它当作全部 L∞ 对偶的表示。 |
+| PSet12-1 | 3 | 1 | `MATH3002-wang18s-pset12-1-q03` | 弱收敛、依测度和点态三种结论分别给证。 |
+| PSet12-1 | 4 | 1 | `MATH3002-wang18s-pset12-1-q04` | 原尾写 p≥1；以有限区间上的固定积分泛函覆盖全部有限 p 及 ∞ 端点。 |
+| PSet13-1 | 1 | 1 | `MATH3002-wang18s-pset13-1-q01` | 分别处理有符号测度向上连续及首项值有限的向下连续。 |
+| PSet13-1 | 2 | 1 | `MATH3002-wang18s-pset13-1-q02` | 四个子问完整；Lec24 p. 2 的 signed-null 指每一可测子集值为零，非总值恰好抵消。 |
+| PSet13-1 | 3 | 1 | `MATH3002-wang18s-pset13-1-q03` | 积分换测度及 Radon–Nikodym 链式法则两问。 |
+| PSet13-1 | 4 | 1 | `MATH3002-wang18s-pset13-1-q04` | Lec24 p. 4 页末明确留证：有限有符号测度绝对连续的 ε–δ 判据。 |
+| PSet13-1 | opt1 | 1 | `MATH3002-wang18s-pset13-1-opt1` | 原页底第一条明示不要求上交：定义复测度。 |
+| PSet13-1 | opt2 | 1 | `MATH3002-wang18s-pset13-1-opt2` | 原页底第二条明示不要求上交：判断当日哪些定义和定理可推广到复测度。 |
+| PSet13-2 | 1 | 1 | `MATH3002-wang18s-pset13-2-q01` | 按 Lec25 p. 4 把球平均收敛与平均绝对振荡同时证明。 |
+| PSet13-2 | 2 | 1 | `MATH3002-wang18s-pset13-2-q02` | 中心极大的四项；(iv) 可对照 MATH3002-exam-2021-f-06，只有此子项重合。 |
+| PSet13-2 | 3 | 1 | `MATH3002-wang18s-pset13-2-q03` | 原定义仅要求小球含该点，不要求以其为中心；要得到有限个互不相交的原球。 |
+| PSet13-2 | 4 | 1 | `MATH3002-wang18s-pset13-2-q04` | 非负可测密度给 Borel 测度；局部可积与局部有限、外正则的等价。 |
+| PSet14-1 | 1 | 1 | `MATH3002-wang18s-pset14-1-q01` | 总变差四条都答，包括区间拼接可加。 |
+| PSet14-1 | 2 | 1 | `MATH3002-wang18s-pset14-1-q02` | 四 Dini 导数可测性及原式常数 3；单调跳点的有理步长逼近分左右限。 |
+| PSet14-1 | 3 | 1 | `MATH3002-wang18s-pset14-1-q03` | 和与乘积保持 AC 独立证明；零测集像可对照 MATH3002-exam-2021-f-04 第(1)问。 |
+| PSet14-1 | 4 | 1 | `MATH3002-wang18s-pset14-1-q04` | 非负非降函数的点态有限级数；尾函数导数积分由端点增量控制。 |
+| PSet14-2 | 1 | 1 | `MATH3002-wang18s-pset14-2-q01` | 一致 Lipschitz 族的上、下包络分两问保留。 |
+| PSet14-2 | 2 | 1 | `MATH3002-wang18s-pset14-2-q02` | McShane 下确界公式；空域退化单记。 |
+| PSet14-2 | 3 | 1 | `MATH3002-wang18s-pset14-2-q03` | 凸性给单调右导代表；原括号的二阶结论不假定整个邻域都可导。 |
+| PSet14-2 | 4 | 1 | `MATH3002-wang18s-pset14-2-q04` | (i) 原为阅读 Lec27 p. 6 首引理，(ii) 按要求用 Lebesgue 微分定理另证。 |
