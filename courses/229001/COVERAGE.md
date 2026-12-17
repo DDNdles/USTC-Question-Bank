@@ -567,3 +567,20 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_t
 | [Additional 16](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-17) | 2 | `229001-levin4-graph22-add-16` | 连通口径下，必选边当且仅当桥；圈图无桥，三角形接一叶恰一桥。若原图非连通则无生成树，不能混淆这一定义所指的实际存在。 |
 
 本批7个正式原号、15个可答目标；6新（14目标）加1整复（1目标）。作者网页与固定PDF的相同原号只计一次。结合此前覆盖的 Preview、客观 Reading、双版本 Practice、Additional 1–9，本节正式可答范围至此核齐：25个原号、70个核对目标，其中14新记录、11完整复用（Practice同号两版的客观选项各解，原号只算一次；个人开放提问和正文随文检查另列）。这不是全书覆盖。
+
+## Levin 4e §2.3 Planar Graphs：Preview 与 Reading
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html)及[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=149)，Preview Investigate 在PDF p.149（印页129），Worksheet 在p.150–151（印页130–131），Reading在p.157（印页137），本批数学内容一致。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、作图方法、计算与排版为改动；非代码MIT、非科大试卷，不附原图、互动代码或解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Preview · Investigate](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#sec_gt-planar-3-2) | 2 | `229001-levin4-graph23-preview-same-v-e-f` | 原两问分别给同量不同构构造，以及固定顶点边数时的连通不可能和不连通例。`229001-levin4-graph21-add-09`（1）的四点路径、三叶星是第一问的两个旧构造；平面嵌入与面数仍按此处答。 |
+| [Preview Worksheet 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#pa-gt-planar-1) | 3 | `229001-levin4-graph23-preview-worksheet`（1） | 三阶段按原五点条件作无交叉构造，计数 $(5,5,2),(5,6,3),(6,7,3)$。 |
+| [Preview Worksheet 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#pa-gt-planar-2) | 3 | `229001-levin4-graph23-preview-worksheet`（2） | 三个至少六点的连通平面例子，每个实际画法和顶点、边、面计数都给出。 |
+| [Preview Worksheet 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#pa-gt-planar-3) | 3 | `229001-levin4-graph23-preview-worksheet`（3） | 两种扩展各自的三元增量及不变量 $v-e+f=2$；`229001-hw7-14` 的连通欧拉式是局部已解，本条另给嵌入操作与独立生成树论证。 |
+| [Preview Worksheet 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#pa-gt-planar-4) | 2 | `011186-tb-12`（1）、`229001-hw7-14`（连通情形，合用整复） | 三维立方体 $k$ 维面数 $\binom3k2^{3-k}$，代 $k=0,1,2$ 依次得 $8,12,6$。将一个方形面作为外部面，平面嵌入连通，$8-12+6=2$，符合上题猜测。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#rq-gt-planar-cross) | 1 | `011040-cs-2022f-final-9-3`（整复） | 旧证明任意四点简单图都是平面图。原图的交叉不是新顶点，从上左、上右、下左、下右再回上左的四条边组成圈；把此环上的四点按这个顺序移到正方形四角，只沿四边画，就直接给出无交叉嵌入。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#rq-gt-planar-euler) | 1 | `229001-levin4-graph23-reading-face-range` | 保留原题未限定连通，可能面数6、7、8、9；给独立固定嵌入森林计数、分量边数上界与四种实现。若另要求连通则仅6。旧`229001-hw7-14`与`229001-exam-2024f-f-16`  只给所用公式或简单图边数界，不替代全值构造。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#rq-gt-planar-q) | 0 | 开放提问 | 读者自选尚有疑问的话题，无客观标准答案。 |
+
+本批7个客观原位、15个数学目标：3新记录（12目标，其中Worksheet 1–3相连合一）与2整复（3目标）。逐阶段与作图任务计目标，非按每个填空控件计，所有顶点/边/面数字仍分别写明。另1个自由提问不计。正文 [Investigate 完全图](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#sec_gt-planar-5-4)、[Investigate 正多面体](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#sec_gt-planar-6-2) 为客观数学提示，留另批；Practice 和 Additional 也不混入。
