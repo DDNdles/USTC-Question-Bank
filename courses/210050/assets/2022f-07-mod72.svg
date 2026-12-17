@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="705" height="270" viewBox="0 0 705 270"><title>Synchronous modulo-72: two decade counters</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="352" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Synchronous modulo-72: two decade counters</text>
+<rect x="26" y="51" width="267" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="159" y="74" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">Low 74160: EP=ET=1, D=0001</text>
+<path d="M293 68 H324" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="327" y="51" width="352" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="503" y="74" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">Cᴸ → NOT → LDᴸ′; output Cᴸ enables high stage</text>
+<rect x="26" y="106" width="267" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="159" y="129" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">High 74160: EP=ET=Cᴸ, D=0010</text>
+<path d="M293 123 H324" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="327" y="106" width="352" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="503" y="129" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">Cᴴ → NOT → LDᴴ′; carry out = Cᴴ</text>
+<rect x="26" y="161" width="267" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="159" y="184" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">Common CLK to both; RD′ high in run</text>
+<path d="M293 178 H324" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="327" y="161" width="352" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="503" y="184" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">(2,1) → … → (9,9) → (2,1)</text>
+<text x="353" y="252" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">Exactly two inverters. These internal BCD states are not a display of 00–71.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="315" viewBox="0 0 720 315"><title>Self-starting counter, cycle and connection list</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="360" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Six-state loop (one shared rising-edge clock)</text>
+<rect x="40" y="54" width="66" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="73" y="77" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">000</text>
+<path d="M106 71 H145" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="148" y="54" width="66" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="181" y="77" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">001</text>
+<path d="M214 71 H253" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="256" y="54" width="66" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="289" y="77" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">011</text>
+<path d="M322 71 H361" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="364" y="54" width="66" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="397" y="77" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">111</text>
+<path d="M430 71 H469" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="472" y="54" width="66" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="505" y="77" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">110</text>
+<path d="M538 71 H577" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="580" y="54" width="66" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="613" y="77" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">100</text>
+<path d="M646 71 H671 V117 H22 V71 H36" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="357" y="151" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">010 → 001; 101 → 000.</text>
+<rect x="72" y="175" width="284" height="27" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="214" y="194" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">Q₂ Q₁ OR Q₁ Q₀</text>
+<path d="M356 188 H411" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="414" y="175" width="221" height="27" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="525" y="195" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">D₂  →  positive-edge FF</text>
+<rect x="72" y="213" width="284" height="27" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="214" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">Q₁ Q₀ OR Q₂′ Q₀</text>
+<path d="M356 226 H411" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="414" y="213" width="221" height="27" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="525" y="233" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">D₁  →  positive-edge FF</text>
+<rect x="72" y="251" width="284" height="27" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="214" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOT Q₂</text>
+<path d="M356 264 H411" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="414" y="251" width="221" height="27" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="525" y="271" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">D₀  →  positive-edge FF</text>
+</svg>

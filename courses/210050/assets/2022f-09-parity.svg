@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="705" height="270" viewBox="0 0 705 270"><title>Even parity using one 4:1 selector</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="352" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Even parity using one 4:1 selector</text>
+<rect x="26" y="51" width="267" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="159" y="74" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">A,B</text>
+<path d="M293 68 H324" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="327" y="51" width="352" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="503" y="74" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">address bits A₁,A₀; select enabled LOW</text>
+<rect x="26" y="106" width="267" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="159" y="129" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOT C</text>
+<path d="M293 123 H324" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="327" y="106" width="352" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="503" y="129" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">D₀ and D₃</text>
+<rect x="26" y="161" width="267" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="159" y="184" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">C (direct)</text>
+<path d="M293 178 H324" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="327" y="161" width="352" height="34" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="503" y="184" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">D₁ and D₂; output Y = NOT(A XOR B XOR C)</text>
+<text x="353" y="252" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">The previous NAND circuit and this four-to-one selector have the same eight outputs.</text>
+</svg>
