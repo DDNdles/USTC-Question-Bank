@@ -5,41 +5,78 @@
   "name_en": "Functional Analysis (H)",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "2025 荣誉版期末选题与独立解析，涵盖积分方程、Hilbert 空间收敛以及 Banach 空间直和。",
+  "description": "荣誉版公开期末题与独立解析。含 2016—2021 秋及 2025 期末的逐题源对账；既有跨课程同题映射，不合并普通班课号。",
   "batches": [
     {
       "id": "fah_2025_final",
       "rights": "third_party_exam",
-      "description": "夜析课程索引列出的 2025 泛函分析荣誉版期末",
-      "count": 3
+      "description": "索引的 2025 泛函分析荣誉版期末；同课5条（含原3条），第VI复用2016秋同题；卷头未直接标学期。",
+      "count": 5
+    },
+    {
+      "id": "fah_2017f_final",
+      "rights": "third_party_exam",
+      "description": "2017 秋期末整理件，2018-01-09；教师黄文；章俊彦整理；两组已有题干但旧解遗漏关键数学条件，保留字面并重解。",
+      "count": 2
+    },
+    {
+      "id": "fah_2018f_final",
+      "rights": "third_party_exam",
+      "description": "2018 秋期末整理件，2019-01-15；教师黄文；章俊彦整理",
+      "count": 7
+    },
+    {
+      "id": "fah_2019f_final",
+      "rights": "third_party_exam",
+      "description": "2019 秋期末整理件，2020-01-06；教师黄文；章俊彦整理；第III组精确复用2018秋第IV组。",
+      "count": 6
+    },
+    {
+      "id": "fah_2020f_final",
+      "rights": "third_party_exam",
+      "description": "2020 秋期末整理件，2021-03-07；教师黄文；叶子恺整理、章俊彦录入",
+      "count": 7
+    },
+    {
+      "id": "fah_2021f_final",
+      "rights": "third_party_exam",
+      "description": "2021 秋期末，卷头未给实际日期；教师黄文",
+      "count": 7
     }
   ],
   "known_notes": [
     "本卷与 MATH3004 普通版 2025 期末卷不同；不合并课号。",
     "卷首未直接标学期；原第四题次问未限定直和性质，本条分别讨论。",
     "不转载原卷、扫描件、图或既有解答。",
-    "为避免与 MATH3004 重录，仅选一、二、四题；第三题与普通版旧题高度相近，五、六题已有等价题。"
+    "全部七份公开期末的 48 个原大题有覆盖映射；2016 秋原卷和 2017 秋可用旧解存于 MATH3004，但不合并课号。有关缺字、反例及交叉复用见 COVERAGE.md。",
+    "2025 卷第 III、V 新解；第 I、II、IV 保留旧本课记录，第 VI 复用 2016 秋同题。"
   ],
   "stats": {
-    "total": 3,
+    "total": 34,
     "quarantined": 0,
     "taxonomy_nodes": 2,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 3
+      "ai": 34
     },
     "by_type": {
-      "proof": 3
+      "proof": 26,
+      "solve": 8
     },
     "by_difficulty": {
       "1": 0,
-      "2": 2,
+      "2": 6,
       "3": 0,
-      "4": 1,
-      "5": 0
+      "4": 23,
+      "5": 5
     },
     "exam_years": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
       2025
     ]
   },
@@ -48,7 +85,7 @@
     "taxonomy": "courses/001706/taxonomy.json"
   },
   "sha256": {
-    "questions": "39d6d75e69ee154c0abe7b245d5e602216bc0c7675de28f945deec1a9ca99372",
+    "questions": "e45c9d013f0d318c833d3c0e497b05979a56a57e638b8a7dabac00ad21bbef9f",
     "taxonomy": "f3378e437ebb87a18a61397a3133021e2ed5dc59b3f266b51fd47107f8c312d3"
   }
 }

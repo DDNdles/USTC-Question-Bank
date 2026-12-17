@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34995,
+    "questions": 35026,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 13597
+      "ai": 13628
     }
   },
   "courses": [
@@ -3834,14 +3834,19 @@
       "name_en": "Functional Analysis (H)",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 3,
+      "total": 34,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 3
+        "ai": 34
       },
       "exam_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
         2025
       ],
       "paths": {
@@ -3850,9 +3855,9 @@
         "meta": "courses/001706/meta.json"
       },
       "sha256": {
-        "questions": "39d6d75e69ee154c0abe7b245d5e602216bc0c7675de28f945deec1a9ca99372",
+        "questions": "e45c9d013f0d318c833d3c0e497b05979a56a57e638b8a7dabac00ad21bbef9f",
         "taxonomy": "f3378e437ebb87a18a61397a3133021e2ed5dc59b3f266b51fd47107f8c312d3",
-        "meta": "f9551c553d1773f0225442946863d6b3f0736066be46796f61a8f742b1dd5edb"
+        "meta": "38c23bcc440cedf47863bcbe1be47a88e3c6456125bb54bd81d77c9019963d4f"
       }
     },
     {
