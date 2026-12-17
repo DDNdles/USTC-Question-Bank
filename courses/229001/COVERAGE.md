@@ -455,3 +455,17 @@ Oscar Levin [第4版 §2.1 原文](https://discrete.openmathbooks.org/dmoi4/sec_
 [正文同构的一笔画问句](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#subsec-gt-intro-preview-4)与[紧接的等价说明](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#subsec-gt-intro-preview-6)均映到同一七桥题，不另计。五道预习共用的[四图数据](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#PA-gt-intro-2)改用独立邻接关系，不复制原矢量图。
 
 合计8个客观原位、35个按图或原问检查的目标；重复的“以上皆无”作为选择控件不另算一个图。另1项自由提问。3条新记录和1处完整旧解专用，Worksheet五原号同用图数据而各自完整作答。Practice 与 Additional 另批。
+
+## Levin 4e §2.1 Problems and Definitions：Practice 五个原号
+
+Oscar Levin [第4版 §2.1 Practice](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#practice_gt-intro)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西参考索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。本批不是科大真题。原题与派生严格按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、同方式共享），非代码 MIT。图中数学边与孤点改记为独立的数据表；不带原图、模板或种子代码。
+
+| 原号 | 目标数 | 对账 | 核对说明 |
+| ---: | ---: | --- | --- |
+| [1](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#ww-gt-isom-mc) | 2 | `229001-levin4-graph21-practice-01` | 将本题四图重新记顶点和边，保留孤点；选择A，并按原定A到F的顺序写出映射。下面所有候选都排查；绘图交叉非顶点。 |
+| [2](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#ww-gt-isomorphic) | 1 | `229001-levin4-graph21-practice-02` | 4图全比对，只有A与B同构，给逐边检验的双射；其他用边数、三角形区分。 |
+| [3](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#ww-gt-degree-sum) | 3 | `011040-cs-2019f-final-4-2`（整复） | 实旧证明建立 $\sum d(v)=2|E|$；三式依次为 $|E|=7\cdot4/2=14$、$8k=40$ 得 $k=5$、$4v=32$ 得 $v=8$。 |
+| [4](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#ww-gt-degseq) | 1 | `011040-cs-2019f-final-4-2`（整复） | 现有握手引理完整专用：度和 $5\cdot8+4\cdot7=68$，故边数34。若复核存在性，取 $K_9$ 删除两条不相交边即可。 |
+| [5](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#ww-gt-subgraph) | 4 | `229001-levin4-graph21-practice-05` | 四项最大值6、7、1、3；原定义P_n有n条边，诱导子图不能任意去边。 |
+
+五个原号、11个可答目标。两组图的八张原图只用于复核题设，数学边表及答案已完整，原图数不等于题数。新增3条（7个目标），完整复用2组（4个目标）。本批不含 §2.1 Additional。
