@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="286" viewBox="0 0 700 286"><title>Output characteristics in the specified high and low states</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="350" y="22" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Signed load current; two panels use different voltage scales</text>
+<path d="M61 65 V213 H298" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="175.5" y="57" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">both off</text>
+<text x="31" y="73" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#152f42">V</text>
+<path d="M61.0 213 v5" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="61.0" y="235" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#152f42">-3</text>
+<path d="M137.33333333333331 213 v5" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="137.33333333333331" y="235" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#152f42">-2</text>
+<path d="M213.66666666666666 213 v5" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="213.66666666666666" y="235" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#152f42">-1</text>
+<path d="M290.0 213 v5" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="290.0" y="235" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#152f42">0</text>
+<path d="M56 213.0 H61" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="52" y="217.0" text-anchor="end" font-family="sans-serif" font-size="11" fill="#152f42">1</text>
+<path d="M56 177.25 H61" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="52" y="181.25" text-anchor="end" font-family="sans-serif" font-size="11" fill="#152f42">2</text>
+<path d="M56 141.5 H61" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="52" y="145.5" text-anchor="end" font-family="sans-serif" font-size="11" fill="#152f42">3</text>
+<path d="M56 105.75 H61" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="52" y="109.75" text-anchor="end" font-family="sans-serif" font-size="11" fill="#152f42">4</text>
+<path d="M56 70.0 H61" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="52" y="74.0" text-anchor="end" font-family="sans-serif" font-size="11" fill="#152f42">5</text>
+<path d="M61.0 191.55 L290.0 84.30000000000001" stroke="#086b70" stroke-width="2" fill="none"/>
+<text x="175.5" y="261" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">iL (mA)</text>
+<path d="M412 63 V213 H640" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="522.0" y="57" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">one on / other leakage omitted</text>
+<text x="368" y="60" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#152f42">V</text>
+<path d="M412.0 213 v5" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="412.0" y="235" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#152f42">0</text>
+<path d="M485.3333333333333 213 v5" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="485.3333333333333" y="235" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#152f42">1</text>
+<path d="M558.6666666666666 213 v5" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="558.6666666666666" y="235" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#152f42">2</text>
+<path d="M632.0 213 v5" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="632.0" y="235" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#152f42">3</text>
+<path d="M407 213.0 H412" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="403" y="217.0" text-anchor="end" font-family="sans-serif" font-size="11" fill="#152f42">0.16</text>
+<path d="M407 164.66666666666669 H412" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="403" y="168.66666666666669" text-anchor="end" font-family="sans-serif" font-size="11" fill="#152f42">0.2</text>
+<path d="M407 116.33333333333337 H412" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="403" y="120.33333333333337" text-anchor="end" font-family="sans-serif" font-size="11" fill="#152f42">0.24</text>
+<path d="M407 68.0 H412" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="403" y="72.0" text-anchor="end" font-family="sans-serif" font-size="11" fill="#152f42">0.28</text>
+<path d="M412.0 169.40522875816995 L632.0 98.32679738562096" stroke="#086b70" stroke-width="2" fill="none"/>
+<text x="522.0" y="261" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">iL (mA)</text>
+</svg>

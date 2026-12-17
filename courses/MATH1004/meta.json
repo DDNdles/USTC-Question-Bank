@@ -5,26 +5,26 @@
   "name_en": "Linear Algebra (A1)",
   "department": "数学科学学院",
   "category": "common",
-  "description": "中国科学技术大学《线性代数(A1)》（课号 MATH1004）结构化题库，收录 2014–2026 年共 13 套期中/期末真题（含《线性代数(A)历年真题》合集 2018 春期中 B 套）171 题，覆盖 36 个二级知识点，其中 113 题附原卷参考答案（origin=official）、23 题来自公开学生整理参考解答（origin=community）、35 题由模型独立推导并配分步解析。",
+  "description": "中国科学技术大学线性代数(A1) 2014–2026年期中、期末题；按原卷大题与独立选作版本保存，注明来源及必要的题面歧义。",
   "stats": {
-    "total": 133,
+    "total": 130,
     "quarantined": 0,
     "taxonomy_nodes": 47,
     "by_origin": {
-      "official": 94,
+      "official": 91,
       "community": 10,
       "ai": 29
     },
     "by_type": {
       "blank": 27,
       "proof": 42,
-      "solve": 64
+      "solve": 61
     },
     "by_difficulty": {
       "1": 0,
       "2": 23,
-      "3": 55,
-      "4": 46,
+      "3": 54,
+      "4": 44,
       "5": 9
     },
     "exam_years": [
@@ -41,22 +41,22 @@
   "batches": [
     {
       "id": "laa1_exams",
-      "count": 133,
+      "count": 130,
       "rights": "third_party_exam",
-      "description": "2014–2026 年 13 套线性代数(A1)期中/期末真题（171 题）"
+      "description": "2014–2026年14套线性代数(A1)期中、期末题，原始171条拆录记录经对照后为130道可独立作答题。"
     }
   ],
   "known_notes": [
     "《线性代数(A)历年真题》合集中的 A 套（2013-2014 第二学期期中）、C 套（2019 期中）与 D 套（2019 期末）分别与单卷真题重复，公开版已去重仅保留单卷及合集 B 套（2017-2018 第二学期期中）。",
-    "2023 期末学生整理版答案（zyx）与 2024 期末评课社区整理解答按 origin=community 标注；2023 期末为 a/b 选做卷，两版题目分别独立入库并在 quality.note 注明选做关系。",
-    "全库仅 2014 期中第 2 题原卷缺向量组 S 定义无法确定数值，标记为 quality.quarantined=true；其余 2023–2026 期末原答案个别笔误已按正确结论订正并在 quality.note 说明。"
+    "2023期末题保留公开学生解答身份。2024期末与附有评分标准的同卷核对；题号、选作关系和数学修正见各题来源与解析。",
+    "2014期中填空第2问可直接以向量组的秩作答；第3问坐标以手写卷和合集交叉核实。第9问区别“解集作为向量组的秩”与“仿射解空间的维数”。"
   ],
   "files": {
     "questions": "courses/MATH1004/questions.jsonl",
     "taxonomy": "courses/MATH1004/taxonomy.json"
   },
   "sha256": {
-    "questions": "b4b49642320567c72b9c3e3b2868a9f1296dcf7ee6701065db8e79e939a3214b",
+    "questions": "49aeb259a53addaa5a1ef2bb002686fd3ba17c4c6fe33fee6f9018a048a84aa1",
     "taxonomy": "1ae57c0bb8bda78daef4a225c99f15a94a6cae6b46180d85273458b5f794f82e"
   }
 }
