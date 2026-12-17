@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="292" viewBox="0 0 780 292"><title>Functional CMOS diagrams for circuits a, b and c</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="390" y="23" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#152f42">CMOS stages (each row is a separate circuit)</text>
+<text x="21" y="66" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">(a)</text>
+<rect x="43" y="46" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="94" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">A, B, C</text>
+<text x="94" y="96" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42"></text>
+<path d="M147 62 H164" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="166" y="46" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="217" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">3 × INV</text>
+<text x="217" y="96" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42">one per input</text>
+<path d="M270 62 H287" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="289" y="46" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="340" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NAND3</text>
+<text x="340" y="96" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42"></text>
+<path d="M393 62 H410" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="412" y="46" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="463" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">INV</text>
+<text x="463" y="96" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42"></text>
+<path d="M516 62 H533" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="535" y="46" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="586" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">Y</text>
+<text x="586" y="96" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42"></text>
+<text x="21" y="146" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">(b)</text>
+<rect x="43" y="126" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="94" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">A, B, C</text>
+<text x="94" y="176" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42"></text>
+<path d="M147 142 H164" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="166" y="126" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="217" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">3 × INV</text>
+<text x="217" y="176" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42">one per input</text>
+<path d="M270 142 H287" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="289" y="126" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="340" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR3</text>
+<text x="340" y="176" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42"></text>
+<path d="M393 142 H410" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="412" y="126" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="463" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">INV → INV</text>
+<text x="463" y="176" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42"></text>
+<path d="M516 142 H533" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="535" y="126" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="586" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">Y</text>
+<text x="586" y="176" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42"></text>
+<text x="21" y="226" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#152f42">(c)</text>
+<rect x="43" y="206" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="94" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">A,B | C,D</text>
+<text x="94" y="256" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42"></text>
+<path d="M147 222 H164" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="166" y="206" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="217" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">2 × NAND2</text>
+<text x="217" y="256" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42">one per pair</text>
+<path d="M270 222 H287" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="289" y="206" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="340" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NAND2</text>
+<text x="340" y="256" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42"></text>
+<path d="M393 222 H410" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="412" y="206" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="463" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR2</text>
+<text x="463" y="256" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42">2nd input: INH</text>
+<path d="M516 222 H533" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="535" y="206" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="586" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">INV → INV</text>
+<text x="586" y="256" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42"></text>
+<path d="M639 222 H656" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="658" y="206" width="102" height="32" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="709" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">Y</text>
+<text x="709" y="256" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#152f42"></text>
+</svg>

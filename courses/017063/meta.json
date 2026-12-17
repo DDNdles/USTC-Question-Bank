@@ -5,25 +5,25 @@
   "name_en": "Mathematical Statistics",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《数理统计》（课号 017063）结构化题库，收录 2021–2026 年8 套期中/期末真题及残卷（含 2025 期末完整真题与参考答案，共 84 题），覆盖 18 个核心二级知识点，其中 47 题附原卷参考解答（origin=official）、37 题由模型独立求解。",
+  "description": "中国科学技术大学数理统计（017063）期中、期末与回忆卷。按卷面题号合并共用材料的分问，保留旧 ID 导航；独立选择及填空题仍单列。",
   "stats": {
-    "total": 84,
-    "quarantined": 23,
+    "total": 85,
+    "quarantined": 36,
     "taxonomy_nodes": 37,
     "by_origin": {
-      "official": 33,
+      "official": 15,
       "community": 0,
-      "ai": 51
+      "ai": 70
     },
     "by_type": {
       "blank": 6,
       "proof": 10,
-      "single": 10,
+      "single": 11,
       "solve": 58
     },
     "by_difficulty": {
       "1": 0,
-      "2": 4,
+      "2": 5,
       "3": 31,
       "4": 30,
       "5": 19
@@ -39,21 +39,22 @@
   "batches": [
     {
       "id": "stat2_exams",
-      "count": 84,
+      "count": 85,
       "rights": "third_party_exam",
-      "description": "2021–2026 年数理统计 8 套期中/期末真题及残卷（84 题）"
+      "description": "2021–2026 年 8 套期中/期末卷及残卷，含独立题、可追溯的合题旧编号和缺题记录。"
     }
   ],
   "known_notes": [
-    "2023 期中/期末残卷、2024 期末、2025 期中与 2025 期末含原卷参考解答共 47 题标记为 origin=official；2021 期中、2024 春期中与 2026 期末回忆/无答卷共 37 题由模型独立求解（origin=ai）。",
-    "已从 2025 期中 PDF 补裁直方图与 Q-Q 图、重写分段 UMVUE 严格证明并修复 4 题，仅余 2026 期末第 6 题因原回忆版缺分布样本量等条件保持 quality.quarantined=true。"
+    "公开卷面复核了 2021 期中、2024 期末、2025 期中及 2026 期末回忆稿。未取得公开原页的其余试卷仅按库内题面和题号复核；独立推导不是教师评分。",
+    "2024 期末一.5 从公开卷面恢复。2025 期中索赔额直方图和正态 Q–Q 图与公开卷第 2 页匹配。2026 期末回忆稿缺图、缺数值，按条件求解，不臆补数据；先验不明的五.(3) 仍隔离。",
+    "quality.quarantined 的合题旧编号通过 overlap_hint 指向完整主记录，不另计为一道练习。"
   ],
   "files": {
     "questions": "courses/017063/questions.jsonl",
     "taxonomy": "courses/017063/taxonomy.json"
   },
   "sha256": {
-    "questions": "8d3151506b12a0826195f402c92c3ccf773dae7438361afb88a4950fa8065599",
+    "questions": "aceb12fe8fdfbfba87e34f7c95ef2437513cd25b7763faff195badbb3f2251b5",
     "taxonomy": "c548440bb007a8af2b48bf10459ab81cdfc69455049e5da5b1788159045709f2"
   }
 }

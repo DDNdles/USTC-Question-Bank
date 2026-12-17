@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 137,
-    "questions": 34772,
-    "quarantined": 321,
+    "questions": 34759,
+    "quarantined": 334,
     "by_origin": {
-      "official": 15665,
+      "official": 15616,
       "community": 3861,
-      "ai": 15246
+      "ai": 15282
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 1,
       "by_origin": {
-        "official": 425,
+        "official": 416,
         "community": 14,
-        "ai": 73
+        "ai": 82
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "453dbe9d39c6991516b9b35b36f91b608269c4894f930e76ce927aa37b8caec5",
+        "questions": "cea1afd533367a644fe02d82a9f938d6a232e6abed28acda5c610e64ad4b30ca",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "bfe1f90bc8e0b200d2ca727f5ff04cecb251ef21ad71ccbabf0cc6050bda8d03"
+        "meta": "01534db6e6f3cebed3749016de8f97e52fc27cc9720b54689f30b850f799d9ac"
       }
     },
     {
@@ -682,12 +682,12 @@
       "name_en": "Linear Algebra (A1)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 164,
+      "total": 150,
       "quarantined": 0,
       "by_origin": {
-        "official": 113,
+        "official": 91,
         "community": 23,
-        "ai": 28
+        "ai": 36
       },
       "exam_years": [
         2014,
@@ -705,9 +705,9 @@
         "meta": "courses/MATH1004/meta.json"
       },
       "sha256": {
-        "questions": "faedc099d5b5e101255ba9a6fbd3e876521247f6f25059e976fe072e16cc73f9",
+        "questions": "18c70c57938dffb0b842d6ab61734fe861955d13fc59e41f7e92fcea68b31a00",
         "taxonomy": "1ae57c0bb8bda78daef4a225c99f15a94a6cae6b46180d85273458b5f794f82e",
-        "meta": "919cfbbb4a1b48292ff0ab25389ef27242ff3468377a1c151edb9b73b15485e6"
+        "meta": "22fc94f91dd27ab1008fb6beb9fa38d875da39a75b2b3736797ad6598ed4d139"
       }
     },
     {
@@ -1831,12 +1831,12 @@
       "name_en": "Mathematical Statistics",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 84,
-      "quarantined": 23,
+      "total": 85,
+      "quarantined": 36,
       "by_origin": {
-        "official": 33,
+        "official": 15,
         "community": 0,
-        "ai": 51
+        "ai": 70
       },
       "exam_years": [
         2021,
@@ -1851,9 +1851,9 @@
         "meta": "courses/017063/meta.json"
       },
       "sha256": {
-        "questions": "8d3151506b12a0826195f402c92c3ccf773dae7438361afb88a4950fa8065599",
+        "questions": "aceb12fe8fdfbfba87e34f7c95ef2437513cd25b7763faff195badbb3f2251b5",
         "taxonomy": "c548440bb007a8af2b48bf10459ab81cdfc69455049e5da5b1788159045709f2",
-        "meta": "22ef246038059db01442435f54dbf1ebff293336dfb067263ea2a59fad262cf6"
+        "meta": "327c343d8571948963437f25371c11f224326f83f8eba66649fda12434f79a47"
       }
     },
     {

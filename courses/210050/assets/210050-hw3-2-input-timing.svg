@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="225" viewBox="0 0 680 225"><title>Input timing and three parallel two-input gates</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="340" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">All three gates share A and B; ideal transitions</text>
+<text x="43" y="62" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">A, B</text>
+<path d="M69 57 H89" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="91" y="42" width="76" height="33" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="129" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NAND</text>
+<path d="M168 57 H188" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="208" y="62" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Y1</text>
+<text x="43" y="116" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">A, B</text>
+<path d="M69 111 H89" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="91" y="96" width="76" height="33" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="129" y="118" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NOR</text>
+<path d="M168 111 H188" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="208" y="116" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Y2</text>
+<text x="43" y="170" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">A, B</text>
+<path d="M69 165 H89" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="91" y="150" width="76" height="33" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="129" y="172" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">XOR</text>
+<path d="M168 165 H188" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="208" y="170" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Y3</text>
+<text x="265" y="89" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">A</text>
+<path d="M290 89 H329 V62 H378 V62 H407 V89 H455 V89 H487 V62 H538 V62 H568 V89 H617 V89 H654" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="265" y="163" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">B</text>
+<path d="M290 163 H329 V163 H378 V136 H407 V136 H455 V163 H487 V163 H538 V136 H568 V136 H617 V163 H654" stroke="#23445c" stroke-width="2" fill="none"/>
+<text x="480" y="202" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#152f42">time → (relative ordering; not a time scale)</text>
+</svg>
