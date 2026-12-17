@@ -7,23 +7,23 @@
   "category": "professional",
   "description": "计院《图论》：基础作业和公开历年考试回忆的独立数学解，覆盖计数、连通、生成树、匹配、最短路、网络流、平面图与矩阵；不混入数院研究生图论。",
   "stats": {
-    "total": 183,
+    "total": 216,
     "quarantined": 0,
     "taxonomy_nodes": 20,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 183
+      "ai": 216
     },
     "by_type": {
-      "proof": 114,
-      "solve": 69
+      "proof": 135,
+      "solve": 81
     },
     "by_difficulty": {
       "1": 8,
       "2": 33,
-      "3": 109,
-      "4": 31,
+      "3": 134,
+      "4": 39,
       "5": 2
     },
     "exam_years": [
@@ -54,6 +54,42 @@
       "rights": "third_party_notes",
       "description": "同源文档 Sakura Ch1–2 与 HWP 答案1 逐项核查；补录独立数学任务17条，HWP 第1次课件仅作同号条件或算法的补证。",
       "count": 17
+    },
+    {
+      "id": "gt_sakura_hw_ch3_ch10_checked",
+      "rights": "third_party_notes",
+      "description": "Sakura Ch3–10 与 HWP 答案1为同源镜像；53个原号逐项对账，补入43条独立数学重述。",
+      "count": 43
+    },
+    {
+      "id": "gt_hwp_independent_practice",
+      "rights": "third_party_notes",
+      "description": "HWP 三份独立习题课共65组；复用30组，补入35条独立数学重述。",
+      "count": 35
+    },
+    {
+      "id": "gt_hwp_teacher_ch6_thought",
+      "rights": "third_party_notes",
+      "description": "教师第6章 p16 邮递问题思考与 p27 正十二面体提问；仅独立数学条件与解答。",
+      "count": 2
+    },
+    {
+      "id": "gt_eastwind_verified_subtasks",
+      "rights": "third_party_notes",
+      "description": "Eastwind 笔记中可独立辨认的数学问与子任务；不拿解答推定未见的题设。",
+      "count": 6
+    },
+    {
+      "id": "gt_enguikong_verified_assignment_tasks",
+      "rights": "third_party_notes",
+      "description": "Enguikong 索引内可定位完整题设的周作业与参考讲义任务，独立重述与求解；不反推缺失的题面。",
+      "count": 11
+    },
+    {
+      "id": "gt_hwp_public_lecture_tasks",
+      "rights": "third_party_notes",
+      "description": "教师公开课件中可单独核实的提问与数学任务，按原页定位；未复刻课件图文。",
+      "count": 16
     }
   ],
   "known_notes": [
@@ -66,7 +102,7 @@
     "taxonomy": "courses/011040/taxonomy.json"
   },
   "sha256": {
-    "questions": "4e9244290fb08fa0e9d10c8d629c474efb859636ceb023341b18ca58f1879ae6",
+    "questions": "872eb7032d7ff59204acd00f68efacf4b1d5739ac754f69a4167616ad6760507",
     "taxonomy": "23538b3056f25d5bd76a1848fe6af3380d2fae42e21e97fa97c7cbf3c852e407"
   }
 }
