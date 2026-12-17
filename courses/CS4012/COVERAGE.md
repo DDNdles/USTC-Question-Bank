@@ -114,3 +114,17 @@
 | Hw12 | 1 | 43 | 1 | `CS4012-courseplus-hw12-q01` | 矩阵精确数值，值与两侧最优策略，列方不唯一。 |
 | Hw12 | 2 | 43 | 1 | `CS4012-courseplus-hw12-q02` | 原要求图解；用三线及上包络各段表达，未搬图。 |
 | Hw12 | 3 | 43 | 1 | `CS4012-courseplus-hw12-q03` | 原要求用线性规划，写阈值归一化对偶及完整策略族。 |
+
+## 公开附包｜实验1–3与两处课堂练习
+
+[也西书架 CS4012 固定课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/CS4012.json)（SHA-256 `73978f12527ef67f80e4225e794f2fb308f60c6c7db58ceee7c32c7382195b22`）挂载作业实验集合与课件目录；以下五个独立原件是这两个集合的子文件，不是索引分别列出的条目，也不代表索引许可再分发。实验固定到 `c78542ea9958599f9686f63688b35c80e83582de`，课件固定到 `5164af8a7c5b0692b286f89108144f603db455f2`；只独立表述数学参数与证明，不转载教材题图、学生代码、实验报告或课件原页。
+
+**3 组实验数学题（3问）＋2 组明确课堂练习（4问）**，合计5组7问独立解，无完整重题。不并入上述作业 PDF 的34个原号。仅将题图或课件明确标示并可独立作答的任务纳入；普通课堂例解、加密不可查看文件以及实验报告/代码都不计新增题。
+
+| 来源位置 | 小问数 | 对账 | 原件 SHA-256 | 核对内容 |
+| --- | ---: | --- | --- | --- |
+| [实验1，题图教材号2.10](https://github.com/Kobe972/ustc_course_plus/blob/c78542ea9958599f9686f63688b35c80e83582de/%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80/%E5%AE%9E%E9%AA%8C1%EF%BC%9Amatlab%E5%AE%9E%E7%8E%B0%E5%8D%95%E7%BA%AF%E5%BD%A2%E6%B3%95/img/problem.png) | 1 | `CS4012-courseplus-lab01` | `ace3199888a1979e9fc0918d13defbe019a5e43db73c542d70659ae758eb0a35` | 原料、加工、资源与配比数据，独立线性模型；不把学生报告当额外任务。 |
+| [实验2，题图教材号4.5](https://github.com/Kobe972/ustc_course_plus/blob/c78542ea9958599f9686f63688b35c80e83582de/%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80/%E5%AE%9E%E9%AA%8C2%EF%BC%9A%E8%A1%A8%E4%B8%8A%E4%BD%9C%E4%B8%9A%E6%B3%95/img/q.png) | 1 | `CS4012-courseplus-lab02` | `a7a636536b46c1b6f3f9a554c1f0f426bf2376ace154ca8a3dc993e974181882` | 独立运输表迭代。与期末 CS4012-2020s-final-recollection-03 的利润表同，但供需约束不同，非整题重复。 |
+| [实验3，排班题图](https://github.com/Kobe972/ustc_course_plus/blob/c78542ea9958599f9686f63688b35c80e83582de/%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80/%E5%AE%9E%E9%AA%8C3%EF%BC%9A%E6%95%B4%E6%95%B0%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92/img/question.png) | 1 | `CS4012-courseplus-lab03` | `a988a7b2265c5f0c6e2ac58345edb63725ad2791b27433ac82764325268c01ee` | 原八时段整数排班，并给连续班次的同一下界。 |
+| [第2章课件“课堂练习”，PDF p.90/90，页脚2015-03-18](https://github.com/ustcwpz/USTC-CS-Courses-Resource/blob/5164af8a7c5b0692b286f89108144f603db455f2/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80/15/chp02.pdf#page=90) | 1 | `CS4012-courseware-ch02-class-p90` | `c68d82dd083dbd30a87bc03fed83484870367fd8d6dc2cf60c0e331709525217` | 只要求初始表，不把后续换基另算。 |
+| [第3章课件“课堂练习”，PDF p.72/72，页脚2014-03-21](https://github.com/ustcwpz/USTC-CS-Courses-Resource/blob/5164af8a7c5b0692b286f89108144f603db455f2/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80/15/chp03.pdf#page=72) | 3 | `CS4012-courseware-ch03-class-p72` | `8ad2e60c260e1777e2f2e9ed66093e27e5ad14d3b2cb8951d2ffbaa035c24661` | 对偶、图解、互补松弛三小问。目录“15”不等于全部文件的学期。 |
