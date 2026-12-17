@@ -7,23 +7,23 @@
   "category": "professional",
   "description": "线性规划、运输和指派、目标规划、排队论与库存决策。",
   "stats": {
-    "total": 37,
+    "total": 47,
     "quarantined": 0,
     "taxonomy_nodes": 6,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 37
+      "ai": 47
     },
     "by_type": {
       "proof": 1,
-      "solve": 36
+      "solve": 46
     },
     "by_difficulty": {
       "1": 0,
       "2": 1,
-      "3": 25,
-      "4": 11,
+      "3": 31,
+      "4": 15,
       "5": 0
     },
     "exam_years": [
@@ -55,6 +55,12 @@
       "rights": "third_party_notes",
       "description": "公开学生作业整理 HW6–9：11 个原号、23 个小问，独立新增 11 组；歧义和欠定条件按原资料标明，不转载原图或学生解。",
       "count": 11
+    },
+    {
+      "id": "or_basics_courseplus_hw10_12",
+      "rights": "third_party_notes",
+      "description": "公开学生作业整理 HW10–12：10 个原号和 10 条独立题解；库存、备件、订货策略和矩阵对策，未转载原图或学生解。",
+      "count": 10
     }
   ],
   "known_notes": [
@@ -63,14 +69,15 @@
     "2025 图版第 1、2 题的可核要求分别与 2020 回忆第 1、3 题重合，不再计数；第 1(1) 多出的 g 未定义。第 4 题月销售指标明确是最低值，和 2020 的贴近目标异文分别说明。",
     "跨资料逐题状态见本课程 COVERAGE.md。",
     "公开学生作业整理分批登记，不算考试来源；PDF题面及编号映射见COVERAGE。Hw4第2题第(v)款原x₅未定义，解内保留字面及两种独立补读。",
-    "公开作业 Hw8 第2题有等待容量/总容量两读；Hw9 的投资与维修口径给出条件化比较，第4题原资料没有成本模型，不能据此指定有限最优加工率。"
+    "公开作业 Hw8 第2题有等待容量/总容量两读；Hw9 的投资与维修口径给出条件化比较，第4题原资料没有成本模型，不能据此指定有限最优加工率。",
+    "公开作业载体 HW1–12 及随测1，共34个可辨识原号，33条独立题解、1组完整复用；Hw11 第1题原尾箱和短缺损失计价单位分别说明。实验报告、代码及其他课件不属这34个原号。"
   ],
   "files": {
     "questions": "courses/CS4012/questions.jsonl",
     "taxonomy": "courses/CS4012/taxonomy.json"
   },
   "sha256": {
-    "questions": "d33678ef8ccd9028c058cc15f29383a15a0a386c81838484399b2a229e6507a2",
+    "questions": "d537f2890fe70f37e40f555083d57493b352ffef5adf2e9908415a327616cbed",
     "taxonomy": "d473bbd52755bd71a25cc76258da23c94c2a2170b105be31be45f8e80cf2a7d9"
   }
 }

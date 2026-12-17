@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 139,
-    "questions": 35301,
+    "questions": 35311,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 13903
+      "ai": 13913
     }
   },
   "courses": [
@@ -4197,12 +4197,12 @@
       "name_en": "Fundamentals of Operations Research",
       "department": "计算机科学与技术学院",
       "category": "professional",
-      "total": 37,
+      "total": 47,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 37
+        "ai": 47
       },
       "exam_years": [
         2020,
@@ -4214,9 +4214,9 @@
         "meta": "courses/CS4012/meta.json"
       },
       "sha256": {
-        "questions": "d33678ef8ccd9028c058cc15f29383a15a0a386c81838484399b2a229e6507a2",
+        "questions": "d537f2890fe70f37e40f555083d57493b352ffef5adf2e9908415a327616cbed",
         "taxonomy": "d473bbd52755bd71a25cc76258da23c94c2a2170b105be31be45f8e80cf2a7d9",
-        "meta": "ecc42cc8599cf0527ece45cf30ffe2710323492bb75902bb4e43aad091237dee"
+        "meta": "1926c3cc333796cf683a7441ed69e34342be8b0b68acce6f4fb4df4bf9c7fdd8"
       }
     },
     {
