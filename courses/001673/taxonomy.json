@@ -162,6 +162,41 @@
       "level": 2,
       "name": "局部化与局部判别",
       "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules.projective",
+      "parent_id": "alg4.modules",
+      "level": 2,
+      "name": "投射模与直和项",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules.injective",
+      "parent_id": "alg4.modules",
+      "level": 2,
+      "name": "内射模与延拓",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules.flat",
+      "parent_id": "alg4.modules",
+      "level": 2,
+      "name": "平坦模与理想判据",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules.indecomposable",
+      "parent_id": "alg4.modules",
+      "level": 2,
+      "name": "不可分解模与幂等元",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules.simple",
+      "parent_id": "alg4.modules",
+      "level": 2,
+      "name": "简单模与半单结构",
+      "chapter_ref": null
     }
   ]
 }

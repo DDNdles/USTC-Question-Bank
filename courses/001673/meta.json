@@ -5,26 +5,26 @@
   "name_en": "Algebra IV",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "《代数IV》环与模习题。教师 TD1–TD5 的 107 组原编号已逐题对账，含精确复用和独立解答。",
+  "description": "《代数IV》环与模习题。教师 TD1–TD6 的 123 组原编号已逐题对账，含精确复用和独立解答。",
   "stats": {
-    "total": 107,
+    "total": 122,
     "quarantined": 0,
-    "taxonomy_nodes": 23,
+    "taxonomy_nodes": 28,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 107
+      "ai": 122
     },
     "by_type": {
-      "proof": 74,
+      "proof": 89,
       "solve": 33
     },
     "by_difficulty": {
       "1": 2,
-      "2": 30,
-      "3": 44,
-      "4": 26,
-      "5": 5
+      "2": 31,
+      "3": 51,
+      "4": 31,
+      "5": 7
     },
     "exam_years": []
   },
@@ -64,19 +64,25 @@
       "count": 23,
       "rights": "third_party_notes",
       "description": "Diego Izquierdo TD5；23 组原编号，含 15 个张量积和 11 个局部化子问，各有独立解答。"
+    },
+    {
+      "id": "alg4_izquierdo_td6_complete",
+      "count": 15,
+      "rights": "third_party_notes",
+      "description": "Diego Izquierdo TD6；16 组原编号中新增 15 组，唯一整组重复的第 9 题复用 TD5 第 23。"
     }
   ],
   "known_notes": [
     "教师主页标注两年在科大授课，但习题单未区分年份，条目不猜填年份或学期。",
     "采用保幺同态约定，零环的单位等于零，零环不视作整环或域。原件误植与边界条件分开解释。",
-    "已逐题核完 TD1–TD5；TD6–TD8 及 CFMath 辅助笔记按覆盖表分别标注。"
+    "已逐题核完 TD1–TD6；TD7–TD8 及 CFMath 辅助笔记按覆盖表分别标注。"
   ],
   "files": {
     "questions": "courses/001673/questions.jsonl",
     "taxonomy": "courses/001673/taxonomy.json"
   },
   "sha256": {
-    "questions": "b5b070d4ce9e5493e7dd01c13b2cf20da267a563135f4af8ca7c1cb5a35cb405",
-    "taxonomy": "988ed13d920f3158a306399a78181288f7c3ba40022adff726dcd87c162319b5"
+    "questions": "bade78ac3eee63dd51029707f8e9a2faa36f03a07bf3c1c06b105e531773b2c6",
+    "taxonomy": "b19e709f7a9a9cf9e3f3ad9c507c63e97ebaf6d4b7b5fc767dd0b415d719ddd3"
   }
 }
