@@ -22,6 +22,20 @@
       "level": 1,
       "parent_id": null,
       "chapter_ref": null
+    },
+    {
+      "id": "alg.rings",
+      "parent_id": null,
+      "level": 1,
+      "name": "整环、理想与环同态",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg.finitefields",
+      "parent_id": "alg.fields",
+      "level": 2,
+      "name": "有限域、Frobenius 与不可约多项式",
+      "chapter_ref": null
     }
   ]
 }
