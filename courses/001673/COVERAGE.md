@@ -167,12 +167,57 @@
 | 15 | 3 | `001673-izquierdo-td6-ex15` | 除环上的唯一简单模、基与半单性 |
 | 16 | 3 | `001673-izquierdo-td6-ex16` | 任意维数的群代数模；特征整除群阶时用增广反例 |
 
-## 其他索引材料：来源已核，尚未逐题补齐
+## TD7：全部 18 个原编号
 
-教师 TD 文件已经逐份取得，以下仅给原编号范围与已确认旧条；教师系列共 156 组，TD1–TD6 已核完其中 123 组。
+[教师 TD7 公开原件](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD7.pdf)，4 页，SHA-256 `abf5005ac70ebacb066c3a2b51aad610e20a04208cc169d30f17c20a4ac52d74`，全部编号有独立分步解答。
 
-| 原件 | 页 / 编号 | 已有覆盖 |
-| --- | --- | --- |
-| [TD7](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD7.pdf) | 4 页 / 1–18 | 待逐题解答 |
-| [TD8](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD8.pdf) | 2 页 / 1–15 | 待逐题解答 |
-| CFMath 学生笔记 | 13 个正文小节，另有目录 | [§2.11](https://cfmath-notes.pages.dev/cours/algebre-iv/diego-izquierdo/section2-11.html) 明示一题：乘积环两个投影模为非自由投射模。尚待单独入录；其余为笔记叙述，不作编号练习。 |
+| 原题号 | PDF 页 | 题库 ID | 覆盖 |
+| --- | --- | --- | --- |
+| 1 | 1 | `001673-izquierdo-td7-ex01` | 不变因子 |
+| 2 | 1 | `001673-izquierdo-td7-ex02` | 格指数与商群 |
+| 3 | 1 | `001673-izquierdo-td7-ex03` | 明确给出四组适配条件及无共同基反例 |
+| 4 | 1 | `001673-izquierdo-td7-ex04` | 400阶阿贝尔群 |
+| 5 | 1 | `001673-izquierdo-td7-ex05` | 同时解 3、5、9 和明确的上标原数 5³·6⁴ |
+| 6 | 1 | `001673-izquierdo-td7-ex06` | 高斯模与两平方 |
+| 7 | 2 | `001673-izquierdo-td7-ex07` | 用有限生成无挠模刻画PID |
+| 8 | 2 | `001673-izquierdo-td7-ex08` | 消去律 |
+| 9 | 2 | `001673-izquierdo-td7-ex09` | PID商环自内射 |
+| 10 | 2 | `001673-izquierdo-td7-ex10` | 两个初等矩阵定义的差异已注明 |
+| 11 | 2–3 | `001673-izquierdo-td7-ex11` | 覆盖 1–5，含无自环及内部折返 |
+| 12 | 3 | `001673-izquierdo-td7-ex12` | 扭元计数恢复群结构 |
+| 13 | 3 | `001673-izquierdo-td7-ex13` | 相似不变因子 |
+| 14 | 3 | `001673-izquierdo-td7-ex14` | 含特征 2 和有限域两套生成函数 |
+| 15 | 3 | `001673-izquierdo-td7-ex15` | 保留原题遗漏首一条件的反例 |
+| 16 | 3 | `001673-izquierdo-td7-ex16` | 伴随块的Smith因子 |
+| 17 | 4 | `001673-izquierdo-td7-ex17` | 双交换子与循环判别 |
+| 18 | 4 | `001673-izquierdo-td7-ex18` | 保留零映射反例；正确需非零 |
+
+## TD8：全部 15 个原编号
+
+[教师 TD8 公开原件](https://perso.pages.math.cnrs.fr/users/diego.izquierdo/media/USTC/USTC_TD8.pdf)，2 页，SHA-256 `85ca205c3136d28a77e62c119821973c5e1b8a3f311b4f26c67583798535921e`，全部编号有独立分步解答。
+
+| 原题号 | PDF 页 | 题库 ID | 覆盖 |
+| --- | --- | --- | --- |
+| 1 | 1 | `001673-izquierdo-td8-ex01` | 代数集的判定 |
+| 2 | 1 | `001673-izquierdo-td8-ex02` | 参数曲线 |
+| 3 | 1 | `001673-izquierdo-td8-ex03` | 原卷 n 为 2、3 的上标 |
+| 4 | 1 | `001673-izquierdo-td8-ex04` | 积拓扑与仿射Zariski拓扑 |
+| 5 | 1 | `001673-izquierdo-td8-ex05` | 两种方法都给出两个理想 |
+| 6 | 1 | `001673-izquierdo-td8-ex06` | 非根理想与零集 |
+| 7 | 1 | `001673-izquierdo-td8-ex07` | 多项式方程的基域下降 |
+| 8 | 1 | `001673-izquierdo-td8-ex08` | 13 个环逐一描述点及拓扑 |
+| 9 | 2 | `001673-izquierdo-td8-ex09` | 覆盖闭包横线，反例及根商式独立更正 |
+| 10 | 2 | `001673-izquierdo-td8-ex10` | 谱连通与幂等元 |
+| 11 | 2 | `001673-izquierdo-td8-ex11` | 素谱拟紧 |
+| 12 | 2 | `001673-izquierdo-td8-ex12` | 不可约闭集与素理想 |
+| 13 | 2 | `001673-izquierdo-td8-ex13` | 连续函数环恢复拓扑 |
+| 14 | 2 | `001673-izquierdo-td8-ex14` | 有限型代数闭点稠密 |
+| 15 | 2 | `001673-izquierdo-td8-ex15` | 七问分别作答 |
+
+## CFMath 学生辅助笔记：唯一显式练习
+
+[CFMath 学生辅助笔记 §2.11 原页](https://cfmath-notes.pages.dev/cours/algebre-iv/diego-izquierdo/section2-11.html)，网页 SHA-256 `7d2cf01c865342b9a782bc14f48f57722eb4f2d42321c86932eda53d90894750`。索引入口共 13 个正文小节；唯一明确标作练习的环直因子题已经入库。不把无独立问题的定理与例解当作题目。
+
+| 原标记 | 位置 | 题库 ID | 覆盖 |
+| --- | --- | --- | --- |
+| Exercice | §2.11 | `001673-cfmath-2-11-ex01` | 积环因子的投射与非自由性 |

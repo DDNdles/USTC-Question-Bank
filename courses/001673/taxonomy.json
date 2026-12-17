@@ -197,6 +197,41 @@
       "level": 2,
       "name": "简单模与半单结构",
       "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules.invariants",
+      "parent_id": "alg4.modules",
+      "level": 2,
+      "name": "主理想环上的模与不变因子",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.modules.similarity",
+      "parent_id": "alg4.modules",
+      "level": 2,
+      "name": "相似不变因子与循环分解",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.rings.variety",
+      "parent_id": "alg4.rings",
+      "level": 2,
+      "name": "代数集与Zariski拓扑",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.rings.spec",
+      "parent_id": "alg4.rings",
+      "level": 2,
+      "name": "素谱、局部化与闭点",
+      "chapter_ref": null
+    },
+    {
+      "id": "alg4.rings.nullstellensatz",
+      "parent_id": "alg4.rings",
+      "level": 2,
+      "name": "零点定理与有限型代数",
+      "chapter_ref": null
     }
   ]
 }
