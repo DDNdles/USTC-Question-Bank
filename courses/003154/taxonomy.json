@@ -64,6 +64,13 @@
       "level": 2,
       "name": "溶液相平衡与蒸气压",
       "chapter_ref": null
+    },
+    {
+      "id": "physchem1.solution.equil",
+      "parent_id": "physchem1.solution",
+      "level": 2,
+      "name": "化学平衡、反应 Gibbs 能与平衡常数",
+      "chapter_ref": null
     }
   ]
 }
