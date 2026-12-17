@@ -356,3 +356,22 @@ Oscar Levin [第4版 Additional 原文](https://discrete.openmathbooks.org/dmoi4
 | [12](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-13) | 4 | `229001-levin4-structures-add-12` | 依次整除、实序、垂直、相似，分别证明或反例。 |
 
 12个原编号共26个目标，其中3原号精确复用、涵盖5个目标；其余9原号的21个目标以8条新记录完整作答（第3、第4各自的证明保留在同一条）。结合上一批，本节明确题位已分开对账；自由提问与正文已解示例不另计，不宣称其他章节或全书无缺。
+
+## Levin 4e §1.2 Implications：Preview 与 Reading
+
+Oscar Levin [第4版 §1.2 Implications](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西补充教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。这是教材数学参考，非科大试卷。原题与中文派生材料按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享）；非代码 MIT。数学独立改述、题目合组与排版为修改，不转载源图、原题措辞或互动组件。
+
+| 原位 | 对账 | 核对说明 |
+| --- | --- | --- |
+| [Preview · Investigate](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#subsec-introduction-2) | `229001-levin4-implications-preview-dessert` | 原约定允许吃完却不给；同一场景的议论和逻辑结论均答。 |
+| [Preview 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#pa-sec-logic-implications-tommy) | `229001-levin4-implications-preview-dessert` | 四个改写，仅第2项等价。末项原网页反馈的否定说法不沿用，独立给正确否定。 |
+| [Preview 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#pa-sec-logic-implications-falseimp) | `229001-levin4-rules-preview-03` | 整复完整蕴含真值表：设P为借车、Q为获食物，四种P/Q的 TT/TF/FT/FF 分别 T/F/T/T，唯一选2，即借车而没得到。 |
+| [Preview 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#pa-sec-logic-implications-quant) | `229001-levin4-implications-preview-quantified` | 三个代入、全称和反例存在，共五项，前4真。 |
+| [Preview 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#pa-sec-logic-implications-equiv) | `229001-levin4-implications-preview-movie-necessity` | 五个自然语言改写选2/3/5，分别解释。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#rq-logic-implications-rephrase) | `229001-levin4-implications-reading-stipulated-premise` | 以题设分类蕴含为前提，选四项中的1/3/4，不扩大作经验论断。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#rq-logic-implications-false-converse) | `229001-levin4-proofs-add-04` | 整复现有完整语言例：任一偶整数的8倍为偶是直接式；反过来不成立，因为1的8倍为偶而1不是偶数。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#rq-logic-implications-q) | 开放提问 | 请读者写自己仍存的疑问，无统一数学答案。 |
+
+旧标说明：`229001-levin4-rules-01` 对应[实际原锚](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-imp)；`229001-levin4-rules-02` 对应[实际原锚](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-false)；`229001-levin4-rules-03` 对应[实际原锚](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt2)。三条旧引文将小节印作 §1.2，但原 URL、题式和作者实际小节均为 §1.3 Rules of Logic；只在本账标记，不重写旧题或原出处字段，也不计为当前 §1.2 的已覆盖题。
+
+本批7个客观原提示另1项自由提问：4条新记录（相同甜点场景的2原位在同一记录分答）、2个原位整复。按每选项分别核对的口径，一共有24项客观判断或回答（1+4+4+5+5+4+1），不是24道独立题。Practice 与 Additional 原题另批，故不宣称整节已覆盖。
