@@ -7,23 +7,23 @@
   "category": "professional",
   "description": "中国科学技术大学普通《实分析》结构化题库（当前代码 MATH3002）。包含既有2015–2026期中/期末题与2007–2008《实变函数习题答案》，并增加2018春王作勤教师公开作业的逐题覆盖；未与实分析(H) 001702合并。",
   "stats": {
-    "total": 266,
+    "total": 281,
     "quarantined": 3,
     "taxonomy_nodes": 37,
     "by_origin": {
       "official": 40,
       "community": 0,
-      "ai": 226
+      "ai": 241
     },
     "by_type": {
       "blank": 1,
-      "proof": 193,
+      "proof": 208,
       "solve": 72
     },
     "by_difficulty": {
       "1": 4,
       "2": 38,
-      "3": 129,
+      "3": 144,
       "4": 84,
       "5": 11
     },
@@ -71,6 +71,12 @@
       "rights": "third_party_notes",
       "description": "王作勤2018春普通实分析第5–6周作业，16个原题组、15条独立题解、1组整复。题内任选均照录；不并入试卷来源。",
       "count": 15
+    },
+    {
+      "id": "real_wang18s_pset_w07_08",
+      "rights": "third_party_notes",
+      "description": "王作勤2018春普通实分析第7–8周作业，16个原题组、15条独立题解、1组整复。题内任选均照录；不并入试卷来源。",
+      "count": 15
     }
   ],
   "known_notes": [
@@ -78,14 +84,15 @@
     "已对照原卷恢复并重证 2 题，剩余 3 题因原卷缺条件保持 quality.quarantined=true。",
     "2018 春王作勤公开作业按历史普通课班号 00125001 对账，归入其当前普通课程 MATH3002，不改历史卷面或混入 001702。作业日期保存在来源说明中，结构化年份、学期及考试类型留空，以免把作业算作试卷。",
     "2018 春第3–4周第3-1张页尾独立选做入库，第3-2张第4题的题内选做与必做一起整复；第3-1张第2号为纯阅读单记。",
-    "王作勤2018春第5–6周作业逐原号映射见 COVERAGE.md。作业类型和课内任选保留，结构化年份、学期与考试类型留空。"
+    "王作勤2018春第5–6周作业逐原号映射见 COVERAGE.md。作业类型和课内任选保留，结构化年份、学期与考试类型留空。",
+    "王作勤2018春第7–8周作业逐原号映射见 COVERAGE.md。作业类型和课内任选保留，结构化年份、学期与考试类型留空。"
   ],
   "files": {
     "questions": "courses/MATH3002/questions.jsonl",
     "taxonomy": "courses/MATH3002/taxonomy.json"
   },
   "sha256": {
-    "questions": "b25bd5ba881f366bd69f7c7d51774f10f8526af6e8233d142099f4b0cce647bb",
+    "questions": "dca7d6a25e748b1c09ae6c329efbbf238967638d3ab08fa554bd53cca17af622",
     "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7"
   }
 }

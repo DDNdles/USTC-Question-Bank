@@ -96,3 +96,35 @@
 | PSet6-2 | 2 | 1 | `MATH3002-wang18s-pset6-2-q02` | 用原提示 min(f_n,f)，不是把可能发散的 ∫f_n 单独取极限。 |
 | PSet6-2 | 3 | 1 | `MATH3002-wang18s-pset6-2-q03` | 完整写 Cauchy/收敛定义，选稀子列加可和坏集，范数估计与 Fatou 给完备性。 |
 | PSet6-2 | 4 | 1 | `MATH3002-wang18s-pset6-2-q04` | 原要求全实线每一点都不逐点收敛，不能只用固定 [0,1] 内的旧例。 |
+
+## 王作勤 2018 春普通实分析｜第7–8周作业
+
+四张教师公开作业各1页，全部16原组实际覆盖：**15条独立题解、1组整组复用**。无另列纯阅读，无考试材料混入；原编号内的每个证明方向及限制都按题意回答。
+
+[第13讲第2页](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec13.pdf#page=2)是 Darboux 阶梯包络定义；[第16讲第3页](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec16.pdf#page=3)明确抽象测度空间上积分定义和 MCT 后推出 Fatou 的顺序。两讲不作为这四张作业的额外题源。未转载扫描、图形或讲义解答。
+
+| 作业 | 原稿 Due | 页数 | PDF SHA-256 |
+| --- | --- | ---: | --- |
+| [PSet7-1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet7-1.pdf) | 4月23日课前 | 1 | `7848d5ce61d88173694a0e234516181cf74ad99fbadb2d0906fac0b8bf7fd8af` |
+| [PSet7-2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet7-2.pdf) | 4月23日课前 | 1 | `2b0887d49c4c6e48d33a70d74cb4c692e8f081d105c0ece9e330890a311373a0` |
+| [PSet8-1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet8-1.pdf) | 5月3日课前 | 1 | `867333f8e4f444ebec6c6c3b88141c9241799a6578a69c530c194916eab791fe` |
+| [PSet8-2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/PSets/PSet8-2.pdf) | 5月3日课前 | 1 | `4a5839aa594d6dc69578ee9825423b122f8d90dd82d41986b1848b5c40db97ef` |
+
+| 作业 | 原编号 | PDF 页 | 独立题／整复 | 逐号说明 |
+| --- | --- | ---: | --- | --- |
+| PSet7-1 | 1 | 1 | `MATH3002-wang18s-pset7-1-q01` | 原未要求 f 可测，两个好截面的差平方先恢复可测性，a.e. 常数和 m(A)=0 单列。 |
+| PSet7-1 | 2 | 1 | `MATH3002-wang18s-pset7-1-q02` | 按 Lec13 第2页的 Darboux 逼近嵌套分割；共同细分到网格趋零，再证明上下极限各 a.e. 不变。 |
+| PSet7-1 | 3 | 1 | `MATH3002-wang18s-pset7-1-q03` | 三角换序及一维积分算子两问；后一先对绝对核作 Tonelli 再用 Fubini。 |
+| PSet7-1 | 4 | 1 | `MATH3002-wang18s-pset7-1-q04` | 按原提示 Laplace 指数表达，先有限 R 换序再支配收敛。普通 2026-m-07 在绝对性上有误，不复用；残数同值不是原提示的方法。 |
+| PSet7-2 | 1 | 1 | `MATH3002-wang18s-pset7-2-q01` | 保留原高维 Fourier 变换 e^{−2πix·ξ}，用 L¹ 平移构造相位反号。 |
+| PSet7-2 | 2 | 1 | `MATH3002-wang18s-pset7-2-q02` | 使用原 h 参数的 d 维高斯近似单位；光滑性为边注而非本题要再证明的结论。 |
+| PSet7-2 | 3 | 1 | `MATH3002-wang18s-pset7-2-q03` | 保留行列式绝对值；LU 提示一般需换主元，独立以初等线性操作证，奇异时零测并说明 0·∞。 |
+| PSet7-2 | 4 | 1 | `MATH3002-wang18s-pset7-2-q04` | 下图集可测性的两个方向、以及非负积分体积公式都保留；反向依 Tonelli 切片与完备性。 |
+| PSet8-1 | 1 | 1 | `MATH3002-wang18s-pset8-1-q01` | 定义域/值域 σ 代数双向构造与生成运算交换三小问全部证明。 |
+| PSet8-1 | 2 | 1 | `MATH3002-wang18s-pset8-1-q02` | 七个原列性质全证，下降有限项、反向 Fatou 总并有限、指标极限共同有限超集区别保留。 |
+| PSet8-1 | 3 | 1 | `MATH3002-wang18s-pset8-1-q03` | 原印球面 S^{d−1}⊂ℝᵈ、0<|x|<1、测度是 d 乘扇体体积，逐符号核清。 |
+| PSet8-1 | 4 | 1 | `MATH3002-wang18s-pset8-1-q04` | 每个横截、竖截各自可测及欧氏积的 Borel σ 代数等式。 |
+| PSet8-2 | 1 | 1 | `MATH3002-wang18s-pset8-2-q01` | 指示、复合、实/非负扩展运算与四种点态极限全证，明确 0·∞。 |
+| PSet8-2 | 2 | 1 | `MATH3002-wang18s-pset8-2-q02` | Lec16 明确是一般测度空间；沿其简单下夹定义直接证 MCT，不援用本讲由它推出的 Fatou。 |
+| PSet8-2 | 3 | 1 | 复用 `MATH3002-exam-2023-m-07` + `MATH3002-exam-2024-m-06` | 第一条旧题完整给抽象测度的第一 Borel–Cantelli。第二条旧题在 [0,1) 逐行列所有等长半开区间，每项测度 1/n→0，每点每行恰出现一次，所以无穷次落入；按此前后答案共同覆盖原两问。 |
+| PSet8-2 | 4 | 1 | `MATH3002-wang18s-pset8-2-q04` | 推前测度可数可加，以及非负可测与 L¹ 两类积分换元均证。 |
