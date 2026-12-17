@@ -584,3 +584,26 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_g
 | [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#rq-gt-planar-q) | 0 | 开放提问 | 读者自选尚有疑问的话题，无客观标准答案。 |
 
 本批7个客观原位、15个数学目标：3新记录（12目标，其中Worksheet 1–3相连合一）与2整复（3目标）。逐阶段与作图任务计目标，非按每个填空控件计，所有顶点/边/面数字仍分别写明。另1个自由提问不计。正文 [Investigate 完全图](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#sec_gt-planar-5-4)、[Investigate 正多面体](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#sec_gt-planar-6-2) 为客观数学提示，留另批；Practice 和 Additional 也不混入。
+
+## Levin 4e §2.3 Planar Graphs：两个正文 Investigate 与双版本 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html)及[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=152)。正文两处 Investigate 分别在PDF p.152（印页132）和p.154（印页134），网页数学同；Practice 网页实显与PDF p.157–158（印页137–138）存在不同的选项或数据，以下逐一给出两版，不穷举随机题库。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、作图方法、计算与排版为改动；非代码MIT、非科大试卷，不附原图、互动代码或原解析。
+
+### 正文明确数学提示（2原位、11目标）
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [正文 Investigate：完全图与完全二部图](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#sec_gt-planar-5-4) | 7 | `229001-levin4-graph23-body-complete-graphs` | 五个顶点/边/面计数组（后面三种的面数只是假设）和两类图各自的完整平面性判据。旧 `011040-cs-2019f-final-1-2` 的 $K_5$ 与 `229001-hw7-15` 的二部图边数界是局部旧工具，不替代本组。 |
+| [正文 Investigate：正多面体](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#sec_gt-planar-6-2) | 4 | `229001-levin4-graph23-body-platonic-counts` | 给出四面体、八面体、十二面体、二十面体各自顶点棱数，证明面边双计数、点边双计数和欧拉关系。 |
+
+### Practice（5原号、两版合计36目标）
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#ww-gt-planar-tf) | 16 | `229001-levin4-graph23-body-complete-graphs`（同批专用） | 按各原显示顺序。网页：$K_{3,6}$ 平面（假）、$K_{2,5}$ 非平面（假）、$K_6$ 非平面（真）、$K_{2,4}$ 平面（真）、$K_{3,10}$ 非平面（真）、$K_{4,5}$ 平面（假）、$K_{2,10}$ 非平面（假）、$K_8$ 非平面（真）。PDF：$K_7$ 平面（假）、$K_6$ 非平面（真）、$K_5$ 平面（假）、$K_{3,3}$ 平面（假）、$K_{4,4}$ 非平面（真）、$K_{4,5}$ 平面（假）、$K_{3,10}$ 非平面（真）、$K_{2,5}$ 非平面（假）。按上栏的 $n\le4$ 或 $\min(m,n)\le2$ 就能逐项判。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#ww-gt-planar-v) | 2 | `229001-hw7-14`（连通版专用，两版整复） | 由 $v=2+e-f$。网页给 $(e,f)=(22,10)$，所以 $v=14$；PDF给 $(15,6)$，所以 $v=11$。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#ww-gt-planar-degrees) | 4 | `011040-cs-2019f-final-4-2`、`229001-hw7-14`（连通版合用，两版整复） | 由 $e=vd/2$，若平面则 $f=2-v+e$。网页是 $v=5,d=2$，所以 $e=5$、$f=2$；PDF是 $v=14,d=4$，所以 $e=28$、$f=16$。两题均把面数置于平面假设下，不误认为给任意这样的图都保证平面。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#ww-gt-planar-proof) | 12 | `229001-exam-2024f-f-16`（连通时面长界）、`011040-cs-2019f-final-1-2`（完全图证明方法，两版整复） | 网页 $K_8$ 的前3空是8、28、假设面数22；PDF $K_{11}$ 的前3空是11、55、假设面数46。两版后两引导空同为每面至少3条边、每边恰两次面边关联；若平面则每边在圈上，确分隔两侧面。最后一空分别 $\lfloor56/3\rfloor=18$ 和 $\lfloor110/3\rfloor=36$，都小于前面的假设面数。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#ww-gt-planar-euler-gen) | 2 | `229001-levin4-graph23-reading-face-range`（一般欧拉式，两版整复） | 网页 $c=4$；可在四个互不相交的小圆盘内各画一条边，$(v,e,f)=(8,4,1)$，再在每个圆盘画一个三角形替代边，得 $(12,12,5)$，两图均得 $v-e+f=5$。PDF $c=7$；同样可画七条彼此分离的边给 $(14,7,1)$，再画七个分离三角形给 $(21,21,8)$，均得8。一般式 $v-e+f=c+1$ 由链接中的固定嵌入生成森林证明，不要求各分量恰好画在别的分量之外。 |
+
+本批7个客观原位、47个目标，正文2新记录（11目标），Practice 5组用已证论证专用并逐项给出两版答案（36目标，其中1组用同批正文解、4组用既有真解）。同号网页/PDF不重复计原号。Practice 5将每版构造与公式作为一项复合任务，两个实例和数值仍分别给出。Additional Exercises 另批。
