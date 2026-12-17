@@ -13,10 +13,10 @@
   "stats": {
     "courses": 135,
     "questions": 34972,
-    "quarantined": 227,
+    "quarantined": 229,
     "by_origin": {
-      "official": 18501,
-      "community": 3156,
+      "official": 18390,
+      "community": 3267,
       "ai": 13315
     }
   },
@@ -1064,10 +1064,10 @@
       "department": "马克思主义学院",
       "category": "common",
       "total": 1227,
-      "quarantined": 6,
+      "quarantined": 8,
       "by_origin": {
-        "official": 344,
-        "community": 849,
+        "official": 233,
+        "community": 960,
         "ai": 34
       },
       "exam_years": [
@@ -1081,9 +1081,9 @@
         "meta": "courses/MARX1012/meta.json"
       },
       "sha256": {
-        "questions": "5b6857a06564a0a52c421dee2f7ba65c3d6219b76579220a6447c9b35e958be5",
+        "questions": "38b7959bb3cce51f61dadbaee2c47c30c58b251c291d2e95eba399e5c4ad3ddd",
         "taxonomy": "03db05ace11fc72ca97e50ac6f8a29e47b0a57a3a47a58490de03a467eab872e",
-        "meta": "b65970f2284a7f7349d31f53c2b29bd18b6d1a77002076631868b8e367c1e6fa"
+        "meta": "82917502bf81f464cafcdded0f27018e6e7402079138104fc7b27063e060ad72"
       }
     },
     {
@@ -1276,9 +1276,9 @@
         "meta": "courses/PHYS1003B/meta.json"
       },
       "sha256": {
-        "questions": "a6b21d8453f918adafb7d1cc589a0cde201c6a7cb01118672aba706920fd3548",
+        "questions": "e5dcd9febe970f89405607fa50beaf6869b2c220a85dc8ac41289e3cab74a46b",
         "taxonomy": "56b3cd9617c49bfeafe8a24a54ebb2fd7a07e827f21484433cfe6460954504f0",
-        "meta": "84a790fbf6cfc64ae01053015497b5752c71f553a2822c91b49033fa19b0d969"
+        "meta": "419416ec4180c059c6acedabc943a48952bb2a35dae939e9d06b7f4a4238f28e"
       }
     },
     {
@@ -3789,9 +3789,9 @@
         "meta": "courses/001704/meta.json"
       },
       "sha256": {
-        "questions": "553cafc588c96e2a86b1b0ec1fb49cb70198a87a1c121c2a7f3264052cd08d3f",
+        "questions": "4a3177c058812a96406a8f5b0752a596d277552332d1863fbec5cf8c483a9fd6",
         "taxonomy": "ca8902a34eb7f95b866465220dfc33aa85b8bd8b953628a77f08dd71aee62026",
-        "meta": "79a18eccb1261b9c546757735467a1b56f334adfde0a7df3c754aea18e9ebdd2"
+        "meta": "f868412272924cafc2a878b4c4815b6f130300f0324290215e240f6970cc411b"
       }
     },
     {
