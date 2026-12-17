@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 146,
-    "questions": 35478,
+    "questions": 35485,
     "quarantined": 248,
     "by_origin": {
       "official": 17949,
       "community": 3449,
-      "ai": 14080
+      "ai": 14087
     }
   },
   "courses": [
@@ -4506,12 +4506,12 @@
       "name_en": "Operations Research A",
       "department": "信息科学技术学院自动化系",
       "category": "professional",
-      "total": 5,
+      "total": 12,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 5
+        "ai": 12
       },
       "exam_years": [
         2025
@@ -4522,9 +4522,9 @@
         "meta": "courses/EE2007/meta.json"
       },
       "sha256": {
-        "questions": "7e60d11a20e908b34248c9907964f6af35f98bed2121517ebc6905f5666f1d37",
+        "questions": "dfab868bfee43aeb405a8a086b83bf68dde8e2d6de914a0ca09093b9c2b2c23b",
         "taxonomy": "10191fb763d77d342f26ec897469c98006731531f491666f6c217dad4ba0de02",
-        "meta": "1bbcee1ac71b465a68950970c2db2bcdcec32c0e30264ca37f1608a77585131c"
+        "meta": "2394d1e5553842406afaca22738bf5d204ebe17e81c0a50d6fcb37cc17a4487d"
       }
     }
   ]
