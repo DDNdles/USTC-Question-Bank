@@ -5,24 +5,24 @@
   "name_en": "Fundamentals of Microwave Technology",
   "department": "信息科学技术学院",
   "category": "professional",
-  "description": "理想传输线、空心波导、分布参数、储能与二端口网络的课堂数学练习。",
+  "description": "通用课堂无源传输线、波导本征问题和网络模型；自拟练习与作业数学推导分开，见 COVERAGE.md。",
   "stats": {
-    "total": 9,
+    "total": 49,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 9
+      "ai": 49
     },
     "by_type": {
       "proof": 1,
-      "solve": 8
+      "solve": 48
     },
     "by_difficulty": {
       "1": 0,
-      "2": 6,
-      "3": 3,
+      "2": 11,
+      "3": 38,
       "4": 0,
       "5": 0
     },
@@ -34,19 +34,36 @@
       "rights": "third_party_notes",
       "description": "以也西书架链接的 2022 作业资料知识点为参照，独立编写的 9 道课堂变式。",
       "count": 9
+    },
+    {
+      "id": "microwave_2022_passive_math_restatement",
+      "rights": "third_party_notes",
+      "description": "2022 作业已核、通用无源课堂数学任务；不传播原题图文、数据表或操作说明。非真题。",
+      "count": 35
+    },
+    {
+      "id": "microwave_lab_abstract_passive_questions",
+      "rights": "third_party_notes",
+      "description": "公开报告中的三条独立基础理论思考任务；不录实验操作、测量表、设备配置或作者答案。",
+      "count": 3
+    },
+    {
+      "id": "microwave_2025_abstract_slide_examples",
+      "rights": "third_party_notes",
+      "description": "§2.6 课件符号练习 1–4 独立复数解；例5与主作业第6题复用。未复制课件图。",
+      "count": 2
     }
   ],
   "known_notes": [
-    "仅参照通用基础电路与波导知识点，未把自拟练习冒称原作业或考试真题。",
-    "每条来源说明参照的上游知识点页码；不转载原作业、数字组合、图表、答案或实验工程。",
-    "未收录涉及实际雷达应用的作业条目。课堂题仅讨论低功率实验的理想数学模型或抽象无源网络。"
+    "旧 9 条为知识点自拟变式，不计入 2022 作业原资料覆盖；数学重述按其所解的通用数学条件关联页码，非原排版或真题。",
+    "正文只含通用基础电磁模型或抽象无源电路，不发布超出该范围的任务、原图、原文、答案文件或实验工程。见 COVERAGE.md。"
   ],
   "files": {
     "questions": "courses/EE3003/questions.jsonl",
     "taxonomy": "courses/EE3003/taxonomy.json"
   },
   "sha256": {
-    "questions": "b3e24073724297acda1801823990d6f0f186c02b1c08c05b9e88e9273be891ad",
+    "questions": "84bdeec1ed96a82d23f3dc89564b20eed489c8d983688f68107bea4c29d9c79b",
     "taxonomy": "481648f6da7bf1e327c04c5dc7c9b87f4c7a8abc959641c2c37a83180fbe2e83"
   }
 }
