@@ -5,15 +5,15 @@
   "name_en": "Digital Logic Circuits",
   "department": "信息科学技术学院",
   "category": "professional",
-  "description": "中国科学技术大学《数字逻辑电路》（课号 210050）结构化题库，收录 2015–2023 学年共 8 套期末真题与 06 班模拟卷（92 题），以及阎石、王红《数字电子技术基础（第六版）学习辅导与习题解答》第 1–8 章例题（66 题）、教材习题解答（227 题）与 7 套自测试卷（127 题），全库共 512 题、覆盖 42 个二级知识点，其中 449 题附原卷/原书参考解答（origin=official）、23 题来自 2019–2020 及 2020–2021 助教手写答案版（origin=community）、40 题由模型独立求解并配分步解析。",
+  "description": "中国科学技术大学《数字逻辑电路》（课号 210050）结构化题库，收录 2015–2023 学年共 8 套期末真题与 06 班模拟卷（92 题），以及阎石、王红《数字电子技术基础（第六版）学习辅导与习题解答》第 1–8 章例题（66 题）、教材习题解答（227 题）与 7 套自测试卷（127 题）。当前题量、隔离数和解答来源分类见自动生成的 stats。",
   "stats": {
     "total": 512,
     "quarantined": 1,
     "taxonomy_nodes": 51,
     "by_origin": {
-      "official": 448,
+      "official": 445,
       "community": 14,
-      "ai": 50
+      "ai": 53
     },
     "by_type": {
       "blank": 24,
@@ -68,7 +68,7 @@
     "taxonomy": "courses/210050/taxonomy.json"
   },
   "sha256": {
-    "questions": "d9748e6d037e2c217379b45ddaee41885f51654d1b1084e8bf31d9a877c67e42",
+    "questions": "7c7f0863ee273e9e5b13c97a2ad32e1f0c62aeb86c188221311f387699c18ce4",
     "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253"
   }
 }

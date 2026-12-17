@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="327" viewBox="0 0 740 327"><title>Functional NAND-only and NOR-only gate schematics</title><defs><marker id="arr" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#23445c"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="370" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Gate-only implementations (a tied pair inverts)</text>
+<rect x="15" y="62" width="166" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="99" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NAND(B,B) → B′</text>
+<path d="M181 79 H222" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="225" y="62" width="180" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="315" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NAND(A,B′)</text>
+<path d="M405 79 H430 V108 H505" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="15" y="140" width="166" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="99" y="163" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NAND(C,C) → C′</text>
+<path d="M181 157 H222" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="225" y="140" width="180" height="35" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="315" y="163" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#152f42">NAND(A,C′)</text>
+<path d="M405 157 H450 V130 H505" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="508" y="94" width="130" height="52" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="573" y="126" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NAND</text>
+<path d="M638 120 H694" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="711" y="128" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Y₁</text>
+<rect x="80" y="228" width="186" height="43" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="172" y="256" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NOR(C,D) → T</text>
+<path d="M266 249 H374" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="377" y="228" width="192" height="43" rx="5" fill="#f0f6f9" stroke="#23445c" stroke-width="2"/>
+<text x="472" y="255" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">NOR(T,T)</text>
+<path d="M569 249 H650" stroke="#23445c" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="675" y="255" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#152f42">Y₂</text>
+</svg>

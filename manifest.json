@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 135,
-    "questions": 34777,
+    "questions": 34779,
     "quarantined": 298,
     "by_origin": {
-      "official": 16481,
+      "official": 16466,
       "community": 3789,
-      "ai": 14507
+      "ai": 14524
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 1,
       "by_origin": {
-        "official": 448,
+        "official": 445,
         "community": 14,
-        "ai": 50
+        "ai": 53
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "d9748e6d037e2c217379b45ddaee41885f51654d1b1084e8bf31d9a877c67e42",
+        "questions": "7c7f0863ee273e9e5b13c97a2ad32e1f0c62aeb86c188221311f387699c18ce4",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "a63d5ad90c61149e89e53cdc540c1c034549e417a319eabe6d100907d601fded"
+        "meta": "5463177131a5b689eaa6c4fa3219426258bb8dc91d2e6c6ecdec2894549c116e"
       }
     },
     {
@@ -1312,12 +1312,12 @@
       "name_en": "Outline of Modern and Contemporary Chinese History",
       "department": "马克思主义学院",
       "category": "common",
-      "total": 1112,
+      "total": 1122,
       "quarantined": 1,
       "by_origin": {
-        "official": 657,
+        "official": 645,
         "community": 260,
-        "ai": 195
+        "ai": 217
       },
       "exam_years": [],
       "paths": {
@@ -1326,9 +1326,9 @@
         "meta": "courses/MARX1010/meta.json"
       },
       "sha256": {
-        "questions": "d6503a04ac3b9ea2ea528b14aac394ade257be76cac5426e1e62bfa5b02bc735",
+        "questions": "0bad308c44b2fbd83827e516fc53e5b3544df9922b6c9f2fa531b24c4893403b",
         "taxonomy": "3d574d04a227e5e130b55f2e754dcc3c55d10ebc0ca43f221f662b0b9dc39332",
-        "meta": "99db159c8161cc8be3f6ad512e40dec8fd936a6ad466d986f6d80b915366b4f0"
+        "meta": "22f69fff0300c0f7b4017f0d3310b9906c993e1089c757bf9040a976dfe11c4f"
       }
     },
     {
@@ -2244,12 +2244,12 @@
       "name_en": "Functional Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 290,
+      "total": 282,
       "quarantined": 0,
       "by_origin": {
         "official": 125,
         "community": 0,
-        "ai": 165
+        "ai": 157
       },
       "exam_years": [
         2016,
@@ -2270,9 +2270,9 @@
         "meta": "courses/MATH3004/meta.json"
       },
       "sha256": {
-        "questions": "c06e34b41bd50d2217a520f71f076a8a978db9d6e59888387ef03e314424b743",
+        "questions": "20833b18a3fb99ad7cbc4429440ea2de62481af7238716535c9198dcba82f9c5",
         "taxonomy": "4a8db535ade8a181d40d629df514bd4b5c59774800ad486a8bad54cf0437686f",
-        "meta": "6abe49b5de7db5b8906ba338cf24280296f34a55faab0121748e3de5f61e1524"
+        "meta": "7bf17415ae412402bf95d6845b326a08205effdbc536b30680e975a1ad68821c"
       }
     },
     {

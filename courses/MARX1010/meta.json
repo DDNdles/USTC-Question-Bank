@@ -7,25 +7,25 @@
   "category": "common",
   "description": "中国科学技术大学《中国近现代史纲要》（课号 MARX1010）结构化题库，收录 2022 春与 2026 年史纲机考题库（762 题）、人名/会议/期刊/著作/论战等专题练习与书本例题（254 题）以及史纲简记与问题总结（90 题）共 1,106 题，覆盖 14 个二级知识点，其中 1,075 题附题库标准答案（origin=official）、31 题由模型补充作答。",
   "stats": {
-    "total": 1112,
+    "total": 1122,
     "quarantined": 1,
     "taxonomy_nodes": 20,
     "by_origin": {
-      "official": 657,
+      "official": 645,
       "community": 260,
-      "ai": 195
+      "ai": 217
     },
     "by_type": {
       "blank": 21,
       "multi": 309,
       "single": 626,
-      "solve": 156
+      "solve": 166
     },
     "by_difficulty": {
       "1": 536,
       "2": 0,
       "3": 320,
-      "4": 128,
+      "4": 138,
       "5": 128
     },
     "exam_years": []
@@ -39,7 +39,7 @@
     },
     {
       "id": "mch_drill",
-      "count": 94,
+      "count": 104,
       "rights": "third_party_notes",
       "description": "《史纲简记》与《中国近现代史纲要问题总结》（90 题）"
     }
@@ -53,7 +53,7 @@
     "taxonomy": "courses/MARX1010/taxonomy.json"
   },
   "sha256": {
-    "questions": "d6503a04ac3b9ea2ea528b14aac394ade257be76cac5426e1e62bfa5b02bc735",
+    "questions": "0bad308c44b2fbd83827e516fc53e5b3544df9922b6c9f2fa531b24c4893403b",
     "taxonomy": "3d574d04a227e5e130b55f2e754dcc3c55d10ebc0ca43f221f662b0b9dc39332"
   }
 }
