@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35255,
-    "quarantined": 862,
+    "questions": 35232,
+    "quarantined": 884,
     "by_origin": {
-      "official": 15123,
-      "community": 3832,
-      "ai": 16300
+      "official": 15102,
+      "community": 3825,
+      "ai": 16305
     }
   },
   "courses": [
@@ -441,11 +441,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 512,
-      "quarantined": 1,
+      "quarantined": 2,
       "by_origin": {
-        "official": 377,
+        "official": 373,
         "community": 14,
-        "ai": 121
+        "ai": 125
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "26cb0cd4bb2cd5cb35c5c95b1f5a332dc3d6965260a04d064579fbca8d72e0a6",
+        "questions": "5fef4d8b5632640df9921b65982baf292512cc3e41b5119ec0e9d7024f7b5525",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "2a5e93c1e76b8834dd040af12c375857860d53f81bd6fa0c5ee01b09e2b932c2"
+        "meta": "7b05ea18358f5ac52835f484a1f5ffc15fbbfd4153dd824496e6d8f2de7e7ed0"
       }
     },
     {
@@ -1123,12 +1123,12 @@
       "name_en": "Mathematical Analysis (A3)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 218,
+      "total": 195,
       "quarantined": 0,
       "by_origin": {
-        "official": 134,
-        "community": 0,
-        "ai": 84
+        "official": 117,
+        "community": 7,
+        "ai": 71
       },
       "exam_years": [
         2016,
@@ -1138,8 +1138,7 @@
         2022,
         2023,
         2024,
-        2025,
-        2026
+        2025
       ],
       "paths": {
         "questions": "courses/MATH1003/questions.jsonl",
@@ -1147,9 +1146,9 @@
         "meta": "courses/MATH1003/meta.json"
       },
       "sha256": {
-        "questions": "f60bae6c052ce8e7f5ce3b3a4a17e002b66d38d677dc96eb37928811869bfcd8",
+        "questions": "f1159160c234772f535bcd7009c5c09df6777097555bf74b3b6bda6741180b2c",
         "taxonomy": "df0b909035a5334b7ce74f7814e35f49230d4b6c704f97f9cd8c0ab0bb890132",
-        "meta": "c3b36e166bdc1354910a78a69fcdab38edc2f16c8d6585e8f43c882704a5283f"
+        "meta": "75e1d03c2c49fd753ba880b8fc09025ffe3352e33acfebe5c99323a7ebbf19a1"
       }
     },
     {
@@ -2380,11 +2379,11 @@
       "department": "数学科学学院",
       "category": "professional",
       "total": 770,
-      "quarantined": 403,
+      "quarantined": 424,
       "by_origin": {
         "official": 23,
-        "community": 14,
-        "ai": 733
+        "community": 0,
+        "ai": 747
       },
       "exam_years": [
         2013,
@@ -2405,9 +2404,9 @@
         "meta": "courses/017144/meta.json"
       },
       "sha256": {
-        "questions": "d0ae493693b5387a8e295f5111406a6229eec6b3cb7c6966eee5a685d39bf64f",
+        "questions": "c6f603247c88b38cf56b94f387f67d1c272188d663c44e8464a6853535d13f80",
         "taxonomy": "896b1363f0217ff6b960cc0f816452b4b45ca07fdc420dd12d228f783cdb5b8f",
-        "meta": "127d8a606fed8cdac156d8e8efbda8f81f8a237f1c3b78c5e16ef6380913bbd6"
+        "meta": "6dc9208e3e447bb2eca9a3155422d340ea152e12fdbfa45eff0f0030bccfcd29"
       }
     },
     {

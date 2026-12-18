@@ -55,3 +55,12 @@ class DigitalLatchEvidenceTests(unittest.TestCase):
         self.assertIn("ET", answer)
         self.assertIn("99", answer)
         self.assertIn("70", answer)
+
+    def test_lamp_duplicate_preserves_the_alternate_wiring(self):
+        canonical = self.rows["210050-tb-ex-6-3-5"]
+        duplicate = self.rows["210050-tb-hw-6.30"]
+        self.assertFalse(canonical["quality"]["quarantined"])
+        self.assertTrue(duplicate["quality"]["quarantined"])
+        self.assertEqual(duplicate["quality"]["overlap_hint"], canonical["id"])
+        self.assertIn("74HC153", canonical["solution"]["md"])
+        self.assertIn("sol-mux-alternative", {f["id"] for f in canonical["solution"]["figures"]})
