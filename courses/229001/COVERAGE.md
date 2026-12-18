@@ -1293,3 +1293,61 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_c
 - **#19**：令 $m$ 为总品种数、$t$ 为有总数限制时的饼干块数。逐款专用旧法：(a) 取 $m$ 个类型位置中的8个，未排顺序，与真旧组合数位置选择同型，得 $\binom m8$；(b) 把从多到少的第1到8名逐个指派，类型不同，即旧有序前缀排列 $P(m,8)$，只数名次不数可能无界的实际用量；(c) $t$ 块同类不分、可空，用旧隔板数 $\binom{m+t-1}{t}$；(d) $t$ 个编号位置分别取任一品种，真旧题取恒等置换时交换条件自动成立，各编号便独立选择类型，给出 $m^t$；(e) 每种都出现，旧按缺失像的容斥给 $\sum_{j=0}^m(-1)^j\binom mj(m-j)^t$。
   - 网页 $(m,t)=(15,22)$：按 (a)–(e) 依次为 $6435,\ 259459200,\ 3796297200,\ 74818276426792144775390625,\ 451953110094783897600000$。
   - 印本 $(m,t)=(13,23)$：依次为 $1287,\ 51891840,\ 834451800,\ 41753905413413116367045797,\ 2498794849923090630912000$。
+
+## Levin 4e 第4章 Sequences 导言与 §4.1 Describing Sequences：预习、随文、阅读和 Practice
+
+[第4章导航](https://discrete.openmathbooks.org/dmoi4/ch_sequences.html)链接至[单页导言](https://discrete.openmathbooks.org/dmoi4/ch_sequences-2.html#ch_sequences-2)，固定PDF同在p.331上半：只有阅读动机与小节导航，未发现独立活动；§4.1列出的学习目标本身也不算题位。
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=331) p.331–344（印页311–324）。调查/Worksheet p.331–333，随文计算p.342–343，Reading和Practice 1–3在p.343，Practice 4起于p.343、余段与5在p.344。Practice 1–5均有真版差异。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 和 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述和解答为改动，不附原图、控件、代码或作者答案文案；非代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#subsec-preview-2) | 1 | `229001-levin4-seq41-preview-towers-hanoi` | 64盘最少$2^{64}-1=18446744073709551615$步。无移动速率不能给唯一时间；明确例假设每步1秒得约$5.845\times10^{11}$年。对最少性分别证明下界和构造。旧`CS1002A-lab-ic-05`只给局部编程递推，非整复。 |
+| [随文暖身](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#subsec-preview-5) | 1 | `229001-levin4-seq41-preview-towers-hanoi` | 实际指令尝试不同$n$，给$n=0$至6步数0、1、3、7、15、31、63，与同一调查记录共享而不漏原位。 |
+| [Preview 1](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#pa-seq-basics) | 8 | `229001-levin4-seq41-preview-towers-hanoi` | 2、3、4盘分别3、7、15；5盘拆15、1、15，合31；最后一槽给递推与基例。前一原位是开着给小$n$例，此为原明确各小问。 |
+| [随文计算 1](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#subsec-seq-python-3) | 1 | `229001-levin4-seq41-body-python-indexing` | 原试探式$2^n-1$代$n=3$输出7；实际本题从$a_0$数起，第3下标是15。 |
+| [随文计算 2](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#subsec-seq-python-5) | 1 | `229001-levin4-seq41-body-python-indexing` | 纠正式为$2^{n+1}-1$；给初值和递推核对，不需执行作者代码。 |
+| [随文计算 3](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#subsec-seq-python-6) | 1 | `229001-levin4-seq41-body-python-indexing` | 询问列出前20项，给确切$a_0$至$a_{19}$全表（从1至1048575）。 |
+| [随文可选探索](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#subsec-seq-python-11) | 0 | `229001-levin4-seq41-body-recursion-open`（开放参考） | 探索其它序列没有固定结果；给新递推、基例和逐步到达基例的执行步骤、前五项以及闭式核对。此前已完整示范的递归程序不另报原位。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#rq-seq-basics-closed-vs-recursive) | 4 | `229001-levin4-seq41-reading-closed-and-recurrence` | 四式逐判仅A/B为直接公式，提示B分母$4n$以$n\ge1$为域；C/D递推须有足够初项。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#rq-seq-basics-match) | 4 | `229001-levin4-seq41-reading-closed-and-recurrence` | 原四列依各一条关系一一配对，加法常数列、二倍减一列、逐次加一列、前两项和都具体给出初项；说明等差列也可满足另一个二阶式而在匹配中须唯一分配。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#rq-seq-basic-q) | 0 | `229001-levin4-seq41-reading-open-question`（开放参考） | 无唯一答案；给提问和简单检查角度，不代写读者自身感受。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#ww-seq-closed-find-term) | 2 | `229001-levin4-seq41-practice-evaluate-formulas` | 网页$n^2+6n+3$求$a_8=115$，纸$n^2+5n+4$求$a_7=88$，保原代值。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#ww-rec-arith-find-term) | 2 | `229001-levin4-seq41-practice-evaluate-formulas` | 网页初值2、公差2，纸初值3、公差6；两版从$a_0$到$a_4$，值10/27。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#ww-rec-geom-find-term) | 2 | `229001-levin4-seq41-practice-evaluate-formulas` | 网页初值8、公比2，纸初值9、公比7；两版从$a_0$到$a_6$，值512/1058841。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#ww-seq-intro-related) | 8 | `229001-levin4-seq41-practice-related-first-index-one` | 从$a_1$起。设$T_n=n(n+1)/2$：网页$T_n+1,n^2-1,(n-1)^2-1,(n+1)!-2$；纸$n^2-2,T_n+2,T_{n+3}+1,(n+3)!+1$。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#ww-seq-intro-related2) | 8 | `229001-levin4-seq41-practice-related-first-index-zero` | 从$a_0$起。网页$2n^2,n^3-2,5n(n+1),n^2+T_n$；纸$2^n-1,n^3-1,3n^2,2^n+n^2$。两版一一保留，有限前缀不声称唯一闭式。 |
+
+已解示例不虚增题位：[Example 4.1.7](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#eg-rice) 从第1天计，经递推加1移项可验证第30天 $2^{30}-1=1073741823$；[Example 4.1.9](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#subsec-formulas-for-sequences-19) 有作者解，不另录；其第7小项 $h_n$ 的数列 $6,10,18,\ldots$ 正式为 $2^{n+2}+2$，替代推法末行抄漏指数内的 $+1$，从上一列乘二应为 $2(2^{n+1}+1)$。这不改变任何 Practice 变体。旧 `229001-tb-open-36` 仅是同样前缀的生成函数，不整复随文索引核验。正式 [Additional Exercises 1–16](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics) 另批。
+本批13客观原位43目标，通过6新数学记录答全；另两个开放位各保可核验参考（共新增8条），无不当整复。暖身、Worksheet和正式调查共用同一条证明，不删除锚；正文三道具确定输出的步骤与可选探索分别记。
+
+#### Levin 4e §4.1 Describing Sequences：Additional Exercises
+
+- [作者正式网页](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics)与[固定作者 PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)末段逐号相同。PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，物理344–346页（印324–326）；#3跨页。教材由[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)提供出处，[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)为 CC BY-NC-SA 4.0，与代码 MIT 分开。独立中文重述与证明，不复刻作者题文、图或互动。
+- 16个原题号、31个末级问位（21个有小编号、10个无小编号），拆出分别要交付的公式、列表、例子、极长与极短等共48目标。13条新记录覆盖36目标；3组经实际真旧题目精确特化覆盖12目标。仅末段，不重计章开头、Reading、Practice 或已解例。
+
+| 原号 | 作者锚 / PDF物理页 | 目标数 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 1 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-2) / 344 | 5 | 新：`229001-levin4-seq41-add-01`；奇数的初值、通项及从b₂开始的部分和。 |
+| 2 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-3) / 344 | 2 | 新：`229001-levin4-seq41-add-02`；斐波那契部分和及抵消。 |
+| 3 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-4) / 344–345 | 4 | 新：`229001-levin4-seq41-add-03`；三组初值与共同二阶规则。 |
+| 4 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-5) / 345 | 2 | 新：`229001-levin4-seq41-add-04`；算前几项并重定移位序列。 |
+| 5 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-6) / 345 | 2 | 新：`229001-levin4-seq41-add-05`；默认第一串从0与指定第二串从1。 |
+| 6 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-7) / 345 | 2 | 新：`229001-levin4-seq41-add-06`；两个指数解的合成与初值。 |
+| 7 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-8) / 345 | 2 | 新：`229001-levin4-seq41-add-07`；两个指数解的差与初值。 |
+| 8 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-9) / 345 | 1 | 整组复用：`229001-tb-open-29`；特化见下。 |
+| 9 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-10) / 345 | 2 | 新：`229001-levin4-seq41-add-09`；两递推及充分性。 |
+| 10 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-11) / 345 | 5 | 新：`229001-levin4-seq41-add-10`；五式改写求和/连乘。 |
+| 11 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-12) / 345 | 5 | 新：`229001-levin4-seq41-add-11`；五式反向展开。 |
+| 12 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-13) / 345 | 1 | 新：`229001-levin4-seq41-add-12`；直线逐次切割平面。 |
+| 13 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-14) / 346 | 2 | 新：`229001-levin4-seq41-add-13`；禁20的三元串递推及G₅。 |
+| 14 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-15) / 346 | 9 | 整组复用：`229001-levin4-graph27-exercise-04`；特化见下。 |
+| 15 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-16) / 346 | 2 | 新：`229001-levin4-seq41-add-15`；以六角中心前进编号建立路径双射。 |
+| 16 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq_intro.html#exercises_seq_basics-17) / 346 | 2 | 整组复用：`229001-levin4-graph27-exercise-04`；特化见下。 |
+
+**旧题完整特化与原分问。**
+
+- **#8**：真旧同一递推已证相邻差固定。此题等式移项为 $a_n-a_{n-1}=a_{n-1}-a_{n-2}$，起差 $a_2-a_1=1$。取起点 $a_1=1$ 而非旧题的 $a_0=3$，按旧常差论证给 $a_n=1+(n-1)=n$。
+- **#14**：旧确证任意 $n$ 由长1/2块组成、恰有 $k$ 个长2块时，放置这些块的数为 $\binom{n-k}{k}$，并已按首块证明递推。专用时，把二元串中的0读成长1、1读成长2；两向互逆，串长 $\ell=n-k$、重量 $k$。因此 $n=11$ 时 $k=0,\ldots,5$、$\ell=11,\ldots,6$。逐长度用 $1^k0^{\ell-k}$ 可给实例，依从短到长为 111110、1111000、11100000、110000000、1000000000、00000000000；最长11、最短6。从短到长的数依次 $\binom65=6,\binom74=35,\binom83=56,\binom92=36,\binom{10}1=10,\binom{11}0=1$，合计144。
+  - 一般 $a_1=1$（0）；$a_2=2$（00、1）；把空串计为 $a_0=1$。按首0或首1拆去第一个字符，剩下总代价分别是 $n-1$ 和 $n-2$，故与旧块证明一样有 $a_n=a_{n-1}+a_{n-2}$（$n\ge2$）。从 $n=0$ 起为 $1,1,2,3,5,8,\ldots$。
+  - 在从第0行编号的帕斯卡三角形中，固定 $n$ 取行/列为 $(n-k,k)$ 的项；在相邻的行里每下降列1格，行号就增加1格。这条浅斜线的和为 $\sum_{k=0}^{\lfloor n/2\rfloor}\binom{n-k}{k}=F_{n+1}$，每条浅斜线给相邻的斐波那契数。
+- **#16**：旧项实际证明了长1块及互不交叠长2块的唯一分解、同一初值和递推。这里空板一种。首列上格若由竖牌覆盖，则这一列独自铺满，对应一个长1块；若由横牌覆盖，首列下格不能再竖铺，只能用另一块横牌与上面的横牌平行填满前两列，对应长2块。删首块、在余板重复，和从左读出块再唯一放回每块的两种局部铺法互逆。因此 $t_0=t_1=1,\ t_n=t_{n-1}+t_{n-2}$（$n\ge2$），从原题指定的 $t_1$ 列起为 $1,2,3,5,8,13,21,\ldots$。
