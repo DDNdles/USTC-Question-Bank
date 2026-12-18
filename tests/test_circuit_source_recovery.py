@@ -44,3 +44,18 @@ class CircuitSourceRecovery(unittest.TestCase):
         for n,k in [('05','stem'),('06','stem'),('08','solution'),('10','stem'),('13','solution')]:
             f=m['210045-exam-2017s-f-'+n][k]['figures'][0]
             self.assertEqual(f['sha256'], hashlib.sha256((root/f['path']).read_bytes()).hexdigest())
+
+    def test_2018_restored_circuits_and_initial_value_transforms(self):
+        root=Path('courses/210045')
+        m={r['id']:r for r in map(json.loads,(root/'questions.jsonl').read_text(encoding='utf8').splitlines())}
+        base='210045-exam-2018s-f-'
+        for n,k in (('08','07'),('11','10'),('12','10'),('15','14')):
+            self.assertTrue(m[base+n]['quality']['quarantined'])
+            self.assertEqual(m[base+n]['quality']['overlap_hint'],base+k)
+        for s in (1.,2.,5.,10.):
+            u=1/s-15/(4*(s+2))+15/(4*(s+3))
+            self.assertAlmostEqual((u-1/s-5/24)/(5*s/6)+(u-1/s)/2+u/4+(s*u-1)/5+(u+2/s)/4,0.)
+        self.assertAlmostEqual((12**-1+4**-1+3**-1+6**-1)**-1,1.2)
+        for n in ('01','02','03','04','05','06','07','09','13'):
+            f=m[base+n]['stem']['figures'][0]
+            self.assertEqual(f['sha256'],hashlib.sha256((root/f['path']).read_bytes()).hexdigest())
