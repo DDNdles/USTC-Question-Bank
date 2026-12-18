@@ -764,3 +764,21 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_c
 | [Additional 7](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-8) | 6 | `229001-levin4-graph25-add-07` | 五队赛是完全图边着色，用10场/日最多2，下界5并给逐日配对；另一拼车表是顶点着色，独立证 $A-B-D-F-J-A$ 奇圈逼3及三组。赛程可参阅已证 `011040-eastwind-5-05`（从 $K_6$ 的配对中移除一个点），但不能替代第二个原问。 |
 
 本批7个正式原号、25个目标，2新记录（10目标）、5组精准整复（15目标）。目标按题中明确的步骤、构造与判断分别计数；图和共同源中的同一原号不翻倍。两个拼车问题的原冲突表各自独立。Additional 8–14另批。
+
+## Levin 4e §2.5 Coloring：Additional Exercises 8–14
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html)和[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=181) p.181–182（印页161–162）：第8–9题在p.181，第10题题头与题图跨两页，第11–14题在p.182。两版原任务一致，作者网页第10题另明方法限制，第13题另有提示。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、图边数据、证明和编排为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 8](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-9) | 1 | `229001-levin4-graph25-add-08` | 在任一非空连通分量使用 `229001-exam-2023f-f-07` 的低度点定理；这是部分依据。按顶点数归纳删低度点、着色其余图、放回用未被至多5邻点占用的颜色。按原题不借四色定理。 |
+| [Additional 9](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-10) | 1 | `011040-sakura-ch7-20`（整复） | 取五圈 $C_5$ 外加一个与圈上五点都相邻的轮心。旧真解对这一六点轮图给 $P(k)=k[(k-2)^5-(k-2)]$，$P(3)=0$、$P(4)=120$，所以 $\chi=4$。任何四点团若含轮心，要求外圈中有三角形；若不含轮心则完全在外圈也不可能。因此无 $K_4$。 |
+| [Additional 10](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-11) | 1 | `229001-levin4-graph25-add-10` | 两版同11点20边Grötzsch图。`229001-levin4-graph23-add-14` 同图旧问只证非平面；本题独立以影色复制给四色，再证假设三色可将原色3的外点改成对应影色，得到五圈两色矛盾。不用四色、Brooks或团下界。 |
+| [Additional 11](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-12) | 1 | `229001-levin4-graph25-add-11` | 度严格小于 $\Delta$ 的顶点作根；依到根距离递减着色，非根至少有一较近邻点尚未着色；根本身度至多 $\Delta-1$。每步留有一色。 |
+| [Additional 12](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-13) | 1 | `229001-levin4-graph25-preview-six-colorings` 的有边树结论（整复） | 26个字母按字母表顺序作顶点，只在相邻位置间连边，构成25边的路径，不加末位与首位的边。旧解已证明任一有边树恰需两色，故最少两箱；编号奇、偶各一箱是一种实际分配，相邻的前两个字母已排除一箱。 |
+| [Additional 13](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-14) | 2 | `229001-levin4-graph25-add-13` | 一般保证当且仅当 $\Delta\ge5$；五边实例 $K_{1,5}$，除孤点外唯一。作者提示中的 $K_5$ 两个互补五圈给平衡反例，不另计目标。必要性用两个副本按度差加可分辨平行边补成4正则，各分量沿偶长Euler闭迹红蓝交替（参考 `011040-eng-source-6-07` 和 `011040-cs-2020f-final-4-2` 的局部引理），逐次成对进出得2红2蓝；删辅助边并限制回一个副本。 |
+| [Additional 14](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-15) | 1 | `229001-sol-combi-05`（整复） | 旧解已对同一个 $K_6$ 证明：固定一点，其五条关联边中至少三条同色。其另一端三点若有一条同色边，则和该点构成同色三角形；若全无，则三点彼此的三边均为另一色。这里的红蓝任意染边并非恰当边着色。 |
+
+本批7个正式原号、8个作答目标，4新记录（5目标）、3组精准整复（3目标）。一道求数值并证明按一个完整目标计；第13题的五边图与一般判据分别计，提示中的完全图反例另外给出而不当作新原位。
+
+§2.5 本节已对完29个客观原位、90个可答目标，包含导入、阅读、正文Investigate、作者网页/固定印本的已核练习版本与附加题；13个新记录、11组精确复用。六个同组Worksheet原位合为一条新记录，仍逐原位作答；网页与印本变体不把原号翻倍，个人反馈不计。这是本节范围，不是章末其余内容或全书。
