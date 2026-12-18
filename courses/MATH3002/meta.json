@@ -7,22 +7,22 @@
   "category": "professional",
   "description": "中国科学技术大学《实分析》（MATH3002）题库覆盖测度、可测函数、Lebesgue 积分、有界变差与绝对连续；收录 2015–2026 年 20 套试卷，按原卷大题编排，并收录 2007–2008 学年第二学期公开习题解答中的 40 道题。 中国科学技术大学普通《实分析》结构化题库（当前代码 MATH3002）。包含既有2015–2026期中/期末题与2007–2008《实变函数习题答案》，并增加2018春王作勤教师公开作业的逐题覆盖；未与实分析(H) 001702合并。",
   "stats": {
-    "total": 307,
+    "total": 308,
     "quarantined": 1,
     "taxonomy_nodes": 37,
     "by_origin": {
       "official": 0,
       "community": 39,
-      "ai": 268
+      "ai": 269
     },
     "by_type": {
       "blank": 1,
-      "proof": 261,
+      "proof": 262,
       "solve": 45
     },
     "by_difficulty": {
       "1": 3,
-      "2": 27,
+      "2": 28,
       "3": 186,
       "4": 80,
       "5": 11
@@ -94,7 +94,7 @@
       "id": "real_wang18s_lectures",
       "rights": "third_party_notes",
       "description": "王作勤2018春公开手写讲义 Lec01–28 的明确练习、核查与补证：新增10组，另记完整解复用、相邻补步和不作为题库记录的课堂例证。",
-      "count": 10
+      "count": 11
     },
     {
       "id": "real_wang18s_recitations",
@@ -120,7 +120,7 @@
     "taxonomy": "courses/MATH3002/taxonomy.json"
   },
   "sha256": {
-    "questions": "34e2d4ef96bb7352a9e7fe3f2cb70ef815a9c71e484cae7fca9a3efbe76b1224",
+    "questions": "6f8ae52d15eaea3c9a416c655084094ce31d539ac51533916ccde0c35283289b",
     "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7"
   }
 }

@@ -214,7 +214,7 @@
 
 ## 王作勤 2018 春普通实分析｜讲义明确任务
 
-逐份核查教师目录的 28 份正式讲义。下表只把讲义上有可确定数学命题且明确留下的练习、核查或补证纳入。**10 组独立新题**；此前已经完整解答的位置给精确链接，不另录。边注的短步骤合入其主论证或在表内答明，不把陈述、已展示的教案例或阅读标签充数。讨论课单独对账；行政材料不纳，不转载任何扫描和版面。
+逐份核查教师目录的 28 份正式讲义。下表只把讲义上有可确定数学命题且明确留下的练习、核查或补证纳入。**11 组独立新题**；此前已经完整解答的位置给精确链接，不另录。边注的短步骤合入其主论证或在表内答明，不把陈述、已展示的教案例或阅读标签充数。讨论课单独对账；行政材料不纳，不转载任何扫描和版面。
 
 | 教师讲义 | PDF 页数 | PDF SHA-256 |
 | --- | ---: | --- |
@@ -271,8 +271,8 @@
 | [Lec24 p. 4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec24.pdf#page=4) | 整复 `MATH3002-wang18s-pset13-1-q04` | 有限有符号测度绝对连续的 ε–δ 判据，是同一留证。 |
 | [Lec24 p. 7](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec24.pdf#page=7) | 关联／短补步 `MATH3002-wang18s-pset13-1-q02` | 页边问如何选对两个 σ 有限正测度都有限的互斥片：各取递增的有限测度穷尽 Eₙ、Fₙ，取 Eₙ∩Fₙ 的相邻差；对局部绝对连续项、奇异项求和的检查已由本题第 (iii)/(iv) 问覆盖。 |
 | [Lec25 p. 4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec25.pdf#page=4) | 整复 `MATH3002-wang18s-pset13-2-q01` | 两个微分结论均已独立证明。 |
-| [Lec26 p. 2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec26.pdf#page=2) | 关联／短补步 `MATH3002-wang18s-lec26-right-jump-measure` | 页边左连续旁问已在 p. 3 同一原子组回答；反方向 Stieltjes 构造对应 PSet9-2 #2。 |
-| [Lec26 p. 3](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec26.pdf#page=3) | `MATH3002-wang18s-lec26-right-jump-measure` | 讲义右侧 Check 指原子测度的外正则性，同时保留局部有限这一同句条件，并指明前行过强等同。 关联 p2 的左连续 Think，用同一原子例作答，不另立编号。 |
+| [Lec26 p. 2](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec26.pdf#page=2) | `MATH3002-wang18s-lec26-cdf-left-limit` | 页边 Think 使用分布函数自身的截集，与次页构造右跳测度独立；反方向 Stieltjes 构造对应 PSet9-2 #2。 |
+| [Lec26 p. 3](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec26.pdf#page=3) | `MATH3002-wang18s-lec26-right-jump-measure` | 讲义右侧 Check 指原子测度的外正则性，同时保留局部有限这一同句条件，并指明前行过强等同。 |
 | [Lec26 p. 4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec26.pdf#page=4) | 整复 `MATH3002-wang18s-pset14-1-q01` | 总变差的代数性质和区间可加性。 |
 | [Lec27 p. 3](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec27.pdf#page=3) | `MATH3002-wang18s-lec27-lipschitz-step-functional` | 同一个构造的两处 Check 合成一组；不另收后面已给证的 Riesz 表示。 |
 | [Lec27 p. 6](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Lec27.pdf#page=6) | 关联／短补步 `MATH3002-wang18s-pset14-2-q04` | 原页已有引理证明；按微分定理另证确是作业题要求，不重复记入讲义。 |
@@ -295,7 +295,7 @@
 | [Recitation2 p. 6–7](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=6) | 编号 9（含预备引理） | `MATH3002-wang18s-recitation2-vitali-ui` | 讨论编号 #9 有完整明确的两个引理分支和三条可作答断言；原仅写度量空间、却在证明中调用 Baire，故把缺失条件与反例并列。 |
 | [Recitation2 p. 13](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=13) | 补充第 1 题 | `MATH3002-wang18s-recitation2-lp-factorization` | p.13 明标补充第1题及一般指数推广；不是单方向 Hölder。 |
 | [Recitation2 p. 13](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=13) | 补充第 2 题 | `MATH3002-wang18s-recitation2-convolution-c0` | p.13 明标补充第2题；保留原共轭指数均严格在 (1,∞) 的条件。 |
-| [Recitation3 p. 9–10](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation3.pdf#page=9) | 补充第 1–3 项 | `MATH3002-wang18s-recitation3-uncentered-levels` | Recitation3 pp.9–10 原补充的三条分编号按同一极大函数组保留；下一页积分换序不是第4项。 |
+| [Recitation3 p. 9–10](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation3.pdf#page=9) | 补充第 1–3 项 | `MATH3002-wang18s-recitation3-uncentered-levels` | Recitation3 pp.9–10 原补充的三条分编号按同一极大函数组保留；下一页积分换序不是第4项；该页最后一句声称局部可积，题面与解答补明必要的辨析，并给反例。 |
 | [Recitation1 p. 1–4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation1.pdf#page=1) | 作业复讲：第3-1第1、3、4题及选做；第3-2可测函数条件 | 复用 `MATH3002-wang18s-pset3-1-q01` + `MATH3002-wang18s-pset3-1-q03` + `MATH3002-wang18s-pset3-1-q04` + `MATH3002-wang18s-pset3-1-opt` + `MATH3002-wang18s-pset3-2-q01` + `MATH3002-wang18s-pset3-2-q02` + `MATH3002-wang18s-pset3-2-q03` | Borel 可测性、线性像、十进制不含6、正测集和含盒，以及已覆盖的可测表示；第3-1第2项原为纯读。 |
 | [Recitation1 p. 3](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation1.pdf#page=3) | #6 可测数列的有限收敛点集 | 复用 `001702-16s-midterm-01` | 直接对旧证明的 Cauchy 表示取补。若使用本页后面所写 limsup=liminf，还需两者都有限，不能把发散到无穷包括进来。 |
 | [Recitation1 p. 3–4](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation1.pdf#page=3) | #7 外测度在递增集列上的连续性 | 复用 `001702-16s-midterm-02` | 旧题假设并集有界，但它所给的同外测度可测外包法不使用有界性：外测度有限时取开包交，外测度无穷时全空间就是同外测度外包；在各维度再以尾交递增，可测性不需要预先假设。 |

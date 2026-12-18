@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35335,
-    "quarantined": 344,
+    "questions": 35336,
+    "quarantined": 365,
     "by_origin": {
-      "official": 15471,
+      "official": 15465,
       "community": 3834,
-      "ai": 16030
+      "ai": 16037
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 1,
       "by_origin": {
-        "official": 393,
+        "official": 392,
         "community": 14,
-        "ai": 105
+        "ai": 106
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "14521dd6e72340543c3e998a1494cb7a923aa210072e59cb42abb13effd13807",
+        "questions": "756a2690422c72c68e735ba956bce34629b9e689969fa67d73e95afbc93a592e",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "bd9ebf6ee1742448e1a0c7ae8efc4652b38c6fda1a8c8b484a4f56599aa32faf"
+        "meta": "8a0f8a4b73aae3cf3526124ba46b8d5e0ba6bb13ef427cec6ff83ca370961dd8"
       }
     },
     {
@@ -1723,12 +1723,12 @@
       "name_en": "Real Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 307,
+      "total": 308,
       "quarantined": 1,
       "by_origin": {
         "official": 0,
         "community": 39,
-        "ai": 268
+        "ai": 269
       },
       "exam_years": [
         2015,
@@ -1749,9 +1749,9 @@
         "meta": "courses/MATH3002/meta.json"
       },
       "sha256": {
-        "questions": "34e2d4ef96bb7352a9e7fe3f2cb70ef815a9c71e484cae7fca9a3efbe76b1224",
+        "questions": "6f8ae52d15eaea3c9a416c655084094ce31d539ac51533916ccde0c35283289b",
         "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7",
-        "meta": "b27a7aac2127229d4c060171103c7cc892e42a3570be9410a60f59292bd92f19"
+        "meta": "724a0badcd556c971adae22e5d8b6f46fa2268808db88bc08087992248b78d79"
       }
     },
     {
@@ -1863,11 +1863,11 @@
       "department": "数学科学学院",
       "category": "professional",
       "total": 204,
-      "quarantined": 0,
+      "quarantined": 21,
       "by_origin": {
-        "official": 79,
+        "official": 74,
         "community": 0,
-        "ai": 125
+        "ai": 130
       },
       "exam_years": [
         2011,
@@ -1887,9 +1887,9 @@
         "meta": "courses/017129/meta.json"
       },
       "sha256": {
-        "questions": "d3110da50e85c57736eb0c96b8dc083acbf6d8b78339598d4314b3eb4e5e66f8",
+        "questions": "4bb7e81d8a0c8dfdd446b46e7f11f40ee2e126f9980bbd79a653437080a36e27",
         "taxonomy": "bb6941b4a854d00bb968a5f525afdab13328e3b614d3c89800dc34ac233dffb1",
-        "meta": "40434893bb75c5104aebaeb3416d1f359b834a2160aa483afaddbfb8c6252730"
+        "meta": "2a93d46d6f253aec7f911012ffdc53ca10cbedbc9b9ce043757d69a353f22d9e"
       }
     },
     {
