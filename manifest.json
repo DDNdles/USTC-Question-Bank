@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 149,
-    "questions": 35496,
+    "questions": 35503,
     "quarantined": 1602,
     "by_origin": {
       "official": 14167,
       "community": 3827,
-      "ai": 17502
+      "ai": 17509
     }
   },
   "courses": [
@@ -1929,12 +1929,12 @@
       "name_en": "Partial Differential Equations",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 133,
+      "total": 140,
       "quarantined": 0,
       "by_origin": {
         "official": 59,
         "community": 0,
-        "ai": 74
+        "ai": 81
       },
       "exam_years": [
         2020,
@@ -1948,9 +1948,9 @@
         "meta": "courses/001122/meta.json"
       },
       "sha256": {
-        "questions": "499077da033e9ed41b041c9dcf2f9975d31d8b53bef25322ff4aa2064fb56070",
+        "questions": "a42ab08edb83da768308378460c7d056845125896dab19caa04a7bcd514cb07f",
         "taxonomy": "b3f455ac6780171f60a18b5023c1e28c2ecc89e9af0a93d2b3c6a0f375df02eb",
-        "meta": "1855ba3f52302bae9f9c34dd2de303dcc5fc8b8595dbda41e3c01290f1eefb50"
+        "meta": "be010c73d7932756ea0d3bbae5ddcaf530d1a37a69a182b723f4fdb4304e332d"
       }
     },
     {
