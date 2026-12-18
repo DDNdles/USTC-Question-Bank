@@ -1,3 +1,5 @@
+import itertools
+from hashlib import sha256
 import hashlib
 import json
 from pathlib import Path
@@ -29,3 +31,41 @@ class DigitalPracticePaperAudit(unittest.TestCase):
         for mode, modulus in ((0, 12), (1, 10)):
             exact = [n for n in range(16) if (n & 0b1101) == 0b1001 and ((n >> 1 & 1) ^ mode)]
             self.assertEqual(exact, [modulus - 1])
+
+    def test_third_paper_gate_connections_and_state_transitions(self):
+        for signal in (0, 1):
+            self.assertEqual([not(signal and 1), not(signal or 0), signal ^ 1, not(signal ^ 0), not((signal and 1) or 0)], [not signal]*5)
+        for initial in range(16):
+            states = [initial]
+            for _ in range(16):
+                q = states[-1]
+                states.append(4 if q & 12 == 12 else q + 1)
+            self.assertIn(4, states)
+        levels = [4 - .5*m for m in range(4, 13)]
+        self.assertEqual(levels, [2, 1.5, 1, .5, 0, -.5, -1, -1.5, -2])
+        for a,b,c,d in itertools.product((0,1), repeat=4):
+            if b or c or d:
+                f = ((not a and not b and not c and d) or
+                     (not a and not b and c and not d) or
+                     (a and not b and not c and d) or (a and c and not d))
+                self.assertEqual(f, ((not b and not c) or (not b and not d) or (a and c and not d)))
+
+    def test_third_paper_compatibility_and_reset_recovery(self):
+        from math import log
+        self.assertAlmostEqual(.98 * log(2), .679284, places=6)
+        self.assertAlmostEqual(.98 * log(3), 1.076640, places=6)
+        self.assertLess(.98 * log(2), .98 * log(3))
+        records = {q['id']: q for q in map(json.loads, Path('courses/210050/questions.jsonl').read_text(encoding='utf-8').splitlines())}
+        for canonical, former in [('03-01', ('03-02','03-03','03-04','03-05')), ('06-01', ('06-02',))]:
+            pref = '210050-paper3-'
+            self.assertFalse(records[pref + canonical]['quality']['quarantined'])
+            for suffix in former:
+                item = records[pref + suffix]
+                self.assertTrue(item['quality']['quarantined'])
+                self.assertEqual(item['quality']['overlap_hint'], pref + canonical)
+                self.assertFalse(item['stem']['figures'] or item['solution']['figures'])
+        for suffix in ('06-01','07-01'):
+            item = records['210050-paper3-'+suffix]
+            fig = item['solution']['figures'][0]
+            self.assertTrue(fig['path'].endswith('-audit-timing.svg'))
+            self.assertEqual(sha256((Path('courses/210050')/fig['path']).read_bytes()).hexdigest(), fig['sha256'])

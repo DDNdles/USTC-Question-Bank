@@ -7,26 +7,26 @@
   "category": "professional",
   "description": "中国科学技术大学《近世代数》（课号 MATH3001）结构化题库，收录 2019–2026 年13 套期中/期末真题（含 2019 年三次随堂/期中测验，共 255 题），覆盖 30 个二级知识点，其中 2023 期末 26 题附原卷参考解答（origin=official）、其余 229 题由模型独立求解。",
   "stats": {
-    "total": 228,
-    "quarantined": 4,
+    "total": 179,
+    "quarantined": 6,
     "taxonomy_nodes": 38,
     "by_origin": {
       "official": 26,
       "community": 0,
-      "ai": 202
+      "ai": 153
     },
     "by_type": {
       "blank": 9,
-      "proof": 90,
+      "proof": 71,
       "single": 21,
-      "solve": 108
+      "solve": 78
     },
     "by_difficulty": {
       "1": 0,
-      "2": 34,
-      "3": 92,
-      "4": 81,
-      "5": 21
+      "2": 30,
+      "3": 78,
+      "4": 58,
+      "5": 13
     },
     "exam_years": [
       2019,
@@ -41,7 +41,7 @@
   "batches": [
     {
       "id": "alg_exams",
-      "count": 228,
+      "count": 179,
       "rights": "third_party_exam",
       "description": "2019–2026 年近世代数 13 套期中/期末真题及随堂测验（255 题）"
     }
@@ -56,7 +56,7 @@
     "taxonomy": "courses/MATH3001/taxonomy.json"
   },
   "sha256": {
-    "questions": "d4bd443140207abad5342db6ff798c0baf8154c741a75e65b39183b38935fadb",
+    "questions": "3ca74b31718574217c0930ab99697a0d6eb3bef9e8659d98bbe1607f75db3e64",
     "taxonomy": "2be8dc0fc7a741599433dad7c6c0d0a7803efd89a725b40ae18dbe407b4cee24"
   }
 }

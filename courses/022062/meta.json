@@ -5,20 +5,20 @@
   "name_en": "Thermodynamics and Statistical Physics (A)",
   "department": "物理学院",
   "category": "professional",
-  "description": "中国科学技术大学《热力学与统计物理A》（课号 022062）结构化题库，收录 2016–2025 春19 套期中/期末真题及 2024 春第二次小测验（共 306 题），覆盖 31 个二级知识点，其中 255 题附原卷参考解答（origin=official）、51 题由模型独立求解与推导。",
+  "description": "中国科学技术大学《热力学与统计物理A》结构化题库。按公开可核对的18份期中、期末卷恢复完整大题，保留旧分问入口；另含2024年春季第二次小测的录入记录。",
   "stats": {
     "total": 306,
-    "quarantined": 161,
+    "quarantined": 211,
     "taxonomy_nodes": 39,
     "by_origin": {
-      "official": 75,
+      "official": 1,
       "community": 0,
-      "ai": 231
+      "ai": 305
     },
     "by_type": {
       "blank": 1,
-      "proof": 18,
-      "solve": 287
+      "proof": 14,
+      "solve": 291
     },
     "by_difficulty": {
       "1": 2,
@@ -45,19 +45,20 @@
       "id": "tsp_exams",
       "count": 306,
       "rights": "third_party_exam",
-      "description": "2016–2025 春热力学与统计物理A 19 套期中/期末及小测真题（306 题）"
+      "description": "2016–2025年春季的18份期中或期末卷及2024年春季小测录入记录；条目数含隔离的旧分问入口，不等于可练习题数。"
     }
   ],
   "known_notes": [
-    "2016、2018–2025 年绝大部分期中/期末及 2024 春第二次小测验共 255 题附原卷官方参考解答（origin=official）；2017 春期中、2017 期末、2021 期中及 2019 期中部分题共 51 题由模型独立求解（origin=ai）。",
-    "原 4 道低置信度题已对照原卷 PDF 修正推导（含 $p_A p_B^2$ 笔误与热力学约束推导）并解除隔离，全库已清零隔离（quarantined=0）。"
+    "本次逐条复核306条原记录。301条考试记录整理为91道完整大题，210个旧分问入口保留ID并隔离；5条小测记录中4条可独立练习，1条缺系统参数与题干，仍隔离。",
+    "考试题给出对应公开卷及页码；参考解答、独立推导和更正分别注明。小测未找到可核对的原卷，不把现存文字当作已认证的原题或官方解答。",
+    "档案的2020年春季期中PDF与2017年春季期中PDF相同，未重复计入。2025年春季期中档案标签与卷首学年不一致，保留两种信息，不据此断定真实考试日期。"
   ],
   "files": {
     "questions": "courses/022062/questions.jsonl",
     "taxonomy": "courses/022062/taxonomy.json"
   },
   "sha256": {
-    "questions": "858b2ea8d8fc68e77de171f0735d2f820f10766924948021f65795c3eb4c6e66",
+    "questions": "665f034a75c7e099d58dfe620590af99305a54b261f040da6726d9a3ff0e0d29",
     "taxonomy": "7c880ca7c3293b5bfb43fefc55bbc58e6d651a1060c8cb90639ab15ada1c9786"
   }
 }

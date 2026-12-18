@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35047,
-    "quarantined": 1157,
+    "questions": 34998,
+    "quarantined": 1214,
     "by_origin": {
-      "official": 14751,
+      "official": 14669,
       "community": 3831,
-      "ai": 16465
+      "ai": 16498
     }
   },
   "courses": [
@@ -441,11 +441,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 512,
-      "quarantined": 6,
+      "quarantined": 11,
       "by_origin": {
-        "official": 314,
+        "official": 306,
         "community": 14,
-        "ai": 184
+        "ai": 192
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "410b84e68b41388e5e71ddc4ae56fc873874f70cb86eb478c2bcfc359aeed4b5",
+        "questions": "960730f0832460273f6cec789b63c13bac56470ab3bcc49dada6907ccdac8019",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "4c8091ca4da0edab8daca31c013d4aee6ef1136a6ffda709bd6968fb705a79c3"
+        "meta": "f6943ddc371bc2e2f38f626307ef7abd66415535004a55baed7a515df39fa043"
       }
     },
     {
@@ -1797,12 +1797,12 @@
       "name_en": "Abstract Algebra",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 228,
-      "quarantined": 4,
+      "total": 179,
+      "quarantined": 6,
       "by_origin": {
         "official": 26,
         "community": 0,
-        "ai": 202
+        "ai": 153
       },
       "exam_years": [
         2019,
@@ -1819,9 +1819,9 @@
         "meta": "courses/MATH3001/meta.json"
       },
       "sha256": {
-        "questions": "d4bd443140207abad5342db6ff798c0baf8154c741a75e65b39183b38935fadb",
+        "questions": "3ca74b31718574217c0930ab99697a0d6eb3bef9e8659d98bbe1607f75db3e64",
         "taxonomy": "2be8dc0fc7a741599433dad7c6c0d0a7803efd89a725b40ae18dbe407b4cee24",
-        "meta": "f91dd6a678289d09b54ba128d76b60b125e646b09fcb4da06451a81cda94e53c"
+        "meta": "af363f57d331595da146a66014e0abee726fe2e3b14229a36302fdf458df73ad"
       }
     },
     {
@@ -2208,11 +2208,11 @@
       "department": "物理学院",
       "category": "professional",
       "total": 306,
-      "quarantined": 161,
+      "quarantined": 211,
       "by_origin": {
-        "official": 75,
+        "official": 1,
         "community": 0,
-        "ai": 231
+        "ai": 305
       },
       "exam_years": [
         2016,
@@ -2232,9 +2232,9 @@
         "meta": "courses/022062/meta.json"
       },
       "sha256": {
-        "questions": "858b2ea8d8fc68e77de171f0735d2f820f10766924948021f65795c3eb4c6e66",
+        "questions": "665f034a75c7e099d58dfe620590af99305a54b261f040da6726d9a3ff0e0d29",
         "taxonomy": "7c880ca7c3293b5bfb43fefc55bbc58e6d651a1060c8cb90639ab15ada1c9786",
-        "meta": "c9c86ff8590fd9b21d6b6ffec95cfce9ffbf28a4a0084c799f2b5c026200f2ce"
+        "meta": "5ccfacb5db0b8f153975bc4578458fa147ae03928cf5734e353ec190e6877d8e"
       }
     },
     {
