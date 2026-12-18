@@ -7,24 +7,24 @@
   "category": "common",
   "description": "中国科学技术大学《线性代数(B1)》（课号 MATH1009）结构化题库，收录 2010–2026 学年 42 套期中/期末真题，以及李尚志《线性代数学习指导》第 1–4、6、8、9 章例题分析与解答。",
   "stats": {
-    "total": 869,
+    "total": 826,
     "quarantined": 0,
     "taxonomy_nodes": 41,
     "by_origin": {
-      "official": 595,
-      "community": 273,
-      "ai": 1
+      "official": 552,
+      "community": 271,
+      "ai": 3
     },
     "by_type": {
-      "blank": 212,
-      "proof": 370,
-      "solve": 287
+      "blank": 194,
+      "proof": 354,
+      "solve": 278
     },
     "by_difficulty": {
-      "1": 34,
-      "2": 283,
-      "3": 334,
-      "4": 188,
+      "1": 33,
+      "2": 264,
+      "3": 321,
+      "4": 178,
       "5": 30
     },
     "exam_years": [
@@ -46,7 +46,7 @@
   "batches": [
     {
       "id": "la1_exams",
-      "count": 550,
+      "count": 507,
       "rights": "third_party_exam",
       "description": "2010–2026 学年 42 套期中/期末真题（花开花败 20 套参考解答 + 22 套单卷）"
     },
@@ -69,7 +69,7 @@
     "taxonomy": "courses/MATH1009/taxonomy.json"
   },
   "sha256": {
-    "questions": "bb1c6978e4f1264d4bf6c63fc2d04af4a918de23303dcf30bd2d16f8e611e05e",
+    "questions": "d79e03d54b0edebcdc40b43b5acbd88d79b6acf731d72a07ddf5fedeaab98191",
     "taxonomy": "ba8d0730bb724b58344c8a48e59358e7a8734c29febb55fa863b04fea77d3a02"
   }
 }
