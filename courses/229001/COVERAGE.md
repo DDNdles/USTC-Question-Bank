@@ -703,3 +703,24 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_g
 | [Additional 12](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-13) | 4 | `229001-levin4-graph24-add-12` | 十一点原图边表，找到 Hamilton 路并判断该路不能闭合、给大小5/6的二部分解、排除任一 Hamilton 圈、证明一般的部大小差至少2排除 Hamilton 路。未复制图。 |
 
 本批6个正式原号、12个目标；5新（11目标）加1整复（1目标）。第12题（1）的构造与其能否闭合按一个原列复合项计，两问均独立解释。计入既有 Preview/Reading、双版本 Practice 与 Additional 1–6，本节已核对22个正式原位、93个目标，15新记录、6整复（预览同一组六图在两个原位合成一个记录，Practice两版不重计原号）。开放反馈和已讲解的七桥例不冒算新题；这不是全书覆盖。
+
+## Levin 4e §2.5 Coloring：Preview 与 Reading
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=170) 对应地图p.170（印页150）、工作纸p.171–172（印页151–152）、Reading p.178（印页158），原数学一致。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述、邻接边集和编排为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Preview Investigate](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#sec_coloring-3-2) | 1 | `229001-levin4-graph25-preview-map-colors` | 原地图13区域、29条正长度邻接。直接4色证书和3色矛盾；短 $IK$ 实为邻接，不把角接触纳入。 |
+| [Preview Worksheet 1](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#pa-gt-coloring-1) | 2 | `229001-levin4-graph25-preview-six-colorings`（1） | $K_6$ 各点各一色；全相邻给下界6。 |
+| [Preview Worksheet 2](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#pa-gt-coloring-2) | 2 | `229001-levin4-graph25-preview-six-colorings`（2） | $K_{5,3}$ 同部同色，每部一色，有边排除1色。 |
+| [Preview Worksheet 3](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#pa-gt-coloring-3) | 2 | `229001-levin4-graph25-preview-six-colorings`（3） | $C_8$ 交替两色并证最优，偶圈与二部性的旧证明 `229001-hw7-07` 仅作局部佐证。 |
+| [Preview Worksheet 4](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#pa-gt-coloring-4) | 2 | `229001-levin4-graph25-preview-six-colorings`（4） | $C_7$ 两色不可能，具体给3色；奇圈非二部性可复 `229001-hw7-07` 的局部结论。 |
+| [Preview Worksheet 5](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#pa-gt-coloring-5) | 2 | `229001-levin4-graph25-preview-six-colorings`（5） | 给13点12边的具体二分证书及1色不行，`229001-tb-open-13` 的根距二分是局部旧法。 |
+| [Preview Worksheet 6](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#pa-gt-coloring-6) | 2 | `229001-levin4-graph25-preview-six-colorings`（6） | 给13点原图的四组与三色矛盾。原路径把 $AI$ 笔画重描，alt称28但实为27条不同简单边；只保唯一无向邻接。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#rq-gt-coloring-degree) | 1 | `229001-tb-open-13`（整复） | 假。五叶星 $K_{1,5}$ 的中心度为5；根距奇偶二分可用两色（中心一色、所有叶子另一色），而有一条边不能1色，所以 $\chi=2$，不是至少5。完整应用已证树二分。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#rq-gt-coloring-edges) | 1 | `229001-levin4-graph25-reading-number-vs-index` | 解释相邻顶点异色与同端点的边异色，分别取最小颜色数；用五叶星的2/5作区分。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#rq-gt-coloring-q) | 0 | 开放提问 | 读者自选尚有疑问的内容，不计客观题。 |
+
+工作纸共同前言 [归纳题](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#PA-coloring-vertices) 是上述六号共享的1个额外目标，`229001-levin4-graph25-preview-six-colorings` 给完全图、非空完全二部图、奇偶圈、非平凡树的一般色数；两版同问，非第七个工作纸原号。
+
+本批9个正式客观原位、16个目标（合计表中15与共同归纳1）；3新记录15目标（六题合为一个记录）、1整复1目标；开放反馈另列。正文明确的课程排程Investigate、其它随文目标及Practice/Additional留后分批。
