@@ -5,25 +5,25 @@
   "name_en": "Complex Analysis",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《复分析》（课号 MATH3008）结构化题库，收录 2011–2026 年23 套数学学院复分析期中/期末真题（305 题），覆盖 25 个二级知识点，其中 2026 期中13 题附原卷参考解答（origin=official）、其余 292 题由模型独立证明与求解。",
+  "description": "中国科学技术大学《复分析》（MATH3008）结构化题库，共 308 条。既有 2011–2026 年 23 套题的记录保留；2021 春期末新增 3 条，卷中其余已覆盖问位逐项在来源账对应。",
   "stats": {
-    "total": 305,
+    "total": 308,
     "quarantined": 2,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 13,
       "community": 0,
-      "ai": 292
+      "ai": 295
     },
     "by_type": {
-      "proof": 120,
-      "solve": 185
+      "proof": 122,
+      "solve": 186
     },
     "by_difficulty": {
       "1": 4,
-      "2": 48,
-      "3": 139,
-      "4": 95,
+      "2": 49,
+      "3": 140,
+      "4": 96,
       "5": 19
     },
     "exam_years": [
@@ -47,18 +47,25 @@
       "count": 305,
       "rights": "third_party_exam",
       "description": "2011–2026 年复分析 23 套期中/期末真题（305 题）"
+    },
+    {
+      "id": "complex_2021s_final",
+      "count": 3,
+      "rights": "third_party_exam",
+      "description": "2021-07-17 复分析春季期末：10 个原号、16 个作答目标，新增 3 条，逐位复用见来源账"
     }
   ],
   "known_notes": [
     "2026 年复分析期中试卷（13 题）附参考解答标记为 origin=official；2011–2025 年 22 套无标答期中/期末真题共 292 题由模型独立给出严格证明与计算（origin=ai）。",
-    "原 7 道隔离题已对照原卷恢复并完成严格论证（含修正单连通域认定），剩余 2 题因原卷确实缺条件或条件冲突保持 quality.quarantined=true。"
+    "原 7 道隔离题已对照原卷恢复并完成严格论证（含修正单连通域认定），剩余 2 题因原卷确实缺条件或条件冲突保持 quality.quarantined=true。",
+    "2021-07-17 春季复分析期末公开归档为一张横向物理页、左右两逻辑页。共 10 原号、16 个作答目标：新录第 4(1)、第 9、10 题，其余 8 个作答目标由既有题完整覆盖。新增解答为独立推导。"
   ],
   "files": {
     "questions": "courses/MATH3008/questions.jsonl",
     "taxonomy": "courses/MATH3008/taxonomy.json"
   },
   "sha256": {
-    "questions": "c2b6565bd9e2f6ea601d2353436b7650c3b6be03de779a375a48fb306f8766c6",
+    "questions": "a379cd34e303ea95d9702e92ba4e414dc4a3a1408efca155ff603b6129e1bb3a",
     "taxonomy": "e03e318d384a7d49316a0e4cc76149bcdf8607e4ecde593f01312b1f42ae3cf8"
   }
 }
