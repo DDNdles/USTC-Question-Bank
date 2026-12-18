@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 34788,
-    "quarantined": 1493,
+    "questions": 34734,
+    "quarantined": 1602,
     "by_origin": {
-      "official": 14248,
-      "community": 3830,
-      "ai": 16710
+      "official": 14167,
+      "community": 3827,
+      "ai": 16740
     }
   },
   "courses": [
@@ -67,12 +67,12 @@
       "name_en": "Mathematical Analysis (B1)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 541,
+      "total": 486,
       "quarantined": 0,
       "by_origin": {
-        "official": 139,
-        "community": 300,
-        "ai": 102
+        "official": 134,
+        "community": 295,
+        "ai": 57
       },
       "exam_years": [
         2011,
@@ -98,9 +98,9 @@
         "meta": "courses/MATH1006/meta.json"
       },
       "sha256": {
-        "questions": "7a22b9f5ee9a66b6a80dc52dab9375740e788f61e197eabb6d70514932bb9a4a",
+        "questions": "8cb467c7604a7992de0999c3ac871b8a1b2c9260ea248c59e0e8c8f6857b6a1e",
         "taxonomy": "d226ca22ebfabb06ced10e4304e8f85a1f00d94bfea10da6e7a16c8878ab56a4",
-        "meta": "87d5818b062fd0ef6d09f2bcf5169f25723c1bdf8cc7b056150f1501008197fe"
+        "meta": "927adaf69b2544b682fbbd9c7952f7b2140086f98fdb3455b4658115f6927ece"
       }
     },
     {
@@ -297,9 +297,9 @@
       "total": 121,
       "quarantined": 4,
       "by_origin": {
-        "official": 13,
+        "official": 3,
         "community": 0,
-        "ai": 108
+        "ai": 118
       },
       "exam_years": [
         2017,
@@ -316,9 +316,9 @@
         "meta": "courses/PHYS1004A/meta.json"
       },
       "sha256": {
-        "questions": "79cea218300812148fbdf00894016ceb82cdf32fd7cc9a8f61d2031517af60e0",
+        "questions": "1000824232eb709060d39197bffcfede147b0d4ec04fc8edbd302a008a67106b",
         "taxonomy": "dc37a23b0987cc00d11ab727700b3a1584ffb3419853a2e9698e15a9c361de92",
-        "meta": "8aea3ce9a81e43cab51ee60a73d4b7f89a4994b4ed7ad0dba1bbcb8f60b189e1"
+        "meta": "575dd4cb3b82e0b7f3c16ca1f40684ff06310419623e626b7852696c4afdec10"
       }
     },
     {
@@ -782,11 +782,11 @@
       "department": "物理学院",
       "category": "common",
       "total": 131,
-      "quarantined": 0,
+      "quarantined": 103,
       "by_origin": {
-        "official": 42,
-        "community": 0,
-        "ai": 89
+        "official": 0,
+        "community": 2,
+        "ai": 129
       },
       "exam_years": [
         2024,
@@ -799,9 +799,9 @@
         "meta": "courses/PHYS1004H/meta.json"
       },
       "sha256": {
-        "questions": "58e52656f71181f826104e8027b4e56f2355d2e8b98168f5c51e1a4e66e633f3",
+        "questions": "195673da11a7271e3628e9b4de26ef5b742bc1f0f707ffe7f4d64a6bfeffef8a",
         "taxonomy": "767ad79ce6a76b44b0ad0ed1bb4e1f0ac279ce288455cf6a61820e9ab50a3f64",
-        "meta": "d1d161cdef71b6e995eb1b5a6e240f84ea54bbe1f3044ec5d87edabf697c3faf"
+        "meta": "7fc9bc830c9dcf4ff659cfd00aa42befacf180d2d9fe3f6ae1754bf4a6d151a4"
       }
     },
     {
@@ -2024,12 +2024,12 @@
       "name_en": "Fundamentals of Electric Circuits",
       "department": "信息科学技术学院",
       "category": "professional",
-      "total": 142,
-      "quarantined": 25,
+      "total": 143,
+      "quarantined": 31,
       "by_origin": {
-        "official": 24,
+        "official": 0,
         "community": 66,
-        "ai": 52
+        "ai": 77
       },
       "exam_years": [
         2016,
@@ -2049,9 +2049,9 @@
         "meta": "courses/210045/meta.json"
       },
       "sha256": {
-        "questions": "30d979963b94d940b1547e9d469682ae40970f52814c1640ec9bafcd9d32e7df",
+        "questions": "f596594d06785d91fb0e612ce81e3df61385321e6f3a2b934885bca705c17b4b",
         "taxonomy": "c245b21d7f12d5ef184d67563d4071d430322e0500d0bcd6bd6ccc0df1191f98",
-        "meta": "ac279c3dea405ba925c811f39491e8a7e5c2a7b891865a998fc3dc91acbc3d30"
+        "meta": "fe71c2e88c328efb302c6a892b89427e31c731f57093cde4a6771f4a256fa283"
       }
     },
     {

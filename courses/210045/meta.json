@@ -5,24 +5,24 @@
   "name_en": "Fundamentals of Electric Circuits",
   "department": "信息科学技术学院",
   "category": "professional",
-  "description": "中国科学技术大学《电路基本理论》（课号 210045）结构化题库，收录 2015–2025 学年10 套期末考试真题及公开参考答案（去重后共 140 题），覆盖 17 个二级知识点，其中 101 题附参考解答（origin=official）、39 题由模型依据精裁电路原图结合原卷电路拓扑说明求解。",
+  "description": "中国科学技术大学《电路基本理论》题库。对照2015–2016至2024–2025十场公开试卷逐题审校，恢复题图、完整大题和缺录题；复核原卷、参考解与独立推导的来源。",
   "stats": {
-    "total": 142,
-    "quarantined": 25,
+    "total": 143,
+    "quarantined": 31,
     "taxonomy_nodes": 27,
     "by_origin": {
-      "official": 24,
+      "official": 0,
       "community": 66,
-      "ai": 52
+      "ai": 77
     },
     "by_type": {
-      "blank": 56,
+      "blank": 57,
       "solve": 86
     },
     "by_difficulty": {
       "1": 0,
       "2": 10,
-      "3": 59,
+      "3": 60,
       "4": 65,
       "5": 8
     },
@@ -42,21 +42,22 @@
   "batches": [
     {
       "id": "circuit_exams",
-      "count": 142,
+      "count": 143,
       "rights": "third_party_exam",
-      "description": "2015–2025 学年电路基本理论期末真题及公开参考答案（10 套，140 题）"
+      "description": "十场公开期末试卷，按原卷题号和具体学期定位；合并依附分问后保留原编号入口。"
     }
   ],
   "known_notes": [
-    "2017–2025 学年多套真题及期末答疑课共 101 题附参考解答（origin=official）；2015–2017 无解答真题及其余无答小题共 39 题由模型依据精裁电路原图独立求解（origin=ai）。",
-    "重复收录的 2017–2018 第二大题副本（8 题）已于导出时去重；原 27 道缺图隔离题已全部从原卷 PDF 精裁电路图并完成符号验算与修正，全库已清零隔离（quarantined=0）。"
+    "逐一核对140个原始题号，另从公开试卷补录2022年第二.1、2023年第二.2和2024年第一.3三道确证遗题。依附分问已归整为完整原题，旧题号保留为历史入口；原题图与解答图以实际索引为准。",
+    "2018–2019、2019–2020及2020–2021卷面印第一学期，保留发布过的ID并修正独立学期字段。来源链接直达固定公开归档的原题所在页。",
+    "含答案存档若未验证校方身份，则标为社区参考并独立复算；未获本卷参考的题不冒称官方答案。独立解图与原题图分开。"
   ],
   "files": {
     "questions": "courses/210045/questions.jsonl",
     "taxonomy": "courses/210045/taxonomy.json"
   },
   "sha256": {
-    "questions": "30d979963b94d940b1547e9d469682ae40970f52814c1640ec9bafcd9d32e7df",
+    "questions": "f596594d06785d91fb0e612ce81e3df61385321e6f3a2b934885bca705c17b4b",
     "taxonomy": "c245b21d7f12d5ef184d67563d4071d430322e0500d0bcd6bd6ccc0df1191f98"
   }
 }

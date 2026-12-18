@@ -164,9 +164,10 @@ class TestQuestionBank(unittest.TestCase):
         self.assertEqual(q_lab2_c.course_code, "MATH1010")
         self.assertEqual(q_lab2_c.answer_origin, "community")
 
-        q_emh = self.bank.get("PHYS1004H-exam-2024s-m2-07")
+        q_emh = self.bank.get("PHYS1004H-exam-2024s-m2-06")
+        self.assertTrue(self.bank.get("PHYS1004H-exam-2024s-m2-07").quarantined)
         self.assertEqual(q_emh.course_code, "PHYS1004H")
-        self.assertEqual(q_emh.answer_origin, "official")
+        self.assertEqual(q_emh.answer_origin, "ai")
         self.assertEqual(len(q_emh.stem_figures), 1)
         self.assertEqual(len(q_emh.solution_figures), 1)
 
@@ -316,7 +317,7 @@ class TestQuestionBank(unittest.TestCase):
             ("001122-exam-2020-f-01", "001122", "ai", 2020),
             ("MATH2004-exam-2025-f-01", "MATH2004", "official", 2025),
             ("011103-exam-2026s-f-01", "011103", "ai", 2026),
-            ("210045-exam-2025s-f-01", "210045", "official", 2025),
+            ("210045-exam-2025s-f-01", "210045", "ai", 2025),
             ("MATH2003-exam-2024-m-01", "MATH2003", "official", 2024),
             ("MATH2001-exam-2006s-f-01", "MATH2001", "ai", 2006),
             ("011146-hw-01", "011146", "official", None),
@@ -393,7 +394,7 @@ class TestQuestionBank(unittest.TestCase):
             ("EE2003", 20, 20),
             ("PHYS1001B", 145, 145),
             ("PHYS1002B", 30, 30),
-            ("PHYS1004H", 37, 37),
+            ("PHYS1004H", 10, 10),
             ("PHYS1004C", 80, 80),
             ("PHYS1004B", 61, 61),
             ("PHYS1001H", 14, 14),

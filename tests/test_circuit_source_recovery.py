@@ -200,3 +200,58 @@ class CircuitSourceRecovery(unittest.TestCase):
             self.assertEqual(len(r['stem']['figures']),int(n!='10'))
             for f in r['stem']['figures']+r['solution']['figures']:
                 self.assertEqual(f['sha256'],hashlib.sha256((root/f['path']).read_bytes()).hexdigest())
+
+    def test_2024_recovered_resonance_and_ideal_switch_jump(self):
+        from fractions import Fraction as F
+        from math import sqrt,hypot
+        root=Path(__file__).resolve().parents[1]/'courses'/'210045'
+        prefix='210045-exam-2024s-f-'
+        q={r['id'][len(prefix):]:r for r in map(json.loads,(root/'questions.jsonl').read_bytes().splitlines()) if r['id'].startswith(prefix)}
+        self.assertEqual(set(q),{f'{i:02}' for i in range(1,14)}|{'restored-i3'})
+        self.assertIn('10^4',q['restored-i3']['answer']['md'])
+        self.assertIn('125',q['07']['answer']['md'])
+        al={'08':'07','10':'09','11':'09'}
+        for k,r in q.items():
+            self.assertEqual(len(r['stem']['figures']),int(k not in al))
+            if k in al:self.assertEqual(r['quality']['overlap_hint'],prefix+al[k])
+            for f in r['stem']['figures']+r['solution']['figures']:
+                self.assertEqual(f['sha256'],hashlib.sha256((root/f['path']).read_bytes()).hexdigest())
+        i,u=F(25,4),F(125)
+        self.assertEqual(4*i+u/5,50)
+        self.assertEqual(-i/5+u/20,5)
+        for w in ((sqrt(17)-1)/2,(sqrt(17)+1)/2):
+            self.assertAlmostEqual(3*w/hypot(4-w*w,w),3/sqrt(2))
+        for s in map(F,(1,2,5,10)):
+            U1=4/s+F(1,2)/(s+F(1,4))
+            U2=U1-6/s
+            I1=2*s*U1-6
+            I2=2*s*U2
+            self.assertEqual((U1-6/s)/3+U1/3+U2/3+I1+I2,0)
+            self.assertEqual(I1,3-F(1,4)/(s+F(1,4)))
+
+    def test_2025_transformed_energy_and_complete_circuit_course(self):
+        from fractions import Fraction as F
+        root=Path(__file__).resolve().parents[1]/'courses'/'210045'
+        rows=[json.loads(l) for l in (root/'questions.jsonl').read_bytes().splitlines()]
+        index={q['id']:q for q in rows}
+        self.assertEqual(len(rows),len(index))
+        p='210045-exam-2025s-f-'
+        self.assertIn('25/7',index[p+'11']['answer']['md'])
+        self.assertEqual(index[p+'01']['answer']['origin'],'ai')
+        for s in map(F,(1,2,5,10)):
+            I=F(150,7)/((s+4)*(s+6))
+            B=4*I
+            il=-I-s*B/40
+            self.assertEqual(F(5,3)*s*il+F(25,7),B)
+        for u in (0,2,10,-3):
+            # The short-circuit current is +1 A in the external top-to-bottom reference.
+            self.assertEqual(F(1)-F(u,2),-(F(4)+F(u,3)+F(u-30,6)))
+        expected=set()
+        for q in rows:
+            if q['quality']['quarantined'] and q['quality']['overlap_hint']:
+                self.assertFalse(index[q['quality']['overlap_hint']]['quality']['quarantined'])
+            for slot in ('stem','solution','answer'):
+                for f in q[slot]['figures']:
+                    self.assertEqual(f['sha256'],hashlib.sha256((root/f['path']).read_bytes()).hexdigest())
+                    expected.add(f['path'])
+        self.assertEqual(expected,{x.relative_to(root).as_posix() for x in (root/'assets').iterdir() if x.is_file()})

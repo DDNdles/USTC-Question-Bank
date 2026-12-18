@@ -5,19 +5,19 @@
   "name_en": "Electromagnetism (H)",
   "department": "物理学院",
   "category": "common",
-  "description": "中国科学技术大学《电磁学(H)》（课号 PHYS1004H，严济慈物理科技英才班）结构化题库，收录 2024–2026 春共 6 卷期中/期末真题与解答 131 题，覆盖 38 个二级知识点，其中 42 题附 LaTeX 源码或官方解答扫描件（origin=official）、89 题由模型独立推导并配分步解析，并附 37 题次（11 幅去重）灰度 WebP 题图与镜像法解图。",
+  "description": "中国科学技术大学《电磁学(H)》2024–2026 六场春季期中、期末试题。131 个原始条目按实际答题单元还原为 28 道完整题；另外 103 个旧编号保留作跳转，其中包括同场考试的重复回忆版本。",
   "stats": {
     "total": 131,
-    "quarantined": 0,
+    "quarantined": 103,
     "taxonomy_nodes": 53,
     "by_origin": {
-      "official": 42,
-      "community": 0,
-      "ai": 89
+      "official": 0,
+      "community": 2,
+      "ai": 129
     },
     "by_type": {
-      "proof": 9,
-      "solve": 122
+      "proof": 7,
+      "solve": 124
     },
     "by_difficulty": {
       "1": 1,
@@ -37,20 +37,20 @@
       "id": "emh_exams",
       "count": 131,
       "rights": "third_party_exam",
-      "description": "2024–2026 年春 6 卷电磁学(H)期中/期末真题及参考解答（131 题）"
+      "description": "2024–2026 春六场考试：完整试题、分问及历史索引。"
     }
   ],
   "known_notes": [
-    "2025 春合卷基于原卷 LaTeX 源码直接转写，原卷解答 8 处笔误与第 6 题折射率定义矛盾均已订正并在 quality.note 注明；2024 春期中同时收录回忆版卷面（19 题 origin=ai）与叶邦角/廖昭亮班试题解答扫描件（19 题 origin=official，4 处原解勘误已修正），可按需去重。",
-    "2024 春期末第六.2 题已对照原卷补充截面/纵截面口径说明并恢复，全库已清零隔离（quarantined=0）。",
-    "全库涉及同轴分扇介质、巴克球磁球链、STM 探头与两液面导体球等几何图示的 37 道题次（11 幅去重原图，含 1 幅溶液介质镜像法解图）均已精裁为紧凑灰度 WebP 随题导出。"
+    "来源逐题区分：学生回忆稿不等于教师评分稿；依据题设独立重算的答案不标官方。2024 春期中两套转录为同一场考试，完整题只计一次。",
+    "2024 春期末磁导率分扇问题分清空心面电流与实心均匀体电流模型；2025 春期末的折射率倒数记号、能流密度推导由独立核算修正。",
+    "10 道完整题共引用 11 份图像文件（含解图）；保留原卷的半径、气隙、极点与点位标签。"
   ],
   "files": {
     "questions": "courses/PHYS1004H/questions.jsonl",
     "taxonomy": "courses/PHYS1004H/taxonomy.json"
   },
   "sha256": {
-    "questions": "58e52656f71181f826104e8027b4e56f2355d2e8b98168f5c51e1a4e66e633f3",
+    "questions": "195673da11a7271e3628e9b4de26ef5b742bc1f0f707ffe7f4d64a6bfeffef8a",
     "taxonomy": "767ad79ce6a76b44b0ad0ed1bb4e1f0ac279ce288455cf6a61820e9ab50a3f64"
   }
 }
