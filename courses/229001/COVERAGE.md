@@ -1638,3 +1638,62 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_s
 
 - #14(3) 局部精确复用 `229001-levin4-seq45-practice-divisibility-proof-order` 的一般整数底数归纳：取 $b=4$，基例 $4^0-1=0$；由 $4^k-1=3j$ 得 $4^{k+1}-1=4(4^k-1)+3=3(4j+1)$。#14(5) 的网页提示称 $(2k+2)^2-(2k)^2=4k+4$，正确差为 $8k+4$；固定印版未附这条错误提示。第（2）问旧望远镜法不替代原题的归纳。
 - #15 专用 `MATH1009-tb-1.1.1`：旧解首小问已逐系数找出 $f(n)=[n(n+1)/2]^2$，并证 $f(n)-f(n-1)=n^3$。为满足本原位明确的普通归纳，验 $n=1$ 时 $1^3=f(1)=1$；若和到 $k$ 为 $f(k)$，加入 $(k+1)^3=f(k+1)-f(k)$ 恰为 $f(k+1)$。也可用 $T_n=n(n+1)/2$ 并计算 $T_{k+1}^2-T_k^2=(k+1)(k+1)^2$ 验证同一步。
+
+## Levin 4e 第5章章首及 §5.1 Sets：正文调查
+
+Oscar Levin [作者第5章入口](https://discrete.openmathbooks.org/dmoi4/ch_structures.html) 为索引，[章首 Introduction](https://discrete.openmathbooks.org/dmoi4/ch_structures-2.html) 与[固定PDF p.409](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=409) 只有章节使用说明，没有实际问题。§5.1 [作者网页](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html) 与[固定版 p.409–418](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=409) 在正式 Exercises 前只见唯一 [Notation 内的 Investigate](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#subsec_notation-18)，其题在p.412–413（印页392–393）。网页和纸本的数学条件一致；没有独立预习区、Worksheet、Reading、Practice 或开放项目。p.419 起 [Exercises 1–30](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets) 另批。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 对应 openbook-229001-levin-dmoi4，PDF 2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；独立重述和推导，不复制源图、页面、控件或脚本，非代码MIT。
+
+| 同一实际原位中的分组 | 客观目标 | 对账 |
+| --- | ---: | --- |
+| 1 基数 | 3 | 两个整数区间按端点得13和198；自然数含0，奇数由 $m=0,\ldots,49$ 不重复生成，得50。 |
+| 2 交集与样例 | 2 | 用旧 `229001-hw2020-02` 的二重容斥得2，并在现题真正构造一对具备这三个基数的集合，不拿旧恒等式替代见证。 |
+| 3 相等大小与样例 | 2 | $7=2x-3$ 得 $x=5$；用两组五元集合见证交3并7。 |
+| 4 二元子集 | 1 | 旧 `229001-hw5-02` 的无序选取专用为 $10\cdot9/2=45$，这里只覆盖该分组。 |
+| 5 乘积集与笛卡儿积 | 2 | 6个有序对中 $(1,4)$ 与 $(2,2)$ 的数值积均为4，故乘积集合5元素，笛卡儿积6个有序对。 |
+
+1个实际原位、5个分组、10个客观目标，完整新增 `229001-levin4-set51-investigate-cardinality-set-product`；构造样例和计算各算原问明确的一步，不把证明说明另加。其它书内 Example 5.1.1、2、4–9 已随正文完整解出，说明性反问紧跟着给答，均不另立题号。
+
+#### Levin 4e §5.1 Sets：Exercises
+
+- [作者网页](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets)与[固定作者 PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)的正式栏均称 **Exercises**，各有同序30题。PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，物理419–422页（印399–402）。网页可见状态与固定印本确有不同数据的原位是 #1–9、#18，已逐版计算；不把未见的互动备选当正式题。经[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)定位，沿用[作者许可](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) CC BY-NC-SA 4.0，与代码 MIT 隔离。只作独立中文表述和作答，不转载原图、原排版或上游解。
+- 30原号、61原问位；网页/印本数值变体分别算时有84个版别目标。把 #23 三项各自的最小值/最大值单列，有87个细槽（不像“列出全部”类问，原文确分别要求六个极值）。25条新记录覆盖75版别目标/78细槽，5组真旧专用覆盖另9版别目标/9细槽。正文 Investigate 与章导不在此表。
+- #2本节以0为自然数（见印本物理411）。#8(d)、#14及#15的印本补集线经 PDF 矢量确认，不能凭普通文本抽取省掉。#14全集未限定，答区分自然数和整数；#15所有着色以可绘的区域指令给全；#16核实两侧着色而中间不涂，不转载图。
+
+| 原号 | 作者锚 / 固定 PDF 物理页 | 原问位 / 版目标 / 细槽 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 1 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#ww-sets-ops) / 419 | 4/8/8 | 新增：`229001-levin4-sets51-exercise-01`；并、交与两个方向的差集。 |
+| 2 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#ww-sets-least) / 419 | 4/8/8 | 新增：`229001-levin4-sets51-exercise-02`；最小元素与集合描述。 |
+| 3 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#ww-sets-cards) / 419 | 3/6/6 | 新增：`229001-levin4-sets51-exercise-03`；闭区间计数与小素数。 |
+| 4 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#ww-sets-large-common-subset) / 419 | 1/2/2 | 新增：`229001-levin4-sets51-exercise-04`；共同子集的唯一最大者。 |
+| 5 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#ww-sets-smallest-superset) / 419 | 1/2/2 | 新增：`229001-levin4-sets51-exercise-05`；包含两个集合的最小并集。 |
+| 6 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#ww-sets-subset-card) / 419 | 1/2/2 | 新增：`229001-levin4-sets51-exercise-06`；两个整数区间的重叠基数。 |
+| 7 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#ww-sets-number-of-between) / 419 | 1/2/2 | 整组复用：`229001-exam-2023f-f-14`、`229001-drill-l19-01`；实际数学专用见下。 |
+| 8 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#ww-sets-ops2) / 419–420 | 4/8/8 | 新增：`229001-levin4-sets51-exercise-08`；三集合、差集与补集。 |
+| 9 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#ww-sets-ops-builder) / 420 | 2/4/4 | 新增：`229001-levin4-sets51-exercise-09`；半开整数区间的奇偶分组。 |
+| 10 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-10) / 420 | 4/4/4 | 新增：`229001-levin4-sets51-exercise-10`；奇偶分割与无限集合的并。 |
+| 11 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-11) / 420 | 1/1/1 | 新增：`229001-levin4-sets51-exercise-11`；由交集和并集指定两个集合。 |
+| 12 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-12) / 420 | 1/1/1 | 新增：`229001-levin4-sets51-exercise-12`；区分元素身份与子集包含。 |
+| 13 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-13) / 420 | 4/4/4 | 新增：`229001-levin4-sets51-exercise-13`；整数倍集合与存在条件的析取。 |
+| 14 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-14) / 420 | 1/1/1 | 新增：`229001-levin4-sets51-exercise-14`；无穷并的补集、合数与全集。 |
+| 15 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-15) / 420 | 6/6/6 | 新增：`229001-levin4-sets51-exercise-15`；六幅文氏图的完整区域编码。 |
+| 16 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-16) / 421 | 1/1/1 | 新增：`229001-levin4-sets51-exercise-16`；文氏图的对称差。 |
+| 17 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-17) / 421 | 1/1/1 | 新增：`229001-levin4-sets51-exercise-17`；四元集幂集的完整列举。 |
+| 18 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#ww-sets-singles-doubles) / 421 | 2/4/4 | 整组复用：`229001-hw5-02`；实际数学专用见下。 |
+| 19 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-19) / 421 | 1/1/1 | 整组复用：`229001-exam-2023f-f-14`、`229001-levin4-count32-practice-subset-restrictions`、`229001-sol-tb-03`；实际数学专用见下。 |
+| 20 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-20) / 421 | 1/1/1 | 新增：`229001-levin4-sets51-exercise-20`；由并集基数构造不交集合。 |
+| 21 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-21) / 421 | 1/1/1 | 新增：`229001-levin4-sets51-exercise-21`；按指定重叠大小构造集合。 |
+| 22 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-22) / 421 | 1/1/1 | 新增：`229001-levin4-sets51-exercise-22`；基数容斥的奇偶障碍。 |
+| 23 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#ww-sets-possible-sizes) / 421 | 3/3/6 | 新增：`229001-levin4-sets51-exercise-23`；并、交和直积的六个极值。 |
+| 24 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-24) / 421 | 5/5/5 | 新增：`229001-levin4-sets51-exercise-24`；元素、幂集、直积与基数条件。 |
+| 25 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-25) / 421 | 2/2/2 | 新增：`229001-levin4-sets51-exercise-25`；子集关系可传递、成员关系不可。 |
+| 26 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-26) / 422 | 1/1/1 | 整组复用：`229001-levin4-count32-preview-cards`；实际数学专用见下。 |
+| 27 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-27) / 422 | 1/1/1 | 整组复用：`229001-sol-tb-20`；实际数学专用见下。 |
+| 28 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-28) / 422 | 1/1/1 | 新增：`229001-levin4-sets51-exercise-28`；基数自洽与集合去重。 |
+| 29 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-29) / 422 | 1/1/1 | 新增：`229001-levin4-sets51-exercise-29`；自指基数的两情形矛盾。 |
+| 30 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html#exercises_intro-sets-30) / 422 | 1/1/1 | 新增：`229001-levin4-sets51-exercise-30`；三个集合的基数联立与完备分类。 |
+
+- #7 整复专用：旧解实际使用可逆区间表示：固定 $B\subseteq A$，$B\subseteq C\subseteq A$ 当且仅当 $C=B\cup T$，其中 $T\subseteq A\setminus B$；逆映射为 $C\setminus B$。网页 $A\setminus B=\{11,13\}$，候选为 $\{3,6,14\},\{3,6,11,14\},\{3,6,13,14\},\{3,6,11,13,14\}$；印本 $A\setminus B=\{7,12\}$，候选为 $\{1,4,14\},\{1,4,7,14\},\{1,4,12,14\},\{1,4,7,12,14\}$。二元幂集各有4项，两端 $A,B$ 均包含，不继承旧题的偶数子集/交错和条件。
+- #18 整复专用：旧解实际给从 $\{1,\dots,n\}$ 选定 $r$ 元子集与 $r$ 项递增列的双射，数为 $\binom nr$。对 $r=1,2$ 专用：网页 $n=13$，分别13、$\binom{13}2=78$；印本 $n=9$，分别9、$\binom92=36$。单项按元素取，双项无序且不重复；若按第一个较小元素分类，双项又分别是 $12+\cdots+1$ 和 $8+\cdots+1$。
+- #19 整复专用：取必选部分 $L=\{2,3,5\}$，由旧区间双射，所有 $B=L\cup D$ 且 $D\subseteq\{1,4,6\}$；前段旧计数 $2^{n-3}$ 给恰八项，旧三元幂集按大小分层。把每项代回的全表为 $\{2,3,5\}$、$\{1,2,3,5\}$、$\{2,3,4,5\}$、$\{2,3,5,6\}$、$\{1,2,3,4,5\}$、$\{1,2,3,5,6\}$、$\{2,3,4,5,6\}$、$\{1,2,3,4,5,6\}$。任一候选与 $D=B\setminus L$ 互相唯一确定，故没有其他项。
+- #26 整复专用：真旧题解已有同一副标准牌的一张牌的并集问题。令 $R$ 为红牌、$F$ 为人头牌；交集是红桃、方片两门，分别有J、Q、K，共6张。因此 $|R\cup F|=26+12-6=32$，交集不可重复计，不涉及抽两张的另一问。
+- #27 整复专用：旧解实际证明传递集 $Y$ 的后继 $Y\cup\{Y\}$ 仍传递。用空集为传递基例，依次取后继给 $T_1=\{\varnothing\}$、$T_2=\{\varnothing,T_1\}$、$T_3=\{\varnothing,T_1,T_2\}$。内层三集合基数分别为0、1、2，故确为三个不同元素。每一个内层集合都只含比它先列的 $T_i$，于是也能直接验每个都是整个 $T_3$ 的子集；$T_3$ 是所求实际例子。
