@@ -7,24 +7,24 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 664,
+    "total": 678,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 255,
       "community": 2,
-      "ai": 407
+      "ai": 421
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 425
+      "solve": 439
     },
     "by_difficulty": {
       "1": 24,
-      "2": 239,
-      "3": 250,
-      "4": 118,
+      "2": 246,
+      "3": 256,
+      "4": 119,
       "5": 33
     },
     "exam_years": [
@@ -287,6 +287,18 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §2.7：正式 Exercises 1–6，6个原位、24个目标；5条新记录，末题整复已有解答。派生 CC BY-NC-SA 4.0。",
       "count": 5
+    },
+    {
+      "id": "dmath_levin4_graph28_review_01_12",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.8 章末复习，Exercises 1–12：12个原位，43个细目标；新增6条，5个原号整复。 派生 CC BY-NC-SA 4.0。",
+      "count": 6
+    },
+    {
+      "id": "dmath_levin4_graph28_review_13_23",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.8 章末复习，Exercises 13–23：11个原位，31个细目标；新增8条，3个原号整复。 派生 CC BY-NC-SA 4.0。",
+      "count": 8
     }
   ],
   "known_notes": [
@@ -309,7 +321,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "816b425f5c8ea40c07ee5054d61ffe67207f20f2adce5136e034bd528054bb53",
+    "questions": "d763e5500520dbff7390f5caabde3c80191bc7cc9cede0074a9ba65b789326a7",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }

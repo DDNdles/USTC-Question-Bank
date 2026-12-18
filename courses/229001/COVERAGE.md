@@ -864,3 +864,44 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_m
 | [Exercise 6](https://discrete.openmathbooks.org/dmoi4/sec_matchings.html#exercises_gt-matchings-6) | 4 | `011040-sakura-ch5-01`、`011040-sakura-ch5-07`（合用整复） | （1）旧偶阶完全图明确逐点配对，故偶阶充分；（2）一般完美匹配把顶点分成 $|M|$ 对不相交的伴点（旧证明的伴点互换无固定点），所以 $|V|=2|M|$，同时排除（1）的奇阶；允许零点时空匹配成立。（3）和（4）均取旧例两个不相交的三角形：全图偶阶，但两奇分量各不能配完；沿每个三角形定向一周，后继置换将任意 $S$ 一一送入 $N(S)$，故加强邻域条件也不够。这里 $N(S)$ 可与 $S$ 重合。 |
 
 本批6个正式原号、24个可答目标，5新记录20目标、1组整复4目标。第3题每幅图分别计最长、增广判断以及是否最大或如何改进，简单路读法不另计；第4题包括首问总数和四个辅助问；第5题的前两项各计构造与适用性，第三项计一项。开头 Investigate 不属本批，52张牌是已讲例，不算练习。两种载体不把同号重计。
+
+## Levin 4e §2.8 Chapter Review：第1–12题
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=206) p.206–208（印页186–188）。第1题及共用图在p.206，第2–8题在p.207，第9–12题在p.208。作者网页的23个原号全数核对，本批只处理前12个；后11个另批。[也西固定补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。题意、图边表示、数学解析与编排独立撰写，不附作者图片、排版或原解析，非代码MIT、非科大试卷。
+
+| 原位 | 小问口径 | 细目标 | 对账 | 解答范围 |
+| --- | ---: | ---: | --- | --- |
+| [Chapter Review 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-2) | 1 | 3 | `229001-levin4-graph28-review-01-02` | 三无标号图的三个两两比较：Ⅰ同构Ⅲ，Ⅱ与其余二图均不同构。网页/印本同一批图，矢量边转成邻接表示，不复制图。 |
+| [Chapter Review 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-3) | 2 | 6 | `229001-levin4-graph28-review-01-02` | 沿用第1题三图，各判欧拉状态与平面性；Ⅰ和Ⅲ只有开迹，Ⅱ无，均平面。记录同时保留两个原号。 |
+| [Chapter Review 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-4) | 1 | 1 | `229001-levin4-graph23-body-complete-graphs` ＋ `011040-eng-source-6-07`（整复） | 作 $K_5$，即五点任两点连边；$10>3\cdot5-6$ 排除平面，连通且五点度均4允许欧拉回路。具体走法 $0-1-2-3-4-0-2-4-1-3-0$ 恰覆盖十条边。 |
+| [Chapter Review 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-5) | 1 | 1 | `229001-levin4-graph24-add-05` ＋ `229001-levin4-graph23-body-complete-graphs`（整复） | 作 $K_{3,3}$，即两组三点，跨组全连。六个奇度点，旧判据直接排除欧拉迹；非平面由 $9>2\cdot6-4$ 的二部图边界，也可假设 $f=5$ 得 $4f>2e$。 |
+| [Chapter Review 5](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-6) | 8 | 13 | `229001-levin4-graph28-review-05` | 1–8八款全答；第5款所列六种图类逐项判定，其他七款各作一个目标。给原具体同构、第二棵不同构而同度连通树、具体着色和Euler判断。 |
+| [Chapter Review 6](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-7) | 2 | 2 | `229001-levin4-graph28-review-06` | 连通约定推出10点圈及2面；逐边定义若允许孤点，$K_5$ 添五孤点是非平面反例。额外说明平面情形的面数范围不另计新目标。 |
+| [Chapter Review 7](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-8) | 3 | 3 | `229001-levin4-graph28-review-07` | 正则图存在恰当且仅当 $n\ge6$ 偶，给循环指标构造；均不能走欧拉迹；平面最小12，由正二十面体骨架达成。 |
+| [Chapter Review 8](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-9) | 3 | 3 | `229001-levin4-graph23-body-complete-graphs` ＋ `229001-levin4-graph21-add-01`（整复） | 人作点、每对无向边计一次。跨组全配对的模型 $K_{6,4}$，一般完全二部图计数专用得 $6\cdot4=24$；不限组别即十点完全图 $K_{10}$，确切旧十人无序配对计数为 $\binom{10}{2}=45$。 |
+| [Chapter Review 9](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-10) | 2 | 2 | `011040-cs-2019f-final-4-2` ＋ `011040-sakura-ch5-01`（整复） | 握手定理要求总度为偶；全为奇度时，人总数必须为偶。旧完美配对法的构造可对偶数个人分成两两不交的二人组，只令同组二人为朋友，每人恰一位朋友；故任意正偶数确实可行。 |
+| [Chapter Review 10](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-11) | 3 | 5 | `229001-levin4-graph28-review-10` | 前三款中末款分开检验同接面数、三/四组合可行、各个数。九个三角面与六个五边形面只有57边侧；加七边形后 $e=32,f=16,v=18$，三/四度计数8/10并附凸实现的独立对偶球面证书。 |
+| [Chapter Review 11](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-12) | 1 | 1 | `229001-levin4-graph28-review-11` | 凸多面体骨架径向投影成球面嵌入，故可平面嵌入。四色定理排除必须用5色；问顶点而非面的颜色。 |
+| [Chapter Review 12](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-13) | 3 | 3 | `229001-levin4-graph24-add-05` ＋ `229001-levin4-graph23-body-complete-graphs`（整复） | 两部各 $n$ 点且全跨部连边，边数 $n^2$。取正整数 $n$，连通且各点度 $n$，欧拉回路恰在 $n$ 偶时有；平面恰 $n=1,2$，分别是一个边与 $C_4$，更大的包含 $K_{3,3}$。 |
+
+前12个原号按题面分款及明确小问合计30，按全部明确比较和性质框再拆为43目标：第1题的三对比较、第2题逐图的六个判定、第5题第5款的六种图类、第10题末款的三个独立判断拆开。6新记录覆盖7原号（第1/2共图合一）与33细目标，5个原号的10细目标由已证明旧条目合用整复，原题的具体值和构造都在账中。没有删减或重复计数，正文章概要非独立复习题。
+
+## Levin 4e §2.8 Chapter Summary：Chapter Review 13–23
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html)和[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=208) p.208–209（印页188–189）：原号13–18见p.208，19–23见p.209；两版同数学条件。作者网页版本次核对144,627字节，SHA-256 `97c29af22230d231f7b8cd5a721cd966547b07519b27399a51957b7869df2168`。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；改为独立中文叙述、数学边集和证明，非代码MIT、非科大试卷，不附原图、控件或作者解答。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Review 13](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-14) | 3 | `229001-levin4-graph28-review-13` | 度和16得8条边；度5给连通性，平面时欧拉得4面；四个奇点排除欧拉迹与回路。 |
+| [Review 14](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-15) | 2 | `229001-levin4-graph25-preview-six-colorings`、`229001-levin4-graph25-add-08`（合用整复） | 旧真完全图通式给 $\chi(K_7)=7$（两两相邻）；另一个旧解证明有限简单平面图至多需6色，故由这个色数直接排除平面性。四色定理也给出同一结论。 |
+| [Review 15](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-16) | 2 | `229001-levin4-graph25-preview-six-colorings`、`229001-levin4-graph23-body-complete-graphs`（合用整复） | 两部非空且有边，每部一色并证最少2。仅知色数2不足判定平面性：旧证中 $K_{2,3}$ 平面、$K_{3,3}$ 不平面，二者都恰两色。$K_{3,4}$ 本身不平面，但须另论；下一原号用欧拉式。 |
+| [Review 16](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-17) | 1 | `229001-hw7-15`（边界计数专用，整复） | 用真旧欧拉双边计数具体代入：若 $K_{3,4}$ 平面，7点12边且连通，欧拉式给7面。二部性排三角，每边在一个四圈上所以无桥，简单性再排除两边面，面边侧至少4；得 $4\cdot7\le2\cdot12$ 的矛盾。按原题不只援引含 $K_{3,3}$。 |
+| [Review 17](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-18) | 3 | `229001-levin4-graph28-review-17` | 正十二面体面对偶的五邻圈排三色，给四组可逐边核查的四色；立方体相对面成三组，顶点三面给下界。 |
+| [Review 18](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-19) | 3 | `229001-levin4-graph28-review-18` | 三判断依次假、假、真；连通的同色不同构例、同点数/边数/色数反例和同构双向搬运着色。 |
+| [Review 19](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-20) | 1 | `229001-levin4-graph28-review-19` | 连通解13边；原题不保证连通，按分量欧拉式 $e=14-k$ 结合分量最大边数，恰有12或13两种，并用六点八面体加孤立点或一条悬挂边分别构造。多分量欧拉与八面体来自已有结果，仅作局部。 |
+| [Review 20](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-21) | 4 | `229001-levin4-graph28-review-20` | 原图为两个相邻中心各连四个外围点，共9边；给开放欧拉迹、五弧的无交叉嵌入、逐项排除二部/完全/完全二部、三色上下界。 |
+| [Review 21](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-22) | 5 | `229001-levin4-graph28-review-21` | 五项均假；给非平面二部图、无边图、三叶星、单边图及三角形的反例。度和偶数本身对所有无向图都成立。 |
+| [Review 22](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-23) | 6 | `229001-levin4-graph28-review-22` | 逆、逆否、带存在量词的否定和等价性逐项写明。平面三叶星无欧拉迹，给非平面的完全图 K₅ 添一个叶点，所得整个图有开放欧拉迹。 |
+| [Review 23](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-24) | 1 | `229001-levin4-graph28-review-23` | 不借 Euler；唯一圈的树状附件叶点可删，点边同减1，对圈外顶点数归纳。 |
+
+本批11个正式原号、31个可答目标，8新记录26目标、3组整复5目标。第20题按原列四项计，其中第三项仍逐一解答二部、完全、完全二部三种分类；不因同一数学任务见于网页和印本而重计。这一片段只覆盖 Review 13–23。
