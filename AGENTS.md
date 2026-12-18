@@ -8,11 +8,28 @@
 
 看到这类请求就开始查找和录入，不要只返回资料链接或要求用户预先列出题源、年份、题数和 OCR 工具。用户指定的范围优先；没指定时，从一套题面清楚、有出处、尚未入库的往年卷开始，优先选择有可靠解答的一套；没有合适试卷再找课程作业或有明确题面的讲义习题，不把它们冒充真题。若一门课找不到可靠题源，说明具体缺什么，多课程任务继续做其余课程。
 
+### 协作架构：主对话协调 + 多 Subagent 执行与核查
+
+- **默认拆分机制**：主对话（协调者）默认**不直接接触原始题目正文或逐题录入**，只负责确定课号、查重盘点、拆分题源/批次任务、并行调度多个 subagent，以及汇总结果、运行同步与校验脚本并交付。
+- **分工与隔离**：逐页读卷、题目转写、答案求解与逐页自查在各 subagent 的独立上下文中完成；录题 subagent 与核查 subagent 分开或交叉复核，最后再由主对话做全局校验与提交。
+- **环境兜底**：若当前运行环境不支持创建 subagent，则在单会话内按同样分批方式将“录入/求解”与“独立复核”分步执行。
+
+### 执行步骤
+
 1. **确定课号并查重。** 先看 `manifest.json` 与现有 `courses/<课号>/` 的 `meta.json`、题目和来源批次。旧课号只有在课程记录或来源明确对应时才合并。同名不同层次或无法确定课号时才问用户。比对年份、学期、卷别、题号和题面，避免把同一试卷、镜像或答案附件重复计入。
-2. **只从也西书架选题源。** 按需读[课程索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/index.json)，已有准确课号可直接读单课 JSON：在 `https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/` 后加 `encodeURIComponent(encodeURIComponent(课号) + '.json')`。先找试题与解析，再查作业和讲义；沿条目的 `locations` 打开对应原页或文件，确认题面、答案、课程与年份。书架是索引，不是试卷原件，也不授予转载许可。需登录时，在用户授权的浏览器会话里从原帖正常访问；若未登录、缺权限或需验证，请用户在原站处理或提供有权访问的原件，不把附件标题当作看过正文。自行发现但尚未被书架索引的来源（包括用户给的链接），先[向也西书架推荐原始链接](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-source.yml)，等索引发布后再用于 Bank；待审 Issue 不算已收录。
-3. **录题与补解分开。** 可提取的 PDF 先读文字层，再对照卷面看公式和配图；扫描件走 OCR 或逐页读图。`source.ref` 写清卷名与原题号，`source.url` 优先填可核对的原出处，`source.rights` 和 `NOTICE.md` 如实记录。保留回忆版身份；缺图、缺关键数值或只有考点的不补猜、不当完整题入库。已有官方答案标 `official`，已有非官方书面解答标 `community`；没有可靠答案时独立求解，写最终答案和分步解析，标 `answer.origin: "ai"`。若只有标答，保留标答来源，在 `answer.origin_detail` 说明分步解析另行推导。逐题对照原材料，能用代入、边界例或独立计算复核答案的就复核。`answer.origin` 不证明题干来源，也不能代替 `source`。能访问不等于能转载；仅在有许可或其他明确依据时复制第三方内容。
-4. **按现有格式入库。** 已有课复用知识点树，补写 `questions.jsonl` 和 `meta.json` 的批次及说明；新课参考 `schema/` 和相近课程，写 `meta.json`、`taxonomy.json` 和 `questions.jsonl`，有图再建 `assets/`。一个稳定题目 ID 对应一个可作答题目，每行一个 UTF-8 JSON 对象，不手改生成统计、不建空课程。无独立题面的实验报告不当题目；原创练习需另有明确要求，不拿它填真题缺口。
-5. **验证并交付。** 跑下方检查，报告录入题数、来源、AI 补解数量、跳过项与原因。用户明确要求提 PR 时，把通过检查的变更提交到 fork 分支并向上游 `main` 开 Draft PR，附各批次的出处和验证结果。首次外部 PR 的 CI 若待维护者批准，如实报告；不擅自发版或合并。没要求发布就保留本地变更。
+2. **只从也西书架选题源。** 按需读[课程索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/index.json)，已有准确课号可直接读单课 JSON：在 `https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/` 后加 `encodeURIComponent(encodeURIComponent(课号) + '.json')`。先找试题与解析，再查作业和讲义；沿条目的 `locations` 打开对应原页或文件，确认题面、答案、课程与年份。书架是索引，不是试卷原件，也不授予转载许可。评课社区附件、校内网盘等需要登录的来源，默认直接通过已登录的浏览器会话从原帖访问并获取文件，无需用户手动操作或转发；仅在找不到已登录的浏览器会话、缺权限或触发验证时，再返回请用户兜底处理或提供原件，不把附件标题当作看过正文。自行发现但尚未被书架索引的来源（包括用户给的链接），先[向也西书架推荐原始链接](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-source.yml)，等索引发布后再用于 Bank；待审 Issue 不算已收录。
+3. **录题、补解与扫描件自查登记。**
+   - **文本与扫描件读取**：可提取的 PDF 先读文字层，再对照卷面看公式和配图；扫描件可走 OCR，也可由 AI 直接逐页看图识别。`source.ref` 写清卷名与原题号，`source.url` 优先填可核对的原出处，`source.rights` 和 `NOTICE.md` 如实记录。保留回忆版身份；缺图、缺关键数值或只有考点的不补猜、不当完整题入库。
+   - **扫描图直读自查与登记**：由 AI 直接看图录入的扫描件，录完后必须先由 AI（优先由独立核查 subagent）逐页对照扫描图自查一遍题干、公式、符号、数值、配图与答案；自查后再按现有字段登记，方便后续人工或其他模型二次复核——在 `courses/<课号>/meta.json` 的 `known_notes` 中注明对应批次为「扫描图直读，已自查，待人工复查」，并对含手写、模糊字迹或复杂公式/版面的题目设置较低的 `quality.confidence`（如 `0.7`–`0.8`），在 `quality.note` 中统一标注 `扫描图直读，待复查`（保持 `quarantined: false`，不要把可作答的待复查题设为隔离）。
+   - **答案与独立复核**：已有官方答案标 `official`，已有非官方书面解答标 `community`；没有可靠答案时独立求解，写最终答案和分步解析，标 `answer.origin: "ai"`。若只有标答，保留标答来源，在 `answer.origin_detail` 说明分步解析另行推导。逐题对照原材料，能用代入、边界例或独立计算复核答案的就复核。`answer.origin` 不证明题干来源，也不能代替 `source`。
+   - **版权与来源分级**：有明确开放许可（如 MIT、CC）的资料，按许可要求保留署名与说明后收录；无明确许可证的校内公开往年真题、作业与讲义，按本仓库结构化题库规范录入或独立重述题意与独立推导（严禁提交原始扫描 PDF、整本教材原文或未经整理的整页复制），如实标注 `source.rights` 并在 `NOTICE.md` 中完整署名，权利人提出异议时按 `NOTICE.md` 侵删流程处理；若来源明确禁止转载，则仅独立重述并记录依据。
+4. **按现有格式与课程名片规范入库。**
+   - **已有课与新课**：已有课复用知识点树，补写 `questions.jsonl`、`meta.json` 的批次说明及 `NOTICE.md`；新课对照 `schema/meta.schema.json`、`schema/taxonomy.schema.json`、`schema/question.schema.json` 和相近课程，编写 `meta.json`、`taxonomy.json`、`questions.jsonl` 并补充 `NOTICE.md`，有图再建 `assets/`。一个稳定题目 ID 对应一个可作答题目，每行一个 UTF-8 JSON 对象，不手改生成统计、不建空课程。无独立题面的实验报告不当题目；原创练习需另有明确要求，不拿它填真题缺口。
+   - **选择题答案格式**：单选题（`single`）的 `answer.md` 仅填单个选项大写字母（如 `A`），多选题（`multi`）仅填选项字母组合（如 `ACD`），不要附带“选 A”或选项正文。
+   - **课程名片（`meta.json`）官方查询来源**：新增课程填写 `meta.json` 时，`category` 仅允许 `common`（公共课）或 `professional`（专业课），不要凭猜测编写中英文课名与开课学院，优先从以下公开免登录入口查询核对：
+     - **中科大官方课程目录**（[catalog.ustc.edu.cn/catalog](https://catalog.ustc.edu.cn/catalog) / [plan](https://catalog.ustc.edu.cn/plan)）：`GET https://catalog.ustc.edu.cn/api/teach/course/search?keyword=<课号或课名>` 返回官方 `number`（课号）、`name`（中文名）、`ename`（英文名）、`dept`（开课学院）；`POST https://catalog.ustc.edu.cn/api/teach/course/infos`（请求体 `{"codes": ["<课号>"]}`）可查课程简介、教学大纲与参考教材。
+     - **也西书架单课 JSON**：`data/agent/courses/<课号>.json` 中的 `kind` 字段可直接对照 `meta.json` 的 `category`（`common` / `professional`）。
+5. **验证并交付。** 跑下方检查，报告录入题数、来源、AI 补解数量、跳过项与原因。用户明确要求提 PR 时，先同步上游最新 `main` 并从其切出独立分支，再把通过检查的变更提交到 fork 分支并向上游 `main` 开 Draft PR，附各批次的出处和验证结果。首次外部 PR 的 CI 若待维护者批准，如实报告；不擅自发版或合并。没要求发布就保留本地变更。
 
 ## 仓库约定与红线
 

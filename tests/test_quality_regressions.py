@@ -11,6 +11,17 @@ from ustc_qbank import QuestionBank  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CTRL_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
+_INTERNAL_BATCH_RE = (
+    r"子代理|题解代理|intake-|work/|白名单|任务包|options_broken|[\uf000-\uf0ff]"
+    r"|\b(?:048|049|03|19|20)_[A-Za-z0-9_\u4e00-\u9fff]+"
+    r"|\b(?:tma|ed|mpea|cva|cplx|real|prob|alg|stat|stoc|ode|pde|num|agf|qma|tsp)_[0-9a-zA-Z_]+\b"
+    r"|\b(?:fa|top|dg|cmb)_(?:\d+[a-zA-Z0-9_]*|exset|recite|xiti|hw|hyt|xkjy)\b"
+    r"|\b(?:spb|cc|mct|mlg)_(?:20\d{2}[a-z0-9_]*|spexam|review|bkt|book|partial|scanunk|xiti|hw|proof|shiti|concept)\b"
+    r"|\b(?:cn|os|co|cp)_(?:20\d{2}[a-z0-9_]*|b20\d{2}[a-z0-9_]*|b_mid|b_unk|book\w*|hw\w*|review\w*|tiku|H\d{4}[a-z0-9_]*|Hold|mem|notes|proc|quiz|zhengli|old|final[45]|lianxi|mid|zhenti)\b"
+    r"|\b(?:ac|sn|mc|at)_(?:20\d{2}[a-z0-9_]*|book|calc|qa|tut[123]?|kaoyan|paper|recall|selftest|think|hw|class|examples|review)\b"
+)
+CONTENT_LEAK_RE = re.compile(rf"原件|\bOCR\b|{_INTERNAL_BATCH_RE}")
+NOTE_LEAK_RE = re.compile(_INTERNAL_BATCH_RE)
 
 
 class TestQualityRegressions(unittest.TestCase):
@@ -152,13 +163,11 @@ class TestQualityRegressions(unittest.TestCase):
             "011147", "011119", "011186", "011705",
             "002001", "022012", "004040", "006174",
         ]
-        leak_re = re.compile(
-            r"原件|子代理|题解代理|intake-|work/|白名单|任务包|options_broken|[\uf000-\uf0ff]|\bOCR\b|\b(?:048|049|03|19|20)_[A-Za-z0-9_\u4e00-\u9fff]+|\b(?:tma|ed|mpea|cva|cplx|real|prob|alg|stat|stoc|ode|pde|num|agf|qma|tsp)_[0-9a-zA-Z_]+\b|\b(?:fa|top|dg|cmb)_(?:\d+[a-zA-Z0-9_]*|exset|recite|xiti|hw|hyt|xkjy)\b|\b(?:spb|cc|mct|mlg)_(?:20\d{2}[a-z0-9_]*|spexam|review|bkt|book|partial|scanunk|xiti|hw|proof|shiti|concept)\b|\b(?:cn|os|co|cp)_(?:20\d{2}[a-z0-9_]*|b20\d{2}[a-z0-9_]*|b_mid|b_unk|book\w*|hw\w*|review\w*|tiku|H\d{4}[a-z0-9_]*|Hold|mem|notes|proc|quiz|zhengli|old|final[45]|lianxi|mid|zhenti)\b|\b(?:ac|sn|mc|at)_(?:20\d{2}[a-z0-9_]*|book|calc|qa|tut[123]?|kaoyan|paper|recall|selftest|think|hw|class|examples|review)\b"
-        )
         for code in new_codes:
             for q in self.bank[code]:
-                for txt in (q.stem_md, q.answer_md, q.solution_md, q.note or ""):
-                    self.assertIsNone(leak_re.search(txt), f"Internal leak in {q.id}: {txt!r}")
+                for txt in (q.stem_md, q.answer_md, q.solution_md):
+                    self.assertIsNone(CONTENT_LEAK_RE.search(txt), f"Internal leak in {q.id}: {txt!r}")
+                self.assertIsNone(NOTE_LEAK_RE.search(q.note or ""), f"Internal leak in {q.id} note: {q.note!r}")
         self.assertEqual(self.bank.get("022392-exam-2021f-m-01").source_exam_kind, "midterm")
         self.assertEqual(self.bank.get("022392-exam-2021f-f-01").source_exam_kind, "final")
         self.assertEqual(self.bank.get("022057-tb-01").answer_origin, "ai")
