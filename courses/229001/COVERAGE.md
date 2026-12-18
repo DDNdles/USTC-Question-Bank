@@ -786,3 +786,19 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_c
 ### 第十六、十七章四条原索引的核对
 
 肖新攀个人《离散数学教程》习题解答 beta 16.11（PDF SHA-256 `de204db6fb92cc046ae8f6735507eeaf2e4e31844de7a3c3b773fe4c1b85ff82`）不是官方教材答案。原索引 16.5 的解答明确写出二元素载体、平方关系和两小问；16.9 给出有限半群的幂等元结论。17.1、17.4 的解答页没有矩阵集合或运算定义；本库保留两个已有 ID 作独立辨析题，不把这两个题面计作对教材对应题的验证。链接见各条 `source.url`。
+
+## Levin 4e §2.6 Relations and Graphs：Section Preview 与 Reading Questions
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html)和[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=183)：转盘p.183、两份预习共p.184–185（印页163–165），阅读p.197（印页177）。本批网页/印本的数学条件相同。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、题目组织与计算证明均为改动；不附作者图、控件或原解析，非代码MIT、非科大试卷。
+
+| 原位 | 可答目标 | 记录 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#gt-relations-section-previw-2) | 3 | `229001-levin4-graph26-preview-spinners` | 对两次独立等可能转动，$B$ 胜 $C$、$C$ 胜 $A$ 均为5/9；与原已给 $A$ 胜 $B$ 组成优势圈，无一只全占优。原已给的一对也复算，不再计新目标；不附作者图。 |
+| [Preview 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#pa-gt-relations-1) | 20 | `229001-levin4-graph26-preview-mod-seven` | 八对按差整除判断为否、是、是、是、是、否、是、是；五性质按序真、假、真、假、真；列六个类并证明不重叠。原第5性质条件漏列第三变量 $c$，在数学读法中显式量化三个变量。 |
+| [Preview 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#pa-gt-relations-2) | 15 | `229001-levin4-graph26-preview-mod-seven` | 列余5和余0、1、2、3、4、6各组；用真正的余数重新验证同八对，证明“余数相等”与“差为7的倍数”等价。和原1两模型可共表，原目标仍分别保留。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#rq-gt-rel-prop) | 5 | `229001-levin4-graph26-reading-gap-relation` | 按方向差 $b-a\ge4$ 判自反、反自反、对称、反对称、传递：假、真、假、真、真。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#rq-gt-rel-transgraph) | 1 | `229001-levin4-graph26-reading-transitive-edge` | 简单无向图的边关系传递恰当且仅当无边；单点无边是见证，有边的双向关系会逼出自环。正文同一随文问只计一次。 |
+
+正文p.192[随文问](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#subsec-properties-of-relations-12-5) 已在 Reading 2 合答，不再增目标。[Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#rq-gt-rel-q) 邀读者本人提出疑问，不是固定数学题。正文已带解的三个例子[模2性质](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#eg_cong-mod-2)、[倍数关系类](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#subsec-equivalence-classes-and-partitions-4)、[模2等价类](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#subsec-equivalence-classes-and-partitions-5) 已分别有 `229001-tb-open-08`、`229001-tb-open-09`、`229001-tb-open-10`，仅交叉定位；不把它们当作独立新题。`MATH2003-exam-2021-m-09` 的一般分拆论证并未填模7指定集合，`011103-exam-2020s-quiz-07` 中的空关系例未给简单图的充要分类；不是本批整组复用。
+
+本批5个可作答的正式原位、44个可答目标、4新记录。预习1和2用同一记录但分别保留20和15个目标；作者已给的转盘对照不另计，阅读2的例证与解释作为一个完整目标。正文例、开放反馈不重计，Practice和Additional另作包。
