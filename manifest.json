@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35328,
+    "questions": 35331,
     "quarantined": 341,
     "by_origin": {
       "official": 15472,
       "community": 3834,
-      "ai": 16022
+      "ai": 16025
     }
   },
   "courses": [
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "36ec6f479a730fa05219c47ec0c80d1ef4b142da84d272f4171d7adf16ce731b",
+        "questions": "17acaf1e55cd268430dcf95a346994e430013f87fecc8ecae489081155a56b9b",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "62f5af5dd4bac56499486d968a332047bff0ee06c5ce00090b8f01add64e04b9"
+        "meta": "d19661f00220fcecb995466eb0d3ea002578ed9549cd394bae6cccea89f33c96"
       }
     },
     {
@@ -1723,12 +1723,12 @@
       "name_en": "Real Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 303,
+      "total": 306,
       "quarantined": 1,
       "by_origin": {
         "official": 0,
         "community": 39,
-        "ai": 264
+        "ai": 267
       },
       "exam_years": [
         2015,
@@ -1749,9 +1749,9 @@
         "meta": "courses/MATH3002/meta.json"
       },
       "sha256": {
-        "questions": "4004ab97857e886b3f5cd848ffb92fe1ea9ce63c6386ba9d81f596732163df89",
+        "questions": "026503ab287cd5f122000e6bee52e3e93a918a239081e0cd8aa1d1364a8e05e2",
         "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7",
-        "meta": "437b4376802049a9b29a9fa4de6e02d9632ed213900b86f4ab6c2db9f067ae53"
+        "meta": "1f62675f41740702009acb58a382e31788db51250da6a71e0ae146e608e4098e"
       }
     },
     {
@@ -4216,9 +4216,9 @@
         "meta": "courses/CS4012/meta.json"
       },
       "sha256": {
-        "questions": "383c2b1d3a1afbe2d022e90deceb7b006a63cfdda6f5fbc60a23315d9fa50fdd",
+        "questions": "51876b3a75b6be009e205cd36ad056efc0e067fa70c6466ae562c20641358607",
         "taxonomy": "d473bbd52755bd71a25cc76258da23c94c2a2170b105be31be45f8e80cf2a7d9",
-        "meta": "246dcbc0fd66cdef9e62ee2d7ec6d12671c908a9c9b8b2831695a1a1e3b569da"
+        "meta": "b599d6a5e67aba09a2a19cb9d1b16181da8510f263809c5499b0528f6137277e"
       }
     },
     {
