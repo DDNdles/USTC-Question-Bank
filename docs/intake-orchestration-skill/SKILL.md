@@ -20,9 +20,13 @@ description: 大规模课程题库补录的编排与质量抽检工作流，补�
 
 ## 2. 并行调度
 
-- 控制并发上限（例如 5 个 subagent）；每个 author 只负责一门课的一个切片，每个 verifier 只核查一门课。
-- 优先派发有待处理资源的已开始课程；完成 author 后立即派独立 verifier，不在同一上下文里自写自审。
-- 失败/中断的切片依据 ledger 游标和状态重排，不把残片当作完成。
+- 控制并发上限（例如 5 个 subagent）；每个 author 只负责一门课的一个切片，每个 verifier 只核查一门课（大课可按题号/资源范围拆分多个全新 verifier）。
+- 优先派发有待处理资源的已开始课程；完成 author 后立即派全新独立 verifier，不在同一上下文里自写自审。
+- **author 可复用旧上下文**：`needs_fix` 修复、补下载 blocked 资源、续写同一课程切片时，优先发回原课程/原切片 author，沿用原 `author-<code>-<n>` 和已有上下文，避免重读原材料；只有原 author 上下文损坏、不可恢复或进入新切片时才新建 author 并在 ledger 记录原因。修复轮次沿用原 author ID，不机械递增。
+- **verifier 必须是全新实例**：每次复核新开 verifier 使用新的 `verifier-<code>-<n>`，禁止复用旧 verifier，也不得向其展示旧投票/修复过程。
+- **分级复核**：首次复核全量；`needs_fix` 后修复复核只强制重查被打回题目及受影响题目，并完成必要回归项（JSON/schema、ID 全局唯一、题号/计数、taxonomy/source/配图引用、fragment 与课程文件一致性及连带影响），未改动且未打回题可抽查，若改动可能波及他题则扩大范围。
+- **拆分 verifier**：80+ 题或材料规模大的课程可按题号/资源范围拆多个全新 verifier 并行；分片只写临时结果，由主对话合并 issues 与最终 `verification/<code>.json` / ledger，任一分片 fail 即整体 fail。
+- 失败/中断的切片依据 ledger 游标和状态重排，不把残片当作完成；已完成记录保留真实历史，不追溯改名。
 - 对每个 author/verifier 生成稳定 ID（如 `author-<code>-<n>`、`verifier-<code>-<n>`），写入 ledger 供贡献记录汇总。
 
 ## 3. 浏览器与下载

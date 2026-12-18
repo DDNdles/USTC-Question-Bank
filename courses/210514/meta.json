@@ -7,20 +7,22 @@
   "category": "professional",
   "description": "中国科学技术大学《数据库基础》（课号 210514）结构化题库，收录袁平波《数据库基础：分章作业与 SQL 实验》中的第一至六章作业（31 题）和 SQL 实验二至实验四（9 题），共 40 题，覆盖数据库系统概述、关系数据库、SQL 语言、关系数据库设计理论、数据库保护、数据库设计 6 个一级知识点及 24 个二级知识点；其中 5 题参考答案核对自公开课程笔记（origin=community），35 题由模型独立求解（origin=ai）。",
   "stats": {
-    "total": 0,
+    "total": 40,
     "quarantined": 0,
     "taxonomy_nodes": 30,
     "by_origin": {
       "official": 0,
-      "community": 0,
-      "ai": 0
+      "community": 5,
+      "ai": 35
     },
-    "by_type": {},
+    "by_type": {
+      "solve": 40
+    },
     "by_difficulty": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
+      "1": 12,
+      "2": 14,
+      "3": 12,
+      "4": 2,
       "5": 0
     },
     "exam_years": []
@@ -28,7 +30,7 @@
   "batches": [
     {
       "id": "xh_homework",
-      "count": 0,
+      "count": 40,
       "rights": "third_party_notes",
       "description": "袁平波《数据库基础：分章作业与 SQL 实验》：dbhomework.pdf 第一至六章作业 31 题，dbs2022.pdf 实验二至实验四（查询、建表、插入删除更新与存储过程）9 题，共 40 题"
     }
@@ -42,7 +44,7 @@
     "taxonomy": "courses/210514/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "ceb620d18e967d383da5d4d6ceb3cdfeaed4258763503ef9a37f9abd1a53bbbd",
+    "taxonomy": "765f50e02ce8d7d277169463255d2a4a01e42cfb7f69fc71186d4da53c1b8e37"
   }
 }

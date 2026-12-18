@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210075",
+  "nodes": [
+    {"id": "k1", "parent_id": null, "level": 1, "name": "调谐放大器与小信号选频放大", "chapter_ref": null},
+    {"id": "k1.1", "parent_id": "k1", "level": 2, "name": "谐振回路、品质因数与幅频特性", "chapter_ref": null},
+    {"id": "k1.2", "parent_id": "k1", "level": 2, "name": "单调谐与双调谐放大器及选择性", "chapter_ref": null},
+    {"id": "k1.3", "parent_id": "k1", "level": 2, "name": "时域测量与频域测量", "chapter_ref": null},
+    {"id": "k2", "parent_id": null, "level": 1, "name": "丙类谐振功率放大器", "chapter_ref": null},
+    {"id": "k2.1", "parent_id": "k2", "level": 2, "name": "工作原理与工作状态（欠压、临界、过压）", "chapter_ref": null},
+    {"id": "k2.2", "parent_id": "k2", "level": 2, "name": "负载特性、调制特性与调谐特性", "chapter_ref": null},
+    {"id": "k2.3", "parent_id": "k2", "level": 2, "name": "丙类功放效率及提高途径", "chapter_ref": null},
+    {"id": "k2.4", "parent_id": "k2", "level": 2, "name": "高电平调幅（基极调幅与集电极调幅）", "chapter_ref": null},
+    {"id": "k3", "parent_id": null, "level": 1, "name": "振幅调制与解调", "chapter_ref": null},
+    {"id": "k3.1", "parent_id": "k3", "level": 2, "name": "调幅原理与频谱线性搬移", "chapter_ref": null},
+    {"id": "k3.2", "parent_id": "k3", "level": 2, "name": "模拟乘法器调幅与同步检波", "chapter_ref": null},
+    {"id": "k3.3", "parent_id": "k3", "level": 2, "name": "二极管峰值包络检波", "chapter_ref": null},
+    {"id": "k4", "parent_id": null, "level": 1, "name": "混频器与 AGC 中频放大系统", "chapter_ref": null},
+    {"id": "k4.1", "parent_id": "k4", "level": 2, "name": "混频原理、性能指标与应用", "chapter_ref": null},
+    {"id": "k4.2", "parent_id": "k4", "level": 2, "name": "乘法器混频与三极管混频", "chapter_ref": null},
+    {"id": "k4.3", "parent_id": "k4", "level": 2, "name": "自动增益控制（AGC）", "chapter_ref": null},
+    {"id": "k5", "parent_id": null, "level": 1, "name": "鉴频器", "chapter_ref": null},
+    {"id": "k5.1", "parent_id": "k5", "level": 2, "name": "鉴频原理与性能指标", "chapter_ref": null},
+    {"id": "k5.2", "parent_id": "k5", "level": 2, "name": "鉴频电路与失真分析", "chapter_ref": null}
+  ]
+}

@@ -7,18 +7,20 @@
   "category": "professional",
   "description": "中国科学技术大学《模拟与数字电路A》（课号 EE2506A）结构化题库，收录 USTC 评课社区课程 25969 点评 #review-100878 附件《模电往年.pdf》（《模拟与数字电路：往年期末考卷回忆录汇总》，5 页，2026-01-30 整理）中题面完整可独立作答的题目 1 题：回忆卷版本二第 1 题「使用 74160 芯片设计一个三十七进制计数器」。该资料其余条目多为缺电路图/缺关键数值的回忆提纲或仅考点描述，未录入；原资料无答案，答案与分步解析由模型独立求解并验算（answer.origin=ai）。",
   "stats": {
-    "total": 0,
+    "total": 1,
     "quarantined": 0,
     "taxonomy_nodes": 3,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 0
+      "ai": 1
     },
-    "by_type": {},
+    "by_type": {
+      "solve": 1
+    },
     "by_difficulty": {
       "1": 0,
-      "2": 0,
+      "2": 1,
       "3": 0,
       "4": 0,
       "5": 0
@@ -28,7 +30,7 @@
   "batches": [
     {
       "id": "xh_exams",
-      "count": 0,
+      "count": 1,
       "rights": "third_party_exam",
       "description": "USTC 评课社区课程 25969 点评 #review-100878（作者 Torch123）附件《模电往年.pdf》——《模拟与数字电路：往年期末考卷回忆录汇总》（5 页）中的完整可作答题目，共 1 题"
     }
@@ -42,7 +44,7 @@
     "taxonomy": "courses/EE2506A/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "4ae637a002db188f1f482724e1b4aac51bd8268fcd71271ce91e479819bf4373",
+    "taxonomy": "5d606e99fb240050eac326a5eb62a6df618e4e72eddfa9da06647b0b51ffe7a1"
   }
 }

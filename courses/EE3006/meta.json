@@ -7,45 +7,48 @@
   "category": "professional",
   "description": "中国科学技术大学《计算机控制基础》（课号 EE3006）结构化题库：收录 2023—2024、2024—2025 学年第一学期 A 卷 2 套（45 题）以及 share.feixu.site 作业讲解与答案第 1—6 次（26 题），共 71 题；覆盖拉普拉斯变换与状态空间建模、Z 变换与离散化、稳定性、稳态误差、时域与频域性能、PID/超前/滞后补偿及状态空间综合等知识点。",
   "stats": {
-    "total": 0,
+    "total": 71,
     "quarantined": 0,
     "taxonomy_nodes": 29,
     "by_origin": {
       "official": 0,
-      "community": 0,
-      "ai": 0
+      "community": 26,
+      "ai": 45
     },
-    "by_type": {},
+    "by_type": {
+      "single": 30,
+      "solve": 41
+    },
     "by_difficulty": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
-      "5": 0
+      "1": 4,
+      "2": 33,
+      "3": 18,
+      "4": 13,
+      "5": 3
     },
     "exam_years": []
   },
   "batches": [
     {
       "id": "xh_exams",
-      "count": 0,
+      "count": 45,
       "rights": "third_party_exam",
       "description": "2023—2024、2024—2025 学年第一学期 A 卷（share.feixu.site 收录；卷头仅标 A 卷，未标期中/期末）"
     },
     {
       "id": "xh_homework",
-      "count": 0,
+      "count": 26,
       "rights": "third_party_notes",
       "description": "《计算机控制基础 作业讲解与答案（第 1—6 次）》（share.feixu.site，署名作者胡华威、卜赫、余海波、杨智华、李天宇）"
     }
   ],
   "known_notes": [],
   "files": {
-    "questions": "questions.jsonl",
-    "taxonomy": "taxonomy.json"
+    "questions": "courses/EE3006/questions.jsonl",
+    "taxonomy": "courses/EE3006/taxonomy.json"
   },
   "sha256": {
-    "questions": "8bcb94146514ed3fd6a89fea62c310db182e2650e4ed77489505732a495acb3d",
+    "questions": "679d3697f8e859d7cdd9764d85e93cf9cabf7d4917fb8fc2fd51323f7570d1ae",
     "taxonomy": "e718bfa587af325bf92df3c3d1162106f3bb256c6caece785a36b3160c45672a"
   }
 }

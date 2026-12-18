@@ -7,28 +7,34 @@
   "category": "professional",
   "description": "本批从 USTC 评课社区原帖附件收录《量子物理B》2025春期末样卷及答案、2025春期中扫描卷、2025春期末回忆版、期末复习大题汇编及期中样卷参考答案中的完整可作答题目，共 65 题，覆盖量子力学基础、一维势场与散射、自旋与原子结构、微扰论、多粒子与密度矩阵、固体物理基础等知识点；其中 31 题附原卷参考答案（origin=official），34 题由模型独立求解并验算（origin=ai）。",
   "stats": {
-    "total": 0,
+    "total": 65,
     "quarantined": 0,
     "taxonomy_nodes": 22,
     "by_origin": {
-      "official": 0,
+      "official": 31,
       "community": 0,
-      "ai": 0
+      "ai": 34
     },
-    "by_type": {},
+    "by_type": {
+      "multi": 4,
+      "single": 26,
+      "solve": 35
+    },
     "by_difficulty": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
+      "1": 11,
+      "2": 26,
+      "3": 20,
+      "4": 8,
       "5": 0
     },
-    "exam_years": []
+    "exam_years": [
+      2025
+    ]
   },
   "batches": [
     {
       "id": "xh_exams",
-      "count": 0,
+      "count": 65,
       "rights": "third_party_exam",
       "description": "USTC 评课社区原帖附件：2025春量子物理B期末样卷及答案、2025春量子物理B期中试卷（扫描件）、2025春量子物理B期末试卷（回忆版）、量子物理B期末复习大题汇编及量子物理期中考试样卷及参考答案"
     }
@@ -45,7 +51,7 @@
     "taxonomy": "courses/219001/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "3f466c6fa8005f108f6ebb2687d39a3efbff03e0f7c84a4749016f518872cf06",
+    "taxonomy": "e51db7a21d5b674ed83d20cca5d3b0af4a12d54f1ec32fcedb28effef261f95b"
   }
 }

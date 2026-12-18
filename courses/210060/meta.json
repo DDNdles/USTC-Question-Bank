@@ -7,34 +7,41 @@
   "category": "professional",
   "description": "中国科学技术大学《计算机网络》（课号 210060）结构化题库。共收录 53 题：资源 0《计算机网络 2020 年补考试卷》25 题，资源 1《计算机网络 2020 秋期末试卷》回忆版 20 题，资源 2《计算机网络 2021 总复习课件》4 题，资源 4《计算机网络复习笔记(第 1–8 章)》1 题，资源 5《计算机网络复习资料》思考题 2 题，资源 6《计算机网络课程课件（第 1—9 章）》第 2 章 Example 1 题；资源 3（学习资料扫描提纲与默写）、资源 7（知识点小结）、资源 8（实验文档）无完整可独立作答题目，未录题。其中 45 题为 2020 年补考/期末试卷（答案由模型独立求解，origin=ai），8 题为课件/笔记中的例题、问答题与思考题（origin=community 6 题、ai 2 题）。",
   "stats": {
-    "total": 0,
+    "total": 53,
     "quarantined": 0,
     "taxonomy_nodes": 32,
     "by_origin": {
       "official": 0,
-      "community": 0,
-      "ai": 0
+      "community": 6,
+      "ai": 47
     },
-    "by_type": {},
+    "by_type": {
+      "blank": 13,
+      "multi": 9,
+      "single": 8,
+      "solve": 23
+    },
     "by_difficulty": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
+      "1": 15,
+      "2": 24,
+      "3": 13,
+      "4": 1,
       "5": 0
     },
-    "exam_years": []
+    "exam_years": [
+      2020
+    ]
   },
   "batches": [
     {
       "id": "xh_exams",
-      "count": 0,
+      "count": 45,
       "rights": "third_party_exam",
       "description": "USTC 评课社区《计算机网络 2020 年补考试卷》（25 题）与《计算机网络 2020 秋期末试卷》回忆版（20 题），共 45 题；无官方答案，由模型独立求解并验算（origin=ai）"
     },
     {
       "id": "xh_study",
-      "count": 0,
+      "count": 8,
       "rights": "third_party_notes",
       "description": "USTC 评课社区《计算机网络 2021 总复习课件》（4 题）、《计算机网络复习笔记(第 1–8 章)》（1 题）、《计算机网络复习资料》思考题（2 题）及《计算机网络课程课件（第 1—9 章）》第 2 章 Example（1 题），共 8 题；有书面解答者标 community，无解答的思考题标 ai"
     }
@@ -54,7 +61,7 @@
     "taxonomy": "courses/210060/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "cea27609d3a089c8738f431b3b448878d66adc3c3471eb11f30200f8e7d8f66d",
+    "taxonomy": "5875e5ec3e42a8dd1c8c9d0be32f877712a267e29047ef71b7d9c2af584c6f2e"
   }
 }

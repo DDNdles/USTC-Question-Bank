@@ -7,34 +7,39 @@
   "category": "professional",
   "description": "中国科学技术大学《计算机组成原理(H)》（课号 CS3001H）结构化题库，收录 2025 年组成原理期末考试回忆版（9 题，含流水线、存储芯片连接、CRC、大小端等）和公开复习资料/笔记中的完整例题与简答题（10 题：Melmaphother/ustc-course-resources《计算机组成原理复习概要》9 道计算例题、Wloner0809/ustc-course-resource 复习笔记 review.md 1 道简答题），共 19 题；其中 9 道回忆版试题为模型独立求解（origin=ai），10 道复习资料例题/简答题答案源自公开笔记并已复核（origin=community）。",
   "stats": {
-    "total": 0,
+    "total": 19,
     "quarantined": 0,
     "taxonomy_nodes": 19,
     "by_origin": {
       "official": 0,
-      "community": 0,
-      "ai": 0
+      "community": 10,
+      "ai": 9
     },
-    "by_type": {},
+    "by_type": {
+      "solve": 19
+    },
     "by_difficulty": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
+      "1": 3,
+      "2": 10,
+      "3": 4,
+      "4": 2,
       "5": 0
     },
-    "exam_years": []
+    "exam_years": [
+      2023,
+      2025
+    ]
   },
   "batches": [
     {
       "id": "xh_exams",
-      "count": 0,
+      "count": 9,
       "rights": "third_party_exam",
       "description": "2025年组成原理期末考试回忆版（USTC 评课社区课程 25194 点评 #review-93443 附件）：录入 9 题；第8题（矩阵乘法两种常用运算部件）因题干缺少上下文且答案不唯一未录入。"
     },
     {
       "id": "xh_study",
-      "count": 0,
+      "count": 10,
       "rights": "third_party_notes",
       "description": "公开复习资料与笔记：Melmaphother/ustc-course-resources《计算机组成原理复习概要》第31/32/35/36/43/47/55页例题 9 题，Wloner0809/ustc-course-resource 复习笔记 review.md CH1 简答题 1 题，共 10 题。"
     }
@@ -49,7 +54,7 @@
     "taxonomy": "courses/CS3001H/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "b4924178985c9b7573373013176bd7a763beb822ce354bc7f223bb6a636af008",
+    "taxonomy": "682d8f851777fd4b9e385311933ce4b51e3c408ef3bb76884a974b7392deb771"
   }
 }

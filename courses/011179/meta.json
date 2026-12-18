@@ -7,28 +7,32 @@
   "category": "professional",
   "description": "中国科学技术大学《Web信息处理与应用》（课号 011179）结构化题库，收录 USTC 评课社区课程复习资料、作业与复习大抄中的题型做法示例，以及公开课件仓库作业题，共 40 题（均为解答/计算或简答题），覆盖 8 个一级、32 个二级知识点（共 40 个节点）；答案来源包括官方解答（origin=official，5 题）、社区书面解答（origin=community，31 题）与模型独立推导验算（origin=ai，4 题），不含扫描件直读题。",
   "stats": {
-    "total": 0,
+    "total": 40,
     "quarantined": 0,
     "taxonomy_nodes": 40,
     "by_origin": {
-      "official": 0,
-      "community": 0,
-      "ai": 0
+      "official": 5,
+      "community": 31,
+      "ai": 4
     },
-    "by_type": {},
+    "by_type": {
+      "solve": 40
+    },
     "by_difficulty": {
       "1": 0,
-      "2": 0,
-      "3": 0,
+      "2": 24,
+      "3": 16,
       "4": 0,
       "5": 0
     },
-    "exam_years": []
+    "exam_years": [
+      2017
+    ]
   },
   "batches": [
     {
       "id": "xh_study",
-      "count": 0,
+      "count": 40,
       "rights": "third_party_notes",
       "description": "USTC 评课社区课程复习资料（复习大纲与知识点整理、复习速查总结、复习大抄含题型做法示例）与 USTC-CS-Courses-Resource 公开课件/作业中的可独立作答题目（共 40 题，来源批次均为 xh_study）"
     }
@@ -43,7 +47,7 @@
     "taxonomy": "courses/011179/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "25c7f6fccbc662648c1a2286a0d6cd3bc27fd146f2cc32e8a4f1c0d676ebf8cb",
+    "taxonomy": "9f60fe034beee5cee1740ab8a19f9d6dac089d5d75e11f50c135f4a8519a893d"
   }
 }

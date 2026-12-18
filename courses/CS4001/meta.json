@@ -7,28 +7,35 @@
   "category": "professional",
   "description": "中国科学技术大学《数字图像处理与分析》（课号 CS4001）结构化题库，收录 2026 春期末考试回忆版（万寿红班，8 页 PDF）全部 48 题：一、选择题 20 题、二、填空题 15 题（20 空）、三、简答题 5 题、四、证明题 2 题、五、应用题 6 题。覆盖图像基础、图像变换、图像增强、频域滤波、图像恢复、压缩编码、图像分割、数学形态学与骨架、目标表达与描述、彩色图像处理等知识点；回忆版未附官方答案，48 题均由模型独立求解并验算（answer.origin=ai）。同课书架另有 1 份仅列考点的 2026 试卷回忆提要（归属待核）与 1 份课程思维导图 ZIP（无题目），均按规则跳过。",
   "stats": {
-    "total": 0,
+    "total": 48,
     "quarantined": 0,
     "taxonomy_nodes": 17,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 0
+      "ai": 48
     },
-    "by_type": {},
+    "by_type": {
+      "blank": 15,
+      "proof": 2,
+      "single": 20,
+      "solve": 11
+    },
     "by_difficulty": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
+      "1": 6,
+      "2": 30,
+      "3": 10,
+      "4": 2,
       "5": 0
     },
-    "exam_years": []
+    "exam_years": [
+      2026
+    ]
   },
   "batches": [
     {
       "id": "xh_exams",
-      "count": 0,
+      "count": 48,
       "rights": "third_party_exam",
       "description": "guch8017/USTC_CS_EXAM 公开的《数字图像处理与分析 2026 春回忆版（万寿红班）》（DigitalImageProcessingAnalysis2026S.pdf）全部 48 题（选择题 20、填空题 15、简答题 5、证明题 2、应用题 6）；无官方答案，全部由模型独立求解。"
     }
@@ -44,7 +51,7 @@
     "taxonomy": "courses/CS4001/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "17d2885469ce0893004f8c13450b534829e0c6bdbbef3edd6fa20d9047f82403",
+    "taxonomy": "a7faef2c395dbb03f51ea5d56b46b08a14fcac938e1be7724a896ac3b918fda8"
   }
 }

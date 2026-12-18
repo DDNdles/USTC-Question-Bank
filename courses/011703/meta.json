@@ -7,20 +7,22 @@
   "category": "professional",
   "description": "本批从 USTC-CS-Courses-Resource 仓库中《编译原理和技术(H)》课程的 2017 年秋习题课课件（TA20171123.pdf、TA20171221.pdf）收录 9 道完整可作答的题目及其解答，覆盖文法设计与 LL(1)/LR(1) 分析、语法制导翻译、类型表达式与类型检查、类型合一与多态类型推导、代码生成求值顺序以及控制流图支配关系与循环优化。",
   "stats": {
-    "total": 0,
+    "total": 9,
     "quarantined": 0,
     "taxonomy_nodes": 9,
     "by_origin": {
       "official": 0,
-      "community": 0,
+      "community": 9,
       "ai": 0
     },
-    "by_type": {},
+    "by_type": {
+      "solve": 9
+    },
     "by_difficulty": {
       "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
+      "2": 2,
+      "3": 2,
+      "4": 5,
       "5": 0
     },
     "exam_years": []
@@ -28,7 +30,7 @@
   "batches": [
     {
       "id": "xh_study",
-      "count": 0,
+      "count": 9,
       "rights": "third_party_notes",
       "description": "ustcwpz/USTC-CS-Courses-Resource 仓库中《编译原理和技术(H)》课程习题课课件 TA20171123.pdf 与 TA20171221.pdf 的完整习题及课堂解答（含控制流图）"
     }
@@ -38,11 +40,11 @@
     "课件中引用教材章节上下文或解答不完整的条目（H8 5.12、H9 5.21、H12 9.3）未录入；其余课件、实验代码与项目仓库无完整可独立作答题目，未录题。"
   ],
   "files": {
-    "questions": "questions.jsonl",
-    "taxonomy": "taxonomy.json"
+    "questions": "courses/011703/questions.jsonl",
+    "taxonomy": "courses/011703/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "b75b164e2962649cf1781851f3b621b9c6ad55040a9e524fc4ae702296d47406",
+    "taxonomy": "1884efdf0633ad3e8169cc47dfbd9019ff849d95995891417a1806147794f710"
   }
 }

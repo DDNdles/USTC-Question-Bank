@@ -80,3 +80,5 @@ python scripts/build_sqlite.py -o dist/ustc-question-bank.sqlite
    - 假阴性 FN：真值为正，多数票判负。
    报告须给出样本量公式与代入结果、抽样清单、三票明细、四格表及准确率/精确率/召回率（分母为零时写“不适用”）。
 5. **报告位置与入口**：抽检报告放入 `docs/` 下对应批次目录（例如 `docs/<batch-report>/`），包含四格表与原始投票；批次交付说明、PR 描述和 `docs/intake-orchestration-skill/SKILL.md` 应给出对应入口链接。抽检发现错误时先修复并重新核查，再更新报告，不追改投票记录。
+
+协作层流程（author 复用、verifier 全新实例、修复复核分级、大课拆分 verifier、频繁 git commit 检查点）见 [docs/intake-orchestration-skill/SKILL.md](docs/intake-orchestration-skill/SKILL.md)，与本节及上文数据规范互补。

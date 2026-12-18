@@ -7,20 +7,23 @@
   "category": "professional",
   "description": "中国科学技术大学《模式识别导论》（课号 010009）结构化题库，本批收录 2026 春课程作业（第二章几何分类法作业 4 题、第三章概率分类法作业 5 题，共 9 题），覆盖 2 个一级、10 个二级知识点；9 题答案均依据同课程《第二章习题课》《第三章习题课》课件参考解答（origin=official）并逐题独立验算，均为完整可独立作答的题面。",
   "stats": {
-    "total": 0,
+    "total": 9,
     "quarantined": 0,
     "taxonomy_nodes": 12,
     "by_origin": {
-      "official": 0,
+      "official": 9,
       "community": 0,
       "ai": 0
     },
-    "by_type": {},
+    "by_type": {
+      "proof": 1,
+      "solve": 8
+    },
     "by_difficulty": {
       "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
+      "2": 2,
+      "3": 4,
+      "4": 3,
       "5": 0
     },
     "exam_years": []
@@ -28,7 +31,7 @@
   "batches": [
     {
       "id": "xh_homework",
-      "count": 0,
+      "count": 9,
       "rights": "third_party_notes",
       "description": "2026 春《模式识别导论》课程作业（第二章几何分类法作业 4 题、第三章概率分类法作业 5 题），来源 USTC 评课社区原帖 https://icourse.club/course/23043/#review-104683 的两个作业附件，参考解答据同帖第二/三章习题课课件核对"
     }
@@ -43,7 +46,7 @@
     "taxonomy": "courses/010009/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "f951fe283556bd9adaf06bf6e0680160d57ea85a8bb8c2062493ff26d6180459",
+    "taxonomy": "2aad5028256e603ed6380a78734deec53110737a050141d3c44369ae4d1ea520"
   }
 }

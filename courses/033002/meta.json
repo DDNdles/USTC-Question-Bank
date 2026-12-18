@@ -7,28 +7,35 @@
   "category": "professional",
   "description": "中国科学技术大学《信息论B》（033002，网络空间安全学院）结构化题库：收录高源编《信息论学习指导》（仓库文件名为 信息论B讲义.pdf，ly382965/USTC_learning_materials 公开）末章“自主测试试卷”全部题目（15 题，附原书书面解析）与《信息论复习宝典（第二版）》“模拟试卷”全部题目（14 题，无参考答案、由模型独立求解并验算），共 29 题；涵盖熵与互信息不等式、Kraft 不等式与 Huffman/Shannon 编码、离散与连续信道容量、马尔可夫链熵率、微分熵与联合高斯分布、率失真函数与反注水法等知识点。",
   "stats": {
-    "total": 0,
+    "total": 29,
     "quarantined": 0,
     "taxonomy_nodes": 20,
     "by_origin": {
       "official": 0,
-      "community": 0,
-      "ai": 0
+      "community": 15,
+      "ai": 14
     },
-    "by_type": {},
+    "by_type": {
+      "blank": 8,
+      "multi": 3,
+      "proof": 7,
+      "solve": 11
+    },
     "by_difficulty": {
       "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
+      "2": 8,
+      "3": 13,
+      "4": 8,
       "5": 0
     },
-    "exam_years": []
+    "exam_years": [
+      2006
+    ]
   },
   "batches": [
     {
       "id": "xh_study",
-      "count": 0,
+      "count": 29,
       "rights": "third_party_notes",
       "description": "ly382965/USTC_learning_materials 仓库 3SP Information Theory A 目录公开的《信息论B讲义.pdf》（实为高源编《信息论学习指导》，2024 年）末章自主测试试卷 15 题（答案取自原书解析，标记 community）与《信息论复习宝典（第二版）》模拟试卷 14 题（原书未附答案，标记 ai 并由模型独立推导验算）；共 29 题。"
     }
@@ -44,7 +51,7 @@
     "taxonomy": "courses/033002/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "0a8f0c0b2ca4bf603c3798823b81ff0f14f55c42d5ca868c69ed8c17cb4bf675",
+    "taxonomy": "25c6ee668ed8c8285f6b535503555ae39a917377e4f7ac29773c7845e3c1d313"
   }
 }

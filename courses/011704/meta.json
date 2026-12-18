@@ -7,46 +7,52 @@
   "category": "professional",
   "description": "中国科学技术大学《计算机系统概论(H)》（课号 011704）结构化题库，收录 2023 期中试卷（11 题，扫描图直读）、Homework01（10 题）、公开作业仓库 Homework02–04 习题（30 题）、课程网站作业习题（22 题）及公开课程仓库《往年期中试题》试题（9 题），共 82 题，覆盖 IC 数字逻辑、数据表示、有限状态机、LC-3 指令集与程序设计、存储器组织等知识点；答案来源含参考解答（community）与模型独立推导（ai）。",
   "stats": {
-    "total": 0,
+    "total": 82,
     "quarantined": 0,
     "taxonomy_nodes": 19,
     "by_origin": {
       "official": 0,
-      "community": 0,
-      "ai": 0
+      "community": 38,
+      "ai": 44
     },
-    "by_type": {},
+    "by_type": {
+      "proof": 3,
+      "solve": 79
+    },
     "by_difficulty": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
+      "1": 15,
+      "2": 37,
+      "3": 29,
+      "4": 1,
       "5": 0
     },
-    "exam_years": []
+    "exam_years": [
+      2020,
+      2023
+    ]
   },
   "batches": [
     {
       "id": "xh_exams",
-      "count": 0,
+      "count": 11,
       "rights": "third_party_exam",
       "description": "2023 期中试卷（11 题，扫描图直读；source.url 指向 USTC 评课社区原帖）"
     },
     {
       "id": "xh_homework",
-      "count": 0,
+      "count": 40,
       "rights": "third_party_notes",
       "description": "guidongnan/ustc_ds_undergraduate_course 公开作业仓库：Homework01（10 题，含参考解答）及 Homework02–04 习题（30 题）"
     },
     {
       "id": "xh_study",
-      "count": 0,
+      "count": 22,
       "rights": "third_party_notes",
       "description": "计算机系统概论课程网站（acsa.ustc.edu.cn/ics）Homework 1–3 作业 PDF（22 题，模型独立求解）"
     },
     {
       "id": "xh_projects",
-      "count": 0,
+      "count": 9,
       "rights": "third_party_notes",
       "description": "Kobe972/ustc_course_plus 课程仓库《往年期中试题.docx》中 9 道可独立作答的试题（A2、A3、A5、A6、B1、B2(i)、B2(ii)、B3、B4），原卷无参考答案，模型独立推导"
     }
@@ -61,7 +67,7 @@
     "taxonomy": "courses/011704/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "9c176f465a239851627c8341d4fca1852822c6764749c2b5c0551b99af851a66",
+    "taxonomy": "3d043bbf474125b3bd9098999c397d3cc47f70fdaea38d4806b4e5097f42b9ec"
   }
 }

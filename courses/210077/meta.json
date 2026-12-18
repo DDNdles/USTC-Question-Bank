@@ -7,20 +7,24 @@
   "category": "professional",
   "description": "中国科学技术大学《非线性电子线路》（课号 210077）结构化题库，收录 USTC 评课社区课程 18391 原帖附件《2024-2025非线性电子线路期末试卷（回忆版）.pdf》中的完整可作答题目共 13 题（选填 7 题、计算/分析 6 题），覆盖非线性器件与折线分析、丙类功放、正弦振荡器、调幅与检波、混频、角度调制与直接微分鉴频等知识点；原卷为手写回忆版扫描件且无官方答案，全部答案与分步解析由模型独立求解并验算（answer.origin=ai）。",
   "stats": {
-    "total": 0,
+    "total": 13,
     "quarantined": 0,
     "taxonomy_nodes": 21,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 0
+      "ai": 13
     },
-    "by_type": {},
+    "by_type": {
+      "blank": 2,
+      "single": 5,
+      "solve": 6
+    },
     "by_difficulty": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
+      "1": 2,
+      "2": 5,
+      "3": 3,
+      "4": 3,
       "5": 0
     },
     "exam_years": []
@@ -28,7 +32,7 @@
   "batches": [
     {
       "id": "xh_exams",
-      "count": 0,
+      "count": 13,
       "rights": "third_party_exam",
       "description": "USTC 评课社区课程 18391 点评 #review-88474 附件《2024-2025非线性电子线路期末试卷（回忆版）.pdf》（2 页手写回忆版扫描）中的完整可作答题目，共 13 题"
     }
@@ -44,7 +48,7 @@
     "taxonomy": "courses/210077/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "9182cfd650e29348429663d6364640ffb71c684f0fe0de28d5750cc111ff3e64",
+    "taxonomy": "c6935c21b85c9a1db5587347fdeb0aa2aa4f16fb080871a347a3d7e21b298e49"
   }
 }

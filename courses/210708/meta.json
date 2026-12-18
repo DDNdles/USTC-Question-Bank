@@ -7,28 +7,32 @@
   "category": "professional",
   "description": "中国科学技术大学《数字图像处理B》（课号 210708）结构化题库，收录也西书架 USTC 评课社区两份期末回忆版试卷共 21 题：资源 0《2021 春〈数字图像处理B〉期末考试回忆版试题》11 题（采样量化、直方图均衡、DFT 性质、均值滤波、梯度算子、图像金字塔、压缩与 Huffman 编码、彩色模型与伪彩色、链码与形状数、霍夫检测圆、图像分割方案），资源 1《数字图像处理B 期末试卷》10 题（图像内插、锐化与 Sobel/拉普拉斯推导、DFT 中心化与振铃、Radon 变换与反投影、彩色模型与灰度分层、近似/残差金字塔、压缩与 Huffman 编码、灰度共生矩阵、霍夫直线检测、二值孔洞填充与灰度形态学）。两卷均无官方答案，21 题全部由模型独立求解并核对（origin=ai）。资源 2 为 2024 秋实验代码 lab1–lab7 仓库，仅含代码、结果图与实验报告，无完整可独立作答题目，已跳过（no_question）。",
   "stats": {
-    "total": 0,
+    "total": 21,
     "quarantined": 0,
     "taxonomy_nodes": 31,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 0
+      "ai": 21
     },
-    "by_type": {},
+    "by_type": {
+      "solve": 21
+    },
     "by_difficulty": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
-      "5": 0
+      "1": 1,
+      "2": 4,
+      "3": 10,
+      "4": 5,
+      "5": 1
     },
-    "exam_years": []
+    "exam_years": [
+      2021
+    ]
   },
   "batches": [
     {
       "id": "xh_exams",
-      "count": 0,
+      "count": 21,
       "rights": "third_party_exam",
       "description": "USTC 评课社区 210708 数字图像处理B 资源 0《2021 春〈数字图像处理B〉期末考试回忆版试题》（11 题）与资源 1《数字图像处理B 期末试卷》（10 题），共 21 题；无官方答案，由模型独立求解并核对（origin=ai）。资源 2 实验代码仓库无题，未计入。"
     }
@@ -44,7 +48,7 @@
     "taxonomy": "courses/210708/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "00644c8edb05cef6b7822413ecf599f55131b04a4132f7e2c9178a23abe0c112",
+    "taxonomy": "2ec4d232ef57565246d1cb5040de31de1556b14a5bc7588fccf5f52090d37ab1"
   }
 }

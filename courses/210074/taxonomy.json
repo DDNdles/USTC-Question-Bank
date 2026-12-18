@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210074",
+  "nodes": [
+    {
+      "id": "elab.instrument",
+      "parent_id": null,
+      "level": 1,
+      "name": "电子测量仪器与常用仪器使用",
+      "chapter_ref": null
+    },
+    {
+      "id": "elab.rc",
+      "parent_id": null,
+      "level": 1,
+      "name": "一阶RC电路与频率特性",
+      "chapter_ref": null
+    },
+    {
+      "id": "elab.opamp",
+      "parent_id": null,
+      "level": 1,
+      "name": "集成运算放大电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "elab.gate",
+      "parent_id": null,
+      "level": 1,
+      "name": "门电路与组合逻辑设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "elab.codec",
+      "parent_id": null,
+      "level": 1,
+      "name": "编码器、译码器与数据选择器",
+      "chapter_ref": null
+    },
+    {
+      "id": "elab.shift",
+      "parent_id": null,
+      "level": 1,
+      "name": "移位寄存器与计数器",
+      "chapter_ref": null
+    },
+    {
+      "id": "elab.555",
+      "parent_id": null,
+      "level": 1,
+      "name": "555定时器与波形产生",
+      "chapter_ref": null
+    },
+    {
+      "id": "elab.system",
+      "parent_id": null,
+      "level": 1,
+      "name": "综合数字系统设计（抢答器与数字钟）",
+      "chapter_ref": null
+    },
+    {
+      "id": "elab.circuit",
+      "parent_id": null,
+      "level": 1,
+      "name": "电路定律与基础元件",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -7,40 +7,45 @@
   "category": "common",
   "description": "中国科学技术大学《人工智能数学原理与算法B》（课号 AI1001B）结构化题库，收录：2025 年春期末模拟卷（评课社区原帖附件，附参考答案）12 题（6 道判断 + 6 道综合）、2026 秋 CNN/GNN 综合实验思考题 6 题、2026 秋 MBRS 图像数字水印实验思考题 4 题、2026 秋实验 02 决策树讲义当堂退出卡与课后练习 8 题、2025 春课程站点课件作业习题/课后思考 15 题、2025 春课程站点反向传播实验思考题 1 题，共 46 题；覆盖概率统计、机器学习、神经网络、图神经网络、注意力与 Transformer、自监督学习、强化学习、数字水印与决策树等知识点。答案来源：评课社区模拟卷参考答案 12 题（community），实验 02 讲义参考答案 4 题（official），其余 30 题为模型独立作答（ai）。",
   "stats": {
-    "total": 0,
+    "total": 46,
     "quarantined": 0,
     "taxonomy_nodes": 45,
     "by_origin": {
-      "official": 0,
-      "community": 0,
-      "ai": 0
+      "official": 4,
+      "community": 12,
+      "ai": 30
     },
-    "by_type": {},
+    "by_type": {
+      "single": 6,
+      "solve": 40
+    },
     "by_difficulty": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
+      "1": 6,
+      "2": 26,
+      "3": 13,
+      "4": 1,
       "5": 0
     },
-    "exam_years": []
+    "exam_years": [
+      2025
+    ]
   },
   "batches": [
     {
       "id": "xh_exams",
-      "count": 0,
+      "count": 12,
       "rights": "third_party_exam",
       "description": "USTC 评课社区课程 26225 点评 #review-98231 附件《2025人工智能期末(模拟考试) 2.0.pdf》与《2025人工智能期末(模拟考试) 2.0 - 答案.pdf》中的完整可作答题目，共 12 题（6 判断 + 6 综合）。"
     },
     {
       "id": "xh_homework",
-      "count": 0,
+      "count": 18,
       "rights": "third_party_notes",
       "description": "2026 秋 AI1001B.05 综合实验（CNN/GNN）与 MBRS 图像数字水印实验文档思考题，及钟志诚主讲、曾有成/史睿铭/胡泷整理的实验 02《从二叉树到决策树》讲义当堂退出卡与课后练习，共 18 题。"
     },
     {
       "id": "xh_study",
-      "count": 0,
+      "count": 16,
       "rights": "third_party_notes",
       "description": "ustc-ai-sgy/ustc-ai-sgy.github.io 课程站点 2025 春 source/slides 课件作业习题/课后思考（15 题）与 source/experiment 反向传播实验思考题（1 题），共 16 题。"
     }
@@ -58,7 +63,7 @@
     "taxonomy": "courses/AI1001B/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "a255f158e2ef1d7fa8e1aee514b1b86b846b1d88afc173a2f707ec337b0f5fb8",
+    "taxonomy": "3ca30493b7ebd90dafe661f9b0900870d1e8ef30bbbd14d56d9ce3ce03cbb590"
   }
 }

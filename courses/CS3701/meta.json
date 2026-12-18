@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "code": "CS3701",
+  "name": "算法基础(H)",
+  "name_en": "Foundations of Algorithms(H)",
+  "department": "计算机科学与技术系",
+  "category": "professional",
+  "description": "本批从徐云老师《算法基础》课程公开教学主页的补充作业文档 sch2-homework.doc 录入 2 道完整算法设计题（工作分配问题、最佳调度问题），答案均为模型独立推导。",
+  "stats": {
+    "total": 2,
+    "quarantined": 0,
+    "taxonomy_nodes": 3,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 2
+    },
+    "by_type": {
+      "solve": 2
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_study",
+      "count": 2,
+      "rights": "third_party_notes",
+      "description": "徐云老师算法基础课程网站公开补充作业文档（sch2-homework.doc），含两道完整算法设计题。"
+    }
+  ],
+  "known_notes": [],
+  "files": {
+    "questions": "courses/CS3701/questions.jsonl",
+    "taxonomy": "courses/CS3701/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "f818cf726bfe41304cf0b3f2c9dd936d9d1394eaf544b0de427aab18e32546bb",
+    "taxonomy": "9827bcafc60f0fee4c00990f81a9c7175d3b63937735a0e666adc8f92b96953b"
+  }
+}

@@ -7,28 +7,36 @@
   "category": "professional",
   "description": "中国科学技术大学《密码学导论》（课号 210004）结构化题库，收录 USTC 评课社区原帖所附 2018--2019 学年第 1 学期 A 卷、2019--2020 学年第 1 学期 A 卷与 2019--2020 学年第 2 学期 A 卷三套期末/考试试卷中的完整可作答题目，共 46 题（单项选择题 16 题、填空题 12 题、问答与计算题 18 题），覆盖密码学基础与安全模型、古典密码、分组密码、序列密码与 LFSR、哈希函数、公钥密码与数字签名、密码协议等知识点；原附件仅含试题不含答案，全部答案与分步解析由模型独立推导并验算（origin=ai）。",
   "stats": {
-    "total": 0,
+    "total": 46,
     "quarantined": 0,
     "taxonomy_nodes": 27,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 0
+      "ai": 46
     },
-    "by_type": {},
+    "by_type": {
+      "blank": 12,
+      "single": 16,
+      "solve": 18
+    },
     "by_difficulty": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
+      "1": 14,
+      "2": 17,
+      "3": 12,
+      "4": 3,
       "5": 0
     },
-    "exam_years": []
+    "exam_years": [
+      2018,
+      2019,
+      2020
+    ]
   },
   "batches": [
     {
       "id": "xh_exams",
-      "count": 0,
+      "count": 46,
       "rights": "third_party_exam",
       "description": "USTC 评课社区课程 2117 原帖附件《密码学导论：试题与解析（3 个附件）》中的 crypt2018A.docx（2018--2019 学年第 1 学期 A 卷）、crypt2019A.docx（2019--2020 学年第 1 学期 A 卷）、crypt2020春A.docx（2019--2020 学年第 2 学期 A 卷），共 46 题"
     }
@@ -45,7 +53,7 @@
     "taxonomy": "courses/210004/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "c4ee5ccd5607460418514a924fbf848c4fab0abae00a9da5e74be23e7206533e",
+    "taxonomy": "b97eea04524c8a2e2297c679be42a2f9dffdfdb98735b54e66cf4f4f6c8745d4"
   }
 }

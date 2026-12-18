@@ -7,40 +7,46 @@
   "category": "professional",
   "description": "中国科学技术大学《电子系统设计》（课号 210078）结构化题库，收录 2020—2021 学年第 1 学期《电子系统设计基础》期末试卷 16 题（xh_exams）、USTC 评课社区《电子系统设计 思考题2025(V1.0)》49 题（xh_homework）以及 GitHub xuzhen0913/electronic-system-designation 仓库作业 1–4 共 15 题（xh_projects），共 80 题，覆盖 5 个一级知识点；其中社区/个人书面答案 53 题（origin=community），模型独立推导/编写并核对 27 题（origin=ai）。",
   "stats": {
-    "total": 0,
+    "total": 80,
     "quarantined": 0,
     "taxonomy_nodes": 5,
     "by_origin": {
       "official": 0,
-      "community": 0,
-      "ai": 0
+      "community": 53,
+      "ai": 27
     },
-    "by_type": {},
+    "by_type": {
+      "blank": 4,
+      "single": 6,
+      "solve": 70
+    },
     "by_difficulty": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
-      "5": 0
+      "1": 33,
+      "2": 33,
+      "3": 11,
+      "4": 2,
+      "5": 1
     },
-    "exam_years": []
+    "exam_years": [
+      2020
+    ]
   },
   "batches": [
     {
       "id": "xh_exams",
-      "count": 0,
+      "count": 16,
       "rights": "third_party_exam",
       "description": "2020—2021 学年第 1 学期《电子系统设计基础》期末考试试卷（16 题，模型独立推导/编写答案）"
     },
     {
       "id": "xh_homework",
-      "count": 0,
+      "count": 49,
       "rights": "third_party_notes",
       "description": "USTC 评课社区《电子系统设计 思考题2025(V1.0)》（49 题；其中 48 题含社区整理参考解答，1 题为模型独立推导/编写答案）"
     },
     {
       "id": "xh_projects",
-      "count": 0,
+      "count": 15,
       "rights": "third_party_notes",
       "description": "GitHub xuzhen0913/electronic-system-designation 仓库课程资源中的作业 1–4（含第 4 次作业个人书面答案，15 题）"
     }
@@ -56,7 +62,7 @@
     "taxonomy": "courses/210078/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "7377f72fe4082a9a070320984368423099f406b03e5650e1c46d48b32e49896d",
+    "taxonomy": "37b22658b7da18eca55da148b0af4e12c991a2c46c7e3a41485cd730fad38c2a"
   }
 }

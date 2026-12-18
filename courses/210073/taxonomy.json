@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210073",
+  "nodes": [
+    {"id": "k1", "parent_id": null, "level": 1, "name": "常用电子仪器与测量方法", "chapter_ref": null},
+    {"id": "k1.1", "parent_id": "k1", "level": 2, "name": "示波器与函数信号源", "chapter_ref": null},
+    {"id": "k1.2", "parent_id": "k1", "level": 2, "name": "交流毫伏表与数字万用表", "chapter_ref": null},
+    {"id": "k1.3", "parent_id": "k1", "level": 2, "name": "仪器内阻与等效电路", "chapter_ref": null},
+    {"id": "k2", "parent_id": null, "level": 1, "name": "电路基本定律与网络定理", "chapter_ref": null},
+    {"id": "k2.1", "parent_id": "k2", "level": 2, "name": "基尔霍夫定律与叠加定理", "chapter_ref": null},
+    {"id": "k2.2", "parent_id": "k2", "level": 2, "name": "戴维南—诺顿等效与等效内阻", "chapter_ref": null},
+    {"id": "k2.3", "parent_id": "k2", "level": 2, "name": "互易定理", "chapter_ref": null},
+    {"id": "k3", "parent_id": null, "level": 1, "name": "一阶 RC 电路", "chapter_ref": null},
+    {"id": "k3.1", "parent_id": "k3", "level": 2, "name": "零输入响应、零状态响应与全响应", "chapter_ref": null},
+    {"id": "k3.2", "parent_id": "k3", "level": 2, "name": "RC 积分与微分电路", "chapter_ref": null},
+    {"id": "k3.3", "parent_id": "k3", "level": 2, "name": "脉冲分压与 RC 频率特性", "chapter_ref": null},
+    {"id": "k3.4", "parent_id": "k3", "level": 2, "name": "李沙育图形与相位差测量", "chapter_ref": null},
+    {"id": "k4", "parent_id": null, "level": 1, "name": "晶体管单管放大器", "chapter_ref": null},
+    {"id": "k4.1", "parent_id": "k4", "level": 2, "name": "静态工作点与非线性失真", "chapter_ref": null},
+    {"id": "k4.2", "parent_id": "k4", "level": 2, "name": "放大条件与偏置保护", "chapter_ref": null},
+    {"id": "k5", "parent_id": null, "level": 1, "name": "差动放大器", "chapter_ref": null},
+    {"id": "k5.1", "parent_id": "k5", "level": 2, "name": "差模与共模、共模抑制比", "chapter_ref": null},
+    {"id": "k5.2", "parent_id": "k5", "level": 2, "name": "调零与恒流源偏置", "chapter_ref": null},
+    {"id": "k6", "parent_id": null, "level": 1, "name": "集成运算放大器", "chapter_ref": null},
+    {"id": "k6.1", "parent_id": "k6", "level": 2, "name": "理想运放与负反馈、虚短虚断", "chapter_ref": null},
+    {"id": "k6.2", "parent_id": "k6", "level": 2, "name": "比例、加法与积分运算电路", "chapter_ref": null},
+    {"id": "k6.3", "parent_id": "k6", "level": 2, "name": "运算电路设计", "chapter_ref": null},
+    {"id": "k7", "parent_id": null, "level": 1, "name": "负反馈放大器", "chapter_ref": null},
+    {"id": "k7.1", "parent_id": "k7", "level": 2, "name": "电压串联负反馈对性能的影响", "chapter_ref": null},
+    {"id": "k7.2", "parent_id": "k7", "level": 2, "name": "通频带与截止频率", "chapter_ref": null}
+  ]
+}

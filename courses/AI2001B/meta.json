@@ -7,34 +7,42 @@
   "category": "professional",
   "description": "中国科学技术大学《人工智能导论B》（课号 AI2001B）结构化题库。收录 2024 秋期末考试回忆版（8 题），以及 USTC-Course-Materials 课程存档中 2021～2022 学年第2学期官方 A 卷及答案（17 题）、2025 秋作业 1–3（13 题）和 2022 期末回忆版（5 题）中的完整可作答题目，共 43 题，覆盖搜索、逻辑与归结、概率决策、机器学习、神经网络与强化学习等知识点；其中官方试卷含答案 17 题（origin=official）、回忆版附带非官方解答 2 题（origin=community）、其余 24 题由模型独立求解（origin=ai）。",
   "stats": {
-    "total": 0,
+    "total": 43,
     "quarantined": 0,
     "taxonomy_nodes": 26,
     "by_origin": {
-      "official": 0,
-      "community": 0,
-      "ai": 0
+      "official": 17,
+      "community": 2,
+      "ai": 24
     },
-    "by_type": {},
+    "by_type": {
+      "blank": 5,
+      "multi": 3,
+      "single": 4,
+      "solve": 31
+    },
     "by_difficulty": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
+      "1": 3,
+      "2": 23,
+      "3": 16,
+      "4": 1,
       "5": 0
     },
-    "exam_years": []
+    "exam_years": [
+      2022,
+      2024
+    ]
   },
   "batches": [
     {
       "id": "xh_exams",
-      "count": 0,
+      "count": 8,
       "rights": "third_party_exam",
       "description": "2024 秋《人工智能导论》期末考试回忆版（guch8017/USTC_CS_EXAM，王子磊等授课），录入完整可作答 8 题"
     },
     {
       "id": "xh_study",
-      "count": 0,
+      "count": 35,
       "rights": "third_party_notes",
       "description": "duxiaoyang-creator/USTC-Course-Materials 课程存档：2021～2022 学年第2学期官方 A 卷及答案、2025 秋作业 1–3、2022 期末回忆版，共 35 题"
     }
@@ -51,7 +59,7 @@
     "taxonomy": "courses/AI2001B/taxonomy.json"
   },
   "sha256": {
-    "questions": "",
-    "taxonomy": ""
+    "questions": "402b41e6b59397aab1293bcdee1b8bca06f1f5d15062b9ffae3d99826a83be33",
+    "taxonomy": "f8a2813fc88d7becfa1c3bb6b12cec386277acc7248d4dcd2d3ed73b275a4918"
   }
 }
