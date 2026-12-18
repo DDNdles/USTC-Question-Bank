@@ -1241,3 +1241,55 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_a
 - **#1 交叉引用。** 两版共同写承接上一问，但相邻的 [Practice 11](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-nofixedpts) 是无不动点的单射，不产生该恒等式。正确的数学前件是 [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-stars) 的每人至多1枚和两种数法，网页静态默认为15人分13枚，印本物理323页为12人分7枚。这里仅核引用，不另录任一早段版本；末段恒等式本身没有版本差异。
 - **#3 主问。** 旧真解逐项取指定 $j$ 个固定位置，交集数是 $(n-j)!$。所以 $d_n=\sum_{j=0}^n(-1)^j\binom nj(n-j)!=n!\sum_{j=0}^n(-1)^j/j!$。原题的 $d_3=3!(1-1+1/2-1/6)=2$ 是它的特例；$n=0$ 对应空排列，得1。
 - **#3 Bonus。** 真旧不动点分布在 $k=0$ 的事件恰是错排，故所求比例为 $d_n/n!=\sum_{j=0}^n(-1)^j/j!$，没有额外的概率假设（从所有排列均匀选时恰是概率）。指数幂级数 $\exp(x)=\sum_{j\ge0}x^j/j!$ 在 $x=-1$ 给出极限 $e^{-1}\approx0.367879$。交错项的绝对值递减至0，因此截断误差不超过 $1/(n+1)!$。这一步单列，不用正问公式代替附加要求。
+
+## Levin 4e §3.9 Chapter Summary：开篇调查与 Chapter Review E1–10
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=325) p.325–329（印页305–309）。开篇p.325，E1 p.326，E2 p.326–328，E3–5 p.328，E6–10 p.329。E1、E3、E6–10 的真实网页与固定印本参数不同；E3的固定选择后排五条分问实际两版相同。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述、计算和解析为改动，不附原图、组件或答案文案；非代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#sec_count-conc-2-1) | 8 | `229001-levin4-count39-preview-animal-crackers` | 十类动物形饼干，无地域或库存限制。依次$10^6,\binom{15}9,\binom{10}6,P(10,6),10^6,P(10,6),\binom{15}9$，最后自拟十位中选六位各发一枚同质饼干的原位，答$\binom{10}6$。第七未有每人一枚限制；若加该限制另给读法。 |
+| [Review E1](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-presents) | 8 | `229001-sol-combi-17` ＋ `229001-hw6-12` ＋ `229001-sol-c4-10` ＋ `229001-sol-combi-22` ＋ `229001-hw2020-02`（特化整复） | 依次“同质各正、同质可空、异质可空、异质各正”，可空不是必空。网页8礼物4儿童：$\binom73=35,\binom{11}3=165,4^8=65536,4^8-4\cdot3^8+6\cdot2^8-4=40824$；印本15/5：$\binom{14}4=1001,\binom{19}4=3876,5^{15}=30517578125,5^{15}-5\cdot4^{15}+10\cdot3^{15}-10\cdot2^{15}+5=25292030400$。前两用隔板并移正下界，第三旧函数取恒等置换，末问按未获礼物的受领人做容斥。 |
+| [Review E2](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#exercises_count-conc-3) | 26 | `229001-levin4-count39-review-counting-models-26` | 纸网共26。两类公式与「两者都不是」逐号填写。第4、10、13、19、22、23、25原句缺限定时给主读法与其它条件；第8前10字母不含k字面0，不擅改字母池；第18六子集与四子集互补归C，第25最短两终点斜列归C、无限走路另说；第26十位首位非0、四个相同数字连写的禁限用三态得8942446170。题干及解析完整保留26项。 |
+| [Review E3](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-multiple-ties) | 7 | `229001-sol-c2-06` ＋ `229001-hw5-02` ＋ `229001-drill-l20-03`（特化整复） | 普通/领结数网页4/8、印本9/5。任意取子集据旧非空幂集再加空，分别$2^{12}=4096,2^{14}=16384$；各类分别取非空乘积为3825/15841；恰3普通、2领结按旧组合为$\binom43\binom82=112,\binom93\binom52=840$。第四问是同一个已选定五条的排序：顶位从两条领结选其一，旧指定位置后剩余可全排列，结果$2\cdot4!=48$；不乘入挑选五条的次数。共同问只计一次。 |
+| [Review E4](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#exercises_count-conc-5) | 2 | `229001-levin4-count39-review-create-count-questions` | 分别自拟四个相互独立规格同时选择（360）和四个不相交盒任选一枚带标签筹码（19），原任务是两个可核验的计数模型。 |
+| [Review E5](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-digits) | 3 | `229001-levin4-count39-review-digit-parities` | 两版同为11位用1–8。全部$8^{11}=8589934592$；只切换首位奇偶证明数位和偶是一半；逐位切换奇偶，奇数长无平局证明偶数位更多也一半。各4294967296，不混事件。 |
+| [Review E6](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-pie-airlines) | 2 | `229001-hw2020-02`（特化整复） | 只在题设调查对象全落在至少一类的假定下，并集等于人数。网页$27+22+30-13-12-11+4=47$；印本$27+20+29-13-10-11+6=48$。交集都含可能的三交，使用旧真三集合容斥。 |
+| [Review E7](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-bs-vs-sets) | 6 | `229001-levin4-count32-practice-coin-rows` ＋ `229001-levin4-count31-reading-binomial-models` ＋ `229001-hw5-02`（特化整复） | 自由二值位置给$2^n$；固定重量$k$与任选$k$个位置/编号为一一对应，同时给后两问。网页$n=11,k=4$：2048、330、330；印本$n=10,k=5$：1024、252、252。 |
+| [Review E8](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-coefs) | 2 | `229001-levin4-count31-practice-coefficients`（特化整复） | 旧证明$(x+c)^m$的$[x^k]$为$\binom mk c^{m-k}$，外乘$x^3$将指定总阶数减3后求内部系数。网页$\binom{16}{11}3^5+\binom{20}{8}5^{12}=30754395592674$；印本$\binom{15}{10}3^5+\binom{21}{7}5^{14}=709716797604729$。 |
+| [Review E9](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-words) | 4 | `229001-levin4-count39-review-words-exact-vowels` | 恰3元音且y不计元音：先择3位置，再五元音、21辅音按重复约束填。网页长11：780096474320625／81226696320000；印本长10：27016328115000／4219568640000。 |
+| [Review E10](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-paths) | 6 | `229001-levin4-count32-practice-through-point` ＋ `229001-levin4-count33-practice-gridtown` ＋ `229001-hw2020-02`（特化整复） | 旧过点分段乘、避整点取补及两个兼达只能按地理先后顺序再做容斥。网页$(5,5)\to(10,10)$，A=(7,6)、B=(9,9)，辅助总/过A/过B/过两：$252,3\cdot35=105,70\cdot2=140,3\cdot10\cdot2=60$；原三问105、112、185。印本$(4,4)\to(10,10)$，A=(6,5)、B=(9,9)：$924,3\cdot126=378,252\cdot2=504,3\cdot35\cdot2=210$，原三问378、420、672。题问避整个B，不误用旧题另问所避的街段。 |
+
+开篇的八问是同一调查位，Review 按作者20原号编号；[E11](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-gridtown)至[E20](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#exercises_count-conc-21)独立另批，不包含在以上数字。开篇第8与E4虽可自拟不同范例，目标均有可验证的计数式；本段没有个人反馈型开放位。
+本批11客观原位74目标：5新行覆盖5原位43目标，6原位31目标由真实旧证明精确特化。E2按原26分问计，分类、答案与适用条件均须保留；实际网页/固定PDF不同值按区别作答，相同的原分问不重计。
+
+#### Levin 4e §3.9 Chapter Summary：Chapter Review 后半 #11–20
+
+- [作者正式网页版](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#exercises_count-conc)和[固定作者 PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)均列20个 Chapter Review 正式原号；这里仅对后半 #11–20 作账，前半 #1–10 及章前 Investigate 不并入。固定PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。后半物理页329–330（印309–310），#16跨页。教材由[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)定位，按[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)为 CC BY-NC-SA 4.0，与代码 MIT 分开；独立中文重述、推导和作答，不含原图、原解和互动程序。
+- 后半10个原题号、24个去重作答目标（第20题逐前题a–e建模算5目标）。对实际不同的公开网页版静态默认值和固定印本分别落答案，另有18个版本计算槽，所以合计42个答案槽（第15题相同，第20题同一分类明确套回两版第19题，不重复计）。第14题印本重复 a 标号，仍保两个不同数学问题。2条新记录覆盖7目标/9槽；8组真旧完整特化覆盖17目标/33槽。
+
+| 原号 | 作者锚 / PDF物理页 | 目标 / 两版实槽 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 11 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-gridtown) / 329 | 1 / 2 | 整组复用：`229001-drill-l19-03`、`229001-levin4-count34-add-02`；细算见下。 |
+| 12 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-bs-anyweight) / 329 | 1 / 2 | 整组复用：`229001-levin4-count33-practice-binary-conditions`；细算见下。 |
+| 13 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-bs-weight) / 329 | 1 / 2 | 整组复用：`229001-levin4-count33-practice-binary-conditions`；细算见下。 |
+| 14 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-words2) / 329 | 2 / 4 | 新：`229001-levin4-count39-review-14`；禁连续字块与禁相对次序，两问存全。 |
+| 15 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#exercises_count-conc-16) / 329 | 1 / 1 | 整组复用：`229001-drill-l19-03`、`229001-levin4-count32-practice-coin-rows`；细算见下。 |
+| 16 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-bills) / 329–330 | 3 / 6 | 整组复用：`229001-sol-combi-17`、`229001-sol-c4-03`、`229001-hw2020-02`；细算见下。 |
+| 17 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-functions) / 330 | 4 / 8 | 整组复用：`229001-levin4-count38-practice-functions-logical-or`、`229001-hw2020-02`、`229001-drill-l20-03`；细算见下。 |
+| 18 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-surjections) / 330 | 1 / 2 | 整组复用：`229001-sol-c4-10`、`229001-sol-combi-22`、`229001-hw2020-02`、`MATH3010-exam-2026s-m-04`；细算见下。 |
+| 19 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#ww-counting-cookies) / 330 | 5 / 10 | 整组复用：`229001-hw5-02`、`229001-levin4-count34-add-02`、`229001-sol-combi-17`、`229001-sol-c4-10`、`229001-hw2020-02`、`229001-hw6-12`；细算见下。 |
+| 20 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html#exercises_count-conc-21) / 330 | 5 / 5 | 新：`229001-levin4-count39-review-20`；逐项明确函数的定义域、陪域和限制。 |
+
+**旧题完整特化与参数对账。**
+
+- **#11**：把返程反向，得到一条候选去程。用旧格路公式数每个单程 $N=\binom{a+b}{a}$，其中 $a,b$ 是两个方向的坐标差；旧有序前缀数取 $P(N,2)=N(N-1)$，一条去程对应任意不同的返程反提。网页版家$(2,4)$至单位$(20,16)$，故 $N=\binom{30}{18}=86493225$，往返共 $7481077884407400$ 种。固定印本单位$(17,20)$，$N=\binom{31}{15}=300540195$，往返共 $90324408510097830$ 种。这里用章节内通常的最短格路而非两个方向自动算不同；路线可以共用部分道路。原文未明说最短，若允许任意长且可绕圈，重复走一个方格闭路即可造出无限多；若另限定有限街网上的简单路，则需实际街网边界等条件。
+- **#12**：真正的旧第3问已证首3与尾2两条件的无重量容斥通式。在任何 $n\ge5$ 的串上交换第1、2位并交换最后两位，把旧前缀011、后缀01精确变为这里的101、10，且两个局部不重叠；这是自逆双射。于是同用 $2^{n-3}+2^{n-2}-2^{n-5}$，网页 $n=5$ 得 $4+8-1=11$（交只含10110），印本 $n=11$ 得 $256+512-64=704$。
+- **#13**：与#12一样交换两个位置对，且总重量不变；可特化旧第4问同一首3/尾2的带重量证明。指定前缀用了2个1，后缀用了1个1，同时满足总用3个1；相应剩下 $n-3,n-2,n-5$ 个位置，分别选 $w-2,w-1,w-3$ 位放1。故数为 $\binom{n-3}{w-2}+\binom{n-2}{w-1}-\binom{n-5}{w-3}$。网页版 $(n,w)=(9,7)$ 给 $6+7-1=12$；固定印本 $(15,5)$ 给 $220+715-45=890$。
+- **#15**：与§3.6 Additional 14(c)已完整对账的格路法相同。取从原点出发恰 $n$ 步的向右/向上路。每步独立二选，故总数 $2^n$；终点 $(k,n-k)$ 的组按真旧端点公式有 $\binom nk$ 条，其中 $0\le k\le n$。每条路属于唯一终点组，求和即所需恒等式（$n=0$ 为空路径）。
+- **#16**：六位可区分者分 $m$ 张相同面值钞票。先各拨一张给 $\binom{m-1}5$；允许分到0给 $\binom{m+5}5$；各拨一张后，剩 $m-6$ 张，残额上限为7，指定某坏人残额至少8再先拨8，有 $\binom{m-9}5$，两个指定坏人的残额合要16，两版（剩13或10张）皆不可能。故第三问是 $\binom{m-1}5-6\binom{m-9}5$。网页 $m=19$ 依次8568、42504、7056；印本 $m=16$ 为3003、20349、2877。
+- **#17**：设定义域/陪域同为 $[m]$。真旧指定输出的计数允许其余输入逐点自由；令 $A:f(1)=1,B:f(2)=2$。a：并为 $2m^{m-1}-m^{m-2}$（两个条件各固定一位、交固定两位）。b：两指定输出不等至少一条即 $A\cap B$ 的补，得 $m^m-m^{m-2}$。c：在排列上由真旧固定位置交集，排除 $A\cup B$ 得 $m!-2(m-1)!+(m-2)!$。d：同有限势的满射是排列，直接特化旧错排为 $D_m$。网页 $m=6$ 依次14256、45360、504、265；印本 $m=4$ 为112、240、14、9。
+- **#18**：真旧已按缺失陪域标签给交集大小：指定遗漏 $j$ 个像时，定义域的每个元素可取剩下的 $m-j$ 个像。于是纤维缺失容斥对 $n\to m$ 的通式为 $\sum_{j=0}^m(-1)^j\binom mj(m-j)^n$。网页 $6\to5$ 给 $5^6-5\cdot4^6+10\cdot3^6-10\cdot2^6+5=1800$；可用恰一个像有两原像交叉核验为 $5\binom62\cdot4!$。印本 $5\to3$ 直接专用真旧任意 $n$ 到三元目标证明，$3^5-3\cdot2^5+3=150$。
+- **#19**：令 $m$ 为总品种数、$t$ 为有总数限制时的饼干块数。逐款专用旧法：(a) 取 $m$ 个类型位置中的8个，未排顺序，与真旧组合数位置选择同型，得 $\binom m8$；(b) 把从多到少的第1到8名逐个指派，类型不同，即旧有序前缀排列 $P(m,8)$，只数名次不数可能无界的实际用量；(c) $t$ 块同类不分、可空，用旧隔板数 $\binom{m+t-1}{t}$；(d) $t$ 个编号位置分别取任一品种，真旧题取恒等置换时交换条件自动成立，各编号便独立选择类型，给出 $m^t$；(e) 每种都出现，旧按缺失像的容斥给 $\sum_{j=0}^m(-1)^j\binom mj(m-j)^t$。
+  - 网页 $(m,t)=(15,22)$：按 (a)–(e) 依次为 $6435,\ 259459200,\ 3796297200,\ 74818276426792144775390625,\ 451953110094783897600000$。
+  - 印本 $(m,t)=(13,23)$：依次为 $1287,\ 51891840,\ 834451800,\ 41753905413413116367045797,\ 2498794849923090630912000$。
