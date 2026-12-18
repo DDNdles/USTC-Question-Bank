@@ -7,22 +7,22 @@
   "category": "common",
   "description": "中国科学技术大学《数学分析(A1)》（课号 MATH1001）结构化题库，收录 2018–2026 学年 15 套期中与期末真题（共 169 题），覆盖 21 个二级知识点，其中 42 题附官方参考答案与评分标准、18 题附卷面手写/整理非官方解答、109 题由模型独立求解并配分步解析。",
   "stats": {
-    "total": 157,
+    "total": 149,
     "quarantined": 2,
     "taxonomy_nodes": 26,
     "by_origin": {
-      "official": 37,
-      "community": 17,
-      "ai": 103
+      "official": 22,
+      "community": 23,
+      "ai": 104
     },
     "by_type": {
-      "solve": 157
+      "solve": 149
     },
     "by_difficulty": {
       "1": 6,
-      "2": 33,
-      "3": 82,
-      "4": 31,
+      "2": 30,
+      "3": 78,
+      "4": 30,
       "5": 5
     },
     "exam_years": [
@@ -40,7 +40,7 @@
   "batches": [
     {
       "id": "maa1_exams",
-      "count": 157,
+      "count": 149,
       "rights": "third_party_exam",
       "description": "2018–2026 学年 15 套期中与期末真题（169 题）"
     }
@@ -56,7 +56,7 @@
     "taxonomy": "courses/MATH1001/taxonomy.json"
   },
   "sha256": {
-    "questions": "fec507a61981e49ffe72916917e7ba5d6710bce7534daae97082948c66e1676a",
+    "questions": "bca470818e56065eaef80ac698cd578983c5afea8546d02f2095b0da7a1b427a",
     "taxonomy": "35105be87d67191ce4ebb4db4eff8cb9bdf44e7d196b9aa52ecbba12b4e76e89"
   }
 }

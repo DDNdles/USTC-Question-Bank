@@ -5,19 +5,19 @@
   "name_en": "Applied Stochastic Processes",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《实用随机过程》（课号 017129）结构化题库，收录 2011–2026 年15 套期中/期末真题（含 2019 级统计学专业期中试题及 2024 期中/期末、2025 期中完整试卷，共 204 题），覆盖 30 个二级知识点，其中 79 题附原卷参考解答（origin=official）、125 题由模型独立推导并配分步解析。",
+  "description": "统计与金融系《实用随机过程》15套既有试卷逐卷复核：204个既有ID还原为86道完整题，118个分问保留为兼容入口。逐卷来源与对账见 COVERAGE.md。",
   "stats": {
     "total": 204,
-    "quarantined": 106,
+    "quarantined": 118,
     "taxonomy_nodes": 40,
     "by_origin": {
-      "official": 19,
+      "official": 0,
       "community": 0,
-      "ai": 185
+      "ai": 204
     },
     "by_type": {
-      "proof": 21,
-      "solve": 183
+      "proof": 19,
+      "solve": 185
     },
     "by_difficulty": {
       "1": 0,
@@ -44,7 +44,7 @@
       "id": "stoc_exams",
       "count": 204,
       "rights": "third_party_exam",
-      "description": "2011–2026 年实用随机过程 15 套期中/期末真题（204 题）"
+      "description": "15套考试、204个原有记录（86个原题组，118个兼容分问）"
     }
   ],
   "known_notes": [
@@ -56,7 +56,7 @@
     "taxonomy": "courses/017129/taxonomy.json"
   },
   "sha256": {
-    "questions": "e3deb7edfdbf27963e6627daa2cdf619c92a5b7bc12494ed210ca63a24a75167",
+    "questions": "948f908e9c31be4ad33c8b38fb781afbcc5ed447d36b147f938c6c134002bbd5",
     "taxonomy": "bb6941b4a854d00bb968a5f525afdab13328e3b614d3c89800dc34ac233dffb1"
   }
 }

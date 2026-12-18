@@ -1,0 +1,33 @@
+from pathlib import Path
+import hashlib
+import json
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1] / "courses" / "210050"
+
+class DigitalLatchEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        with (ROOT / "questions.jsonl").open(encoding="utf-8") as f:
+            cls.rows = {r["id"]: r for r in map(json.loads, f)}
+
+    def test_exercise_has_a_distinct_solution_waveform(self):
+        r = self.rows["210050-tb-hw-5.1"]
+        data = [r[section]["figures"][0] for section in ("stem", "solution")]
+        for f in data:
+            self.assertEqual(hashlib.sha256((ROOT / f["path"]).read_bytes()).hexdigest(), f["sha256"])
+        self.assertNotEqual(data[0]["sha256"], data[1]["sha256"])
+        self.assertIn("(1,1)", r["answer"]["md"])
+
+    def test_figure_solutions_are_not_in_the_stem(self):
+        for n in (1, 2):
+            r = self.rows[f"210050-tb-ex-5-3-{n}"]
+            solution_refs = {f["sha256"] for f in r["solution"]["figures"]}
+            stem_refs = {f["sha256"] for f in r["stem"]["figures"]}
+            self.assertTrue(solution_refs and stem_refs)
+            self.assertFalse(solution_refs & stem_refs)
+
+    def test_jk_truth_table_and_stated_output_follow_the_same_order(self):
+        r = self.rows["210050-tb-hw-5.9"]
+        self.assertIn("00 \u4fdd\u6301\u300101 \u6e05\u96f6\u300110 \u7f6e\u4f4d\u300111 \u7ffb\u8f6c", r["solution"]["md"])
+        self.assertIn("0\u30010\u30011\u30010\u30011", r["answer"]["md"])

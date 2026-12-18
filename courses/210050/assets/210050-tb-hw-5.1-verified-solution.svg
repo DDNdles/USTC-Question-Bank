@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="304" viewBox="0 0 900 304" role="img" aria-labelledby="title">
+<title id="title">NAND SR latch: S prime, R prime, Q and Q prime</title>
+<rect width="900" height="304" fill="#fff"/>
+<text x="22" y="25" font-size="18" font-family="system-ui,sans-serif" fill="#122235">NAND SR latch</text>
+<rect x="581.86" y="42" width="87.17999999999995" height="220" fill="#fff3cf"/>
+<text x="625.45" y="286" font-size="14" text-anchor="middle" font-family="system-ui,sans-serif" fill="#573a06">Q = Q&#8242; = 1</text>
+<path d="M183.33 42V263" stroke="#bbc7d6" stroke-dasharray="4 4"/>
+<path d="M253.9 42V263" stroke="#bbc7d6" stroke-dasharray="4 4"/>
+<path d="M415.81 42V263" stroke="#bbc7d6" stroke-dasharray="4 4"/>
+<path d="M507.14 42V263" stroke="#bbc7d6" stroke-dasharray="4 4"/>
+<path d="M581.86 42V263" stroke="#bbc7d6" stroke-dasharray="4 4"/>
+<path d="M669.04 42V263" stroke="#bbc7d6" stroke-dasharray="4 4"/>
+<path d="M743.76 42V263" stroke="#bbc7d6" stroke-dasharray="4 4"/>
+<text x="24" y="86" font-size="18" font-family="system-ui,sans-serif" fill="#122235">S&#8242;</text>
+<path d="M 92 67 V 67 H 183.33 V 67 H 253.9 V 97 H 415.81 V 67 H 507.14 V 67 H 581.86 V 97 H 669.04 V 97 H 743.76 V 67 H 860.0" fill="none" stroke="#17385e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="24" y="139" font-size="18" font-family="system-ui,sans-serif" fill="#122235">R&#8242;</text>
+<path d="M 92 150 V 150 H 183.33 V 120 H 253.9 V 120 H 415.81 V 120 H 507.14 V 150 H 581.86 V 150 H 669.04 V 120 H 743.76 V 120 H 860.0" fill="none" stroke="#17385e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="24" y="192" font-size="18" font-family="system-ui,sans-serif" fill="#122235">Q</text>
+<path d="M 92 203 V 203 H 183.33 V 203 H 253.9 V 173 H 415.81 V 173 H 507.14 V 203 H 581.86 V 173 H 669.04 V 173 H 743.76 V 173 H 860.0" fill="none" stroke="#17385e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="24" y="245" font-size="18" font-family="system-ui,sans-serif" fill="#122235">Q&#8242;</text>
+<path d="M 92 226 V 226 H 183.33 V 226 H 253.9 V 256 H 415.81 V 256 H 507.14 V 226 H 581.86 V 226 H 669.04 V 256 H 743.76 V 256 H 860.0" fill="none" stroke="#17385e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="874" y="262" font-size="18" font-style="italic" font-family="Georgia,serif">t</text></svg>
