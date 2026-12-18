@@ -1323,3 +1323,51 @@ Exercises 8D 全部 #1–13，物理 pp.344–345／印 pp.330–331；物理 p.
 | #11 | p.345，Item.1185 | 真旧 `MATH1004-axler4e-7a-05` 的矩形 Parseval 双和完整专用 | 在原两个空间任意给定的标准正交基下，$\operatorname{tr}(T^*T)=\sum_k\langle T^*Te_k,e_k\rangle=\sum_k\lVert Te_k\rVert^2$。再按旧证逐个把 $Te_k$ 在 $(f_j)$ 展开，得 $\sum_{k,j}\lvert\langle Te_k,f_j\rangle\rvert^2$。两空间维数不必相同，且左侧与基无关，所以任一对标准正交基下的矩阵元模平方和相同。 |
 | #12(a)(b) | p.345，Item.1186；子项 1187、1188 | 真旧 `MATH1009-tb-9.6.4`(1) 的矩形矩阵内积完整专用 | 令 $A=(a_{jk}),B=(b_{jk})$ 为 $S,T$ 在原给两组标准正交基下的矩阵。原式是 $\operatorname{tr}(T^*S)=\operatorname{tr}(B^*A)=\sum_{k,j}a_{jk}\overline{b_{jk}}$；虽 $B^*A$ 与旧式 $AB^*$ 的矩阵大小可不同，逐项求迹给同一双和。(a) 此式首槽线性、交换两项取共轭，自身配对是所有模平方之和且等于零仅当 $A=0$，故为内积；实域直接去共轭。(b) 将同尺寸矩阵按同一顺序展平成 $\mathbb F^{mn}$ 的坐标向量，该双和正是标准内积。书中警告保留：由此诱导的是 Frobenius／Hilbert–Schmidt 范数，不是 §7F 定义的算子范数，例如单位算子在二维的两范数分别为 $\sqrt2$ 和 $1$。 |
 | #13 | p.345，Item.1189 | 新 `MATH1004-axler4e-8d-13` | 在无限维全多项式空间 $\mathcal P(\mathbb F)$ 上取 $S=D$、$T=M_x$；逐 $p$ 有 $D(xp)-xD(p)=p$。乘 $x$ 是全多项式空间自映射，却不保持固定次数上界。故该例不应用有限维迹，也不反驳有限维交换子结论。 |
+
+### Axler 第四版 §9A（原 #1–10）
+
+- [固定作者英语第四版](https://linear.axler.net/LADR4e.pdf#page=358)，PDF SHA-256 `8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2`。Exercises 9A 完整为物理 p.358–359／书页 344–345 的 #1–10，p.360 开始 §9B。下面另账 p.349、350、354 三个随文位置（p.349 两个复合均验），不计为正式题。仅独立中文重述并解答；不转存作者源文或图页。
+- 实质去重基线为真实 `0e419cf30013a298b878ea6ec0eee193edba7a76` 主库。10 正式原号（若拆 #8 两个维数，即 11 目标）；4 新题行、1 原号同组完整答、5 原号完整专用真旧。书中 $\mathbb F$ 默认为实或复，#4/#5 的内积表示明确取实域，#9/#10 为实多项式。复域下的双线性不是半双线性。
+
+| 原号 | 物理页与原锚 | 处理 | 逐号对应与完整专用 |
+| --- | --- | --- | --- |
+| #1 | p.358，Item.1202 | 真旧 `001683-keller-l10-10`（§3D #18 已专用其平凡群情形）的一维线性映射完整专用 | 该旧证中，取平凡群，一个从 $\mathbb F$ 出发的线性映射靠在基元素 $1$ 的值唯一决定，且 $f(t)=tf(1)$。先在固定 $y$ 的第一槽用此事实，再在固定首槽 $1$ 的第二槽使用，得到 $\beta(x,y)=x\beta(1,y)=xy\beta(1,1)$。取 $c=\beta(1,1)$，唯一性也由两输入为 $1$ 得到。 |
+| #2 | p.358，Item.1203 | 真旧 `001673-izquierdo-td5-ex16` 第二比较映射的有限双线性分解完整专用 | 取 $n$ 元基 $e_j$ 及对偶坐标 $\varphi_j$，定义 $\tau_j(v)=\beta(e_j,v)$；固定首槽的双线性给 $\tau_j$ 确为线性泛函。用 $u=\sum_j\varphi_j(u)e_j$ 展开第一槽即得 $\beta(u,v)=\sum_{j=1}^n\varphi_j(u)\tau_j(v)$。这就是旧证中用有限边的一套基与对偶基拆项的专用；不要求 $\tau_j$ 线性无关或非零。 |
+| #3 | p.358，Item.1204 | 新 `MATH1004-axler4e-9a-03` | 两个坐标轴上由分槽线性取值为零，再用积空间上的联合加法性 $\beta((u,v))=\beta((u,0))+\beta((0,v))$，得整式为零。不能把两种线性视为同一概念。 |
+| #4 | p.358，Item.1205 | 真旧 `MATH1004-axler4e-6c-13` 的实线性表示双射完整专用 | 旧证 $\Phi:w\mapsto\langle\,\cdot\,,w\rangle$ 为实线性双射 $V\to V'$。对固定 $v$，$\beta(\,\cdot\,,v)$ 是线性泛函，故令 $Tv=\Phi^{-1}(\beta(\,\cdot\,,v))$，存在且逐 $v$ 唯一。因双线性，$v\mapsto\beta(\,\cdot\,,v)$ 线性，而 $\Phi^{-1}$ 也实线性，故 $T$ 是算子。若某个 $U$ 给同一表示，逐 $v$ 的唯一性迫 $Uv=Tv$。 |
+| #5 | p.358，Item.1206 | 真旧 `MATH1004-axler4e-7c-23`(a) 的正可逆表示判据完整专用 | 仍在实内积空间，写 $\beta(u,v)=\langle u,Tv\rangle=\langle T^*u,v\rangle$。$\beta$ 对称 iff 对每个 $u,v$ 有 $\langle u,Tv\rangle=\langle Tu,v\rangle$，即 $T=T^*$。若 $\beta$ 是内积，这给自伴，且每个非零 $v$ 有 $\langle v,Tv\rangle>0$；所以 $T$ 为正且核零，有限维使 $T$ 可逆。反向 $T$ 正且可逆，则谱基上所有特征值都非负且不是零，因此二次值在非零向量处严格正。自伴给对称，加上原双线性即为内积。亦可把旧判据直接施于这里的 $T^*$，正可逆时它与 $T$ 相同。 |
+| #6 | p.358，Item.1207 | 新 `MATH1004-axler4e-9a-06` | $\rho((x,y),(s,t))=xs-yt$ 为实对称双线性。$(1,1)$ 和 $(1,-1)$ 各自的自配对为零，和 $(2,0)$ 的自配对为 $4$，故零集不对加法封闭。题问的是自配对，不是消去每个第二槽向量的根空间。 |
+| #7 | p.358，Item.1208 | 新 `MATH1004-axler4e-9a-07` | 复内积首槽线性、次槽共轭线性，故复线性 $T$ 给出的 $\langle u,Tv\rangle$ 对 $iv$ 乘 $-i$，非零双线性形式却需要乘 $i$。原表示步骤已失效；另外 $A^{\mathsf T}=A$ 不是 $A^*=A$，不能调用原自伴谱定理。仅说明原证明不能照搬，不断言复对称形式无别的对角化证明。 |
+| #8 | p.358，Item.1209 | 真旧 `MATH1009-tb-4.1.12`(1) 的两类矩阵基完整专用 | 经 p.349 的矩阵同构，对称形式对应 $A^{\mathsf T}=A$，自由量为 $n$ 个对角项与 $\binom n2$ 个上三角项。交错形式对应普通反对称，主对角必须为零，自由量为 $\binom n2$；反向反对称在实/复域确交错（自配对等于其负值）。因此两空间维数分别为 $n(n+1)/2$ 与 $n(n-1)/2$。可从旧解逐个取 $E_{ii},E_{ij}+E_{ji}$ 及 $E_{ij}-E_{ji}$，在各自空间分别成基。 |
+| #9 | p.358，Item.1210 | 新 `MATH1004-axler4e-9a-09`(a) | 原为实多项式 $p(0)=p(1)$ 的空间，求导与积分给双线性；$\alpha(p,p)=\tfrac12[p(x)^2]_0^1=0$，恰为交错。旧 `MATH1004-axler4e-7a-31` 只是三角多项式空间上的周期伴随；这里不要求求导保持指定空间。 |
+| #10 | p.359，Item.1211 | 同组完整答于 `MATH1004-axler4e-9a-09`(b) | 原确要求值与一阶导都在 $0,1$ 处相等。实双线性显然来自两次求导及积分的线性；因 $p(0)=p(1)$ 且 $q'(0)=q'(1)$，$\int_0^1 pq''=[pq']_0^1-\int_0^1p'q'=-\int_0^1p'q'$，交换两输入不改变值，故对称。 |
+
+#### 作者明确留读者核验的三处随文（不增正式原号）
+
+| 物理页（书页） | 原位置 | 核验 | 计数 |
+| --- | --- | --- | --- |
+| p.349（335） | 9.5 证明末，矩阵映射与形式构造的两个复合 | 以 $a_{jk}=\beta(e_j,e_k)$，定义 $\beta_A(\sum_j x_je_j,\sum_k y_ke_k)=\sum_{j,k}a_{jk}x_jy_k$。将两输入分别取 $e_j,e_k$ 即得 $\mathcal M(\beta_A)=A$。由双线性展开任意两输入，又得 $\beta_{\mathcal M(\beta)}=\beta$。两方向均不对第二槽取共轭。 | 1 个源位置，两向均核 |
+| p.350（336） | 例 9.8 末，指定用实矩阵乘法核验 $A=C^{\mathsf T}BC$ | 例子的形式是 $\beta(p,q)=p(2)q'(3)$。标准基下 $B=\begin{pmatrix}0&1&6\\0&2&12\\0&4&24\end{pmatrix}$，而新基 $(1,x-2,(x-3)^2)$ 的坐标列给 $C=\begin{pmatrix}1&-2&9\\0&1&-6\\0&0&1\end{pmatrix}$。实际矩阵乘积 $BC=\begin{pmatrix}0&1&0\\0&2&0\\0&4&0\end{pmatrix}$，再左乘 $C^{\mathsf T}$ 得 $\begin{pmatrix}0&1&0\\0&0&0\\0&1&0\end{pmatrix}=A$。也可由新基在 $2$ 的取值列 $(1,0,1)^{\mathsf T}$ 和导数在 $3$ 的取值行 $(0,1,0)$ 独立检查此结果。 | 1 个源位置 |
+| p.354（340） | 9.17 证明首段，交错双线性形式的子空间闭合 | 零形式交错；若 $\alpha_1,\alpha_2$ 交错，则 $a\alpha_1+b\alpha_2$ 仍双线性，且对每个 $v$，其在 $(v,v)$ 的值是 $a\cdot0+b\cdot0=0$。于是零、加法、标量乘法均满足，确为子空间。 | 1 个源位置 |
+
+# Axler 第四版 §9B 习题 #1–7 原位与覆盖
+
+固定来源：Sheldon Axler *Linear Algebra Done Right*（第四版），© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。[也西固定索引 MATH1004](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1004.json) 条目 `intake-MATH1004-e76e49416a37f96d`，上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。仅独立中文重述与证明，不转存原文件、题文、图或答案。
+
+Exercises 9B 全 #1–7，物理 pp.366–367／印 pp.352–353；物理 p.368 起 §9C。**7 个正式原号、7 个显式题目目标**，4 条新记录、3 个完整专用。旧证明核验真实远端主库 `0e419cf30013a298b878ea6ec0eee193edba7a76`，隔离条目未用。
+
+| 原号 | 物理 / 印页与锚 | 目标 | 覆盖说明 |
+|---|---|---|---|
+| #1 | [p.366 / 352](https://linear.axler.net/LADR4e.pdf#page=366)，Item.1212 | 一般 m 线性形式空间的维数 | 新增 `MATH1004-axler4e-9b-01`，完整作答。 `001673-izquierdo-td5-ex16` 的实际分解仅为双线性，不替代任意 m。 |
+| #2 | [p.366 / 352](https://linear.axler.net/LADR4e.pdf#page=366)，Item.1213 | 给定六项形式的三线性与交错性 | 完整专用 `022148-exam-2025f-f-11` 的带符号置换和，在 $m=3$ 取 $\beta(x,y,z)=x_1y_2z_3$，$x,y,z\in\mathbb F^n$、$n\ge3$。依次对三输入作所有置换并乘符号，确得到原六项 $x_1y_2z_3-x_2y_1z_3-x_3y_2z_1-x_1y_3z_2+x_3y_1z_2+x_2y_3z_1$；未改变原系数，也只用前三坐标。每项在任一个槽只含一个该槽的坐标因子，故三线性。若两个输入相等，用交换这两个输入编号的换位把所有项两两配对；乘积相同、置换符号相反，故两项相消，函数值为零。因此原给定形式确实交错。 |
+| #3 | [p.366 / 352](https://linear.axler.net/LADR4e.pdf#page=366)，Item.1214 | 相邻重复处为零足以推出完全交错 | 新增 `MATH1004-axler4e-9b-03`，完整作答。 |
+| #4 | [p.366 / 352](https://linear.axler.net/LADR4e.pdf#page=366)，Item.1215 | 交错四线性形式的零点集是否为子空间 | 新增 `MATH1004-axler4e-9b-04`，完整作答。 |
+| #5 | [p.367 / 353](https://linear.axler.net/LADR4e.pdf#page=367)，Item.1216 | 带符号置换和构造交错形式 | 完整专用 `022148-exam-2025f-f-11` 真证明的带符号置换和及其任意换位变号。原要求未归一化，故去掉旧式的 $1/m!$：令 $\alpha(v_1,\ldots,v_m)=\sum_{\sigma\in S_m}\operatorname{sgn}(\sigma)\beta(v_{\sigma(1)},\ldots,v_{\sigma(m)})$。各项中每个输入出现一次，逐槽线性。若 $v_p=v_q$，取换位 $\tau=(p\,q)$，用 $\sigma\leftrightarrow\tau\circ\sigma$ 把置换无固定点地两两配对。两项的 $\beta$ 输入逐一相同而符号相反，故总和为零。$m=1$ 时没有重复槽条件，结论也成立。 |
+| #6 | [p.367 / 353](https://linear.axler.net/LADR4e.pdf#page=367)，Item.1217 | 无符号置换和在任意输入置换下不变 | 完整专用 `022148-exam-2025f-f-11` 的一般无符号置换和及重新编号。原式为 $\alpha(v_1,\ldots,v_m)=\sum_{\sigma\in S_m}\beta(v_{\sigma(1)},\ldots,v_{\sigma(m)})$，同样不除 $m!$。对任意固定 $\kappa\in S_m$，把输入先改成 $(v_{\kappa(1)},\ldots,v_{\kappa(m)})$ 后，求和中的输入编号成为 $(\kappa\circ\sigma)(1),\ldots,(\kappa\circ\sigma)(m)$。映射 $\sigma\mapsto\kappa\circ\sigma$ 是 $S_m$ 的双射；所有原求和项各出现一次，故值不变。只能说无符号和不变，不把 #5 的符号规则带入此问。 |
+| #7 | [p.367 / 353](https://linear.axler.net/LADR4e.pdf#page=367)，Item.1218 | 给出非零交错形式在独立两向量上为零的反例 | 新增 `MATH1004-axler4e-9b-07`，完整作答。 |
+
+## 随文核验（不计正式原号）
+
+- [物理 p.360／印 p.346](https://linear.axler.net/LADR4e.pdf#page=360)，定义 9.25 后。把所有 $V^m\to\mathbb F$ 的函数看成按点相加、数乘的向量空间。若 $\alpha,\beta$ 各自逐槽线性，则固定某槽之外的输入后，$a\alpha+b\beta$ 在该槽是两个线性函数的线性组合，仍线性；零函数也逐槽线性。所以 $V^{(m)}$ 是函数空间的线性子空间，从而本身是向量空间。
+- [物理 p.361／印 p.347](https://linear.axler.net/LADR4e.pdf#page=361)，定义 9.27 后。两个交错形式的线性组合仍逐槽线性；当任意两个不同槽给相同向量，原两个形式的值都为零，线性组合亦为零。零形式满足相同条件，故 $V_{\mathrm{alt}}^{(m)}$ 是 $V^{(m)}$ 的子空间。$m=1$ 时无重复槽约束，也包含在此证明。
+- [物理 p.365／印 p.351](https://linear.axler.net/LADR4e.pdf#page=365)，定理 9.37 证明中的式 9.38。固定某个位置 $k$ 之外的全部输入。该式每个置换项在槽 $k$ 只出现一个因子 $\varphi_{\sigma(k)}(v_k)$，其余都是常数，而 $\varphi_{\sigma(k)}$ 是基的线性坐标泛函。因此各项及有限总和都对 $v_k$ 线性。位置任意，故式 9.38 确是 $n$ 线性形式。原文随后已经证明交错性以及在标准基元组取值 $1$，不再当作另题。
