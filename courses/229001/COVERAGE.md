@@ -1796,3 +1796,54 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_s
 - #11 完整专用：正常既有第(2)小问有实际逐项求导：$x/(1-x)=\sum_{n\ge0} x^{n+1}$，故其导数为 $\sum_{n\ge0}(n+1)x^n=1/(1-x)^2$，从常数项1起正好生成1、2、3、…。形式级数也可逐项求导，无须把收敛区当作额外的题目条件。
 - #14 完整专用：正常既有外环展开实际证明 $3/(z+2)=3\sum_{n\ge0}(-2)^n z^{-n-1}$（$|z|>2$）。代 $x=1/z$，两边都含因子 $3x$；消去它（形式幂级数或对 $0<|x|<1/2$ 约去再延至0），得 $1/(1+2x)=\sum_{n\ge0}(-2)^nx^n$，正好常数项1及以后 $-2,4,-8,16,\ldots$。
 - #6 不是既有 MATH3010-exam-2024f-m-06 的楼梯输入：该条首项 $A_1=1,A_2=2$ 却把 $x^2$ 的系数1误判为2。按其自己题意从指数1求和应为 $x(1+x)/(1-x-x^2)$。此处只给实际 $F_0,F_1$ 的递推，不把错误现解计入整复，也不改旧记录。
+
+## Levin 4e §6.2 Introduction to Number Theory：随文核查与补证
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html) 与[固定版 p.452–467](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=452)（印页432–447），两处核查/承接均在 p.458（印页438）；网页和印本条件同。无独立 Preview、Worksheet、Reading、Practice 与开放原位。正式 [Exercises 1–18](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth) p.467–468（印页447–448）另批。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 对应 openbook-229001-levin-dmoi4，PDF 2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；独立中文重述、证明和定义域校注，未复制作者图或答案，非代码MIT。
+
+| 正文原位 | 客观目标 | 对账 |
+| --- | ---: | --- |
+| [同余的两套证明](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#sec_addtops-numbth-6-4) | 6 | `229001-levin4-num62-body-congruence-two-proofs`。余数相等有三性；按被模数整除的差，用0、取负、依次相加再证三性。旧 `229001-levin4-graph26-preview-mod-seven` 含模7整除三性及余数类，不是任意正模数两套证明的完整原任务。 |
+| [加法后的同法说明](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#sec_addtops-numbth-6-12) | 2 | `229001-levin4-num62-body-congruence-two-proofs`。这是正文说可同法补出的减/乘证明，不是另一条正式练习。若 $a-b=mk,c-d=m\ell$，则减法差为 $m(k-\ell)$，乘法差为 $m(ck+b\ell)$。[加法](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#sec_addtops-numbth-6-11)原书已完整证明，不重复增目标；正式第5题的减法原位由尾段另记。 |
+
+[开头邮票动机](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#sec_addtops-numbth-3-7) 在正文起提问并引出后面的数论工具，非单独 Exercises。用 `229001-levin4-proofs-add-12` 的旧真解，5/8分的低于28分所有可达额为 $0,5,8,10,13,15,16,18,20,21,23,24,25,26$，28分起全部可达。`229001-levin4-seq47-review-14` 第4问真证4/9分的23不可达、24分起全部可达；按9分票数量列，低于24分恰 $0,4,8,9,12,13,16,17,18,20,21,22$。2/4分恰可凑一切非负偶数。一般正整数面额 $a,b$ 若 $\gcd(a,b)>1$，非该公因数倍数永远不可达；互素时 $kb$（$0\le k<a$）恰给模 $a$ 的全部余数（差 $b(k-j)$ 被 $a$ 整除即 $a\mid(k-j)$）。对 $N>ab-a-b$ 选对应的 $k$，有 $N-kb>-a$ 且是 $a$ 的倍数，故非负，因而 $N$ 可凑。若 $a,b>1$，$ab-a-b$ 自己需要 $k\equiv-1\pmod a$，最少 $k=a-1$ 已超目标，故为最大不可凑的数；任一面额为1则所有非负数可达。这里只完成原动机，不新增正式题位。
+[带余除法](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#sec_addtops-numbth-4-17) 的两版措辞未排除 $b=0$，但 $0\le r<|b|$ 此时无解，须 $b\ne0$；[按余数的同余](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#sec_addtops-numbth-5-10) 及后面两句等价式都沿本节正模数约定，不把“任意整数 $n$”理解为允许对0取余。正文用试算叙述的数值检验和 Example 6.2.1–7 均已有解；不虚立源号。
+前段1处明确核查共6证，加1处正文同法指引的2补证，同一条新增记录。邮票动机和定义域勘注不冒作正式原题。
+
+#### Levin 4e §6.2 Introduction to Number Theory：Exercises
+
+- [作者网页](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth)和[固定作者 PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)末栏 **Exercises** 同序18道，无不同数值版本。固定 PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，物理467–468页（印447–448）：#1–14在467，#15–18在468。题目经[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)定位。只独立重述题意并给解，沿用[作者许可](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) CC BY-NC-SA 4.0，与代码 MIT 隔离，不复制原排版/原解。网页有补充提示，不算新题。
+- 18个原号、31个作答目标；若把 #3 必须完整写出的四个模4余数类各计一细槽，则共34细槽。8条新增含21个目标/24细槽；10道完整专用已有数学解含10目标/细槽，其中 #5 是同批前段减法实证。#8、#9 按原文用完整试值表，未以线性同余解公式替代。#15–17 仍逐题显式做模约化、给所有整数参数、验回代。
+- #18 把常见无刻度量瓶模型与允许量出任意指定部分/耗尽一份恰2盎司的模型区分：主答80液盎司，既有路线也有不能更省的证明；不把作者的 Diophantine 提示单独当作下界。
+
+| 原号 | 作者锚 / 固定 PDF 物理页 | 作答目标 / 细槽 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 1 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-1) / 467 | 1/1 | 既有精确专用：`229001-levin4-structures-add-12`；下有完整推算。 |
+| 2 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-2) / 467 | 2/2 | 新增：`229001-levin4-num62-exercise-02`；整数倍对加法和减法闭合。 |
+| 3 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-3) / 467 | 1/4 | 新增：`229001-levin4-num62-exercise-03`；模4的四个余数类与负数。 |
+| 4 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-4) / 467 | 3/3 | 新增：`229001-levin4-num62-exercise-04`；由差的最大正因子确定模数。 |
+| 5 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-5) / 467 | 1/1 | 同批整复：`229001-levin4-num62-body-congruence-two-proofs`；下有完整推算。 |
+| 6 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-6) / 467 | 4/4 | 新增：`229001-levin4-num62-exercise-06`；用低次幂周期计算四个余数。 |
+| 7 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-7) / 467 | 4/4 | 新增：`229001-levin4-num62-exercise-07`；不同模数下的幂和负余数代表。 |
+| 8 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-8) / 467 | 3/3 | 新增：`229001-levin4-num62-exercise-08`；须试遍完整代表系。 |
+| 9 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-9) / 467 | 3/3 | 新增：`229001-levin4-num62-exercise-09`；试表求线性及平方同余的解。 |
+| 10 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-10) / 467 | 1/1 | 既有精确专用：`229001-drill-l08-01`；下有完整推算。 |
+| 11 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-11) / 467 | 1/1 | 既有精确专用：`229001-drill-l08-01`；下有完整推算。 |
+| 12 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-12) / 467 | 1/1 | 既有精确专用：`229001-drill-l08-01`；下有完整推算。 |
+| 13 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-13) / 467 | 1/1 | 既有精确专用：`229001-drill-l08-01`；下有完整推算。 |
+| 14 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-14) / 467 | 1/1 | 既有精确专用：`229001-drill-l08-01`；下有完整推算。 |
+| 15 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-15) / 468 | 1/1 | 既有精确专用：`229001-drill-l08-01`；下有完整推算。 |
+| 16 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-16) / 468 | 1/1 | 既有精确专用：`229001-drill-l08-01`；下有完整推算。 |
+| 17 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-17) / 468 | 1/1 | 既有精确专用：`229001-drill-l08-01`、`MATH2004-exam-2021-m-04`；下有完整推算。 |
+| 18 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html#exercises_addtops-numbth-18) / 468 | 1/1 | 新增：`229001-levin4-num62-exercise-18`；无刻度量瓶、最小总供水和同余下界。 |
+
+- #1 整复专用：实际旧(a)已证明整除的传递性：若 $b=ak$ 且 $c_0=b\ell$，即 $c_0=a(k\ell)$。令 $c_0=bc$、$\ell=c$，自动有 $b\mid bc$，遂由 $a\mid b$ 得 $a\mid bc$。没有除以 $a,b$，按整数倍定义时零的边界也有效。
+- #5 整复专用：同节前段实际减法证明已明确写：若 $a-b=nr$、$c-d=ns$，则 $(a-c)-(b-d)=(a-b)-(c-d)=n(r-s)$，所以 $a-c\equiv b-d\pmod n$。两版题面列参时漏了 $d$，但式内使用；按数学意图令 $a,b,c,d$ 为整数，且依本节同余定义以正整数为模。若允许负模，整除意义与正模 $|n|$ 相同。
+- #10 整复专用：原式移项为 $5x\equiv3\pmod{22}$；$\gcd(5,22)=1$，$x_0=5$（$25\equiv3$）。既有通解公式故给 $x=5+22k$（$k\in\mathbb Z$），反代 $5\cdot5+8=33\equiv11$。
+- #11 整复专用：$\gcd(6,10)=2$，$x_0=4$（$24\equiv4\pmod{10}$）。既有步长为 $10/2=5$，故 $x=4+5k$；模10标准代表是4、9。不能只除系数和右端而保留原模数。
+- #12 整复专用：$\gcd(4,30)=2$；$x_0=6$，乘4即24。故 $x=6+15k$，模30的两个代表是6、21。
+- #13 整复专用：因十进制10模9为1，$341\equiv3+4+1=8$，$2941\equiv2+9+4+1=16\equiv7$。故解 $8x\equiv7\pmod9$；$8\cdot2=16\equiv7$，$\gcd(8,9)=1$，通解 $x=2+9k$。
+- #14 整复专用：所求数 $x$ 满足 $7x+5\equiv2\pmod{11}$，即 $7x\equiv8\pmod{11}$。$7\cdot9=63\equiv8$，$\gcd(7,11)=1$，故原数余9（全部这样的数为 $9+11k$）。
+- #15 整复专用：先把方程同除以2得 $3x+5y=16$，取模5必有 $3x\equiv16\equiv1$。因 $3\cdot2\equiv1$ 且互素，旧通解给 $x=2+5k$；回代 $y=(16-3x)/5=2-3k$ 为整数。代回原式为32，因此这一族既充分又必要。$k$ 遍历整数。
+- #16 整复专用：模8约化为 $17x\equiv31\pmod8$，即 $x\equiv7\pmod8$。以 $-1$ 为代表，通解 $x=-1+8k$；回代 $y=(31-17x)/8=6-17k$。任何整数 $k$ 给原式31，且从任意整数解取模得到同一整族。
+- #17 整复专用：按原要求先模35得 $47y\equiv1$，即 $12y\equiv1\pmod{35}$；$12\cdot3=36$，互素，故 $y=3-35k$（把任意整参数取反只换记法）。代回 $x=(1-47y)/35=-4+47k$，总式恒为1。由所有 $y$ 的必要同余类与回代验证，整族穷尽；也符合既有 coprime $ax+by=1$ 真实通解。
