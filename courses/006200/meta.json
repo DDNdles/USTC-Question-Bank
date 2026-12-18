@@ -11,7 +11,7 @@
       "id": "ssp_2022s_final_recall",
       "rights": "third_party_exam",
       "description": "2021–2022 学年第二学期期末学生回忆稿及非官方解答，按原题意整理，不是原卷。",
-      "count": 7
+      "count": 8
     },
     {
       "id": "ssp_2025s_final_recall",
@@ -48,22 +48,21 @@
     "2026 春回忆卷（review-102740）第 6 题原回忆稿误将正交性/MMSE 表述为“总最小二乘（TLS）”且将抽头下标写作 k=1,…,N-1，题库保留原题背景并按标准非因果维纳滤波及 N 抽头 FIR（k=0,…,N-1）作答。"
   ],
   "stats": {
-    "total": 75,
-    "quarantined": 0,
+    "total": 76,
+    "quarantined": 6,
     "taxonomy_nodes": 13,
     "by_origin": {
       "official": 0,
-      "community": 44,
-      "ai": 31
+      "community": 40,
+      "ai": 36
     },
     "by_type": {
-      "proof": 1,
-      "solve": 74
+      "solve": 76
     },
     "by_difficulty": {
       "1": 2,
       "2": 26,
-      "3": 31,
+      "3": 32,
       "4": 16,
       "5": 0
     },
@@ -78,7 +77,7 @@
     "taxonomy": "courses/006200/taxonomy.json"
   },
   "sha256": {
-    "questions": "bb099ec87e35d3e582b65e3075ce4e3ba43aa4b7251bdcb4383075e954277c96",
+    "questions": "103b03b9c69b34f6898e6b602041b96c299b942b55008259573c2b077769b198",
     "taxonomy": "b21fa4919fc83053eefccd6ce5c10ef29ec5df87dd6d4285c93533bd6a95e3a0"
   }
 }

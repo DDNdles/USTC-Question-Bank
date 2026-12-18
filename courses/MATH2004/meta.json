@@ -5,27 +5,27 @@
   "name_en": "Foundations of Algebra",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《代数学基础》（课号 MATH2004）结构化题库，收录 2021–2025 年10 套期中/期末真题、2 套期中模拟及《代数学基础往年题精选》（共 13 份材料 241 题），覆盖 19 个二级知识点，其中 64 题附原卷参考解答（origin=official）、177 题由模型独立推导与证明。",
+  "description": "中国科学技术大学《代数学基础》（MATH2004）题库，收录10份期中、期末材料及3份模拟或精选材料；共126条，含6条隔离。独立小题仍独立收录，共用题干的依存小问按题号合并。",
   "stats": {
-    "total": 161,
+    "total": 126,
     "quarantined": 6,
     "taxonomy_nodes": 25,
     "by_origin": {
-      "official": 29,
+      "official": 26,
       "community": 7,
-      "ai": 125
+      "ai": 93
     },
     "by_type": {
       "blank": 6,
-      "proof": 79,
-      "solve": 76
+      "proof": 56,
+      "solve": 64
     },
     "by_difficulty": {
       "1": 2,
-      "2": 35,
-      "3": 75,
-      "4": 43,
-      "5": 6
+      "2": 32,
+      "3": 65,
+      "4": 26,
+      "5": 1
     },
     "exam_years": [
       2021,
@@ -38,21 +38,22 @@
   "batches": [
     {
       "id": "algbase_exams",
-      "count": 161,
+      "count": 126,
       "rights": "third_party_exam",
-      "description": "2021–2025 年代数学基础期中/期末真题、模拟卷与往年题精选（13 份，241 题）"
+      "description": "10份期中、期末材料，2套模拟及1份往年精选；按卷面或收录题号整理为126条。"
     }
   ],
   "known_notes": [
-    "2023 期末（18 题）、2024 期中（13 题）、2025 期末（17 题）及《期中模拟》（16 题）共 64 题附原卷参考解答（origin=official）；其余无标答期中/期末真题、模拟题与《往年题精选》共 177 题由模型独立求解（origin=ai）。",
-    "全库共 6 道低置信度题（含原卷设问疑残缺、函数积约定歧义或同题号笔误）标记为 quality.quarantined=true，下游组卷/评测建议默认过滤。"
+    "10份期中、期末材料可核阅试卷、扫描批注或署名录排，其中2023学年期末附 W. Yang 自撰参考解，并非官方评分标准。无确认标答时标 ai。2024期中扫描中的红笔改题和评分说明与2025期末随卷答案分别保留其来源。",
+    "其余3份模拟、精选附件本次未能打开；仅确认目录及独立核解，不据相似真题补猜正文。期中模拟出处标注沿用已有配套参考解信息；实质改写结论的条目另注明独立推导。",
+    "按条目来源计：official 26、community 7、ai 93。6条题面条件不足、措辞或卷面命题有误的原记录保持隔离，不用于无提示的自动判分。"
   ],
   "files": {
     "questions": "courses/MATH2004/questions.jsonl",
     "taxonomy": "courses/MATH2004/taxonomy.json"
   },
   "sha256": {
-    "questions": "1f3b0227c5d248dd0e2b698ce7cd9054925e356eedc7785c0bb2ea16c89b61bd",
+    "questions": "f876d88d37acff02dc5eb8da145905c014bb45d941956460c4b28a8fe27c592e",
     "taxonomy": "38068dc3fac82696081a2808016d6f3d1e3f9c543ae1a88613ca9ef31e37257d"
   }
 }

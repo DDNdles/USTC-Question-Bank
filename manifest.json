@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35141,
-    "quarantined": 983,
+    "questions": 35107,
+    "quarantined": 989,
     "by_origin": {
-      "official": 15005,
-      "community": 3861,
-      "ai": 16275
+      "official": 14993,
+      "community": 3857,
+      "ai": 16257
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 2,
       "by_origin": {
-        "official": 359,
+        "official": 350,
         "community": 14,
-        "ai": 139
+        "ai": 148
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "482f904b42c07ceae8b2d9938d68dd225d34b596c576d3e9065857c8af4c40f5",
+        "questions": "a23414280ffa928ded21e8d34527d787fd4e721b629532ae822a8e785ef18ad4",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "b3324c7dc2c3292f3cbad9428ca8aa31a8afe8de7361c9dfdcb1147246f5bcbd"
+        "meta": "6db4a500641d0bc83d946e947a4e5b4546ce172e4ad8a65cf3215e48dd157937"
       }
     },
     {
@@ -1959,12 +1959,12 @@
       "name_en": "Foundations of Algebra",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 161,
+      "total": 126,
       "quarantined": 6,
       "by_origin": {
-        "official": 29,
+        "official": 26,
         "community": 7,
-        "ai": 125
+        "ai": 93
       },
       "exam_years": [
         2021,
@@ -1979,9 +1979,9 @@
         "meta": "courses/MATH2004/meta.json"
       },
       "sha256": {
-        "questions": "1f3b0227c5d248dd0e2b698ce7cd9054925e356eedc7785c0bb2ea16c89b61bd",
+        "questions": "f876d88d37acff02dc5eb8da145905c014bb45d941956460c4b28a8fe27c592e",
         "taxonomy": "38068dc3fac82696081a2808016d6f3d1e3f9c543ae1a88613ca9ef31e37257d",
-        "meta": "f25806de884e8c45f7d7e98f30e280a0ace3d325a8d72d7e61e5007ca876a0b2"
+        "meta": "347e9ed71cb9d656901637b94c21326efb02fa8e084c0bb28bbf69e1461bec3f"
       }
     },
     {
@@ -3269,12 +3269,12 @@
       "name_en": "Statistical Signal Analysis and Processing",
       "department": "信息科学技术学院",
       "category": "professional",
-      "total": 75,
-      "quarantined": 0,
+      "total": 76,
+      "quarantined": 6,
       "by_origin": {
         "official": 0,
-        "community": 44,
-        "ai": 31
+        "community": 40,
+        "ai": 36
       },
       "exam_years": [
         2022,
@@ -3287,9 +3287,9 @@
         "meta": "courses/006200/meta.json"
       },
       "sha256": {
-        "questions": "bb099ec87e35d3e582b65e3075ce4e3ba43aa4b7251bdcb4383075e954277c96",
+        "questions": "103b03b9c69b34f6898e6b602041b96c299b942b55008259573c2b077769b198",
         "taxonomy": "b21fa4919fc83053eefccd6ce5c10ef29ec5df87dd6d4285c93533bd6a95e3a0",
-        "meta": "d7c45a704603fe3d0595b5eb01d837bffa40a9bb3df8b08b38ba8e4df1643893"
+        "meta": "84033fe6a72b9138cd7d5ef77991e0ed26e0b5f9d70bbbc19077e4b9c597bd37"
       }
     },
     {
