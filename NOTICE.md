@@ -324,6 +324,12 @@ Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler�
 
 同一作者快照增补 §1C（印页 24–26、PDF 物理页 38–40），仍适用本节署名、改写标记及 CC BY-NC 4.0。详见 [MATH1004 覆盖账](courses/MATH1004/COVERAGE.md)。
 
+### Sheldon Axler：Linear Algebra Done Right（第四版），第二章
+
+Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler。[作者发布页](https://linear.axler.net/)和[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订；404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。§2A Exercises 在印 pp.37–38、物理 pp.51–52；§2B Exercises 在印 pp.42–43、物理 pp.56–57。本批实际所用题号以两节覆盖账为准。
+
+[上游许可 CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，不是 CC BY-NC-SA，亦不适用仓库代码 MIT。MATH1004 的 ladr4e_ch02 批是非商业用途的独立中文改述和新编解答，未转存作者 PDF、源题文或图，不表示作者或出版社背书。再分发来源改写须保留署名、许可证链接及改写标记，并遵守非商业等上游条件。
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:
