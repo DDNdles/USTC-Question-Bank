@@ -1200,3 +1200,44 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec-c
 - **#3** `011119-tb-170`：真旧解按互斥的三类可能世界的概率相加，已证一般加法式。不论底空间是否均匀，把三个块记作 $A\setminus B$、$A\cap B$、$B\setminus A$：$A\cup B$ 的概率是三块之和，$\Pr(A)+\Pr(B)$ 对中块加了两次，减 $\Pr(A\cap B)$ 得一般式。若互斥，中块为空，故直接得 $\Pr(A\cup B)=\Pr(A)+\Pr(B)$。这同时对应 PDF 物理300页定理3.7.10的两种情形。
 - **#4** `011186-tb-147`：该正常旧解第一段在独立均匀、有放回的标号模型精确证明无重复概率 $\prod_{i=0}^{m-1}(1-i/N)$，此处不用其渐近估计。十人各从各自完整牌堆独立抽一张，以点数与花色的组合为52个标号，各人独立、允许同标号，取 $N=52,m=10$。所求是无重复的补事件，故 $1-\prod_{i=0}^{9}(1-i/52)=1-\frac{52\cdot51\cdots43}{52^{10}}\approx0.60286630$。不是十人从同一副牌不放回抽。
 - **#8** `STAT2002-exam-2011s-f-11`：真实旧题把两球颜色的联合分布算成双色相同两类各 $1/3$，混色也 $1/3$，并分别证明只知至少一红时双红为 $1/2$、指定等概率抽出的一球为红时双红为 $2/3$。新三杯按杯均匀选，绿绿、绿红、红红三种组成恰也各占 $1/3$，因此颜色换名后完全是同一两球联合分布。随机显露时，绿绿的两个位置和绿红的一个绿色位置共有3个等权见证，双绿占2个，故 $2/3$；若只被告知杯中有绿，仅排除红红杯，余杯各半，故 $1/2$。原句未完全指定看球机制，保留两读。
+
+## Levin 4e §3.8 Advanced Counting Using PIE：预习、正文调查和 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=310) p.310–324（印页290–304）。开篇p.310、Worksheet两题p.311，另有两正式正文Investigate在p.315与p.316–317。Practice 1 p.322，2–10 p.323，11 p.324；只有第3题纸网参数相同。两版均无 Reading Questions 或开放读后提问。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述、计算和证明为改动，不附原图、控件或答案文案；非代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Section Preview Investigate](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#sec_advPIE-4-2) | 1 | `229001-levin4-count38-preview-cap-one-vacancy` | 11份派分四位，每人至多3。四个上限共12，恰好一份缺额，得4。 |
+| [Preview 1](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#pa-advpie1) | 3 | `229001-sol-combi-17`（特化整复） | 10块同质饼干分三位，零下界得$\binom{12}2=66$；每人至少2先移走6块得$\binom62=15$；下界(3,2,0)先移走5块得$\binom72=21$。旧公式的偏移量逐款专用。 |
+| [Preview 2](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#pa-advpie2) | 6 | `229001-levin4-count38-preview-cookie-upper-bounds` | 甲>3、甲≤3、乙>3、甲乙都>3、至少一人>3、无人>3依次28、38、28、6、50、16。先拨必要的4、4、8块，后做并和补。 |
+| [正文 §3.8.3 Investigate](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#subsec_derangements-2) | 1 | `229001-drill-l20-03`（特化整复） | 五个有原标签的名牌在五个位置重新排，全部不在原位就是$D_5$。旧真交集法给$120-5\cdot24+10\cdot6-10\cdot2+5\cdot1-1=44$；选择固定的$j$个原位后剩$(5-j)!$种。此原位独立于下面函数调查，不拿正文已解例另凑数。 |
+| [正文 §3.8.4 Investigate](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#sec_advPIE-7-3) | 5 | `229001-levin4-count38-body-five-functions` | 原三段共五目标：全部函数$5^5=3125$与单射$5!=120$；无不动单射44及解释给定交错和；满射必须用另一坏事件(值缺失)的容斥，得120。不能只以满等同单射答。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-food) | 6 | `229001-sol-combi-17`（特化整复） | 每件1元且全花完，七个有编号品种。网页18：每种至少1得$\binom{17}6=12376$，允许跳过得$\binom{24}6=134596$，每种至多2使总量≤14，故0。印本16：$\binom{15}6=5005,\binom{22}6=74613,0$。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-food2) | 6 | `229001-sol-combi-17` ＋ `229001-sol-c4-03` ＋ `229001-hw2020-02`（特化整复） | 每件1元、全花完。网页20元10种，总$\binom{29}9=10015005$，每种至少1得$\binom{19}9=92378$；各至多4时指定坏种先各拨5，按坏种数$j$ 得$10015005-13075040+4157010-240240+210=856945$。印本17元6种，总$\binom{22}5=26334$，至少1得$\binom{16}5=4368$；至多4得$26334-37128+11880-420=666$。交集按剩余额度不足时为空。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-balls) | 1 | `229001-sol-c4-03` ＋ `229001-hw2020-02`（特化整复） | 两版同14个相同球入5箱、各箱不超6。坏箱先给7，二坏箱正好把球用尽，三坏箱不可能。结果$\binom{18}4-5\binom{11}4+\binom52=3060-1650+10=1420$。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-sums) | 2 | `229001-sol-combi-17` ＋ `229001-sol-c4-03` ＋ `229001-hw2020-02`（特化整复） | 四个整数$1\le x_i\le6$，先各减1，余和14/15，每槽上限5。网页$\binom{17}3-4\binom{11}3+6\binom53=680-660+60=80$，印本$\binom{18}3-4\binom{12}3+6\binom63=816-880+120=56$。坏槽先拨6，两槽按12，三槽交为空。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-stars) | 4 | `229001-levin4-count38-practice-stars-two-proofs` | 网页15/13、印本12/7，以杨辉三角指定行与列的邻项相加读出105/792，再从允许多人多星的隔板数开始、对每个“某人至少2枚”事件做容斥，逐项落值。印本重复 a 标签仍是两个方法。末题A1的推一般恒等式另批。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-fixed-perms) | 2 | `229001-drill-l20-03` ＋ `229001-hw6-08` ＋ `MATH3007-exam-2020f-m-06`（特化整复） | 先选唯一不动点再对其余错排，旧证明给$nD_{n-1}$。网页6元$6D_5=6\cdot44=264$，印本4元$4D_3=4\cdot2=8$。 |
+| [Practice 7](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-hats) | 2 | `229001-drill-l20-03` ＋ `MATH3007-exam-2020f-m-06`（特化整复） | 按旧$k$个匹配用$\binom nkD_{n-k}$；网页11人恰6正确：$\binom{11}6D_5=462\cdot44=20328$，印本12人恰8正确：$\binom{12}8D_4=495\cdot9=4455$。 |
+| [Practice 8](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-grinch) | 6 | `229001-drill-l20-03` ＋ `MATH3007-exam-2020f-m-06`（特化整复） | 两版均求三款且说明。无原标签：$\sum_{j=0}^{n}(-1)^j\binom nj(n-j)!$，第$j$项先挑$j$件强制保持原标签、再排剩下的$n-j$件，交替修正每个有不动点的标签排列的重复扣除。网页$n=9$为133496、印本$n=8$为14833。恰有4件保原标签：先选这4件，其余必须全部错排，网页$\binom94D_5=5544$，印本$\binom84D_4=630$。恰留8/7 = 各版只剩一件，唯一未用标签必为那件原标签，矛盾，皆0。 |
+| [Practice 9](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-functions-ne) | 2 | `229001-levin4-count38-practice-functions-logical-or` | 同一个六元陪域允许两个不等同时成立；补集是两个指定等式同时满足。网页域9给$6^9-6^7=9797760$，印本域8给$6^8-6^6=1632960$。`229001-hw6-12`仅提供坐标自由的旧模板。 |
+| [Practice 10](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-surjections) | 2 | `229001-sol-c4-10` ＋ `229001-sol-combi-22` ＋ `229001-hw2020-02`（特化整复） | 每指定$j$个像不能取，各域元素有$m-j$种独立选择，交有$(m-j)^n$个，按$j$交替计。网页11→4：$4194304-708588+12288-4=3498000$；印本8→5：$390625-327680+65610-2560+5=126000$。末端全禁项均0。 |
+| [Practice 11](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-nofixedpts) | 2 | `229001-drill-l20-03`（特化整复） | 有限同势集合上的单射是排列，要求每点都不固定就是错排。用旧真正的$D_n$交替公式：网页8元14833、印本7元1854；非普通的全排列或任意函数。 |
+
+正文其它编号示例均有作者解，尤其同一五元满射计数的演示不算另一个原位。正式 [Additional Exercises 1–3](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#exercises_counting-advPIE) 是独立片段；A1要求推广的恒等式不由 Practice 5 两个具体版本代替。
+本批16客观原位51目标：5条新数学记录覆盖5原位18目标，11原位33目标由真旧证明精确特化。三处Investigate分别对账。正文函数题将单射无不动的数字与该交错式解释分别点明；Practice 8逐款的数字与说明作为同一复合目标；同一原号的网页/印本变体不双报原位。
+
+#### Levin 4e §3.8：Additional Exercises
+
+- [作者正式网页](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#exercises_counting-advPIE)与[固定作者 PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)末段三题同式、同序；PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，物理第324页（印第304页）。教材由[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)提供出处；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)为 CC BY-NC-SA 4.0，与代码 MIT 分开。不复制作者题文、解答或版面。
+- 共3个正式原题号，没有另排小题编号。细数5项目标：#1 组合恒等式；#2 列出并划去不合格排列、跟踪重复划记并作容斥校正；#3 一般错排公式、附加的极限比例。2条新增涵盖3项目标，1组完整复用涵盖2项目标；附加问照录覆盖而不另计原号。仅末段，不把相邻 Practice 纳入本批。
+
+| 原号 | 作者锚 / PDF物理页 | 目标数 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 1 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#exercises_counting-advPIE-2) / 324 | 1 | 新：`229001-levin4-count38-add-01`；重建共同的隔板加容斥一般式。 |
+| 2 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#exercises_counting-advPIE-3) / 324 | 2 | 新：`229001-levin4-count38-add-02`；24项和重复划记齐，不能仅用旧答案9替代。 |
+| 3 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#exercises_counting-advPIE-4) / 324 | 2 | 整组复用：主问 `229001-drill-l20-03`；Bonus `MATH3007-exam-2020f-m-06`（取零不动点）。两项具体推导见下。 |
+
+- **#1 交叉引用。** 两版共同写承接上一问，但相邻的 [Practice 11](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-nofixedpts) 是无不动点的单射，不产生该恒等式。正确的数学前件是 [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html#ww-pie-stars) 的每人至多1枚和两种数法，网页静态默认为15人分13枚，印本物理323页为12人分7枚。这里仅核引用，不另录任一早段版本；末段恒等式本身没有版本差异。
+- **#3 主问。** 旧真解逐项取指定 $j$ 个固定位置，交集数是 $(n-j)!$。所以 $d_n=\sum_{j=0}^n(-1)^j\binom nj(n-j)!=n!\sum_{j=0}^n(-1)^j/j!$。原题的 $d_3=3!(1-1+1/2-1/6)=2$ 是它的特例；$n=0$ 对应空排列，得1。
+- **#3 Bonus。** 真旧不动点分布在 $k=0$ 的事件恰是错排，故所求比例为 $d_n/n!=\sum_{j=0}^n(-1)^j/j!$，没有额外的概率假设（从所有排列均匀选时恰是概率）。指数幂级数 $\exp(x)=\sum_{j\ge0}x^j/j!$ 在 $x=-1$ 给出极限 $e^{-1}\approx0.367879$。交错项的绝对值递减至0，因此截断误差不超过 $1/(n+1)!$。这一步单列，不用正问公式代替附加要求。
