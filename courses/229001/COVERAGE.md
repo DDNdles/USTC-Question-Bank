@@ -1064,3 +1064,40 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_c
 | [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#exercises_counting-combperm-3) | 5 | `229001-levin4-count34-add-02` | 给12取5有序栈的95040；分别说明全栈的12!及给定前缀后余枚全排列的7!；解释按等大小尾部补全分组并推广至n,k。旧 `229001-tb-open-23`、`229001-drill-l18-01`、`229001-drill-l20-03` 仅供逐层选、全排列及固定位置补全的局部依据，未对本题完成前缀商法的两问。 |
 
 本批2个正式原号、5条原列问；把第2题（2）要求的两个阶乘含义分别计数，共6个可答目标。2条新记录，无精准整复。作者提示不另计题；正式栏前的 Preview、Reading、Practice 另行对账。
+
+## Levin 4e §3.5 Counting Multisets：预习、阅读和 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=264) p.264–274（印页244–254）。Investigate p.264，Worksheet p.265–266，Reading p.272–273，Practice 1–4 p.273、5–9 p.274。Practice 2与第5题首问两版相同，其余实际参数变化分别答。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述、组合计数及证明为改动，不附原图片、控件或解答文案；非代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#investigate-counting-multisets) | 3 | `229001-levin4-count35-preview-five-types` | 五种口味取8颗、8个同质点心分五人，两计数均$\binom{12}4=495$，逐坐标双射另作解释。 |
+| [Preview 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#pa-counting-multisets) | 8 | `229001-levin4-count35-preview-counter-dividers` | 组槽有先后且可空。四组需要3条隔板；3/4/5件分两组4/5/6、分三组10/15/21、七件四组120。先由剩余两段的小例猜想，再证式；未把作者示意图算成另题。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#rq-counting-multisets-nonex) | 4 | `229001-levin4-count35-reading-order-types` | 四项判断只有 A 不能用隔板：六份各异礼物独立选三个受领人得$3^6$。B同质礼物、C三骰的无序点数、D奶昔三球按口味都只看数量。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#rq-counting-multisets-order-repeats) | 2 | `229001-levin4-count35-reading-order-types` | 同类型物件没有先后，类型槽和受领人固定；同类型可多次出现，某类型没有则槽可空。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#rq-counting-multisets-q) | 0 | `229001-levin4-count35-reading-open-question`（开放参考） | 保留读者自提问题，附非唯一例子，但不计客观目标。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#ww-sb-multisets) | 4 | `229001-hw5-02` ＋ `229001-sol-combi-17`（特化整复） | 十个数字作类型，0非首位问题。网页取5：集合$\binom{10}5=252$，重集$\binom{14}5=2002$。印本取9：集合$\binom{10}9=10$，重集$\binom{18}9=48620$。集合一一对应唯一递增列；重集用十个类型槽的非负计数。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#ww-sb-digits) | 2 | `229001-hw5-02` ＋ `229001-hw5-03`（特化整复） | 双版相同：用2到7组成五位数，严格递增等于选5个不同数字，$\binom65=6$；允许重复的非递减列，每项加位置偏移 $i-1$ 后得到从十个编号中选5个，$\binom{10}5=252$。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#ww-sb-balls) | 4 | `229001-sol-combi-17`（特化整复） | 十个箱子可辨、球同质；不限下界是十个非负槽，各箱至少一球则先分10个，再数余量。网页21球：$\binom{30}9=14307150,\binom{20}9=167960$；印本16球：$\binom{25}9=2042975,\binom{15}9=5005$。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#ww-sb-sums) | 6 | `229001-sol-combi-17`（特化整复） | 三变量共同下界依次1、0、−3，逐项减下界成非负槽，余总量加2后选2。网页和11：$\binom{10}2=45,\binom{13}2=78,\binom{22}2=231$；印本和12：$\binom{11}2=55,\binom{14}2=91,\binom{23}2=253$。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#ww-sb-yahtzee) | 3 | `229001-sol-combi-17`（特化整复） | 只数点数重集，不说其等概率。双版共同5颗六面骰是$\binom{10}5=252$；特版网页6颗五面骰$\binom{10}4=210$，印本4颗十面骰$\binom{13}9=715$。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#ww-sb-coins) | 2 | `229001-levin4-count35-practice-coins` | 均匀猜量向量，网页11枚$1/\binom{14}3=1/364$，印本9枚$1/\binom{12}3=1/220$，不假设真实执币构成均匀。 |
+| [Practice 7](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#ww-sb-restricted-sums) | 2 | `229001-sol-combi-17`（特化整复） | 四个变量由各下界向零平移，网页总和38、下界(4,4,1,1)，剩28，$\binom{31}3=4495$；印本总和35、下界(4,4,1,4)，剩22，$\binom{25}3=2300$。 |
+| [Practice 8](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#ww-sb-functions) | 4 | `229001-hw5-02` ＋ `229001-hw5-03`（特化整复） | 严格增选值域子集，再按顺序配回输入。非递减将输出经平移把0起点改1起点，并对第 $i$ 项加 $i-1$，再回归严格增。网页7输入11可选值：$\binom{11}7=330,\binom{17}7=19448$；印本6输入13可选值：$\binom{13}6=1716,\binom{18}6=18564$。 |
+| [Practice 9](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#ww-sb-soda) | 8 | `229001-hw5-02` ＋ `229001-tb-open-23` ＋ `229001-sol-combi-17` ＋ `229001-hw6-12`（特化整复） | 七份，四问依次：不重复无序 $\binom n7$（唯一排序）；不重复有序 $P(n,7)$（按位删已选）；可重复无序 $\binom{n+6}7$（记录各口味次数）；可重复有序 $n^7$（旧置换取恒等，每个添加位置独立选）。网页17种：19448/98017920/245157/410338673；印本28种：1184040/5967561600/5379616/13492928512。 |
+
+[预习分类表](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#sec_counting-multisets-8-4) 中作者随后补定义，缺格为「可重复、不计顺序」，即重集；$n$ 类取 $k$ 件为 $\binom{n+k-1}{k}$（$n\ge1$）。表的其余三格分别是序列可重复 $n^k$、序列不可重复 $P(n,k)$、集合不可重复 $\binom{n}{k}$，也由 Practice 9 的专用逐项回答。这里是相邻正文已展开的问答，不另计正式题。
+[正文七饼干分四人](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#subsec-cookies-kids-3-1) 为随后完整解答的教学例：同质、受领人分别可辨、允许空手，四个计数加到7，$\binom{10}3=120$（不是把饼干贴号得到的 $4^7$）；与Worksheet末问同一数学模型。Example 3.5.3–3.5.7 也都有作者解，正文没有单列正式 Try it。[Additional Exercises 1–3](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#exercises_multisets) 独立另批。
+本批13客观原位52目标：4条新数学记录覆盖5原位19目标，8原位33目标由真旧证明特化全部完成；另有1开放原位及其非唯一参考（本批合计新增5条）。Reading 1 四场景各判，Reading 2 分顺序和重复两目标；相同双版需求只计一次，子部件不额外充作原号。
+
+## Levin 4e §3.5 Counting Multisets：Additional Exercises 1–3
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#exercises_multisets)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=274) p.274–275（印页254–255）正式附加题只有1–3号。第1题题头和前三问在物理p.274，第4问及第2、3题在p.275；两版这一栏数学条件和编码一致、无数据变体。网页本次核对206,787字节，SHA-256 `7d018b79fcf98016c183718cff7bbf17086900b3e5df63330087948c1da48a80`。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的作者PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；改动为独立中文表述、数学符号编码和证明，非代码MIT、非科大试卷。不附作者图、互动控件或原书解答。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#exercises_multisets-2) | 4 | `229001-levin4-count35-add-01` | 真串6个标记、4根分隔符，段长(3,1,0,2,0)。逐问给有效解码或具体纠正，并回答嵌入的计数：5味6颗210、5支糖给6人252、非降元音字串210、第4问按非负整数84。严格递增六元音串为0；第4问原无域，另区分正整数10与无符号限制的无穷。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#exercises_multisets-3) | 4 | `229001-sol-combi-17`（下界均为0的专用，整复） | 以旧题同质对象分组公式取总数8、分为3组、各下界为0，得 $\binom{8+3-1}{3-1}=\binom{10}{2}=45$。明确三种模型的同一个有序三元组：三个有名字的孩子各得多少块相同饼干、方程 $x+y+z=8$ 的三个非负整数、包里红蓝黄三色各有多少支蜡笔。每个模型从三元组唯一还原，故不只是偶然同数；允许有孩子没领到或某色为0。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#exercises_multisets-4) | 2 | `229001-levin4-count35-add-03` | 先定类型次序，逐种按重数成段并插分隔符；逆读包括空段在内的全部段长，两方向复合恒等，给真实双射。旧插板计数公式不能替代此题的规则和逆映射。 |
+
+本批3个正式原号、9条原列子问；另保第2题总问的三种模型互译，计10个可答目标。第1题在每个子问内把编码和相应数值都写全，不人为增设原号。2新记录6目标、1组整复4目标；教材提示不另计。未将本节前面的 Preview、Reading、Practice 计入。

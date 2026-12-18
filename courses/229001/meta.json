@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 717,
+    "total": 724,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 255,
       "community": 2,
-      "ai": 460
+      "ai": 467
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 478
+      "solve": 485
     },
     "by_difficulty": {
-      "1": 31,
-      "2": 271,
-      "3": 263,
+      "1": 32,
+      "2": 276,
+      "3": 264,
       "4": 119,
       "5": 33
     },
@@ -347,6 +347,18 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §3.4 Combinations and Permutations，Additional Exercises 1–2；本批新增 2 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
       "count": 2
+    },
+    {
+      "id": "dmath_levin4_count35_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.5 Counting Multisets，预习、阅读、正文及练习；本批新增 5 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 5
+    },
+    {
+      "id": "dmath_levin4_count35_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.5 Counting Multisets，Additional Exercises 1–3；本批新增 2 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 2
     }
   ],
   "known_notes": [
@@ -369,7 +381,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "ca9db78532f08d33f1e54ad74153c7a95b13f583f438e44e8a72e00b3eb04466",
+    "questions": "2500ea005dfe8d628cccbd9ede3c6bd34d88d6039822ed0a2a0c0e9ace652d47",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }
