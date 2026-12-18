@@ -948,3 +948,42 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_c
 | [Additional 4](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#exercises_counting-binom-5) | 3 | `229001-levin4-count31-add-04` | (a) 作者已讲 Example 3.1.11 的第5行；仍在三问中完整回答。(b) 实际写分别乘 $x$、乘 $y$ 和逐系数合并；(c) 与直接第6行相比，解释两相邻系数相加，边界仍为1。 |
 
 本批4个正式原号、15个可答目标，2新记录11目标、2组整复4目标。第2题分别计(a)1个、(b)1个、(c)的3个不同案例，以及(d)的总数、三角位置、另一个检验例3个；第4题按(a)至(c)计3个。相同题号的纸本、网页不重计。
+
+## Levin 4e §3.2 Combining Outcomes：预习、阅读与 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html) 与 [同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=225) p.225–237（印页205–217）。预习p.225–226；阅读p.235；Practice 1及2开头p.235，2后部至7开头p.236，7后部和8–10p.237。所有10个Practice原号均至少有一处网页/印本参数不同；真实相同的P3(b)、P6(c)不重复计。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)、[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文表述、计算和编排，不附控件、原解析或版式，不属代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#sec_counting-combine-outcomes-7-2) | 1 | `229001-levin4-count32-preview-cards` | 不放回有序两抽，首张红且第二张人头：分20与6得306。放回读法312另注明，不增目标；正文稍后同题已解不重复录。 |
+| [Preview Activity 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#pa-counting-combine-1) | 2 | `229001-levin4-count32-preview-rules` | 一道用互斥相加22；两类各一道用乘法112。 |
+| [Preview Activity 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#pa-counting-combine-2) | 2 | `229001-levin4-count32-preview-rules` | 分别归纳不重叠分类的加法和每一选择等数量后续的乘法，说明乘法可视作等大小分组的和。 |
+| [Preview Activity 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#pa-counting-combine-3) | 2 | `229001-levin4-count32-preview-cards` | 一张牌中“红或人头”32，交集6；网页两个 extracted 槽只是其(a)(b)，不多算原号。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#rq-counting-addmult-vs) | 1 | `229001-levin4-count32-preview-rules` | 以同一记录解释何时加、何时乘；原问请用自己的想法说明，给的是可检验的数学参考，不代读者表达个人感受。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#rq-counting-addmult-wrong) | 2 | `229001-levin4-count32-reading-round-trips` | 去/回配成一次往返81；说明不是互斥选一种路线，拒绝18。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#rq-counting-addmult-q) | 0 | `229001-levin4-count32-reading-open-question`（开放示例） | 保留真实开放锚；无唯一答，示范如何提出可检验疑问，不纳入60客观目标。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#ww-addmult-outfits) | 2 | `229001-levin4-count32-practice-clothes` | 网页衬衫/裤/领结2,4,18得144；印本6,3,15得270。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#ww-addmult-ties) | 6 | `229001-levin4-count32-practice-clothes` | 两版领饰互斥选/配对选，以及上衣配下装或只穿裙装：网页8,12,80；PDF 11,24,28。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#ww-addmult-hex) | 5 | `229001-levin4-count32-practice-hex` | 第(a)网页4位/纸3位得8192/512；第(b)共同6位得3932160；第(c)网页5位/纸4位，[作者公开精选答案](https://discrete.openmathbooks.org/dmoi4/backmatter-3.html)及[静态评分来源](https://github.com/openwebwork/webwork-open-problem-library/blob/HEAD/Contrib/DMOI/1-Counting/1_1-Additive_and_Multiplicative_Principles/1_1_4.pg)所用的定长串口径为802816/50176，按严格位数首位非零为761856/47616。保两口径，不复制或激活控件。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#ww-binom-subsets-all) | 8 | `229001-levin4-count32-practice-subset-restrictions` | 限制子集的四问，网页11元为2048,256,2016,320，印本8元为256,32,240,64。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#ww-binom-subsets-card) | 8 | `229001-levin4-count32-practice-subset-restrictions` | 限固定大小再判四类，网页8选5为56,10,56,4，印本6选4为15,3,15,3。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#ww-binom-subsets-vs) | 7 | `229001-sol-c2-06`、`229001-hw5-02`、`229001-drill-l19-02`（合用精确整复） | 网页7元，答案128、21、8、64；印本6元，答案64、6、8、32。总子集为旧非空通计加空集；选5用旧一般组合证明；只有偶数的子集是共同的 $\{2,4,6\}$ 的8个子集（含空集），只计一目标；偶数大小子集与奇数大小通过翻转1的归属配对，总数减半。 |
+| [Practice 7](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#ww-binom-coin-rows) | 4 | `229001-levin4-count32-practice-coin-rows` | 把不同行都摆出，乘每行硬币数；网页行长12为11088/49152，印本行长4为24/64。 |
+| [Practice 8](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#ww-binom-bitstrings-ormore) | 2 | `229001-levin4-count32-practice-thresholds` | 至少4个1：用补集扣重量0–3，网页13位7814，印本11位1816。 |
+| [Practice 9](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#ww-binom-subsets-ormore) | 2 | `229001-levin4-count32-practice-thresholds` | 十元集子集，网页至少8元为56，印本至少7元为176，分别按三类、四类相加。 |
+| [Practice 10](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#ww-binom-lattice-paths) | 6 | `229001-levin4-count32-practice-through-point` | 各版依全路径、过指定点、避开点三问；网页705432,213444,491988，纸3432,1225,2207。旧一般格路 `229001-drill-l19-03` 供分段方法，不替这一整组。 |
+
+正文没有另设 Try it 或编号未作解的练习。正文对研讨牌题的再问与自解不重复计数；已讲解[双字母串](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#sec_counting-combine-outcomes-9-5)、[车牌](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#sec_counting-combine-outcomes-9-24)、[函数](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#example-counting-functions-all)分别已有 `229001-tb-open-18`、`229001-tb-open-19`、`229001-tb-open-20`。其他正文示例亦各带解析，不作为原号。[Additional 两题](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#exercises_counting-combine-outcomes)为另包。
+
+本批16个客观原位、60个客观目标：9新数学记录覆盖15原位/53目标，1原位/7目标精确整复。另1个非唯一的开放原位，用1条示例另计，共10新库记录。按客观子问计且网页/印本不同参数双答，P3(c)的术语约定备答不增加原号，也不另累目标。
+
+## Levin 4e §3.2 Combining Outcomes：Additional Exercises 1–2
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#exercises_counting-combine-outcomes)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=237) p.237（印页217）均只有此栏两个原号；数学条件一致，无另一版输入或原图。网页本次核对为231,116字节，SHA-256 `e1df49cb6a242899ef0f3950fca5703b71ba5527f0d286886b020251d9156df9`。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的作者PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；更改为独立中文例子、计算与证明，非代码MIT、非科大试卷。不附原控件、图片或原版权文本。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#exercises_counting-combine-outcomes-2) | 2 | `229001-levin4-count32-add-01` | 针对9部喜剧、7部恐怖片，给出两道具体问题：只任选一部，用互不重叠的两类相加得16；指定两场各选一类，用成对选择相乘得63。普通加、乘旧例不替代给定答案下构题。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#exercises_counting-combine-outcomes-3) | 1 | `MATH2004-exam-undated-x-04`（独立指数乘积专用，整复） | 旧证明已把任意正因数与指数范围中唯一的向量一一对应，并把独立范围的多重求和拆成乘积。对 $735000=2^3\cdot3\cdot5^4\cdot7^2$，指数分别可取 $0,\ldots,3$、$0,1$、$0,\ldots,4$、$0,\ldots,2$。在同一枚举中每个因数只计1而不按其值加权，乘法原理给 $4\cdot2\cdot5\cdot3=120$ 个正因数（包含1和它本身）；若另把负整数因数也算入，则为240。 |
+
+本批2个正式原号、3个可答目标，1新记录2目标、1组整复1目标。第2题作者用6作讲解提示，不是另一小问；前段 Preview、Reading、Practice 均不入本批。
