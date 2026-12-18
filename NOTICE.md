@@ -514,6 +514,10 @@ Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler�
 
 [固定题页](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/1/HW5.pdf)，关联也西 CS4014 的 intake-CS4014-0cf32ce0b2ac8c13。嵌题出自 Hennessy & Patterson, Computer Architecture: A Quantitative Approach, 5e，原 3.18、3.19；[作者章节 DOI](https://doi.org/10.1016/B978-0-12-383872-8.00004-5)只用来核实定义。学生归档公开不等于教材原题或图有转发许可。只保独立重述及推导，未转载原卷、题图和答案；本库代码 MIT 不替代上游许可。
 
+### CS4014：Oyyko 未标年计算机体系结构作业 HW6（固定两版本）
+
+固定提交 2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147：[根 HW6.pdf](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/HW6.pdf) 和 [2/HW6.pdf](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/2/HW6.pdf) 字节相同（SHA-256 c24876759042452bb9f5bb5daed105260ca447f7753e7409d40af7b158c53342）；[1/HW6.pdf](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/1/HW6.pdf) 为另版（SHA-256 933f292d693c127124087a8299e57732d28f2bbf14895a788870a9831eaa38b8）。也西条目 `intake-CS4014-0cf32ce0b2ac8c13`。本归因覆盖根版 pp.1–2 的 I–III 与另版 p.1 的 I–II。公开学生归档未声明逐文件再分发许可；仅收独立中文重述、求解与来源指针，不转存原文件、文字、图、学生解、报告或个人内容。未标学年学期，不当正式考试。
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

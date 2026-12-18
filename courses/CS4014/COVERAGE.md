@@ -363,3 +363,47 @@ Lab2 无固定题干和数据，不创建空题批，也不把验收百分比、
 | 第二嵌图，3.19(b) | 新 `CS4014-oyyko-hw05-alt-02` | 原无条件跳转份额 5%，示例命中率 90%、未中罚 2 拍。原动态指令数 $N$、基础按原 $N$ 计为 $C_b$，折合按原数的周期率 $C_b+0.05[2(1-h)-h]$，90% 时为 $C_b-0.035$。同命中率、同未中罚但不省槽的BTB是 $C_b+0.010$，所以少 $0.045N$ 拍；$C_b=1$ 时折合加速比 $202/193$。模型中实际发射槽计数为 $0.955N$，所以这个示例每新槽 CPI 为 $193/191$，不是每原指令的 $0.965$。相对共同基础严格盈利的阈值 $h>2/3$；相对同命中率的地址型BTB则 $h>0$；相对旧每跳固定额外 $p$ 拍的基线则 $h>(2-p)/3$。题给90%不是阈值。 |
 
 2 原号／3 原编号或字母位／4 正式作答目标（3.18速度比较、3.19(a)命中开销、(b)收益及阈值）；1 原号真旧专用、1 原子位在账独立完整作答、1 新记录。不重做根 HW6。
+
+### Oyyko 未标年课程归档：HW6 两版 I、II
+
+[也西 CS4014 固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/CS4014.json) 条目 `intake-CS4014-0cf32ce0b2ac8c13` 指向 Oyyko 学生归档，取固定提交 `2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147`。[根 HW6.pdf](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/HW6.pdf) 与 [2/HW6.pdf](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/2/HW6.pdf) 从 GitHub 取完整原字节，逐字节相同：188709 B、2物理页，blob `9022264a1259df271696baa5bbf96931f33addb2`，SHA-256 `c24876759042452bb9f5bb5daed105260ca447f7753e7409d40af7b158c53342`。[1/HW6.pdf](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/1/HW6.pdf) 为异版：167307 B、1物理页，blob `3526ad9cba6d2b147776aa739694dd5d83219eed`，SHA-256 `933f292d693c127124087a8299e57732d28f2bbf14895a788870a9831eaa38b8`。两实际问题版本的嵌图区都核得 300 个单精度复结果和六个分量数组；仅独立表述事实和解法，不转存原文字图、PDF、学生解、报告或个人字段。
+
+I 根五款与另版四款已全对照，合一新母；II 两款均直接专用真旧。根版 III 从 p.1 到 p.2，另片记录；另版无 III。真主基线 `d553b6a7801fa267250b490f4856a53a148a4b74`，另交叉核已组装的 HW5 候选 `3cb3e1a568e7e7c92062428fe2e6119081fa9d5f`；不把候选当已远端发布。
+
+| 根及 2/ 原位 | 1/ 原位 | 目标 | 覆盖 |
+|---|---|---|---|
+| p.1 I(1) | p.1 I(1) | 算术强度 | 新母 `CS4014-oyyko-hw06-01`，理想主存四读二写，6 FLOP/24 B。 |
+| p.1 I(2) | p.1 I(2) | VMIPS 条带化 | 同母，五条带保留尾44；四读、两写指针按当前长度移动。 |
+| p.1 I(3) | p.1 I(3) | 一访存流水且可链接：钟鸣数及含启动周期 | 同母，明确模型及六钟鸣，计入尾条带和启动。 |
+| p.1 I(4) | 无独立项 | 再问链接后的含开销周期 | 同母；不支持私改前款为“不链接”。相同条件同答案，另给充分重叠的可行条件例。 |
+| p.1 I(5) | p.1 I(4) | 三访存流水与无存储组冲突 | 同母，在一条乘流水的约定下至少四钟鸣，给车队表和另一允许重叠的示例。 |
+| p.1 II(1) | p.1 II(1) | 理论单精度峰值 | 完整专用 `CS4014-hw-2023s-05-02`，1.5 GHz、16 个 SIMD ×16 单元，按每拍一次运算即384 GFLOP/s；只有另加每拍一次FMA并按2 FLOP计才为768。 |
+| p.1 II(2) | p.1 II(2) | 100 GB/s 能否维持峰值 | 同真旧，算术强度 $I$ 时受 $\min(384,100I)$ GFLOP/s 限制；普通口径的带宽门槛为3.84 FLOP/B，FMA替代口径7.68。没有该 GPU 任务的片外算术强度，带宽只能排除或许可，不能保证实际持续；不用题I不同机器的0.25代入。 |
+
+### Oyyko 根版 HW6／2/ 同卷：原 III（物理 pp.1–2；真旧完整覆盖）
+
+- [也西 CS4014 固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/CS4014.json) 的 `intake-CS4014-0cf32ce0b2ac8c13` → Oyyko 固定归档 `2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147`： [根 HW6.pdf，物理 p.2](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/HW6.pdf#page=2) 与 [2/HW6.pdf](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/2/HW6.pdf#page=2) 是同一 Git blob `9022264a1259df271696baa5bbf96931f33addb2`，两页、188,709 字节，SHA-256 `c24876759042452bb9f5bb5daed105260ca447f7753e7409d40af7b158c53342`。第 III 组从物理 p.1 下段起，p.2 继续给利用率、时钟和各问。另版 `1/HW6.pdf` 一页在 II 结束，根本没有第 III 组，应标不适用而非缺题。
+- 本组按真主 `d553b6a7801fa267250b490f4856a53a148a4b74`（CS4014 正常题源文件 blob `52e375539d1438501e5bc362d1fdae503b130e07`）核验。`CS4014-exam-2019s-f-06` 的真实题面与答解，对第 III 组的 GPU 设定和三种单独改进都相同。仅据实质双向可解作完整专用；不据此主张两卷来源关系或认定其官方年份。旧记录另问访存数据率，本组不问，不计入新源目标。未读取/保存个人解、附件或题页副本，不将公共归档视为题卷再发布许可。
+
+| 原位 | 本卷要求 | 对应旧解与可直接复核的数值 |
+| --- | --- | --- |
+| 第 III(1)，p.1 下段至 p.2 | 基线有效单精度吞吐率 | 10 个 SIMD，1.5 GHz，每条 32 个位置由 8 个通道在 4 拍处理，平均有效掩码 80%，指令发射利用因子 0.85。每处理器满额 $32/4=8$ 个位置/拍，有效总位置率 $10\cdot1.5\cdot8\cdot0.8\cdot0.85=81.6$ G位置/s；单精度计算占全部指令 70%，所以按旧证同一“每个有效计算位置计一次浮点操作”的口径得 $81.6\cdot0.70=57.12$ GFLOP/s。20% 加载/存储在源数据中，但不能把 70% 再除以 90%，也不单独加做旧题访存率。 |
+| 第 III(2)①，p.2 | 仅将单精度通道从 8 增到 16 | 用旧题相同的稳态估算，32 个位置由 4 拍变为 2 拍，在未给利用率改变或新增瓶颈的条件下，吞吐量增为 $114.24$ GFLOP/s，加速 $2$ 倍。 |
+| 第 III(2)②，p.2 | 仅加到 15 个 SIMD，原说明可扩展且其余度量不受影响 | 乘 $15/10=1.5$，得到 $85.68$ GFLOP/s；不是在 16 通道改动上再叠加。 |
+| 第 III(2)③，p.2 | 单独加缓存；延迟少 40%，发射利用率由 0.85 增至 0.95 | 延迟改进的作用已反映在发射利用率，将原值单独换为 $0.95$ 即得 $57.12(0.95/0.85)=63.84$ GFLOP/s，独立加速 $19/17\approx1.11765$；不能再乘一次延迟改善因子。 |
+
+本片为 **1 个原组、2 个原小问（第二问拆成三项共4个细目标）、0 条新题行、1 个真实完整专用**。根目录与 2/ 镜像同卷，共计一次。I 和 II 的覆盖与共享 NOTICE 由同批前片提供。
+
+## Oyyko HW4：根／2/ 与 1/ 的逐原位真复用（不增题行）
+
+- [也西 CS4014 固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/CS4014.json) `intake-CS4014-0cf32ce0b2ac8c13` → Oyyko 固定版本 `2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147`。两个不同的题文件均实际渲染过，文字层缺字不等于原图缺失；不转载 Hennessy/Patterson 原嵌图、排印题文、源汇编或原 PDF，不查附答。
+- [根 HW4.pdf](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/HW4.pdf) 与 [2/HW4.pdf](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/2/HW4.pdf) 字节完全相同，Git blob `94da9bc9acb960cb5889915616eafaacac59e6a9`、157,752 字节、1 页，SHA-256 `5d88fef04fa2520bb7ec6298c344d6ab1030bc00c3794a6ab643207d21ed3d5c`。页底明标 2020 春，只用于此卷，不外推到其他未标题卷。[1/HW4.pdf](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/1/HW4.pdf) 是另一个文件，Git blob `e6c751f119de5a55441ef2494fd9a4e278fcfb07`、1,206,736 字节、2 页，SHA-256 `6191589002f7ae603f45f914516d72cf8ad01c662ecfc7a892beb160f0572950`；两页分别嵌 3.14(a)(b) 和 3.15(a)，未见单独学期。
+- 既有两题取 [JackieZ 固定 HW04](https://github.com/JackieZ1412/USTC-ComputerArchitecture-2023Spring/blob/17bdb7f79ce19faa89c9a80ab2e4d03d80c36104/homework/hw04.pdf)，原 PDF blob `72f386f6986236137baf6a0b16d2372418018c90`。在真主 `6b2860db742477b8fb76ee09c4551cf15e91d2f9`、CS4014 文件 blob `fd8952063cf9bdf2d93c992153368cb74d7ef397` 上核实两解均非隔离。以下为实义复用，不称与 Jackie 逐字同卷。两独立文件中共三组题面出现、四个原作答单元（3.15(a) 出现两次），归并为两语义组、三独立要求，0 新题行。
+
+| 固定卷原位 | 真复用题 ID | 原要求及实义／字面差异 |
+| --- | --- | --- |
+| 根／2/ HW4，物理 p.1，Exercise 1＝教材 3.15(a) | `CS4014-hw-2023s-04-02` | DAXPY 九操作循环的首三轮单发射 Tomasulo：整数／浮加／浮乘各一非流水单元，时延 1／10／15、保留站 5／3／2；加载、存储缓冲各 5，无直接旁路，走 CDB。要求逐指令发射、EX、访存、写总线、等待与轮长，真旧 27 行具备这些栏目。其所选约定轮头发射为 3、14、26 拍，分支判定 13、25、36，写存储 33、48、63；若不用原前端供给约定，旧解也说明相应变化。根／2/ 的附表比较助记为 SGTIU，回跳为 BEQZ；另一卷的 DSLTU/BNEZ 不同。按附表表意，都从更新后的 X 指针和上界生成分支标志，依赖与首三轮的回跳结果相同；首三轮均远离恰到上界。若机械按大于／小于读到相等位置，可能有不同终止边界；源只要求核这三轮，不能扩称完整循环边界等价，也不认证该助记/操作数的 ISA 编码。 |
+| 1/HW4，物理 p.1，教材 3.14(a)(b) | `CS4014-hw-2023s-04-01` | 100 个双精度元素、步长 8 字节、同九操作及同依赖间隔，单发射、完全旁路、ID 判断且一个分支延迟槽，要求未调度/重排、频率换算及展开无空槽。旧解给 24→16 拍、频率需乘 1.5；依原中文“消除”循环开销之口径最小展开 4，20/4=5 拍每元素；另列仅合并、未全删除控制的最小 3、19/3 拍每元素，未混两读法。此页图为 DSLTU/BNEZ。 |
+| 1/HW4，物理 p.2，教材 3.15(a) | `CS4014-hw-2023s-04-02` | 原图停在 (a)，不包含教材 (b)。该图的单发射 Tomasulo、1／10／15、5／3／2、两个缓冲各 5 与首三轮逐指令计时都由旧 27 行表完整覆盖。p.1 循环依赖及跳回表意保留，未见新增时序或原问。 |
+
+**只索引，不列入题源。** [根目录《计算机体系结构作业3.pdf》](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/%E8%AE%A1%E7%AE%97%E6%9C%BA%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84%E4%BD%9C%E4%B8%9A3.pdf) 在公开树确有 blob `01ae0a3655b036d9ad30cca55ba5202d6a68629e`、728,859 字节，无同 blob 卷镜像，单一文件历史也不说明资料角色。已核公开题卷 HW3 三镜像均为另一 blob `404f8975f1412e7f7d2c5a64b076b38f8cced56c`、79,816 字节。前者的标题和公开可见性不足以核为只含题面，亦无法排除是学生答卷或混合文件；未开启或下载正文，不纳入题源、题数或许可判断。

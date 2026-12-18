@@ -7,22 +7,22 @@
   "category": "professional",
   "description": "中国科学技术大学《计算机体系结构》课程资料题库：2019 夏季 Lab1 的 15 道 RV32I 流水线设计短问，及 Lab3–5 的 7 组可独立作答的缓存、分支预测、动态调度和一致性题。Lab2、个人验收/实验报告及依赖未附仿真配置的结果逐项在覆盖账说明，均非试卷。 另收录2020春原印旧码011135的10道期末题，题意与证明独立表达。 另对账2016春闭卷的9道原题，新增8条、1组完全复用。 2019 春社区整理版对账10个原号，新增9条、1组完整复用；不是经校方认证的卷面或标答。 2023 春作业归档 HW01–02 的六组题已独立解答。",
   "stats": {
-    "total": 70,
+    "total": 71,
     "quarantined": 0,
     "taxonomy_nodes": 19,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 70
+      "ai": 71
     },
     "by_type": {
-      "solve": 70
+      "solve": 71
     },
     "by_difficulty": {
       "1": 0,
       "2": 18,
       "3": 41,
-      "4": 10,
+      "4": 11,
       "5": 1
     },
     "exam_years": [
@@ -128,6 +128,12 @@
       "count": 1,
       "rights": "third_party_notes",
       "description": "Oyyko 1/HW5.pdf（页眉Homework 6）物理p.1：3.18–3.19；只补真正折合的相对收益和命中率阈值，逐原位标注真旧及比较模型。"
+    },
+    {
+      "id": "ca_oyyko_hw06",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "Oyyko CS4014 未标年 HW6 两版本：I同一新母题，II两款完整旧题专用，III另账。"
     }
   ],
   "known_notes": [
@@ -140,7 +146,7 @@
     "taxonomy": "courses/CS4014/taxonomy.json"
   },
   "sha256": {
-    "questions": "daa4cf0683af253827d8d73ddce3c3d8fcdac5733330a6784c9389b9d2205a3d",
+    "questions": "97a1857c1c30bf57aeeab52e00c777c2c1625381165f2688099b2e1908ab1ec0",
     "taxonomy": "bdb139a34929069383dd2f165c5c533a259a925e71e64becaa5a10cd71cd1bb0"
   }
 }
