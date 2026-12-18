@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《算法基础》（课号 011146）结构化题库，收录 2009–2026 学年21 套期中/期末/补考真题及样卷（去重后 229 题）、hw1–hw10 课程作业（去重后 103 题）与习题课讲义（25 题），去重后共 357 题，覆盖 34 个二级知识点。",
   "stats": {
     "total": 357,
-    "quarantined": 3,
+    "quarantined": 10,
     "taxonomy_nodes": 43,
     "by_origin": {
       "official": 233,
@@ -75,7 +75,7 @@
     "taxonomy": "courses/011146/taxonomy.json"
   },
   "sha256": {
-    "questions": "8fdd050e0431bcf8db20b7f55ef3a491d2b27debf1ffd63be5e9c08bb7b05ae9",
+    "questions": "ce08deacd74d72648081f23344a7b06b8f9f0e55665b175f4c9226cb883a9bb6",
     "taxonomy": "66fe7ee76b35ab65afb2340adbdfb15f1d41a1176afa6904b1cccd314a34e7ac"
   }
 }

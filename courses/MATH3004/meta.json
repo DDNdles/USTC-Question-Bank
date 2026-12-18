@@ -5,25 +5,25 @@
   "name_en": "Functional Analysis",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《泛函分析》（课号 MATH3004）结构化题库，收录 2016–2026 年19 套期中/期末真题（含 2016/2017 H 班期末与 2022 期末（uexam 版）H 班卷，172 题）、殷保群班《实变函数与泛函分析习题集》（68 题）及泛函分析习题课讲义与作业（53 题）共 293 题，其中 125 题附原卷或习题集参考解答（origin=official）、168 题由模型独立推导与证明。",
+  "description": "中国科学技术大学《泛函分析》（MATH3004）结构化题库，共 233 条。现有历年考试、课程讲义及习题保留；2025 秋刘聪文班期中新录 2 条，卷中其余问位在覆盖账对应旧题。",
   "stats": {
-    "total": 231,
+    "total": 233,
     "quarantined": 1,
     "taxonomy_nodes": 32,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 231
+      "ai": 233
     },
     "by_type": {
       "blank": 20,
-      "proof": 157,
+      "proof": 159,
       "single": 16,
       "solve": 38
     },
     "by_difficulty": {
       "1": 4,
-      "2": 56,
+      "2": 58,
       "3": 97,
       "4": 71,
       "5": 3
@@ -54,19 +54,26 @@
       "count": 104,
       "rights": "third_party_notes",
       "description": "殷保群班《实变函数与泛函分析习题集》（68 题）与泛函分析习题课讲义/作业（53 题）"
+    },
+    {
+      "id": "fa_2025f_mid_liu",
+      "count": 2,
+      "rights": "third_party_exam",
+      "description": "2025 秋泛函分析刘聪文班期中：6 道原题、14 个原列小问，新增 2 条（第 3、5 题），4 道原题复用。"
     }
   ],
   "known_notes": [
     "2024 秋期中、习题集及习题课讲义/作业部分共 125 题附原卷或课程参考解答（origin=official）；其余 18 套无标答真题及部分习题共 168 题由模型独立证明与推导（origin=ai）。",
     "2022 秋期末与 2022 秋期末（uexam 版，实为泛函分析(H) 001706.01 考试卷）为两套完全独立真题，无跨卷重复。",
-    "原 2022 秋期末（uexam 版）第五.2 题已对照原卷补全 $\\epsilon\\in(0,1/2]$ 条件并采用 Hahn–Banach 保范延拓给出精确 $2\\varepsilon$ 证明，2024 秋期末第 III.1.1 题已标注原卷 $\\mathrm{d}x$ 印刷笔误，全库已清零隔离（quarantined=0）。"
+    "原 2022 秋期末（uexam 版）第五.2 题已对照原卷补全 $\\epsilon\\in(0,1/2]$ 条件并采用 Hahn–Banach 保范延拓给出精确 $2\\varepsilon$ 证明，2024 秋期末第 III.1.1 题已标注原卷 $\\mathrm{d}x$ 印刷笔误，全库已清零隔离（quarantined=0）。",
+    "2025 秋刘聪文班泛函分析期中（班次和秋学期据课程索引）有 6 道原题、14 个原列小问。新录第 3、5 题；其余 4 道原题完整复用并逐项给出处，其中第 4(b) 保留题设仅为内积空间时的反例，并给出补足 Hilbert 条件的版本。"
   ],
   "files": {
     "questions": "courses/MATH3004/questions.jsonl",
     "taxonomy": "courses/MATH3004/taxonomy.json"
   },
   "sha256": {
-    "questions": "4e9dfa88ea1ea427bab9664dc8d8ff2e87161344b61f5cecfab63a62365d6afe",
+    "questions": "c84e81195cf8987f8cd3a7166fb8bdb35c09c2cced79e5d184c30f23b8e4b794",
     "taxonomy": "4a8db535ade8a181d40d629df514bd4b5c59774800ad486a8bad54cf0437686f"
   }
 }

@@ -147,3 +147,164 @@
 | Kortchemski 16份手写教师讲义 | 独立练习须后续逐页区分，未纳入。 |
 | CFMath 法语笔记 | 索引目录及6个正文页已读，未定位独立标号题；不将此结果外推至教师讲义。 |
 | [Nonnenmacher 课堂录像与 iPad 笔记](https://www.imo.universite-paris-saclay.fr/~stephane.nonnenmacher/enseign/USTC_2026.html) | 录像6个链接、笔记5份（索引另注明03-03笔记链接404，未收）；未按逐帧/页核，不计原题。 |
+
+### Davide Barilari《常微分方程》第1章：两个明列留题，pp.9、13
+
+[也西固定 001672 索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001672.json) 关联 [Igor Kortchemski 的科大中法班分析 IV 教师页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)；教师页 References 直链 [Davide Barilari 法文讲义](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf)。也西不是对这份 PDF 逐书许可或原卷认证。作者文件为法国 L3 数学 2017–2018 年材料，2018-03-06 版，578631 字节、72物理页，SHA-256 `68b64b618a02564b058d142d6837dc7acfd13d178fcadd149873e23e04dcff43`。这两页物理页码与印页码相同。文件公开可访问，未核实上游再分发许可，故在此只给数学条件的独立中文表达、推导以及原位，不转存原讲义、题文、图或答案。
+
+本片只覆盖第1章 §1.1 / §1.1.1 的两个未解、无编号的正式标记练习，共2个原位、2条新记录。以实际远端主库 `6b2860db742477b8fb76ee09c4551cf15e91d2f9` 的正常条目对账；未使用隔离题。
+
+| 原位 | 原目标与边界 | 覆盖 |
+|---|---|---|
+| [物理／印 p.9](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=9)，§1.1 不连续右端举例后 | 零初值的分段符号方程没有开区间经典解；保零点取值为1、方程前置负号与$t_0$/0的表述区别。 | `001672-barilari18-ch01-p09-no-solution`；时移与平方单调的右侧反证。 |
+| [物理／印 p.13](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=13)，§1.1.1 末 | 任意实初值、实立方根的存在与唯一；保接点及零/非零两种初值。 | `001672-barilari18-ch01-p13-cubic-root`；全局显式式与所有解型，旧平方根题只局部相似。 |
+
+- [物理／印 p.12](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=12) 的 (1.5) Taylor 明列 Exercice 但作者已在同页完成推导，不将它算作本片未解题。物理 pp.14、16、21 的正文留核另分账，不计入这两条。
+
+
+#### Barilari（2018-03-06）第 1 章后段：p.14、p.16、p.21
+
+[教师课程页托管讲义](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf)：Davide Barilari，*Équations différentielles*，L3 Math 2017/2018，2018-03-06 版；72 页、578631 字节，SHA-256 68b64b618a02564b058d142d6837dc7acfd13d178fcadd149873e23e04dcff43。下列页同时为 PDF 物理页与印刷页。该讲义不标校方原卷、考次或答卷，本批为 notes / third_party_notes。公开可读不是再分发许可；本片只给独立数学陈述、解及位置，不纳入 PDF、源图、法语题文、图形排版或原解。
+
+| 源位置 | 原作答目标 | 记录或处理 |
+| --- | --- | --- |
+| [p.14，§1.1.3，命题 1.7 的证明起首](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=14) | 校验一个标量 $n$ 阶方程改写为 $n$ 维一阶系统的向量场。作者已写出式子，留其验证给读者。 | 正文随文核验，以下给双向独立证明，不另计正式题。 |
+| [p.16，§1.2.1，命题 1.9 的证明末尾](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=16) | 两个开区间上的解在交叠上已一致，验证拼接后仍是解。命题在 p.15 陈述；共同初值推出交叠上一致的部分在 p.16 已证，未再设一个新问。 | 独立新增 001672-barilari18-ch01-p16-gluing。 |
+| [p.21，§1.2.4，式 (1.23) 后](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=21) | 证明指定自治场 $F(u,v)=(v,-u^3)$ 不满足 p.18 定理 1.13 的统一至多线性增长条件。 | 独立新增 001672-barilari18-ch01-p21-cubic-growth。与第 4 章的比较提示及相邻算式勘误见下，不另计正式题。 |
+
+**p.14 短证明。** 令 $n\ge1$。标量方程 $y^{(n)}=\phi(t,y,y',\ldots,y^{(n-1)})$ 在开域 $U\subset\mathbb R\times\mathbb R^n$ 上讨论。在原解的每个时刻取 $x_j=y^{(j-1)}$：当 $j<n$ 时 $x_j'=x_{j+1}$，末分量 $x_n'=\phi(t,x_1,\ldots,x_n)$，因此右端确是 $(x_2,\ldots,x_n,\phi(t,x))$。反之，若 $x$ 为此系统的 $C^1$ 解且 $(t,x(t))\in U$，令 $y=x_1$。前 $n-1$ 个方程逐次迫使 $x_j=y^{(j-1)}$；而 $x_n$ 可微使 $y\in C^n$，末方程正还原原式。初始导数 $y^{(j-1)}(t_0)$ 与 $x_j(t_0)$ 一一对应，两个问题的状态域条件也相同。若原 $\phi$ 对空间变量在所考察局部集合的 Lipschitz 常数为 $L$，位移向量前 $n-1$ 个分量由状态差的子向量构成，平方欧氏范数估计给右端常数 $\sqrt{1+L^2}$；这一估计作者已有，不另计。旧题 001101-exam-2024-m-10 的射击法使用二阶特化，并未证明任意 $n$ 的等价，本处不以它冒充完整复用。
+
+**p.21 比较及勘误。** 定理 1.13 给的是增长充分条件；本例不满足它，仍可由正能量 $E(u,v)=v^2/2+u^4/4$ 守恒和紧子水平集推出双向全局延拓。这也给第 4 章所说的 Lyapunov 式控制：能量在原点外严格正，沿流导数为零，故小初始能量使轨道留在任给的小邻域；非零初始能量不会衰减到原点，因此这里不推出渐近稳定。原页 (1.22) 的两项中第二项漏负号：由 $U'=-g$，该两项应为 $v\,g(u)-g(u)\,v$。若照 p.21 的积分估计同时控制两时间方向，应该使用 $\sqrt{2(c-c_0)}$ 的速度上界，并对位移用 $|t-t_0|\sqrt{2(c-c_0)}$；不能把正向积分的界直接沿用到负时间。以上是原例核查，不再生成新题。
+
+去重基线：真主 6b2860db742477b8fb76ee09c4551cf15e91d2f9，实读并扫描 149 个课程的 33834 条非隔离记录。001672-2023s-final-cours3 陈述局部存在唯一性，001672-2024s-final-ex3 和 001672-2023s-final-ex4a 讨论不同标量方程的最大解或有限端点；均未回答开区间重叠拼接步骤或本系统的增长反例，不作整题复用。
+
+本片 2 个显式留题（原未编号）2 条新增，另 1 个短随文核验归账；p.21 的比较/勘误不另外计入。批次与第 1 章前片合并，不单建批次。
+
+
+#### Barilari（2018-03-06）第 2–3 章：一处旧证专用，一处新增
+
+[教师课程页托管讲义](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf)：Davide Barilari，*Équations différentielles*，L3 Math 2017/2018；2018-03-06 版，72 页、578631 字节，SHA-256 68b64b618a02564b058d142d6837dc7acfd13d178fcadd149873e23e04dcff43。物理页与印刷页一致。第 2 章查物理 p.27–36，第 3 章查 p.37–52：各有一处独立的明确留题；已解示例、定理证明与邻近勘误不另计。资料不是校方试卷；公开访问不表示许可转发原件。本片仅有独立数学表述、解和来源索引，不存讲义原文、排版、图或原文件。
+
+| 源位置 | 原目标及处理 | 新题或旧证 |
+| --- | --- | --- |
+| [p.29，§2.2，命题 2.3 后的留题](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=29) | 给定 $x'=A(t)x$ 的一组解空间基，写成按列矩阵后证明其矩阵微分方程；紧邻的逐时可逆性一并证明。 | 001101-exam-2020-m-04 的逐列推导完整专用，辅以本页已证的逐时评价同构，全文见下。无新增记录、无空批次。 |
+| [p.36，§2.4.1，命题 2.11 及其后备注](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=36) | 改正齐次与非齐次的解集类型及 Wronskian 基判据。 | 附注，不是留题，不计原号。 |
+| [p.49 末留证，p.50 定理 3.9](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=49) | 同一原位：稳定正向趋零、不稳定反向趋零、中心双向的轨道上下界；另有稳定正向指数上界及反向指数下界，不稳定正向指数下界及反向指数上界。共三项刻画、四个估计。 | 新增 001672-barilari18-ch03-p49-asymptotic-subspaces；实域经共轭稳定的复谱分解限制回实，复域用 Jordan 块。 |
+| [p.50，定理 3.9 后的备注](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=50) | 字面把中心的 $M=0$ 与整个矩阵可对角化等同；逆向不成立。 | 原题解附纠正：全体中心轨道可取 $M=0$ 仅等价于中心限制半单；每个固定初值和整个中心空间的条件不可混。不是额外原题。 |
+
+**p.29 完整专用。** 设 $J$ 为时域区间，$A:J\to M_n(\mathbb R)$ 连续，且 $u_1,\ldots,u_n$ 是此齐次方程的解空间的一组基。定义 $W(t)$ 的第 $j$ 列为 $u_j(t)$。每一列是 $C^1$，按分量求导给 $(W'(t))_j=u_j'(t)=A(t)u_j(t)=(A(t)W(t))_j$，故在每个 $t\in J$ 上 $W'(t)=A(t)W(t)$，无须假设各时刻的 $A$ 互相交换。固定任意 $t_*\in J$；若 $W(t_*)c=0$，则 $u=\sum_j c_j u_j$ 是同一齐次系统的解，且 $u(t_*)=0$。全区间的线性初值唯一性推出 $u\equiv0$，由解空间基的独立性得 $c=0$，$n\times n$ 矩阵 $W(t_*)$ 因而可逆。这个论证也解释 p.29 命题 2.2–2.3 的逐时评价同构；不能只验一个时刻后就无理由断言其余时刻。真旧 001101-exam-2020-m-04 在数值常系数例的解中实际逐列验出 $\Phi'=A\Phi$；此处明确把相同的列运算专用于任意连续 $A(t)$，并补写唯一性，不宣称两道题的题面相同。兼参 001101-hw3-15：其题给变系数矩阵方程，不能用其假设取代本题的证明。
+
+**p.36 仿射勘误。** 把标量方程写作 $L y=\beta$，$L$ 为给定的线性 $n$ 阶算子。设 $y_p$ 是任一特解，则全部解为 $y_p+\ker L$：两个特解之差满足齐次式，反向加任何齐次解仍满足原式。齐次核由连续系数全区间初值唯一存在性是一份 $n$ 维向量空间。若 $\beta\not\equiv0$，原解集不含零，是 $n$ 维仿射空间；若 $\beta\equiv0$ 才是该向量空间本身。对非齐次式要选 $n+1$ 个解 $y_p,y_1,\dots,y_n$ 作仿射基，等价于对齐次差值 $y_j-y_p$ 应用 Wronskian 可逆判据，不是对 $n$ 个未平移的非齐次解应用向量基判据。
+
+**p.49–50 量词核查。** 四条指数估计在固定 $\alpha$ 后可选统一常数；中心下界是对每个固定初值，并不声称中心指数矩阵的最小伸长率对大时间有统一正下界。二阶中心幂零块的指数 $\begin{pmatrix}1&t\\0&1\end{pmatrix}$ 把随时间变化的单位向量 $(-t,1)/\sqrt{1+t^2}$ 送到范数趋零的向量，不妨碍每条固定非零轨道的下界。无非零实部时两个指数空间皆为零。p.50 的备注只在中心限制可对角化（在复数域）时才可对所有中心轨道取 $M=0$；$[0]\oplus J_2(-1)$ 是整矩阵不可对角化的反例。有限维范数等价，故刻画及估计不依赖所选范数。
+
+去重基线：真主 0a4c0057cb118cdfeef700e731ddda232ec06151 的 149 课程、33835 条非隔离记录。001672-2023s-review-14 确有线性化中左谱衰减及临界反例，001101-exam-2020-m-04 确求一个含正负实部与 Jordan 链的基解矩阵；均未给定任意维的三类初值双向刻画与四个带速率估计。第 3 章因此保留一条新记录，不以同主题旧题冒充完整覆盖。
+
+### Barilari 第4章：保守力非双曲与二次 Lyapunov 核验
+
+[001672 也西固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001672.json) 关联 [Igor Kortchemski 中法班分析 IV 公开课程页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)，教师页参考文献直链 [Davide Barilari 讲义](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf)。实际核对 2018-03-06 法文版，72 页、578631 B，SHA-256 `68b64b618a02564b058d142d6837dc7acfd13d178fcadd149873e23e04dcff43`。第4章为物理／印 pp.53–72；本片目标均在 §4.5.3。讲义无确证再分发许可，仅独立表达数学条件、证明与来源位置，不转载原文、图、PDF 或解答，不列作科大真题。
+
+正式标记留题 1 个，新记录 1 条。p.71 两个“为什么”和 p.72 一个二次型验证为 3 个正文核验，均完整作答但不增正式题数。章4其余处未发现另有这样的直接待证指令；p.57的导入设问随后已由作者处理。真远端主基线 `0a4c0057cb118cdfeef700e731ddda232ec06151` 的 33,835 条正常记录查重，未取隔离条目。
+
+| 原位 | 目标与严格边界 | 覆盖 |
+|---|---|---|
+| [物理／印 p.70](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=70)，§4.5.3(b) 保守力例末第二条备注 | 证明严格局部势能极小的保守系统平衡非双曲；允许 Hessian 只是半正定，不能改成不稳定。 | `001672-barilari18-ch04-p70-nonhyperbolic`。用 Hessian 谱分解把相空间 Jacobian 拆成 $2\times2$ 块；旧教材中单具体势或一般稳定定理不是同题。 |
+
+#### 随文核验 1：二次型的指数衰减
+
+[物理／印 p.71](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=71)，定理 4.13 的 (ii)⇒(i)，第一个“为什么”。设 $L(x)=x^{\mathsf T}Px$，$P=P^{\mathsf T}>0$，$A^{\mathsf T}P+PA=-Q$，$Q=Q^{\mathsf T}>0$。沿 $\dot x=Ax$，
+$$\frac{d}{dt}L(x(t))=x^{\mathsf T}(A^{\mathsf T}P+PA)x=-x^{\mathsf T}Qx\le-\beta L(x),\qquad\beta=\frac{\lambda_{\min}(Q)}{\lambda_{\max}(P)}>0.$$
+
+乘积分因子可见 $\frac d{dt}\big(e^{\beta t}L(x(t))\big)\le0$，故 $L(x(t))\le e^{-\beta t}L(x(0))$。无需除以 $L$，零解也适用。源页中间印有 $2x^{\mathsf T}APx$；一般正确合并为 $2x^{\mathsf T}PAx$（也等于 $2x^{\mathsf T}A^{\mathsf T}Px$），所以直接保对称和写法。由于 $\lambda_{\min}(P)\lVert x\rVert^2\le L(x)\le \lambda_{\max}(P)\lVert x\rVert^2$，该估计还给出实线性流的指数衰减。
+
+#### 随文核验 2：积分极限是矩阵方程的平衡
+
+[物理／印 p.71](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=71)，定理 4.13 的 (i)⇒(iii)，第二个“为什么”。对 Hurwitz 矩阵 $A$，令 $P(t)=\int_0^t e^{sA^{\mathsf T}}Qe^{sA}\,ds$，$P=\lim_{t\to\infty}P(t)$。计算被积式的导数并积分，得到
+
+$$A^{\mathsf T}P(t)+P(t)A=e^{tA^{\mathsf T}}Qe^{tA}-Q.$$
+
+因为 $A$ 的特征值实部严格为负，矩阵指数衰减到零，所以右边趋于 $-Q$。左边由矩阵运算连续性趋于 $A^{\mathsf T}P+PA$，故 $A^{\mathsf T}P+PA+Q=0$，即矩阵微分方程的平衡。这里不使用不成立的普遍推断“函数收敛就必有导数趋零”。
+
+#### 随文核验 3：二次型是线性化方程的严格 Lyapunov 函数
+
+[物理／印 p.72](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=72)，§4.5.3(e) 开头的“请验证”（$P$ 的构造见 p.71）。令 $A=Df(0)$（原平衡已平移到零），取满足 $A^{\mathsf T}P+PA=-I_n$ 的实对称正定矩阵 $P$。则 $L(y)=y^{\mathsf T}Py$ 在零点为零，非零处为正。沿线性化方程 $\dot y=Ay$，有 $\dot L(y)=y^{\mathsf T}(A^{\mathsf T}P+PA)y=-\lVert y\rVert^2<0$（$y\ne0$）。这就核验该处明列的线性严格 Lyapunov 性质；后续非线性余项与局部稳定性是原文已讲解的背景，不另列原号。
+
+## Barilari 第 1–4 章明确练习覆盖汇总
+
+按固定 72 页的 2018-03-06 作者参考讲义逐页核对。第 1 章 p.9、13、16、21 四处，第 2 章 p.29 一处，第 3 章 pp.49–50 一处，第 4 章 p.70 一处，共 7 个明确未解原位：6 个新条目及 1 个完整复用；额外明确随文核验单列。原书已完整演算的例题与普通正文命题未另造题。来源与版权说明见 NOTICE。
+
+### Le Gall 2006 第一部分 pp.7–88：八个显式留题（1新，7完整专用）
+
+[也西固定课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001672.json)关联 [Igor Kortchemski 教师主页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)；其 [Le Gall 参考讲义](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf) 和[作者版](https://www.imo.universite-paris-saclay.fr/~jean-francois.le-gall/IPPA2.pdf) 同为 248 页、1,451,378 字节，SHA-256 5f4cf8b2b8f31dc427746300aff4aaec6592cb300635c72eef8e7e131e7bc189。公开可读不等于可再发，不转存源 PDF、题文、图或答案。去重基于真主正常题 ff63f855bf6569c3b40dcddb21d04d1a1abcaceb。
+
+| 本版物理／印页 | 实际留题 | 新行／旧证专用 |
+|---|---|---|
+| [p.10](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=10) §1.1 第一处 | 实轴 Borel：三种开族、各自的闭版。 | 完整专用 001672-lecture24-2-05：有理端点开左射线向上取并得到任意实端点开左射线，向右递降取交得到闭左射线，再取差得到开区间；有理开区间是可数基。反用 $(-\infty,a)=\bigcup_{q<a,\ q\in\mathbb Q}(-\infty,q]$，实端或有理端的闭左射线族也生成；有界闭区间则由从内缩的 $[a+1/n,b-1/n]$（去掉空项）取并得到开区间。六种族自身都由 Borel 集组成，故各生成相同的 Borel $\sigma$ 代数。 |
+| [p.10](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=10) §1.1 第二处 | 平面 Borel 等于两个实轴 Borel 的乘积。 | 完整专用 MATH3002-wang18s-pset8-1-q04 (2)，两因子维数均为 1：平面开集由可数个有理开矩形并成，故属于乘积 $\sigma$ 代数；任意 Borel 矩形是两个连续坐标投影的 Borel 原像之交，故反向也成立。 |
+| [p.28](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=28) §2.3 | 无点原子测度下，求正部核参数积分的导数。 | 完整专用 001672-lecture24-3-33 (c)：$\varphi,x\varphi\in L^1(\mu)$ 保参数积分 $F(u)=\int (u-x)_+\varphi(x)\,d\mu(x)$ 适定，由 $\lvert u\rvert+\lvert x\rvert$ 乘 $\lvert\varphi(x)\rvert$ 控制。正部函数 1-Lipschitz，乘了 $\varphi$ 的差商被 $\lvert\varphi\rvert$ 支配；在 $x\ne u$ 趋于 $\mathbf1_{x<u}\varphi(x)$。支配收敛且 $\mu(\{u\})=0$，得 $F'(u)=\int_{(-\infty,u]}\varphi\,d\mu$；无需总测度有限。 |
+| [p.34](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=34) §3.2 定理 3.2.2(iii) | 有限开盒覆盖闭盒的初等体积界。 | 新增 001672-legall06-p034-finite-box-cover，将各轴端点统一切格，用乘积分配律计初等体积后逐格归属。近旧 MATH3002-wang18s-lec17-rectangle-premeasure 虽有共同网格，但从给定分量可加性出发；001672-2024s-mid-ex3 (5) 只办一维二进半开区间，MATH3002-wang18s-pset2-1-q01 仅调用下界；均不代独立的任意维闭／开盒几何证明。 |
+| [p.45](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=45) §4.1 | Hölder 取等条件，含零函数。 | 完整专用 001672-lecture24-5-04。若一方范数为0，自动取等，取该方系数1另方0。两范数为正时设 $F=\lvert f\rvert/\lVert f\rVert_p,G=\lvert g\rvert/\lVert g\rVert_q$。Young 差 $F^p/p+G^q/q-FG$ 非负，其积分为零等价于 $F^p=G^q$ 几乎处处，恢复为 $\alpha\lvert f\rvert^p=\beta\lvert g\rvert^q$，$\alpha,\beta\ge0$ 不全零；反向两正范数迫两系数正，再积分恢复归一等式。原问为 $\int\lvert fg\rvert$，无相位假设。 |
+| [p.46](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=46) §4.1 | 有限测度上 $L^p$ 范数趋于本质上确界。 | 完整专用 001672-lecture24-5-07：零测度直接。令 $M=\lVert f\rVert_\infty$，若有限，上界为 $M\mu(E)^{1/p}$。每个 $0<a<M$ 有 $\mu(\{\lvert f\rvert>a\})>0$，给下界 $a\mu(\{\lvert f\rvert>a\})^{1/p}$；先 $p\to\infty$ 再 $a\uparrow M$。$M=0$ 由上界处理，$M=\infty$ 时任意大的阈值都给同法下界。无需概率归一或范数随 $p$ 单调。 |
+| [p.48](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=48) §4.2 | 有限测度、几乎处处收敛和一致更高阶积分控制推出 $L^p$ 收敛。 | 完整专用 001672-lecture24-5-15-proof：Fatou 给 $f\in L^r$，故 $g_n=\lvert f_n-f\rvert$ 的 $r$ 阶积分一致有界。对固定 $K>0$，$g_n^p\wedge K^p$ 在有限测度上由支配收敛积分趋零；超过 $K$ 的尾积分至多 $K^{p-r}\sup_n\int g_n^r$，先取 $n$ 极限再令 $K\to\infty$，涵盖原题 $1\le p<r$。旧条另外的端点反例不混算。 |
+| [p.81](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=81) §7.1 Proposition 7.1.1 后 | 奇异仿射像落在超平面并为零测。 | 完整专用 MATH3002-wang18s-pset7-2-q03。对 $f(x)=Mx+b$ 取 $a\ne0$ 满足 $M^\mathsf T a=0$，像满足 $a^\mathsf T f(x)=a^\mathsf T b$。沿 $a$ 的一处非零系数对应坐标，仿射超平面的每个截面至多一点，Tonelli 得其零测，任意子集仍为 Lebesgue 零测。不借待证的可逆换元。 |
+
+### Le Gall 2006 第二部分 pp.89–160：p.97、102、113（其余两处另片）
+
+[也西固定课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001672.json)关联 [Igor Kortchemski 教师主页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)；其 [Le Gall 参考讲义](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf) 和[作者版](https://www.imo.universite-paris-saclay.fr/~jean-francois.le-gall/IPPA2.pdf) 同为 248 页、1,451,378 字节，SHA-256 5f4cf8b2b8f31dc427746300aff4aaec6592cb300635c72eef8e7e131e7bc189。公开可读不等于可再发，不转存源 PDF、题文、图或答案。去重基于真主正常题 ff63f855bf6569c3b40dcddb21d04d1a1abcaceb。
+
+| 本版物理／印页 | 实际留题 | 新行／旧证专用 |
+|---|---|---|
+| [p.97](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=97) §8.1.4 | Bertrand 第三种取弦法：沿半径均匀选弦的中点。 | 完整专用 001672-lecture24-8-10。单位圆里 $D\sim U[0,1]$，弦长 $L=2\sqrt{1-D^2}$，方向不影响长度。$0\le \ell\le2$ 的分布函数是 $1-\sqrt{1-\ell^2/4}$，区间外续成0、1；内段密度 $\ell/(4\sqrt{1-\ell^2/4})$。$\mathbb E L=\int_0^1 2\sqrt{1-d^2}\,dd=\pi/2$；$L>\sqrt3$ 等价于 $D<1/2$，概率 $1/2$，端点无质量；不是圆盘面积均匀。 |
+| [p.102](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=102) §8.2.1 | 确定性矩形矩阵作用下的协方差。 | 完整专用 001672-lecture24-8-17。对 $A\in\mathbb R^{n\times d}$、二阶可积的 $X$，令 $Y=AX$。先中心化得 $Y-\mathbb E Y=A(X-\mathbb E X)$，取外积再逐项取期望，得 $K_Y=A K_XA^\mathsf T$。无须 $A$ 方阵、可逆或 $X$ 各分量独立。 |
+| [p.113](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=113) §9.2，推论9.2.3前 | 实随机变量独立于自身必为几乎处处常数。 | 新增 001672-legall06-p113-self-independent：事件自独立给阈值概率仅0或1；两端概率连续性质保证有限分界，再用有理阈值的两个可数并排除分界两侧。STAT2002-exam-2012f-f-02 只有事件步骤；STAT2002-exam-2020f-m-recovered-I03 的附近反例不含此结论。 |
+
+
+#### Le Gall（2006 年 9 月）Part II：p.141 中心高斯向量
+
+Jean-François Le Gall，*Intégration, Probabilités et Processus Aléatoires*，[课程页托管 PDF](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf)，2006 年 9 月，248 页、1,451,378 字节，SHA-256 5f4cf8b2b8f31dc427746300aff4aaec6592cb300635c72eef8e7e131e7bc189。此片限以下原位置，不表示卷内其余 Part II 页已完成。本资料为讲义，不是校方试题。公开可读不等于获准转发；本片仅保独立数学重述、解与定位，不转 PDF、源图、法语题面或排版。
+
+| 源位置 | 原题作答目标 | 处理 |
+| --- | --- | --- |
+| [p.141，§10.4.3，命题 10.4.3 及其备注后的无编号练习](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=141) | 仅中心高斯向量：若存在全维 Lebesgue 密度则协方差非退化；若协方差非退化则有该密度；计算密度。 | 001672-legall06-p141-gaussian-density 新增一条；物理/印刷同 p.141。前面已证的中心高斯存在性及紧邻非中心定义不新编原题。 |
+
+去重：真主 ff63f855bf6569c3b40dcddb21d04d1a1abcaceb，149 课程、33841 条非隔离记录。MATH3007-exam-2023-m-07(1) 实证方差为零导致线性组合常值，对中心向量取常值零；MATH3002-wang18s-pset7-2-q03 实证超平面切片零测及线性换元因子；006125-notes-l07-05 使用同一高斯公式求熵而未证明其存在与退化方向。题中正定方向还须从独立标准正态经协方差方根构造得到同特征函数，再换元明确给式，因此不把这些局部旧证当成全问重复。双向判别和公式保留为同一原题，不拆成三条。
+
+#### Le Gall（2006 年 9 月）Part II：p.154 联合密度下依赖两变量的条件期望
+
+本原位使用上面同一份教师托管 248 页讲义及相同 SHA-256。不把 Part II 其他章节的可读范围默认为已入库。
+
+| 源位置 | 原目标 | 处理 |
+| --- | --- | --- |
+| [p.154，§11.4.2，命题 11.4.1 后无编号练习](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=154) | 在已有联合密度与给定条件概率核的条件下，把积分公式推广到同时依赖 $X,Y$ 的任意非负 Borel 函数。 | 001672-legall06-p154-conditional-kernel 新增一条，物理/印刷 p.154。p.153–154 的正文已经处理 $h(X)$，不把它重立为另一原题；§11.4.3 的高斯条件化从同页下半才开始，非本题。 |
+
+完整原目标中，参数积分的可测性、以 $\{Y\in D\}$ 检验条件期望、零或无穷的边缘切片、非负积分允许无穷，均在独立解中列出。真主 ff63f855bf6569c3b40dcddb21d04d1a1abcaceb 的 149 课程、33841 条非隔离记录中，MATH3007-exam-2016s-f-01 和 STAT2002-exam-2003s-f-02 是具体模型的条件密度/期望计算；没有给任意非负二元 $h(x,y)$ 的一般条件核恒等，因此只作近例，不当完整复用。
+
+本片 p.141、p.154 共两处、两条实际新增；p.141 的原题与解保持冻结版本，只统一两条的 Part II 批号为 analyse4_legall_2006_part02。Part II 前段 p.113 的核对不纳入本片计数。
+
+
+#### Le Gall（2006 年 9 月）Part III：p.161–248 原位覆盖
+
+Jean-François Le Gall，*Intégration, Probabilités et Processus Aléatoires*，[教师页托管 PDF](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf)，2006 年 9 月，248 页、1,451,378 字节，SHA-256 5f4cf8b2b8f31dc427746300aff4aaec6592cb300635c72eef8e7e131e7bc189。逐页查 Part III：p.161–162 为分部页，章 12 p.163–190 无独立编号练习或措辞明确的留题；章 13 p.191–218 两处，章 14 p.219–246 两处；p.247–248 是书目。正文已自解的例题、证明中的一般过渡和纯背景评论不计。例如 p.236 提出的边界连续性问题在 p.239 的定理 14.6.6 继续证明，并非留给读者的额外题。四处皆未编号，物理与印刷页相同。资料为讲义参考，不是考试；只留独立数学解与定位，不转原文、图、排版或 PDF。
+
+| 源位置 | 实际留题 | 处理 |
+| --- | --- | --- |
+| [p.211，§13.5 例尾、§13.6 前](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=211) | 同一反射半轴链，证明 $p=1/2$ 零常返、$p>1/2$ 暂留；$p<1/2$ 正常返在正文已证。 | 完整专用真旧 017144-exam-2019f-f-01 的对称游走零常返、017129-exam-2022-f-01(1) 的同反射链、017144-drill-bkt-14 的首达边界递推。两分支仍逐一写证。 |
+| [p.212，§13.6，引理 13.6.3 证明中](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=212) | 过去各游程的累计和 $Z_j(f)$（$j<k$）对 $\mathcal F_{T_k}$ 可测。 | 明示随文验证，下给完整截断证明，不另开题。引理其余独立同分布论证作者已给。 |
+| [p.242，§14.7，定理 14.7.1 证明中](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=242) | 与已知停时 $H$ 比较，验证 $F\mathbf1_{\{s<H\}}$ 对确定时刻的 $\mathcal F_s$ 可测。 | 明示随文验证，下给完整证明；不停在“乘积可测”的省略说法。 |
+| [p.243，§14.7，命题 14.7.3 后备注](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=243) | 一维 Brownian 运动从 $a<x<b$ 出发，证明先撞 $a$ 而非 $b$ 的概率为 $(b-x)/(b-a)$。 | MATH3006-2016-final-02(2–4) 为同一退出问题的完整真旧证，旧卷问先到上端；此处取互补，并保原提示的一维 Dirichlet 解法。 |
+
+**p.211：反射链的阈值。** 从 $0$ 必走到 $1$；在 $j\ge1$ 向右概率 $p$，向左概率 $q=1-p$，其中 $0<p<1$，故不可约。在 $0<j<N$ 先讨论杀在两端的过程。每一段 $N$ 步内有至少 $q^N>0$ 的均匀概率沿左步抵达边界，故吸收几乎必然且时间可积。令 $h_N(j)=\mathbb P_j(\tau_0<\tau_N)$。旧 017144-drill-bkt-14 正是同一边界递推：$h_N(j)=p\,h_N(j+1)+q\,h_N(j-1)$ 且 $h_N(0)=1,h_N(N)=0$。由边界固定两个系数，无偏时 $h_N(j)=1-j/N$；当 $p>1/2$ 时取 $r=q/p$，有 $h_N(j)=(r^j-r^N)/(1-r^N)$。从 $j=1$ 令 $N\to\infty$，事件 $\{\tau_0<\tau_N\}$ 递增到 $\{\tau_0<\infty\}$（有限次行走先到 $0$ 时此前经过的最大状态有限）。所以从 $0$ 的回返概率在后一情形为 $r<1$，整个类暂留；公平情形回返概率为一。公平时退出平均时间 $m_j$ 满足 $m_0=m_N=0$ 和 $m_j=1+(m_{j-1}+m_{j+1})/2$，解为 $j(N-j)$：代入即可验证，差是端点都为零的线性序列，故唯一。因此从 $1$ 到 $0$ 的平均时间 $\mathbb E_1\tau_0\ge m_1=N-1$ 对每个 $N$ 成立，平均回返无限，整个类零常返。对称情形也可用整数对称游走取绝对值，转移及从零首次回返时刻不变，对应旧 017144-exam-2019f-f-01 的真零常返证明；017129-exam-2022-f-01(1) 也实际使用同一个反射边界而非吸收或自环边界。
+
+**p.212：已完成游程的可测性。** 在该反复回返的不可约链中，$T_j$ 为第 $j$ 次回返停时（$T_0=0$，各次几乎必然有限），$Z_j(f)=\sum_{m=T_j}^{T_{j+1}-1}f(X_m)$。固定 $j<k$ 和确定整数 $n\ge0$。截断量
+$$S_{j,n}=\sum_{0\le m<n}\mathbf1_{\{T_j\le m<T_{j+1}\}} f(X_m)$$
+是 $\mathcal F_n$ 可测：各停时事件和 $X_m$ 都在 $\mathcal F_m$ 下可测，可取未落区间的项为零。在 $\{T_k\le n\}$ 上有 $T_{j+1}\le n$，因此 $S_{j,n}=Z_j(f)$。对每个 Borel 集合 $D$，$\{Z_j(f)\in D\}\cap\{T_k\le n\}=\{S_{j,n}\in D\}\cap\{T_k\le n\}\in\mathcal F_n$，这正是 $\mathcal F_{T_k}$ 可测性的判据；无须先证明游程独立，也不能把随机截断当作确定时刻。
+
+**p.242：停时事件乘积。** 在证明所在位置，$H$ 已是从开集退出的停时。因此对于确定的 $s\ge0$，$\{s<H\}$ 是 $\{H\le s\}$ 的补集，属于 $\mathcal F_s$。其示性函数和题设的有界 $\mathcal F_s$ 可测随机变量 $F$ 都在同一个 σ 代数下可测；实数乘法可测，故乘积也 $\mathcal F_s$ 可测。这里既不要求 $F$ 与退出独立，也没有把严格不等号换掉。
+
+**p.243：一维两端先达。** 令 $\tau=\tau_a\wedge\tau_b$。真旧 MATH3006-2016-final-02(2–4) 已证：从区间内任何起点，单位时间正态增量的绝对值超过 $b-a$ 时必然在这段时间已退出，概率有统一正下界；迭代得 $\tau$ 几乎必然有限。连续路径保证 $B_\tau$ 只能是 $a$ 或 $b$，且二者的先达事件无交叠；停止过程留在闭区间 $[a,b]$，是有界鞅，故 $\mathbb E_x B_\tau=x$。若 $w$ 为先达下端的概率，$x=aw+b(1-w)$，即 $w=(b-x)/(b-a)$。按原提示的同型 Dirichlet 方法也可直接找一维调和函数：$h''=0,\ h(a)=1,\ h(b)=0$，唯一解 $h(x)=(b-x)/(b-a)$；退出期望 $\mathbb E_x h(B_\tau)$ 等于 $h(x)$，因为 $h$ 仿射而上述停止过程有界，边值恰指示先达下端。
+
+真主基线 ff63f855bf6569c3b40dcddb21d04d1a1abcaceb。Part III 共四处明确留题：p.211 与 p.243 两处旧证完整回答，p.212 与 p.242 两处证明内可测性验证完整归账；按原动作计 p.211 两项、其余各一项。零新题，不新增空批次。
+
+## Le Gall（2006）全书明确练习覆盖汇总
+
+固定 248 页 PDF，教师页和作者发布的同一 SHA-256 只计一份。共 17 处明确待答位置（第一部分 8、第二部分 5、第三部分 4）：4 个新条目、11 处完整复用既有证明、2 处自足随文验证（p.212、242；不新造题行）。这些位置通常没有正式题号，按物理页追溯，未把已完成例题计入。第三部分 p.211 的两个分支是同一位置。

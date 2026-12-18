@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《数学分析(B3)》（课号 MATH1008）结构化题库，收录 2016–2025 年12 套 B3 期中/期末真题（171 题）、2026 小测（4 题）及《数学分析(B)历年真题汇编》13 套试卷（95 题）共 270 题，覆盖 14 个二级知识点，其中 102 题附原卷参考答案（origin=official）、168 题由模型独立求解。",
   "stats": {
     "total": 270,
-    "quarantined": 0,
+    "quarantined": 3,
     "taxonomy_nodes": 24,
     "by_origin": {
       "official": 102,
@@ -73,7 +73,7 @@
     "taxonomy": "courses/MATH1008/taxonomy.json"
   },
   "sha256": {
-    "questions": "d9658cca5aa6277d62aa55d007c6c59ef23d34a37aa3eed3ad9b196d6a12f395",
+    "questions": "f87989be38afdd084107b011b1f91933b4424f07035c116eac7a173e5116464b",
     "taxonomy": "424f36e7a67e502a3290d925259e6047ab7758b124c7c0b5f3d1c30ef41a6130"
   }
 }

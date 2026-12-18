@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《传感器原理与技术》（课号 010196）结构化题库，收录 3 套扫描版期末真题（卷一~卷三）与2021–2022 回忆卷（61 题）、贾伯年《传感器技术（第三版）》习题答案（70 题）以及作业汇总、复习思考题与自测题（89 题）共 220 题，其中 217 题附原卷或教材参考解答（origin=official）、3 题由模型独立求解与说明。",
   "stats": {
     "total": 220,
-    "quarantined": 2,
+    "quarantined": 4,
     "taxonomy_nodes": 46,
     "by_origin": {
       "official": 217,
@@ -62,7 +62,7 @@
     "taxonomy": "courses/010196/taxonomy.json"
   },
   "sha256": {
-    "questions": "c7300f0da53df93a7e79693a4809ce691b476a60f064fe390ffe1b876575fe84",
+    "questions": "835deff317d53e7b639a71ae2e769fa2ba495a916df210865220be027b43dfaa",
     "taxonomy": "1f68a1981e020d3df1647919deac16be971874ccbee1a8f8002beea17ba07611"
   }
 }

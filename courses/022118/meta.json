@@ -5,27 +5,29 @@
   "name_en": "Solid State Physics B",
   "department": "物理学院",
   "category": "professional",
-  "description": "固体物理 B 期末学生回忆和 A/B 共享讲义中的数学练习，分别归档。",
+  "description": "固体物理 B 期中、期末学生回忆和 A/B 共享讲义中的数学练习，分别归档。",
   "stats": {
-    "total": 34,
+    "total": 45,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 34
+      "ai": 45
     },
     "by_type": {
-      "solve": 34
+      "proof": 1,
+      "solve": 44
     },
     "by_difficulty": {
       "1": 3,
       "2": 9,
-      "3": 19,
+      "3": 30,
       "4": 3,
       "5": 0
     },
     "exam_years": [
+      2024,
       2026
     ]
   },
@@ -41,6 +43,18 @@
       "rights": "third_party_notes",
       "description": "也西老师目录直属习题及少量显式思考题的独立数学补解；不是 B 独占作业或考试。共同解见覆盖表。不转载题文、图、讲义及教材。",
       "count": 15
+    },
+    {
+      "id": "ssb2024s_mid_recall",
+      "count": 5,
+      "rights": "third_party_exam",
+      "description": "2024 春期中公开学生回忆，非正式试卷。8 个回忆编号逐项记账：5 条独立重述与新解、1 处完全复用、2 处只有书中题号而暂不能核题；同帖期末不属本批。"
+    },
+    {
+      "id": "ssb2024s_final_recall",
+      "count": 6,
+      "rights": "third_party_exam",
+      "description": "2024 春期末公开学生回忆，非正式试卷。8 个大号、9 个可定位题位逐一对账，新增 6 条；完整复用或条件推导及未记清的原位见覆盖账。"
     }
   ],
   "known_notes": [
@@ -53,7 +67,7 @@
     "taxonomy": "courses/022118/taxonomy.json"
   },
   "sha256": {
-    "questions": "b072c7520b09767d2f7a2787606026b87bf8b9c5668c102f4725669bc55df1ac",
+    "questions": "9726b4bd59cdfd7644dfa74ccca713db27a81cb39bbc7cc47f30f1e550f851e2",
     "taxonomy": "e031f379f360e616941c409044debe30b4377e5d4690368b658a0fca949b34ea"
   }
 }

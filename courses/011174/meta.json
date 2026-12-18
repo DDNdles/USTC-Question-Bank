@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《操作系统原理与设计》（课号 011174，含 H 班卷）结构化题库，收录 2017–2026 春 11 套期中/期末真题与 2022 春小测（250 题）、五次作业答案与课程作业（60 题）以及陈香兰班复习、os-review、进程/内存专题与 H 班笔记（116 题）共 426 题，其中 242 题附原卷/作业参考解答（origin=official）、184 题由模型独立求解与验证。",
   "stats": {
     "total": 426,
-    "quarantined": 13,
+    "quarantined": 20,
     "taxonomy_nodes": 35,
     "by_origin": {
       "official": 242,
@@ -69,7 +69,7 @@
     "taxonomy": "courses/011174/taxonomy.json"
   },
   "sha256": {
-    "questions": "32bc1ea218051834c8e3e619d87fe66be4321f5e8bb469023c515ddaed730600",
+    "questions": "615daa53d6d6b8636be9800411f4f148589a2fef0a316537960353ddf66fae79",
     "taxonomy": "bc90a1e885795810d64fc2b235ced75455d4bfeccc25dfa858dc3f538591594b"
   }
 }

@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《代数结构》（课号 011103）结构化题库，收录 2017–2026 年10 套期中/期末与小测真题（含 2018 春、2019 徐宏力班、2020 小测、2020–2023 期末及 2026 春试卷，去重后共 120 题），覆盖 14 个二级知识点，全库题解由模型独立完成严密证明与计算并经符号核验（origin=ai）。",
   "stats": {
     "total": 120,
-    "quarantined": 3,
+    "quarantined": 4,
     "taxonomy_nodes": 24,
     "by_origin": {
       "official": 0,
@@ -54,7 +54,7 @@
     "taxonomy": "courses/011103/taxonomy.json"
   },
   "sha256": {
-    "questions": "64b04fdf14f8ae827b9bc5d48a301b2e4b29069f642859ce082bf9764f33edc1",
+    "questions": "4f762d05aca4a802c80efdf5ab9d49a2a10535a5be16aa5c8c9e30701d128442",
     "taxonomy": "32b9b6462ed5efbc3192b7bb859f33744473ece48738f3b273fdfe4a701a71c3"
   }
 }

@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《计算系统概论A》（课号 CS1002A）结构化题库，收录 2020–2024 学年四套 ICS 期中真题（82 题）、2025 秋期中回忆版（15 题）、ICS / LCS-2021 课程作业与实验（193 题）、复习笔记与重点（35 题）及教材课后题解答（26 题）共 351 题。",
   "stats": {
     "total": 351,
-    "quarantined": 0,
+    "quarantined": 1,
     "taxonomy_nodes": 24,
     "by_origin": {
       "official": 136,
@@ -84,7 +84,7 @@
     "taxonomy": "courses/CS1002A/taxonomy.json"
   },
   "sha256": {
-    "questions": "d21dc8d6a8c4938239417d59c51c009d8d8cd1b1f4c5ed80498db24fb567f996",
+    "questions": "b2fe809b8272599bba0e9e9e347bd32837c954804eeae5bf0103933b13587a13",
     "taxonomy": "fefae4e8fb1e8aa91b666663c238b981c99627ccc118acce919fef95afb6cf67"
   }
 }

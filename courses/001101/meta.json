@@ -5,26 +5,26 @@
   "name_en": "Ordinary Differential Equations",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《常微分方程》（课号 001101）结构化题库，收录 2016–2026 年7 套《常微分方程、偏微分方程》期中/期末/小测真题（69 题）及 2026 秋章俊彦班第 1–5 次课程作业（72 题）共 141 题，覆盖 28 个二级知识点，其中 77 题附官方解答（origin=official）、64 题由模型独立求解。",
+  "description": "中国科学技术大学《常微分方程》（课号 001101）题库。现有 145 条：既有期中、期末及小测 65 条，2026 秋章俊彦班课程作业 72 条，2026 秋 11 月 15 日两班统考期末补录 8 条（4 个公共题位和 4 个班别题位）。新增批次由参考解答册核对题位，解答独立推导。",
   "stats": {
-    "total": 137,
+    "total": 145,
     "quarantined": 0,
     "taxonomy_nodes": 36,
     "by_origin": {
       "official": 77,
       "community": 0,
-      "ai": 60
+      "ai": 68
     },
     "by_type": {
-      "proof": 69,
-      "solve": 68
+      "proof": 71,
+      "solve": 74
     },
     "by_difficulty": {
       "1": 0,
       "2": 0,
-      "3": 39,
-      "4": 66,
-      "5": 32
+      "3": 42,
+      "4": 68,
+      "5": 35
     },
     "exam_years": [
       2016,
@@ -47,18 +47,25 @@
       "count": 72,
       "rights": "third_party_notes",
       "description": "2026 秋常微分方程（章俊彦班）第 1–5 次课程作业（72 题）"
+    },
+    {
+      "id": "ode_2026f_joint_final",
+      "count": 8,
+      "rights": "third_party_exam",
+      "description": "2026-11-15 常微分方程两班统考期末：参考解答册中的 8 个原题块、20 个明示问位；独立重述与独立解答"
     }
   ],
   "known_notes": [
     "2026 秋常微分方程（章俊彦班）第 1、2、4、5 次作业（含官方解答）及 2025 期中/期末、2026 小测共 77 题标记为 origin=official；作业 3 与 2016–2024 期中真题共 64 题由模型独立求解（origin=ai）。",
-    "2024 期中第 4(2) 题已补齐方程组题干、校正平衡点特征向量与稳定流形谬误并附完整相图，全库已清零隔离（quarantined=0）。"
+    "2024 期中第 4(2) 题已补齐方程组题干、校正平衡点特征向量与稳定流形谬误并附完整相图，全库已清零隔离（quarantined=0）。",
+    "2026 秋两班期末共 8 个不同题块、20 个明示问位；公共题只记录一次，第 4、5 题各保留章班与赵班两种版本，第 6 题附加问保留。参考解答册不是独立扫描卷；新增解答均非官方解答。"
   ],
   "files": {
     "questions": "courses/001101/questions.jsonl",
     "taxonomy": "courses/001101/taxonomy.json"
   },
   "sha256": {
-    "questions": "48aab615f801a7e3db8ff46553067572ab3a669a756db4f8861059c779b5ab69",
+    "questions": "2c1ec6b365da8f0d7e1654c3c7e71d8cefca44f9370da5a2fdc3bc5b9c2d9cb3",
     "taxonomy": "162a1ebd0fc4e5025c1a7fd35eacb77cfb69290e4bdf624cce41c40842150e58"
   }
 }

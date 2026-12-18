@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《有机化学B》（课号 019047）结构化题库，收录 2021–2022 秋期中试卷、四次阶段小测、10.24 习题课小测及有机化学B 第一/二/三次小测答案共 10 份材料 193 题，覆盖 24 个二级知识点，其中 131 题附原卷参考解答（origin=official）、62 题由模型独立求解。",
   "stats": {
     "total": 193,
-    "quarantined": 0,
+    "quarantined": 9,
     "taxonomy_nodes": 31,
     "by_origin": {
       "official": 131,
@@ -68,7 +68,7 @@
     "taxonomy": "courses/019047/taxonomy.json"
   },
   "sha256": {
-    "questions": "527514ab697502ad1bc584b015cad5eb849214de23eb82522308590519e299d5",
+    "questions": "e452646e21b68183566220b9d37d7214d4f7288635a72cd2145a4f5496329505",
     "taxonomy": "48592dca178b6982a31073111ab4112c7fc34aecab9707c373196148e300af37"
   }
 }
