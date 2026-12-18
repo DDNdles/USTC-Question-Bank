@@ -775,3 +775,97 @@ Sheldon Axler，*Linear Algebra Done Right*，英文第4版作者正式PDF [物�
 | 原题 | 定位 | 处置 | 数学响应 |
 | --- | --- | --- | --- |
 | #35 | p.210，Item.672 | 新 `MATH1004-axler4e-6a-35`，一原号一目标 | $d\le1$ 或零多项式直接取 $p=q$；其余令 $W$ 为总次数至多 $d-2$ 的多项式空间。按源提示用 $T(r)=\Delta((1-\lVert x\rVert_2^2)r)$ 从 $W$ 到自身。核中乘积调和且球面为零，由准用的唯一性和非零因子推出 $r=0$。有限同维得满射，取目标 $-\Delta q$ 的原像构造 $p$，确与 $q$ 在球面相等。 |
+
+# Axler 第四版 §6B 习题 #1–10 原位与覆盖
+
+固定来源：Sheldon Axler *Linear Algebra Done Right*（第四版），© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。[也西固定索引 MATH1004](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1004.json) 条目 `intake-MATH1004-e76e49416a37f96d`。上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)；仅收独立中文重述与论证，不存原扫描、题文、图或参考解。
+
+Exercises 6B 全节 #1–23，物理 pp.221–224／印 pp.207–210。本片段只覆盖 #1–10：**10 个正式原号、13 个独立答题目标**；4 条新增记录（承载 5 个原号，其中 #9/#10 同行而分别作答）、5 个原号已有证明完整专用。后半 #11–23 另有片段。去重以实际主分支对象 `dd7ef2bcd88e595d4826182b5cea642eeae1a6c4` 的正常题目为底；隔离条目未用。
+
+| 原号 | 物理 / 印页与锚 | 目标 | 覆盖说明 |
+|---|---|---|---|
+| #1 | [p.221 / 207](https://linear.axler.net/LADR4e.pdf#page=221)，Item.681 | 单问 | 完整专用 `MATH3004-tb-59`：置 $S(a)=\sum_j a_je_j$，题设正是线性 $S$ 从标准 $\mathbb F^m$ 到 $V$ 保范数。旧证用实或复极化推出保内积。具体取标准基坐标：用单个 $\epsilon_j$ 得 $\lVert e_j\rVert=1$；任意不同 $j,k$，用 $\epsilon_j+\epsilon_k$ 的平方范数得 $2\operatorname{Re}\langle e_j,e_k\rangle=0$。复域还用 $\epsilon_j+i\epsilon_k$ 的平方范数，按首槽线性得到 $2\operatorname{Im}\langle e_j,e_k\rangle=0$；实域首式已够。因此 $\langle e_j,e_k\rangle=\delta_{jk}$，所列向量正交且归一。 |
+| #2 | [p.221 / 207](https://linear.axler.net/LADR4e.pdf#page=221)，Item.682；子项 683–684 | (a)–(b) | 完整专用 `MATH1009-tb-9.3.4`：把有序基写成两列。(a) $(\cos\theta,\sin\theta)$ 与 $\pm(-\sin\theta,\cos\theta)$ 的平方范数都是 $1$，点积 $0$，故两种都成基。(b) 任意有序正交单位基的第一列是某个 $(\cos\theta,\sin\theta)$；其正交线是一维，单位第二列必须是 $(-\sin\theta,\cos\theta)$ 或反向，正是原两型。 |
+| #3 | [p.221 / 207](https://linear.axler.net/LADR4e.pdf#page=221)，Item.685 | 单问 | 完整专用 `MATH1009-tb-9.2.11`、`MATH3002-wang18s-pset11-2-q04` 的有限投影恒等式：令 $P=\sum_j\langle v,e_j\rangle e_j$，由正交单位性，$\langle v-P,e_j\rangle=0$。故 $\lVert v\rVert^2=\sum_j\lvert\langle v,e_j\rangle\rvert^2+\lVert v-P\rVert^2$，等号当且仅当 $v=P$。这蕴含 $v$ 在张成内；反过来若 $v$ 在张成内，其正交单位系数即 $\langle v,e_j\rangle$，故 $v=P$。不使用完备性，实复均成立。 |
+| #4 | [p.221 / 207](https://linear.axler.net/LADR4e.pdf#page=221)，Item.686 | 单问 | 完整专用 `MATH1009-tb-9.2.6`：对正整数频率 $k\ne l$，积化和差把同类交叉积分化成非零整数频率余弦的积分，结果为零；正弦乘余弦化为正弦和（频率为零时亦恒零），与常数的内积也为零。旧证明在 $[0,2\pi]$，这些乘积积分可平移到 $[-\pi,\pi]$（都是 $2\pi$ 周期）。未归一的范数平方为 $2\pi$（常数 $1$）及 $\pi$（$\sin kx$ 或 $\cos kx$，用平方半角式）。所以除以各范数后的 $1/\sqrt{2\pi}$、$\cos(kx)/\sqrt\pi$、$\sin(kx)/\sqrt\pi$（$1\le k\le n$）是正交单位列表。 |
+| #5 | [p.221 / 207](https://linear.axler.net/LADR4e.pdf#page=221)，Item.687 | 单问 | 完整专用 `MATH3002-wang18s-pset11-2-q04` 的有限 Bessel 证明＋同片段 #4 的正交单位列表：按原定义 $a_k=\pi^{-1/2}\int_{-\pi}^{\pi}f(x)\cos(kx)\,dx$、$b_k=\pi^{-1/2}\int_{-\pi}^{\pi}f(x)\sin(kx)\,dx$。在频率至 $N$ 的列表中，常数基函数的系数是 $a_0/\sqrt2$，其余两族是 $a_k,b_k$。由旧证 $\sum_{\varphi}\lvert\langle f,\varphi\rangle\rvert^2=\lVert f\rVert_2^2-\lVert f-P_Nf\rVert_2^2\le\int_{-\pi}^{\pi}f(x)^2\,dx$，得到 $a_0^2/2+\sum_{k=1}^N(a_k^2+b_k^2)\le\int f^2$。非负部分和递增、有界，取极限即得原式。不要求证明来源旁注另述的等式。 |
+| #6 | [p.222 / 208](https://linear.axler.net/LADR4e.pdf#page=222)，Item.688；子项 689–690 | (a)–(b) | 新增 `MATH1004-axler4e-6b-06`；按原号逐项作答。 |
+| #7 | [p.222 / 208](https://linear.axler.net/LADR4e.pdf#page=222)，Item.691 | 单问 | 新增 `MATH1004-axler4e-6b-07`；按原号逐项作答。 |
+| #8 | [p.222 / 208](https://linear.axler.net/LADR4e.pdf#page=222)，Item.692；子项 693–694 | (a)–(b) | 新增 `MATH1004-axler4e-6b-08`；按原号逐项作答。 |
+| #9 | [p.222 / 208](https://linear.axler.net/LADR4e.pdf#page=222)，Item.695 | 单问 | 同一新增 `MATH1004-axler4e-6b-10` 的独立第一款：正内积等于非零 Gram–Schmidt 残量的范数。未被 #10 的唯一性代替。 |
+| #10 | [p.222 / 208](https://linear.axler.net/LADR4e.pdf#page=222)，Item.696 | 单问 | 新增 `MATH1004-axler4e-6b-10`；按原号逐项作答。 |
+
+## 随文定位（不计正式题数）
+
+- [物理 p.211／印 p.197](https://linear.axler.net/LADR4e.pdf#page=211)，例 6.23(d) 把三角函数列表的核验明确交给正式 #4；上表给出正交与三个归一化值的完整计算。
+- [物理 p.218／印 p.204](https://linear.axler.net/LADR4e.pdf#page=218) 引导读者看正式 #20 的同时 Schur 三角化；不是新原位。p.220 指向本书另节的证明，p.224 末为引语而非新增练习。
+
+相关但不全同：`MATH1009-exam-2022s-f-12` 可供 #8(a) 的对称区间正交化方法对照，但这里还要算同一新基下微分列阵；`MATH1004-exam-2021s-f-09` 的实矩阵 QR 证明可对照 #9/#10，后者在任意实或复内积空间中逐前缀同时给出残量正性和一维正交补的相位唯一性，不当作同一整题。
+
+## Axler 第4版 §6B（标准正交基）后段，原 #11–23
+
+原源：Sheldon Axler，*Linear Algebra Done Right*，英文第4版作者正式PDF，©2024，作者页 13 December 2026。[物理 p.222／书页208](https://linear.axler.net/LADR4e.pdf#page=222)、[物理 p.223／书页209](https://linear.axler.net/LADR4e.pdf#page=223)、[物理 p.224／书页210](https://linear.axler.net/LADR4e.pdf#page=224)。固定 PDF 404 页，SHA-256 `8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2`；[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，独立中文重述与独立解，无书页或原图复制，沿用本节共用署名。p.224 上 #22、#23 仍属本节；其后的法庭引语只是正文侧栏，并无任务。
+
+**口径：** 本后段 13 个正式原号、15 个细项（#23 三款，其余各一）；6 条新记录及 2 个同组完整合答，#16、#18、#19、#20、#23 由真旧证明完整专用。主库从 `08f93c3ac8057f94ad31b30b47fd381a2a649452` 排除隔离项逐类查重，已以最新 `dd7ef2bcd88e595d4826182b5cea642eeae1a6c4` 增量复读（33,692 条正常记录，已含真正的同族上三角化 #5E9）。内积依本书首槽线性。
+
+| 原题 | 物理页及定位 | 处置 | 对应论证 |
+| --- | --- | --- | --- |
+| #11 | p.222，Item.697 | 新 `MATH1004-axler4e-6b-11`(a) | 在 $t=x-1/2$ 的正交基 $1,t,t^2-1/12$ 下，范数平方为 $1,1/12,1/180$，中点评价值为 $1,0,-1/12$。逐个相除得到 $q_1=1-15(t^2-1/12)=-15x^2+15x-3/2$，从基验证推广到所有 $p$。抽象表示定理不能代求该具体多项式。 |
+| #12 | p.222，Item.698 | 同组完整答于 `MATH1004-axler4e-6b-11`(b) | 相同正交基中，余弦关于 $x=1/2$ 反对称，故两个偶基项积分为零；线性项积分 $-2/\pi^2$，除其范数平方 $1/12$，得 $q_2=-12(2x-1)/\pi^2$。不与点评价构造混用。 |
+| #13 | p.223，Item.699 | 新 `MATH1004-axler4e-6b-13`(a) | 取首次 $v_k$ 落入此前张成空间的位置，前面 Gram–Schmidt 步骤正常且等张，$f_k=0$ 等价于该空间成员条件。反之有零残量即得到一个非平凡关系。出现零后一般不可继续除其范数，旧具体 QR 不证明此首故障判据。 |
+| #14 | p.223，Item.700 | 同组完整答于 `MATH1004-axler4e-6b-13`(b) | 相邻前缀空间张成维数各增一；新单位向量须在 $W_k\cap W_{k-1}^{\perp}$ 的一维实线上，有且仅有两种符号。本级任选不改变此前或当前张成，因此整组恰 $2^m$。固定正对角的 QR 唯一性不直接替代不固定符号的精确计数。 |
+| #15 | p.223，Item.701 | 新 `MATH1004-axler4e-6b-15` | 固定 $y$ 先由两泛函等核得 $c(y)>0$；对独立 $y,z$，比较 $y+z$ 并利用两个第二槽固定映射的独立性，推出三者比例相同；对共线用两范数平方按同一模方变化。结论适用于无限维，并覆盖零空间。 |
+| #16 | p.223，Item.702 | 真旧整复 `MATH3004-exam-2021f-m-06`、`MATH3004-exam-2023f-m-05` | 取从 $(V,\lVert\cdot\rVert_2)$ 到 $(V,\lVert\cdot\rVert_1)$ 的恒等映射；真旧已完整证明任意有限维定义域的线性映射有界（并证明坐标范数下界），得到题式。可直接选第二内积的标准正交基 $e_j$，$v=\sum a_j e_j$；三角不等式和柯西–施瓦茨给 $\lVert v\rVert_1\le\sum_j\lvert a_j\rvert\lVert e_j\rVert_1\le(\sum_j\lVert e_j\rVert_1^2)^{1/2}\lVert v\rVert_2$。非零空间常数正，零空间取 $1$。 |
+| #17 | p.223，Item.703 | 新 `MATH1004-axler4e-6b-17` | 复域标准正交 Schur 基中对角全为 $1$；每列是 $Te_j$ 坐标，长度平方至多 $1$，但对角元本身已经贡献 $1$，故其余各项全零，原算子恒等。 |
+| #18 | p.223，Item.704 | 真旧 `MATH3004-exam-2023f-m-04` 的有限维完整专用 | 在 $W=\operatorname{span}(u_1,\ldots,u_m)$ 中赋线性泛函 $F(\sum_j a_j u_j)=\sum_j a_j$。有限维 $W$ 完备，且其线性泛函有界；可专用真旧 Riesz 表示。具体取 $W$ 的标准正交基 $e_\ell$，置 $v=\sum_\ell\overline{F(e_\ell)}e_\ell$，则 $\langle e_\ell,v\rangle=F(e_\ell)$，线性给每个 $\langle u_j,v\rangle=F(u_j)=1$。不把宿主空间 $V$ 当有限维。 |
+| #19 | p.223，Item.705 | 真旧 `MATH3004-exam-2023f-m-04` 的坐标泛函完整专用 | 令 $F_k$ 为相对于给定基 $v_1,\ldots,v_n$ 的第 $k$ 个坐标泛函，取共同标准正交基 $e_\ell$，置 $u_k=\sum_\ell\overline{F_k(e_\ell)}e_\ell$，便有 $\langle v_j,u_k\rangle=F_k(v_j)=\delta_{jk}$。若 $\sum_k a_k u_k=0$，以 $v_j$ 取首槽得 $\overline{a_j}=0$。这 $n$ 个向量独立，故为基；空基情形同成立。 |
+| #20 | p.223，Item.706 | 真旧 `MATH1004-axler4e-5e-09`(b) 的完整专用 | 真旧对可无限的交换族逐维选共同特征直线，并在商上归纳提升得共同有序基 $v_1,\ldots,v_n$，所以每个前缀空间 $W_j$ 同时不变。按同一顺序 Gram–Schmidt 后前缀张成不变（当前向量只减前缀的组合再归一），所得标准正交基 $e_j$ 仍满足 $Te_j\in W_j$ 对每个成员、每个 $j$，即共同上三角。空族和零维并无障碍。 |
+| #21 | p.223，Item.707 | 新 `MATH1004-axler4e-6b-21` | 在标准正交 Schur 基下用 $A=D+N$，$\rho=\max\lvert\lambda\rvert<1$。对角零时严格上三角幂零；其余情形按不交换的有序单词展开，至少 $n$ 个严格上三角因子的乘积为零，余项范数由 $\sum_{k<n}\binom mk\rho^{m-k}\lVert N\rVert_{\rm op}^k$ 控制并趋零，统一 $m$ 同时适用于所有 $v$。诸如 `MATH2001-drill2-06` 仅在别题调用谱半径收敛，不能代原证明。 |
+| #22 | p.224，Item.708 | 新 `MATH1004-axler4e-6b-22` | 连续尖峰 $f_j(x)=\max(1-j\lvert x\rvert,0)$ 在 $0$ 恒为 $1$，范数平方为 $2/(3j)\to0$，与任何固定 $g$ 的内积趋零，无法表示。真旧 `MATH3004-exam-2021f-m-07` 的积分泛函可有界但代表元不在给定空间，和不有界的点评价机制不同。 |
+| #23(a–c) | p.224，Item.709；子项 710–712 | 真旧三款完整专用 `MATH3002-wang18s-pset11-2-q01`(3)、`MATH3004-exam-2023f-m-05`、`MATH3004-exam-2018f-f-02` | (a) 已有实/复内积导范数的真证；令差向量取范数，零值 iff 两点等，交换差向量变号不改范数，且 $u-w=(u-v)+(v-w)$ 直接给三角不等式。(b) 真有限维赋范空间完备证明的直接专用；在有限标准正交基下，每个坐标的差绝对值至多向量范数差距，Cauchy 列的各坐标在 $\mathbb F$ 中分别收敛，有限平方和便得原范数收敛。(c) 对宿主中收敛的有限维子空间内序列，该列用同一距离在子空间内 Cauchy，由 (b) 在子空间中有极限；极限唯一给宿主的极限也属于子空间，所以子空间闭，而无须宿主完备。 |
+
+# Axler 第四版 §6C 习题 #1–12 原位与覆盖
+
+固定来源：Sheldon Axler *Linear Algebra Done Right*（第四版），© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。[也西固定索引 MATH1004](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1004.json) 条目 `intake-MATH1004-e76e49416a37f96d`。上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)；仅收独立中文重述与论证，不存原扫描、题文、图或参考解。
+
+Exercises 6C 全节 #1–23，物理 pp.238–240／印 pp.224–226；物理 p.241 已是第七章。本片段只覆盖 #1–12：**12 个正式原号，无字母子问**；按独立输出细计 15 个位置（#2、#3 各两个指定基，#6 两个投影公式，其余每个原号一个论证目标）。6 条新增记录承载 7 个原号（#11 与 #12 同行、分别作证），5 个原号已有证明完整专用。#13–23 另有片段。查实际主分支对象 `299a79824d4b85c414a7a93da716a9a918bc7f16` 的正常题；隔离条目未用。
+
+| 原号 | 物理 / 印页与锚 | 目标 | 覆盖说明 |
+|---|---|---|---|
+| #1 | [p.238 / 224](https://linear.axler.net/LADR4e.pdf#page=238)，Item.751 | 单问 | 完整专用 `MATH3004-hw-16` 已证有限个表示向量的各个正交条件等同于对其线性包的正交。不需 Hilbert 完备性：若 $x$ 对每个 $v_j$ 都正交，则 $\langle\sum_j a_jv_j,x\rangle=\sum_j a_j\langle v_j,x\rangle=0$；反之每个 $v_j$ 本就在其线性包，故两边正交补恰相等。 |
+| #2 | [p.238 / 224](https://linear.axler.net/LADR4e.pdf#page=238)，Item.752 | 两个空间的基 | 新增 `MATH1004-axler4e-6c-02`；按原号逐项作答。 |
+| #3 | [p.238 / 224](https://linear.axler.net/LADR4e.pdf#page=238)，Item.753 | 两个空间的显式基 | 新增 `MATH1004-axler4e-6c-03`；按原号逐项作答。 |
+| #4 | [p.238 / 224](https://linear.axler.net/LADR4e.pdf#page=238)，Item.754 | 单问 | 新增 `MATH1004-axler4e-6c-04`；按原号逐项作答。 |
+| #5 | [p.238 / 224](https://linear.axler.net/LADR4e.pdf#page=238)，Item.755 | 单问 | 完整专用 `AI3001-2025f-hw1-04` (1)、(4) 已用正交分量／残差刻画投影；其残差定义适用于实复内积。任取 $v$，$v-P_Uv\in U^\perp$，而它的残差 $P_Uv\in U$，因此真与整个 $U^\perp$ 正交。有限维下 $U^\perp$ 也有限维，该分解唯一（共同正交的向量必须零），故 $P_{U^\perp}v=v-P_Uv$，即所求算子式。 |
+| #6 | [p.238 / 224](https://linear.axler.net/LADR4e.pdf#page=238)，Item.756 | 两个复合公式 | 完整专用 `MATH1009-tb-9.9.9` (2)、(4)：真实旧证在正块用逆、零块置零，计算 $TT^\dagger$ 与 $T^\dagger T$ 为到像与核的正交补的投影，并得到三因子 $TT^\dagger T=T$；对可能无限维的 $W$ 只需在有限维像处理，再在其正交补延零。本原号也可完全不借伪逆：令 $K=\ker T$，把任意 $v$ 正交分为 $v=k+h$，其中 $k\in K,h\in K^\perp$，则 $P_{K^\perp}v=h$，故 $TP_{K^\perp}v=Th=Tv$。另一方面 $R=\operatorname{im}T$ 有限维，$Tv\in R$ 被 $P_R$ 固定，故 $P_RT v=Tv$。两式分别得到；不援引本节后 #22。 |
+| #7 | [p.238 / 224](https://linear.axler.net/LADR4e.pdf#page=238)，Item.757 | 单问 | 新增 `MATH1004-axler4e-6c-07`；按原号逐项作答。 |
+| #8 | [p.238 / 224](https://linear.axler.net/LADR4e.pdf#page=238)，Item.758 | 单问 | 新增 `MATH1004-axler4e-6c-08`；按原号逐项作答。 |
+| #9 | [p.238 / 224](https://linear.axler.net/LADR4e.pdf#page=238)，Item.759 | 单问 | 完整专用 `001706-lyu-notes-p22` 的末步及其幂等分解适用：取 $U=\operatorname{im}P$。由 $P^2=P$，有 $P(v-Pv)=0$，所以 $v=Pv+(v-Pv)$ 的两项分别在 $U$、$\ker P$。题设已保证 $\ker P\subseteq U^\perp$，正是该旧证所导出的条件；因此前项为向 $U$ 的正交投影，$P=P_U$。无需补入自伴或收缩作为附加假设。 |
+| #10 | [p.239 / 225](https://linear.axler.net/LADR4e.pdf#page=239)，Item.760 | 单问 | 完整专用 `001706-lyu-notes-p22` 的完整命题专用于有限维（因而为 Hilbert）空间：取 $U=\operatorname{im}P$。若 $x\in U,y\in\ker P$，则由幂等得 $P(x+ty)=x$，范数假设遂给原空间中的 $\lVert x\rVert^2\le\lVert x+ty\rVert^2$ 对所有标量 $t$ 成立。把平方差展开为 $2\operatorname{Re}(\overline t\langle x,y\rangle)+\lvert t\rvert^2\lVert y\rVert^2$。令实 $t$ 从两侧趋零，线性项只有在 $\operatorname{Re}\langle x,y\rangle=0$ 时才不违背不等式；复域取纯虚 $t$ 同理消去虚部。故 $U\perp\ker P$。和旧证相同地用 $v=Pv+(v-Pv)$ 得 $P=P_U$。 |
+| #11 | [p.239 / 225](https://linear.axler.net/LADR4e.pdf#page=239)，Item.761 | 单问 | 同一新增 `MATH1004-axler4e-6c-12` 的原 #11 专款，分别证明保持 $U$ 与 $P_UTP_U=TP_U$ 两向。 |
+| #12 | [p.239 / 225](https://linear.axler.net/LADR4e.pdf#page=239)，Item.762 | 单问 | 新增 `MATH1004-axler4e-6c-12`；按原号逐项作答。 |
+
+## 随文交叉引用（不计正式题数）
+
+- [物理 p.228／印 p.214](https://linear.axler.net/LADR4e.pdf#page=228) 指出有限维子空间的正交补判据可用于正式 #4，非另一原题。第 6.54 的有限维是子空间的有限维，不是假定本题全空间先验有限维。
+- [物理 p.226、p.228](https://linear.axler.net/LADR4e.pdf#page=226) 指向正式 #16 的有限维条件反例；[物理 p.231](https://linear.axler.net/LADR4e.pdf#page=231) 指向 #13 的替代表示证明；[物理 p.235](https://linear.axler.net/LADR4e.pdf#page=235) 指向 #19–23 的伪逆运算。皆为原习题的交叉引用，不再增号。
+
+## Axler 第4版 §6C（正交补与极小化）后段，原 #13–23
+
+原源：Sheldon Axler，*Linear Algebra Done Right*，英文第4版作者正式PDF，©2024，作者页 13 December 2026。[物理 p.239／书页225](https://linear.axler.net/LADR4e.pdf#page=239) 与 [物理 p.240／书页226](https://linear.axler.net/LADR4e.pdf#page=240)。固定 PDF 404 页，SHA-256 `8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2`。[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)；独立中文重述与证明，未复制书页或原图；沿用本节统一署名。p.241 是第7章起页，#23 为本节末号。
+
+**口径：** 11 个正式原号、15 个字母分款细项（#13、#16 各两款，#21 三款；其余各一）；如果把 #20 和 #22 各自的一行两个等式分列，则为 17 个目标。5 条新记录、1 原号同组完整合答、5 原号真旧完整专用。由主库 `dd7ef2bcd88e595d4826182b5cea642eeae1a6c4` 正常数据跨科查重，并读验最新主库 `299a79824d4b85c414a7a93da716a9a918bc7f16` 仅增本书 §6A（共 33,707 条正常题），无重复任务。源的 $T^\dagger$ 是伪逆，非伴随；会保留只对定义域有限维的原题。
+
+| 原题 | 物理页及定位 | 处置 | 对应论证 |
+| --- | --- | --- | --- |
+| #13(a)(b) | p.239，Item.763；子项 764、765 | 新 `MATH1004-axler4e-6c-13` | 固定实内积：第二槽实线性给 $v\mapsto\phi_v$ 线性，若零像，取首槽 $v$ 由正定性给零。代数对偶与有限维原空间等维，由秩－零度给满。真 `MATH1004-axler4e-3f-17` 证明过一般代数对偶等维；一般 Riesz 定理源明确禁止，不能拿结论代这条证明。 |
+| #14 | p.239，Item.766 | 真旧 `MATH1004-axler4e-3f-08` 的对偶基关系完整专用 | 取 $\phi_k(v)=\langle v,e_k\rangle$。正交归一直接给 $\phi_k(e_j)=\delta_{jk}$；每个泛函由它的基向量值唯一决定，故 $\phi_k$ 就是第 $k$ 个对偶基泛函。Riesz 把它识别为 $e_k$，所以两组逐个相配。复域的识别按作者约定为共轭线性，但不改逐基对应。 |
+| #15 | p.239，Item.767 | 新 `MATH1004-axler4e-6c-15`(a) | 把第二生成向量减去第一个，正交基为 $(1,1,0,0)$ 与 $(0,0,1,2)$。目标 $(1,2,3,4)$ 的投影系数分别为 $3/2,11/5$，得 $(3/2,3/2,11/5,22/5)$。余向量与子空间正交，勾股给唯一性，未沿用其他数值样本。 |
+| #16(a)(b) | p.239，Item.768；子项 769、770 | 新 `MATH1004-axler4e-6c-16` | $g\perp U$ 时可取 $x^2g$ 为 $U$ 中的测试函数，连续非负的 $x^2g^2$ 积分为零迫使 $g=0$。常数 $1\notin U$，故 6.49 的 $U\oplus U^\perp=V$ 与 6.52 的 $(U^\perp)^\perp=U$ 分别失败（左边分别为 $U$ 与 $V$）。相关的 §6B #22 是点评价不可表示，原任务不同。 |
+| #17 | p.240，Item.771 | 同组完整答于 `MATH1004-axler4e-6c-15`(b) | 零值和零导数只留下 $p=ax^2+bx^3$。令积分残差对 $x^2,x^3$ 正交得 $a/5+b/6=17/12$、$a/6+b/7=11/10$，行列式 $1/1260$，解 $p=24x^2-(203/10)x^3$。平方积分内积的勾股恒等式验证此为最小，不改成逐点插值。 |
+| #18 | p.240，Item.772 | 新 `MATH1004-axler4e-6c-18` | 在 $t=x/\pi$ 的奇基 $L_1=t,L_3=(5t^3-3t)/2,L_5=(63t^5-70t^3+15t)/8$ 下求正交投影。确切系数依次为 $3/\pi$、$7/\pi-105/\pi^3$、$11/\pi-1155/\pi^3+10395/\pi^5$；偶部正交，只验奇多项式的三个矩即够。题中指出近似式不代本题精确最小值；实际答案保留完整积分计算。 |
+| #19 | p.240，Item.773 | 真旧 `MATH1009-tb-9.9.9` 的正交投影完整专用 | 旧题完整证明 Moore–Penrose 伪逆在奇异值正块上取逆，在零块上置零。取正交投影 $P$ 的目标子空间为 $U$；在 $V=U\oplus U^\perp$，$P$ 的两个块为 $I_U,0$。本题定义的伪逆在 $U$ 上为 $I_U^{-1}=I_U$，在 $U^\perp$ 上为零，故 $P^\dagger=P$。 |
+| #20 | p.240，Item.774 | 真旧 `MATH1009-tb-9.9.9` 的分块结构完整专用 | 记 $K=\ker T,\ R=\operatorname{im}T$；$V$ 有限使 $R$ 有限，因此即使 $W$ 任意维也可写 $W=R\oplus R^\perp$。限制 $A=T\vert_{K^\perp}:K^\perp\to R$ 为双射：它单射，且将 $v$ 从 $K$ 的分量剔除不改 $Tv$。本源定义 $T^\dagger=A^{-1}P_R$（含入 $V$），和真旧对有限部分取逆、其余置零同。因为 $A^{-1}$ 单射，$\ker T^\dagger=R^\perp$；而 $P_R$ 满到 $R$，$A^{-1}$ 满到 $K^\perp$，故 $\operatorname{im}T^\dagger=K^\perp$。 |
+| #21(a–c) | p.240，Item.775；子项 776–778 | 新 `MATH1004-axler4e-6c-21` | 满射 $A=\begin{pmatrix}1&1&1\\0&2&3\end{pmatrix}$ 的核是 $\mathbb Fw$，$w=(1,-3,2)^{\mathsf T}$；求解原像并加正交于 $w$ 得 $B=\frac1{14}\begin{pmatrix}13&-5\\3&1\\-2&4\end{pmatrix}$。在原两种顺序下均实际乘算：$AB=I_2$ 与 $BA=I_3-ww^*/14$ 分别为所求投影；真旧的抽象判据不能代这两算。 |
+| #22 | p.240，Item.779 | 真旧 `MATH1009-tb-9.9.9` 的两个三积性质完整专用 | 旧实解四个 Moore–Penrose 条件专门含这两恒等式。仍按原空间分块且只假设 $\dim V$ 有限：由 #20 的 $A$ 和 $T^\dagger=A^{-1}P_R$，得 $TT^\dagger=P_R$，$T^\dagger T=P_{K^\perp}$。因为 $Tv\in R$，$TT^\dagger T=P_R T=T$；因为 $T^\dagger w\in K^\perp$，$T^\dagger TT^\dagger=P_{K^\perp}T^\dagger=T^\dagger$。$W$ 不需有限维。 |
+| #23 | p.240，Item.780 | 真旧 `MATH1009-tb-9.9.9` 的分块互逆完整专用 | 这次两空间均有限。将 $T^\dagger:W\to V$ 的核与像写为 $R^\perp,K^\perp$，其在 $(R^\perp)^\perp=R$ 到 $K^\perp$ 的双射恰是 $A^{-1}$。再作一次伪逆，便在 $K^\perp$ 上用 $A$，在 $K$ 上置零，得到 $AP_{K^\perp}=T$。也可由真旧四条件交换 $A$ 和 $A^+$ 后保持、再用唯一性推出；无须假设原映射可逆。 |
