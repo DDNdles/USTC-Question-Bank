@@ -8,12 +8,12 @@
   "description": "中国科学技术大学《线性代数(B1)》（课号 MATH1009）结构化题库，收录 2010–2026 学年 42 套期中/期末真题，以及李尚志《线性代数学习指导》第 1–4、6、8、9 章例题分析与解答。",
   "stats": {
     "total": 782,
-    "quarantined": 9,
+    "quarantined": 10,
     "taxonomy_nodes": 41,
     "by_origin": {
-      "official": 520,
+      "official": 511,
       "community": 234,
-      "ai": 28
+      "ai": 37
     },
     "by_type": {
       "blank": 176,
@@ -69,7 +69,7 @@
     "taxonomy": "courses/MATH1009/taxonomy.json"
   },
   "sha256": {
-    "questions": "dcb533ec8b9786671f223cfa14f54e4427e1610f9a6df798136c25de6223fc1a",
+    "questions": "d12312a25ad63bed8f6d6c81268721f3685805a4270ff07ceb100753863acab8",
     "taxonomy": "ba8d0730bb724b58344c8a48e59358e7a8734c29febb55fa863b04fea77d3a02"
   }
 }

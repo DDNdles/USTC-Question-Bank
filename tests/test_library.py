@@ -68,7 +68,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_em = self.bank.get("PHYS1004A-exam-2017s-f-01")
         self.assertEqual(q_em.course_code, "PHYS1004A")
-        self.assertEqual(q_em.answer_origin, "official")
+        self.assertEqual(q_em.answer_origin, "ai")
         self.assertEqual(len(q_em.stem_figures), 1)
 
         q_ds = self.bank.get("210070-exam-2008f-f-25")

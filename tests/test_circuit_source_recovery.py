@@ -93,3 +93,59 @@ class CircuitSourceRecovery(unittest.TestCase):
             V=(s+4)*I-2+12/s
             self.assertEqual(V/2+(s*V-20)/2+I,0)
         self.assertIn(r'-2+12e^{-2t}-8e^{-3t}',q['11']['answer']['md'])
+
+    def test_2020_restored_original_context_and_port_equivalence(self):
+        from fractions import Fraction as F
+        from math import pi, log, exp
+        root=Path(__file__).resolve().parents[1]/'courses'/'210045'
+        prefix='210045-exam-2020s-f-'
+        q={r['id'][-2:]:r for r in map(json.loads,(root/'questions.jsonl').read_bytes().splitlines()) if r['id'].startswith(prefix)}
+        self.assertEqual(len(q),15)
+        aliases={'09':'08','11':'10','12':'10','14':'13'}
+        for n,r in q.items():
+            self.assertEqual(r['source']['term'],'2019-2020-1')
+            self.assertEqual(len(r['stem']['figures']),int(n not in aliases))
+            self.assertEqual(len(r['solution']['figures']),int(n in ('08','10','15')))
+            if n in aliases:
+                self.assertTrue(r['quality']['quarantined'])
+                self.assertEqual(r['quality']['overlap_hint'],prefix+aliases[n])
+            for f in r['stem']['figures']+r['solution']['figures']:
+                self.assertEqual(f['sha256'],hashlib.sha256((root/f['path']).read_bytes()).hexdigest())
+        self.assertIn('（1）画出闭合后的复频域模型',q['15']['stem']['md'])
+        for J in (0,0.25,1j,2-1j):
+            i=(6+6*J)/(12+10j)
+            x=6-(6+10j)*i
+            self.assertAlmostEqual(abs((x+5j*i+5j*J)-(3-(3-5j)*J)),0)
+        self.assertAlmostEqual((10-15*exp(-8*log(1.5)/8)),0)
+        self.assertAlmostEqual((100*pi)**2*0.5/(5000*pi**2),1.)
+        for s in map(F,(1,2,5,10)):
+            I=F(9,16)/s+F(3,40)/(s+2)-F(3,80)/(s+4)
+            V=F(2,3)*(1+s)*I-F(2,5)
+            self.assertEqual(V-1/s+I+V/(6+2*s),0)
+
+    def test_2021_coupled_coil_and_phasor_models(self):
+        from fractions import Fraction as F
+        root=Path(__file__).resolve().parents[1]/'courses'/'210045'
+        prefix='210045-exam-2021s-f-'
+        q={r['id'][-2:]:r for r in map(json.loads,(root/'questions.jsonl').read_bytes().splitlines()) if r['id'].startswith(prefix)}
+        self.assertEqual(len(q),15)
+        aliases={'09':'08','11':'10','13':'12','15':'14'}
+        for n,r in q.items():
+            self.assertEqual(r['source']['term'],'2020-2021-1')
+            self.assertEqual(len(r['stem']['figures']),int(n not in aliases))
+            self.assertEqual(len(r['solution']['figures']),int(n in ('08','12')))
+            if n in aliases:
+                self.assertTrue(r['quality']['quarantined'])
+                self.assertEqual(r['quality']['overlap_hint'],prefix+aliases[n])
+            for f in r['stem']['figures']+r['solution']['figures']:
+                self.assertEqual(f['sha256'],hashlib.sha256((root/f['path']).read_bytes()).hexdigest())
+        self.assertEqual(F(1,2)*F(1,10)*36+F(1,2)*F(2,5)*16+F(3,20)*24,F(43,5))
+        v=10-20j
+        I=(v-0.4*(25-v))/(4j)
+        self.assertAlmostEqual(abs(I-(-7-1j)),0)
+        self.assertAlmostEqual(abs((25-v)/5-0.5j*v-I),0)
+        s=2j
+        H=(1-s)/(4*s*s+4*s+2.5)
+        c=(1+2*s)*H/(1-s)
+        self.assertAlmostEqual(abs((1.5+2*s)*c+H-1),0)
+        self.assertAlmostEqual(abs((c-H)/(2*s)-H-0.5*c),0)
