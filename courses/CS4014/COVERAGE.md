@@ -107,3 +107,48 @@ Lab2 无固定题干和数据，不创建空题批，也不把验收百分比、
 | #10／4 | 2 问：分别给顺序一致性与 TSO 的全部可能输出。严格保留原图将 B 写为 0、第三线程只在 B 非零时等待，故两个模型都不唯一。 | CS4014-exam-2020s-f-10 |
 
 后半合计 5 个原号、12 个成组任务（#6 为两类输出；其余按卷面小题分组）。若单计明确填表格：#6 的两种 AMAT 和定量性能比较 3 项，#7、#8 各 3 项，#9 的后三行各四格及两种协议的比较共 14 项，#10 两模型 2 项，即 25 个细目标；不把中间推导重复作目标。均独立解答，新增 5 条，无完整旧题复用。2019 Lab5 的共享协议问答是近题，缺 #9 的具体两态跟踪；Cache、并行等同概念不等于同原问。无题因原图缺失而悬置，未录入任何源图或官方答案。
+
+## 2016 春期末扫描卷（前段第 1–5 题）
+
+- [也西 CS4014](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/main/data/agent/courses/CS4014.json) 条目 computing-exam-guch-cs4014-exams-computerarchitecture2016-pdf；[固定扫描 PDF](https://github.com/guch8017/USTC_CS_EXAM/blob/57645848ed8749cdbb8fc693aa32d344d05325cc/Exams/ComputerArchitecture2016.pdf) 为 6,639,351 字节，Git blob a8ac35d63f582126d04dad7cbca246debb135da7，SHA-256 5661318ee9805023e849e221d26337ded768a0fcea3ea06464d6a304ca706d6f。核实际印刷 p.1–2，整卷第 1–9 号，#6 跨页；本段只收 p.1 的 #1–5。物理 p.3–5 是同文件的非印刷手写解答附页，不作为题源或标准答案，不转载。封面印中国科学技术大学《计算机体系结构》2016 学年春季学期期末、历史码 011135、计算机科学与技术学院、闭卷。题库采用书架现行索引 CS4014，不混作 2019 夏实验、2020 春真卷或 2023 作业。
+- 同一扫描在 JackieZ1412 2023 仓“往年试题”中属于历史卷镜像，不是 2023 卷。无扫描再分发许可；保留必要事实与数值，独立表述、独立作答，不转存原卷、原图、附解、联系方式。#3 正常方向预测路径另核 [Kessler 1999 的原设计论文](https://www.engineering.iastate.edu/~zzhang/courses/cpre585-f03/reading/imicro99-kessler-21264.pdf)，不复制其图；#5 按试题给出的抽象延迟模型，不冒称运行真实硬件。
+- **去重。** 检查主库 main 真提交 3657d254e6922c1a264839261fba793c995fbb97（包括相对 b75b897… 的全部新题目 blob）与课分支真提交 d4fbef151dffe7548888cdbd804d1072826120a9，另核 2020 并行批实际候选的相关题。绝不以 ID 无匹配代替条件比对，也不从其他学科隔离题整复。#2 的完全旧解来自已发布的 2019 实验课分支；2020 #4 只比较其中 Tomasulo 的相关部分并新增精确中断，#5 是数值时序，均非另一个等同来源。2020 #8 是给定另组运算和带宽的 VMIPS 多配置数题，不能代替 2016 #4 性能定义或 #5 CRAY-1 单链。
+
+| 原位 | 记录或准确旧复 | 目标数／旧复 | 逐题处置 |
+| --- | --- | --- | --- |
+| p.1 #1 | CS4014-exam-2016s-f-01 | 2／0 | 两条独立理由：展开代码增长导致取指压力，活跃值共存增多导致寄存器压力和溢出。真依赖和资源瓶颈仅补充。 |
+| p.1 #2 | CS4014-ca2019-lab05-tomasulo-scoreboard；补 CS4014-ca2019-lab05-tomasulo-hazards | 3／3 | 已有真题解按三种相关完整比较。RAW：记分牌等生产者，Tomasulo 等指定结果标签，两者不能消除真依赖；WAR：前者暂停年轻写回直至较老读者取数，后者保旧源版本；WAW：前者阻塞年轻发射直至目的空闲，后者为每次写入分派不同标签，旧生产者仍可传给对应消费者。不复制新题。 |
+| p.1 #3 | CS4014-exam-2016s-f-03 | 2／0 | 独立信号路径表和容量；四表为 29,696 位，独立 12 位历史是否计入在解释中区分，不增加一个原问。未涉及攻击或微架构漏洞。 |
+| p.1 #4 | CS4014-exam-2016s-f-04 | 6／0 | (1) 三个指标定义；(2) 给 250 MFLOPS 与 13 个元素，标量基线缺失故第三指标只能写一般判定式，不虚给值。 |
+| p.1 #5 | CS4014-exam-2016s-f-05 | 3／0 | 分段链示意、首结果和长度64三问均在。四段 7/3/4/2 拍、寄存器边界 1 拍；首结果按所声明的边界 23 或 22 拍，尾元素再晚 63 拍，不借手写解确定未写边界。 |
+
+**本段 5 个编号、16 个细目标：4 新记录／13 新解目标，1 全号真复／3 旧解目标。** 不是整卷验收；#6–9 另外记账。
+
+## 2016 春期末原卷（后段第 6–9 题）
+
+[也西 CS4014 固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/CS4014.json) 的 computing-exam-guch-cs4014-exams-computerarchitecture2016-pdf 条目指向[固定原件](https://github.com/guch8017/USTC_CS_EXAM/blob/57645848ed8749cdbb8fc693aa32d344d05325cc/Exams/ComputerArchitecture2016.pdf)。guch 固定提交 57645848ed8749cdbb8fc693aa32d344d05325cc，Git blob a8ac35d63f582126d04dad7cbca246debb135da7，6,639,351 字节、5 物理页，SHA-256 5661318ee9805023e849e221d26337ded768a0fcea3ea06464d6a304ca706d6f。p.1 题头确为中国科学技术大学 2016 春季期末、计算机科学与技术学院、闭卷，历史卷面号 011135，依公开索引归 CS4014。原题在 pp.1–2，附 pp.3–5 手写材料不是另套题，不以其为参考答案；p.2 的后加涂写亦不采用。同 blob 镜像不重复计算。仅独立表达可还原的事实与解法，不收录原卷、题图、原表或原题全文；不把公开链接或 2019 实验项目的许可延伸给本卷。
+
+| 物理页／原号 | 新增条目 | 实际答题覆盖与真复情况 |
+| --- | --- | --- |
+| 1–2／6 | CS4014-exam-2016s-f-06 | 六次访问的两 Cache 状态、总线、失效分类和数据提供者，合 30 个填写位。两次升级的共享成因与实际取块未命中分开；写明替换、冷块和总线实现约定。2020 #9 的两态写直达和 2019 Lab5 目录/监听不整复。 |
+| 2／7 | CS4014-exam-2016s-f-07 | SC 及 TSO 各判断双零并证明。2020 #10 的三线程和恒零 B 条件不同。 |
+| 2／8 | CS4014-exam-2016s-f-08 | 用三核轨迹解释弱传播下为何见 B=1 却打印 A=0，并给 SC 排除证明。原表只有打印 A。与 2020 #10 程序及目标均不同。 |
+| 2／9 | CS4014-exam-2016s-f-09 | 一般屏障作用在 EE2003-tb-hw-6.44／EE2003-tb-hw-5.35，原子读改写在 011174-exam-2025s-x-04，CAS 配合屏障的实际分工在 011705-exam-2022-f-34：只在账复用这些通用原理。新条限 SPARC V9 的按类型排序、比较后条件写与两者不能互替，不重复给通用题另建记录。 |
+
+后段 4 原号、4 条新增记录，整号复用 0；#9 有真局部。按普通题库的实际题干与解对账：远端 main 254f918eb3f2e4d051ab1181c9471b47714b35db，含 2020 期末的工作基线 a8e64d880dcea9fa0fd6cefffb00986de0a24431。各原号均无需复刻来源图即可作答。
+
+## CS4014 来源索引核查
+
+[也西 CS4014 课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/main/data/agent/courses/CS4014.json) 不授予转载权；下列每行是入口或来源类型，不等于每行各有一套原题。
+
+| 索引所列来源 | 实际可达、原题或去重及权利 |
+| --- | --- |
+| [guch 2016 春](https://github.com/guch8017/USTC_CS_EXAM/blob/57645848ed8749cdbb8fc693aa32d344d05325cc/Exams/ComputerArchitecture2016.pdf) | 公开扫描；前 2 页九道，后 3 页仅非官方手写附解。JackieZ 历史卷、Lyncien 镜像同一 Git blob；无明示转载许可。 |
+| [guch 2019 春](https://github.com/guch8017/USTC_CS_EXAM/blob/57645848ed8749cdbb8fc693aa32d344d05325cc/Exams/ComputerArchitecture2019.pdf) | 可读五页十号，编辑整理与解答混排，非认证标答；JackieZ 历史卷、Lyncien 镜像同 blob；无明示转载许可。 |
+| [guch 2020 春](https://github.com/guch8017/USTC_CS_EXAM/blob/57645848ed8749cdbb8fc693aa32d344d05325cc/Exams/ComputerArchitecture%202020%20Spring.pdf) | 可读四页十号闭卷；JackieZ 历史卷同 blob。无明示转载许可，只据事实独立重述。 |
+| [JackieZ 2023 春](https://github.com/JackieZ1412/USTC-ComputerArchitecture-2023Spring/tree/17bdb7f79ce19faa89c9a80ab2e4d03d80c36104) | 公开五份作业；个人实验报告和解册不作题，无转载许可。HW3 与 Oyyko 两个同名文件同 blob；HW2 大部同，JackieZ 多写一个分支阶段假设；“往年试题”三镜像不当 2023 真题。 |
+| [Oyyko 作业归档](https://github.com/Oyyko/USTC-Computer-Architecture/tree/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147) | 公开两目录及解答；HW2、HW3 重复，有两版 HW1，部分题在图片、编号不都对应文件名；不能据目录宣称两套完全不同的题。无明示转载许可。 |
+| [教师 2020 课程页](http://staff.ustc.edu.cn/~xhzhou/CA-Spring2020/CA.html) | 原站 HTTP 页面可读，26 个不同课件路径，另链 RISC-V 手册。页面本身未发现独立题，不从课件标题推题数；无明示转载许可。 |
+| [评课社区附件](https://icourse.club/course/6099/#review-66592) | 原帖公开可定位，索引的五附件须登录，未取，不推测题数或许可。 |
+| [2020 校 GitLab 实验](https://git.ustc.edu.cn/ray-lei/ustc_ca2020_lab) | 此次访查匿名 401，不绕过访问限制；无法核题数、许可或与 2019 同题。 |
+| [2019 夏实验](https://github.com/Summer-Summer/ComputerArchitectureLab/tree/8ad310416c1909d1e3bc42500b2dd870a675c592) | 课程发布者原件可读、作者原创材料有 MIT；本账 22 个独立记录，不含验收、个人结果或第三方素材，不等于历年试卷。 |
