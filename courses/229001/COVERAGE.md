@@ -1101,3 +1101,54 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_c
 | [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html#exercises_multisets-4) | 2 | `229001-levin4-count35-add-03` | 先定类型次序，逐种按重数成段并插分隔符；逆读包括空段在内的全部段长，两方向复合恒等，给真实双射。旧插板计数公式不能替代此题的规则和逆映射。 |
 
 本批3个正式原号、9条原列子问；另保第2题总问的三种模型互译，计10个可答目标。第1题在每个子问内把编码和相应数值都写全，不人为增设原号。2新记录6目标、1组整复4目标；教材提示不另计。未将本节前面的 Preview、Reading、Practice 计入。
+
+## Levin 4e §3.6 Combinatorial Proofs：预习、随文检验、阅读和 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=276) p.276–288（印页256–268）。预习p.276–277，随文p.278、282，Reading p.287，Practice p.287–288。印本的成对选择和网页排序为同一组合证明，不制造第二数学变体。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述和数学推导属于改动，不附原图片、控件或答案文案；非代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#sec_comb-proofs-5-2) | 1 | `229001-levin4-count36-preview-pascal-neighbors` | 按六邻位交替分组，任意内点成立；把三对组合数之比乘起来，所得恒为1。只提取示例数值，不搬原三角图。 |
+| [Preview 1](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#ws-comb-proof-bitstrings) | 5 | `229001-levin4-count31-add-02`（特化整复） | 旧真格路从原点到(4,3)，把原4步横移写0、3步竖移写1，得到本题7位权3串的一一对应。任意三个1位置共$\binom73=35$。前缀1、01、001分别固定首次1，余位选两个1，为$\binom62=15,\ \binom52=10,\ \binom42=6$。未尽的前缀0001、00001各给$\binom32=3,\ \binom22=1$；五类按首1位置互斥且穷尽，原问总和为$15+10+6+3+1=35$。 |
+| [Preview 2](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#ws-comb-proofs-anagram) | 8 | `229001-levin4-count36-preview-statistics-anagram` | 首两步$\binom{10}3,\binom73$；按S、T、I、A、C及按A、S、T、I、C各给一串乘积。末问说明为何贴标签后的10!过大、应除的标签重数、写出阶乘商、核验全部都给50400。 |
+| [随文检验（行和）](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#subsec_patternsPascal-5-1-4-1) | 1 | `229001-hw5-13`（特化整复） | 纸p.278（印258）及网页明确请核验行和为2的幂。旧真二项式和式令参数1给$\sum_{k=0}^n\binom nk=2^n$；如第5行$1+5+10+10+5+1=32$。作者随后已有完整一般证明，故计已覆盖随文检验、不加新数学行。 |
+| [随文试算（代入）](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#subsec_patternsPascal-21) | 1 | `229001-hw5-13`（特化整复） | 纸p.282（印262）正文明确请代入$x=1,y=2$。旧真式$(1+t)^n=\sum_{k=0}^n\binom nk t^k$ 在$t=2$给$3^n=\sum_{k=0}^n\binom nk2^k$；例如$n=3$为$1+6+12+8=27$。这里响应要求的二项展开特化，不代替本节末题另要求的组合解释。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#rq-counting-proofs-format) | 4 | `229001-levin4-count36-reading-combinatorial-model` | 作者四选项只有A为一批对象两种数法。B倒置关系，C和D是其它证明策略。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#rq-counting-proofs-question) | 1 | `229001-levin4-count36-reading-combinatorial-model` | 给$x+y$人两类互补的角色分工问题，选$x$值班或选$y$休息是一一对应的两个完整数法。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#rq-counting-proofs-q) | 0 | `229001-levin4-count36-reading-open-question`（开放参考） | 保留自主提问，给非唯一参考例子，不计客观目标。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#parsons-comb-proof-basic) | 6 | `229001-levin4-count36-practice-order-proof-cards` | 六张正确卡按两位数问题、第一计数、十位分类原因、第二计数、逐位置原因、同对象得等式排。三个成对干扰项为其它问题或解释，逐个说明排除。纸/网页结构不同而数学不变。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#rs-comb-proof-question) | 4 | `229001-levin4-count36-practice-disjoint-roles` | 按静态源与印本原顺序 B、D 正确；对 A 两个不同物品池、C 单组选其一给反理由。两边确实是选同池不交两组的两种次序；不跑网页互动。 |
+
+正文引导观察与解答示例未另起原号，也不把网页抽出的同一个任务部件重复计入。官方 [Additional Exercises 1–16](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs) 是另批；正文代入法不同于末题要求的组合构造。
+本批9个客观原位31目标：5条新数学记录覆盖6原位24目标，3个原位7目标由真实旧证明整复，另1开放原位及非唯一范例（合计新增6条）。预习2末问四个检验逐个保留；Practice 1只计六张正确卡要排定的次序，三处干扰项同在解中交代，不增原目标。
+
+#### Levin 4e §3.6：Additional Exercises
+
+- [作者正式网页](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs)与[固定作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)的末段原题逐号对应。PDF SHA-256：`da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，物理第288–292页（印第268–272页）。教材来自[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)，[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)许可为 CC BY-NC-SA 4.0，不混入代码 MIT。保留独立中文重述及作答，不附原图、不复制源句和答案。
+- 16个原题号及44个末级问位（38个有小编号，6个问题本来不再分项）；复合要求细计53项目标：第4题末问拆具体恒等式和一般式，第10题把余串列表与余数分别记，第12题两种计数和等式分别记，第15题把赢场数、分时长、式与图案及两个推广展开。12条新增覆盖38项目标；4组全部复用覆盖15项目标。作者提示、图释、作者例解不另计，不重计本节早段。
+
+| 原题 | 作者锚点 / PDF物理页 | 目标数 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 1 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-2) / 288 | 1 | 新：`229001-levin4-count36-add-01`；两种数法同数三乘二搭配。 |
+| 2 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-3) / 288 | 3 | 新：`229001-levin4-count36-add-02`；混合组直接、扣除、等式。 |
+| 3 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-4) / 288–289 | 3 | 新：`229001-levin4-count36-add-03`；圆弧与直径的两种三角形计数和一般式。 |
+| 4 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-5) / 289 | 4 | 整组复用：`229001-levin4-count34-add-01`，特化见下。 |
+| 5 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exc-bridesmaids) / 289 | 3 | 新：`229001-levin4-count36-add-05`；固定小组大小，先选组或先标一人。 |
+| 6 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-7) / 289–290 | 3 | 新：`229001-levin4-count36-add-06`；验例、阶乘证与组合证（原印前置 k 可见）。 |
+| 7 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-8) / 290 | 1 | 新：`229001-levin4-count36-add-07`；两种次序选标记对。 |
+| 8 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-9) / 290 | 2 | 新：`229001-levin4-count36-add-08`；加权和的双计数与求导。 |
+| 9 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-10) / 290 | 1 | 整组复用：`229001-levin4-count31-add-02`，特化见下。 |
+| 10 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-11) / 290 | 7 | 整组复用：`229001-levin4-count31-add-02`，特化见下。 |
+| 11 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-12) / 290–291 | 7 | 新：`229001-levin4-count36-add-11`；三进串六个数量与同对象等式。 |
+| 12 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-13) / 291 | 3 | 新：`229001-levin4-count36-add-12`；同词两种计数及等式。 |
+| 13 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-14) / 291 | 1 | 新：`229001-levin4-count36-add-13`；五元集按第三小元素分类。 |
+| 14 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-15) / 291 | 3 | 整组复用：`229001-drill-l19-01`、`229001-sol-tb-11`、`229001-levin4-count32-practice-coin-rows`、`229001-drill-l19-03`，特化见下。 |
+| 15 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-16) / 291 | 10 | 新：`229001-levin4-count36-add-15`；逐时长停赛计数、斜列与两种推广。 |
+| 16 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_comb-proofs.html#exercises_comb-proofs-17) / 292 | 1 | 新：`229001-levin4-count36-add-16`；两个同顶点图的边集包含。 |
+
+**复用的四个原题与具体特化。**
+
+- **#4**：§3.4 Additional 1是同一个11点L形，旧条的扣除法和分情形法都已完整算出120。保持共同角点，把纵、横两轴推广到分别含 $m,n$ 点；扣除法得 $\binom{m+n-1}3-\binom m3-\binom n3$。按选角点、选两个非角纵点、选两个非角横点分成互斥三类，则得 $(m-1)(n-1)+\binom{m-1}2(n-1)+(m-1)\binom{n-1}2$。二者相等便是 $m,n\ge1$ 的所求恒等式；取 $m=5,n=7$ 即具体等式 $165-10-35=24+36+60=120$。
+- **#9**：同一真旧末段已证明按首次向上步分类的一般式。若 $n\ge1$，取其横步参数 $h=n-1$ 与纵步参数 $v=2$。在 $n+1$ 个位置选两个上步得到 $\binom{n+1}2$。若第一个上步在第 $j+1$ 位，第二个有 $n-j$ 个位置，其中 $j=0,\ldots,n-1$，所以另一数法给 $n+(n-1)+\cdots+1$；$n=0$ 是空和。
+- **#10**：同一真旧一般式取 $h=4,v=2$，把横、竖步译为0、1。(a)–(c) 首个1分别在第1、2、3位，另一个1有5、4、3个位置。(d) 其余首个1在第4位（000110、000101）或第5位（000011），合计3条。(e) 总数15。(f) 按首个1分类与直接选两个1的位置计数相等，故 $\binom51+\binom41+\binom31+\binom21+\binom11=\binom62$。
+- **#14**：三证分别是：(1) 旧 drill-l19-01 按成员入或不入、以及按子集大小 $k$ 分类，数同一个幂集。(2) 旧 sol-tb-11 真实给子集与指示串的双向映射；旧 coin-rows 以两个自由类型逐位置数 $2^n$。恰有 $k$ 个1则选 $k$ 个位置，共 $\binom nk$；按 $k$ 相加就是所有串。(3) 旧 drill-l19-03 给任意端点的格路位置计数。此处取所有恰走 $n$ 步的向右/向上路径，逐步二选为 $2^n$，而终点 $(k,n-k)$ 的组恰有 $\binom nk$ 条。都不是教材已示范的用配料情境。
