@@ -7,24 +7,24 @@
   "category": "common",
   "description": "中国科学技术大学《数学分析(A3)》（课号 MATH1003）结构化题库，收录 2016–2026 年15 份期中/期末真题与整理卷（157 题）及第 1/3/5/7 次习题课与 2022 秋课堂笔记例题（90 题）共 247 题，覆盖 19 个二级知识点，其中 139 题附原卷/讲义参考解答（origin=official）、108 题由模型独立求解并配分步解析。",
   "stats": {
-    "total": 247,
+    "total": 232,
     "quarantined": 0,
     "taxonomy_nodes": 27,
     "by_origin": {
       "official": 139,
       "community": 0,
-      "ai": 108
+      "ai": 93
     },
     "by_type": {
-      "proof": 91,
-      "solve": 156
+      "proof": 81,
+      "solve": 151
     },
     "by_difficulty": {
       "1": 0,
       "2": 10,
-      "3": 48,
-      "4": 131,
-      "5": 58
+      "3": 49,
+      "4": 119,
+      "5": 54
     },
     "exam_years": [
       2016,
@@ -41,7 +41,7 @@
   "batches": [
     {
       "id": "ma3_paper",
-      "count": 157,
+      "count": 142,
       "rights": "third_party_exam",
       "description": "2016–2026 年数学分析(A3)期中/期末真题与整理卷（15 份，157 题）"
     },
@@ -61,7 +61,7 @@
     "taxonomy": "courses/MATH1003/taxonomy.json"
   },
   "sha256": {
-    "questions": "e1d2fccf66276bf56cfbddd113fee539e34377465ef29ce6cd053c58a1da1b4e",
+    "questions": "4d430f6d7cc31bcacb6b693ea28f1868a509a551bfdaa726ec8d4af83e0102fd",
     "taxonomy": "df0b909035a5334b7ce74f7814e35f49230d4b6c704f97f9cd8c0ab0bb890132"
   }
 }

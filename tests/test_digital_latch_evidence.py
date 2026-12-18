@@ -40,3 +40,18 @@ class DigitalLatchEvidenceTests(unittest.TestCase):
         refs = {f["sha256"] for f in r["solution"]["figures"]}
         self.assertEqual(len(refs), 2)
         self.assertNotIn(r["stem"]["figures"][0]["sha256"], refs)
+
+    def test_decade_cascade_reload_uses_low_digit_enable(self):
+        # High-stage terminal carry is gated by the low-stage carry.
+        high, low = 7, 0
+        observed = []
+        for _ in range(30):
+            observed.append(10 * high + low)
+            enable = int(low == 9)
+            high, low = (7 if high == 9 and enable else high + enable), (low + 1) % 10
+        self.assertEqual(observed, list(range(70, 100)))
+        self.assertEqual((high, low), (7, 0))
+        answer = self.rows["210050-tb-hw-6.19"]["answer"]["md"]
+        self.assertIn("ET", answer)
+        self.assertIn("99", answer)
+        self.assertIn("70", answer)
