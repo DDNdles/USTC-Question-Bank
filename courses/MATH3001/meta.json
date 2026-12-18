@@ -5,28 +5,28 @@
   "name_en": "Abstract Algebra",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《近世代数》（课号 MATH3001）结构化题库，收录 2019–2026 年13 套期中/期末真题（含 2019 年三次随堂/期中测验，共 255 题），覆盖 30 个二级知识点，其中 2023 期末 26 题附原卷参考解答（origin=official）、其余 229 题由模型独立求解。",
+  "description": "中国科学技术大学近世代数题库。各条按原卷大题或独立判断、填空组织，带页码出处，普通班与荣誉班来源分列。",
   "stats": {
-    "total": 179,
+    "total": 145,
     "quarantined": 6,
-    "taxonomy_nodes": 38,
+    "taxonomy_nodes": 39,
     "by_origin": {
-      "official": 26,
+      "official": 16,
       "community": 0,
-      "ai": 153
+      "ai": 129
     },
     "by_type": {
-      "blank": 9,
-      "proof": 71,
+      "blank": 10,
+      "proof": 56,
       "single": 21,
-      "solve": 78
+      "solve": 58
     },
     "by_difficulty": {
       "1": 0,
-      "2": 30,
-      "3": 78,
-      "4": 58,
-      "5": 13
+      "2": 29,
+      "3": 72,
+      "4": 36,
+      "5": 8
     },
     "exam_years": [
       2019,
@@ -41,22 +41,22 @@
   "batches": [
     {
       "id": "alg_exams",
-      "count": 179,
+      "count": 145,
       "rights": "third_party_exam",
-      "description": "2019–2026 年近世代数 13 套期中/期末真题及随堂测验（255 题）"
+      "description": "2019–2026 年近世代数期中、期末与随堂测验（含荣誉班卷）。"
     }
   ],
   "known_notes": [
-    "2023 年近世代数期末试卷含原卷解答 26 题标记为 origin=official；其余 12 套期中/期末真题共 229 题由模型独立完成证明与计算（origin=ai）。",
-    "原库中 10 道 Y/N 判断题（2019 期中测 II 及 2023 期末）已规范为标准单选答案键 `Y`/`N`。",
-    "已对照原卷与手写回忆页恢复 3 题（含 Bruhat 分解代表元、`1-ab` 与分圆域伽罗瓦群），剩余 3 题因原卷确系缺条件或符号未定义保持 quality.quarantined=true。"
+    "2019、2020 期中与 2021、2026 期末等档案来自荣誉班卷；手写回忆页不是评分标准。同一页另收于荣誉课时保留跨课程出处。",
+    "2023 期末有随卷作答标注；标注与独立推导分别说明，不视为正式评分细则。2025 期末依据试题汇编相应章节对照。",
+    "保留原稿条件不足或有歧义的题，逐条列明原因、反例或条件答案。按源恢复共享题干与漏问；可溯源题均有卷页链接。"
   ],
   "files": {
     "questions": "courses/MATH3001/questions.jsonl",
     "taxonomy": "courses/MATH3001/taxonomy.json"
   },
   "sha256": {
-    "questions": "3ca74b31718574217c0930ab99697a0d6eb3bef9e8659d98bbe1607f75db3e64",
-    "taxonomy": "2be8dc0fc7a741599433dad7c6c0d0a7803efd89a725b40ae18dbe407b4cee24"
+    "questions": "28108c6ab396193f12621dc9e32218f1226df8d1efbe14a4f7f5d359404bfd48",
+    "taxonomy": "bff0d9fa5de6f2b54080ed7bcfc128301a52b41b9dbcd222821b8457341cb7c3"
   }
 }

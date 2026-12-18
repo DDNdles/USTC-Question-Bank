@@ -267,6 +267,13 @@
       "level": 2,
       "name": "可解群",
       "chapter_ref": null
+    },
+    {
+      "id": "alg.groups.partition",
+      "parent_id": "alg.groups",
+      "level": 2,
+      "name": "等价关系与集合划分",
+      "chapter_ref": null
     }
   ]
 }

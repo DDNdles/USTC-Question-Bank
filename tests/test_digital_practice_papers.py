@@ -69,3 +69,44 @@ class DigitalPracticePaperAudit(unittest.TestCase):
             fig = item['solution']['figures'][0]
             self.assertTrue(fig['path'].endswith('-audit-timing.svg'))
             self.assertEqual(sha256((Path('courses/210050')/fig['path']).read_bytes()).hexdigest(), fig['sha256'])
+
+    def test_fourth_paper_enable_and_parity(self):
+        for p,q,n,m in itertools.product((0,1), repeat=4):
+            idx = 2*n+m
+            y = ((0,0,q,q)[idx] if not p else 0) | ((q,q,0,0)[idx] if p else 0)
+            self.assertEqual(y, (n ^ p) & q)
+            j = 8*p+4*q+2*n+m
+            self.assertEqual(j in (1,2,4,7,8,11,13,14), bool(p^q^n^m))
+        for m in range(53):
+            t = bool(m&32 and m&16 and m&4)
+            self.assertEqual(t, m==52)
+
+    def test_fourth_paper_timer_and_ten_ttl_inputs(self):
+        from math import log
+        def period(r2,h):
+            return (.51+.01*r2)*log((12-h/2)/(12-h))+.01*r2*log(2)
+        self.assertAlmostEqual(period(47,6.05), .729, places=3)
+        self.assertAlmostEqual(period(47,8.75), 1.162, places=3)
+        self.assertAlmostEqual(period(27,6.05), .508, places=3)
+        self.assertAlmostEqual(period(27,8.75), .852, places=3)
+        self.assertAlmostEqual(4.3/(.2+(4.9/4.7+10*1.5)/100), 11.93, places=2)
+        q = {i['id']: i for i in map(json.loads, Path('courses/210050/questions.jsonl').read_text(encoding='utf-8').splitlines())}
+        self.assertIn('11.93', q['210050-paper4-08-01']['answer']['md'])
+        self.assertTrue(q['210050-paper4-08-02']['quality']['quarantined'])
+        self.assertIn('Y3', q['210050-paper4-03-01']['stem']['figures'][0]['alt'])
+
+    def test_fourth_paper_figure_groups_keep_every_original_reference_available(self):
+        root = Path('courses/210050')
+        items = {r['id']: r for r in map(json.loads, (root/'questions.jsonl').read_text(encoding='utf-8').splitlines())}
+        for group, count in (('01',5), ('02',5), ('03',3), ('08',2)):
+            prefix = '210050-paper4-'+group+'-'
+            kept = items[prefix+'01']
+            figure, = kept['stem']['figures']
+            self.assertFalse(kept['quality']['quarantined'])
+            self.assertEqual(sha256((root/figure['path']).read_bytes()).hexdigest(),figure['sha256'])
+            self.assertGreaterEqual(len(kept['solution']['steps']), count)
+            for counter in range(2,count+1):
+                old = items[prefix+str(counter).zfill(2)]
+                self.assertTrue(old['quality']['quarantined'])
+                self.assertEqual(old['quality']['overlap_hint'],prefix+'01')
+                self.assertFalse(old['stem']['figures'])
