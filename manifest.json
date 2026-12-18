@@ -4628,8 +4628,8 @@
       },
       "sha256": {
         "questions": "e11d504a7fded0c95cc592d135ea29af1459a9e68fd0f8cd77ddccc78c1916fa",
-        "taxonomy": "df1b0956955c78b270a7d2db3459043e9ed9f65cc67882fa16783e13faf833c2",
-        "meta": "a21a0032852e6bc716388bfce4d4bcadaedbf1b3d7b3c6db43a4bee671856c75"
+        "taxonomy": "617289523d0c9edff27dcb4c2db63a007a1c4fece24e6516800b392c4757bcdd",
+        "meta": "3f0d30f4505620955debbfea7f370e0f7344700f5ef6979ec3244428844e33f5"
       }
     },
     {
@@ -4704,9 +4704,9 @@
         "meta": "courses/011179/meta.json"
       },
       "sha256": {
-        "questions": "25c7f6fccbc662648c1a2286a0d6cd3bc27fd146f2cc32e8a4f1c0d676ebf8cb",
+        "questions": "0a8173950dbcf0234ac6beea409c701462fa7a9a2cae175031de193ab46f815d",
         "taxonomy": "9f60fe034beee5cee1740ab8a19f9d6dac089d5d75e11f50c135f4a8519a893d",
-        "meta": "71100adc6676db477742214f0e37e7dd9753d8aed835b1b0546c0fd78e7ad34d"
+        "meta": "9794c399e96ca947396c5d26b28ec75aa7ad02265f690083bf34091340808b68"
       }
     },
     {
@@ -4889,8 +4889,8 @@
       },
       "sha256": {
         "questions": "c4ee5ccd5607460418514a924fbf848c4fab0abae00a9da5e74be23e7206533e",
-        "taxonomy": "b97eea04524c8a2e2297c679be42a2f9dffdfdb98735b54e66cf4f4f6c8745d4",
-        "meta": "001afcc3cb872911e9739146b66d44f6b91a3a46c1fbaf65b84e8f891ab25aef"
+        "taxonomy": "f4f51bd23c0de37080d546809be02eb1ec9c9e4321d8e847a23c96c2490a8baa",
+        "meta": "1f7b60ac198bce40f989112cea90ae6bbcd286c2d2eb632995ea1658cced94bc"
       }
     },
     {
@@ -5120,9 +5120,9 @@
         "meta": "courses/210514/meta.json"
       },
       "sha256": {
-        "questions": "ceb620d18e967d383da5d4d6ceb3cdfeaed4258763503ef9a37f9abd1a53bbbd",
+        "questions": "930da8d1ca2b4c683abf69c6b99eaedb4a5992091791c9b6239e0c1018603f81",
         "taxonomy": "765f50e02ce8d7d277169463255d2a4a01e42cfb7f69fc71186d4da53c1b8e37",
-        "meta": "46a9b0cf68b291760c5a90bc4715624cc0619d9d2ea5e18fa32044c7dbab74bb"
+        "meta": "6127ecc61e52b6bb7313701d57128ece0ca98b822f8e30af2605bf5490022467"
       }
     },
     {
@@ -5387,8 +5387,8 @@
       },
       "sha256": {
         "questions": "f818cf726bfe41304cf0b3f2c9dd936d9d1394eaf544b0de427aab18e32546bb",
-        "taxonomy": "9827bcafc60f0fee4c00990f81a9c7175d3b63937735a0e666adc8f92b96953b",
-        "meta": "cd757ba31e38c4a8dd2d97ab52ccfb42de443e231539fb9f8534dc2bf54235cd"
+        "taxonomy": "18d73c4a1e47ed2fa8f8afcea88e8ba6e153e6e79d2e501c873629aceeedd371",
+        "meta": "9d1b93b34dd9cc5588ce4b4eb65473311eac763083d48fc8051bdf179075d6f9"
       }
     },
     {
@@ -5540,9 +5540,9 @@
         "meta": "courses/EE3502/meta.json"
       },
       "sha256": {
-        "questions": "721e64102ce159ee6a5fbadda4fb15a66278bd03ef115e84c71acb97abc7dfd5",
+        "questions": "e5ee648141e4b10e18fed61cfeb7ecb49d8cb0fa6d19ecc7ad341232711ab108",
         "taxonomy": "476feda057dc9928deb8cdc661df424352c4b2d1427f3eb873080fffa4f8f4b7",
-        "meta": "2e850122517cb5e945b3d3b6949244a232ae57677c32b8ba397ff7d286799d04"
+        "meta": "2566a3da94e71026245fd61a1c18381234d78bbe93026b4ee6ff08d844321ec2"
       }
     },
     {
