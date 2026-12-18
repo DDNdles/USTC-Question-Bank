@@ -260,6 +260,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | CS4014 计算机体系结构 | ca2020s_final | third_party_exam | 中国科大 2020 春闭卷期末，原印旧码 011135，按也西 CS4014 索引。[固定社区镜像](https://github.com/guch8017/USTC_CS_EXAM/blob/57645848ed8749cdbb8fc693aa32d344d05325cc/Exams/ComputerArchitecture%202020%20Spring.pdf)、[课内逐号账](courses/CS4014/COVERAGE.md)。只独立重述与推导，不转载原卷、原图或附解；2019 实验许可不适用于本卷。 |
 | CS4014 计算机体系结构 | ca2016s_final | third_party_exam | 中国科大 2016 春闭卷期末历史码 011135，按也西 CS4014 索引。[固定扫描镜像](https://github.com/guch8017/USTC_CS_EXAM/blob/57645848ed8749cdbb8fc693aa32d344d05325cc/Exams/ComputerArchitecture2016.pdf)、[逐号覆盖账](courses/CS4014/COVERAGE.md)。独立重述与解，不转载扫描、原图或非官方手写附页。 |
 | CS4014 计算机体系结构 | ca2019s_final_record | third_party_exam | [2019 春期末社区编辑整理（Lyncien）](https://github.com/guch8017/USTC_CS_EXAM/blob/57645848ed8749cdbb8fc693aa32d344d05325cc/Exams/ComputerArchitecture2019.pdf)，非校方认证原卷或标答；[逐号校核账](courses/CS4014/COVERAGE.md)。仅独立重述与推导，不转载原件、题图、代码或个人附解。 |
+| CS4014 计算机体系结构 | ca2023s_hw01 | third_party_notes | [2023 春课程资料归档 HW01（固定题面）](https://github.com/JackieZ1412/USTC-ComputerArchitecture-2023Spring/blob/17bdb7f79ce19faa89c9a80ab2e4d03d80c36104/homework/hw01.pdf)，经也西定位，[逐组覆盖](courses/CS4014/COVERAGE.md)。独立重述与推导，不转载作业、答案、课件或个人报告。 |
 
 ## 3. Downstream Usage Responsibility
 
