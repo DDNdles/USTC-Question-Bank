@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 621,
+    "total": 624,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 259,
       "community": 0,
-      "ai": 362
+      "ai": 365
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 382
+      "solve": 385
     },
     "by_difficulty": {
       "1": 24,
-      "2": 215,
-      "3": 234,
+      "2": 217,
+      "3": 235,
       "4": 115,
       "5": 33
     },
@@ -221,6 +221,12 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §2.4 Euler Trails and Circuits Practice四原号；网页显示与固定PDF都有不同图或表示，逐版解，共28目标及4新记录。派生CC BY-NC-SA 4.0。",
       "count": 4
+    },
+    {
+      "id": "dmath_levin4_graph24_additional_01_06",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.4 Euler Trails and Circuits Additional 1–6，6原号、23目标，3新3整复；原地图与平面房图只重述边关系。派生CC BY-NC-SA 4.0。",
+      "count": 3
     }
   ],
   "known_notes": [
@@ -243,7 +249,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "42947d14a5e361159bc2110c0606d203c295cfb8d064869f8a464758c7df6234",
+    "questions": "6e34eb658f9e7b798883af671071de7416b9a44d3bae9c6480f9a0cf15e2d914",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }

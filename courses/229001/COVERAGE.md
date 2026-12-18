@@ -673,3 +673,18 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_g
 欧拉判据和构造算法已在 `011040-eng-source-6-07` 证得；本批四组需对各版的不同实际输入求走法、判断或改图，非相同原题整复。PDF第2题明确要求对选中的图找回路，网页给的成功实例回路只是核对，不增原目标。
 
 本批4个正式原号（两版不重复计号）、28个可答目标、4新记录；Additional另册。
+
+## Levin 4e §2.4 Euler Trails and Circuits：Additional Exercises 1–6
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=167) p.167–168（印页147–148）；第1–2题p.167，第3题跨页，第4–6题p.168。网页与纸版此六原号数学相同。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、解答与边集编排为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-2) | 3 | `229001-levin4-graph24-add-01` | 九个地区数学边表有14条相邻边，给实走法与 $NV,UT$ 端点唯一性，奇点判据完整。四州的一点接触不是共享一段边界，不另加边；九点均实际访问。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-3) | 12 | `229001-levin4-graph24-preview-six-graphs`（已证全判据专用，整复） | 六图都连通且有边。依原顺序，$K_4$ 各度3，四个奇点，迹无、回路无；$K_5$ 各度4，迹有、回路有；$K_{5,7}$ 的两部各点分别为度7与5，十二个奇点，迹无、回路无；$K_{2,7}$ 两部各点分别度7与2，两个奇点，迹有、回路无；$C_7$ 全度2，迹有、回路有；非平凡路径 $P_7$ 两端度1其余2，迹有、回路无。路径下标读作点数或边数均不影响这里的判断。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-4) | 3 | `229001-levin4-graph24-add-03` | 七房门图原三问：用每扇门时在 $C,E$ 之间、完整给迹；逐房访问一次给 Hamilton 路；只在室内添门不能使七度全奇。 |
+| [Additional 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-5) | 1 | `229001-levin4-graph24-preview-six-graphs`（已证全偶判据专用，整复） | 正整数 $n$ 时，完全图每点邻接其余 $n-1$ 点。对 $n\ge2$，$K_n$ 连通且有边，回路存在恰当 $n-1$ 为偶，即 $n$ 奇。$n=1$ 依已证算法的零边闭迹约定有平凡回路；若约定回路至少一边则只有奇数 $n\ge3$。 |
+| [Additional 5](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-6) | 2 | `229001-levin4-graph24-add-05` | 正部大小 $m,n$ 的完全二部图，各部的点度为对部大小。分四种奇偶型给完整充要关系，特别保留 $K_{1,1}$ 及一奇一偶且偶部恰有2个点。 |
+| [Additional 6](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-7) | 2 | `011040-eng-source-6-12`（完全图构造专用，整复） | 旧解对每个 $n\ge3$ 已构造了实际 Hamilton 圈（奇阶、偶阶皆有）。从任一该圈删一边即给 Hamilton 路，也可直接按任意排列沿相邻点走。$n=2$ 的唯一边是 Hamilton 路，$n=1$ 是单点零边路，因此所有正 $n$ 都有 Hamilton 路；简单圈必须至少三点，故 Hamilton 圈恰在 $n\ge3$ 存在。 |
+
+本批6个正式原号、23个目标；3新（8目标）加3整复（15目标）。以明确任务计数；第3题（1）的存在及起终点是同一复合目标，事实都写明。两版相同原位只计一次。Additional 7–12 另册。
