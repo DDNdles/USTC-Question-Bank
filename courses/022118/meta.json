@@ -7,25 +7,27 @@
   "category": "professional",
   "description": "固体物理 B 期末学生回忆和 A/B 共享讲义中的数学练习，分别归档。",
   "stats": {
-    "total": 34,
+    "total": 39,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 34
+      "ai": 39
     },
     "by_type": {
-      "solve": 34
+      "proof": 1,
+      "solve": 38
     },
     "by_difficulty": {
       "1": 3,
       "2": 9,
-      "3": 19,
+      "3": 24,
       "4": 3,
       "5": 0
     },
     "exam_years": [
+      2024,
       2026
     ]
   },
@@ -41,6 +43,12 @@
       "rights": "third_party_notes",
       "description": "也西老师目录直属习题及少量显式思考题的独立数学补解；不是 B 独占作业或考试。共同解见覆盖表。不转载题文、图、讲义及教材。",
       "count": 15
+    },
+    {
+      "id": "ssb2024s_mid_recall",
+      "count": 5,
+      "rights": "third_party_exam",
+      "description": "2024 春期中公开学生回忆，非正式试卷。8 个回忆编号逐项记账：5 条独立重述与新解、1 处完全复用、2 处只有书中题号而暂不能核题；同帖期末不属本批。"
     }
   ],
   "known_notes": [
@@ -53,7 +61,7 @@
     "taxonomy": "courses/022118/taxonomy.json"
   },
   "sha256": {
-    "questions": "b072c7520b09767d2f7a2787606026b87bf8b9c5668c102f4725669bc55df1ac",
+    "questions": "a203fb84a6af89ab85ce253a4a72c0cc8e2c4b803f4ef588131aa1f4a04e293f",
     "taxonomy": "e031f379f360e616941c409044debe30b4377e5d4690368b658a0fca949b34ea"
   }
 }
