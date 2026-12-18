@@ -7,24 +7,24 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 642,
+    "total": 959,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 255,
       "community": 2,
-      "ai": 385
+      "ai": 702
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 403
+      "solve": 720
     },
     "by_difficulty": {
-      "1": 24,
-      "2": 224,
-      "3": 245,
-      "4": 116,
+      "1": 53,
+      "2": 445,
+      "3": 309,
+      "4": 119,
       "5": 33
     },
     "exam_years": [
@@ -257,6 +257,306 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §2.5 Coloring Additional 8–14，7原号、8目标，4新3整复；双色关联边保留充要构造。派生CC BY-NC-SA 4.0。",
       "count": 4
+    },
+    {
+      "id": "dmath_levin4_graph26_preview_reading",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.6 Relations and Graphs：Preview 与 Reading 的5个客观原位、44目标；两张共用模7关系与划分表，合为一记录且全部作答。4新记录，无外部整复。派生CC BY-NC-SA 4.0。",
+      "count": 4
+    },
+    {
+      "id": "dmath_levin4_graph26_practice",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.6 Relations and Graphs：Practice 1–6，6原号、114可答位置；两版异项分判，共同项不重复录入。6新记录，无外部整复。派生CC BY-NC-SA 4.0。",
+      "count": 6
+    },
+    {
+      "id": "dmath_levin4_graph26_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 4e §2.6 Relations and Graphs — Additional Exercises 1–10，10原号、23个作答目标，6条新增、4组整复；独立重述、CC BY-NC-SA 4.0。",
+      "count": 6
+    },
+    {
+      "id": "dmath_levin4_graph27_preview",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.7 Matching in Bipartite Graphs：唯一 Investigate 的两个提问原位、4个目标，合为1条新记录；本节无Reading、Worksheet，末尾Exercises另批。派生CC BY-NC-SA 4.0。",
+      "count": 1
+    },
+    {
+      "id": "dmath_levin4_graph27_exercises",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.7：正式 Exercises 1–6，6个原位、24个目标；5条新记录，末题整复已有解答。派生 CC BY-NC-SA 4.0。",
+      "count": 5
+    },
+    {
+      "id": "dmath_levin4_graph28_review_01_12",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.8 章末复习，Exercises 1–12：12个原位，43个细目标；新增6条，5个原号整复。 派生 CC BY-NC-SA 4.0。",
+      "count": 6
+    },
+    {
+      "id": "dmath_levin4_graph28_review_13_23",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.8 章末复习，Exercises 13–23：11个原位，31个细目标；新增8条，3个原号整复。 派生 CC BY-NC-SA 4.0。",
+      "count": 8
+    },
+    {
+      "id": "dmath_levin4_count31_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.1 帕斯卡三角，预习、阅读、正文及练习；本批新增 8 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 8
+    },
+    {
+      "id": "dmath_levin4_count31_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.1 帕斯卡三角，Additional Exercises 1–4；本批新增 2 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 2
+    },
+    {
+      "id": "dmath_levin4_count32_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.2 Combining Outcomes，预习、阅读、正文及练习；本批新增 10 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 10
+    },
+    {
+      "id": "dmath_levin4_count32_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.2 Combining Outcomes，Additional Exercises 1–2；本批新增 1 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 1
+    },
+    {
+      "id": "dmath_levin4_count33_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.3 Non-Disjoint Outcomes，预习、阅读、正文及练习；本批新增 8 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 8
+    },
+    {
+      "id": "dmath_levin4_count33_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.3 Non-Disjoint Outcomes，Additional Exercises 1–2；本批新增 2 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 2
+    },
+    {
+      "id": "dmath_levin4_count34_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.4 Combinations and Permutations，预习、阅读、正文及练习；本批新增 6 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 6
+    },
+    {
+      "id": "dmath_levin4_count34_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.4 Combinations and Permutations，Additional Exercises 1–2；本批新增 2 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 2
+    },
+    {
+      "id": "dmath_levin4_count35_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.5 Counting Multisets，预习、阅读、正文及练习；本批新增 5 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 5
+    },
+    {
+      "id": "dmath_levin4_count35_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.5 Counting Multisets，Additional Exercises 1–3；本批新增 2 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 2
+    },
+    {
+      "id": "dmath_levin4_count36_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.6 Combinatorial Proofs，预习、阅读、正文及练习；本批新增 6 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 6
+    },
+    {
+      "id": "dmath_levin4_count36_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.6 Combinatorial Proofs，Additional Exercises 1–16；本批新增 12 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 12
+    },
+    {
+      "id": "dmath_levin4_count37_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.7 Applications to Probability，预习、阅读、正文及练习；本批新增 8 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 8
+    },
+    {
+      "id": "dmath_levin4_count37_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.7 Applications to Probability，Additional Exercises 1–8；本批新增 5 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 5
+    },
+    {
+      "id": "dmath_levin4_count38_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.8 Advanced Inclusion-Exclusion，预习、阅读、正文及练习；本批新增 5 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 5
+    },
+    {
+      "id": "dmath_levin4_count38_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.8 Advanced Inclusion-Exclusion，Additional Exercises 1–3；本批新增 2 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 2
+    },
+    {
+      "id": "dmath_levin4_count39_chapter_review_early",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.9 Counting Chapter Review，预习及 Chapter Review 1–10；本批新增 5 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 5
+    },
+    {
+      "id": "dmath_levin4_count39_review",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.9 Counting Chapter Review，Chapter Review 11–20；本批新增 2 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 2
+    },
+    {
+      "id": "dmath_levin4_seq41_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.1 Describing Sequences，预习、阅读、正文及练习；本批新增 8 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 8
+    },
+    {
+      "id": "dmath_levin4_seq41_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.1 Describing Sequences，Additional Exercises 1–16；本批新增 13 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 13
+    },
+    {
+      "id": "dmath_levin4_seq42_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.2 Rate of Growth，预习、阅读、正文及练习；本批新增 5 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 5
+    },
+    {
+      "id": "dmath_levin4_seq42_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.2 Rate of Growth，Additional Exercises 1–8；本批新增 7 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 7
+    },
+    {
+      "id": "dmath_levin4_seq43_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.3 Polynomial Sequences，预习、阅读、正文及练习；本批新增 4 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 4
+    },
+    {
+      "id": "dmath_levin4_seq43_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.3 Polynomial Sequences，Additional Exercises 1–12；本批新增 7 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 7
+    },
+    {
+      "id": "dmath_levin4_seq44_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.4 Exponential Sequences，预习、阅读、正文及练习；本批新增 5 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 5
+    },
+    {
+      "id": "dmath_levin4_seq44_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.4 Exponential Sequences，Additional Exercises 1–10；本批新增 8 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 8
+    },
+    {
+      "id": "dmath_levin4_seq45_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.5 Mathematical Induction，预习、阅读、正文及练习；本批新增 8 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 8
+    },
+    {
+      "id": "dmath_levin4_seq45_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.5 Mathematical Induction，Additional Exercises 1–25；本批新增 21 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 21
+    },
+    {
+      "id": "dmath_levin4_seq46_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.6 Strong Induction，预习、阅读、正文及练习；本批新增 5 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 5
+    },
+    {
+      "id": "dmath_levin4_seq46_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.6 Strong Induction，Additional Exercises 1–8；本批新增 7 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 7
+    },
+    {
+      "id": "dmath_levin4_seq47_investigate_review_01_09",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.7 Sequences Chapter Review，开篇及 Chapter Review 1–9；本批新增 3 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 3
+    },
+    {
+      "id": "dmath_levin4_seq47_review_late",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.7 Sequences Chapter Review，Chapter Review 10–17；本批新增 7 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 7
+    },
+    {
+      "id": "dmath_levin4_set51_investigate_only",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §5.1 Sets，正文调查；本批新增 1 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 1
+    },
+    {
+      "id": "dmath_levin4_sets51_exercises",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §5.1 Sets，Exercises 1–30；本批新增 25 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 25
+    },
+    {
+      "id": "dmath_levin4_function52_reading_before_exercises",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §5.2 Functions，阅读题；本批新增 2 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 2
+    },
+    {
+      "id": "dmath_levin4_function52_exercises",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §5.2 Functions，Exercises 1–30；本批新增 24 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 24
+    },
+    {
+      "id": "dmath_levin4_gen61_contextual_check",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §6.1 Generating Functions，随文核查；本批新增 1 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 1
+    },
+    {
+      "id": "dmath_levin4_gen61_exercises",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §6.1 Generating Functions，Exercises 1–16；本批新增 13 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 13
+    },
+    {
+      "id": "dmath_levin4_num62_contextual_checks",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §6.2 Introduction to Number Theory，随文核查；本批新增 1 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 1
+    },
+    {
+      "id": "dmath_levin4_num62_exercises",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §6.2 Introduction to Number Theory，Exercises 1–18；本批新增 8 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 8
+    },
+    {
+      "id": "dmath_levin4_intro01_investigate_and_reading",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §0.1 离散数学导入；独立数学转述与解析，新增 3 条，精确复用、开放参考和正文核查见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 3
+    },
+    {
+      "id": "dmath_levin4_intro02_investigate_and_reading",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §0.2 离散结构导入；独立数学转述与解析，新增 3 条，精确复用、开放参考和正文核查见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 3
+    },
+    {
+      "id": "dmath_levin4_count37_monty_contextual_supplement",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.7 三门问题；独立数学转述与解析，新增 1 条，精确复用、开放参考和正文核查见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 1
     }
   ],
   "known_notes": [
@@ -279,7 +579,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "2920380345f16b0b8def09dfd295aa57853a8975f70afc6acf6229f0066f50a0",
+    "questions": "890da9784d2f1b3923e802ada8834125f7ff1fb5326ce85000c9954cdc50506f",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }
