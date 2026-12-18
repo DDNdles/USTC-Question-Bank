@@ -1697,3 +1697,62 @@ Oscar Levin [作者第5章入口](https://discrete.openmathbooks.org/dmoi4/ch_st
 - #19 整复专用：取必选部分 $L=\{2,3,5\}$，由旧区间双射，所有 $B=L\cup D$ 且 $D\subseteq\{1,4,6\}$；前段旧计数 $2^{n-3}$ 给恰八项，旧三元幂集按大小分层。把每项代回的全表为 $\{2,3,5\}$、$\{1,2,3,5\}$、$\{2,3,4,5\}$、$\{2,3,5,6\}$、$\{1,2,3,4,5\}$、$\{1,2,3,5,6\}$、$\{2,3,4,5,6\}$、$\{1,2,3,4,5,6\}$。任一候选与 $D=B\setminus L$ 互相唯一确定，故没有其他项。
 - #26 整复专用：真旧题解已有同一副标准牌的一张牌的并集问题。令 $R$ 为红牌、$F$ 为人头牌；交集是红桃、方片两门，分别有J、Q、K，共6张。因此 $|R\cup F|=26+12-6=32$，交集不可重复计，不涉及抽两张的另一问。
 - #27 整复专用：旧解实际证明传递集 $Y$ 的后继 $Y\cup\{Y\}$ 仍传递。用空集为传递基例，依次取后继给 $T_1=\{\varnothing\}$、$T_2=\{\varnothing,T_1\}$、$T_3=\{\varnothing,T_1,T_2\}$。内层三集合基数分别为0、1、2，故确为三个不同元素。每一个内层集合都只含比它先列的 $T_i$，于是也能直接验每个都是整个 $T_3$ 的子集；$T_3$ 是所求实际例子。
+
+## Levin 4e §5.2 Functions：Reading Questions
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html) 与[固定版 p.423–434](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=423)（印页403–414）。前段唯一正式提问区为 [Reading Questions](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#rqs-intro-functions)，各题在p.434（印页414）；纸网页条件相同，没有独立的 Preview、Worksheet、Practice 或正文调查。作者[Exercises 1–30](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions) 始于同页，止于p.440，另批。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 对应 openbook-229001-levin-dmoi4，PDF 2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；独立中文数学重述与证明，未复制源码、图表或原答；非代码MIT。
+
+| 原位 | 客观目标 | 对账 |
+| --- | ---: | --- |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#rq-intro-functions-codom-range) | 1 | `229001-levin4-function52-reading-codomain-equal-size`：$f(X)\subseteq Y$，陪域预先指定，值域是实际输出；满射充要为相等。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#rq-intro-functions-equal-sizes) | 3 | `229001-levin4-function52-reading-codomain-equal-size`：回答一定满射、一定单射、能否恰好一个。原问无“有限”限制，区分有限同基数时的等价性与无限同基数时的正反例，不把旧 `229001-levin4-count38-body-five-functions` 的有限五元集讨论当作全覆盖。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#rq-intro-functions-q) | 0 | `229001-levin4-function52-reading-open-question`：开放非唯一参考；不代写读者真实感受。 |
+
+正文 [表格能否定出下一值](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#sec_structures-functions-3-20) 在同一段已回答：任何自然数均可作为该新输入的像，不能只凭表的趋势断定。其余 Example 5.2.1–10 已在正文解毕，概念对话与自答不另立目标。
+客观2原位、4目标由1条数学记录覆盖；另1开放原位、1条非唯一参考。共新增2条，不含尾 Exercises。
+
+#### Levin 4e §5.2 Functions：Exercises
+
+- [作者网页](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions)和[固定作者 PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)的正式 **Exercises** 均有同序30题；固定 PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，物理434–440页（印414–420）。两版的实际可见变体为 #1–4、#9–10、#14(a,d)、#15(4)，分别作答；没有把未知的互动变体计入原题。经[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)定位；教材独立重述和作答采用[作者许可](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) CC BY-NC-SA 4.0，与代码 MIT 隔离。原图未转载。
+- 30原号、88原问组。仅将真实不同的版别子问单列得110目标。进一步单列题目已明确要求的各结论，得138细槽：#12每个函数分别判单与满；#15每处并排指定的两个原像或基数单列；#20(3)(4)各分别问两个函数；#22–24各问函数判定、定义域、陪域和分类；#26–27各分一般/单/满/双；#28分别给两个等式的包含与相等条件。24条新记录覆盖89目标/117细槽，6个原位真整复另21目标/21细槽（其中 #19 为同节前段实际回答）；本表不重复计正文或阅读。
+- #8网页坐标与印本圆心一致，使用坐标等价数据答题。#14两版(a)的输入区间不同但像集恰好相同，(d)139与200确不同。#15(4)印本要完整的两个集合，网页要二者的基数，二者均有实际解；#26/27印本实际也有基数号（某些文本抽取会漏），和网页相同。#22–24的函数性与单满性按不同合理的定义域、陪域或值的类型分别说明。
+
+| 原号 | 作者锚 / 固定 PDF 物理页 | 原问组 / 版别目标 / 细槽 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 1 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#ww-functions-two-line) / 434 | 4/8/8 | 新增：`229001-levin4-function52-exercise-01`；两行表示中的像、原像、不动点与值域。 |
+| 2 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#ww-functions-inj-surj1) / 434–435 | 4/8/8 | 新增：`229001-levin4-function52-exercise-02`；同大小有限集上判定单射满射。 |
+| 3 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#ww-functions-inj-surj2) / 435 | 3/6/6 | 新增：`229001-levin4-function52-exercise-03`；较大有限域、鸽巢原理与像覆盖。 |
+| 4 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#ww-functions-inj-surj3) / 435 | 3/6/6 | 新增：`229001-levin4-function52-exercise-04`；较小有限域与不同输出。 |
+| 5 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#ww-functions-count-inj-surj1) / 435 | 5/5/5 | 新增：`229001-levin4-function52-exercise-05`；用两行表示穷举有限函数。 |
+| 6 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#ww-functions-count-inj-surj2) / 435 | 5/5/5 | 新增：`229001-levin4-function52-exercise-06`；两列函数输出的穷举与单射数。 |
+| 7 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-7) / 435–436 | 3/3/3 | 新增：`229001-levin4-function52-exercise-07`；读表、核对满性与重复值。 |
+| 8 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-8) / 436 | 3/3/3 | 新增：`229001-levin4-function52-exercise-08`；函数图像纵坐标与两行式。 |
+| 9 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#ww-functions-rec-quick) / 436 | 1/2/2 | 真既有整复：`229001-levin4-seq42-add-05`；下有完整专用。 |
+| 10 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#ww-functions-rec-ic) / 436 | 4/8/8 | 真既有整复：`MATH1009-tb-2.5.10`；下有完整专用。 |
+| 11 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-11) / 436–437 | 4/4/4 | 新增：`229001-levin4-function52-exercise-11`；有限轨道核算、单满射与循环。 |
+| 12 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-12) / 437 | 4/4/8 | 新增：`229001-levin4-function52-exercise-12`；不同定义域的线性公式与分段纤维。 |
+| 13 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-13) / 437 | 5/5/5 | 新增：`229001-levin4-function52-exercise-13`；取基数映射的纤维与幂集层级。 |
+| 14 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#ww-functions-sum-of-digits) / 437–438 | 4/6/6 | 新增：`229001-levin4-function52-exercise-14`；数位和、接续区间的像及多值原像。 |
+| 15 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-15) / 438 | 4/5/9 | 新增：`229001-levin4-function52-exercise-15`；坐标求和的纤维、三角格点与两版差异。 |
+| 16 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-16) / 438 | 3/3/3 | 新增：`229001-levin4-function52-exercise-16`；完整原像在单射与满射下的大小。 |
+| 17 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-17) / 438 | 1/1/1 | 新增：`229001-levin4-function52-exercise-17`；用两个完整原像覆盖定义域。 |
+| 18 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-18) / 438 | 3/3/3 | 新增：`229001-levin4-function52-exercise-18`；基数比较、纤维代表与选择公理。 |
+| 19 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-19) / 438 | 6/6/6 | 同批前段整复：`229001-levin4-function52-reading-codomain-equal-size`；下有完整专用。 |
+| 20 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-20) / 438–439 | 4/4/6 | 新增：`229001-levin4-function52-exercise-20`；复合保持性质、反推与像上的限制。 |
+| 21 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-21) / 439 | 2/2/2 | 新增：`229001-levin4-function52-exercise-21`；奇偶分支的反向求原像。 |
+| 22 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-22) / 439 | 1/1/4 | 新增：`229001-levin4-function52-exercise-22`；教师评分的函数建模和陪域。 |
+| 23 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-23) / 439 | 1/1/4 | 新增：`229001-levin4-function52-exercise-23`；固定发牌的卡到人与人到手牌模型。 |
+| 24 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-24) / 439 | 1/1/4 | 新增：`229001-levin4-function52-exercise-24`；发牌中未定义输入和陪域替代。 |
+| 25 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-25) / 439 | 1/1/1 | 真既有整复：`229001-levin4-seq45-add-19`；下有完整专用。 |
+| 26 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-26) / 439 | 1/1/4 | 新增：`229001-levin4-function52-exercise-26`；有限直接像的基数与局部单射。 |
+| 27 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-27) / 439 | 1/1/4 | 新增：`229001-levin4-function52-exercise-27`；有限陪域子集的原像可无限。 |
+| 28 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-28) / 439 | 3/3/6 | 新增：`229001-levin4-function52-exercise-28`；像与原像复合的纤维饱和和相等条件。 |
+| 29 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-29) / 440 | 2/2/2 | 真既有整复：`229001-levin4-structures-add-08`、`229001-levin4-structures-add-07`；下有完整专用。 |
+| 30 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html#exercises_intro-functions-30) / 440 | 2/2/2 | 真既有整复：`229001-levin4-structures-add-11`、`229001-levin4-structures-add-10`；下有完整专用。 |
+
+- #9 整复专用：旧解用任意非零首项与公比接受从0编号，并证任意 $a_n=a_0r^n$（逐项相邻商望远镜相乘）。本问 $f(0)=1$，所以网页 $r=4$ 给 $f(14)=4^{14}=268435456$；印本 $r=3$ 给 $f(12)=3^{12}=531441$。
+- #10 整复专用：旧解第(2)问真给等差向量任意项 $a+(j-1)d$；将首项改用0号并记增量 $d$，就是 $f(k)=f(0)+kd$。网页 $d=8,k=8$，在 $1,7,11,226$ 上逐项加64，得 $65,71,75,290$。印本 $d=6,k=7$，在 $1,7,17,155$ 上逐项加42，得 $43,49,59,197$。四个初值互为不同函数，不假设递推单独决定初值。
+- #19 整复专用：整复同节前段实际阅读第2问：其解已构造无限同基数 $X=Y=\mathbb N$ 时，移位 $s(n)=n+1$ 单而不满（漏0），以及 $t(n)=\lfloor n/2\rfloor$ 满而不单（$t(2k)=k$ 且 $t(0)=t(1)$）。故第(3)(4)均可能，这两个例子也足以给第(1)(2)（不要求同基数而允许同基数）。若另希望有限不同大小，第(1)可取单元集嵌到二元集，第(2)可取二元集常值映到单元集。第(5)(6)不可能：有限同为 $m$ 时，单射产生 $m$ 个不同输出、遂覆盖整个陪域；满射若发生碰撞则只有至多 $m-1$ 个输出，不可能覆盖 $m$ 个。因而六项依次是可以、可以、可以、可以、不可以、不可以。
+- #25 整复专用：既有实际握手归纳解已给无人时0次；增添第 $n+1$ 人只会与已有 $n$ 人各新增一次，且没有其它新增握手。因此完整递推是 $f(0)=0,\ f(n+1)=f(n)+n$（$n\ge0$），不是仅复用闭式。
+- #29 整复专用：既有实际 -08 已分双向证明 $f(A\cup B)=f(A)\cup f(B)$ 对所有函数恒真：原像见证属于至少一集合等价于输出属于那一侧的像。-07 已证 $f(A\cap B)\subseteq f(A)\cap f(B)$ 并有严格例：在 $\{0,1\}$ 上取常值0及 $A=\{0\},B=\{1\}$，左空而右为 $\{0\}$。取恒等映射或 $A=B$ 又相等，故交集的等号是有时成立而非总成立。
+- #30 整复专用：原像的并与交两个等式都恒成立。旧 -11 逐元素证 $x$ 属于原像的并恰为 $f(x)\in A$ 或 $f(x)\in B$；旧 -10 同证交等价于 $f(x)\in A$ 且 $f(x)\in B$。这些分别是并与交右端的成员条件，因而原等式左右两集合相同，不需 $f$ 可逆。
