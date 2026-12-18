@@ -5,24 +5,24 @@
   "name_en": "Complex Analysis",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《复分析》（MATH3008）结构化题库，共 308 条。既有 2011–2026 年 23 套题的记录保留；2021 春期末新增 3 条，卷中其余已覆盖问位逐项在来源账对应。",
+  "description": "中国科学技术大学《复分析》（MATH3008）结构化题库，共 312 条。既有期中、期末题与新增的 2021 春期末覆盖保留；2026 春宋百林班期中 A 卷新增 4 条，已覆盖问位逐项对应旧题。",
   "stats": {
-    "total": 308,
+    "total": 312,
     "quarantined": 2,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 13,
       "community": 0,
-      "ai": 295
+      "ai": 299
     },
     "by_type": {
-      "proof": 122,
-      "solve": 186
+      "proof": 123,
+      "solve": 189
     },
     "by_difficulty": {
       "1": 4,
-      "2": 49,
-      "3": 140,
+      "2": 51,
+      "3": 142,
       "4": 96,
       "5": 19
     },
@@ -53,19 +53,26 @@
       "count": 3,
       "rights": "third_party_exam",
       "description": "2021-07-17 复分析春季期末：10 个原号、16 个作答目标，新增 3 条，逐位复用见来源账"
+    },
+    {
+      "id": "complex_2026s_mid_a",
+      "count": 4,
+      "rights": "third_party_exam",
+      "description": "2026 春复分析宋百林班期中 A 卷：8 道原题、15 个作答目标，新增 4 条。与韦勇班 B 卷分开。"
     }
   ],
   "known_notes": [
     "2026 年复分析期中试卷（13 题）附参考解答标记为 origin=official；2011–2025 年 22 套无标答期中/期末真题共 292 题由模型独立给出严格证明与计算（origin=ai）。",
     "原 7 道隔离题已对照原卷恢复并完成严格论证（含修正单连通域认定），剩余 2 题因原卷确实缺条件或条件冲突保持 quality.quarantined=true。",
-    "2021-07-17 春季复分析期末公开归档为一张横向物理页、左右两逻辑页。共 10 原号、16 个作答目标：新录第 4(1)、第 9、10 题，其余 8 个作答目标由既有题完整覆盖。新增解答为独立推导。"
+    "2021-07-17 春季复分析期末公开归档为一张横向物理页、左右两逻辑页。共 10 原号、16 个作答目标：新录第 4(1)、第 9、10 题，其余 8 个作答目标由既有题完整覆盖。新增解答为独立推导。",
+    "2025–2026 学年第二学期宋百林班复分析期中 A 卷，共 8 道原题、15 个作答目标。新增 4 条覆盖 6 个目标，其余 9 个目标复用旧题。卷面未印月日，与既有韦勇班 B 卷分开。"
   ],
   "files": {
     "questions": "courses/MATH3008/questions.jsonl",
     "taxonomy": "courses/MATH3008/taxonomy.json"
   },
   "sha256": {
-    "questions": "a379cd34e303ea95d9702e92ba4e414dc4a3a1408efca155ff603b6129e1bb3a",
+    "questions": "1a12f75fe51246f1cb15cd6a593000ebbf3021238177466f837eb273b9c11f10",
     "taxonomy": "e03e318d384a7d49316a0e4cc76149bcdf8607e4ecde593f01312b1f42ae3cf8"
   }
 }
