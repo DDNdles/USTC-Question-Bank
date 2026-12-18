@@ -11,9 +11,9 @@
     "quarantined": 0,
     "taxonomy_nodes": 18,
     "by_origin": {
-      "official": 50,
+      "official": 49,
       "community": 0,
-      "ai": 0
+      "ai": 1
     },
     "by_type": {
       "multi": 25,
@@ -42,7 +42,7 @@
     "taxonomy": "courses/MIL1001/taxonomy.json"
   },
   "sha256": {
-    "questions": "ea6b5c16682c5ca30a260ab2e1d2c493c5cddfc46cbd06366e477e131f2f8668",
+    "questions": "6002321cdaf026ed293cd641f368154193595d6284877bb11c7186ab18b35e03",
     "taxonomy": "02000b9c221e9711a300d6edb25462918e5a4102e991ebcca93cd09d27f26194"
   }
 }

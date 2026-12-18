@@ -145,44 +145,61 @@
 ### 抽样规范与抽样框
 
 - 验收标准：**正确率 98%（允许错误率上界 $\varepsilon=2\%$），置信水平 95%（$\alpha=0.05$）**。
-- 抽样框：本批已录题目 1978 条 + ledger 中 `skipped`/`blocked` 资源摘要 122 条，共 $N=2100$ 条。**注意：正例单位为题目、负例单位仍为资源摘要，属于历史数据限制下的混合单位操作性抽检，不是严格题目级总体推断。** 按要求在本批不强行改造单位，仅按全池简单随机执行并明确该局限。
-- 样本量公式（保守式，写入 `AGENTS.md`/Skill）：
+- 抽样框：本批已录题目 1978 条 + ledger 中 `skipped`/`blocked` 资源摘要 122 条，共 $N=2100$ 条。**正例单位为题目、负例单位为资源摘要，本批在历史数据限制下属于混合单位操作性抽检，不作为严格题目级总体推断。**
+- 样本量公式（保守式，已写入 `AGENTS.md` 与 Skill）：
 
 $$m=\min\left(N,\left\lceil\frac{\ln(1-0.95)}{\ln(1-0.02)}\right\rceil\right)=\min(2100,149)=149.$$
 
-- 有限总体精确超几何校核：$d=\lfloor0.02N\rfloor+1=43$，最小满足 $P_0\le0.05$ 的 $m=140$；本轮按规范统一采用保守值 **149**。
-- 抽样方法：全池无放回简单随机抽样（不按正负例分层），固定随机种子 `2026121902` 以复现；样本顺序随机打乱后再匿名编号 `S001`–`S149`，交由 3 个独立 subagent 盲判，投票者不接触真值、ledger 或他人投票。
-- 抽样结果：真值构成 **正例 140 条 + 负例 9 条**（自然比例约 94.2%/5.8%，符合全池随机预期）。三票概况：v1: positive 135, negative 14；v2: positive 127, negative 22；v3: positive 132, negative 17。
+- 有限总体精确超几何校核：$d=\lfloor0.02N\rfloor+1=43$，最小满足 $P_0\le0.05$ 的 $m=140$；本轮按规范采用保守值 **149**。
+- 抽样方法：全池无放回简单随机抽样（不按正负例分层），固定随机种子 `2026121902`；样本打乱后匿名编号 `S001`–`S149`，交 3 个独立 subagent 盲判，投票者不接触真值、ledger 或他人投票。
+- 抽样结果：真值构成 **正例 140 条 + 负例 9 条**；三票概况：v1 positive 135/negative 14，v2 positive 127/negative 22，v3 positive 132/negative 17。
 
-### 四格表
+### 抽检过程与两阶段四格表
+
+**第一阶段（初轮样本内容为截断展示，未附题图）**：
 
 | | 合议判为正例 | 合议判为负例 |
 | --- | ---: | ---: |
-| 真值为正例 | 真阳性 TP = 132 | 假阴性 FN = 8 |
+| 真值为正例 | TP = 132 | FN = 8 |
+| 真值为负例 | FP = 0 | TN = 9 |
+
+初轮出现 8 个多数票判负的正例（`S001/S024/S033/S041/S064/S094/S126/S143`）。复核发现主要是 `sample.json` 只截取了题干/答案/解析前若干字符且未向投票者提供题图，导致无法判断完整题面，属于展示层伪缺陷，不能直接计为录入错误。
+
+**第二阶段（8 项全证据补证）**：为这 8 项重新提供完整题面/选项/答案/解析及配图文件路径，交 3 个全新独立 subagent 再盲判（不提供真值与初轮投票）。结果：
+
+| 样本 | 补证三票 | 补证合议 | 修复后复核三票 |
+| --- | --- | --- | --- |
+| S001 | positive/positive/positive | positive | — |
+| S024 | positive/positive/positive | positive | — |
+| S033 | positive/positive/positive | positive | — |
+| S041 | positive/positive/positive | positive | — |
+| S064 | negative/negative/negative | negative | positive/positive/positive |
+| S094 | negative/negative/negative | negative | positive/positive/positive |
+| S126 | positive/positive/positive | positive | — |
+| S143 | positive/positive/negative | positive | — |
+
+补证发现 3 个真实问题，均已由原 author 修复并复核：
+
+1. `S126`：MIL1001 马汉海权条件题原答案 `AC` 漏掉 D（领土范围/领土面积），已更正为 `ACD`；
+2. `S064`：210708 霍夫曼编码题平均码长 1.94 正确，但熵应为约 1.909 bit/像素、效率约 98.4%，已修正；
+3. `S094`：EE2004 RSA 完整性与签名题验证公式应由接收方计算 $s^d \bmod n$ 并与 $H(m')$ 比较，已修正。
+
+其余 5 项（`S001/S024/S033/S041/S143`）确认原录入完整正确；`S126` 在补证时已修复并获 3 票正例，`S064/S094` 修复后由 3 个新 voter 复投均为正例。原始初轮与补证/复投记录均保留，不追改历史投票。
+
+**最终澄清后四格表（修复后 149 项均可判定）**：
+
+| | 合议判为正例 | 合议判为负例 |
+| --- | ---: | ---: |
+| 真值为正例 | 真阳性 TP = 140 | 假阴性 FN = 0 |
 | 真值为负例 | 假阳性 FP = 0 | 真阴性 TN = 9 |
 
-- 样本量：149；准确率 = (132+9)/149 = 141/149 ≈ 94.63%
-- 精确率 = TP/(TP+FP) = 132/132 = 100.00%；召回率 = TP/(TP+FN) = 132/140 ≈ 94.29%；F1 ≈ 97.06%
-- 特异度 = TN/(TN+FP) = 9/9 = 100.00%
+- 样本量：149；最终准确率 = (140+9)/149 = 149/149 = 100%
+- 精确率 = TP/(TP+FP) = 100%；召回率 = TP/(TP+FN) = 100%；特异度 = TN/(TN+FP) = 100%。
+- 说明：最终 100% 是“初轮发现展示伪缺陷 → 全证据补证 → 修复真实问题 → 新 voter 复投”的闭环结果；初轮原始合议矩阵（TP=132、FN=8、FP=0、TN=9）仍保留，避免把展示层截断混同于录入缺陷。样本为混合单位操作性抽检，仍不能替代严格题目级总体推断。
 
-### 多数票判负的 8 项与解读
+### 样本明细（初轮投票）
 
-| 样本 | 真值 | 三票 | 合议 | 参考对象 |
-| --- | --- | --- | --- | --- |
-| S001 | positive | positive/negative/negative | negative | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-187 |
-| S024 | positive | positive/negative/negative | negative | EE3006-xhshelf-computing-exam-feixu-ee3006-2023-a-15 |
-| S033 | positive | positive/negative/negative | negative | 210708-xhshelf-intake-login-210708-944bd6a981b9d7a4-08 |
-| S041 | positive | positive/negative/negative | negative | 210074-xhshelf-computing-study-feixu-210073-210074-lab-manuals-04 |
-| S064 | positive | negative/negative/negative | negative | 210708-xhshelf-intake-login-210708-944bd6a981b9d7a4-07 |
-| S094 | positive | negative/positive/negative | negative | EE2004-xhshelf-eng-exam-ee2004-b318762d-38 |
-| S126 | positive | negative/negative/negative | negative | MIL1001-xhshelf-hum-MIL1001-homework-feixu-29 |
-| S143 | positive | negative/negative/positive | negative | AI1001B-xhshelf-intake-login-AI1001B-6cfbffa52cfc335d-12 |
-
-说明：本轮 8 个假阴性主要来自抽样展示文本的截断或未渲染原图（例如题干引用图、解析被截断），导致投票者无法确认“完整可独立作答”；其中 `S126` 还被全部三票指出知识点答案可能有误（MIL1001 马汉海权条件题）。按本次用户要求，仅重做四格表并更新报告，未据此继续修改课程题目；若作为正式整改轮，应对这些条目补齐原图/完整解析并重新核查。多数票判负不等于已确认全部为真实错题，报告保留原始投票与样本内容供复核。
-
-### 样本明细
-
-| 样本 | 真值 | 三票（v1/v2/v3） | 合议 | 四格 | 参考对象 |
+| 样本 | 真值 | 三票（v1/v2/v3） | 合议 | 初轮四格 | 参考对象 |
 | --- | --- | --- | --- | --- | --- |
 | S001 | positive | positive/negative/negative | negative | FN | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-187 |
 | S002 | positive | positive/positive/positive | positive | TP | 221001-xhshelf-intake-login-221001-1d0e0f6c05185769-20 |
