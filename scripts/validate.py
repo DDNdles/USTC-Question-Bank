@@ -28,6 +28,7 @@ ALLOWED_RIGHTS = {
     "third_party_community",
     "third_party_textbook_and_community",
 }
+ALLOWED_CATEGORIES = {"common", "professional"}
 ALLOWED_ASSET_SUFFIXES = {".svg", ".webp", ".png"}
 MAX_ASSET_BYTES = 500 * 1024  # 500 KB per figure
 FORBIDDEN_SUFFIXES = {".pdf", ".sqlite", ".sqlite3", ".db", ".zip", ".rar", ".jpg", ".jpeg"}
@@ -57,6 +58,8 @@ def validate_figures(
     asset_base_url: str | None,
     referenced_assets: set[str],
     errors: list[str],
+    *,
+    root: pathlib.Path = ROOT,
 ) -> None:
     if not isinstance(figures, list):
         errors.append(f"[{qid}] figures must be an array")
@@ -72,7 +75,7 @@ def validate_figures(
         if asset_base_url is None:
             local_asset = course_dir / fpath
             if not local_asset.is_file():
-                errors.append(f"[{qid}] missing local figure file: {local_asset.relative_to(ROOT).as_posix()}")
+                errors.append(f"[{qid}] missing local figure file: {local_asset.relative_to(root).as_posix()}")
             else:
                 if local_asset.stat().st_size > MAX_ASSET_BYTES:
                     errors.append(
@@ -83,15 +86,56 @@ def validate_figures(
                     errors.append(f"[{qid}] figure sha256 mismatch for {fpath}")
 
 
-def main() -> int:
+def validate_meta_record(
+    code: str,
+    meta: dict,
+    errors: list[str],
+) -> set[str]:
+    """Validate course meta.json required fields and return declared batch IDs."""
+    if meta.get("schema_version") != "1.0":
+        errors.append(f"[{code}] meta.json invalid schema_version: {meta.get('schema_version')!r}")
+    if meta.get("code") != code:
+        errors.append(f"[{code}] meta.json code mismatch: {meta.get('code')!r}")
+    for field in ("name", "name_en", "department", "description"):
+        val = meta.get(field)
+        if not isinstance(val, str) or not val.strip():
+            errors.append(f"[{code}] meta.json missing or empty {field}")
+    if meta.get("category") not in ALLOWED_CATEGORIES:
+        errors.append(f"[{code}] meta.json invalid category: {meta.get('category')!r}")
+    if not isinstance(meta.get("known_notes"), list):
+        errors.append(f"[{code}] meta.json known_notes must be an array")
+
+    declared_batches: set[str] = set()
+    batches = meta.get("batches")
+    if not isinstance(batches, list):
+        errors.append(f"[{code}] meta.json batches must be an array")
+    else:
+        for idx, b in enumerate(batches):
+            if not isinstance(b, dict):
+                errors.append(f"[{code}] meta.json batches[{idx}] must be an object")
+                continue
+            bid = b.get("id")
+            if not isinstance(bid, str) or not bid.strip():
+                errors.append(f"[{code}] meta.json batches[{idx}] missing id")
+            else:
+                declared_batches.add(bid)
+            if b.get("rights") not in ALLOWED_RIGHTS:
+                errors.append(f"[{code}] meta.json batch {bid!r} invalid rights: {b.get('rights')!r}")
+            bdesc = b.get("description")
+            if not isinstance(bdesc, str) or not bdesc.strip():
+                errors.append(f"[{code}] meta.json batch {bid!r} missing description")
+    return declared_batches
+
+
+def validate_repo(root: pathlib.Path = ROOT) -> tuple[list[str], list[str], dict[str, int]]:
     errors: list[str] = []
     warnings: list[str] = []
 
     # 1. Check forbidden raw/binary files outside .git and dist/
-    for p in ROOT.rglob("*"):
+    for p in root.rglob("*"):
         if not p.is_file():
             continue
-        rel = p.relative_to(ROOT)
+        rel = p.relative_to(root)
         if rel.parts[0] in {".git", "dist", "__pycache__"}:
             continue
         suf = p.suffix.lower()
@@ -119,13 +163,15 @@ def main() -> int:
                     f"Image asset exceeds {MAX_ASSET_BYTES // 1024} KB limit: {rel.as_posix()}"
                 )
 
-    # 2. Load manifest
-    manifest_path = ROOT / "manifest.json"
+    # 2. Load manifest and optional NOTICE.md
+    manifest_path = root / "manifest.json"
     if not manifest_path.is_file():
-        print("ERROR: manifest.json missing", file=sys.stderr)
-        return 1
+        errors.append("manifest.json missing")
+        return errors, warnings, {"courses": 0, "questions": 0, "official": 0, "community": 0, "ai": 0, "quarantined": 0}
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     asset_base_url: str | None = manifest.get("asset_base_url")
+    notice_path = root / "NOTICE.md"
+    notice_text: str | None = notice_path.read_text(encoding="utf-8") if notice_path.is_file() else None
 
     global_ids: set[str] = set()
     total_questions = 0
@@ -134,10 +180,10 @@ def main() -> int:
 
     for c_entry in manifest["courses"]:
         code = c_entry["code"]
-        c_dir = ROOT / "courses" / code
-        meta_path = ROOT / c_entry["paths"]["meta"]
-        tax_path = ROOT / c_entry["paths"]["taxonomy"]
-        q_path = ROOT / c_entry["paths"]["questions"]
+        c_dir = root / "courses" / code
+        meta_path = root / c_entry["paths"]["meta"]
+        tax_path = root / c_entry["paths"]["taxonomy"]
+        q_path = root / c_entry["paths"]["questions"]
 
         for label, fp in (("meta", meta_path), ("taxonomy", tax_path), ("questions", q_path)):
             if not fp.is_file():
@@ -154,6 +200,8 @@ def main() -> int:
 
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
         tax = json.loads(tax_path.read_text(encoding="utf-8"))
+        declared_batches = validate_meta_record(code, meta, errors)
+        batches_is_list = isinstance(meta.get("batches"), list)
 
         # Check taxonomy integrity
         kp_ids: set[str] = set()
@@ -171,6 +219,7 @@ def main() -> int:
         c_quarantined = 0
         c_count = 0
         referenced_assets: set[str] = set()
+        used_batches: set[str] = set()
 
         for lineno, raw_line in enumerate(q_path.read_text(encoding="utf-8").splitlines(), start=1):
             if not raw_line.strip():
@@ -212,19 +261,21 @@ def main() -> int:
             elif qtype in {"single", "multi"} and len(options) < 2:
                 errors.append(f"[{qid}] choice question ({qtype}) requires at least 2 options")
 
-            validate_figures(qid, c_dir, stem.get("figures", []), asset_base_url, referenced_assets, errors)
-            validate_figures(qid, c_dir, ans.get("figures", []), asset_base_url, referenced_assets, errors)
-            validate_figures(qid, c_dir, sol.get("figures", []), asset_base_url, referenced_assets, errors)
+            validate_figures(qid, c_dir, stem.get("figures", []), asset_base_url, referenced_assets, errors, root=root)
+            validate_figures(qid, c_dir, ans.get("figures", []), asset_base_url, referenced_assets, errors, root=root)
+            validate_figures(qid, c_dir, sol.get("figures", []), asset_base_url, referenced_assets, errors, root=root)
             if isinstance(options, list):
                 for opt in options:
                     validate_figures(
-                        qid, c_dir, opt.get("figures", []), asset_base_url, referenced_assets, errors
+                        qid, c_dir, opt.get("figures", []), asset_base_url, referenced_assets, errors, root=root
                     )
 
             if not (ans.get("md") or "").strip():
                 errors.append(f"[{qid}] empty answer.md")
             if ans.get("origin") not in ALLOWED_ORIGINS:
                 errors.append(f"[{qid}] invalid answer.origin: {ans.get('origin')!r}")
+            if not isinstance(ans.get("origin_detail"), str) or not ans.get("origin_detail", "").strip():
+                errors.append(f"[{qid}] empty answer.origin_detail")
             if not (sol.get("md") or "").strip():
                 errors.append(f"[{qid}] empty solution.md")
 
@@ -241,6 +292,13 @@ def main() -> int:
 
             if src.get("kind") not in ALLOWED_SOURCE_KINDS:
                 errors.append(f"[{qid}] invalid source.kind: {src.get('kind')!r}")
+            batch_id = src.get("batch")
+            if not isinstance(batch_id, str) or not batch_id.strip():
+                errors.append(f"[{qid}] empty source.batch")
+            else:
+                used_batches.add(batch_id)
+                if batches_is_list and batch_id not in declared_batches:
+                    errors.append(f"[{qid}] unregistered source.batch {batch_id!r} not in meta.json batches")
             if src.get("exam_kind") not in ALLOWED_EXAM_KINDS:
                 errors.append(f"[{qid}] invalid source.exam_kind: {src.get('exam_kind')!r}")
             if src.get("rights") not in ALLOWED_RIGHTS:
@@ -255,6 +313,11 @@ def main() -> int:
             c_origins[ans.get("origin")] += 1
             if qual.get("quarantined"):
                 c_quarantined += 1
+
+        if notice_text is not None:
+            for batch_id in sorted(used_batches | declared_batches):
+                if f"`{batch_id}`" not in notice_text:
+                    warnings.append(f"[{code}] batch {batch_id!r} not attributed in NOTICE.md")
 
         # Ensure no unreferenced orphan images under courses/<code>/assets/
         assets_dir = c_dir / "assets"
@@ -290,10 +353,27 @@ def main() -> int:
             f"manifest quarantined mismatch: actual={total_quarantined}, manifest={manifest['stats']['quarantined']}"
         )
 
+    summary = {
+        "courses": len(manifest["courses"]),
+        "questions": total_questions,
+        "official": total_origins["official"],
+        "community": total_origins["community"],
+        "ai": total_origins["ai"],
+        "quarantined": total_quarantined,
+    }
+    return errors, warnings, summary
+
+
+def main() -> int:
+    errors, warnings, summary = validate_repo(ROOT)
+    if summary["courses"] == 0 and errors == ["manifest.json missing"]:
+        print("ERROR: manifest.json missing", file=sys.stderr)
+        return 1
+
     print(
-        f"Validated {len(manifest['courses'])} courses, {total_questions} questions "
-        f"(official={total_origins['official']}, community={total_origins['community']}, "
-        f"ai={total_origins['ai']}, quarantined={total_quarantined})."
+        f"Validated {summary['courses']} courses, {summary['questions']} questions "
+        f"(official={summary['official']}, community={summary['community']}, "
+        f"ai={summary['ai']}, quarantined={summary['quarantined']})."
     )
     if warnings:
         print(f"Warnings ({len(warnings)}):")

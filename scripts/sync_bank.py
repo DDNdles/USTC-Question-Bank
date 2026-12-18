@@ -20,6 +20,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SEMVER_RE = re.compile(r"^(\d+)\.(\d+)\.(\d+)$")
 README_ROW_RE = re.compile(r"^\| `([^`]+)` \| (.+?) \|$")
 README_TOTAL_RE = re.compile(r"^\| \*\*合计\*\* \|")
+README_FIG_RE = re.compile(r"^(.*?)（含\s*\d+\s*张(配图|解图)）$")
+README_YEAR_NUM_RE = re.compile(r"\b(?:19|20)\d{2}\b")
 
 
 def sha256_file(path: pathlib.Path) -> str:
@@ -159,6 +161,31 @@ def recompute_course(
     return entry, kp_nodes, meta_changed
 
 
+def _sync_readme_name_col(course_name: str, existing_name_col: str | None, fig_n: int) -> str:
+    if existing_name_col is None:
+        return f"{course_name}（含 {fig_n} 张配图）" if fig_n > 0 else course_name
+    m = README_FIG_RE.match(existing_name_col)
+    if m:
+        base, label = m.group(1), m.group(2)
+        return f"{base}（含 {fig_n} 张{label}）" if fig_n > 0 else base
+    return f"{existing_name_col}（含 {fig_n} 张配图）" if fig_n > 0 else existing_name_col
+
+
+def _sync_readme_years_col(years: list[int], existing_years_col: str | None) -> str:
+    if existing_years_col is None:
+        return format_year_range(years)
+    if not years:
+        return existing_years_col
+    if existing_years_col.strip() in {"—", "-", ""}:
+        return format_year_range(years)
+    found = [int(y) for y in README_YEAR_NUM_RE.findall(existing_years_col)]
+    if "、" in existing_years_col:
+        return existing_years_col if set(found) == set(years) else format_year_range(years)
+    if found and (min(found), max(found)) == (min(years), max(years)):
+        return existing_years_col
+    return format_year_range(years)
+
+
 def update_readme_table(
     readme_path: pathlib.Path,
     course_entries: list[dict[str, Any]],
@@ -184,16 +211,14 @@ def update_readme_table(
     def format_course_row(code: str, name_col: str | None = None, years_col: str | None = None) -> str:
         c = by_code[code]
         kp_n = kp_by_code[code]
-        if name_col is None:
-            assets_dir = readme_path.parent / "courses" / code / "assets"
-            fig_n = sum(1 for p in assets_dir.iterdir() if p.is_file()) if assets_dir.is_dir() else 0
-            name_col = f"{c['name']}（含 {fig_n} 张配图）" if fig_n > 0 else c["name"]
-        if years_col is None:
-            years_col = format_year_range(c["exam_years"])
+        assets_dir = readme_path.parent / "courses" / code / "assets"
+        fig_n = sum(1 for p in assets_dir.iterdir() if p.is_file()) if assets_dir.is_dir() else 0
+        synced_name = _sync_readme_name_col(c["name"], name_col, fig_n)
+        synced_years = _sync_readme_years_col(c["exam_years"], years_col)
         return (
-            f"| `{code}` | {name_col} | {c['total']:,} | {c['by_origin']['official']:,} | "
+            f"| `{code}` | {synced_name} | {c['total']:,} | {c['by_origin']['official']:,} | "
             f"{c['by_origin']['community']:,} | {c['by_origin']['ai']:,} | {c['quarantined']:,} | "
-            f"{years_col} | {kp_n:,} |"
+            f"{synced_years} | {kp_n:,} |"
         )
 
     for line in lines:
