@@ -1070,3 +1070,91 @@ Exercises 7D 全节 #1–20，物理 pp.282–283／印 pp.268–269。本片段
 | #18 | p.283，Item.982 | 真旧 `MATH1009-exam-2019s-f-07` 中明用的实正交谱定理完整特用 | 在标准内积 $\mathbb R^n$ 写 $T(x)=Ax$，因 $A^{\mathsf T}=A$，有 $\langle Ax,y\rangle=\langle x,Ay\rangle$，故自伴。实谱定理给实标准正交特征基，把这些实列排为 $Q$；其列正交归一使 $Q^*=Q^{\mathsf T}=Q^{-1}$，所以 $Q$ 是实酉矩阵且 $Q^*AQ$ 对角。这里不是只说某个复相似矩阵存在。 |
 | #19(a–c) | p.283，Item.983；子项 984–986 | 真旧整复 `EE2009-cw-03-05`(1)(2) 的归一化专用 | 真旧以反变换证明未归一的 Parseval，并实际展开两次负指数 DFT 给 $D^2= nP$，其中 $(Pz)_k=z_{-k\bmod n}$：展开后内层是 $\sum_{m=0}^{n-1}\zeta^{m(k+\ell)}$，$\zeta=e^{-2\pi i/n}$，仅 $k+\ell\equiv0$ 时等于 $n$，否则为零。源算子 $\mathcal F=D/\sqrt n$。(a) Parseval 给 $\lVert\mathcal F z\rVert^2=\lVert z\rVert^2$，有限同维等距即酉；亦可用同一几何和逐列验证 Gram 为恒等。(b) $\mathcal F^2=P$ 且 $P^2=I$，故 $\mathcal F^{-1}=\mathcal F P$；逐输入正是 $\mathcal F(z_n,z_{n-1},\ldots,z_1)$，约定 $z_n=z_0$。(c) $\mathcal F^4=P^2=I$。$n=1$ 时同样成立；未把未归一的 $D^4$ 当成恒等。 |
 | #20 | p.283，Item.987 | 真旧 `MATH3001-exam-2019-m-09`、`MATH1004-exam-2021s-f-09` 的正对角 QR 逆序完整专用 | $A$ 列独立且为方阵，故它及 $A^*$ 可逆。正对角上三角 QR 分解 $A^*=Q_0R_0$ 来自按列 Gram–Schmidt：第 $j$ 个对角元是该列的非零正交残量长度，故为正。唯一性中 $Q_2^*Q_1=R_2R_1^{-1}$ 既酉又上三角、对角实正，逐列正交归一使它只能为 $I$（首列仅首项，首项为 $1$，遂清首行余项，再归纳）。取伴随得 $A=R_0^*Q_0^*$，左因子下三角且对角实正，右因子酉。反向任何原要求的 $RQ$ 取伴随均为同一个唯一标准 QR，因此得到原顺序的存在与唯一。 |
+
+## Axler 第4版 §7E（奇异值分解）全节，原 #1–17
+
+原源：Sheldon Axler，*Linear Algebra Done Right*，英文第4版作者正式PDF，©2024，作者页 13 December 2026。[物理 p.292／书页278](https://linear.axler.net/LADR4e.pdf#page=292)、[物理 p.293／书页279](https://linear.axler.net/LADR4e.pdf#page=293)；p.294 起 §7F。固定 PDF 404 页，SHA-256 `8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2`。[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，独立中文重述与独立证明；下列正文核验单列，不复制书页或图。
+
+**口径：** 17 个正式原号、23 个字母分款细项（#8 五款，#11、#12 各两款，其余各一）。4 条新增、4 原号同组完整合答及 9 原号真旧/已证明的方法完整专用。另列 2 处随文核验（同一例的两句指令不另制正式编号）；正文诗不是数学任务。真主 `ce5abe8aa2bad1d6b89164a4b34c2c80faa4b858` 含 33,749 条正常题，经跨科去重；所说完整奇异值表按定义域维数计，含所需零值，不混用只列非零谱的工程记法。
+
+| 原题 | 物理页及定位 | 处置 | 对应论证 |
+| --- | --- | --- | --- |
+| #1 | p.292，Item.999 | 真旧 `MATH1009-tb-9.6.6` 完整专用 | 若 $T=0$ 则 $T^*T=0$，所有奇异值为零。反向奇异值全零使正算子 $T^*T$ 在标准正交谱基上的对角全为零，故 $T^*T=0$。真旧逐点证 $\langle T^*Tv,v\rangle=\lVert Tv\rVert^2$，由此推出 $T=0$，矩形映射亦可。 |
+| #2 | p.292，Item.1000 | 新 `MATH1004-axler4e-7e-02`(a) | 正奇异值 $s$ 对应 $T^*T$ 的非零本征向量 $v$，取 $w=Tv/s$，非零且两式成立；反向用相互关系推出 $T^*Tv=s^2v$。保留源前提 $s>0$，没有将它外推到矩形映射的零奇异值。 |
+| #3 | p.292，Item.1001 | 真旧 `MATH1004-axler4e-5d-14` 的非零二阶幂零例完整专用 | 旧例 $N=E_{12}$ 非零且 $N^2=0$，现于 $\mathbb C^2$ 取 $T=5N$。其特征值全为零（平方为零，且 $Te_1=0$）。又 $T^*T e_1=0,\ T^*T e_2=25e_2$，从而奇异值恰 $5,0$。不能把两个“特征值”集合混为一谈。 |
+| #4 | p.292，Item.1002 | 新 `MATH1004-axler4e-7e-04`(a) | 在 $T^*T$ 的标准正交谱基上，单位向量的像范数平方是 $s_j^2$ 的凸加权。若极值不同，取 $\sqrt{1-t}e_n+\sqrt t e_1$ 实现平方区间每点，再开非负平方根；端点相同则单值。与只证 $\lVert T\rVert=s_1$ 不同。 |
+| #5 | p.292，Item.1003 | 新 `MATH1004-axler4e-7e-05`(a) | 复坐标矩阵为 $\begin{pmatrix}0&-4\\1&0\end{pmatrix}$，其伴随积是 $\operatorname{diag}(1,16)$，奇异值 $4,1$。未把矩阵自身的特征值模当成奇异值。 |
+| #6 | p.292，Item.1004 | 同组完整答于 `MATH1004-axler4e-7e-05`(b) | 原题引用 6.34，内积区间明确为 $[-1,1]$。取 $e_0=1/\sqrt2,\ e_1=\sqrt{3/2}x,\ e_2=\sqrt{5/2}(3x^2-1)/2$，得 $De_0=0,\ De_1=\sqrt3e_0,\ De_2=\sqrt{15}e_1$，故奇异值为 $\sqrt{15},\sqrt3,0$。真 `MATH1009-exam-2022s-f-12`(1) 只同区间同基，未算微分伴随积；源 #6 也不是 §6B #8 的 $[0,1]$ 例。 |
+| #7 | p.292，Item.1005 | 谱基法与真旧 `011186-tb-49` 的奇异值计算完整专用 | 真旧二阶积只用其实对称谱基的部分：实自伴或复自伴有相应标准正交谱基，复正规也由其谱定理取得同类基。若 $Te_j=\lambda_je_j$，则在这组基 $T^*e_j=\overline{\lambda_j}e_j$，于是 $T^*Te_j=\lvert\lambda_j\rvert^2e_j$。取非负平方根给 $\lvert\lambda_j\rvert$，按各特征空间的维数计重数，最后整体降序。不采用该旧题有关左、右奇异向量可同号的说法，也不扩大到任意实正规。 |
+| #8(a–e) | p.292，Item.1006；子项 1007–1011 | 同组完整答于 `MATH1004-axler4e-7e-02`(b) | (a) 展开像仍在 $\operatorname{span}f_j$，且 $Te_j=s_jf_j$ 给反向包含；(b) $\ker T=(\operatorname{span}e_j)^\perp$；(c)(d) 从 $T^*w=\sum_j s_j\langle w,f_j\rangle e_j$ 算 $T^*T$ 在 $e_j$ 的特征值 $s_j^2$、在余空间为零，得全部正奇异值与逐轴特征式；(e) 对伴随式再施加 $T$ 得 $TT^*w=\sum_js_j^2\langle w,f_j\rangle f_j$。 |
+| #9 | p.293，Item.1012 | #2 与 #8 的已证 Schmidt 关系完整专用 | 对 $s>0$，在 $T^*T$ 的 $s^2$ 特征空间上，$T/s$ 将每个向量送入 $TT^*$ 的 $s^2$ 特征空间；反向 $T^*/s$，两种合成在相应空间均为恒等。因此正特征空间维数相同，得 $T$ 与 $T^*$ 的正奇异值含重数相同，不承诺零项数相同。 |
+| #10 | p.293，Item.1013 | 真旧 `011186-tb-56` 的全维可逆特用 | 真旧实有在相应奇异轴上用正奇异值倒数给逆的证明。现 $T$ 可逆，定义域与陪域等维，各 $s_j>0$，输入基 $e_j$ 与输出基 $f_j$ 都充满空间，$Te_j=s_jf_j$ 给 $T^{-1}f_j=e_j/s_j$。两个标准正交基互换后即逆算子的奇异值，降序写为 $1/s_n,\ldots,1/s_1$。 |
+| #11(a)(b) | p.293，Item.1014；子项 1015、1016 | 真旧 `MATH1004-exam-2024s-f-10` 的范数/迹法完整专用 | (a) 真旧有 Frobenius 平方等于奇异值平方和；逐轴改写为：在 $T^*T$ 的正交谱基 $e_i$ 中，任意标准正交基 $(v_j)$ 的 $\sum_j\lVert Tv_j\rVert^2=\sum_i s_i^2\sum_j\lvert\langle v_j,e_i\rangle\rvert^2=\sum_i s_i^2$（末个内和为 $1$）。(b) 真旧使用任意正交坐标的迹。此题 $T$ 正时取自身标准正交谱基，非负特征值就是 $s_i$，同一坐标换算得 $\sum_j\langle Tv_j,v_j\rangle=\sum_i s_i\sum_j\lvert\langle v_j,e_i\rangle\rvert^2=\sum_i s_i$。非正的一般矩阵不能把迹替成奇异值和。 |
+| #12(a)(b) | p.293，Item.1017；子项 1018、1019 | 新 `MATH1004-axler4e-7e-12`（a 以实际真旧矩阵作具体证） | (a) 同真旧 `MATH1004-axler4e-5d-14` 的 $N=E_{12}$ 非零幂零例；直接算出 $N$ 的奇异值 $1,0$，但 $N^2$ 全零，故否定。(b) 正规使 $T,T^*$ 交换，所以 $(T^2)^*T^2=(T^*T)^2$。后者在 $T^*T$ 的标准正交基上谱为 $s_j^4$，其非负平方根为 $s_j^2$。不借实正规算子有实对角形式的假论断。 |
+| #13 | p.293，Item.1020 | 真旧 `MATH1009-tb-9.9.9`(1)(2) 的两侧酉标准化完整专用 | 真旧把任意矩阵作酉两侧相抵化为正奇异值块加零块（实域可取实 SVD）。故两者同一奇异表时写 $T_i=Q_i\Sigma P_i^*$，取 $S_1=Q_1Q_2^*,S_2=P_2P_1^*$，两者酉且 $S_1T_2S_2=T_1$。反向若存在这样的分解，$T_1^*T_1=S_2^*T_2^*T_2S_2$，因相似得含重数同谱，故同奇异表。真旧 `MATH1004-exam-2019s-f-09`(2) 直接采用实正交相抵刻画，本账补足实/复、两种方向与所有零奇异值。 |
+| #14 | p.293，Item.1021 | 同组完整答于 `MATH1004-axler4e-7e-04`(b) | 单位向量取值区间的下端给 $s_n\le\lVert T(v/\lVert v\rVert)\rVert$，再缩放；零向量另直接处理。实/复、非方阵和 $s_n=0$ 均允许。 |
+| #15 | p.293，Item.1022 | 同组完整答于 `MATH1004-axler4e-7e-04`(c) | 取 $\lambda$ 的非零特征向量并归一，像范数恰为 $\lvert\lambda\rvert$，用同一区间即得 $s_n\le\lvert\lambda\rvert\le s_1$；不偷加正规条件。 |
+| #16 | p.293，Item.1023 | 真旧 `MATH1009-tb-9.9.9` 的矩形伪逆完整专用 | 真旧确有正奇异块取倒数和零块置零。写 $Tv=\sum_{s_j>0}s_j\langle v,e_j\rangle f_j$；伪逆 $T^\dagger w=\sum_{s_j>0}s_j^{-1}\langle w,f_j\rangle e_j$，取伴随后交换轴得 $(T^\dagger)^*v=\sum_{s_j>0}s_j^{-1}\langle v,e_j\rangle f_j$。这恰是 $T^*w=\sum_{s_j>0}s_j\langle w,f_j\rangle e_j$ 的伪逆，逐项同一映射，域/陪域维数可不同。与正文 7.5(f) 比较：若 $T$ 可逆，则 $T^\dagger=T^{-1}$；对 $TT^{-1}=T^{-1}T=I$ 取伴随得 $(T^*)^{-1}=(T^{-1})^*$。本题不要求可逆，并允许矩形映射。 |
+| #17 | p.293，Item.1024 | #16 与已主发 §6C #23 的双伪逆完整专用 | 若 $T^*=T$，则 $(T^\dagger)^*=(T^*)^\dagger=T^\dagger$；反向设 $T^\dagger$ 自伴，把同一方向用于 $T^\dagger$，由真实 §6C #23 对所有有限维映射已证 $(T^\dagger)^\dagger=T$，故 $T$ 自伴。未要求 $T$ 可逆。 |
+
+### 正文的两个核验位置（不计 #1–17）
+
+- [例7.66，物理 p.285／书页271](https://linear.axler.net/LADR4e.pdf#page=285)：给定 $T(z_1,z_2,z_3,z_4)=(0,3z_1,2z_2,-3z_4)$，首槽线性的伴随按坐标给 $T^*w=(3w_2,2w_3,0,-3w_4)$，相接即 $T^*T=\operatorname{diag}(9,4,0,9)$。对角位置说明 $9,4,0$ 的重数分别为 $2,1,1$，列表为 $3,3,2,0$。用标准基观察，原算子只有 $0$ 和 $-3$ 两种特征值；不能从原谱读奇异值的 $2$。
+- [例7.67，物理 p.285／书页271](https://linear.axler.net/LADR4e.pdf#page=285)：原矩形矩阵前两列相同并等于目标空间的第三坐标单位向量，第三列为零，第四列为目标空间第一坐标轴的 $-5$ 倍。按列内积，$T^*T$ 左上 $2\times2$ 块全为 $1$、第四对角项为 $25$，其余元为零。$e_4,(e_1+e_2)/\sqrt2,(e_1-e_2)/\sqrt2,e_3$ 是分别对 $25,2,0,0$ 的正交单位轴，验证原示例奇异列表 $5,\sqrt2,0,0$ 及重数。定义域四维，不能因为陪域三维就省一个零值。
+
+# Axler 第四版 §7F 习题 #1–16 原位与覆盖
+
+固定来源：Sheldon Axler *Linear Algebra Done Right*（第四版），© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。[也西固定索引 MATH1004](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1004.json) 条目 `intake-MATH1004-e76e49416a37f96d`。上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)；仅收独立中文重述与论证，不存原扫描、题文、图或参考解。
+
+Exercises 7F 全节 #1–32，物理 pp.308–310／印 pp.294–296；物理 p.311 起第八章。本片段只覆盖 #1–16：**16 个正式原号、17 个按字母子款或单题计的目标**；5 条新增承载 6 个原号（#13/#16 两个二次型估计任务同记录），10 个原号完整专用。#17–32 另有片段。以真实主分支 `5b15ae83e04de59db1243632fc4abbe90f9345cb` 查正常题，已含 §7C/7D；涉及 §7C 的具体复用给自足专用推导。隔离条目未用。
+
+| 原号 | 物理 / 印页与锚 | 目标 | 覆盖说明 |
+|---|---|---|---|
+| #1 | [p.308 / 294](https://linear.axler.net/LADR4e.pdf#page=308)，Item.1039 | 算子范数的反三角不等式 | 完整专用 `MATH1002-exam-2020s-quiz-04`(1) 的实际论证使用一般范数三角不等式；算子范数同样有三角不等式。由 $\lVert S\rVert\le\lVert S-T\rVert+\lVert T\rVert$ 与交换 $S,T$ 后的一式，且 $\lVert T-S\rVert=\lVert S-T\rVert$，得 $\lvert\lVert S\rVert-\lVert T\rVert\rvert\le\lVert S-T\rVert$，适用于原矩形映射。 |
+| #2 | [p.308 / 294](https://linear.axler.net/LADR4e.pdf#page=308)，Item.1040 | 谱情形的算子范数 | 完整专用 `011186-tb-49` 的真实谱基计算 $T^*T$（只用其谱基步骤，非左、右向量选符号的说法；亦与 §7E #7 同一计算）。原自伴或复正规都给单位正交特征基，此时 $v=\sum c_je_j$ 有 $\lVert Tv\rVert^2=\sum_j\lvert\lambda_j\rvert^2\lvert c_j\rvert^2$。当 $\lVert v\rVert=1$，它至多为 $\max_j\lvert\lambda_j\rvert^2$，并在相应 $e_j$ 达到，取非负根得原式。不外推到任意实正规。 |
+| #3 | [p.308 / 294](https://linear.axler.net/LADR4e.pdf#page=308)，Item.1041 | 范数达到的双向刻画 | 完整专用 `MATH1004-axler4e-7c-22` 的真实最大值及等号谱轴证明可以用于正算子 $R=\sqrt{T^*T}$。由于 $R^2=T^*T$，逐点 $\lVert Rv\rVert^2=\langle T^*Tv,v\rangle=\lVert Tv\rVert^2$，所以 $\lVert R\rVert=M=\lVert T\rVert$。若 $v\ne0$ 且 $\lVert Tv\rVert=M\lVert v\rVert$，则 $v/\lVert v\rVert$ 达到 $R$ 的范数，旧证得 $Rv=Mv$，故 $T^*Tv=M^2v$。反向该等式直接给 $\lVert Tv\rVert^2=M^2\lVert v\rVert^2$；取非负平方根。$v=0$ 两边成立，$T=0$ 亦直接。 |
+| #4 | [p.308 / 294](https://linear.axler.net/LADR4e.pdf#page=308)，Item.1042 | 最大轴对应方向保正交 | 完整专用 `MATH1004-axler4e-7c-22` 的最大谱轴证明已在原 #3 完整专用：题设达等蕴含 $T^*Tv=\lVert T\rVert^2 v$（$v=0$ 时同真）。因此若 $\langle u,v\rangle=0$，则 $\langle Tu,Tv\rangle=\langle u,T^*Tv\rangle=\lVert T\rVert^2\langle u,v\rangle=0$，其中相乘标量实且非负。 |
+| #5 | [p.308 / 294](https://linear.axler.net/LADR4e.pdf#page=308)，Item.1043 | 算子范数的次乘性 | 完整专用 `MATH2001-hw23-46` 已证诱导范数的两次连续估计；它本身不使用矩阵为同阶方阵或实数的条件。对每个 $v\in V$，先在 $S:U\to W$ 上得 $\lVert S(Tv)\rVert\le\lVert S\rVert\lVert Tv\rVert$，再对 $T$ 给 $\lVert Tv\rVert\le\lVert T\rVert\lVert v\rVert$。取单位向量的最大值（或者闭单位球上的上确界）得 $\lVert ST\rVert\le\lVert S\rVert\lVert T\rVert$。若中间空间为零，所有相应算子范数均为零，式子仍成立。 |
+| #6 | [p.308 / 294](https://linear.axler.net/LADR4e.pdf#page=308)，Item.1044 | 范数乘积交换的反例 | 完整专用 `MATH1004-axler4e-5d-17` 已明确 $E_{11}E_{12}=E_{12}$ 而 $E_{12}E_{11}=0$。在带标准内积的 $\mathbb F^2$ 取 $S=E_{11},T=E_{12}$，则 $ST(z_1,z_2)=(z_2,0)$，其范数为 $1$（单位向量 $e_2$ 达到），而 $TS=0$ 的范数为 $0$。故原断言为假。 |
+| #7 | [p.308 / 294](https://linear.axler.net/LADR4e.pdf#page=308)，Item.1045 | 差算子范数给距离 | 完整专用 `MATH3002-wang18s-pset11-2-q01`(3) 的规范性质与真已入 §6B #23(a) 的差范数证明机制专用。在此用算子范数的公理（书中 7.87，不须来自内积）：$d(S,T)=\lVert S-T\rVert$ 非负，且为 $0$ 恰在 $S=T$；$d(T,S)=\lVert-(S-T)\rVert=d(S,T)$；并且 $S-A=(S-T)+(T-A)$ 给 $d(S,A)\le d(S,T)+d(T,A)$。四个距离要求均满足。 |
+| #8 | [p.308 / 294](https://linear.axler.net/LADR4e.pdf#page=308)，Item.1046；子项 1047–1048 | (a)–(b) 可逆性的两个严格近邻条件 | 完整专用 `MATH3004-exam-2018f-m-10` 的真实 Banach 证明给出可逆中心处同一严格半径；有限维可直接用本章的初等论证重现。(a) 若 $Tv=0$，则 $\lVert v\rVert=\lVert(I-T)v\rVert\le\lVert I-T\rVert\lVert v\rVert$，在 $\lVert I-T\rVert<1$ 时只能 $v=0$，有限维自映射因而可逆。(b) 有 $I-S^{-1}T=S^{-1}(S-T)$，其范数至多为 $\lVert S^{-1}\rVert\lVert S-T\rVert<1$；由 (a) 得 $S^{-1}T$ 可逆，与 $S$ 相乘知 $T$ 可逆。保留出现在旧证中的严格开球半径 $1/\lVert S^{-1}\rVert$。 |
+| #9 | [p.308 / 294](https://linear.axler.net/LADR4e.pdf#page=308)，Item.1049 | 可逆算子严格逼近 | 完整专用 `MATH1004-axler4e-5a-11` (中心 $\alpha=0$ 的真去心邻域证明)：存在 $\delta>0$，使对所有 $0<\lvert t\rvert<\delta$，$T-tI$ 可逆。取实 $t\in(0,\min\{\delta,\epsilon\})$（可用于实、复），置 $S=T-tI$。原章 $V$ 非零，故 $\lVert I\rVert=1$，从而 $0<\lVert S-T\rVert=t<\epsilon$，满足要求。即使 $T$ 原来可逆，也不取 $S=T$。 |
+| #10 | [p.308 / 294](https://linear.axler.net/LADR4e.pdf#page=308)，Item.1050 | 非可逆算子严格逼近非可逆算子 | 新增 `MATH1004-axler4e-7f-10` 的原 #10 专款，完整作答。 |
+| #11 | [p.308 / 294](https://linear.axler.net/LADR4e.pdf#page=308)，Item.1051 | 对角化算子的严格逼近 | 新增 `MATH1004-axler4e-7f-11` 的原 #11 专款，完整作答。 |
+| #12 | [p.308 / 294](https://linear.axler.net/LADR4e.pdf#page=308)，Item.1052 | 正平方根的算子范数 | 完整专用 `MATH1004-axler4e-7c-22` 的真实正算子最大谱值等于算子范数的证明。若 $T$ 的单位正交谱基上特征值为 $\lambda_j\ge0$，正平方根在同基上的特征值是 $\sqrt{\lambda_j}$，两处分别代用旧证明，便有 $\lVert\sqrt T\rVert=\max_j\sqrt{\lambda_j}=\sqrt{\max_j\lambda_j}=\sqrt{\lVert T\rVert}$。包含零算子及零特征值。 |
+| #13 | [p.308 / 294](https://linear.axler.net/LADR4e.pdf#page=308)，Item.1053 | 差与和的两侧比较 | 新增 `MATH1004-axler4e-7f-13` 的原 #13 专款，完整作答。 |
+| #14 | [p.308 / 294](https://linear.axler.net/LADR4e.pdf#page=308)，Item.1054 | 投影距离控制维数 | 新增 `MATH1004-axler4e-7f-14` 的原 #14 专款，完整作答。 |
+| #15 | [p.309 / 295](https://linear.axler.net/LADR4e.pdf#page=309)，Item.1055 | 显式酉极分解因子 | 新增 `MATH1004-axler4e-7f-15` 的原 #15 专款，完整作答。 |
+| #16 | [p.309 / 295](https://linear.axler.net/LADR4e.pdf#page=309)，Item.1056 | 可逆正算子邻域中的正性 | 同一新增 `MATH1004-axler4e-7f-13` 的原 #16 专款，完整作答。 |
+
+## 明示随文核验与指定可选证明（不计正式原号）
+
+- [物理 p.297／印 p.283](https://linear.axler.net/LADR4e.pdf#page=297)，例 7.90 正文要求核验四条。**一，恒等：** 非零空间的每个单位向量满足 $\lVert Iv\rVert=1$，故 $\lVert I\rVert=1$。**二，全 $1$：** 对 $J$ 有 $Jz=(\sum z_j)\mathbf 1$，Cauchy–Schwarz 得 $\lVert Jz\rVert\le n\lVert z\rVert$，在 $z=\mathbf 1/\sqrt n$ 取等，故 $\lVert J\rVert=n$。**三，单位正交特征基：** 若 $Te_j=\lambda_j e_j$，则对 $\sum a_je_j$ 有 $\lVert T\sum a_je_j\rVert^2=\sum\lvert\lambda_j\rvert^2\lvert a_j\rvert^2$，上界由模最大的谱轴达到（见原 #2）。**四，数值例：** 按原 $A_{jk}=1/(j^2+k)$、$1\le j,k\le5$ 构造实矩阵；精确分数运算给 $\det A=1/34556600578500\ne0$。对该矩阵数值 SVD 得最大、最小奇异值约 $0.810945405$、$9.63674471\times10^{-7}$，故 $\lVert A\rVert\approx0.810945405$，$\lVert A^{-1}\rVert\approx1.037694813\times10^6$，符合原书数量级。计算可用这 25 个分数生成矩阵后取 SVD；也可精确刻画两个范数为 $\det(xI-A^{\mathsf T}A)$ 最大、最小正根的平方根及后者的倒数。原旁注不作为对闭式是否存在的证明。
+- [物理 p.297／印 p.283](https://linear.axler.net/LADR4e.pdf#page=297)，7.91 后的可选另一证明。$s>0$ 时，$T/s$ 将 $T^*T$ 对应 $s^2$ 的特征空间同构到 $TT^*$ 的对应空间，其逆是 $T^*/s$，故两个算子有相同的正奇异值（§7E #9）。若 $T\ne0$，两范数等于各自最大的奇异值，因此 $\lVert T\rVert=\lVert T^*\rVert$；若 $T=0$，两边都为零。此乃替代证明，不另计题。
+- [物理 p.303／印 p.289](https://linear.axler.net/LADR4e.pdf#page=303)，7.101 证明明示核验 $S(B)=E$。原 $B$ 是开单位球，$E$ 的轴为 $s_j f_j$、$s_j>0$，其中 $(f_j)$ 是单位正交基。$S(\sum a_jf_j)=\sum s_j a_jf_j$，原来在 $B$ 意味 $\sum\lvert a_j\rvert^2<1$，等价于像的坐标 $b_j=s_j a_j$ 满足 $\sum\lvert b_j\rvert^2/s_j^2<1$。反向对任何在 $E$ 的 $(b_j)$ 令 $a_j=b_j/s_j$ 即回到 $B$，恰证明相等。
+- [物理 p.307／印 p.293](https://linear.axler.net/LADR4e.pdf#page=307)，章末表明确要求说明七行。在复有限维、$T$ 正规语境，取单位正交特征基，$T$、$T^*$ 逐轴乘 $\lambda_j$、$\overline{\lambda_j}$。①可逆恰各 $\lambda_j\ne0$；这个条件即核为零，有限维不需要正规。②自伴恰所有 $\lambda_j$ 为实（$T=T^*$）。③反自伴恰各 $\overline{\lambda_j}=-\lambda_j$，即实部为零。④谱含于 $\{0,1\}$ 恰在两个正交谱块分别为恒等或零，即正交投影；反向投影幂等，特征值满足 $\lambda^2=\lambda$。⑤正恰为实对角且各 $\lambda_j\ge0$：此时每个二次型值是 $\sum\lambda_j\lvert a_j\rvert^2$；反向在每个单位谱轴代入并用自伴。⑥酉恰 $T^*T=I$，即各 $\lvert\lambda_j\rvert^2=1$。⑦由原 #2，$\lVert T\rVert=\max_j\lvert\lambda_j\rvert$，所以范数严格小于 $1$ 恰所有谱值的模严格小于 $1$。
+
+### Axler 第四版 §7F 后段（原 #17–32）
+
+- 作者英语第四版原件为 [Linear Algebra Done Right](https://linear.axler.net/LADR4e.pdf#page=309)，固定 PDF SHA-256 `8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2`；这一段在物理 p.309–310／书页 295–296。完整 Exercises 7F 为物理 p.308–310 的 #1–32，物理 p.311 已起第八章。前段共享本节署名及随文核查，此片不另计 p.297／p.303 的随文题位。独立中文重述与证明；上游 CC BY-NC 4.0，不发布 PDF、题页截图或排印图。
+- 对账基线为真实主库 `5b15ae83e04de59db1243632fc4abbe90f9345cb`：比初查 `ce5abe8aa2bad1d6b89164a4b34c2c80faa4b858` 只多本书 §7C/§7D 的新增课程题与对应派生文件；已逐条复查新增题，不把尚处合并队列的 §7E 当作旧主库。后段 16 个正式原号、19 个编号/字母目标（#18、#27、#29 各两款）；新增 9 行，4 个原号并入同组完整回答，另外 3 个原号完整专用真实旧证。§7F 全节按字母拆有 36 项（另一拆款是前段 #8），不另计带提示的正文。
+- 本节在非零有限维内积空间中讨论，算子可为零；实域与复域按原条件保留。复内积第一槽线性；书的正算子指自伴且二次型非负，不附加可逆性。
+
+| 原号 | 物理页与原锚 | 处理 | 实际答解／完整专用 |
+| --- | --- | --- | --- |
+| #17 | p.309，Item.1057 | 真旧 `MATH3004-tb-63` 完整专用 | 旧证对第一槽线性的任一有限维 Riesz 表示逐一给出范数及达到方式。取对称对象为已知 $u$，有 $\varphi_u(v)=\langle v,u\rangle$，把标量域看成带通常内积的空间，其范数为绝对值。柯西–施瓦茨给单位向量上的 $\lvert\varphi_u(v)\rvert$ 上界 $\lVert u\rVert$；若 $u\ne0$，取 $v=u/\lVert u\rVert$ 得到同值；$u=0$ 则范数为零。 |
+| #18(a)(b) | p.309，Item.1058；子项 1059、1060 | 新 `MATH1004-axler4e-7f-18` | (a) 左端逐单位基向量取值；右端三角不等式后用柯西–施瓦茨于坐标及像范数。(b) 任意标准正交基中的像平方和等于 Gram 特征值和，即奇异值平方和；算子范数平方是最大一项。因此恰在至多一个正奇异值时取等，即秩至多 1，含零算子。原注 §7E #11(a) 的平方和证明在新解中也已自足展开。 |
+| #19 | p.309，Item.1061 | 新 `MATH1004-axler4e-7f-19`(a) | 非负 Gram 算子 $T^*T$ 在标准正交特征基上的最大特征值，一方面是它的范数，另一方面是 $\lVert T\rVert^2$，可在同一主轴取到。源中 C*-代数一句只是引申，不另开题。 |
+| #20 | p.309，Item.1062 | 同组完整答于 `MATH1004-axler4e-7f-19`(b) | 正规性使 $(T^k)^*T^k=(T^*T)^k$，Gram 谱非负，最高特征值逐次幂后仍为最高；再用上一款的平方等式开方。没有把实正规算子误当成总可实正交对角。 |
+| #21 | p.309，Item.1063 | 新 `MATH1004-axler4e-7f-21` | 两空间各取两条正交轴。$A$、$B$ 各只传递一条轴；$A$、$B$、$A+B$、$A-B$ 的范数全为 1，平行四边形等式变成 $2=4$，所以范数非内积诱导。 |
+| #22 | p.309，Item.1064 | 新 `MATH1004-axler4e-7f-22` | 最后 $k$ 条右奇异轴所在子空间达到 $s_{n-k+1}$；任一 $k$ 维子空间与前 $n-k+1$ 条右奇异轴所在的空间非零相交，对交中单位向量的像有同一个下界。与用秩约束求最佳逼近不是同一问题。 |
+| #23 | p.309，Item.1065 | 真旧 `MATH3004-exam-2018f-f-04` 与 `MATH1008-exam-2020f-f-06` 完整专用 | 第一真证的正向算子估计独立于该题的可逆和完备条件，应用于 $x-y$ 得 $\lVert Tx-Ty\rVert\le\lVert T\rVert\lVert x-y\rVert$。按第二真证的统一 Lipschitz 推理，任给 $\epsilon>0$ 取 $\delta=\epsilon/(1+\lVert T\rVert)$，对所有 $x,y$ 同时有效，包括零算子；使用的正是 §6B #23 所指两范数各自诱导的距离。 |
+| #24 | p.309，Item.1066 | 真旧 `011186-tb-56` 的正奇异轴逆式与 §7F #19 范数证明完整专用 | 可逆保证右基 $e_j$ 和左基 $f_j$ 都完整且所有 $s_j>0$。旧证明在正奇异轴逐个给 $T^{-1}f_j=e_j/s_j$（实矩阵版的矩阵转置，在原题复域用标准正交坐标读法）。于是 $\lVert T\rVert=s_{\max}>0$，$\lVert T^{-1}\rVert=1/s_{\min}$；所求等式等价于 $s_{\min}=s_{\max}=\sigma$。此时 $T/\lVert T\rVert$ 把 $e_j$ 逐个送到 $f_j$，必为酉算子。反过来若该归一化算子为酉，则每个 $e_j$ 的像范数为 1，故每个 $s_j=\lVert T\rVert$，返回原等式。 |
+| #25 | p.310，Item.1067 | 新 `MATH1004-axler4e-7f-25` | 首槽线性给 $T^*w=\langle w,x\rangle u$。于是 $T^*T=\lVert x\rVert^2\lVert u\rVert^2P_{\mathbb Fu}$，其唯一正平方根为 $\lVert x\rVert\lVert u\rVert P_{\mathbb Fu}$，逐向量即原要求的公式；$x=0$ 也正确。 |
+| #26 | p.310，Item.1068 | 新 `MATH1004-axler4e-7f-26`(a) | $P=\sqrt{T^*T}$ 的核同 $T$；可逆时唯一酉因子为 $TP^{-1}$。不逆时，任取已有酉因子，右乘一个在非零核上取负、在核的正交补上保持不变的酉算子；因 $P$ 的像在核的正交补内，两个不同酉因子给同一 $T$。 |
+| #27(a)(b) | p.310，Item.1069；子项 1070、1071 | 新 `MATH1004-axler4e-7f-27` | (a) $S$ 把一组标准正交基送到另一组，故酉；$T-S$ 的范数是最大 $s_j-1$ 的绝对值。(b) 任意酉 $E$ 在每个 $e_j$ 的误差范数至少为 $\lvert s_j-1\rvert$，取最大证明最优；这里不是 Frobenius 范数，也不声称最近者唯一。 |
+| #28 | p.310，Item.1072 | 同组完整答于 `MATH1004-axler4e-7f-26`(b) | 先对 $T^*$ 作极分解，再取伴随，得到 $T=\sqrt{TT^*}\,S_1^*$，右因子为酉，无需 $T$ 可逆。 |
+| #29(a)(b) | p.310，Item.1073；子项 1074、1075 | 同组完整答于 `MATH1004-axler4e-7f-26`(c) | (a) 按原指定用极分解，$T=UP$ 给 $TT^*=UP^2U^*=UT^*TU^*$。(b) 相似保全部特征值及重数，因此整个奇异值列表相同，在同维这里连零的重数也相同。不是仅用矩形情形的正谱对应替代原要求。 |
+| #30 | p.310，Item.1076 | 同组完整答于 `MATH1004-axler4e-7f-26`(d) | $T=ER$、$E^*E=I$ 且 $R$ 正，得 $T^*T=R^*E^*ER=R^2$；正平方根唯一故 $R=\sqrt{T^*T}$。 |
+| #31 | p.310，Item.1077 | 新 `MATH1004-axler4e-7f-31` | 复正规谱基中，正因子对角为各 $\lvert\lambda_j\rvert$，酉因子在非零处取相位 $\lambda_j/\lvert\lambda_j\rvert$，在零处取 1。逐轴既验证乘积，又验证两个因子共用标准正交对角基。 |
+| #32 | p.310，Item.1078 | 新 `MATH1004-axler4e-7f-32` | 正奇异向量对给 $T(e_j/s_j)=f_j$，后者构成像的标准正交基。若椭球坐标满足 $\sum_j\lvert a_j\rvert^2<1$，其像恰满足同一开单位球判据；反取球坐标给椭球原像。零奇异方向不参加除法。 |
