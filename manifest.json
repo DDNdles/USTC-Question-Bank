@@ -15,9 +15,9 @@
     "questions": 35336,
     "quarantined": 365,
     "by_origin": {
-      "official": 15465,
-      "community": 3834,
-      "ai": 16037
+      "official": 15461,
+      "community": 3836,
+      "ai": 16039
     }
   },
   "courses": [
@@ -1095,9 +1095,9 @@
       "total": 642,
       "quarantined": 14,
       "by_origin": {
-        "official": 259,
-        "community": 0,
-        "ai": 383
+        "official": 255,
+        "community": 2,
+        "ai": 385
       },
       "exam_years": [
         2020,
@@ -1112,9 +1112,9 @@
         "meta": "courses/229001/meta.json"
       },
       "sha256": {
-        "questions": "80a269951b897431d4ec999137c2f83584f20ce1f048d5d3cfe691479d588780",
+        "questions": "2920380345f16b0b8def09dfd295aa57853a8975f70afc6acf6229f0066f50a0",
         "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d",
-        "meta": "622a66f07edcd590c02343883f1b39cfd5d251600b1d4901bed295a39150ecd1"
+        "meta": "7bfc4e256484eadd2d7c08cf11a22d625f12c86091a74e5229ce4c7bf15ac341"
       }
     },
     {
