@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="835" height="351" viewBox="0 0 835 351" role="img" aria-labelledby="title">
+<title id="title">Four- and five-state counter cycles</title>
+<rect width="835" height="351" fill="#fff"/>
+<style>text{font:16px system-ui,sans-serif;fill:#1d2c43}.caption{font-weight:650;font-size:19px}.edge{fill:none;stroke:#2c578e;stroke-width:2;marker-end:url(#tip)}.node{fill:#edf4ff;stroke:#2c578e;stroke-width:1.6}.mark{fill:#fff0d1;stroke:#925c12;stroke-width:1.6}</style>
+<defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6z" fill="#2c578e"/></marker></defs>
+<text class="caption" x="18" y="47">A=0: modulo 4</text>
+<circle class="node" cx="132" cy="90" r="27"/>
+<text x="132" y="96" text-anchor="middle">000</text>
+<circle class="node" cx="272" cy="90" r="27"/>
+<text x="272" y="96" text-anchor="middle">001</text>
+<circle class="node" cx="412" cy="90" r="27"/>
+<text x="412" y="96" text-anchor="middle">010</text>
+<circle class="mark" cx="552" cy="90" r="27"/>
+<text x="552" y="96" text-anchor="middle">011</text>
+<path class="edge" d="M160 90H242"/>
+<path class="edge" d="M300 90H382"/>
+<path class="edge" d="M440 90H522"/>
+<path class="edge" d="M552 119V139H132V120"/>
+<text x="100" y="167">From unused states: 100 to 000; 101/110 to 010; 111 to 000.</text>
+<text class="caption" x="18" y="202">A=1: modulo 5</text>
+<circle class="node" cx="132" cy="245" r="27"/>
+<text x="132" y="251" text-anchor="middle">000</text>
+<circle class="node" cx="272" cy="245" r="27"/>
+<text x="272" y="251" text-anchor="middle">001</text>
+<circle class="node" cx="412" cy="245" r="27"/>
+<text x="412" y="251" text-anchor="middle">010</text>
+<circle class="node" cx="552" cy="245" r="27"/>
+<text x="552" y="251" text-anchor="middle">011</text>
+<circle class="mark" cx="692" cy="245" r="27"/>
+<text x="692" y="251" text-anchor="middle">100</text>
+<path class="edge" d="M160 245H242"/>
+<path class="edge" d="M300 245H382"/>
+<path class="edge" d="M440 245H522"/>
+<path class="edge" d="M580 245H662"/>
+<path class="edge" d="M692 274V294H132V275"/>
+<text x="100" y="322">From unused states: 101/110 to 010; 111 to 100.</text>
+<text x="595" y="34">Gold node: Y=1</text></svg>

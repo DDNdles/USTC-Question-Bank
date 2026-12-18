@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35289,
-    "quarantined": 618,
+    "questions": 35290,
+    "quarantined": 658,
     "by_origin": {
-      "official": 15274,
+      "official": 15219,
       "community": 3836,
-      "ai": 16179
+      "ai": 16235
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 1,
       "by_origin": {
-        "official": 385,
+        "official": 382,
         "community": 14,
-        "ai": 113
+        "ai": 116
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "ebf2608750c1e97d0fe2dc9b885b78119b6bb61de9804c36669878499fa9c624",
+        "questions": "ec5e7538f0b1401cbf7c861ea214923a29acea657daaacc4aefd62468a188a22",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "d7d77b7bb6df6884e9f76072add68c7f9bf8e19a67c68cbd0a455ecccc25efb0"
+        "meta": "00f25c1763f230b2caeb5bdaf30ada8ee9f2f2dc849291db1e321b29832fa5f5"
       }
     },
     {
@@ -590,9 +590,9 @@
         "meta": "courses/MATH1002/meta.json"
       },
       "sha256": {
-        "questions": "1648d928b961b83b8a632c1376bbb13c95e5496866e3d22627a0fe1445636ce6",
+        "questions": "c0d4365efe1c5cfdafba5b6e6ba69cd21d97cbb39f7306b99cf8f09513d3ad90",
         "taxonomy": "656acad64bf4b5745a2133863d64f1ecd01760dde29a0b0d6edec280269aa825",
-        "meta": "4aafd6ff46cc2edd926eba83b9859a14e361baf602cdc2af8ca5534e978d7fe7"
+        "meta": "40ba8783eeb99ce5e53d4d8af74d1d8ab4f9a7909a2da5a4dc94e639d25ba3c8"
       }
     },
     {
@@ -2379,12 +2379,12 @@
       "name_en": "Stochastic Processes B",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 767,
-      "quarantined": 159,
+      "total": 768,
+      "quarantined": 199,
       "by_origin": {
-        "official": 166,
+        "official": 114,
         "community": 14,
-        "ai": 587
+        "ai": 640
       },
       "exam_years": [
         2013,
@@ -2405,9 +2405,9 @@
         "meta": "courses/017144/meta.json"
       },
       "sha256": {
-        "questions": "d8adcb52877c66554bab1a3c8f09144da993be2b437e70f6f33cf13ed30e6b8c",
+        "questions": "4103cc523c0aa5a59c4884c29a2f8557ac1fcf7ee07cdb67e46f34981e02144d",
         "taxonomy": "896b1363f0217ff6b960cc0f816452b4b45ca07fdc420dd12d228f783cdb5b8f",
-        "meta": "70c59c050c05f422b0eeae107fe5727c8a96bcda6e3a6cdc8ed7a388aa60966e"
+        "meta": "ec19af051eefeb511455f904f9a38bf9dbf2978e8de011fc9a1349e5fc590e08"
       }
     },
     {
