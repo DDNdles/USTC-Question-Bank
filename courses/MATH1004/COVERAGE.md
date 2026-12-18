@@ -1250,3 +1250,76 @@ Exercises 8B 全节 #1–23，物理 pp.330–332／印 pp.316–318；物理 p.
 | #21 | p.331，Item.1150 | 新 `MATH1004-axler4e-8b-21` | 对公共根 $\lambda_i$，$p,q$ 重数为 $a_i\le b_i$；构造一条 $a_i$ 长的移位链块，添 $b_i-a_i$ 个一维标量块。各组特征次数为 $b_i$，最小指数为 $a_i$；总维 $\deg q$。不假设已存在符合要求的算子或先调用 Jordan 标准形。若 $p=q=1$，选 $\mathbb C^0$ 的唯一线性算子，空积特征多项式为 $1$，且 $1$ 即消去式。 |
 | #22 | p.332，Item.1151 | 真旧 `MATH1009-tb-6.4.8` 实分块对角乘法及 `MATH1004-exam-2023s-m-08` 的逐项乘法专用 | 把旧两块对角乘法写成原 $m$ 块的同一逐项公式：$(AB)_{ik}=\sum_{j=1}^m A_{ij}B_{jk}$。方块的对应大小确保乘法可做。非零项只能同时满足 $i=j$ 与 $j=k$；若 $i\ne k$ 则全零，若 $i=k$ 只剩 $A_iB_i$，这正是所求分块对角形式。 |
 | #23(a–d) | p.332，Item.1152；子项 1153–1156 | 新 `MATH1004-axler4e-8b-23` | 源右侧两处横线都在 $\lambda$ 上，不能抄成同一个未共轭的参数。(a) $J(u+iv)=u-iv$ 将广义核双射到对应 $\overline{\lambda}$ 的广义核。(b) $J$ 反线性，零线性关系取共轭恢复原关系，所以把复基映为复基，两重数相同。(c) 非实谱按共轭配对，贡献偶数；总重数等于复维数，即原实维数，故奇数时必有实谱。(d) 对实 $\lambda$ 把复特征向量拆为实虚分量，至少一个非零分量给原实算子的特征向量，按源走 §5A #17 的复化桥而非只另证一遍奇次多项式有实根。 |
+
+# Axler 第四版 §8C 习题 #1–7 原位与覆盖
+
+固定来源：Sheldon Axler *Linear Algebra Done Right*（第四版），© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。[也西固定索引 MATH1004](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1004.json) 条目 `intake-MATH1004-e76e49416a37f96d`。上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)；本片独立中文重述、证明，不转存原文件、题文、图或答案。
+
+Exercises 8C 全 #1–14，物理 pp.338–339／印 pp.324–325；§8D 起于物理 p.340。前片 #1–7 全在 p.338，**7 个正式原号、8 个按字母款展开的目标**（#2 两款）。3 条新记录承载 4 个目标，4 个完整专用原号各有自足说明。#8–14 由后片覆盖。查真实远端主分支 `030cc4353990b6171b69b3ade868982167b8b965` 的正常题；章内依赖 §8A 另查独立整合树 `6bdd66e96` 的实际记录，二者不混；不使用隔离题。沿用本章有限维非零空间约定，实复依题；#4 的论证也兼容零维。
+
+| 原号 | 物理 / 印页与锚 | 目标 | 覆盖说明 |
+|---|---|---|---|
+| #1 | [p.338 / 324](https://linear.axler.net/LADR4e.pdf#page=338)，Item.1157 | 指定复三阶幂零算子无平方根 | 专用 `MATH1004-exam-2021s-f-04` 的真实“假设有平方根则平方根本身幂零”反证，搭配 §8A #6–9 `MATH1004-axler4e-8a-06` 的链停止结论，按本题实际三维改写：$T(z_1,z_2,z_3)=(z_2,z_3,0)$ 有 $T^3=0$，但 $T^2e_3=e_1\ne0$。若 $R^2=T$，则 $R^6=0$。三维下 $\ker R^j$ 在第 $3$ 步后稳定：一次相等便以后均相等，否则从第 $0$ 到第 $4$ 步严格增长四次，矛盾。因第 $6$ 步的核已是全空间，第 $3$ 步也全，故 $R^3=0$，进而 $T^2=R^4=0$，矛盾。没有把旧题的二阶块误当本题三阶块。 |
+| #2 | [p.338 / 324](https://linear.axler.net/LADR4e.pdf#page=338)，Item.1158，(a) Item.1159 / (b) Item.1160 | (a) 五维算子幂零；(b) 构造单位加它的平方根 | 新增 `MATH1004-axler4e-8c-02`，完整作答。 实际较早 `MATH1004-exam-2023s-f-12` 仅作一般截断方法的参考；这里保留本题指定移位和逐个系数的两款。 |
+| #3 | [p.338 / 324](https://linear.axler.net/LADR4e.pdf#page=338)，Item.1161 | 复有限维可逆算子有立方根 | 完整专用 `MATH1005-exam-2020f-m-05` 已证明的复 Jordan 块开立方根步骤：写任一复可逆算子在广义特征直和的各块为 $\lambda I+N$，其中 $\lambda\ne0$ 且 $N^r=0$。取复数 $c$ 使 $c^3=\lambda$，以 $P(z)=\sum_{0\le j<r}\binom{1/3}{j}z^j$ 截断二项式展开，则 $P(z)^3\equiv1+z\pmod{z^r}$，故 $(cP(N/\lambda))^3=\lambda I+N$。在全部块上拼合即得原算子的立方根；旧题为保持实系数所需的共轭配块，在本题无需。下文 p.334 的一般正整数次构造也单独给出，取 $k=3$ 即再得本结论。 |
+| #4 | [p.338 / 324](https://linear.axler.net/LADR4e.pdf#page=338)，Item.1162 | 实空间的负单位算子有平方根，当且仅当维数为偶数 | 新增 `MATH1004-axler4e-8c-04`，完整作答。 |
+| #5 | [p.338 / 324](https://linear.axler.net/LADR4e.pdf#page=338)，Item.1163 | 为指定复二维算子求 Jordan 基 | 新增 `MATH1004-axler4e-8c-05`，完整作答。 |
+| #6 | [p.338 / 324](https://linear.axler.net/LADR4e.pdf#page=338)，Item.1164 | 为实四次以下多项式微分算子求 Jordan 基 | 完整专用 §8A #24(c) `MATH1004-axler4e-8a-24` 实际的阶乘归一微分链，取 $m=4$：$(1,x,x^2/2!,x^3/3!,x^4/4!)$ 是五个实单项式分别乘非零常数，仍为基。$D1=0$，且 $D(x^j/j!)=x^{j-1}/(j-1)!$ 对 $1\le j\le4$；即每列除了紧上一行的 $1$ 外全零，得到一个大小 $5$ 的零特征值 Jordan 块，故确为 Jordan 基。 |
+| #7 | [p.338 / 324](https://linear.axler.net/LADR4e.pdf#page=338)，Item.1165 | 最长连续超对角 1 决定幂零算子的最小多项式 | 完整专用 `MATH1005-exam-2024f-f-07` 的幂零 Jordan 链分块和 `MATH1005-exam-2024f-m-01` 的块幂沿链移位计算。大小 $r$ 的零块恰在紧邻对角线上方有 $r-1$ 个相连的 $1$，不同块由一个 $0$ 分隔；最大块大小是题设 $m+1$。在每个块，$T$ 把各非首基向量送到前一向量并杀第一向量，故第 $r$ 幂为零，第 $r-1$ 幂把末向量送到首向量，非零。整个 $T$ 的最小正零化幂因此是 $m+1$；最小多项式整除 $z^{m+1}$，又不能更低，所以为 $z^{m+1}$。若没有 $1$，所有块均大小 $1$，按 $m=0$ 得最小式 $z$。 |
+
+## 随文明示核验（不计正式原号）
+
+- [物理 p.334／印 p.320](https://linear.axler.net/LADR4e.pdf#page=334)，定理 8.41 前，核验复数的平方根。若 $z=0$，取根 $0$。若 $z=r(\cos\theta+i\sin\theta)$ 且 $r>0$，把 $\sqrt r(\cos(\theta/2)+i\sin(\theta/2))$ 自乘，得到 $r(\cos^2(\theta/2)-\sin^2(\theta/2)+2i\cos(\theta/2)\sin(\theta/2))$，由二倍角公式就是 $z$。
+- [同页 p.334](https://linear.axler.net/LADR4e.pdf#page=334)，定理 8.41 证明末，核验局部平方根的拼合。记广义特征直和为 $V=\bigoplus_\lambda G_\lambda$，设 $R_\lambda$ 在 $G_\lambda$ 上线性、且 $R_\lambda^2=T\vert_{G_\lambda}$。定义 $R(\sum_\lambda v_\lambda)=\sum_\lambda R_\lambda v_\lambda$。直和分量唯一且分解尊重线性组合，故定义良好并线性；各 $R_\lambda v_\lambda$ 仍在原分量，因而再次作用确给 $R^2(\sum_\lambda v_\lambda)=\sum_\lambda R_\lambda^2v_\lambda=\sum_\lambda Tv_\lambda=T(\sum_\lambda v_\lambda)$。
+- [同页 p.334](https://linear.axler.net/LADR4e.pdf#page=334)，段末推广到每个正整数次根。设 $k\ge1$，$T$ 为复有限维可逆算子。在每个广义特征空间写 $T\vert_{G_\lambda}=\lambda I+N$，$\lambda\ne0$，取 $r\ge1$ 使 $(N/\lambda)^r=0$。若 $\lambda=\rho(\cos\theta+i\sin\theta)$，选 $c=\rho^{1/k}(\cos(\theta/k)+i\sin(\theta/k))$，由复数乘法的角度相加得 $c^k=\lambda$。在模 $z^r$ 的多项式中，取 $P(z)=1+\sum_{j=1}^{r-1}a_j z^j$；对 $1\le j<r$，$P(z)^k$ 的 $z^j$ 系数是 $k a_j$ 加一个仅依赖 $a_1,\ldots,a_{j-1}$ 的量，因为出现 $a_jz^j$ 时其他因子都必须取常数。依次令该系数为 $1$（$j=1$）或 $0$（$j>1$），每步可除以非零标量 $k$。若 $r=1$ 不必选系数，已有 $1\equiv1+z\pmod z$。故 $P(z)^k\equiv1+z\pmod{z^r}$；代入 $N/\lambda$ 后 $(cP(N/\lambda))^k=\lambda I+N$。把各块算子按上一条的直和方式拼合，迭代 $k$ 次即得到 $T$。证明包括 $k=1$ 和所有更高正整数，无需收敛或已知立方根情形。
+- [物理 p.333／印 p.319](https://linear.axler.net/LADR4e.pdf#page=333) 的无平方根实例明确回指正式 #1，见上表，不重复计入；§8C其余所列 Jordan 构造与相应正文论证不另计新题。
+
+### Axler 第四版 §8C 后段（原 #8–14）
+
+- [固定作者英语第四版](https://linear.axler.net/LADR4e.pdf#page=338)，PDF SHA-256 `8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2`。后段物理 p.338–339／书页 324–325；Exercises 8C 完整为原 #1–14，物理 p.340 已开始 §8D。前段附全节许可与物理 p.334 随文，后段不复计。无转载题页、排版或图。
+- 真主 `030cc4353990b6171b69b3ade868982167b8b965` 已实际读取。后 7 原号、8 个编号/字母目标（#9 两款）；2 新行、1 原号随同组完整回答、4 原号完整复用。整节 14 原号、16 个编号/字母目标。按本章，$V$ 为非零有限维，默认实或复；原 #14 专限复域。
+
+| 原号 | 物理页和原锚 | 处理 | 对应原题与完整答解 |
+| --- | --- | --- | --- |
+| #8 | p.338，Item.1166 | 新 `MATH1004-axler4e-8c-08`(a) | 原基上各 Jordan 块分别平方：$(\lambda I+N)^2=\lambda^2I+2\lambda N+N^2$。主对角为 $\lambda^2$，第一超对角为 $2\lambda$，第二超对角是 $1$（若该带存在），其余均零。此为 $T^2$ 在原基上的表示，不声称已得到它自己的 Jordan 形。 |
+| #9(a)(b) | p.339，Item.1167；子项 1168、1169 | 真旧 `MATH1005-exam-2024f-f-07` 原域上的幂零循环链完整专用 | 真旧指出幂零算子的最小多项式是 $z$ 的幂，在原实/复域有 Jordan 基，整个基分成不变循环链。逐块取最后一位 $v_j$、块长记为 $m_j+1$；每次作用 $T$ 沿本块朝开头移动一位，所以 $T^{m_j}v_j,\ldots,Tv_j,v_j$ 按原顺序复得这一块基，各块拼接为全空间的基，证明 (a)。再作用一次便给 $T^{m_j+1}v_j=0$，对每块成立，证明 (b)。 |
+| #10 | p.339，Item.1170 | 同组完整答于 `MATH1004-axler4e-8c-08`(b) | 全基反序的置换为 $R^{-1}=R$，新矩阵的第 $(i,j)$ 项等于旧第 $(n+1-i,n+1-j)$ 项。块的次序完全反转；各块内部的第一超对角 $1$ 转为第一副对角 $1$，主对角原 $\lambda$ 保持，块间仍零。因此不能只做分块转置而保持原有先后。 |
+| #11 | p.339，Item.1171 | 真旧 `MATH1005-exam-2023f-m-10` 单块移位性质逐块专用 | 真旧对每个块 $J_r(\lambda)$ 证 $N=J_r(\lambda)-\lambda I$ 在 $r$ 次幂下为零，因此该块中的每个非零基向量被 $(T-\lambda I)^r$ 消去。更精确，对块中第 $j$ 个基向量，$T-\lambda I$ 将它向前移动一位、首位被消去，所以第 $j$ 次幂就消去它；原 Jordan 基的每个成员因此是广义特征向量。已有 Jordan 基时，这个逐块证明对实、复同样适用，不假设任意实算子都有这种基。 |
+| #12 | p.339，Item.1172 | 真旧 `MATH1004-exam-2023s-f-09` 与逐坐标特化完整专用 | 旧复 Jordan 核判据真证可对角化时每个块都长 $1$。为直接兼原实/复条件，在一个已知的特征基 $(e_i)$ 写任一广义特征向量 $v=\sum_i a_ie_i$，若 $(T-\lambda I)^kv=0$，则每个 $\lambda_i\ne\lambda$ 的位置满足 $(\lambda_i-\lambda)^k a_i=0$，迫使 $a_i=0$。故该向量实际满足 $Tv=\lambda v$。上一原位已知任意 Jordan 基中每个向量都是广义特征向量，所以这个任意 Jordan 基实为特征向量基，原表示矩阵必对角，并非只存在某一组对角基。 |
+| #13 | p.339，Item.1173 | 真旧 `MATH1005-exam-2014f-m-10` 分块核证明专用，并给全部实际链端 | 每链中 $T^{m_j}v_j$ 被再一次作用 $T$ 消去；这些向量是原基的子列，故独立。对任一 $x\in\ker T$，按给定各链唯一写成 $\sum_{j}\sum_{r=0}^{m_j}c_{jr}T^rv_j$。作用 $T$ 后，所有 $r<m_j$ 项各落到原基中互不相同的向量 $T^{r+1}v_j$，端点项消失；线性无关迫使 $r<m_j$ 的各 $c_{jr}$ 全为零。因此每个 $x$ 由实际核端 $\{T^{m_j}v_j\}$ 张成，得到 $\dim\ker T$ 等于链数而与所选链基无关。旧证明正是每块移位的核为一维、直和取核；这里进一步给出该原题特定基向量，不把起始生成向量 $v_j$ 当成核端（除非该链长为 $1$）。 |
+| #14 | p.339，Item.1174 | 新 `MATH1004-axler4e-8c-14`；旧单块/全可比较题只作桥 | 复域不可分解为两个非零不变直和，故不能有两块，否则一块与其余块已经给分解；唯一大小 $\dim V$ 的 Jordan 块使最小多项式恰为 $(z-\lambda)^{\dim V}$。反之该最小式使 $T-\lambda I$ 的幂零指数恰为 $\dim V$；两个非零不变块的限制都幂零，其指数至多各自维数，故整体指数至多两者维数最大值，严格小于 $\dim V$，矛盾。真旧 `MATH1005-exam-2023f-m-10` 给单块不可分方向，`MATH1010-exam-2025f-m-11` 处理更强的所有不变空间可比；二者不能把本题的反向前提偷换为全可比，新增保留不可分前提下的反证及精确最小式。 |
+
+# Axler 第四版 §8D 习题 #1–6 原位与覆盖
+
+固定来源：Sheldon Axler *Linear Algebra Done Right*（第四版），© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。[也西固定索引 MATH1004](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1004.json) 条目 `intake-MATH1004-e76e49416a37f96d`，上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。仅独立中文重述与证明，不转存原文件、题文、图或答案。
+
+Exercises 8D 全部 #1–13，物理 pp.344–345／印 pp.330–331；物理 p.346 起第九章。此片涵盖 #1–6，**6 个原号、6 个按原题列出的目标**；2 条新记录，4 个原号完整专用。#7–13 由后片负责。对账主库真实远端 `0e419cf30013a298b878ea6ec0eee193edba7a76` 的正常记录；未用隔离题。
+
+| 原号 | 物理 / 印页与锚 | 目标 | 覆盖说明 |
+|---|---|---|---|
+| #1 | [p.344 / 330](https://linear.axler.net/LADR4e.pdf#page=344)，Item.1175 | 指定秩至多一内积算子的迹 | 完整专用 `MATH1009-tb-4.6.4` 首段真证明的秩一分解迹式 $\operatorname{tr}(\alpha\beta)=\beta\alpha$。取标准正交基 $e_j$。若 $v$ 或 $w$ 为零，算子迹与 $\langle w,v\rangle$ 都为零；否则令列向量 $\alpha_j=\langle w,e_j\rangle$，行向量 $\beta_j=\langle e_j,v\rangle$。由于 $Te_j=\langle e_j,v\rangle w$，矩阵第 $j$ 列为 $\alpha\beta_j$，故是 $\alpha\beta$ 且秩一。于是 $\operatorname{tr}T=\beta\alpha=\sum_j\langle e_j,v\rangle\langle w,e_j\rangle=\langle w,v\rangle$，末步在第一槽展开 $w=\sum_j\langle w,e_j\rangle e_j$。按首槽线性约定，复空间不能交换这两个向量的次序。 |
+| #2 | [p.344 / 330](https://linear.axler.net/LADR4e.pdf#page=344)，Item.1176 | 幂等算子的迹等于像空间维数 | 完整专用 `MATH1009-tb-4.7.2` 已证明的幂等矩阵模型。对任意 $v$，分解 $v=Pv+(v-Pv)$，前者属于 $\operatorname{im}P$，后者被 $P$ 消去；两空间交为零，因为 $P$ 在像上是恒等。取两者的基合成，$P$ 的矩阵为 $I_r\oplus0$，$r=\dim\operatorname{im}P$。因此迹为 $r$。不需要正交性，仍适用于斜投影。 |
+| #3 | [p.344 / 330](https://linear.axler.net/LADR4e.pdf#page=344)，Item.1177 | T⁵=T 时迹的实部、虚部为整数 | 新增 `MATH1004-axler4e-8d-03`，完整作答。 实核原页的上标为 5，保迹的两个实数分量。 |
+| #4 | [p.344 / 330](https://linear.axler.net/LADR4e.pdf#page=344)，Item.1178 | 伴随的迹等于原迹的复共轭 | 新增 `MATH1004-axler4e-8d-04`，完整作答。 实核右侧横线覆盖整个迹，已按共轭处理。 |
+| #5 | [p.344 / 330](https://linear.axler.net/LADR4e.pdf#page=344)，Item.1179 | 正算子零迹则零 | 完整专用主库 §7E #11(b) 真覆盖的非负谱迹公式（`MATH1004-exam-2024s-f-10` 的正交坐标迹法）：取正算子 $T$ 的标准正交特征基，每个特征值 $\lambda_j\ge0$，同基下 $\operatorname{tr}T=\sum_j\lambda_j$。若此和为零，则各项全为零，$T$ 在整组基上为零，故 $T=0$。这里迹可视为非负奇异值之和，只因为 $T$ 是正算子。 |
+| #6 | [p.344 / 330](https://linear.axler.net/LADR4e.pdf#page=344)，Item.1180 | 两个正交投影乘积的迹非负 | 完整专用 `MATH1005-exam-2024f-f-12` 真用压缩 $ABA$ 及循环迹推出非负的方法，配 `MATH1009-tb-4.7.1` 的循环迹恒等式。因 $P^2=P=P^*$，有 $\operatorname{tr}(PQP)=\operatorname{tr}(QP^2)=\operatorname{tr}(QP)=\operatorname{tr}(PQ)$。算子 $PQP$ 自伴，且 $\langle PQP x,x\rangle=\langle QPx,Px\rangle=\lVert QPx\rVert^2\ge0$，末等式用 $Q$ 的正交分解。对标准正交基求这些非负二次型之和，得到 $\operatorname{tr}(PQP)\ge0$。证明涵盖复空间，从未假设 $P,Q$ 交换或 $PQ$ 本身自伴。 |
+
+## 随文明示核验（不计正式原号）
+
+- [物理 p.342／印 p.328](https://linear.axler.net/LADR4e.pdf#page=342)，例 8.53。对于实际矩阵 $A=\begin{pmatrix}3&-1&-2\\3&2&-3\\1&2&0\end{pmatrix}$，按第一行展开 $zI-A$ 的行列式，得 $(z-3)(z^2-2z+6)+(3z-3)+2(z+4)=z^3-5z^2+17z-13=(z-1)(z^2-4z+13)$。解二次式得 $2+3i,2-3i$，故与 $1$ 合为三互异特征值，均有代数重数 $1$。它们的和为 $5$，也与主对角的 $3+2+0$ 相符。
+- [物理 p.343／印 p.329](https://linear.axler.net/LADR4e.pdf#page=343) 对迹的唯一刻画回指正式 #10；[物理 p.344／印 p.330](https://linear.axler.net/LADR4e.pdf#page=344) 的定理 8.57 已证明有限维交换子不能为恒等，紧邻文字指向正式 #13 的无限维对照，均不作额外原号。
+
+### Axler 第四版 §8D 后段（原 #7–13）
+
+- [固定作者英语第四版](https://linear.axler.net/LADR4e.pdf#page=344)，PDF SHA-256 `8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2`。原 Exercises 8D 全部 #1–13（物理 p.344–345／书页 330–331），p.346 已进入第九章。前段另有全节署名及物理 p.342 随文账；本片不重复计入。独立中文答解，不转存原书题文或题页。
+- 去重基线为真主 `0e419cf30013a298b878ea6ec0eee193edba7a76`。后段 7 个原号、8 个编号/字母目标（#12 各两款）；2 新行、5 完整旧证专用。#10 的矩阵单位提示在原题下仍逐步作答但不另编号。全节 13 原号、14 个编号/字母目标，独立随文不计正式原号。
+
+| 原位 | 物理页及原锚 | 处理 | 对应原题与完整答解 |
+| --- | --- | --- | --- |
+| #7 | p.344，Item.1181 | 真旧 `MATH1009-exam-2018f-f-04` 的复谱和等于迹完整专用，保原脑算数值 | 原矩阵对角线为 $51,-40,1$，故迹是 $12$；已知两个特征值为 $-48,24$，合计 $-24$。三个特征值按代数重数的和是迹，第三个因此是 $12-(-24)=36$。不需要非对角矩阵元，不求行列式，也不借电脑算题。 |
+| #8 | p.345，Item.1182 | 新 `MATH1004-axler4e-8d-08` | 二维取 $S=T=I_2$，$\operatorname{tr}(ST)=2$ 但两迹之积为 $4$。命题普遍为假，尽管一维时恒真；不与迹的循环性混淆。 |
+| #9 | p.345，Item.1183 | 真旧 `MATH1009-tb-9.6.4`(1) 的迹内积正定性完整专用 | 原空间不先假定有内积。在任意固定的基中写 $T$ 的矩阵 $A$，全称条件允许取矩阵为 $A^*$ 的算子 $S$。旧式 $\operatorname{tr}(A^*A)=\sum_{i,j}\lvert a_{ij}\rvert^2$ 同样适于实域（伴随换为转置），故全体矩阵元为零。或完全不用内积：给定 $i,j$，取 $S$ 的矩阵为 $E_{ji}$，其积 $E_{ji}A$ 只有第 $j$ 行可能非零，且第 $j$ 个对角项为 $a_{ij}$，所以 $0=\operatorname{tr}(ST)=a_{ij}$。 |
+| #10 | p.345，Item.1184 | 真旧 `MATH1009-tb-6.1.13` 与 `MATH1009-tb-4.7.1` 完整专用 | 原选 $n=\dim V$，在任意基中用矩阵单位 $E_{ij}$。对 $i\ne j$，$E_{ii}E_{ij}=E_{ij}$ 而 $E_{ij}E_{ii}=0$，故 $\tau(E_{ij})=0$；再用 $E_{ij}E_{ji}=E_{ii}$ 与反序得 $E_{jj}$，对角上的取值一致为 $c$，一维时本来就只有一个单位。由 $\tau(I)=n$ 得 $nc=n$；在原实域或复域、$n>0$ 时，$n$ 在 $\mathbb F$ 非零，所以 $c=1$。最后将任意 $A=\sum_{i,j}a_{ij}E_{ij}$ 展开，得 $\tau(A)=\sum_i a_{ii}=\operatorname{tr}(A)$。存在性：真正的迹线性，$\operatorname{tr}(I)=n$，旧逐项公式 $\sum_{i,j}a_{ij}b_{ji}=\sum_{j,i}b_{ji}a_{ij}$ 给循环性，故它确满足两条件。 |
+| #11 | p.345，Item.1185 | 真旧 `MATH1004-axler4e-7a-05` 的矩形 Parseval 双和完整专用 | 在原两个空间任意给定的标准正交基下，$\operatorname{tr}(T^*T)=\sum_k\langle T^*Te_k,e_k\rangle=\sum_k\lVert Te_k\rVert^2$。再按旧证逐个把 $Te_k$ 在 $(f_j)$ 展开，得 $\sum_{k,j}\lvert\langle Te_k,f_j\rangle\rvert^2$。两空间维数不必相同，且左侧与基无关，所以任一对标准正交基下的矩阵元模平方和相同。 |
+| #12(a)(b) | p.345，Item.1186；子项 1187、1188 | 真旧 `MATH1009-tb-9.6.4`(1) 的矩形矩阵内积完整专用 | 令 $A=(a_{jk}),B=(b_{jk})$ 为 $S,T$ 在原给两组标准正交基下的矩阵。原式是 $\operatorname{tr}(T^*S)=\operatorname{tr}(B^*A)=\sum_{k,j}a_{jk}\overline{b_{jk}}$；虽 $B^*A$ 与旧式 $AB^*$ 的矩阵大小可不同，逐项求迹给同一双和。(a) 此式首槽线性、交换两项取共轭，自身配对是所有模平方之和且等于零仅当 $A=0$，故为内积；实域直接去共轭。(b) 将同尺寸矩阵按同一顺序展平成 $\mathbb F^{mn}$ 的坐标向量，该双和正是标准内积。书中警告保留：由此诱导的是 Frobenius／Hilbert–Schmidt 范数，不是 §7F 定义的算子范数，例如单位算子在二维的两范数分别为 $\sqrt2$ 和 $1$。 |
+| #13 | p.345，Item.1189 | 新 `MATH1004-axler4e-8d-13` | 在无限维全多项式空间 $\mathcal P(\mathbb F)$ 上取 $S=D$、$T=M_x$；逐 $p$ 有 $D(xp)-xD(p)=p$。乘 $x$ 是全多项式空间自映射，却不保持固定次数上界。故该例不应用有限维迹，也不反驳有限维交换子结论。 |
