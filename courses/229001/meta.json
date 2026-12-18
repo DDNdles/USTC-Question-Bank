@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 867,
+    "total": 877,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 255,
       "community": 2,
-      "ai": 610
+      "ai": 620
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 628
+      "solve": 638
     },
     "by_difficulty": {
       "1": 47,
-      "2": 371,
-      "3": 297,
+      "2": 378,
+      "3": 300,
       "4": 119,
       "5": 33
     },
@@ -479,6 +479,18 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §4.6 Strong Induction，Additional Exercises 1–8；本批新增 7 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
       "count": 7
+    },
+    {
+      "id": "dmath_levin4_seq47_investigate_review_01_09",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.7 Sequences Chapter Review，开篇及 Chapter Review 1–9；本批新增 3 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 3
+    },
+    {
+      "id": "dmath_levin4_seq47_review_late",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.7 Sequences Chapter Review，Chapter Review 10–17；本批新增 7 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 7
     }
   ],
   "known_notes": [
@@ -501,7 +513,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "e4e683624d51598d8d50339ea53db39dee2a6a130b43d14f7095cabe025387c2",
+    "questions": "6824f1b591c691552742aded1a95555871886382cdf3ded0182e65ae89dc9885",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }

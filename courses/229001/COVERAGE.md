@@ -1600,3 +1600,41 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_s
 | 8 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#exercises_seq-strong-induction-9) / 403–404 | 1 | 同批前段整复：`229001-levin4-seq46-preview-square-dissection`；示例与完整强归纳见下。 |
 
 - #8 整复 `229001-levin4-seq46-preview-square-dissection`：印版和官方网页均示意六块。文字构造是把 $3\times3$ 网格的一处角上 $2\times2$ 合成一块，剩下五个单位正方形，共6；可用沿较大块边界的两条局部横竖切线分出长条再细分，不穿过大块。7由四等分整张后再四等分其中一块，8由 $4\times4$ 网格中角上的 $3\times3$ 合成一块并保留七个单位格。对任给 $n\ge9$，假设6至 $n-1$ 均已可分；取 $n-3$ 的布局，将其中一块沿平行于边的中线四等分，块数恰加3而仍为允许的分割。这是所指定的强归纳，不仅是几何例子；原图未转载。
+
+## Levin 4e §4.7 Chapter Summary：调查及 Chapter Review 1–9
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=405) p.405–408（印页385–388）。调查 p.405；Review 1–4 p.406，5–9 p.407；全部章末17题，后8题 p.407–408 另批。前半 Review 1、2、3、5 才有数学参数的纸网差别，不使用未呈现的随机参数。两版均没有单独的 Worksheet、Reading、Practice 或开放问题。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。仅独立数学重述和推导；未复制作者图、原词、答案表和代码，非代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#sec_sequences-conc-2-1) | 4 | `229001-levin4-seq47-investigate-doubling-beans` | 网页印本均3分问：列项10,15,25,45,85,165、分别解释初值和递推；从 $B_1=15$ 作个位5的归纳；从 $B_0=10$ 验证 $B_n=5+5\cdot2^n$ 的另一归纳。把列项与递推分别计，解释不再加项。旧 `229001-levin4-seq45-add-01` 只是末位不变的情境，并未给指定第0日库存或闭式，不能整复。 |
+| [Review 1](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#ww-seq-sum) | 2 | `MATH1009-tb-2.5.10` ＋ `229001-tb-open-34`（特化整复） | 等差公差 $d$ 与真实项数 $N$ 代入 $S_N=N a_1+dN(N-1)/2=N(a_1+a_N)/2$。网页 $2,10,\ldots,1026$：$N=129$，和66306；印本 $7,13,\ldots,1243$：$N=207$，和129375。 |
+| [Review 2](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#ww-seq-arith) | 6 | `MATH1009-tb-2.5.10` ＋ `229001-tb-open-34`（特化整复） | 两版首个列出的下标均为3、末下标为 $n$，所以 $N=n-2$。网页序列首项13/公差4/末项 $4n+1$：倒数第二 $4n-3$，和 $(n-2)(2n+7)$。印本首项28/公差10/末项 $10n-2$：倒数第二 $10n-12$，和 $(n-2)(5n+13)$。非空须 $n\ge3$；倒数第二须 $n\ge4$；若固定要求四个已列初值全部出现，须 $n\ge6$。 |
+| [Review 3](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#ww-seq-geom) | 12 | `010197-drill-rev-22` ＋ `229001-hw5-12`（特化整复） | 两版相邻项比均为5，故分类是等比数列。网页前4为3,15,75,375，前21和 $3(5^{21}-1)/4=357627868652343$；印本前4为6,30,150,750，前22和 $6(5^{22}-1)/4=3576278686523436$。有限等比式从第0个幂算到指数20或21，勿把项数少1。 |
+| [Review 4](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#exercises_seq-conc-5) | 3 | `229001-levin4-seq47-review-three-methods-quadratic` | 从差分外推 $a_0=1$，经 $1+\sum_{k=1}^n(2k+2)$；由 $n=1,2,3$ 拟合且复核其余样本；由 $2T_{n+1}-1$ 识别。三法均得 $n^2+3n+1$；即使方法靠近旧题也不可丢任一要求。 |
+| [Review 5](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#ww-seq-poly) | 2 | `MATH1009-tb-1.1.4`（特化整复） | 两版都从 $n=1$。直接用旧三点拟合的等价牛顿式 $y_1+(y_2-y_1)(n-1)+\frac{y_3-2y_2+y_1}{2}(n-1)(n-2)$。网页 $3,5,9$ 得 $n^2-n+3$，后两项15、23核合；印本 $11,22,35$ 得 $n^2+8n+2$，后两项50、67核合。有限前缀的界定是所问的多项式模型。 |
+| [Review 6](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#exercises_seq-conc-7) | 2 | `229001-levin4-seq43-reading-degree-and-summation`（特化整复） | 若三次序列最高项为 $cn^3$（$c\ne0$），用旧通用离散原函数，$S_{n+1}-S_n=a_{n+1}$ 保最高次系数，故部分和恰四次，首项 $cn^4/4$。每次差分降低一阶并乘原次数，故 $\Delta^2a_n$ 恰一次、首项 $6cn$；起点调整不变结论。 |
+| [Review 7](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#exercises_seq-conc-8) | 2 | `229001-levin4-seq43-add-10`（特化整复） | 先从 $4,6$ 递推出10,16,26,42。若 $P(n)$ 为整个数列的多项式，其非零性来自 $P(1)=4$；旧同一递推下的 $P(x+2)-P(x+1)-P(x)$ 将有无限个整数根，但其最高项系数为 $-c$（$c$ 是 $P$ 的最高项系数），矛盾。 |
+| [Review 8](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#ww-seq-relate) | 1 | `229001-levin4-seq47-review-relate-two-patterns` | 题目要求利用给定 $a_n$；从其第三项读起再加倍，$b_n=2a_{n+2}=n(n+3)$。不是仅由有限样本声称唯一。 |
+| [Review 9](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#exercises_seq-conc-10) | 1 | `229001-levin4-seq43-add-12`（特化整复） | 第 $k$ 天收到 $T_k=1+2+\cdots+k$ 件，旧题证明对任意 $n$ 个三角层的总和 $\sum_{k=1}^n\binom{k+1}{2}=\binom{n+2}3$。这里 $n=12$，合 $\binom{14}3=364$。只用数学日程，不引原歌歌词。 |
+
+正文总结复述已有规律，并无新增题位。10个客观原位35目标：3条新增数学记录覆盖3原位8目标，7原位27目标精确复用。前四项是显式四空的两版等比题各计四项，分类与和另计；同一实际问题若纸网页完全一样则不重复计。
+
+#### Levin 4e §4.7 Chapter Summary：Chapter Review #10–17
+
+- [作者网页](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#exercises_seq-conc)与[固定作者 PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)本段均有8个原号，物理407–408页（印387–388）。固定 PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；#10/#11 两版的可见数值不同，分别作答，不穷列后台可能的互动变体。经[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)定位，沿用[作者许可](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) CC BY-NC-SA 4.0，与代码 MIT 隔离。不转载第13题原图、原排版或原解。
+- 8原号、18显式末级问位；把 #10/#11 两版各自的两小问分别计入，共22个版别目标。把实际逐个填入的值拆开，则有28个细槽：#10两版每版须填3个新项与通项（共8），#11两版每版2个新项与通项（共6），#12–#17依次为3、3、5、1、1、1。7条新记录含21个版别目标和27个细槽，其中 #14(3) 是已证通式的局部复用（仍完整写在五问中）；另1原号1目标整复。只核章末后半，不计 #1–9 或开篇。
+
+| 原号 | 作者锚 / 固定 PDF 物理页 | 原问位 / 版目标 / 细槽 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 10 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#ww-seq-croots1) / 407 | 2/4/8 | 新增：`229001-levin4-seq47-review-10`；两套不同初值和特征方程，分别列首五与通项。 |
+| 11 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#ww-seq-croots2) / 407 | 2/4/6 | 新增：`229001-levin4-seq47-review-11`；两套不同初值和特征方程，分别算后两项与通项。 |
+| 12 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#exercises_seq-conc-13) / 408 | 3/3/3 | 新增：`229001-levin4-seq47-review-12`；两版均未规定同日成熟能否繁殖；给两个一致模型的开头、递推与通项，非新增原问。 |
+| 13 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#exercises_seq-conc-14) / 408 | 3/3/3 | 新增：`229001-levin4-seq47-review-13`；乘积猜测、归纳与方块面积；固定图六块，文字说明替代原图。 |
+| 14 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#exercises_seq-conc-15) / 408 | 5/5/5 | 新增：`229001-levin4-seq47-review-14`；五条归纳；(3)真局部复用，(5)网页提示漏一项，正式命题两版相同。 |
+| 15 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#exercises_seq-conc-16) / 408 | 1/1/1 | 整组复用：`MATH1009-tb-1.1.1` 首款，归纳专用见下。 |
+| 16 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#exercises_seq-conc-17) / 408 | 1/1/1 | 新增：`229001-levin4-seq47-review-16`；两个基例及强归纳的递推进一步。 |
+| 17 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_sequences-conc.html#exercises_seq-conc-18) / 408 | 1/1/1 | 新增：`229001-levin4-seq47-review-17`；指定归纳；与旧的逐项选择、最大元素直接计数不同。 |
+
+- #14(3) 局部精确复用 `229001-levin4-seq45-practice-divisibility-proof-order` 的一般整数底数归纳：取 $b=4$，基例 $4^0-1=0$；由 $4^k-1=3j$ 得 $4^{k+1}-1=4(4^k-1)+3=3(4j+1)$。#14(5) 的网页提示称 $(2k+2)^2-(2k)^2=4k+4$，正确差为 $8k+4$；固定印版未附这条错误提示。第（2）问旧望远镜法不替代原题的归纳。
+- #15 专用 `MATH1009-tb-1.1.1`：旧解首小问已逐系数找出 $f(n)=[n(n+1)/2]^2$，并证 $f(n)-f(n-1)=n^3$。为满足本原位明确的普通归纳，验 $n=1$ 时 $1^3=f(1)=1$；若和到 $k$ 为 $f(k)$，加入 $(k+1)^3=f(k+1)-f(k)$ 恰为 $f(k+1)$。也可用 $T_n=n(n+1)/2$ 并计算 $T_{k+1}^2-T_k^2=(k+1)(k+1)^2$ 验证同一步。
