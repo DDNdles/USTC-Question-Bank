@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 802,
+    "total": 813,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 255,
       "community": 2,
-      "ai": 545
+      "ai": 556
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 563
+      "solve": 574
     },
     "by_difficulty": {
-      "1": 41,
-      "2": 329,
-      "3": 280,
+      "1": 42,
+      "2": 333,
+      "3": 286,
       "4": 119,
       "5": 33
     },
@@ -431,6 +431,18 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §4.2 Rate of Growth，Additional Exercises 1–8；本批新增 7 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
       "count": 7
+    },
+    {
+      "id": "dmath_levin4_seq43_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.3 Polynomial Sequences，预习、阅读、正文及练习；本批新增 4 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 4
+    },
+    {
+      "id": "dmath_levin4_seq43_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.3 Polynomial Sequences，Additional Exercises 1–12；本批新增 7 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 7
     }
   ],
   "known_notes": [
@@ -453,7 +465,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "e95de5ef09984268d94220eb3af114fef6ace703fb0b8ad3677a35aa6760b0dc",
+    "questions": "b99da82c7420ae1382aa2990bad0de6b86749524e4c5057bda4cc00da57cd429",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }

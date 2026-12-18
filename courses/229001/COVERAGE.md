@@ -1395,3 +1395,59 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_s
 | 8 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#exercises_seq-growth-9) / 357 | 6 | 新：`229001-levin4-seq42-add-08`；三列共同差分、通项、对应的二次规律。 |
 
 - **#6 整组特化。** 旧三角数求和已证 $T_k=1+\cdots+k=k(k+1)/2$；故 $1/T_k=2/[k(k+1)]=2/k-2/(k+1)$。旧递推题实际对同一差式 $1/k-1/(k+1)$ 累加，除去它自己的初值1，得到 $1-1/(n+1)$。应用其计算并乘2，原问前 $n$ 项和就是 $2-2/(n+1)=2n/(n+1)$（$n=0$ 也为空和0）。网页提示仅举同一差式的中间项，不另计。
+
+## Levin 4e §4.3 Polynomial Sequences：预习、阅读和 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html) 及[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=358) p.358–370（印页338–350）。预习调查p.358、Worksheet p.359，Reading p.368–369，Practice 1–6 p.369、7–11 p.370。11道Practice实有两版变体，逐原位答全。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 和 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述、点阵抽象、推导、算式和开放参照为改动，不附原图、控件、代码或作者答案文案；非代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#sec_seq-polynomial-4-2) | 5 | `229001-tb-open-32` ＋ `229001-hw5-12`（特化整复） | 只计由棋盘完整格构成的惯常轴平行方块。旧完整模型按边长$k$的左上角选择数$(n-k+1)^2$求和。$n=1,2,3$各$1,5,14$；$8\times8$为$204$（$n=4$再验30）。一般$\sum_{k=1}^n k^2=n(n+1)(2n+1)/6$；也可写$k^2=2\binom k2+\binom k1$用旧斜列和直接推导。 |
+| [Preview 1](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#pa-seq-polynomial) | 20 | `229001-levin4-seq43-preview-square-hooks` | 6×6与总36三个空；钩顺序1,3,5,7,9,11六空；三对12/12/12、乘数12与总36五空；最大/次大$2n-1,2n-3$、两组对和各$2n$、偶数时对数$n/2$和总$n^2$。注明次外缘成为不同实对需$n\ge4$，奇数加中钩$n$点。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#rq-seq-polyfit-match) | 4 | `229001-levin4-seq43-reading-degree-and-summation` | 用相邻差匹配自然模式：3,7,11⋯一次；3,5,8⋯二次；3,4,7,13,23⋯三次；3,4,7,11,18⋯斐波那契型、指数增长非多项式，不误称常比的单指数。纸网页只换列表顺序。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#rq-seq-polyfit-fr) | 1 | `229001-levin4-seq43-reading-degree-and-summation` | 一阶差恰为二次，则$a_n$恰为三次，部分和恰四次；二项式基反差分说明存在性，首项改常数不改最高次。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#rq-seq-polyfit-q) | 0 | `229001-levin4-seq43-reading-open-question`（开放参考） | 无唯一答案，给可检验且非冒写个人看法的参照，不计客观槽。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-arithgeom-multipart) | 12 | `229001-levin4-seq43-practice-arithmetic-to-quadratic` | 两版各6项。网页差4、$4n+6$、2030=$a_{506}$、截至550共136项与38080、$b_0=5$给$2n^2+8n+5$；印本差3、$3n+7$、1555=$a_{516}$、截至433共142项与31453、从$b_1=3$得$(3n^2+11n-8)/2$（若$b_0=3$则$(3n^2+17n+6)/2$）。保网页成员/递推真实候选。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-arithgeom-arith-w-sum) | 6 | `MATH1009-tb-2.5.10` ＋ `229001-tb-open-34`（特化整复） | 从$a_0$编号，旧等差首项加等差步长乘下标得通式；和按首末配对或用旧三角数。网页下一项50、$a_n=2+12n$、前100项$100(2+1190)/2=59600$；印本25、$5+5n$、$100(5+500)/2=25250$。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-arithgeom-arith-sum) | 4 | `MATH1009-tb-2.5.10` ＋ `229001-levin4-seq42-preview-three-dot-growth`（特化整复） | 网页从3以9为差至291，项数$(291-3)/9+1=33$，正序与逆序逐列相加给$33(3+291)/2=4851$。印本从9以5为差至229，项数45，配对得$45(9+229)/2=5355$。同旧配对推法、满足指定方法。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-arithgeom-arith-w-sum2) | 6 | `MATH1009-tb-2.5.10` ＋ `229001-tb-open-34`（特化整复） | 网页从10至$5n$、差5，项数$n-1$、次末$5n-5$、配对和$5(n-1)(n+2)/2$；印本从−18至$12n+6$、差12，项数$n+3$、次末$12n-6$、和$6(n+3)(n-1)$。至少1项分别$n\ge2/n\ge-2$，次末须至少2项；照字面要包含全部所列首段25与18则分别$n\ge5/n\ge1$。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-arithgoem-arith-sum2) | 2 | `MATH1009-tb-2.5.10` ＋ `229001-levin4-seq42-preview-three-dot-growth`（特化整复） | 网页6起差11至3823，算$(3823-6)/11+1=348$；正反配对得$348(6+3823)/2=666246$。印本2起差6至1808，项数302，配对得$302(2+1808)/2=273310$。真实网页锚 arithgoem 拼误保留。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-poly-1) | 2 | `MATH1009-tb-1.1.4`（特化整复） | 从$n_0=0$，前三点：网页(0,5,14)，纸(0,9,20)。二次拟合的Newton首列差参数分别[0,5,4]、[0,9,2]。展开网页$2n^2+3n$、纸$n^2+8n$，未用$n=3,4,5$核对27,44,65／33,48,65。 |
+| [Practice 7](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-poly-2) | 2 | `MATH1009-tb-1.1.4`（特化整复） | 从$n_0=0$，前三点：网页(−1,2,7)，纸(−1,4,11)。首列差参数[−1,3,2]／[−1,5,2]，展开网页$n^2+2n-1$、纸$n^2+4n-1$。未用$n=3,4,5$实核14,23,34／20,31,44。 |
+| [Practice 8](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-poly-3) | 2 | `MATH1009-tb-1.1.4`（特化整复） | 从$n_0=0$，前四点(−1,4,18,50)／(5,5,17,53)。首列差参数[−1,5,9,9]／[5,0,12,12]，展开网页$(3n^3+7n)/2-1$、纸$2n^3-2n+5$，未用$n=4,5$实核109,204／125,245。 |
+| [Practice 9](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-poly-4) | 2 | `MATH1009-tb-1.1.4`（特化整复） | 从$n_0=1$不是0。前四点(5,36,107,236)／(9,43,117,243)。首列差参数[5,31,40,18]／[9,34,40,12]，展开网页$3n^3+2n^2+4n-4$、纸$2n^3+8n^2-4n+3$，未用$n=5$实核441／433。 |
+| [Practice 10](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-poly-diff) | 2 | `229001-levin4-seq42-add-08`（特化整复） | 旧真一阶差为等差与二次闭式的对应反向代系数：对$An^2+Bn+C$，后向差为$A(2n-1)+B$。网页$A=3,B=-3,C=-5$得$6n-6$；纸$A=2,B=3,C=2$得$4n+1$。用$n-1$而非$n+1$；若源初项从0，差从$n\ge1$起。 |
+| [Practice 11](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-poly-5) | 2 | `MATH1009-tb-1.1.4`（特化整复） | 从$n_0=1$。前四点(8,34,84,164)／(7,32,87,184)。首列差参数[8,26,24,6]／[7,25,30,12]，展开网页$n^3+6n^2+n$、纸$2n^3+3n^2+2n$，未用$n=5$实核280／335。 |
+
+拟合项中，旧 `MATH1009-tb-1.1.4` 证明不同输入点的拟合构造。表内各“首列差参数”是同一唯一拟合多项式在等距输入下的 Newton 写法：令 $t=n-n_0$，由 $\Delta\binom{t}{j}=\binom{t}{j-1}$，$p(n)=\sum_{j=0}^d (\Delta^j p)(n_0)\binom{t}{j}$。每阶在 $t=0$ 给对应参数，所以表内前三/前四点确是用来解系数的输入；额外数据单独核验。只对选定的至多$d$次模型有唯一性，不以有限前缀证明无限数列必循该式。
+正文的[技术演示与回代建议](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#sec_seq-polynomial-7-11)串接既有棋盘平方和，并无编号或独立待答任务。其三系数写成 $p(n)=n^3/3+n^2/2+n/6$，未用的 $n=4$ 验得30。编程和插值在这里只归为演示，不复制作者代码。原[次数定理](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#subsec-seq-higher-poly-9)及[拟合警示](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#subsec-seq-higher-poly-18)措辞须区分「至多」与「恰好」：全体下标上$\Delta^k$为常数只能推出次数至多$k$（例如常数列的一阶差是常数0，却非一次），非零常量才推出恰为$k$。任意$k+1$个不同输入可唯一拟合次数至多$k$，不保证最高项非零。这里作为已讲正文的域说明，不另加原位。正式 [Additional Exercises 1–12](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#exercises_seq-polynomial) 由另一片段覆盖。
+本批15个客观原位72目标：3条新数学记录覆盖4原位37目标，11原位35目标真旧整复；另1个开放位置和1条参考（共新增4条）。棋盘明确点名1、2、3、8阶及通式分别兑现；钩图20实际填项；P1各版以原六问计，带说明的题不把证明再次报成新原号。
+
+#### Levin 4e §4.3 Polynomial Sequences：Additional Exercises
+
+- [作者正式网页](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#exercises_seq-polynomial)与[固定作者 PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)末段12题逐号同题。PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，物理370–372页（印350–352），#8跨371–372。教材由[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)提供出处，[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)给 CC BY-NC-SA 4.0，与代码 MIT 分开。公式、图的数学结构和答案独立重述，不附复制图、题文或原解。
+- 12个原题号、22个末级问位（14个明确编号和8个未再分项），按独立公式、解释、指定实例、强制方法与附加问合计31项目标。7条新增覆盖23目标；5组真旧证明完整特化覆盖8目标。只记末段，不重计前置练习，#12附加保留不另计原号。
+
+| 原号 | 作者锚 / PDF物理页 | 目标数 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 1 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#exercises_seq-polynomial-2) / 370 | 2 | 整组复用：`229001-tb-open-34`；实际特化见下。 |
+| 2 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#exercises_seq-polynomial-3) / 370 | 2 | 整组复用：`229001-hw5-12`、`229001-tb-open-34`；实际特化见下。 |
+| 3 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#exercises_seq-polynomial-4) / 370 | 3 | 新：`229001-levin4-seq43-add-03`；三种阶数指定的差分反构造。 |
+| 4 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#exercises_seq-polynomial-5) / 370 | 2 | 新：`229001-levin4-seq43-add-04`；指定与平方数逐项比较（不拟合）。 |
+| 5 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#exercises_seq-polynomial-6) / 371 | 1 | 新：`229001-levin4-seq43-add-05`；立方数对照及二次剩余。 |
+| 6 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#exercises_seq-polynomial-7) / 371 | 2 | 整组复用：`229001-levin4-seq42-add-08`、`229001-tb-open-34`；实际特化见下。 |
+| 7 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#exercises_seq-polynomial-8) / 371 | 5 | 新：`229001-levin4-seq43-add-07`；三角格网的计数、递推、部分和。 |
+| 8 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#exercises_seq-polynomial-9) / 371–372 | 5 | 新：`229001-levin4-seq43-add-08`；斜方块外圈、强制部分和以及另三法。 |
+| 9 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#exercises_seq-polynomial-10) / 372 | 1 | 整组复用：`229001-levin4-seq42-add-08`；实际特化见下。 |
+| 10 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#exercises_seq-polynomial-11) / 372 | 1 | 新：`229001-levin4-seq43-add-10`；有限插值和整个递推列的区别。 |
+| 11 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#exercises_seq-polynomial-12) / 372 | 1 | 整组复用：`229001-levin4-seq42-add-07`；实际特化见下。 |
+| 12 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#exercises_seq-polynomial-13) / 372 | 6 | 新：`229001-levin4-seq43-add-12`；逐层堆球、三次拟合和附加帕斯卡定位。 |
+
+**旧题完整特化与一个原书错指。**
+
+- **#1**：本题第 $k$ 次的给量是 $7+3(k-1)=3k+4$，按原等差增量自然延续，不是§4.2每次固定7。真旧已证 $1+\cdots+n=n(n+1)/2$，故累计为 $3\sum_{k=1}^n k+4n=n(3n+11)/2$；20次给710。
+- **#2**：本题第 $k$ 次给量从4、7、12、19依平方偏移的自然规则延续，即 $k^2+3$。用真旧 hockey-stick 的第一式及 $k^2=2\binom{k}{2}+\binom{k}{1}$，得到 $\sum_{k=1}^n k^2=2\binom{n+1}3+\binom{n+1}2=n(n+1)(2n+1)/6$。另加 $3n$ 即总给量；20次为 $2870+60=2930$。此处是实际组合恒等式导出，不依赖仅无推导报平方和的记录。
+- **#6**：原 $a_0=2$；相邻差为5、8、11、14、17，按公差3延续，固定 $a_k-a_{k-1}=3k+2$（$k\ge1$）。连起始2也包含为 $k=0$ 的项，故整列恰是等差序列 $(3k+2)_{k\ge0}$ 的部分和 $a_n=\sum_{k=0}^n(3k+2)$。直接专用真旧加权差累加与三角数，$2(n+1)+3n(n+1)/2=(3n^2+7n+4)/2$，包括指定初值。
+- **#9**：该真旧给从 $n=1$ 的通式 $a_1+(n-1)e+d(n-1)(n-2)/2$，其中 $e$ 是第一处相邻差、$d$ 是一阶差的公差。代入 $a_1=a+b+c,e=3a+b,d=2a$ 并展开，确为此处 $an^2+bn+c$，因此同一列的后向差为 $3a+b+2a(n-2)=2an+(b-a)$。也可直接相减验证此式对允许的每个相邻下标成立。它是公差 $2a$ 的等差数列，$a=0$ 就退成常差。
+- **#11**：真旧已证等比数列的一阶差仍以原公比变化，前向差将 $A r^n$ 变成 $A(r-1)r^n$。此处 $A=2,r=3$，每做一次只把系数乘2且保留指数底数3；归纳得第 $j$ 阶为 $\Delta^j a_n=2^{j+1}3^n$（从0编号）。对于每个有限 $j$，两项之比仍为3且非零，不可能成为常数。采用后向差只改变起始下标，不影响结论。
+- **#9 引用。** 两版写承接 [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-arithgoem-arith-sum2)，但该题是等差求和。实际同问法是 [Practice 10](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-poly-diff) 的 $a_n-a_{n-1}$；网页默认二次式为 $3n^2-3n-5$，印本物理370页为 $2n^2+3n+2$。这里只登记误指，未重录前段的两个变体；本末段一般式两版相同。
