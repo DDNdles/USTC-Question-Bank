@@ -987,3 +987,40 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_c
 | [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-combine-outcomes.html#exercises_counting-combine-outcomes-3) | 1 | `MATH2004-exam-undated-x-04`（独立指数乘积专用，整复） | 旧证明已把任意正因数与指数范围中唯一的向量一一对应，并把独立范围的多重求和拆成乘积。对 $735000=2^3\cdot3\cdot5^4\cdot7^2$，指数分别可取 $0,\ldots,3$、$0,1$、$0,\ldots,4$、$0,\ldots,2$。在同一枚举中每个因数只计1而不按其值加权，乘法原理给 $4\cdot2\cdot5\cdot3=120$ 个正因数（包含1和它本身）；若另把负整数因数也算入，则为240。 |
 
 本批2个正式原号、3个可答目标，1新记录2目标、1组整复1目标。第2题作者用6作讲解提示，不是另一小问；前段 Preview、Reading、Practice 均不入本批。
+
+## Levin 4e §3.3 Non-Disjoint Outcomes：预习、阅读和 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=238) p.238–248（印页218–228）。预习p.238–239，阅读p.246–247，Practice在p.247–248。九个Practice原号都实有网页与固定印本的参数差别，两个版本逐原问作答。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)、[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述、组合计数和表格均为改动；不附原图片、控件、答案文案，非代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#sec_counting-non-disjoint-3-2) | 2 | `229001-levin4-count33-preview-pie` | 双版三口味同表，至少一个是33；正向解释95给恰在一、二、三组的人分别重复1、3、7次。 |
+| [Preview Activity 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#pa-counting-non-disjoint-1) | 7 | `229001-levin4-count33-preview-binary-lists` | 明确列两个清单和合并清单三个目标，并给两集合、交、并四个数；网页重复抽取的子部件不另立原号。 |
+| [Preview Activity 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#pa-counting-non-disjoint-2) | 2 | `229001-levin4-count33-preview-binary-lists` | 用两个实际清单演示“跳过已有项”和“先拼接后删重复”，不只报总数。 |
+| [Preview Activity 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#pa-counting-non-disjoint-3) | 1 | `229001-hw2020-02`（特化整复） | 两个喜欢的数学家清单分别长7和5，同名单重合3项。旧真二集合公式直接代入 $7+5-3=9$，三项不重复计。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#rq-counting-non-disjoint-pie) | 4 | `229001-hw2020-02`（整复） | 四条逐判：选A（并集且不要求互斥）；B误加必须互斥的限制；C/D把并集目标错写成交集，且独立性非该公式假设。二或多组均由旧完整定理覆盖。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#rq-counting-non-disjoint-3set) | 1 | `229001-hw2020-02`（整复） | 旧三集合公式的三重交正号在元素上解释：任一三重交元素已在单项中加3次、在两两交项中减3次，净0，最后加1次才恰算一次。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#rq-counting-non-disjoint-q) | 0 | `229001-levin4-count33-reading-open-question`（开放参考） | 给怎样提出可检验疑问的示例，不代写读者真实感受；不计入客观目标。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#ww-addmult-pie-possible) | 6 | `229001-levin4-count33-practice-union-range` | 网页交上/下界11/0，并19–30；印本9/0，并19–28。任意中间交值都给构造。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#ww-addmult-union-plus-int) | 2 | `229001-hw2020-02`（特化整复） | 旧真二集合基式移项，所问并集大小加交集大小恒等于两个集合大小之和。网页 $7+11=18$，印本 $5+2=7$。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#ww-addmult-pie-tv) | 2 | `229001-levin4-count33-practice-surveys` | 三套节目并集，按原两版数据分别48与49。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#ww-addmult-pie-potato) | 2 | `229001-levin4-count33-practice-surveys` | 三种土豆做法喜欢人数并集取补，网页16、印本20；不从数据推断对任何其它做法的情感。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#ww-binom-bitstrings) | 8 | `229001-levin4-count33-practice-binary-conditions` | 同前缀011、后缀01及权8，网页长14得2048,462,5632,1128；印本长13得1024,210,2816,484；首尾交叠是串集合，不是固定的位置。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#ww-addmult-pie-multiples1) | 2 | `229001-tb-open-21` ＋ `229001-hw2020-02`（整复） | 旧真倍数题同按上限整除取下整、交集用最小公倍数。网页上限790、除数8,5,9：单组98,158,87；两两交19,10,17；三交2；并为299。印本上限715、除数4,3,5：单组178,238,143；交59,35,47；三交11；并为429。 |
+| [Practice 7](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#ww-addmult-pie-multiples2) | 2 | `229001-tb-open-21` ＋ `229001-hw2020-02`（整复） | 实际小于上限，不能把上限当含端点。网页 $N=849$、除数9,5,2：单组94,169,424；交18,47,84；三交9；并547。印本 $N=1399$、除数4,7,9：单组349,199,155；交49,38,22；三交5；并599。 |
+| [Practice 8](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#ww-addmult-words) | 10 | `229001-levin4-count33-practice-word-overlap` | 网页串长12、字母7种；印本串长13、字母12种。两版的无重复串都因串长超过字母表而为零，故另限不含bed仍为零；其他三个数量按固定端和容斥给出。 |
+| [Practice 9](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#ww-binom-gridtown) | 8 | `229001-levin4-count33-practice-gridtown` | 两版四问分别总路数、经过原商店、避指定街段、修好后经过至少一家。网页10400600/3233230/8460662/6088264，印本155117520/38630800/128075960/76525160。印本和网页的列表序号有重复，不当同题；旧一般格路 `229001-drill-l19-03` 只支撑分段计数。 |
+
+正文的集合并、三重交以及不适用乘法的字串讨论均是已演算的说明，不是新的编号或正式 Try it；作者在本节未单列此类练习。[末尾两个 Additional](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#exercises_counting-repeats) 独立另包。
+本批15个客观原位、59个目标：7条新数学记录覆盖9原位/47目标，6原位/12目标由真旧证明整复；另1开放原位和1条参考记录（故总新增8条）。Worksheet1逐步列表和四个计数均保、Reading1四选项逐判、两版不相同的每一子问都保留，不重复计算嵌套控件。
+
+## Levin 4e §3.3 Non-Disjoint Outcomes：Additional Exercises 1–2
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#exercises_counting-repeats)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=248)的正式 Additional 栏均只有原号1–2。物理p.248（印页228）为第1题题头和(1)，物理p.249（印页229）续第1题(2)和第2题。两版数学条件及至少两种证法的要求相同，无不同数值或另版题。网页本次核对为214,072字节，SHA-256 `d009806972a19b5ac2a88ef3697357225257310ef94d553926172288d9408af3`。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的作者PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；改动为独立中文表述、互斥区域数学表及证明，非代码MIT、非科大试卷。没有附原图、控件或作者解答。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#exercises_counting-repeats-2) | 2 | `229001-levin4-count33-add-01` | 先求差集大小44；再列七个互斥区，给只在 $B$ 的14元区与三重交12元区的不交并，得到26。旧 `229001-tb-open-21` 的三集容斥只是局部通法。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#exercises_counting-repeats-3) | 3 | `229001-levin4-count33-add-02` | 数值450；给固定前两位的乘法计数、末位交换的无固定点配对两证。旧 `229001-drill-l19-02` 的奇偶子集配对不是此数位题。 |
+
+本批2个正式原号、3条原列主问，分别计数值与要求的两种证明得5个可答目标；两原号均为新记录，无精准整复。作者提示不加新题，前段 Preview、Reading、Practice 留在各自账中。

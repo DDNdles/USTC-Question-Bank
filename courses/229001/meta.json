@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 699,
+    "total": 709,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 255,
       "community": 2,
-      "ai": 442
+      "ai": 452
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 460
+      "solve": 470
     },
     "by_difficulty": {
-      "1": 28,
-      "2": 260,
-      "3": 259,
+      "1": 29,
+      "2": 266,
+      "3": 262,
       "4": 119,
       "5": 33
     },
@@ -323,6 +323,18 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §3.2 Combining Outcomes，Additional Exercises 1–2；本批新增 1 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
       "count": 1
+    },
+    {
+      "id": "dmath_levin4_count33_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.3 Non-Disjoint Outcomes，预习、阅读、正文及练习；本批新增 8 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 8
+    },
+    {
+      "id": "dmath_levin4_count33_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.3 Non-Disjoint Outcomes，Additional Exercises 1–2；本批新增 2 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 2
     }
   ],
   "known_notes": [
@@ -345,7 +357,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "b14ac83efd53d43a0b2e73033621d0965588fd3bd71dc0273be32cf6ab1cd8bc",
+    "questions": "20174cc80c1fe53bf7b37fc7ad92de04721a71c7e9e17ebdcd855ae11da0e55e",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }
