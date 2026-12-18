@@ -259,6 +259,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `CS4014` 计算机体系结构 | `ca2019_lab1`、`ca2019_lab3`、`ca2019_lab4`、`ca2019_lab5` | `third_party_notes` | 中国科大 2019 夏季《计算机体系结构》Lab1 设计短问及 Lab3–5 可独立回答的课程练习（非试卷），[原课程固定发布](https://github.com/Summer-Summer/ComputerArchitectureLab/tree/8ad310416c1909d1e3bc42500b2dd870a675c592)；Copyright (c) 2019 HaojunXia，[上游 MIT 原文](courses/CS4014/SOURCE-LICENSE-MIT.txt)，[Lab1–5 覆盖与版权边界](courses/CS4014/COVERAGE.md)。仅独立重述与推导，不转存课件、代码或第三方资料。 |
 | CS4014 计算机体系结构 | ca2020s_final | third_party_exam | 中国科大 2020 春闭卷期末，原印旧码 011135，按也西 CS4014 索引。[固定社区镜像](https://github.com/guch8017/USTC_CS_EXAM/blob/57645848ed8749cdbb8fc693aa32d344d05325cc/Exams/ComputerArchitecture%202020%20Spring.pdf)、[课内逐号账](courses/CS4014/COVERAGE.md)。只独立重述与推导，不转载原卷、原图或附解；2019 实验许可不适用于本卷。 |
 | CS4014 计算机体系结构 | ca2016s_final | third_party_exam | 中国科大 2016 春闭卷期末历史码 011135，按也西 CS4014 索引。[固定扫描镜像](https://github.com/guch8017/USTC_CS_EXAM/blob/57645848ed8749cdbb8fc693aa32d344d05325cc/Exams/ComputerArchitecture2016.pdf)、[逐号覆盖账](courses/CS4014/COVERAGE.md)。独立重述与解，不转载扫描、原图或非官方手写附页。 |
+| CS4014 计算机体系结构 | ca2019s_final_record | third_party_exam | [2019 春期末社区编辑整理（Lyncien）](https://github.com/guch8017/USTC_CS_EXAM/blob/57645848ed8749cdbb8fc693aa32d344d05325cc/Exams/ComputerArchitecture2019.pdf)，非校方认证原卷或标答；[逐号校核账](courses/CS4014/COVERAGE.md)。仅独立重述与推导，不转载原件、题图、代码或个人附解。 |
 
 ## 3. Downstream Usage Responsibility
 

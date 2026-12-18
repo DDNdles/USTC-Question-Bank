@@ -5,24 +5,24 @@
   "name_en": "Computer Architecture",
   "department": "计算机科学与技术学院",
   "category": "professional",
-  "description": "中国科学技术大学《计算机体系结构》课程资料题库：2019 夏季 Lab1 的 15 道 RV32I 流水线设计短问，及 Lab3–5 的 7 组可独立作答的缓存、分支预测、动态调度和一致性题。Lab2、个人验收/实验报告及依赖未附仿真配置的结果逐项在覆盖账说明，均非试卷。 另收录2020春原印旧码011135的10道期末题，题意与证明独立表达。 另对账2016春闭卷的9道原题，新增8条、1组完全复用。",
+  "description": "中国科学技术大学《计算机体系结构》课程资料题库：2019 夏季 Lab1 的 15 道 RV32I 流水线设计短问，及 Lab3–5 的 7 组可独立作答的缓存、分支预测、动态调度和一致性题。Lab2、个人验收/实验报告及依赖未附仿真配置的结果逐项在覆盖账说明，均非试卷。 另收录2020春原印旧码011135的10道期末题，题意与证明独立表达。 另对账2016春闭卷的9道原题，新增8条、1组完全复用。 2019 春社区整理版对账10个原号，新增9条、1组完整复用；不是经校方认证的卷面或标答。",
   "stats": {
-    "total": 40,
+    "total": 49,
     "quarantined": 0,
     "taxonomy_nodes": 19,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 40
+      "ai": 49
     },
     "by_type": {
-      "solve": 40
+      "solve": 49
     },
     "by_difficulty": {
       "1": 0,
-      "2": 14,
-      "3": 22,
-      "4": 4,
+      "2": 15,
+      "3": 27,
+      "4": 7,
       "5": 0
     },
     "exam_years": [
@@ -67,6 +67,12 @@
       "count": 8,
       "rights": "third_party_exam",
       "description": "2016 春原印旧码011135的期末闭卷：9道原题逐项对账，其中8道独立重述与解答，第2题完整复用既有参考证明；不转载原卷、原图或手写附解。"
+    },
+    {
+      "id": "ca2019s_final_record",
+      "count": 9,
+      "rights": "third_party_exam",
+      "description": "2019 春期末社区整理件 10 个原号逐一对账：9 道独立重述与解答、1 道同分支完整复用；不冒认校方正式题本或标答，不转载原件、图及个人附解。"
     }
   ],
   "known_notes": [
@@ -79,7 +85,7 @@
     "taxonomy": "courses/CS4014/taxonomy.json"
   },
   "sha256": {
-    "questions": "eb7fd5854745ab61ea39bf532aee15a4aba1e61f72eeb1d30a2e6a6c0ac2e36c",
+    "questions": "7f3afc361cfa698c3b7e750dc028bf1c4479d57909601f235d6da148c9e47963",
     "taxonomy": "bdb139a34929069383dd2f165c5c533a259a925e71e64becaa5a10cd71cd1bb0"
   }
 }
