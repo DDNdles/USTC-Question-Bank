@@ -13,7 +13,7 @@
   "stats": {
     "courses": 149,
     "questions": 35552,
-    "quarantined": 1739,
+    "quarantined": 1758,
     "by_origin": {
       "official": 14156,
       "community": 3827,
@@ -216,7 +216,7 @@
       "department": "物理学院",
       "category": "common",
       "total": 253,
-      "quarantined": 0,
+      "quarantined": 3,
       "by_origin": {
         "official": 49,
         "community": 1,
@@ -246,9 +246,9 @@
         "meta": "courses/PHYS1001A/meta.json"
       },
       "sha256": {
-        "questions": "1fb4679eb559dbbc5d2c6ec5d88bfdb09ce160c11e193c9f590fc06461e33a00",
+        "questions": "825163b67dc52e99c45b3b97f7a563a25e8564e118e06144543b2afedb839b0b",
         "taxonomy": "c4bb47a4850489d389a9e2873c2b30fd6d6d9081af258ff0b7e09f0684cfe8df",
-        "meta": "cfe1bd5ccb331a6cea9f018e8d0b754f726fa83bc55c642d2b2b4c3bf85bd789"
+        "meta": "ca5ae5680bb90e2f9d0b31cfe43990bf2290b2b87ad4c51de7ec3c9d35f66569"
       }
     },
     {
@@ -644,7 +644,7 @@
       "department": "物理学院",
       "category": "common",
       "total": 276,
-      "quarantined": 0,
+      "quarantined": 5,
       "by_origin": {
         "official": 176,
         "community": 0,
@@ -671,9 +671,9 @@
         "meta": "courses/PHYS1002B/meta.json"
       },
       "sha256": {
-        "questions": "fcb28dc8d23e54f3c2bcbe251e5613f7818e2a690ce6a4242ec165270826e9b4",
+        "questions": "c13996bce06d360b7d5ad55b4464224efbb8a9213f99c228257b923329539ae9",
         "taxonomy": "30625b0fff90371308944f1a4d84f81f4c81de5911ca0ef389f333f86a25e4ca",
-        "meta": "ab5356125e24a092ac9ba7f0aab884431a5999bbc5baee3352353686fe4713ef"
+        "meta": "cd1c1fee1a31bd082ee59b405d43a8e7383678f5a1be16a9a1ff05fc9a896f96"
       }
     },
     {
@@ -1005,7 +1005,7 @@
       "department": "计算机科学与技术学院",
       "category": "common",
       "total": 191,
-      "quarantined": 0,
+      "quarantined": 3,
       "by_origin": {
         "official": 189,
         "community": 0,
@@ -1021,9 +1021,9 @@
         "meta": "courses/CS1003L/meta.json"
       },
       "sha256": {
-        "questions": "68647c2879d28318ccecd0838a7b8bf934056042a4a406dcb9dfcb4dba45f94a",
+        "questions": "b2bbc9b7db0504e18ff317dfd487485e9c784854326ebaf82e5c91e9bf4c17d7",
         "taxonomy": "dcb08aae1b98c1570785dfebc2c82b6a91f54b8cc6791caa67bdcc4ac92c0a08",
-        "meta": "db4f40c61c6b44b2c39bf2853e4a15bf5cbd8b65360719141af5d1d52885ff43"
+        "meta": "57a7d0f68fa22baf91e525463377d58fe8001de0f154c0315986a11417df7f9b"
       }
     },
     {
@@ -1158,7 +1158,7 @@
       "department": "数学科学学院",
       "category": "common",
       "total": 270,
-      "quarantined": 0,
+      "quarantined": 3,
       "by_origin": {
         "official": 102,
         "community": 0,
@@ -1186,9 +1186,9 @@
         "meta": "courses/MATH1008/meta.json"
       },
       "sha256": {
-        "questions": "d9658cca5aa6277d62aa55d007c6c59ef23d34a37aa3eed3ad9b196d6a12f395",
+        "questions": "f87989be38afdd084107b011b1f91933b4424f07035c116eac7a173e5116464b",
         "taxonomy": "424f36e7a67e502a3290d925259e6047ab7758b124c7c0b5f3d1c30ef41a6130",
-        "meta": "afff0af40699e94a54842982abc3c169da03d62e08e6633e669dc5ce8285bde3"
+        "meta": "89a4a3c2246ecb6a349651318bca1ff4c63df3b397922108377599c0f833ae4b"
       }
     },
     {
@@ -2491,7 +2491,7 @@
       "department": "计算机科学与技术学院",
       "category": "professional",
       "total": 403,
-      "quarantined": 8,
+      "quarantined": 13,
       "by_origin": {
         "official": 220,
         "community": 0,
@@ -2513,9 +2513,9 @@
         "meta": "courses/CS2002/meta.json"
       },
       "sha256": {
-        "questions": "d6f64ba027c530aff292534c212e53fc8af39325b9bb9bf5da424874d32ed89b",
+        "questions": "71f821125ef34e92b2d7b891d8208029d4cc79d1d22032f13038c68427e233ea",
         "taxonomy": "4ebdd88b10b02c817be9ba522889a45d6a15a246a9ad3c52dea91fd03121d539",
-        "meta": "72fa94fe944fe08aa5ff469122448850294b25f4371fe2e761ec408dfcc45e28"
+        "meta": "62ea9799ec64bb5609e304e81e619ddd479a9d5507591b9e1dd3de0437c944b5"
       }
     },
     {
