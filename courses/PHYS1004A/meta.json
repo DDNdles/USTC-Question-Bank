@@ -8,17 +8,18 @@
   "description": "中国科学技术大学《电磁学A》（课号 PHYS1004A）结构化题库，收录 2017–2026 年期中/期末公共题、各班期中期末回忆版、秦敢班期中样题及磁场习题课讲稿例题，并附 59 张灰度 WebP 与矢量化重绘 SVG 配图。",
   "stats": {
     "total": 121,
-    "quarantined": 3,
+    "quarantined": 4,
     "taxonomy_nodes": 47,
     "by_origin": {
-      "official": 37,
+      "official": 13,
       "community": 0,
-      "ai": 84
+      "ai": 108
     },
     "by_type": {
       "blank": 23,
       "proof": 2,
-      "solve": 96
+      "single": 10,
+      "solve": 86
     },
     "by_difficulty": {
       "1": 8,
@@ -68,7 +69,7 @@
     "taxonomy": "courses/PHYS1004A/taxonomy.json"
   },
   "sha256": {
-    "questions": "f5fa7166181eb2d45c3cc6cd0c7e14d59f295d1eb748551395686f72f84f4e61",
+    "questions": "79cea218300812148fbdf00894016ceb82cdf32fd7cc9a8f61d2031517af60e0",
     "taxonomy": "dc37a23b0987cc00d11ab727700b3a1584ffb3419853a2e9698e15a9c361de92"
   }
 }

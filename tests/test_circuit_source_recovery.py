@@ -149,3 +149,54 @@ class CircuitSourceRecovery(unittest.TestCase):
         c=(1+2*s)*H/(1-s)
         self.assertAlmostEqual(abs((1.5+2*s)*c+H-1),0)
         self.assertAlmostEqual(abs((c-H)/(2*s)-H-0.5*c),0)
+
+    def test_2022_restored_whole_question_and_unfixed_transfer_orientation(self):
+        from fractions import Fraction as F
+        root=Path(__file__).resolve().parents[1]/'courses'/'210045'
+        prefix='210045-exam-2022s-f-'
+        q={r['id'][len(prefix):]:r for r in map(json.loads,(root/'questions.jsonl').read_bytes().splitlines()) if r['id'].startswith(prefix)}
+        self.assertEqual(set(q),{f'{i:02}' for i in range(1,15)}|{'restored-ii1'})
+        aliases={'10':'09','12':'11','14':'13'}
+        for n,r in q.items():
+            self.assertEqual(len(r['stem']['figures']),int(n not in aliases))
+            self.assertEqual(len(r['solution']['figures']),int(n in ('08','09','11')))
+            if n in aliases:self.assertEqual(r['quality']['overlap_hint'],prefix+aliases[n])
+            for f in r['stem']['figures']+r['solution']['figures']:
+                self.assertEqual(f['sha256'],hashlib.sha256((root/f['path']).read_bytes()).hexdigest())
+        self.assertIn('14 W',q['restored-ii1']['answer']['md'])
+        self.assertIn('3.2',q['09']['answer']['md'])
+        self.assertIn(r'\pm1',q['13']['answer']['md'])
+        self.assertEqual(q['13']['answer']['origin'],'ai')
+        for sg in [-1,1]:
+            for R in map(F,(0,1,5,20,100)):
+                i2=-F(sg*8)/(R+10)
+                self.assertEqual(F(8)+sg*8*i2,8-F(64)/(R+10))
+            for s in map(F,(1,2,5,10)):
+                # Current source 2 A from time 0, output 2 H and zero initial current.
+                il=F(sg*16)/(s*(2*s+10))
+                self.assertEqual(2*s*il,F(16*sg)/s-10*il)
+        for s in map(F,(1,2,5,10)):
+            U=16/(s+2)-4/(s+5)
+            il=4/(s+2)-4/(s+5)
+            self.assertEqual(U/4+s*U/4+il,3)
+            self.assertEqual(U,(s+6)*il)
+
+    def test_2023_reciprocity_and_nonreciprocal_pi_are_distinct(self):
+        from fractions import Fraction as F
+        root=Path(__file__).resolve().parents[1]/'courses'/'210045'
+        tag='210045-exam-2023s-f-'
+        q={r['id'][len(tag):]:r for r in map(json.loads,(root/'questions.jsonl').read_bytes().splitlines()) if r['id'].startswith(tag)}
+        self.assertEqual(set(q),{f'{i:02}' for i in range(1,13)}|{'restored-ii2'})
+        self.assertTrue(q['10']['quality']['quarantined'])
+        self.assertEqual(q['10']['quality']['overlap_hint'],tag+'09')
+        self.assertIn('4+3',q['restored-ii2']['answer']['md'])
+        self.assertEqual(F(3,2)*4-F(1,2)*2,5)
+        for u1,u2 in [(1,0),(0,1),(2,3),(-2,1)]:
+            x=-F(1,2)*u1+F(5,18)*(u1-u2)
+            y=-F(1,9)*u2+F(5,18)*(u2-u1)+F(11,18)*u1
+            self.assertEqual(3*x+5*y,u1)
+            self.assertEqual(-6*x-4*y,u2)
+        for n,r in q.items():
+            self.assertEqual(len(r['stem']['figures']),int(n!='10'))
+            for f in r['stem']['figures']+r['solution']['figures']:
+                self.assertEqual(f['sha256'],hashlib.sha256((root/f['path']).read_bytes()).hexdigest())

@@ -7,22 +7,22 @@
   "category": "professional",
   "description": "中国科学技术大学《电路基本理论》（课号 210045）结构化题库，收录 2015–2025 学年10 套期末考试真题及公开参考答案（去重后共 140 题），覆盖 17 个二级知识点，其中 101 题附参考解答（origin=official）、39 题由模型依据精裁电路原图结合原卷电路拓扑说明求解。",
   "stats": {
-    "total": 140,
-    "quarantined": 21,
+    "total": 142,
+    "quarantined": 25,
     "taxonomy_nodes": 27,
     "by_origin": {
-      "official": 49,
-      "community": 44,
-      "ai": 47
+      "official": 24,
+      "community": 66,
+      "ai": 52
     },
     "by_type": {
       "blank": 56,
-      "solve": 84
+      "solve": 86
     },
     "by_difficulty": {
       "1": 0,
       "2": 10,
-      "3": 57,
+      "3": 59,
       "4": 65,
       "5": 8
     },
@@ -42,7 +42,7 @@
   "batches": [
     {
       "id": "circuit_exams",
-      "count": 140,
+      "count": 142,
       "rights": "third_party_exam",
       "description": "2015–2025 学年电路基本理论期末真题及公开参考答案（10 套，140 题）"
     }
@@ -56,7 +56,7 @@
     "taxonomy": "courses/210045/taxonomy.json"
   },
   "sha256": {
-    "questions": "9cc820c607f6d18d088435d58f45a4c5760bfe93d8351d7095f3658bfa4e49f5",
+    "questions": "30d979963b94d940b1547e9d469682ae40970f52814c1640ec9bafcd9d32e7df",
     "taxonomy": "c245b21d7f12d5ef184d67563d4071d430322e0500d0bcd6bd6ccc0df1191f98"
   }
 }
