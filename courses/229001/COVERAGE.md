@@ -658,3 +658,18 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_g
 正文讲解的七桥例不额外计题：`229001-levin4-graph21-preview-bridges` 已用同一四个地点和七座桥（包括平行边）的边表、四奇点和进出配对，完整回答为何无迹。
 
 本批6个客观原位、30个目标；3新记录27目标（六图分类与度序列保留各原位后合一）、2整复3目标。每个顶点的度数与出现次数按一对计目标而非两个字段；网页/PDF同题原号不重复计。另1个开放反馈，Practice与Additional后续单批。
+
+## Levin 4e §2.4 Euler Trails and Circuits：Practice 网页与印本
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html)和[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=166) 的Practice四个原号。印本 p.166（印页146）为第1–3题，p.167（印页147）为第4题；每个原号两版图或题面表示不同，均分列数据与答案，仅保实际网页定版和纸版，不枚举交互题库其他随机样本。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、数学边表与解答为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 网页原位 | 两版可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#ww-gt-eulertrail) | 2 | `229001-levin4-graph24-practice-01` | 网页17边、奇点 $F,K$；固定PDF 9边、奇点 $d,f$。两版都列出完整顶点经过次序并核实边只用一次。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#ww-gt-eulercirc) | 8 | `229001-levin4-graph24-practice-02` | 网页 B/D 有回路，A/C 无；印本仅(b)有，且列出该13边回路。印本(a)(b)(c)均含 $bc,cg,ge,eb$ 四边，故 $g$ 不孤立；实际边数分别12、13、12。欧拉闭迹按逐边定义只要求有边顶点同一分量，若存在真正的孤点不改该条件。作者连通图定理可在有边支撑上使用。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#ww-gt-iseuler) | 14 | `229001-levin4-graph24-practice-03` | 网页 A两者都有、B两者皆无、C有迹无回路、D两者皆无；印本三种表示分别有迹无回路、两者均有、均无。每张图分别判断迹与回路；检验边支撑连通与奇度。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#ww-gt-addforeuler) | 4 | `229001-levin4-graph24-practice-04` | 网页原图已经有开放欧拉迹，仍依原任务加一条不同的边，取 $ST$ 并写新迹；印本原有四奇点，取新边 $be$ 把奇点降为两个后给新迹。两版均不是加重边。 |
+
+欧拉判据和构造算法已在 `011040-eng-source-6-07` 证得；本批四组需对各版的不同实际输入求走法、判断或改图，非相同原题整复。PDF第2题明确要求对选中的图找回路，网页给的成功实例回路只是核对，不增原目标。
+
+本批4个正式原号（两版不重复计号）、28个可答目标、4新记录；Additional另册。
