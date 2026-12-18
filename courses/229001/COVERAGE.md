@@ -1498,3 +1498,68 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_s
 
 - **#4**：真旧先把矩阵沿线性组合作 $L(cX+dY)=cL(X)+dL(Y)$，该恒等式不依赖旧题后面所需的非零右端限定；在同一递推的特例中另一旧解也真正用该性质验证封闭性。对任意 $n$，取一行 $L=(1,-\alpha,-\beta)$，并取 $X=(r^n,r^{n-1},r^{n-2})^\top$、$Y=(q^n,q^{n-1},q^{n-2})^\top$。由已知是两解，$L(X)=L(Y)=0$。于是同一行作用于 $cX+dY$ 仍给0，正是其第 $n$ 项的递推关系；逐 $n$ 即证。无需两根相异，也不把线性组合性质冒充张成全部解。
 - **#8**：真旧同一递推已证 $a_n-a_{n-1}$ 恒定。令起差 $d=a_1-a_0$，旧方法直接给所有解 $a_n=a_0+nd=(1-n)a_0+na_1$；反向代入同样成立。原三项：(1) 取 $(1,2)$ 得 $a_n=n+1$；(2) $a_9=30$ 当且仅当 $9a_1-8a_0=30$，全部实初值为 $(a_0,a_1)=(30-9d,30-8d)$、$d$ 任意；若初值限整数，令 $d\in\mathbb Z$（如 $d=3$ 得 $(3,6)$）；(3) 任意实 $x$ 可达，取 $a_0=a_1=x$。若另要求整数初值，则恰所有整数 $x$ 可达，因为表达式整数而同一个常数方案提供每个整数。
+
+## Levin 4e §4.5 Proof by Induction：预习、随文、阅读和 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=383) p.383–392（印页363–372）。开篇p.383，Worksheet p.383–384；随文眼色试代 p.389；Reading p.389–390；Practice p.390–392。网页、固定印本前段数学一致；排序题保留纸本原列次，网页按同一组卡片动作，打乱呈现不是另一题。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin4-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述、推导和勘误，无原图、控件、作者脚本或原答案文字；非代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#subsec-induction-preview-2) | 1 | `229001-levin4-seq45-preview-last-digit-by-induction` | 调查的联合问题：正整数 $n$ 的个位恒6；若定义域含0则这一项为1。从 $n=1$ 正向归纳，后四个原位分列，不另复制答案。 |
+| [Preview 1](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#prev-induction-unit-digit-2) | 1 | `229001-levin4-seq45-preview-last-digit-by-induction` | 指定 $6^{472}$ 的反事实假设：乘6时假定的尾数2保留为2；不是声称 $6^{472}$ 真以2结尾。 |
+| [Preview 2](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#prev-induction-unit-digit-6) | 3 | `229001-levin4-seq45-preview-last-digit-by-induction` | 三幂个位6、6、6，原三空均答。 |
+| [Preview 3](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#prev-induction-mc) | 4 | `229001-levin4-seq45-preview-last-digit-by-induction` | 按作者固定原序 A/B/D 真、C 假；第 B 个条件甚至对任意个位2的整数都保留，至于实际 6 的幂，前件从未发生故亦真。不是误键。 |
+| [Preview 4](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#prev-induction-explain) | 1 | `229001-levin4-seq45-preview-last-digit-by-induction` | 解释四选项与起始值、任意一步的适用域，特别区分假前件与假条件。 |
+| [随文试代](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#subsec_induction-examples-10-5) | 1 | `229001-levin4-seq45-body-eye-color-induction-gap` | 作者先给出概括的断点，但又明确要求逐处代入1：两单人组交空，既有基例不接证明从2开始的步。非把已解例另作题。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#rq-seq-induction-mc) | 5 | `229001-levin4-seq45-reading-single-index-proposition` | A/B是单一索引断言。C循环，D错误地把全称包在单例内，E先用未定义记号且把命题当数。这里不代替末段 Additional 4 的完整奇数和归纳证明。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#rq-seq-induction-first-line) | 1 | `229001-levin4-seq45-reading-single-index-proposition` | 只定义 $Q(n)$ 为指定整数 $n\ge4$ 时的 $P(n,3)\ge\binom n3$；$P(n,3)$ 是排列数。文字答不是不等式求证。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#rq-seq-induction-q) | 0 | `229001-levin4-seq45-reading-open-question`（开放） | 非唯一参考：若步长为2，讨论只启动偶数链；不替读者陈述个人感受。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#ind-mc-induction-step) | 5 | `229001-levin4-seq45-practice-induction-components` | A/B是标准全称正向，C/D反向，E只证明某一位置。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#ind-mc-steps1) | 1 | `229001-levin4-seq45-practice-induction-components` | 选 A，定义等式的第 $n$ 个实例；其它选项逐项排除。旧 `229001-tb-open-34` 的三角数归纳证明乘2确给出相关公式，但没有此五卡辨析，只作局部。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#ind-mc-steps2) | 1 | `229001-levin4-seq45-practice-induction-components` | 选 A，最小下标为1；基例 $2=1(1+1)$，不是先证不含下标1的部分。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#ind-mc-steps3) | 1 | `229001-levin4-seq45-practice-induction-components` | 选 A。原 C 一处命题记号重复写 $P(k)$，列出的第二个式子却实为 $P(k+1)$，合内容判为同时假设待证结论。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#ind-drag-recurrence) | 7 | `229001-levin4-seq45-practice-recurrence-proof-order` | 印本列号6,8,9,5,7,1,2；网页对应同七个逻辑动作。代入 $5(5^k-1)+4=5^{k+1}-1$。卡3和4不选。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#ind-drag-multiple) | 7 | `229001-levin4-seq45-practice-divisibility-proof-order` | 印本列号7,9,10,1,6,8,2；网页逻辑相同。$14^{k+1}-1=13(14j+1)$，其它3卡逐解。一般整数底数 $b\ge2$ 的附解已有合法正向归纳，供末段 A3 特用 $b=7$，不另增加这里的目标。 |
+| [Practice 7](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#ind-drag-sum) | 7 | `229001-levin4-seq45-practice-fibonacci-sum-order` | 意图为印本列号5,8,9,3,7,1,6。两版的第3印本卡同漏省略号，用 $\sum_{i=1}^k F_i$ 修复之后才是有效证明。证 $n=1,2$ 后用任意 $k\ge2$ 的推步；附从0起的基例和对任意 $k\ge0$ 的归纳，供 Additional 7 明确依据。旧 `229001-levin4-seq41-add-02` 是望远镜法，仅作另解近似，不当本题归纳全复。 |
+
+其它正文递推奇数、一般归纳法结构、三组作者已解 Examples 不重复立题。正式 [Additional Exercises 1–25](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction) 另批；这里的卡片例仅为跨度复用提供真实可核的解，不把末段原位计在前段。
+15个客观原位46目标：开篇1、预习9、随文1、客观阅读6、练习29。多选逐条判、单选按一项、三个排序各按七个必要卡位；其它解释不另加计。7条新数学记录覆盖所有15原位，另1读后开放位及1条非唯一参考，共新增8条。无整组旧题删除。
+
+#### Levin 4e §4.5 Proof by Induction：Additional Exercises
+
+- [作者正式网页](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction)及[固定作者 PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)末段同25题同序。固定 PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，物理393–396页（印373–376页）。部分网页提示更详，不增加题目。教材经[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)定位，依[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)采用 CC BY-NC-SA 4.0，与代码 MIT 隔离。仅独立中文重述与作答，未复制原排版或原解。
+- 共25个原题号、27个末级问位（第1题3小款，其余各1）；按独立数学目标计32个（第1题5个、第8题3个、第9题2个，其余各1）。21条新增覆盖28目标，4题完整复用覆盖其余4个目标，其中2个整复同批前段的实际归纳，未以未学到的方法替代。每一原位均有定位。
+
+| 原号 | 作者锚 / 固定 PDF 物理页 | 目标数 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 1 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-2) / 393 | 5 | 新增：`229001-levin4-seq45-add-01`；保持个位、缺少基例、第4天及一般论证。 |
+| 2 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-3) / 393 | 1 | 新增：`229001-levin4-seq45-add-02`；从0起的等比和归纳。 |
+| 3 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-4) / 393 | 1 | 同批前段整复：`229001-levin4-seq45-practice-divisibility-proof-order`；专用证见下。 |
+| 4 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-5) / 393 | 1 | 既有整复：`229001-levin4-seq41-add-01`；专用证见下。 |
+| 5 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-6) / 393 | 1 | 新增：`229001-levin4-seq45-add-05`；偶下标的斐波那契部分和。 |
+| 6 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-7) / 393 | 1 | 新增：`229001-levin4-seq45-add-06`；指数与阶乘的严格不等式。 |
+| 7 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-8) / 393 | 1 | 同批前段整复：`229001-levin4-seq45-practice-fibonacci-sum-order`；专用证见下。 |
+| 8 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-9) / 393 | 3 | 新增：`229001-levin4-seq45-add-08`；相同新增量保持共同的基例与第4天链。 |
+| 9 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-10) / 393–394 | 2 | 新增：`229001-levin4-seq45-add-09`；最大不可达11、三连基和步长3。 |
+| 10 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-11) / 394 | 1 | 既有整复：`229001-hw5-12`；专用证见下。 |
+| 11 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-12) / 394 | 1 | 新增：`229001-levin4-seq45-add-11`；凸多边形内角和归纳。 |
+| 12 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-13) / 394 | 1 | 新增：`229001-levin4-seq45-add-12`；伪归纳缺少基例。 |
+| 13 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-14) / 394 | 1 | 新增：`229001-levin4-seq45-add-13`；不等式的完整归纳。 |
+| 14 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-15) / 394 | 1 | 新增：`229001-levin4-seq45-add-14`；归纳步不能以特例代替任意参数。 |
+| 15 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exc-seq-lessthan-100) / 394 | 1 | 新增：`229001-levin4-seq45-add-15`；递推构造严格递增且低于100的无限数列。 |
+| 16 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-17) / 394–395 | 1 | 新增：`229001-levin4-seq45-add-16`；奇性可以被条件传递，但没有真基例。 |
+| 17 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-18) / 395 | 1 | 新增：`229001-levin4-seq45-add-17`；以偶的零为基，偶增量推得下一项。 |
+| 18 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-19) / 395 | 1 | 新增：`229001-levin4-seq45-add-18`；余量减半构造正项及严格部分和上界。 |
+| 19 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-20) / 395 | 1 | 新增：`229001-levin4-seq45-add-19`；新增一人恰形成旧人数次握手。 |
+| 20 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-21) / 395 | 1 | 新增：`229001-levin4-seq45-add-20`；帕斯卡递推让行和翻倍。 |
+| 21 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-22) / 395 | 1 | 新增：`229001-levin4-seq45-add-21`；帕斯卡递推证明斜向求和。 |
+| 22 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-23) / 395 | 1 | 新增：`229001-levin4-seq45-add-22`；正数实对数的幂律归纳。 |
+| 23 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-24) / 395 | 1 | 新增：`229001-levin4-seq45-add-23`；二函数求导的和规则推广。 |
+| 24 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-25) / 395 | 1 | 新增：`229001-levin4-seq45-add-24`；一般有限乘积一阶求导。 |
+| 25 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html#exercises_seq-induction-26) / 395–396 | 1 | 新增：`229001-levin4-seq45-add-25`；从两段蕴含到任意有限链。 |
+
+- #3 同批前段整复 `229001-levin4-seq45-practice-divisibility-proof-order`：P6 实际解不只证底14，还完整证任意固定整数底 $b\ge2$ 的归纳和零基例。取 $b=7$，$7^0-1=0$；若 $7^k-1=6j$，则 $7^{k+1}-1=7(7^k-1)+6=6(7j+1)$。
+- #4 既有整复 `229001-levin4-seq41-add-01`：旧解已证第 $j$ 个奇数为 $2j-1$，以平方差证各部分和；本问从 $n=1$，初有 $1=1^2$，从 $k$ 到 $k+1$ 得 $k^2+(2k+1)=(k+1)^2$。
+- #7 同批前段整复 `229001-levin4-seq45-practice-fibonacci-sum-order`：P7 的实际解专门给保留 $F_0$ 的归纳：$Q(0)$ 是 $F_0=F_2-1=0$；对任意 $k\ge0$，在 $Q(k)$ 两边加 $F_{k+1}$，用递推合并 $F_{k+2}+F_{k+1}-1=F_{k+3}-1$ 即 $Q(k+1)$。严格保留指定归纳；既有 §4.1 Additional 2 的望远镜证不属于整复。
+- #10 既有整复 `229001-hw5-12`：真实旧解第一式与 $j^2=2\binom j2+\binom j1$ 合用，得 $\sum_{j=1}^n j^2=2\binom{n+1}3+\binom{n+1}2=n(n+1)(2n+1)/6$。原文只说证明；也可按本节归纳，$n=0$ 为空和，且 $\frac{k(k+1)(2k+1)}6+(k+1)^2=\frac{(k+1)(k+2)(2k+3)}6$。
+- #25 题内指回[§1.3 Additional #10](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-11)，后者是两个箭头的有效推论；本题的任意长归纳独立保留。以上不冒称已涵盖早段源原位。
