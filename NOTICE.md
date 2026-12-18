@@ -346,6 +346,14 @@ Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler�
 
 延用上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，独立中文改述与证明，保署名、出处及改写标记，不转存源 PDF、源文、插图，也不替换为仓库代码许可。
 
+### Sheldon Axler：Linear Algebra Done Right（第四版），第三章 §3E
+
+沿用章三归属。Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。§3E Exercises #1–19 在印 pp.103–104／物理 pp.117–118；明确随文核验另按原页定位，不增加正式题数。
+
+上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)；保留署名、源链接和改写标记，限非商业。仅独立中文重述与证明，未分发源题文、PDF 或图。
+
+同一作者版另覆盖 §3D（印页 93–95、PDF 物理页 107–109），沿用作者署名、独立改写说明和 CC BY-NC 4.0；随文核验单列，不计入原题数。
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:
