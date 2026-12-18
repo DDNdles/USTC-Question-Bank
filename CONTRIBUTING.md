@@ -4,6 +4,8 @@
 
 使用 Agent 时，在 fork 的工作区说「给 `001046` 数值分析补题」即可开始，查源、入库和 PR 流程见 [AGENTS.md](AGENTS.md)。
 
+本项目已沉淀标准化的批量补题工业流水线（资源盘点 → 切片录入 → 独立复核 → 三模型合议抽检 → 仓库收尾与 Draft PR），流程与贡献者记录见 [CONTRIBUTORS.md](CONTRIBUTORS.md)、[AGENTS.md](AGENTS.md) 和 [编排 Skill](docs/intake-orchestration-skill/SKILL.md)。
+
 ## 我们可以一起做什么
 
 - **题目与答案勘误**：修正题干 OCR 误差、LaTeX 排版问题、原卷/社区解答的数学错误。
