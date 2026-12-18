@@ -11,8 +11,8 @@
     "quarantined": 6,
     "taxonomy_nodes": 25,
     "by_origin": {
-      "official": 26,
-      "community": 7,
+      "official": 13,
+      "community": 20,
       "ai": 93
     },
     "by_type": {
@@ -45,15 +45,15 @@
   ],
   "known_notes": [
     "10份期中、期末材料可核阅试卷、扫描批注或署名录排，其中2023学年期末附 W. Yang 自撰参考解，并非官方评分标准。无确认标答时标 ai。2024期中扫描中的红笔改题和评分说明与2025期末随卷答案分别保留其来源。",
-    "其余3份模拟、精选附件本次未能打开；仅确认目录及独立核解，不据相似真题补猜正文。期中模拟出处标注沿用已有配套参考解信息；实质改写结论的条目另注明独立推导。",
-    "按条目来源计：official 26、community 7、ai 93。6条题面条件不足、措辞或卷面命题有误的原记录保持隔离，不用于无提示的自动判分。"
+    "两份模拟与2025秋《往年题精选（纯试题版）》均已对到原件。期中模拟另有未署名手写参考解，按配套参考材料而非官方评分标准归源；独立纠正处单独说明。",
+    "按条目来源计：official 13、community 20、ai 93。6条题面条件不足、措辞或卷面命题有误的原记录保持隔离，不用于无提示的自动判分。"
   ],
   "files": {
     "questions": "courses/MATH2004/questions.jsonl",
     "taxonomy": "courses/MATH2004/taxonomy.json"
   },
   "sha256": {
-    "questions": "f876d88d37acff02dc5eb8da145905c014bb45d941956460c4b28a8fe27c592e",
+    "questions": "108583617c62bd802dca25961d376f36d1a59184d7399106b30bbfbb15ae5fb2",
     "taxonomy": "38068dc3fac82696081a2808016d6f3d1e3f9c543ae1a88613ca9ef31e37257d"
   }
 }

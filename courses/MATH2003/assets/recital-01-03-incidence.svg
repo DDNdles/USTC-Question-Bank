@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 190" role="img" aria-labelledby="t"><title id="t">Menelaus and Ceva incidence diagrams</title><rect width="410" height="190" fill="white"/>
+<g transform="translate(0,0)" stroke-linecap="round"><path d="M100 20 L60 100 L140 100 Z" fill="none" stroke="#202f3d" stroke-width="2"/>
+<path d="M140 100 L180 100" fill="none" stroke="#495663" stroke-width="1.6"/>
+<path d="M90 40 L180 100" fill="none" stroke="#176c78" stroke-width="1.6"/>
+<circle cx="100" cy="20" r="2.5" fill="#202f3d"/><text x="97" y="15" font-family="sans-serif" font-size="13">A</text>
+<circle cx="60" cy="100" r="2.5" fill="#202f3d"/><text x="45" y="103" font-family="sans-serif" font-size="13">B</text>
+<circle cx="140" cy="100" r="2.5" fill="#202f3d"/><text x="145" y="103" font-family="sans-serif" font-size="13">C</text>
+<circle cx="90" cy="40" r="2.5" fill="#202f3d"/><text x="76" y="40" font-family="sans-serif" font-size="13">P</text>
+<circle cx="180" cy="100" r="2.5" fill="#202f3d"/><text x="180" y="115" font-family="sans-serif" font-size="13">Q</text>
+<circle cx="120" cy="60" r="2.5" fill="#202f3d"/><text x="126" y="58" font-family="sans-serif" font-size="13">R</text>
+</g>
+<g transform="translate(194,0)" stroke-linecap="round"><path d="M100 20 L60 100 L140 100 Z" fill="none" stroke="#202f3d" stroke-width="2"/>
+<path d="M100 20 L100 100 M60 100 L120 60 M140 100 L80 60" fill="none" stroke="#176c78" stroke-width="1.6"/>
+<circle cx="100" cy="20" r="2.5" fill="#202f3d"/><text x="97" y="15" font-family="sans-serif" font-size="13">A</text>
+<circle cx="60" cy="100" r="2.5" fill="#202f3d"/><text x="45" y="103" font-family="sans-serif" font-size="13">B</text>
+<circle cx="140" cy="100" r="2.5" fill="#202f3d"/><text x="145" y="103" font-family="sans-serif" font-size="13">C</text>
+<circle cx="80" cy="60" r="2.5" fill="#202f3d"/><text x="66" y="60" font-family="sans-serif" font-size="13">P</text>
+<circle cx="100" cy="100" r="2.5" fill="#202f3d"/><text x="97" y="115" font-family="sans-serif" font-size="13">Q</text>
+<circle cx="120" cy="60" r="2.5" fill="#202f3d"/><text x="126" y="60" font-family="sans-serif" font-size="13">R</text>
+</g>
+<text x="76" y="173" font-size="13">(c)</text><text x="283" y="173" font-size="13">(d)</text></svg>

@@ -5,25 +5,25 @@
   "name_en": "Foundations of Geometry",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《几何学基础》（课号 MATH2003）结构化题库，收录 2021–2025 年5 套期中/期末真题（2021 期中、2023 期中/期末、2024 期中与 2025 期末，共 67 题），覆盖 16 个二级知识点，其中 18 题附原卷参考解答（origin=official）、49 题由模型独立证明与求解。",
+  "description": "中国科学技术大学《几何学基础》（MATH2003）题库。五套期中期末卷及六次习题课、复习讲义共88条；共用前提的分问按原卷归入同一题，图文歧义及隔离另注明。",
   "stats": {
-    "total": 87,
+    "total": 88,
     "quarantined": 1,
     "taxonomy_nodes": 24,
     "by_origin": {
       "official": 5,
-      "community": 54,
-      "ai": 28
+      "community": 52,
+      "ai": 31
     },
     "by_type": {
       "blank": 1,
-      "proof": 52,
+      "proof": 53,
       "solve": 34
     },
     "by_difficulty": {
       "1": 8,
       "2": 35,
-      "3": 25,
+      "3": 26,
       "4": 16,
       "5": 3
     },
@@ -39,25 +39,25 @@
       "id": "geom_exams",
       "count": 33,
       "rights": "third_party_exam",
-      "description": "2021–2025 年几何学基础期中/期末真题（5 套，67 题）"
+      "description": "2021–25年五套期中期末材料，按原卷题号整理。"
     },
     {
       "id": "geom_recital",
-      "count": 54,
+      "count": 55,
       "rights": "third_party_notes",
-      "description": "2024 秋《几何学基础习题课讲义》（计科羽，第 1–6 次习题课及复习题去重后共 54 题）"
+      "description": "计科羽2024秋六次习题课及复习题，附讲义页码；与试卷相同的题目不重复新增。"
     }
   ],
   "known_notes": [
-    "2024 期中（7 题）与 2025 期末部分题目（11 题）共 18 题附原卷参考解答（origin=official）；2021 期中、2023 期中/期末与 2025 期末无答部分共 49 题由模型独立推导（origin=ai）。",
-    "2021 期中第一.h 题已核对同卷表述规范与讲义约定明确判定为「正确」，全库已清零隔离（quarantined=0）。"
+    "五套试卷及2024秋94页习题课讲义已核。配套答案、助教讲义与题库独立修订分开标注；题面与随卷解答不同处并列，不把差异默改为原题。",
+    "2021期中第一题区分位置向量和位移向量；2023期中有理参数化的定义不足以推出原断言，保留反例和隔离。"
   ],
   "files": {
     "questions": "courses/MATH2003/questions.jsonl",
     "taxonomy": "courses/MATH2003/taxonomy.json"
   },
   "sha256": {
-    "questions": "783bd7cfe756675226f527c89280a9aac72c7b794634de3822249774ae9fbe4f",
+    "questions": "c46a080800e7641e5737c80cabc3dc1a8eaaf8c5a01ac0b909064c45d7aed2ad",
     "taxonomy": "2baf7fbfaf312baa59492e486830b16baf74af8e5e80bcc275592a6f665118d5"
   }
 }
