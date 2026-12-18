@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 149,
-    "questions": 35452,
+    "questions": 35458,
     "quarantined": 1602,
     "by_origin": {
       "official": 14167,
       "community": 3827,
-      "ai": 17458
+      "ai": 17464
     }
   },
   "courses": [
@@ -4064,12 +4064,12 @@
       "name_en": "Solid State Physics B",
       "department": "物理学院",
       "category": "professional",
-      "total": 39,
+      "total": 45,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 39
+        "ai": 45
       },
       "exam_years": [
         2024,
@@ -4081,9 +4081,9 @@
         "meta": "courses/022118/meta.json"
       },
       "sha256": {
-        "questions": "a203fb84a6af89ab85ce253a4a72c0cc8e2c4b803f4ef588131aa1f4a04e293f",
+        "questions": "9726b4bd59cdfd7644dfa74ccca713db27a81cb39bbc7cc47f30f1e550f851e2",
         "taxonomy": "e031f379f360e616941c409044debe30b4377e5d4690368b658a0fca949b34ea",
-        "meta": "955554c8a43f77eb3a8e0d2e8148c1550d3c0934cd154e9b62ebc1665c579211"
+        "meta": "1f71114aaee61f25cc0a4e8f79bdd998258f5d0692369f436875108f36c47a23"
       }
     },
     {
