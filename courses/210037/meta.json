@@ -10,8 +10,8 @@
     {
       "id": "mlgt_archive_final_01",
       "rights": "third_party_exam",
-      "description": "公开归档期末题本19组：16条独立重述及推导、3组完整复用。卷面标称2024秋，目录/相关原帖提示2025秋；实际年份与原版身份未认证。",
-      "count": 16
+      "description": "公开归档期末题本19组：17条本课独立题和2组完整复用。卷面标称2024秋，目录/相关原帖提示2025秋；实际年份与原版身份未认证。",
+      "count": 17
     }
   ],
   "known_notes": [
@@ -20,25 +20,25 @@
     "公开归档试题仅作数学条件与独立推导的来源；不转载原卷、原图、助教标准答案，也不将课本讲评按同一试卷录入。"
   ],
   "stats": {
-    "total": 16,
+    "total": 17,
     "quarantined": 0,
     "taxonomy_nodes": 6,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 16
+      "ai": 17
     },
     "by_type": {
       "blank": 4,
       "multi": 4,
-      "proof": 4,
+      "proof": 5,
       "single": 3,
       "solve": 1
     },
     "by_difficulty": {
       "1": 0,
       "2": 9,
-      "3": 3,
+      "3": 4,
       "4": 4,
       "5": 0
     },
@@ -49,7 +49,7 @@
     "taxonomy": "courses/210037/taxonomy.json"
   },
   "sha256": {
-    "questions": "e6cfa1be1b5122ba0a098d3d7897d53f82e4fe3aa9b4a189ac923ec471500cb6",
+    "questions": "9eee2328413c156004ae1cf3f4d2e9f8bdd0b2671c7d1f1168f6583cb26d78f2",
     "taxonomy": "336ff489bfc99de71efa284f5f9fe7b7cf927e1ba80cb6213037262b1b631166"
   }
 }
