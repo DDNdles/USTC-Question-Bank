@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 34902,
-    "quarantined": 1279,
+    "questions": 34886,
+    "quarantined": 1361,
     "by_origin": {
-      "official": 14577,
-      "community": 3819,
-      "ai": 16506
+      "official": 14548,
+      "community": 3818,
+      "ai": 16520
     }
   },
   "courses": [
@@ -144,10 +144,10 @@
       "name_en": "Linear Algebra (B1)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 885,
+      "total": 869,
       "quarantined": 0,
       "by_origin": {
-        "official": 611,
+        "official": 595,
         "community": 273,
         "ai": 1
       },
@@ -172,9 +172,9 @@
         "meta": "courses/MATH1009/meta.json"
       },
       "sha256": {
-        "questions": "f122609c7ec27d177d938f64d90af43564e8ec7c89ec76f01157abcdf22b8e2a",
+        "questions": "bb1c6978e4f1264d4bf6c63fc2d04af4a918de23303dcf30bd2d16f8e611e05e",
         "taxonomy": "ba8d0730bb724b58344c8a48e59358e7a8734c29febb55fa863b04fea77d3a02",
-        "meta": "2fe6eb72e11283289a803e6ce4b78b6e8a69a1e4a7db824550e1b5bbd2394d21"
+        "meta": "37ce7974b4fbc8d587b4a3d21f6c5a4ff3dc8e0346492fa1561dd7836000f4c9"
       }
     },
     {
@@ -409,11 +409,11 @@
       "department": "物理学院",
       "category": "common",
       "total": 228,
-      "quarantined": 1,
+      "quarantined": 2,
       "by_origin": {
         "official": 120,
-        "community": 16,
-        "ai": 92
+        "community": 15,
+        "ai": 93
       },
       "exam_years": [
         2020,
@@ -429,9 +429,9 @@
         "meta": "courses/PHYS1003A/meta.json"
       },
       "sha256": {
-        "questions": "c7cbf33803a7b1846c2d76d379dbde8212f8364d7592a45dbe4935b843c2e068",
+        "questions": "65ae6582a2141833654f548bd750990b77febd7ec0932429ed77f5fd483c9f0d",
         "taxonomy": "8b371542d876f31cff3a824d8ceab0e5d2d1a855bf4e337d6eaf37771e5bebc6",
-        "meta": "3a673475faa04a3e883360ed8aaea004e0bda8c59a3417b2a92903af376d00e3"
+        "meta": "98ea1ff7e02de1286a4df301dfcfc7dbe05bc28ea5f38413dce73afc11a869d4"
       }
     },
     {
@@ -1539,11 +1539,11 @@
       "department": "物理学院",
       "category": "professional",
       "total": 297,
-      "quarantined": 43,
+      "quarantined": 121,
       "by_origin": {
-        "official": 46,
+        "official": 33,
         "community": 0,
-        "ai": 251
+        "ai": 264
       },
       "exam_years": [
         2016,
@@ -1563,9 +1563,9 @@
         "meta": "courses/022392/meta.json"
       },
       "sha256": {
-        "questions": "46ccb0097ccba0372e1572085f723a992ca68e8a4448b98fdfa0251be4c3565e",
+        "questions": "28509bd825b516d38229415ee6710c86a94bb6990e607ad59f4b28b719f97da1",
         "taxonomy": "1a835ed4247da7ee3e20d229d4a8435023bfd362c8a48633bac83705fbdccf10",
-        "meta": "1ca96e164c5c4cfb99f620ee035d1387a83b6d32767d98c5f0cbc5e1b42aa3ca"
+        "meta": "154c0fd451e87073fc48605de18050d8e64d7772f78c33e1a45d8760401c434c"
       }
     },
     {
@@ -2025,7 +2025,7 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 140,
-      "quarantined": 0,
+      "quarantined": 3,
       "by_origin": {
         "official": 101,
         "community": 0,
@@ -2049,9 +2049,9 @@
         "meta": "courses/210045/meta.json"
       },
       "sha256": {
-        "questions": "395d9c92f46130ccca5567a646f7bddedd0e10bda93ff82ea63e7a3a1aafe622",
+        "questions": "9700ab9e936348441c280d95cc5c91e73515d2c87a9fed45b47492d86006b77d",
         "taxonomy": "c245b21d7f12d5ef184d67563d4071d430322e0500d0bcd6bd6ccc0df1191f98",
-        "meta": "439efcbc672c90e59d8e010698620b64cb10152ed5518e30771804c7a430372b"
+        "meta": "6d6eaae7ff18e6bb1be27377353eb8cacda27294a5455813f611b6ccf1a7ae7b"
       }
     },
     {
