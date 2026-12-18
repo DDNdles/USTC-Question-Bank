@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "code": "CS4014",
+  "name": "计算机体系结构",
+  "name_en": "Computer Architecture",
+  "department": "计算机科学与技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《计算机体系结构》课程资料题库：2019 夏季 Lab1 的 15 道 RV32I 流水线设计短问，及 Lab3–5 的 7 组可独立作答的缓存、分支预测、动态调度和一致性题。Lab2、个人验收/实验报告及依赖未附仿真配置的结果逐项在覆盖账说明，均非试卷。 另收录2020春原印旧码011135的10道期末题，题意与证明独立表达。 另对账2016春闭卷的9道原题，新增8条、1组完全复用。 2019 春社区整理版对账10个原号，新增9条、1组完整复用；不是经校方认证的卷面或标答。 2023 春作业归档 HW01–02 的六组题已独立解答。",
+  "stats": {
+    "total": 55,
+    "quarantined": 0,
+    "taxonomy_nodes": 19,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 55
+    },
+    "by_type": {
+      "solve": 55
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 16,
+      "3": 31,
+      "4": 8,
+      "5": 0
+    },
+    "exam_years": [
+      2016,
+      2019,
+      2020,
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "ca2019_lab1",
+      "count": 15,
+      "rights": "third_party_notes",
+      "description": "2019 夏季 Lab1 CPU 设计报告的 15 道编号设计短问：独立题面与解答；非考试。"
+    },
+    {
+      "id": "ca2019_lab3",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "2019 夏季 Lab3：组相联写回及替换设计，独立题面和参考解，本批 1 条；非考试。"
+    },
+    {
+      "id": "ca2019_lab4",
+      "count": 2,
+      "rights": "third_party_notes",
+      "description": "2019 夏季 Lab4：BTB 与 BHT 及八行真值表，独立题面和参考解，本批 2 条；非考试。"
+    },
+    {
+      "id": "ca2019_lab5",
+      "count": 4,
+      "rights": "third_party_notes",
+      "description": "2019 夏季 Lab5：RAW 相关与三道通用综合问，独立题面和参考解，本批 4 条；非考试。"
+    },
+    {
+      "id": "ca2020s_final",
+      "count": 10,
+      "rights": "third_party_exam",
+      "description": "2020 春闭卷期末原卷第1–10题；原印旧码011135，按也西CS4014索引归档。全部按原号独立重述、补解及原位对账，不转载原卷、原图或附解。"
+    },
+    {
+      "id": "ca2016s_final",
+      "count": 8,
+      "rights": "third_party_exam",
+      "description": "2016 春原印旧码011135的期末闭卷：9道原题逐项对账，其中8道独立重述与解答，第2题完整复用既有参考证明；不转载原卷、原图或手写附解。"
+    },
+    {
+      "id": "ca2019s_final_record",
+      "count": 9,
+      "rights": "third_party_exam",
+      "description": "2019 春期末社区整理件 10 个原号逐一对账：9 道独立重述与解答、1 道同分支完整复用；不冒认校方正式题本或标答，不转载原件、图及个人附解。"
+    },
+    {
+      "id": "ca2023s_hw01",
+      "count": 3,
+      "rights": "third_party_notes",
+      "description": "2023 春 CS4014 课程资料学生归档 HW01 原三组、七问，独立重述与推导，不转载原件或附解。"
+    },
+    {
+      "id": "ca2023s_hw02",
+      "count": 3,
+      "rights": "third_party_notes",
+      "description": "2023 春 CS4014 学生课程归档 HW02 原三组：五级时序、静态多功能流水及控制/数据停顿。独立重述、原位全核，不转载原图和答案。"
+    }
+  ],
+  "known_notes": [
+    "也西书架只用于找到课程发布者；版权和许可证来自发布者固定修订中的 MIT 文件，保留完整原许可，详见 COVERAGE 与 SOURCE-LICENSE-MIT.txt。",
+    "不附作者原 PDF、代码、图像，不转存第三方规范、编译工具、SDK、测试程序或仿真资产；不把课程实验要求误写成考试真题。",
+    "与计算机组成原理 011145 有理论交叉；本批按实际教学模板题目逐号比对，无完全重复可整复。"
+  ],
+  "files": {
+    "questions": "courses/CS4014/questions.jsonl",
+    "taxonomy": "courses/CS4014/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "1ffac84bcb9081100aa8e4fc20133abab3097fac0db3b0e5b64d7c1c6fab5133",
+    "taxonomy": "bdb139a34929069383dd2f165c5c533a259a925e71e64becaa5a10cd71cd1bb0"
+  }
+}

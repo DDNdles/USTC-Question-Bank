@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 148,
-    "questions": 34734,
+    "courses": 149,
+    "questions": 34789,
     "quarantined": 1602,
     "by_origin": {
       "official": 14167,
       "community": 3827,
-      "ai": 16740
+      "ai": 16795
     }
   },
   "courses": [
@@ -4574,6 +4574,36 @@
         "questions": "658808f7170f349acc5fb40cf2184e7a0c4d3bd21189b740c69d66e8457bc8a5",
         "taxonomy": "56ebe66dfc6d9ec9ca0d7b3b9ec8add629fb340f6769e92df20c0635f034a180",
         "meta": "1fb7bbd9f8cdd2e25d4c0e29c577f986c9f1bb256ccb61881f8c7de34d1b7182"
+      }
+    },
+    {
+      "code": "CS4014",
+      "name": "计算机体系结构",
+      "name_en": "Computer Architecture",
+      "department": "计算机科学与技术学院",
+      "category": "professional",
+      "total": 55,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 55
+      },
+      "exam_years": [
+        2016,
+        2019,
+        2020,
+        2023
+      ],
+      "paths": {
+        "questions": "courses/CS4014/questions.jsonl",
+        "taxonomy": "courses/CS4014/taxonomy.json",
+        "meta": "courses/CS4014/meta.json"
+      },
+      "sha256": {
+        "questions": "1ffac84bcb9081100aa8e4fc20133abab3097fac0db3b0e5b64d7c1c6fab5133",
+        "taxonomy": "bdb139a34929069383dd2f165c5c533a259a925e71e64becaa5a10cd71cd1bb0",
+        "meta": "141eec68139df68a680b531cef5c29e70c4c6532bae5a6e6c74bf87d0477efef"
       }
     }
   ]
