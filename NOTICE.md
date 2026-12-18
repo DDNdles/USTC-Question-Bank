@@ -506,6 +506,14 @@ Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler�
 
 [Oyyko 固定题页](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/1/HW1.pdf)，关联也西 CS4014 项 intake-CS4014-0cf32ce0b2ac8c13。来源为未标学期的学生公开归档，未核实再发布许可，不能以本仓库代码 MIT 推断题卷授权。仅根据可独立表述的课程数学事实独立改述与推导并附来源，未转存 PDF、原题表图、个人解或课程报告；不充作校方答案。
 
+### CS4014：Oyyko 未标年计算机体系结构作业 HW5（根目录）
+
+[固定问题文件](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/HW5.pdf)（SHA-256 20323c12fa620fde91af0f21fd0bf64ac6ee038ce21259e6b0b9fb641591359a），Oyyko 学生公开归档，也西条目 `intake-CS4014-0cf32ce0b2ac8c13`。未宣布逐文件再分发许可，库内只保存独立中文重述、解释与可追溯链接，未转存学生解、报告、原题文、图或文件。不标正式试卷和具体学期。根文件前两题与 JackieZ HW04 的相应题在覆盖账准确对映。
+
+### CS4014：Oyyko 归档的替代 HW5（页眉 Homework 6）
+
+[固定题页](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/1/HW5.pdf)，关联也西 CS4014 的 intake-CS4014-0cf32ce0b2ac8c13。嵌题出自 Hennessy & Patterson, Computer Architecture: A Quantitative Approach, 5e，原 3.18、3.19；[作者章节 DOI](https://doi.org/10.1016/B978-0-12-383872-8.00004-5)只用来核实定义。学生归档公开不等于教材原题或图有转发许可。只保独立重述及推导，未转载原卷、题图和答案；本库代码 MIT 不替代上游许可。
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

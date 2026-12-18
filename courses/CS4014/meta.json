@@ -7,21 +7,21 @@
   "category": "professional",
   "description": "中国科学技术大学《计算机体系结构》课程资料题库：2019 夏季 Lab1 的 15 道 RV32I 流水线设计短问，及 Lab3–5 的 7 组可独立作答的缓存、分支预测、动态调度和一致性题。Lab2、个人验收/实验报告及依赖未附仿真配置的结果逐项在覆盖账说明，均非试卷。 另收录2020春原印旧码011135的10道期末题，题意与证明独立表达。 另对账2016春闭卷的9道原题，新增8条、1组完全复用。 2019 春社区整理版对账10个原号，新增9条、1组完整复用；不是经校方认证的卷面或标答。 2023 春作业归档 HW01–02 的六组题已独立解答。",
   "stats": {
-    "total": 68,
+    "total": 70,
     "quarantined": 0,
     "taxonomy_nodes": 19,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 68
+      "ai": 70
     },
     "by_type": {
-      "solve": 68
+      "solve": 70
     },
     "by_difficulty": {
       "1": 0,
-      "2": 17,
-      "3": 40,
+      "2": 18,
+      "3": 41,
       "4": 10,
       "5": 1
     },
@@ -116,6 +116,18 @@
       "count": 2,
       "rights": "third_party_notes",
       "description": "Oyyko替代版1/HW1.pdf（未标学期），物理第1页；3原组9小问，新2组，#1与根版#3完全复用。"
+    },
+    {
+      "id": "ca_oyyko_hw05_root",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "Oyyko CS4014 未标年根 HW5：3原组8训练目标，前两组完整旧题专用、独立新增#3。"
+    },
+    {
+      "id": "ca_oyyko_hw05_alt",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "Oyyko 1/HW5.pdf（页眉Homework 6）物理p.1：3.18–3.19；只补真正折合的相对收益和命中率阈值，逐原位标注真旧及比较模型。"
     }
   ],
   "known_notes": [
@@ -128,7 +140,7 @@
     "taxonomy": "courses/CS4014/taxonomy.json"
   },
   "sha256": {
-    "questions": "440136ca8c99ad66d78ce58d0bfc46552c357b45f172b68b19e5d8d36746a44b",
+    "questions": "daa4cf0683af253827d8d73ddce3c3d8fcdac5733330a6784c9389b9d2205a3d",
     "taxonomy": "bdb139a34929069383dd2f165c5c533a259a925e71e64becaa5a10cd71cd1bb0"
   }
 }
