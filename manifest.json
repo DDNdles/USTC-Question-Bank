@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35287,
-    "quarantined": 730,
+    "questions": 35284,
+    "quarantined": 826,
     "by_origin": {
-      "official": 15194,
-      "community": 3836,
-      "ai": 16257
+      "official": 15146,
+      "community": 3832,
+      "ai": 16306
     }
   },
   "courses": [
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "c9add89fd02e0c2d6a25a747083e96d3fa8dab939ec9ec9623e2171f5808f0ca",
+        "questions": "c0e4565f26220fb773a4b193ab9d1fdf722bf9ca58e40652eaff0337b550a129",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "a97b0506525ea9c0b7d9bb197fe339708fd1d0340215f7003298f14058a26af6"
+        "meta": "3dfbda10d95d58d5c3e44ff41716de37d55c88f713090685cda914c819abd6f7"
       }
     },
     {
@@ -565,12 +565,12 @@
       "name_en": "Mathematical Analysis (A2)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 265,
+      "total": 261,
       "quarantined": 1,
       "by_origin": {
-        "official": 33,
-        "community": 21,
-        "ai": 211
+        "official": 39,
+        "community": 17,
+        "ai": 205
       },
       "exam_years": [
         2016,
@@ -590,9 +590,9 @@
         "meta": "courses/MATH1002/meta.json"
       },
       "sha256": {
-        "questions": "8117d07318867d486ebd4d6e0da4eeb1b2bf8edca8a852d49e5e1e130d0dfb88",
+        "questions": "e8674a335e81a28b78f82b9308c566fdcc56f762c0bb0a2c7c05cfa8b573b88c",
         "taxonomy": "656acad64bf4b5745a2133863d64f1ecd01760dde29a0b0d6edec280269aa825",
-        "meta": "d0d9e020f4513510432b39b49eda0555fada253aaf5838409533e1e5f4af7696"
+        "meta": "3696ff463511fc37b34601c0df855633d85a2a4ad3fba15ef8eb9445a08e4a72"
       }
     },
     {
@@ -2379,12 +2379,12 @@
       "name_en": "Stochastic Processes B",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 769,
-      "quarantined": 271,
+      "total": 770,
+      "quarantined": 367,
       "by_origin": {
-        "official": 92,
+        "official": 38,
         "community": 14,
-        "ai": 663
+        "ai": 718
       },
       "exam_years": [
         2013,
@@ -2405,9 +2405,9 @@
         "meta": "courses/017144/meta.json"
       },
       "sha256": {
-        "questions": "270758c0fd2d934c66c97dbcab7ac0aaebd4f58e729cf6876c1675dc0310b172",
+        "questions": "bea02b20c0c622ba0c3ee12a0ca88c544c7a3d15448925d0965f47dcc7c9803f",
         "taxonomy": "896b1363f0217ff6b960cc0f816452b4b45ca07fdc420dd12d228f783cdb5b8f",
-        "meta": "3d121edab41ba3185dbd7f95cad1d23a8eba32b874f1b20ca200320ed38d80fc"
+        "meta": "a60597ab4cf566f63c9bd74bf721ae1208b5077c162c7983efa95d2482be2d2d"
       }
     },
     {
