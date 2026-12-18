@@ -688,3 +688,18 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_g
 | [Additional 6](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-7) | 2 | `011040-eng-source-6-12`（完全图构造专用，整复） | 旧解对每个 $n\ge3$ 已构造了实际 Hamilton 圈（奇阶、偶阶皆有）。从任一该圈删一边即给 Hamilton 路，也可直接按任意排列沿相邻点走。$n=2$ 的唯一边是 Hamilton 路，$n=1$ 是单点零边路，因此所有正 $n$ 都有 Hamilton 路；简单圈必须至少三点，故 Hamilton 圈恰在 $n\ge3$ 存在。 |
 
 本批6个正式原号、23个目标；3新（8目标）加3整复（15目标）。以明确任务计数；第3题（1）的存在及起终点是同一复合目标，事实都写明。两版相同原位只计一次。Additional 7–12 另册。
+
+## Levin 4e §2.4 Euler Trails and Circuits：Additional Exercises 7–12
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=168) p.168–169（印页148–149）；第7–10题p.168，第11题跨页，第12题p.169，两版数学条件一致。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、解释与边集/牌面数学数据为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 7](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-8) | 2 | `229001-levin4-graph24-add-07` | 分别给 Hamilton 路与圈的必要条件、构造及 $K_{1,1}$ 的简单圈边界。旧 `229001-hw7-08` 与 `011040-lecture-6-bipartite-ham-pack` 分别提供圈的等部必要性及等部充分性，不替本原号的完整路径条件。 |
+| [Additional 8](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-9) | 1 | `229001-levin4-graph21-preview-bridges`、`229001-levin4-graph24-practice-04`（纸版，合用整复） | 最少1座。旧七桥图有四个奇点，0座无解；按真旧练习第4题的奇偶翻转法，在原无边的 $N,S$ 间加一桥，恰剩 $L,R$ 两奇点，连通仍在。一个实际新迹为 $L-N-L-S-L-R-N-S-R$，前面的两条 $LN$ 和两条 $LS$ 分别走不同旧桥。若另要求回到起点，则至少2座并可在 $NS$ 和 $LR$ 各加一条（原图允许平行桥）；原问只要求一次过边，不要求闭合。 |
+| [Additional 9](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-10) | 2 | `229001-levin4-graph24-add-09` | 实际朋友图为9点（不从SVG文件名猜点数）；纸图 $58$ 有重合的线笔画，朋友关系仍是同一条简单边，16种邻接；完整给围坐及 Hamilton 圈与欧拉回路的区别。 |
+| [Additional 10](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-11) | 1 | `229001-levin4-graph24-add-10` | 八牌数字对各有一条边，验证链存在且两端必为1、4，所求和5。 |
+| [Additional 11](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-12) | 2 | `229001-levin4-graph24-add-11` | Hamilton 路中度1点至多两且路径可达到；连通 $K_{2,4}$ 无度1却无 Hamilton 路，用两部交替的必要性。 |
+| [Additional 12](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-13) | 4 | `229001-levin4-graph24-add-12` | 十一点原图边表，找到 Hamilton 路并判断该路不能闭合、给大小5/6的二部分解、排除任一 Hamilton 圈、证明一般的部大小差至少2排除 Hamilton 路。未复制图。 |
+
+本批6个正式原号、12个目标；5新（11目标）加1整复（1目标）。第12题（1）的构造与其能否闭合按一个原列复合项计，两问均独立解释。计入既有 Preview/Reading、双版本 Practice 与 Additional 1–6，本节已核对22个正式原位、93个目标，15新记录、6整复（预览同一组六图在两个原位合成一个记录，Practice两版不重计原号）。开放反馈和已讲解的七桥例不冒算新题；这不是全书覆盖。
