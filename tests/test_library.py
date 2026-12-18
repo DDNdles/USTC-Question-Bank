@@ -303,7 +303,7 @@ class TestQuestionBank(unittest.TestCase):
         for qid, code, origin, year in [
             # The underlying 2016 paper/key could not be authenticated: independent solution.
             ("022392-exam-2016f-f-01", "022392", "ai", 2016),
-            ("022057-tb-01", "022057", "community", None),
+            ("022057-tb-01", "022057", "ai", None),
             ("001506-exam-2001f-f-01", "001506", "ai", 2001),
             ("001505-exam-2005-f-01", "001505", "ai", 2005),
             ("MATH3008-exam-2011-f-01", "MATH3008", "ai", 2011),

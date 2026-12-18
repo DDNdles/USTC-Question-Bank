@@ -5,20 +5,21 @@
   "name_en": "Electrodynamics",
   "department": "物理学院",
   "category": "professional",
-  "description": "中国科学技术大学《电动力学》（课号 022057）结构化题库，收录 2016–2026 学年13 套期中/期末真题（含王少杰班 2020 期末，178 题）及郭硕鸿《电动力学》（第四版）Uphi. 修订版习题参考解答（20 题）共 198 题，覆盖 31 个二级知识点，其中 113 题附原卷解答（origin=official）、20 题源自社区修订解答（origin=community）、65 题由模型独立推导。",
+  "description": "中国科学技术大学电动力学课程题库，包含公开试卷、回忆整理和郭硕鸿教材的配套社区习题解答。独立整题与重复、依附分问的历史入口分开；具体来源可逐题追查。",
   "stats": {
     "total": 198,
-    "quarantined": 39,
+    "quarantined": 64,
     "taxonomy_nodes": 39,
     "by_origin": {
-      "official": 76,
-      "community": 20,
-      "ai": 102
+      "official": 48,
+      "community": 5,
+      "ai": 145
     },
     "by_type": {
-      "blank": 32,
-      "proof": 24,
-      "solve": 142
+      "blank": 29,
+      "proof": 21,
+      "single": 9,
+      "solve": 139
     },
     "by_difficulty": {
       "1": 0,
@@ -43,25 +44,26 @@
       "id": "elec_exams",
       "count": 178,
       "rights": "third_party_exam",
-      "description": "2016–2026 学年电动力学 13 套期中/期末真题（含王少杰班 2020 期末，178 题）"
+      "description": "历年电动力学试卷与标明来源层级的回忆资料。"
     },
     {
       "id": "ed_guo_sol",
       "count": 20,
       "rights": "third_party_textbook_and_community",
-      "description": "郭硕鸿《电动力学》（第四版）Uphi. 修订版习题参考解答（20 题）"
+      "description": "《电动力学》第四版习题选录，对照Uphi.公开的社区修订讲义。"
     }
   ],
   "known_notes": [
-    "2016–2017、2020 期末及 2023–2025 期中/期末共 113 题附原卷参考答案（origin=official）；郭硕鸿《电动力学》（第四版）Uphi. 修订版习题参考解答 20 题标记为 origin=community；其余 2019–2020、2026 期中/期末等 65 题由模型独立求解（origin=ai）。",
-    "全库零低置信度隔离题（quarantined=0）。"
+    "核对历年试题资料和带评分的参考解。物理结论与评分稿有实质差异时，明示独立推导及理由，不把修正后的答案标作原卷官方结论。",
+    "教材习题按Uphi.公开修订的社区讲义逐题定位。该讲义不是教材官方解答。若与试卷中的整题重复，保留原来的题号和独立出处作为入口。",
+    "原卷中个别未给几何、规范、介质条件的断言按其适用范围写明；多项共用前提的分问并回完整题。纯主观的试卷分量反馈不列为可客观判分的题。"
   ],
   "files": {
     "questions": "courses/022057/questions.jsonl",
     "taxonomy": "courses/022057/taxonomy.json"
   },
   "sha256": {
-    "questions": "4a8d55df42839cd735c4b1a89f9df4945a5de8735491979983ef4eca596c28eb",
+    "questions": "436d87edcbac831f8072b4c4322ce87487799033b7e5d9fc7b4b0c546910c23a",
     "taxonomy": "4e773bf1ad2f9d3f193a026d023b08992aaf7823caa565c759a6dd1912426cd8"
   }
 }

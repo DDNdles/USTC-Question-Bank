@@ -161,7 +161,7 @@ class TestQualityRegressions(unittest.TestCase):
                     self.assertIsNone(leak_re.search(txt), f"Internal leak in {q.id}: {txt!r}")
         self.assertEqual(self.bank.get("022392-exam-2021f-m-01").source_exam_kind, "midterm")
         self.assertEqual(self.bank.get("022392-exam-2021f-f-01").source_exam_kind, "final")
-        self.assertEqual(self.bank.get("022057-tb-01").answer_origin, "community")
+        self.assertEqual(self.bank.get("022057-tb-01").answer_origin, "ai")
         self.assertEqual(self.bank.get("001101-hw1-01").source_kind, "notes")
         self.assertEqual(self.bank.get("001122-hw1-01").source_kind, "notes")
         self.assertEqual(self.bank.get("011103-exam-2021s-f-01").source_year, 2021)

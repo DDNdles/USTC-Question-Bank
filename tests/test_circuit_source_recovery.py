@@ -59,3 +59,37 @@ class CircuitSourceRecovery(unittest.TestCase):
         for n in ('01','02','03','04','05','06','07','09','13'):
             f=m[base+n]['stem']['figures'][0]
             self.assertEqual(f['sha256'],hashlib.sha256((root/f['path']).read_bytes()).hexdigest())
+
+
+    def test_2019_first_semester_complete_figures_and_transients(self):
+        import hashlib, json
+        from fractions import Fraction as F
+        root=Path(__file__).resolve().parents[1]/'courses'/'210045'
+        p='210045-exam-2019s-f-'
+        q={r['id'][len(p):]:r for r in map(json.loads,(root/'questions.jsonl').read_text(encoding='utf8').splitlines()) if r['id'].startswith(p)}
+        self.assertEqual(set(q),{f'{i:02}' for i in range(1,15)})
+        parents={'09':'08','12':'11','14':'13'}
+        for k,r in q.items():
+            self.assertEqual(r['source']['term'],'2018-2019-1')
+            if k in parents:
+                self.assertTrue(r['quality']['quarantined'])
+                self.assertEqual(r['quality']['overlap_hint'],p+parents[k])
+                self.assertFalse(r['stem']['figures'])
+                continue
+            self.assertFalse(r['quality']['quarantined'])
+            self.assertEqual(len(r['stem']['figures']),1)
+            self.assertNotIn('steps',r)
+            self.assertTrue(r['solution']['steps'])
+            self.assertFalse(r['answer']['figures'])
+            self.assertEqual(len(r['solution']['figures']),int(k in ('08','11')))
+            for f in r['stem']['figures']+r['solution']['figures']:
+                self.assertEqual(hashlib.sha256((root/f['path']).read_bytes()).hexdigest(),f['sha256'])
+        b=(-16-8j)/5;c=(-12+4j)/5;d=(-4-12j)/5
+        ic=b/(-2j)
+        for t in [d-c-2*ic,(d-8)/2+(c-b)/2+4,(b-8)/(4j)+(b-c)/2+ic]:
+            self.assertAlmostEqual(abs(t),0)
+        for s in map(F,(1,2,5,10)):
+            I=-2/s+12/(s+2)-8/(s+3)
+            V=(s+4)*I-2+12/s
+            self.assertEqual(V/2+(s*V-20)/2+I,0)
+        self.assertIn(r'-2+12e^{-2t}-8e^{-3t}',q['11']['answer']['md'])
