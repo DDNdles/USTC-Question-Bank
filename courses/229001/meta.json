@@ -7,24 +7,24 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 658,
+    "total": 664,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 255,
       "community": 2,
-      "ai": 401
+      "ai": 407
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 419
+      "solve": 425
     },
     "by_difficulty": {
       "1": 24,
-      "2": 237,
-      "3": 248,
-      "4": 116,
+      "2": 239,
+      "3": 250,
+      "4": 118,
       "5": 33
     },
     "exam_years": [
@@ -275,6 +275,18 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 4e §2.6 Relations and Graphs — Additional Exercises 1–10，10原号、23个作答目标，6条新增、4组整复；独立重述、CC BY-NC-SA 4.0。",
       "count": 6
+    },
+    {
+      "id": "dmath_levin4_graph27_preview",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.7 Matching in Bipartite Graphs：唯一 Investigate 的两个提问原位、4个目标，合为1条新记录；本节无Reading、Worksheet，末尾Exercises另批。派生CC BY-NC-SA 4.0。",
+      "count": 1
+    },
+    {
+      "id": "dmath_levin4_graph27_exercises",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.7：正式 Exercises 1–6，6个原位、24个目标；5条新记录，末题整复已有解答。派生 CC BY-NC-SA 4.0。",
+      "count": 5
     }
   ],
   "known_notes": [
@@ -297,7 +309,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "f2d3d642ce3735644741bcfea485b1a94e255119f3c4ea366aaeff11601ca53c",
+    "questions": "816b425f5c8ea40c07ee5054d61ffe67207f20f2adce5136e034bd528054bb53",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }

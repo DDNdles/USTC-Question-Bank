@@ -838,3 +838,29 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_g
 | [Additional 10](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#exercises_gt-relations-11) | 2 | `011103-exam-2017s-f-04`（恒等映射特化，整复） | 取已证的 $f=\mathrm{id}_A$。$f(a)=f(b)$ 正好等于 $a=b$，故自反、对称、传递；旧解的纤维公式给 $[a]=f^{-1}(\{f(a)\})=\{a\}$。 |
 
 本批10个正式原号、23个可答目标，6新记录（12目标）、4组整复（11目标）。第4–6题的构造有序对、给全弧的有向图和性质核对各计一个目标，第8题的一般形态及两幅具体图各计一个。两版同号不重复计数；这不是全书覆盖。
+
+## Levin 4e §2.7 Matching in Bipartite Graphs：Investigate 预习
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_matchings.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=201) p.201（印页181）给同一个预习活动。[也西固定补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。题意、边资料表达及证明独立编写；不附原图、排版和原解析，非代码MIT、非科大试卷。
+
+| 原位 | 可答目标 | 记录 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate：给定图](https://discrete.openmathbooks.org/dmoi4/sec_matchings.html#sec_matchings-6-2) | 1 | `229001-levin4-graph27-preview-hall` 第1项 | 网页 SVG 与印本矢量逐边吻合：两部各6点，共15边，交叉不产生新点；直接核验一组六边完美匹配。作者网页的图片替代文字将邻域所在的排称作上排，而实际 SVG/印本为下排；题目用两部的邻域编号，不依赖上下方位。此为同一无标号图，不重复算版本。 |
+| [Investigate：障碍与判据](https://discrete.openmathbooks.org/dmoi4/sec_matchings.html#sec_matchings-6-4) | 3 | `229001-levin4-graph27-preview-hall` 第2项 | 构造无完美匹配的不同例子，证明平衡及邻域下界必要，区分简单必要条件与充要的 Hall 条件；用交替路径给充分性。正常旧 `011040-eastwind-5-12` 和 `011040-sakura-ch5-07` 真有通用判据证明，但没有此图实例与所求成组障碍，属局部通则，不整复。 |
+
+本批为 **1个活动、2个实际提问位置、4个目标、1条新记录**。作者该节无单列 Reading Questions，无 Preview Activity 工作纸；正文 [Hall 定理](https://discrete.openmathbooks.org/dmoi4/sec_matchings.html#sec_matchings-16) 与[已有解析的扑克牌例](https://discrete.openmathbooks.org/dmoi4/sec_matchings.html#sec_matchings-19) 不另计。该节末尾六道 Exercises 见下方覆盖账。
+
+## Levin 4e §2.7 Matching in Bipartite Graphs：Exercises 1–6
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_matchings.html)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=203)的正式栏都名为 [Exercises](https://discrete.openmathbooks.org/dmoi4/sec_matchings.html#exercises_gt-matchings)，不是另一个名为 Practice 的栏目，也无随机变体。固定PDF物理p.203–205（印页183–185）：第1题及第2题开头见p.203，第2题图及第3题见p.204，第4题跨p.204–205，第5–6题见p.205。本批逐图核对网页邻接与固定PDF向量，原任务一致。网页本次核对为124,848字节，SHA-256 `384296b2168c819dadc4c4eaab64b100cef451bd441c27165aefe791c8956c9b`；[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的固定PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；更改为独立中文表述、边集数学数据及证明，非代码MIT、非科大试卷，不搬作者图、文本和解答。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Exercise 1](https://discrete.openmathbooks.org/dmoi4/sec_matchings.html#exercises_gt-matchings-1) | 3 | `229001-levin4-graph27-exercise-01` | 逐图核6／9／12条边，第一与第三可完配，第二有同邻点的两个左点，违反 Hall 必要条件。 |
+| [Exercise 2](https://discrete.openmathbooks.org/dmoi4/sec_matchings.html#exercises_gt-matchings-2) | 1 | `229001-levin4-graph27-exercise-02` | 粗边原匹配只漏 $d,3$，两者不相邻，因此不能直接添边，却可重配成五边完美匹配。包含极大不同于边数最大。 |
+| [Exercise 3](https://discrete.openmathbooks.org/dmoi4/sec_matchings.html#exercises_gt-matchings-3) | 6 | `229001-levin4-graph27-exercise-03` | 同第2题的图给9边最长增广路；另一图原边不重复读法最长11，通常不重复顶点读法最长10。说明原书增广定义还须两个端点未匹配；给真正增广及6边完配。 |
+| [Exercise 4](https://discrete.openmathbooks.org/dmoi4/sec_matchings.html#exercises_gt-matchings-4) | 5 | `229001-levin4-graph27-exercise-04` | 两部同名次或相邻才可配。恰6个左点换位为35，总89。由单点和相邻交换的分块同时给通式、另一计数法、初值和递推。 |
+| [Exercise 5](https://discrete.openmathbooks.org/dmoi4/sec_matchings.html#exercises_gt-matchings-5) | 5 | `229001-levin4-graph27-exercise-05` | 一般图仅 $\nu\le\tau$，有限二部才保证等号。从最大匹配作交替可达点覆盖，也从最小覆盖与补集之间重求匹配；分别给不当泛化反例。`011040-cs-2022f-final-8` 已用最大流证明二部等号，仅复用该部分。 |
+| [Exercise 6](https://discrete.openmathbooks.org/dmoi4/sec_matchings.html#exercises_gt-matchings-6) | 4 | `011040-sakura-ch5-01`、`011040-sakura-ch5-07`（合用整复） | （1）旧偶阶完全图明确逐点配对，故偶阶充分；（2）一般完美匹配把顶点分成 $|M|$ 对不相交的伴点（旧证明的伴点互换无固定点），所以 $|V|=2|M|$，同时排除（1）的奇阶；允许零点时空匹配成立。（3）和（4）均取旧例两个不相交的三角形：全图偶阶，但两奇分量各不能配完；沿每个三角形定向一周，后继置换将任意 $S$ 一一送入 $N(S)$，故加强邻域条件也不够。这里 $N(S)$ 可与 $S$ 重合。 |
+
+本批6个正式原号、24个可答目标，5新记录20目标、1组整复4目标。第3题每幅图分别计最长、增广判断以及是否最大或如何改进，简单路读法不另计；第4题包括首问总数和四个辅助问；第5题的前两项各计构造与适用性，第三项计一项。开头 Investigate 不属本批，52张牌是已讲例，不算练习。两种载体不把同号重计。
