@@ -147,3 +147,112 @@ $$E'=-D\int_0^1\lvert w_t\rvert^2\,dx\le2\max(0,-D)E.$$
 由 $E(0)=0$ 得 $E=0$，再由零初值知 $w=0$。这只证唯一性，不声称任意不相容初值都有光滑解。
 
 计数：5 个原题号，按原编号或明示小题分 **7 个作答位置**，其中 #7(1) 在同一个小题内同时要求守恒与唯一性，若按独立结论细拆则 8 个目标。只有 #8 为新条，其他各原位均真实复用并自足核对。非题面的提示、定义与交件说明不增题。初检真实远端主分支 `1ce981d7e028880f72f3864958730d95208859c7`，本课程问题文件 blob `084d392821c16f78a24c444562256a08167117ee`。
+
+## 2026 秋章俊彦班作业 2
+
+9 个原题组，16 个明示问位：新增第 5(2)；其余 15 个问位映射既有解答并逐题补足适用条件。两段账分别记录编号和适用条件。
+
+### 2026 秋章俊彦班作业二 · 前段：原第 1–5 题
+
+- 来源：由也西 001122 所列的 [2025 秋同课主页](https://www.zhangjy9610.me/2025F-PDE1.html) 沿[教师教学目录](https://www.zhangjy9610.me/teaching-cn.html)到达[明示 PDE 课号 001122 的 2026 秋课程主页](https://www.zhangjy9610.me/2026F-PDE1.html)，其作业表公开链接[作业二题目 PDF](https://www.zhangjy9610.me/USTC/2026F-PDE-HW2.pdf)。固定本 630,766 字节、物理 3 页、SHA-256 aea602b0655f7066187f29151227a2a09aa6f5d2d8db5475183153bebbd67eb7。交件日 2026-12-07，非考试。物理页定位：p.1 #1–3 起，p.2 #3 尾及 #4–6，p.3 #7–9；#8(3)及 #9 选做。此片不代后半 #6–9。
+- 前 5 个原号，9 个明示小问槽（2、1、1、2、3）；仅 #5(2) 新增，其他 8 槽用实核旧条和下列补核结果。复用已与远端主线 1ce981d7e028880f72f3864958730d95208859c7 中的课程题行对照，没有把旧题的附加目标或假定带入新源。讲义引用限[教师 2026-08-26 版](https://www.zhangjy9610.me/USTC/PDE1LN-20260826.pdf)（3,798,514 字节、240 个物理页，SHA-256 aa2652f45ca5e050bd8a3c232811291b24bd6e49d6cb39964a91caaed40e21d5）；物理 p.80 的式 (2.4.3) 给正扩散系数 $k$ 的高斯核，物理 p.86 习题 2.4.8 与此册 #5 三款同位，不当另一新题。
+
+- **p.1 #1／习题 2.4.2，恰两款**：(1) 对应 `001122-hw2-01`，酉归一化下把 $e^{-y|\xi|}$ 的逆变换按正负频率拆开，有 $(2\pi)^{-1/2}[(y-ix)^{-1}+(y+ix)^{-1}]=\sqrt{2/\pi}\,y/(x^2+y^2)$。(2) 对应 `001122-hw2-02`。2026 源条件是对每个频率 $\xi$，$\hat u(\xi,y)$ 随 $y\ge0$ 有界。在该傅里叶变换类别中，$\hat u_{yy}-\xi^2\hat u=0$：$\xi\ne0$ 时排除增长指数，$\xi=0$ 时排除线性项；初值 $\hat\varphi$ 因此唯一给 $\hat u=e^{-y|\xi|}\hat\varphi$。还原为 $u=P_y*\varphi$，$P_y(x)=y/[\pi(x^2+y^2)]$；归一非负核也使此表达式在实空间有界。这不是把实空间有界偷作逐频假设。本次没有 2025 原 #1 的第三款 $L^1$ 收缩，不多计。
+- **p.1 #2／习题 2.4.3**：对应 `001122-hw2-04`，$u_t-a^2\Delta u+b|\nabla u|^2=0$，$a>0,\ b\in\mathbb R$。记 $H_s^{(d)}$ 是方差每坐标 $2s$ 的归一高斯核。$b=0$ 直接有 $u=H_{a^2t}^{(d)}*\varphi$；$b\ne0$ 置 $w=e^{-(b/a^2)u}$，链式法则给 $w_t-a^2\Delta w=0$，因此
+  $$
+  u=-\frac{a^2}{b}\log\!\left[H_{a^2t}^{(d)}*e^{-b\varphi/a^2}\right].
+  $$
+  这些热核式在对应初值的卷积收敛、可求导且取回原初值的类别成立，例如有界连续 $\varphi$ 足够。原题没有写任意增长下的解类，不声称无条件全时适定；也不依旧条默认而漏 $b=0$。
+- **p.1–2 #3／习题 2.4.4**：同输入原位对应 `001122-hw2-05`；原印 $a\in\mathbb R$，不是 $a>0$。旧题的积分加 Cole–Hopf 机制照用，但指数初值与退化情形补全如下。若 $a\ne0$，令 $\nu=a^2>0$、$V_0(x)=\int_0^x\varphi(s)\,\mathrm ds$、$W_0=e^{-V_0/(2\nu)}$。在卷积收敛且能取回初值的情形，令 $W=H_{\nu t}^{(1)}*W_0>0$、$V=-2\nu\log W$，则
+  $$
+  V_t-\nu V_{xx}+\tfrac12 V_x^2=0,\qquad
+  u=V_x=-2\nu\frac{W_x}{W}.
+  $$
+  由热式取对数再对 $x$ 求导即得原 PDE；$V(0,\cdot)=V_0$，相应导数取回 $\varphi$。例如有界连续 $\varphi$ 使 $W_0,W_0'$ 至多指数增长，故高斯卷积和初值极限可用。原提示以 $-\infty$ 为积分下限，那条路线要另外有原函数收敛、左端通量消失；这里用有限基点构造，不暗假原题给出这些条件。若 $a=0$，求解变为 $u_t+u u_x=0$，给定 $C^1$ 数据时局部由 $x=\xi+t\varphi(\xi)$ 的可逆分支构造 $u=\varphi(\xi)$；若 $\varphi'\ge-C$，则 $0\le t<1/C$ 时特征映射严格增且覆盖全实轴，可统一选取该分支。仅凭原印条件不能断言全局经典解，例如 $\varphi(x)=-x$ 时该解为 $-x/(1-t)$，在 $t=1$ 失去经典延续。此处是完整的原位补解，不另复制这道旧题。
+- **p.2 #4／2025 期末第 5 题**：(1) 对应 `001122-exam-2025-f-10`，$a>0$、区间 $(0,1)$、零边值及原端点相容条件。乘方程以 $u$ 积分，非线性项是 $\tfrac13[u^3]_0^1=0$，使 $\tfrac12(\int u^2)'=-a\int u_x^2$；零初位形即给零解。(2) 对应 `001122-exam-2025-f-11`，同初边值的两个古典解 $u,v$ 都满足原梯度上限 2026。设 $w=u-v$、$E=\tfrac12\int w^2$，用差方程分部积分得 $E'=-a\int w_x^2-\tfrac14\int(u_x+v_x)w^2\le2026E$；零差初值由 Grönwall 给 $E=0$。该结论不另断言满足该界的解总存在。
+- **p.2 #5／习题 2.4.8**：同一 Schwartz 初值的全空间齐次热方程，$u=H_{kt}^{(d)}*\varphi$。(1) 对应 `001122-hw2-06`，一阶差不超过 $\|\nabla\varphi\|_\infty |y|$，热核一阶绝对矩不超过 $\sqrt{2dkt}$，得原 $\sqrt{kt}$ 一致估计。(2) 新增 `001122-hw-2026f-02-05b`：偶核抵消 Taylor 一次项，二阶矩为 $2dkt$，得到所有时空点的 $kt$ 界。(3) 对应 `001122-hw2-07`，按卷积 Cauchy–Schwarz 得 $\|u(t)\|_\infty\le\|H_{kt}^{(d)}\|_2\|\varphi\|_2=C_d(kt)^{-d/4}\|\varphi\|_2$；固定 $k>0$ 即为源 $C t^{-d/4}$ 的写法。
+
+### 2026 秋偏微分方程作业二 · 第 6–9 题
+
+[章俊彦公开授课页](https://www.zhangjy9610.me/2026F-PDE1.html)的“PDE作业二”直达[作业](https://www.zhangjy9610.me/USTC/2026F-PDE-HW2.pdf)。实取公开链接核验得 3 个物理页、630,766 字节，SHA-256 为 aea602b0655f7066187f29151227a2a09aa6f5d2d8db5475183153bebbd67eb7。通常截止日为 2026-12-07，纸质为当日下课前，电子到当日结束前。这一 2026 版本系同课教师页公布，非也西索引直接列出。只记录历史题位和独立推导，不转存原件、版面、原文或教师答案。
+
+| 真实原位 | 原有目标及落点 |
+| --- | --- |
+| [#6（问题2.4.2），物理 p.2](https://www.zhangjy9610.me/USTC/2026F-PDE-HW2.pdf#page=2) | 对有界光滑区域上的零边值热方程，证明有只依赖区域的指数衰减常数。精确专用 `001122-hw2-09` 的能量与 Poincaré 论证；下方补齐题目提示的一维基本定理证明及仅内域可微时的边界处理。 |
+| [#7（问题C.1.2），物理 p.3](https://www.zhangjy9610.me/USTC/2026F-PDE-HW2.pdf#page=3) | 对任意 $\mathbb R^d$ 中的位置中心、频率中心及 Schwartz 函数，证明常数为 $d^2/4$ 的不确定性不等式。真旧 `001122-hw2-08` 的中心化与散度思路全覆盖，账中明确两次酉等距、复值共轭和实部。 |
+| [#8（习题2.5.1），物理 p.3](https://www.zhangjy9610.me/USTC/2026F-PDE-HW2.pdf#page=3) | Klein–Gordon 初值问题：(1) 能量守恒用 `001122-hw2-10`；(2) 频域解用 `001122-hw2-11`；(3) **选做**，求未乘 $1/2$ 的势能积分极限，再推两半能量均分，用 `001122-hw2-12` 的极径换元思路，补振荡的倍频、复系数及零质量情形。 |
+| [#9（问题C.1.7，整题选做），物理 p.3](https://www.zhangjy9610.me/USTC/2026F-PDE-HW2.pdf#page=3) | 对 $s>d/2$ 与 Schwartz 函数：(1) 所给 Sobolev 型范数控制最大模，真旧 `001122-hw2-13`；(2) 同一范数下乘积估计，真旧 `001122-hw2-14`，补对 $0<s<1$ 也有效的权比较。随后的 Moser 不等式是背景，不是第三子问。 |
+
+**#6。** 按题设，$u$ 在内部具备热方程所需的时空导数，且在 $[0,\infty)\times\overline\Omega$ 上连续、边值恒零。先证明沿一个坐标方向的 Poincaré 估计：将内域中紧支的函数 $v$ 向外零延拓到包含 $\Omega$ 的长方体，取第一坐标的边长为 $L$。固定其余坐标，从该区间左端积分 $\partial_1 v$，由 Cauchy–Schwarz 得
+$$
+\lvert v(x_1,x')\rvert^2\le L\int_{\text{第一坐标区间}}\lvert\partial_1 v(s,x')\rvert^2\,ds .
+$$
+再对所有坐标积分，得 $\int_\Omega\lvert v\rvert^2\le L^2\int_\Omega\lvert\nabla v\rvert^2$。这无需把任意区域的每条截线当作单一区间。
+
+固定 $0<\tau<t$，令 $v_\varepsilon=(\lvert u\rvert-\varepsilon)_+$。边界上的一致连续性和零值使 $v_\varepsilon$ 在 $[\tau,t]$ 上一致地空间紧支。用 $\operatorname{sgn}(u)v_\varepsilon$ 乘热方程并分部积分（或以光滑截断逼近），得到
+$$
+\frac{d}{ds}\int_\Omega v_\varepsilon(s)^2
+=-2\int_\Omega\lvert\nabla v_\varepsilon(s)\rvert^2
+\le -\frac{2}{L^2}\int_\Omega v_\varepsilon(s)^2 .
+$$
+这里分部积分只在内域发生，不要求 $u$ 的一阶导连续到边界。积分该微分不等式，先令 $\varepsilon\downarrow0$，再由闭域连续令 $\tau\downarrow0$，得到
+$$
+\int_\Omega u(t)^2\le e^{-at}\int_\Omega u_0^2,\qquad a=2/L^2>0.
+$$
+$a$ 只由包含给定区域的长方体决定，与初值无关。
+
+**#7。** 取酉 Fourier 变换，令 $g(y)=e^{-iy\cdot\xi_0}f(y+x_0)$。这时 $\widehat g(\eta)=e^{ix_0\cdot(\eta+\xi_0)}\widehat f(\eta+\xi_0)$，所以 $\lVert g\rVert_2=\lVert f\rVert_2$，$\lVert y g\rVert_2=\lVert(x-x_0)f\rVert_2$，且 $\lVert\eta\widehat g\rVert_2=\lVert(\xi-\xi_0)\widehat f\rVert_2$。再由 Plancherel 和 $\widehat{\partial_jg}=i\eta_j\widehat g$，有 $\lVert\eta\widehat g\rVert_2=\lVert\nabla g\rVert_2$。Schwartz 衰减使 $\operatorname{div}(y\lvert g\rvert^2)$ 的积分为零，因此
+$$
+d\lVert g\rVert_2^2=-2\operatorname{Re}\int_{\mathbb R^d}(y\cdot\nabla g)\overline g
+\le2\lVert y g\rVert_2\lVert\nabla g\rVert_2 .
+$$
+平方后还原平移与调制，就是两中心下方差型积分乘积不小于 $(d^2/4)(\int\lvert f\rvert^2)^2$。此处复值数据不能把绝对值平方换成 $g^2$，也不需不明的额外 Fourier 常数。
+
+**#8。** 对原实值能量取
+$$
+E(t)=\tfrac12\int_{\mathbb R^d}\bigl(u_t^2+\lvert\nabla u\rvert^2+m^2u^2\bigr).
+$$
+(1) 每一频率满足 $z''+\omega^2z=0$，$\omega(\xi)=(\lvert\xi\rvert^2+m^2)^{1/2}$、$m$ 为实常量，因此 $\frac{d}{dt}(\lvert z'\rvert^2+\omega^2\lvert z\rvert^2)=0$。用 Plancherel 积分得总能量守恒；等价地，在空间分部积分时通量为 $\operatorname{div}(u_t\nabla u)$，其积分为零。
+
+(2) 由该频域常微分方程及两项初值，
+$$
+\widehat u(t,\xi)=\widehat\varphi(\xi)\cos(t\omega)+\widehat\psi(\xi)\frac{\sin(t\omega)}{\omega},
+$$
+$\omega=0$ 时最后一个因子按极限取 $t$。这同时适用于 $m=0$；由 Schwartz 初值和上述平滑乘子，有限时刻的 Fourier 运算均有意义。
+
+(3) **选做。** 未乘 $1/2$ 的势能积分等于 $\int\omega^2\lvert\widehat u\rvert^2$。将频域式代入，得到
+$$
+\int \omega^2\lvert\widehat u\rvert^2
+=E(0)+\int A(\xi)\cos(2t\omega)\,d\xi
+       +\int B(\xi)\sin(2t\omega)\,d\xi ,
+$$
+其中 $A=(\omega^2\lvert\widehat\varphi\rvert^2-\lvert\widehat\psi\rvert^2)/2$，$B=\omega\operatorname{Re}(\widehat\varphi\,\overline{\widehat\psi})$，二者都是 $L^1$ 函数。对任一这样的 $F$，令 $r=\lvert\xi\rvert$、$\rho=\sqrt{r^2+m^2}$，则
+$$
+\int_{\mathbb R^d}F(\xi)e^{2it\omega(\xi)}\,d\xi
+=\int_{\lvert m\rvert}^{\infty}e^{2it\rho}
+\left[
+ \rho(\rho^2-m^2)^{(d-2)/2}
+ \int_{S^{d-1}}F\bigl(\sqrt{\rho^2-m^2}\,\theta\bigr)\,dS_\theta
+\right]\,d\rho .
+$$
+方括号内函数的 $L^1$ 范数不超过 $\int_{\mathbb R^d}\lvert F\rvert$，这由同一个极坐标与正变量换元直接得出。因而不必猜测低维或 $m=0$ 时端点奇性的等级；$d=1$ 的 $S^0$ 用两点计数积分，零质量情形直接为 $r=\rho$。把该 $L^1$ 函数零延拓至整个实轴，Riemann–Lebesgue 引理使振荡两项都消失。故未乘 $1/2$ 的势能积分趋于 $E(0)$；总能量守恒再给
+$$
+\lim_{t\to\infty}\tfrac12\int(\lvert\nabla u\rvert^2+m^2u^2)
+=\lim_{t\to\infty}\tfrac12\int u_t^2=E(0)/2.
+$$
+
+**#9（整题选做）。** 记 $w(\xi)=\langle\xi\rangle^s=(1+\lvert\xi\rvert^2)^{s/2}$，$\lVert f\rVert_s=\lVert w\widehat f\rVert_2$，并保原设 $s>d/2$。(1) Fourier 反演给 $\lVert f\rVert_\infty\le(2\pi)^{-d/2}\lVert\widehat f\rVert_1$；Cauchy–Schwarz 给 $\lVert\widehat f\rVert_1\le\lVert w^{-1}\rVert_2\lVert f\rVert_s$。极坐标在无穷处需 $\int_1^\infty r^{d-1-2s}\,dr<\infty$，正是给定条件。
+
+(2) 把 $(1,\xi)$ 写为 $(1,\eta)+(0,\xi-\eta)$，欧氏三角式给 $\langle\xi\rangle\le\langle\eta\rangle+\langle\xi-\eta\rangle$。用 $\max$ 控制和再取 $s>0$ 次方，得
+$$
+w(\xi)\le2^s\bigl(w(\eta)+w(\xi-\eta)\bigr).
+$$
+不需假设 $t^s$ 凸。由积的 Fourier 变换是 $(2\pi)^{-d/2}(\widehat f*\widehat g)$，乘入该权并用 Young 的 $L^2*L^1\to L^2$ 不等式，
+$$
+\lVert fg\rVert_s\le C\bigl(\lVert f\rVert_s\lVert\widehat g\rVert_1+
+                    \lVert\widehat f\rVert_1\lVert g\rVert_s\bigr)
+\le C'\lVert f\rVert_s\lVert g\rVert_s .
+$$
+两个常数只依赖 $d,s$ 与所用 Fourier 归一。
+
+计数：4 个原号、7 个原标作答位置，其中 #8 第 (3) 款和 #9 两款为选做。以上各位置由实际旧记录的证明完全专用、必要数学细节在此补足；无新增题，不制作空问题片。实读去重基线为远端主分支 `aa7d32af30949abaf42610e9675e6f499157c1b8`，本课问题文件 blob `89efd22f51af9749163ab6f6c1c50fd06803f8f2`。
