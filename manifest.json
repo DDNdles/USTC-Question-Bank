@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 137,
-    "questions": 34757,
+    "courses": 148,
+    "questions": 35322,
     "quarantined": 336,
     "by_origin": {
       "official": 15496,
       "community": 3845,
-      "ai": 15416
+      "ai": 15981
     }
   },
   "courses": [
@@ -1092,12 +1092,12 @@
       "name_en": "Discrete Mathematics",
       "department": "计算机科学与技术学院",
       "category": "common",
-      "total": 466,
+      "total": 642,
       "quarantined": 14,
       "by_origin": {
         "official": 259,
         "community": 0,
-        "ai": 207
+        "ai": 383
       },
       "exam_years": [
         2020,
@@ -1112,9 +1112,9 @@
         "meta": "courses/229001/meta.json"
       },
       "sha256": {
-        "questions": "489911fd590961cf44d546d3d9d15e3cad07869101d7a255f8ecaaa825aebf26",
+        "questions": "80a269951b897431d4ec999137c2f83584f20ce1f048d5d3cfe691479d588780",
         "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d",
-        "meta": "e9125e2e9c62d80d679263daca88870ea614bf6a274f3a84f24e007e3e2da035"
+        "meta": "622a66f07edcd590c02343883f1b39cfd5d251600b1d4901bed295a39150ecd1"
       }
     },
     {
@@ -1723,12 +1723,12 @@
       "name_en": "Real Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 187,
+      "total": 303,
       "quarantined": 1,
       "by_origin": {
         "official": 0,
         "community": 39,
-        "ai": 148
+        "ai": 264
       },
       "exam_years": [
         2015,
@@ -1749,9 +1749,9 @@
         "meta": "courses/MATH3002/meta.json"
       },
       "sha256": {
-        "questions": "03d3e7f4acce6ba92080b43955c60313d8a9824af06655d417ade2e1b89751b2",
+        "questions": "26e2bd9390d3f35e80cce8dd6b30dab1b811ca8185ff6aa09e18742ffa84c517",
         "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7",
-        "meta": "63f0cd0b1d25613c4f56cadee9d745b181c7c9d24ac2317ae0ba182361b6257a"
+        "meta": "02d52b6f43e0d8d8b8d016f5dfe1fde0604080b520876dfaf8a000a184200f36"
       }
     },
     {
@@ -3808,14 +3808,16 @@
       "name_en": "Mathematical Statistics",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 5,
+      "total": 31,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 5
+        "ai": 31
       },
       "exam_years": [
+        2018,
+        2024,
         2025
       ],
       "paths": {
@@ -3824,9 +3826,9 @@
         "meta": "courses/MATH3005/meta.json"
       },
       "sha256": {
-        "questions": "6e9035cce7754edfb57ca21d93d0b31277807cdf95ad975f5fe14c40e0b44a8d",
-        "taxonomy": "1b8eb140eaa2b9afe81ca29dab895d4bccee1c8947ade080dc6c1942c3faee82",
-        "meta": "5c4e0d3236d158102986a91696eda0120f37496edf22603a688f5838128bd821"
+        "questions": "9a754d3555cdcf82aa75eef2f2c44a2006952b2f21e70099f3d3fc33825fbb9f",
+        "taxonomy": "12e62e58a2b908ec995a1c8f6d20e04d8407ceeeb538b9ca0d9c105da81ef240",
+        "meta": "70c327be9fe71cafc5b8e7b5681d8dfe0fa0f12d1a9217cee21b643e05c358fc"
       }
     },
     {
@@ -4197,12 +4199,12 @@
       "name_en": "Fundamentals of Operations Research",
       "department": "计算机科学与技术学院",
       "category": "professional",
-      "total": 14,
+      "total": 52,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 14
+        "ai": 52
       },
       "exam_years": [
         2020,
@@ -4214,9 +4216,9 @@
         "meta": "courses/CS4012/meta.json"
       },
       "sha256": {
-        "questions": "d80694221dbcb7937602663638e49a286befd31d65c7fc9a71f372fd3294bd37",
+        "questions": "bc47a780d1a08a88495fcf1af65b3cb45036410026c48f4d725b277ac6b9b86d",
         "taxonomy": "d473bbd52755bd71a25cc76258da23c94c2a2170b105be31be45f8e80cf2a7d9",
-        "meta": "afc9124b5c4d2e25b8c452c793e71b32d7ddd2f24280a676a3d13f0ab903342a"
+        "meta": "b035e6cd576747f36bee922d59a5569582a4b9a1de4ccf82c98446ff32f15862"
       }
     },
     {
@@ -4278,6 +4280,301 @@
         "questions": "2eae9437edef2f2ed921962cda8d0f36629cc0cb12fa56e5df4ae4b6a8deaf37",
         "taxonomy": "fb24381926e1984156c3314551480b58c6f6e07753f8b37f50c877ace816a3b1",
         "meta": "ef33a0dfe89d7a61f06638bd3b1cfb10975ca952eb3af71e77f2c6beab235b0b"
+      }
+    },
+    {
+      "code": "210037",
+      "name": "数理逻辑与图论",
+      "name_en": "Mathematical Logic and Graph Theory",
+      "department": "网络空间安全学院",
+      "category": "professional",
+      "total": 16,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 16
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/210037/questions.jsonl",
+        "taxonomy": "courses/210037/taxonomy.json",
+        "meta": "courses/210037/meta.json"
+      },
+      "sha256": {
+        "questions": "e6cfa1be1b5122ba0a098d3d7897d53f82e4fe3aa9b4a189ac923ec471500cb6",
+        "taxonomy": "336ff489bfc99de71efa284f5f9fe7b7cf927e1ba80cb6213037262b1b631166",
+        "meta": "52a4e791c40409a62f495a2e3a52ae47651142d344a42ce1504d89d3d4d730ce"
+      }
+    },
+    {
+      "code": "001701",
+      "name": "复分析(H)",
+      "name_en": "Honors Complex Analysis",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 33,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 33
+      },
+      "exam_years": [
+        2015,
+        2016,
+        2019,
+        2021,
+        2024
+      ],
+      "paths": {
+        "questions": "courses/001701/questions.jsonl",
+        "taxonomy": "courses/001701/taxonomy.json",
+        "meta": "courses/001701/meta.json"
+      },
+      "sha256": {
+        "questions": "5b89d53615a612894d281d6c9f354ff09540c46d7e0ac81ef4a15428e2b7d1c0",
+        "taxonomy": "0fa7fa479133b910b6684c86cdff16df0499befceaa8b263adab5ac0b4f12490",
+        "meta": "c0df58379362b601839561700b6624d64b27b21fa9b7aab123e86794b728657e"
+      }
+    },
+    {
+      "code": "PHYS1001AL",
+      "name": "力学A(L)",
+      "name_en": "Mechanics A (Long Course)",
+      "department": "物理学院",
+      "category": "common",
+      "total": 1,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 1
+      },
+      "exam_years": [
+        2024
+      ],
+      "paths": {
+        "questions": "courses/PHYS1001AL/questions.jsonl",
+        "taxonomy": "courses/PHYS1001AL/taxonomy.json",
+        "meta": "courses/PHYS1001AL/meta.json"
+      },
+      "sha256": {
+        "questions": "062d0daf14e210c49f5fd8ddd9c294fd4f3cd56fe6869f3aa916153ebb33b171",
+        "taxonomy": "2e989ac20f4ea61c9f586bfbf114c6cadce44940b5f9d5542409e573565eff7f",
+        "meta": "3e33aaa67be5f77d355a4420172f8713e3740975192e580e9780a97c5df84df7"
+      }
+    },
+    {
+      "code": "003154",
+      "name": "物理化学I",
+      "name_en": "Physical Chemistry I",
+      "department": "化学物理系",
+      "category": "professional",
+      "total": 50,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 50
+      },
+      "exam_years": [
+        2024
+      ],
+      "paths": {
+        "questions": "courses/003154/questions.jsonl",
+        "taxonomy": "courses/003154/taxonomy.json",
+        "meta": "courses/003154/meta.json"
+      },
+      "sha256": {
+        "questions": "6079321206b75ba25d5b6df6038ff472e1f937d04c64fbcc5869afaeac7191bf",
+        "taxonomy": "650397329855887cc4cf6b3d24549ef98e84ec6469d1fd0d9619a01d59eed0b6",
+        "meta": "29502e27c46c1210f216d4edcc1d24b60a9694b9b2eb138c261fda658b3f3dc5"
+      }
+    },
+    {
+      "code": "MATH3016",
+      "name": "数理统计进阶",
+      "name_en": "Advanced Mathematical Statistics",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 8,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 8
+      },
+      "exam_years": [
+        2024,
+        2025
+      ],
+      "paths": {
+        "questions": "courses/MATH3016/questions.jsonl",
+        "taxonomy": "courses/MATH3016/taxonomy.json",
+        "meta": "courses/MATH3016/meta.json"
+      },
+      "sha256": {
+        "questions": "e6c77b59d0cc6328ada28a9e090ab9fce7b0458bba82193a256cade643e37f62",
+        "taxonomy": "492c77470058023bd796721122a0a3fe80ae6cb4d754e8c1291e8f25700507d4",
+        "meta": "6372aaed6309a6ccbed01dc2f1526ce2d9fb7a907646b2fa119e4ffac9989aac"
+      }
+    },
+    {
+      "code": "017146",
+      "name": "回归分析",
+      "name_en": "Regression Analysis (School of Management)",
+      "department": "管理学院",
+      "category": "professional",
+      "total": 11,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 11
+      },
+      "exam_years": [
+        2021,
+        2022
+      ],
+      "paths": {
+        "questions": "courses/017146/questions.jsonl",
+        "taxonomy": "courses/017146/taxonomy.json",
+        "meta": "courses/017146/meta.json"
+      },
+      "sha256": {
+        "questions": "cf13dd928a53036e49a0265634f149173c99ae790a4fac270e0bb04becb056eb",
+        "taxonomy": "78a967db81c84771d68066fe54c5b71bca1446fbab2b93fb853f722cdd73114c",
+        "meta": "9380b0e13cdbadc2a233c65a7955100a7b7398aaad8b1775569319cd3b19b0d2"
+      }
+    },
+    {
+      "code": "MATH3702e",
+      "name": "复分析(H)(英)",
+      "name_en": "Honors Complex Analysis (English)",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 10,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 10
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/MATH3702e/questions.jsonl",
+        "taxonomy": "courses/MATH3702e/taxonomy.json",
+        "meta": "courses/MATH3702e/meta.json"
+      },
+      "sha256": {
+        "questions": "6b14e1f00c85ab9094e6f3263e0e0c286ad58731d15684b3e5643759e33f3163",
+        "taxonomy": "371dcc2eb781425ff5e403cca41d875865389856ae0e0572f08dd0ed49d2327f",
+        "meta": "5c6d96b4f8cdf49d9bdf9897ffe2197274a2f6a1037c2e898413aea19739c400"
+      }
+    },
+    {
+      "code": "001683",
+      "name": "代数III",
+      "name_en": "Algebra III (Sino-French Program)",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 22,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 22
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/001683/questions.jsonl",
+        "taxonomy": "courses/001683/taxonomy.json",
+        "meta": "courses/001683/meta.json"
+      },
+      "sha256": {
+        "questions": "b66e40a94aca153cfe8e7cab6c0f3c6ff4a941caa2afa98013f9985946706ebb",
+        "taxonomy": "de490f2703f5cb3eb6c71d4b5ba2083c4644e22c13de51d81a7e906980b86954",
+        "meta": "7b3022f11d8482ac5232f85ae1992070c06d48042e8f80fc0d3cbf32080975d6"
+      }
+    },
+    {
+      "code": "EE2007",
+      "name": "运筹学A",
+      "name_en": "Operations Research A",
+      "department": "信息科学技术学院自动化系",
+      "category": "professional",
+      "total": 12,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 12
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/EE2007/questions.jsonl",
+        "taxonomy": "courses/EE2007/taxonomy.json",
+        "meta": "courses/EE2007/meta.json"
+      },
+      "sha256": {
+        "questions": "dfab868bfee43aeb405a8a086b83bf68dde8e2d6de914a0ca09093b9c2b2c23b",
+        "taxonomy": "10191fb763d77d342f26ec897469c98006731531f491666f6c217dad4ba0de02",
+        "meta": "2394d1e5553842406afaca22738bf5d204ebe17e81c0a50d6fcb37cc17a4487d"
+      }
+    },
+    {
+      "code": "AI3001",
+      "name": "机器学习A",
+      "name_en": "Introduction to Machine Learning (A)",
+      "department": "人工智能与数据科学学院",
+      "category": "professional",
+      "total": 12,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 12
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/AI3001/questions.jsonl",
+        "taxonomy": "courses/AI3001/taxonomy.json",
+        "meta": "courses/AI3001/meta.json"
+      },
+      "sha256": {
+        "questions": "e01e9f2fd6192c8b959b034e19461f2d5f4787917f339662ed4df46a31f9d464",
+        "taxonomy": "40e8b392fac4c41e481afbd134424d74d6ba49ddc1086b17a586d79cc8ed6742",
+        "meta": "399ad6b81dfbde256a895677b88ad9a22889ba91aae56abb3dd4243dbef1e727"
+      }
+    },
+    {
+      "code": "MA05447",
+      "name": "极值与概率图论",
+      "name_en": "Extremal and Probabilistic Graph Theory",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 34,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 34
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/MA05447/questions.jsonl",
+        "taxonomy": "courses/MA05447/taxonomy.json",
+        "meta": "courses/MA05447/meta.json"
+      },
+      "sha256": {
+        "questions": "658808f7170f349acc5fb40cf2184e7a0c4d3bd21189b740c69d66e8457bc8a5",
+        "taxonomy": "56ebe66dfc6d9ec9ca0d7b3b9ec8add629fb340f6769e92df20c0635f034a180",
+        "meta": "1fb7bbd9f8cdd2e25d4c0e29c577f986c9f1bb256ccb61881f8c7de34d1b7182"
       }
     }
   ]

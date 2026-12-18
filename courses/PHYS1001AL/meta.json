@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "PHYS1001AL",
+  "name": "力学A(L)",
+  "name_en": "Mechanics A (Long Course)",
+  "department": "物理学院",
+  "category": "common",
+  "description": "中国科大 120 学时、4 学分的力学 A 长课程，区别于 80 学时的力学A（PHYS1001A）。2024 秋 .02 班期中两卷的出处、卷I旧题跨码对应及卷II独立题解见覆盖账。",
+  "batches": [
+    {
+      "id": "mechal_2024f_midterm_ii",
+      "rights": "third_party_exam",
+      "description": "2024-11-05 秋季期中，卷头 PHYS1001AL.02。卷II四页，仅 p.4 一组题；卷I六原号追溯到普通 A 旧库，按覆盖账说明其个别旧解局限，不迁移旧记录。",
+      "count": 1
+    }
+  ],
+  "known_notes": [
+    "A(L) 为校方 120 学时的长课程，不是 A、B 或 H 的别名。旧普通 A 曾合收本卷I的六题，仍保留旧位置，只做逐号对账。",
+    "卷II按印出的两个精确条件无相容配对；补充显示舍入口径的近似快度，未将舍入解释写成原卷结论。"
+  ],
+  "stats": {
+    "total": 1,
+    "quarantined": 0,
+    "taxonomy_nodes": 2,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 1
+    },
+    "by_type": {
+      "solve": 1
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2024
+    ]
+  },
+  "files": {
+    "questions": "courses/PHYS1001AL/questions.jsonl",
+    "taxonomy": "courses/PHYS1001AL/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "062d0daf14e210c49f5fd8ddd9c294fd4f3cd56fe6869f3aa916153ebb33b171",
+    "taxonomy": "2e989ac20f4ea61c9f586bfbf114c6cadce44940b5f9d5542409e573565eff7f"
+  }
+}

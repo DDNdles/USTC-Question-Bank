@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "code": "EE2007",
+  "name": "运筹学A",
+  "name_en": "Operations Research A",
+  "department": "信息科学技术学院自动化系",
+  "category": "professional",
+  "description": "中国科学技术大学信息科学技术学院自动化系专业课程《运筹学A》（EE2007），与计院运筹学基础CS4012分列；包含期末公开重排和两份习题课摘录的完整题题解。",
+  "batches": [
+    {
+      "id": "auto_or_2025f_final_archive",
+      "rights": "third_party_exam",
+      "description": "题首为2025–26学年第一学期自动化专业闭卷，公开重排版三页、5原大题13列问；班号和代码由独立班档旁证，未印实际考试日。",
+      "count": 5
+    },
+    {
+      "id": "auto_or_problem_session_lp_nlp",
+      "rights": "third_party_notes",
+      "description": "公开资料镜像的线性与非线性规划习题课两份，定位完整题干7组24列问；另有两处只见子题摘片，不猜写母题。习题资料不是已知考试或正式作业时间。",
+      "count": 7
+    }
+  ],
+  "known_notes": [
+    "考试归2025秋据卷头与班档，文件生成时间只表明后期重排，不当作考试日期，不宣称教务认证原扫描。",
+    "上游索引提供资源定位，未核得允许转载原件的许可；仅写独立数学重述和解，不转载原件或图。",
+    "习题课目录与期末公开重排是不同来源。习题课按完整摘录所见自拟独立解答，缺题干只登记编号，不转载截图/手写答案。"
+  ],
+  "stats": {
+    "total": 12,
+    "quarantined": 0,
+    "taxonomy_nodes": 5,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 12
+    },
+    "by_type": {
+      "solve": 12
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 6,
+      "4": 6,
+      "5": 0
+    },
+    "exam_years": [
+      2025
+    ]
+  },
+  "files": {
+    "questions": "courses/EE2007/questions.jsonl",
+    "taxonomy": "courses/EE2007/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "dfab868bfee43aeb405a8a086b83bf68dde8e2d6de914a0ca09093b9c2b2c23b",
+    "taxonomy": "10191fb763d77d342f26ec897469c98006731531f491666f6c217dad4ba0de02"
+  }
+}

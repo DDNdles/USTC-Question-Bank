@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "code": "017146",
+  "name": "回归分析",
+  "name_en": "Regression Analysis (School of Management)",
+  "department": "管理学院",
+  "category": "professional",
+  "description": "中国科学技术大学管理学院统计系本科课程《回归分析》（017146），与数学科学学院 MATH4001 区分。收录公开归档的 2021 春扫描与 2022 秋期末重排题面的独立表达和解答。",
+  "batches": [
+    {
+      "id": "msreg_2021s_final_scan",
+      "rights": "third_party_exam",
+      "description": "2021春管理学院统计系期末，杨亚宁，公开原试题扫描两页；共5个原组15个带字母小问，无整组重复。题首不印具体考试日。",
+      "count": 5
+    },
+    {
+      "id": "msreg_2022f_final_archive",
+      "rights": "third_party_exam",
+      "description": "馆藏归2022秋，公开重排卷p.1–2印考试日期2023-02-24，6个原组22个小问；p.3–4为另附参考解，不计、不转录、未用于推导。",
+      "count": 6
+    }
+  ],
+  "known_notes": [
+    "系别由原卷卷首直接核实；课号由校方授课记录及同学期班次旁证，非数院同名课。",
+    "原图、软件摘要截图、扫描和已有答案不转载；只用必要数据及预计读图位置，数字或不等式不一致分别说明。",
+    "2022秋期别及课程号取馆藏目录及历史班档，不当作重排卷面直印。卷面实际考试日2023-02-24，年字段记学期2022；该来源不是经校方认证的原扫描。"
+  ],
+  "stats": {
+    "total": 11,
+    "quarantined": 0,
+    "taxonomy_nodes": 3,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 11
+    },
+    "by_type": {
+      "solve": 11
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 4,
+      "4": 7,
+      "5": 0
+    },
+    "exam_years": [
+      2021,
+      2022
+    ]
+  },
+  "files": {
+    "questions": "courses/017146/questions.jsonl",
+    "taxonomy": "courses/017146/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "cf13dd928a53036e49a0265634f149173c99ae790a4fac270e0bb04becb056eb",
+    "taxonomy": "78a967db81c84771d68066fe54c5b71bca1446fbab2b93fb853f722cdd73114c"
+  }
+}

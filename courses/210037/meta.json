@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "code": "210037",
+  "name": "数理逻辑与图论",
+  "name_en": "Mathematical Logic and Graph Theory",
+  "department": "网络空间安全学院",
+  "category": "professional",
+  "description": "独立课号 210037 的数理逻辑与图论；覆盖一份公开归档的期末试题全部19个题组，16条独立题解及3组完整复用。来源年份不确定，不作实际考试学期认证。",
+  "batches": [
+    {
+      "id": "mlgt_archive_final_01",
+      "rights": "third_party_exam",
+      "description": "公开归档期末题本19组：16条独立重述及推导、3组完整复用。卷面标称2024秋，目录/相关原帖提示2025秋；实际年份与原版身份未认证。",
+      "count": 16
+    }
+  ],
+  "known_notes": [
+    "教务处课程对应表正式列课号210037、2学分40学时；不将本课并入 CS2002、229001 或 011040。",
+    "卷面、归档、原帖与排版时间的证据范围不同，具体见 COVERAGE.md。结构化年份/学期为空，避免误造某一年的考试。",
+    "公开归档试题仅作数学条件与独立推导的来源；不转载原卷、原图、助教标准答案，也不将课本讲评按同一试卷录入。"
+  ],
+  "stats": {
+    "total": 16,
+    "quarantined": 0,
+    "taxonomy_nodes": 6,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 16
+    },
+    "by_type": {
+      "blank": 4,
+      "multi": 4,
+      "proof": 4,
+      "single": 3,
+      "solve": 1
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 9,
+      "3": 3,
+      "4": 4,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "files": {
+    "questions": "courses/210037/questions.jsonl",
+    "taxonomy": "courses/210037/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "e6cfa1be1b5122ba0a098d3d7897d53f82e4fe3aa9b4a189ac923ec471500cb6",
+    "taxonomy": "336ff489bfc99de71efa284f5f9fe7b7cf927e1ba80cb6213037262b1b631166"
+  }
+}

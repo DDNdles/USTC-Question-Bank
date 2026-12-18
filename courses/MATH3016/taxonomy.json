@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "course_code": "MATH3016",
+  "nodes": [
+    {
+      "id": "msa.est",
+      "name": "估计方程与相合估计",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "msa.asym",
+      "name": "渐近分布、区间与效率",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "msa.test",
+      "name": "似然比与拟合优度",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    }
+  ]
+}

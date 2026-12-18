@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "course_code": "EE2007",
+  "nodes": [
+    {
+      "id": "ee2007.lp",
+      "name": "线性规划、单纯形与对偶",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ee2007.nlp",
+      "name": "非线性规划与凸性",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ee2007.dp",
+      "name": "动态规划",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ee2007.decision",
+      "name": "决策与一致性",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ee2007.game",
+      "name": "二人零和对策",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    }
+  ]
+}

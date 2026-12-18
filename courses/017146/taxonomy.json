@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "course_code": "017146",
+  "nodes": [
+    {
+      "id": "rg141.fit",
+      "name": "线性回归建模与最小二乘",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "rg141.diagnostics",
+      "name": "回归诊断与杠杆",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "rg141.selection",
+      "name": "模型选择与风险",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    }
+  ]
+}

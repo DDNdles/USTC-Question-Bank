@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "code": "001683",
+  "name": "代数III",
+  "name_en": "Algebra III (Sino-French Program)",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学数学科学学院中法数学英才班主讲《代数III》（001683），与另列的001683EX及001673分开；记录 Rosso、Keller 两份法语课程整理讲义中明确留作答的练习，不冒称考试。",
+  "batches": [
+    {
+      "id": "alg3_cfmath_rosso_text_exercises",
+      "rights": "third_party_notes",
+      "description": "CFMath收录的Marc Rosso法语课程讲义，封面材料范围2020年9月–2021年11月。185页明确练习九组十四项目：首次独立收八组、另一组精确复用。",
+      "count": 8
+    },
+    {
+      "id": "alg3_cfmath_keller_text_exercises",
+      "rights": "third_party_notes",
+      "description": "CFMath收录的Bernhard Keller法语讲义，材料范围2020年11月–2021年1月。92页，9个编号练习及7个内联练习位置，共16组：14个独立新记录，2处完整复用。",
+      "count": 14
+    }
+  ],
+  "known_notes": [
+    "讲义是课程整理材料，不从封面整理时间推断考试年、学期或某题作业日期。",
+    "只独立重述数学事实及证明，不转载原讲义文字、图或排版；只记录明确练习，不把课内已证定理和例解算作新题。",
+    "Keller讲义与Rosso分别记录；独立习题课001683EX不属于主讲课程的两批讲义。",
+    "Keller讲义与Rosso各有自己的资料指纹、页码及覆盖表。平均投影沿用代数IV旧题证明、子群增长沿用Keller同讲义后的题号；均不重复写入。"
+  ],
+  "stats": {
+    "total": 22,
+    "quarantined": 0,
+    "taxonomy_nodes": 5,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 22
+    },
+    "by_type": {
+      "solve": 22
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 13,
+      "4": 7,
+      "5": 2
+    },
+    "exam_years": []
+  },
+  "files": {
+    "questions": "courses/001683/questions.jsonl",
+    "taxonomy": "courses/001683/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "b66e40a94aca153cfe8e7cab6c0f3c6ff4a941caa2afa98013f9985946706ebb",
+    "taxonomy": "de490f2703f5cb3eb6c71d4b5ba2083c4644e22c13de51d81a7e906980b86954"
+  }
+}

@@ -5,40 +5,67 @@
   "name_en": "Mathematical Statistics",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "数院 MATH3005 的 2025 期末选题，覆盖估计、贝叶斯方法与假设检验。",
+  "description": "中国科学技术大学数学科学学院普通数理统计；公开归档2018、2024、2025卷。旧题的数学复用、版面缺失和独立推导详列于覆盖账，不混进阶课。",
   "batches": [
     {
       "id": "mstat_2025_final",
       "rights": "third_party_exam",
-      "description": "夜析课程索引收录的 2025 数院普通版期末选题",
-      "count": 5
+      "description": "2025数院普通版期末；5条旧题原样保留，补第3原题的两问，覆盖全卷6组；原卷未标学期。",
+      "count": 6
+    },
+    {
+      "id": "mstat_2024_midterm",
+      "rights": "third_party_exam",
+      "description": "兰小红 2024-11-01 秋期中，归档两页6组，全独立推导。",
+      "count": 6
+    },
+    {
+      "id": "mstat_2024_final",
+      "rights": "third_party_exam",
+      "description": "兰小红 2024-12-06 秋期末，归档两页6组，全独立推导。",
+      "count": 6
+    },
+    {
+      "id": "mstat_2018_midterm",
+      "rights": "third_party_exam",
+      "description": "2018期中扫描嵌入整理，7原组；6独立新组，1组经倒数变换完整复用。卷面无学期。",
+      "count": 6
+    },
+    {
+      "id": "mstat_2025_midterm",
+      "rights": "third_party_exam",
+      "description": "2025普通期中公开排版，8原组；7独立新组，1组经倒数变换完整复用。卷面无学期。",
+      "count": 7
     }
   ],
   "known_notes": [
-    "本批次与 017063（统计专业）已录入的 2025 年期末不是同一试卷。",
-    "卷首未直接标学期，题目学期字段留空。",
-    "只收录核实的选题；无原卷再分发许可，不转载原文、扫描件、图或既有答案。"
+    "2025 普通版期末未在卷首直接标学期，字段留空；与统计专业017063的期末、数理统计进阶MATH3016不是同一卷。",
+    "2024中卷第3原用严格开支持，无MLE；2024末卷第6原密度不能归一。解答均按字面与修正读法分别说明。",
+    "只用数学条件并独立表达，不转载原卷、原图或既有答案。来源、旧题复用和核对见COVERAGE。",
+    "2018与2025两期中卷只在题条记录可核年份，不把课程常规开设季节当成这些印本自带的学期。"
   ],
   "stats": {
-    "total": 5,
+    "total": 31,
     "quarantined": 0,
-    "taxonomy_nodes": 3,
+    "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 5
+      "ai": 31
     },
     "by_type": {
-      "solve": 5
+      "solve": 31
     },
     "by_difficulty": {
       "1": 0,
       "2": 1,
-      "3": 3,
-      "4": 1,
+      "3": 21,
+      "4": 9,
       "5": 0
     },
     "exam_years": [
+      2018,
+      2024,
       2025
     ]
   },
@@ -47,7 +74,7 @@
     "taxonomy": "courses/MATH3005/taxonomy.json"
   },
   "sha256": {
-    "questions": "6e9035cce7754edfb57ca21d93d0b31277807cdf95ad975f5fe14c40e0b44a8d",
-    "taxonomy": "1b8eb140eaa2b9afe81ca29dab895d4bccee1c8947ade080dc6c1942c3faee82"
+    "questions": "9a754d3555cdcf82aa75eef2f2c44a2006952b2f21e70099f3d3fc33825fbb9f",
+    "taxonomy": "12e62e58a2b908ec995a1c8f6d20e04d8407ceeeb538b9ca0d9c105da81ef240"
   }
 }

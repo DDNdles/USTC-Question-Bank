@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "code": "AI3001",
+  "name": "机器学习A",
+  "name_en": "Introduction to Machine Learning (A)",
+  "department": "人工智能与数据科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学《机器学习A》（AI3001），与AI3002人工智能与机器学习基础分开。仅记录公开归档的2025秋HW1/HW3中的数学题。",
+  "batches": [
+    {
+      "id": "ml_a_2025f_hw1_public_math",
+      "rights": "third_party_notes",
+      "description": "2025秋HW1共10个原编号、50个明确小任务，9个独立题组与1个整复；任选/附加一并保留。",
+      "count": 9
+    },
+    {
+      "id": "ml_a_2025f_hw3_public_math",
+      "rights": "third_party_notes",
+      "description": "2025秋HW3共3个原编号、14个明确小任务，全部有独立题组；会对先有的子问证明作定位。",
+      "count": 3
+    }
+  ],
+  "known_notes": [
+    "仅用课程级出处及原文件指纹定位。无原附件、截图、个人身份字段、答案目录或编程项目；公开目录不意味着重新分发许可。",
+    "年份以题面学期和班档旁证。不同年度的HW2和AI3002不是本批；旧数学条目的局部错误只在新覆盖账澄清，不编辑原行。"
+  ],
+  "stats": {
+    "total": 12,
+    "quarantined": 0,
+    "taxonomy_nodes": 3,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 12
+    },
+    "by_type": {
+      "solve": 12
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 11,
+      "5": 1
+    },
+    "exam_years": []
+  },
+  "files": {
+    "questions": "courses/AI3001/questions.jsonl",
+    "taxonomy": "courses/AI3001/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "e01e9f2fd6192c8b959b034e19461f2d5f4787917f339662ed4df46a31f9d464",
+    "taxonomy": "40e8b392fac4c41e481afbd134424d74d6ba49ddc1086b17a586d79cc8ed6742"
+  }
+}

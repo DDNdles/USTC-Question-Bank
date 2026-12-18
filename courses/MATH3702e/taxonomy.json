@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "course_code": "MATH3702e",
+  "nodes": [
+    {
+      "id": "c3702e.root",
+      "name": "零点计数",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "c3702e.fourier",
+      "name": "傅里叶变换与留数",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "c3702e.growth",
+      "name": "整函数增长",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "c3702e.series",
+      "name": "级数与解析延拓",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "c3702e.mapping",
+      "name": "共形映射与 Green 函数",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "c3702e.elliptic",
+      "name": "椭圆函数",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    }
+  ]
+}

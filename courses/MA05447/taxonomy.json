@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "course_code": "MA05447",
+  "nodes": [
+    {
+      "id": "ma05447.extremal",
+      "name": "有限图的极值与核心",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ma05447.hypergraphs",
+      "name": "一致超图与Turán密度",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ma05447.probabilistic",
+      "name": "概率方法",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ma05447.regularity",
+      "name": "正则性、计数与移除",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ma05447.ramsey",
+      "name": "Ramsey 理论与嵌入",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ma05447.spectral",
+      "name": "图的邻接谱",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ma05447.hamiltonian",
+      "name": "Hamilton 圈与闭包",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ma05447.cycles",
+      "name": "圈长、围长与路径旋转",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "ma05447.finite-fields",
+      "name": "有限域上的极性与范数图",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "course_code": "003154",
+  "nodes": [
+    {
+      "id": "physchem1.gas",
+      "parent_id": null,
+      "level": 1,
+      "name": "气体状态与动理学",
+      "chapter_ref": null
+    },
+    {
+      "id": "physchem1.gas.kinetic",
+      "parent_id": "physchem1.gas",
+      "level": 2,
+      "name": "理想气体与分子运动",
+      "chapter_ref": null
+    },
+    {
+      "id": "physchem1.gas.eos",
+      "parent_id": "physchem1.gas",
+      "level": 2,
+      "name": "真实气体状态方程与维里展开",
+      "chapter_ref": null
+    },
+    {
+      "id": "physchem1.thermo",
+      "parent_id": null,
+      "level": 1,
+      "name": "热力学第一定律、体积功与热容",
+      "chapter_ref": null
+    },
+    {
+      "id": "physchem1.cycle",
+      "parent_id": null,
+      "level": 1,
+      "name": "热力过程与循环效率",
+      "chapter_ref": null
+    },
+    {
+      "id": "physchem1.solution",
+      "parent_id": null,
+      "level": 1,
+      "name": "溶液热力学与相平衡",
+      "chapter_ref": null
+    },
+    {
+      "id": "physchem1.solution.mu",
+      "parent_id": "physchem1.solution",
+      "level": 2,
+      "name": "化学势、偏摩尔量和活度",
+      "chapter_ref": null
+    },
+    {
+      "id": "physchem1.solution.colligative",
+      "parent_id": "physchem1.solution",
+      "level": 2,
+      "name": "稀溶液与依数性",
+      "chapter_ref": null
+    },
+    {
+      "id": "physchem1.solution.phase",
+      "parent_id": "physchem1.solution",
+      "level": 2,
+      "name": "溶液相平衡与蒸气压",
+      "chapter_ref": null
+    },
+    {
+      "id": "physchem1.solution.equil",
+      "parent_id": "physchem1.solution",
+      "level": 2,
+      "name": "化学平衡、反应 Gibbs 能与平衡常数",
+      "chapter_ref": null
+    }
+  ]
+}

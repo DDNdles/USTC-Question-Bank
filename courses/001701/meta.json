@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "code": "001701",
+  "name": "复分析(H)",
+  "name_en": "Honors Complex Analysis",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中国科大独立开设的荣誉复分析课程。公开试卷、整理或回忆来源及跨码旧题逐号登记；不与普通 MATH3008 合并。",
+  "batches": [
+    {
+      "id": "complexh_19s_midterm",
+      "rights": "third_party_exam",
+      "description": "2018–2019 第二学期（2019 春）期中，卷头 001701。公开重排，未把完整版式认证为官方扫描；全 8 原题组，新增 5 组并链接另 3 组可完整复用旧解。",
+      "count": 5
+    },
+    {
+      "id": "complexh_15s_final",
+      "rights": "third_party_exam",
+      "description": "2015 春期末学生公开整理题本；8原组，6独立新增和2完整复用；罗罗；卷面印 2015-07-09。",
+      "count": 6
+    },
+    {
+      "id": "complexh_16s_midterm",
+      "rights": "third_party_exam",
+      "description": "2016 春期中学生公开整理题本；5原组，2独立新增和3完整复用；李思敏；季节来自档案对应课堂，卷面未印确切日期。",
+      "count": 2
+    },
+    {
+      "id": "complexh_16s_final",
+      "rights": "third_party_exam",
+      "description": "2016 春期末学生公开整理题本；6原组，4独立新增和2完整复用；李思敏；季节来自档案对应课堂，卷面未印确切日期。",
+      "count": 4
+    },
+    {
+      "id": "complexh_21s_final",
+      "rights": "third_party_exam",
+      "description": "2021 春期末公开整理题本，7原组，7新和0整复。卷面有教师和两小时，无确切日期。",
+      "count": 7
+    },
+    {
+      "id": "complexh_24s_final_record",
+      "rights": "third_party_exam",
+      "description": "2024 春期末期末记录版，8原组，4新和4整复。标题自称记录，日期印 2024-06-30，不据此认证为原始考试扫描。",
+      "count": 4
+    },
+    {
+      "id": "complexh_21s_midterm_recall",
+      "rights": "third_party_exam",
+      "description": "2021春期中公开回忆版，明确提示措辞或条件可能出入；7原组12小问，5组独立新增、2组完整复用。2020/2024普通库回指另作覆盖账，不另计本批。",
+      "count": 5
+    }
+  ],
+  "known_notes": [
+    "题本卷头明确 001701、复分析(H)、闭卷，未印具体考试日期；年份与学期来自卷面。",
+    "课程归属另核对中国科大教务处 C9 课程对应表及招生办官方培养介绍；普通班旧题只在等价时作链接，不迁课。",
+    "独立推导，未复制题本版式、原图或联系方式。",
+    "2015–2016 三份历史整理卷，19组均在COVERAGE.md逐题对账；2016春季来自教师公开档案及历史授课条目，而非纸面日期。",
+    "2021春期末公开整理卷、2024期末记录共15组，独立作答11组并精确整复4组。2021题III附独立数学图，没有把2024记录称为认证原卷。",
+    "2021春期中明确为回忆，公式按高清来源、缺失条件用双读。2020春H期末和2024春H期中已有普通课程题面映射，旧解问题有未解决状态，不改普通课。"
+  ],
+  "stats": {
+    "total": 33,
+    "quarantined": 0,
+    "taxonomy_nodes": 7,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 33
+    },
+    "by_type": {
+      "proof": 19,
+      "solve": 14
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 30,
+      "5": 3
+    },
+    "exam_years": [
+      2015,
+      2016,
+      2019,
+      2021,
+      2024
+    ]
+  },
+  "files": {
+    "questions": "courses/001701/questions.jsonl",
+    "taxonomy": "courses/001701/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "5b89d53615a612894d281d6c9f354ff09540c46d7e0ac81ef4a15428e2b7d1c0",
+    "taxonomy": "0fa7fa479133b910b6684c86cdff16df0499befceaa8b263adab5ac0b4f12490"
+  }
+}

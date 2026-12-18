@@ -158,3 +158,627 @@
 **作业五第 3 题，要求的演绎定理论证。** 记 $H=x_1\to(x_1\to x_2)$。先在假设 $H$、$x_1$ 下由假言推理从二者得 $x_1\to x_2$，再与 $x_1$ 推出 $x_2$。由演绎定理消去假设 $x_1$，从单一假设 $H$ 可推出 $x_1\to x_2$；再次应用演绎定理消去 $H$，即得 $\vdash (x_1\to(x_1\to x_2))\to(x_1\to x_2)$。不把旧条目中的提示当此证明。
 
 **不计第二套题。** 同目录三至五的作业答案分别为 3／4／4 页扫描，是辅助文件，不另算原任务，不转载。两份数理逻辑、图论课件尚未逐页核题；图算法目录中有外校资料，代数结构作业目录是另一门课。本阶段不从这些目录凭标题补题。开放教材、商业教材习题解答和登录附件的边界仍按上方分别记录。
+
+## Levin 4e §1.3 Rules of Logic：阅读方法问及 Practice 补录
+
+[作者第4版主页](https://discrete.openmathbooks.org/dmoi4.html)／[本节原文](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html)，作者 Oscar Levin；[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)把它列为 `openbook-229001-levin-dmoi4` 补充参考，并非科大试卷。原作者[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)明示 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。本批对原题做中文转述、选编与格式重排；题干的原用途、署名、非商业及相同方式共享条款保留，派生部分仍为同一许可，不适用本仓库代码的 MIT。题解与真值表独立推导。只记录明确可答的问题，不转录网页界面、原选项干扰项或解答。
+
+实际作者4版页面现列§1.3；此前覆盖行里写作§1.2的就是同一Rules of Logic网页，不改变旧题原ID。以下复用补表均以列全真值赋值为准。
+
+| 类型与号 | 对账 | 说明 |
+| --- | --- | --- |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#rq-logic-prop-equiv) | `229001-levin4-rules-read-01` | 真值列逐行一致才等价；任一行不同可证不等价。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#rq-logic-prop-deduction) | `229001-levin4-rules-read-02` | 只查前提同真行、假结论构成反例；空行集真空有效。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#rq-logic-prop-q) | 无固定数学任务 | 原要求读者提出自己想问的问题；不为个人阅读反馈编唯一答案。 |
+| [Practice 1–3](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#practice-logic-rules) | `229001-levin4-rules-01` / `229001-levin4-rules-02` / `229001-levin4-rules-03` | 旧批三题仍保留原处；这批不重复。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-equiv) | `229001-levin4-review-03`（共用证明）＋本账真值表 | 两公式已在章末复习3的旧解以析取律证等价；源这处还要求判断前先填真值表，见下。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-deduction) | `CS2002-tb-66`（共用逆否及真值证明）＋本账真值表 | 由逆否式得到推理；源这处还要求列原前提与结论，不省略所需真值列。 |
+| [Practice Problems #6](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-deduction2) | `229001-levin4-rules-practice-06` | 原要求的完整真值表及推理有效性均保留。 |
+| [Practice Problems #7](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-deduction3) | `229001-levin4-rules-practice-07` | 原要求的完整真值表及推理有效性均保留。 |
+| [Practice Problems #8](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-deduction4) | `229001-levin4-rules-practice-08` | 原要求的完整真值表及推理有效性均保留。 |
+| [Practice Problems #9](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#rs-logic-quant-deduction) | `229001-levin4-rules-practice-09` | 原四个式逐一作普真性判断。 |
+
+**Practice 4 的等价式真值表。** 同一行按 $P,Q,R$ 赋值，对比两个公式的最终值。
+
+| P | Q | R | P→(Q∨R) | (P→Q)∨(P→R) |
+| --- | --- | --- | --- | --- |
+| T | T | T | T | T |
+| T | T | F | T | T |
+| T | F | T | T | T |
+| T | F | F | F | F |
+| F | T | T | T | T |
+| F | T | F | T | T |
+| F | F | T | T | T |
+| F | F | F | T | T |
+
+**Practice 5 的推理真值表。** 行内从同一组 $P,Q$ 求前提和结论。
+
+| P | Q | 前提 P→Q | 前提 ¬Q | 结论 ¬P |
+| --- | --- | --- | --- | --- |
+| T | T | T | F | F |
+| T | F | F | T | F |
+| F | T | T | F | T |
+| F | F | T | T | T |
+
+Practice 4 两列完全一致，故等价。Practice 5 只在 P、Q 同为假时两前提同真，该行结论为真，故有效；与旧逆否证明一致。
+
+新增范围为 Reading 1–2 与 Practice 4–9 的8个可答位置：6新记录（12作答目标）、2旧题证明＋账中完整复用（4作答目标）。另保留旧Practice 1–3和无固定答案的Reading 3，不计新增。本节前置五处[Preview](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#sec_logic-rules-3-2)和17组[Additional Exercises](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules)另待逐题对账；§1.6章末其余题也不在本次，不能据本行称全书或全节已覆盖。
+
+## Levin 4e §1.3 Rules of Logic：Preview 与 Additional Exercises
+
+[作者第4版主页](https://discrete.openmathbooks.org/dmoi4.html)、[实际§1.3版面](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html)、[也西课外补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)与前批同源，非校内真题。题面按中文重写、选编、合组和格式调整；原书 Oscar Levin 署名及[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)的 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享）继续保留在派生部分，不适用代码MIT。只取公开明示的数学条件与目标，独立制作真值表、反模型与解。
+
+| Section Preview 原定位 | 对账 | 独立内容 |
+| --- | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#sec_logic-rules-3-2) | `229001-levin4-rules-preview-puzzle` | 全体服装线索及最终唯一组合。 |
+| [Try it 1.3.2](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ip_sec_logic-prop) | `229001-levin4-rules-preview-puzzle` | 只用今日的领结事实和一条条件，先推出不可同时穿两件的断言。 |
+| [Preview Activity 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#pa_logic-prop-translate) | `229001-levin4-rules-preview-puzzle` | 联合条件与否定后件的符号化。 |
+| [Preview Activity 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#pa_logic-prop-translate-2) | `229001-levin4-rules-preview-puzzle` | unless的必要条件方向。 |
+| [Preview Activity 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#pa_logic-prop-equiv) | `229001-levin4-rules-preview-03` | 蕴涵与析取的全部三种同真赋值。 |
+
+| Additional 原号 | 原目标数 | 对账 | 说明 |
+| --- | ---: | --- | --- |
+| [#1](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-2) | 2 | `229001-levin4-rules-add-01` | 两证言同时真与“两人都为诚实者”不能混同；给完整表。 |
+| [#2](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-3) | 2 | `229001-levin4-rules-add-02` | 全表检验身份真值与对应话语真假一致。 |
+| [#3](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-4) | 5 | `229001-levin4-rules-add-03` | 生日/蛋糕五问。 |
+| [#4](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-5) | 3 | `229001-levin4-rules-add-04` | 符号化、判断三句同真、配料必然性；给不同可行配置。 |
+| [#5](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-6) | 1 | `229001-tb-open-01`（整复） | 旧证由蕴涵消去与德摩根，精确覆盖原等价命题。 |
+| [#6](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-7) | 4 | `229001-levin4-rules-add-06` | 四式；第(3)括号平衡，第(4)自然语言否定范围另辨。 |
+| [#7](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-8) | 3 | `229001-levin4-rules-add-07` | 两次符号化简＋两张完整真值表作复验。 |
+| [#8](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-9) | 3 | `229001-levin4-rules-add-08` | 三个假行、反例必要条件及5657的原条件推理。 |
+| [#9](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-10) | 1 | `229001-levin4-rules-add-09` | 原一个综合问题，解包含三句符号化、逐句否定及结论。 |
+| [#10](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-11) | 1 | `CS2002-tb-15`（整复） | 旧列两Hilbert公理实例，逐一应用所需是三次MP。原问只要有效性：当前件P真，经两个真条件式有Q真、R真；P假时P→R真。 |
+| [#11](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-12) | 1 | `229001-levin4-rules-add-11` | 逻辑等价与双条件重言式逐赋值双向。 |
+| [#12](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-13) | 1 | `CS2002-tb-92`（整复） | 旧题第一个方向完整涵盖；新Reading 2亦给全前提合取推出结论的重言式判定。 |
+| [#13](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-14) | 5 | `229001-levin4-rules-add-13` | 四项翻译和全部蕴涵/反例分析，正向两处有现成子证明。 |
+| [#14](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-15) | 2 | `229001-levin4-rules-add-14` | 非空域全称推出存在；反方向在同节Practice #9(2)已有反模型，整组不重复。 |
+| [#15](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-16) | 3 | `229001-levin4-rules-add-15` | 三项逻辑否定；第(1)原网页提示误用全称，正确为存在。 |
+| [#16](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-17) | 4 | `229001-levin4-rules-add-16` | 四项；公式中嵌套否定与“别的”“严格在……之间”都保留。 |
+| [#17](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-18) | 2 | `229001-levin4-rules-add-17` | 两个否定正规化。 |
+
+本批共22个源位置（5处Preview提示、17组Additional），48个按原要求可作答目标。服装的四个相连提示合为一个记录，所以19个对账组＝16新记录（45个目标）＋3处精确复用（3个目标）。与前批客观阅读及Practice合计，本节的明确客观作答位置至此全部有账；个人提出疑问及正文已经演示的普通例子不是新训练题。本批不包含§1.6章末剩余题，更不是整个教材已覆盖。
+
+## Levin 4e §1.6 Chapter Review：章末复习11个原号对账
+
+[作者第4版主页](https://discrete.openmathbooks.org/dmoi4.html)、[本章复习原文](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc)、[也西课外补充来源索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)；此处只核章末原练习，不是科大试卷。作者 Oscar Levin，[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)明示原题及中文派生部分按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），不适用代码 MIT。中文转述、必要选编与新排版为改动，证明独立完成，未复制原图或说明段。
+
+| 原号 | 对账 | 核对说明 |
+| ---: | --- | --- |
+| [1](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#tt) | `229001-levin4-review-01`（原条复核） | §1.6的原真值表，旧有答案与原公式对得上。 |
+| [2](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-3) | `229001-levin4-review-02`（原条复核） | 由假条件式和已知中间事实推出其余两人断言，旧解完整。 |
+| [3](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-4) | `229001-levin4-review-03`（原条复核） | 两式等价，旧代换证明齐；若要同题在§1.3要求的真值表，已在该批覆盖账补足。 |
+| [4](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-5) | `229001-levin4-review-04`（原条复核） | 两个同前件的条件合成为一个合取后件，旧推理完整。 |
+| [5](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-6) | `229001-levin4-review-05` | 9个原编号小问，各自写否定、逆命题和逆否式；第7小项保留嵌套量词作用域。 |
+| [6](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-7) | `229001-levin4-review-06` | 4个原小问分别判原句、否定、逆否、逆的真假。 |
+| [7](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-8) | `229001-levin4-review-07` | 4个原小问分别用词语、符号和零元判据。 |
+| [8](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-9) | `229001-levin4-review-08` | 2个化简，显式处理嵌套否定与量词。 |
+| [9](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-10) | `229001-levin4-review-09` | 正反2个证明，各标直接证明或逆否证明。 |
+| [10](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-11) | `229001-levin4-review-10` | 3个计数问题，最小保证门槛与尖锐构造。 |
+| [11](https://discrete.openmathbooks.org/dmoi4/sec_logic-conc.html#exercises_logic-conc-12) | `229001-levin4-review-11` | 原1个综合问，通常排除自见，否则另给一致反模型。 |
+
+原章末复习共11个编号，1–4的旧条已逐题验明、未重录，5–11共7条新记录及25个原列小问。第5题的9个原编号每个要求三类写法，均在一条完整题解内。§1.6章末覆盖完成；不因此宣称第1章其他小节或整本教材已覆盖。
+
+## Levin 4e §1.4 Proofs：Preview、Reading、Practice
+
+Oscar Levin [第4版 §1.4 原文](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html)与[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)；[也西补充教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)的资源是教材参考，非科大试卷。原题与中文派生部分按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，即署名、非商业、以相同方式共享，不适用代码 MIT。合并相关小问、独立中文改述及格式均为改动，未复制原图、原有解说段或交互控件。网页动态加载，使用第4版稳定原锚点而非网页整页散列。
+
+| 原位 | 对账 | 可复核的说明 |
+| --- | --- | --- |
+| [Preview · Investigate](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#logic-proofs-intro-2) | `229001-levin4-proofs-preview-sudoku` | 段中 [示范题](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#logic-proofs-intro-2-3) 已完整解出、只重述4格给数；[一般性命题](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#logic-proofs-intro-2-6) 独立证明角心同数。 |
+| [Preview · Try it 1.4.2](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#ip-logic-proofs) | `229001-levin4-proofs-preview-sudoku` | 专答反例尝试，给每个数的外角/中心次数恒等。 |
+| [Preview · 候选 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#PA-logic-proofs-3) | `229001-levin4-proofs-preview-validity` | 真，逆否式；两奇因数推出奇积。 |
+| [Preview · 候选 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#PA-logic-proofs-4) | `229001-levin4-proofs-preview-validity` | 只证逆命题，不证原目标。 |
+| [Preview · 候选 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#PA-logic-proofs-5) | `229001-levin4-proofs-preview-validity` | 真，反设偶积和两奇因数冲突。 |
+| [Preview · 候选 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#PA-logic-proofs-6) | `229001-levin4-proofs-preview-validity` | 真，假设该因子为奇时推出另一因子偶；补另一分支立即。 |
+| [Preview · 选择 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#pa-logic-proofs) | `229001-levin4-proofs-preview-validity` | 选1、3、4；四张卡是供此题判断，不计四道独立新题。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#rq-logic-proofs-direct) | `229001-levin4-proofs-reading-methods` | 任选一组六个不同数码，再证其中有偶数。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#rq-logic-proof-contrapositive) | `229001-levin4-proofs-reading-methods` | 任选一个没有偶数的数码集合，再推出大小不是6。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#rq-logic-proof-contradiction) | `229001-levin4-proofs-reading-methods` | 假设存在六元素且无偶数的数码集合。 |
+| [Reading 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#rq-logic-proof-q) | 开放提问 | 读者自行提出一个疑问，无固定数学解，不计新题或20个可答目标。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#proofs-xe-7xe) | `229001-levin4-review-09` | 整复旧第(2)问详解中已完整证明的逆否式；按原排序要求，先设 $n$ 偶，再写 $n=2j$ 给 $7n=2(7j)$，故 $7n$ 偶。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#proofs-7xe-xe) | `229001-levin4-review-09` | 整复旧第(1)问作为本题逆否；依次设 $n$ 奇，写 $n=2j+1$ 得 $7n=2(7j+3)+1$，推出 $7n$ 奇，再以逆否等价回原目标。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#proofs-odd-contrapositive) | `229001-levin4-proofs-practice-sum-parity` | 作答逆否，三步排出；保留此方法的原锚点。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#proofs-odd-contradiction) | `229001-levin4-proofs-practice-sum-parity` | 作答反证，假设与前题不同，明确顺序与矛盾。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#ww-proofs-firstline) | `229001-levin4-proofs-practice-firstlines` | 三个开头分类；保留原五边形480°并说明普通五边形为540°，不是证明假命题。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#matching-proof-firstline) | `229001-levin4-proofs-practice-bijection-firstlines` | 双射与等势的三个证明起手配对。 |
+
+边界：Preview 7个可定位节点，含四张供判断的候选，并将例盘、一般命题、反例说明与4项评判共计7个可答目标；Reading 3个客观目标、另1条开放提问；Practice 6个原编号、10个目标（1、1、1、1、3、3）。合计16个客观定位、20个可答目标，另有开放提问1个。相关小问合成6条新记录、2个 Practice 编号整复旧子证明，皆按表逐位对应。§1.4 的 Additional Exercises 22个编号不在本批，不主张整节完成。
+
+## Levin 4e §1.4 Proofs：Additional Exercises 全22原号
+
+Oscar Levin [第4版 Additional Exercises 原文](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。本批是补充教材题，不是科大真题。原题和中文派生保留 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），非代码 MIT；独立中文改写和排版为改动，不附源图或教材答案。
+
+| 原号 | 可答目标 | 对账 | 位置说明 |
+| ---: | ---: | --- | --- |
+| [1](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-2) | 4 | `229001-levin4-proofs-add-01` | 按原问题独立改述及证明。 |
+| [2](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-3) | 7 | `229001-levin4-proofs-add-02` | 按原问题独立改述及证明。 |
+| [3](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-4) | 3 | `229001-levin4-proofs-add-03` | 每条同时回应方法、首尾及原邀请的中间证明；按三条陈述计。 |
+| [4](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-5) | 2 | `229001-levin4-proofs-add-04` | (1) 同本节 Worksheet 候选2的偶性证明可专用，但(2) 新需证明逆命题失败，所以保留全组。 |
+| [5](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-6) | 2 | `229001-drill-outline-04`、`229001-levin4-review-10`（整复） | 整复两旧证明：(1) 在前条的抽屉通证取40物品6类，$\lceil40/6\rceil=7$。(2) 后条第(3)精确给四同或四异门槛10；在六类仍是避四异最多3类、避四同每类最多3；9枚取3+3+3；10起保证。 |
+| [6](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-7) | 2 | `229001-levin4-proofs-preview-validity`（整复） | 整复两方向：把 Worksheet 候选2的整因数偶性证明用 $a=3,b=n$ 得 $n$ 偶推出 $3n$ 偶；用候选4（若 $3$ 奇且 $3n$ 偶则 $n$ 偶），或候选1的逆否，得反向。 |
+| [7](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-8) | 1 | `MATH1006-tb-1.1.3`（整复） | 第(2)是原题 $\sqrt{3}$ 的完整既约分数反证：若 $a^2=3b^2$，则 $3\mid a$，代回又 $3\mid b$，矛盾。 |
+| [8](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-9) | 2 | `229001-levin4-proofs-add-08` | 按原问题独立改述及证明。 |
+| [9](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-10) | 1 | `229001-levin4-proofs-preview-validity`（整复） | 整复 Worksheet 候选2的偶因子论证，取 $a=5,b=n$：若 $n=2u$ 则 $5n=2(5u)$ 偶。此即“$5n$ 奇则 $n$ 奇”的逆否，明确逆否证明。 |
+| [10](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-11) | 1 | `229001-levin4-proofs-add-10` | 按原问题独立改述及证明。 |
+| [11](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-12) | 3 | `229001-levin4-proofs-add-11` | 章末旧 `229001-levin4-review-05`(4)只要求否定/逆/逆否；本题新增三种证明的开头、目标与结尾，不假释Solitary。 |
+| [12](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-13) | 3 | `229001-levin4-proofs-add-12` | 三项原邮资命题均证。导语未明问全部金额，仍另将库存足够时的可达金额补出，不另增目标。 |
+| [13](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-14) | 2 | `229001-levin4-proofs-add-13` | 明确分列等式充要的两个方向。 |
+| [14](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-15) | 1 | `229001-levin4-proofs-add-14` | 原未标底；底10初等证明，底e由Hermite，底7反例说明一般断言不成立。 |
+| [15](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-16) | 1 | `229001-levin4-proofs-add-15` | 旧 `229001-tb-open-03` 只写模4余2，不作原余3的完整题替代。 |
+| [16](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-17) | 1 | `229001-levin4-proofs-add-16` | 按原问题独立改述及证明。 |
+| [17](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-18) | 1 | `229001-levin4-proofs-add-17` | 区分前向合法与末尾真不能安全逆推，作为一个综合诊断。 |
+| [18](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-19) | 3 | `229001-levin4-proofs-add-18` | 按原问题独立改述及证明。 |
+| [19](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-20) | 1 | `011040-sakura-ch1-04`（整复） | 实旧解证明一般互识人数重复，用20点。全认识者与孤立者不共存，度数0–19缺至少一档，20点必有同度；题设若主持人认识其他19人，则更直接没有0度。 |
+| [20](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-21) | 1 | `229001-levin4-proofs-add-20` | 原读编号差4；若读作中间夹四项（差5），给足60却避开差5的反例。 |
+| [21](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-22) | 1 | `229001-levin4-proofs-add-21` | 必要奇偶性和充分构造，保一个充要目标；n=1为空可铺。 |
+| [22](https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html#exercises_logic-proofs-23) | 1 | `229001-levin4-proofs-add-22` | 旧 `011040-hwp-pr-l2-5-6` 只限8×8；补一般偶数同色、奇数面积及不同角要求。 |
+
+合计22个原编号、44个数学目标（17条新记录对37个目标，5组完全复用对7个目标）。第17题的多句提示同属一个论证辨析；第3题的中段按对应三条陈述一并作答，邮资导语探索不另计。结合前一批，§1.4 这四处的明确数学题均有对应说明，Reading 的自选疑问单列；不据此宣称全章或全书覆盖。
+
+## Levin 4e §1.5：Preview、Reading、Practice
+
+Oscar Levin [第4版 Proofs about Discrete Structures](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西补充教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。这是外部教材参考，不是科大试卷。原题与中文派生按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），不适用代码 MIT；独立中文转述、分组与新排版为改动，未复制原图、课堂/教材解或互动控件。
+
+| 原位 | 可答目标 | 对账 | 核对说明 |
+| --- | ---: | --- | --- |
+| [Preview · Investigate](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#logic-structures-intro-2) | 1 | `229001-tb-open-12` | 握手奇偶同一解法，精确换本题条件：15人每人3，度和45为奇数；但每次握手贡献2，矛盾。一边两端的通证另完整见 `011040-cs-2019f-final-4-2`。 |
+| [Preview Worksheet 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#pa-logic-structure-1) | 6 | `229001-levin4-structures-preview-subset-examples` | 三个原小段各两目标，包括具体子集和并、两种对照样例及各自包含关系。 |
+| [Preview Worksheet 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#pa-logic-structure-2) | 4 | `229001-levin4-structures-preview-union-claims` | 四项判真假及给定反例；第(3)精确用 `229001-tb-open-05`，第(4)可用 `229001-sol-tb-77` 的格并刻画专用，不代替整组。 |
+| [Preview Worksheet 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#pa-logic-structure-3) | 7 | `229001-levin4-structures-preview-image-calcs` | 计算三个像/并集、再两项并与像，并举例或证明不能给反例。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#rq-logic-structures-injective) | 1 | `229001-levin4-structures-reading-injective` | 单射定义；区分函数的唯一输出条件和集合大小。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#rq-logic-structures-chasing) | 1 | `229001-levin4-structures-reading-chasing` | 逐元素方法的应用选择，说明集合包含起手。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#rq-logic-structures-q) | 0 | 开放提问 | 读者自选疑问，不充作客观题。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#mc-logic-strucutres-first-line-direct) | 1 | `229001-levin4-structures-practice-intersection-direct` | 原锚点拼写保持。等交前提下选任意B元素作自然起手。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#mc-logic-structures-contradiction) | 1 | `229001-levin4-structures-practice-intersection-contradiction` | 反设一交集元不属于A，不误认成反向包含失败。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#parsons-subset-proof-intersection) | 1 | `229001-levin4-structures-practice-intersection-direct` | 保留原题的包含写法（与原1等式条件等价），给四步；同记录但答题目标不同。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#parsons-logic-structures-set-equality) | 1 | `229001-levin4-structures-practice-absorption` | 准确给十步，两次方向声明均计排序卡，末步双包含。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#parsons-logic-structures-function-image) | 1 | `229001-levin4-structures-practice-preimage-inclusion` | 原像关系的六步排序；不加入函数可逆前提。 |
+
+11个客观母位、25个可答目标，另1项自由提问。合计9条新记录（24个目标，Practice #1和#3两原位合一条）和1组真复用（1目标）；Worksheet 内嵌答题栏不重复计独立母位。本批不包含 §1.5 Additional Exercises 12个原编号，已完成的正文示例也不作为新布置。
+
+## Levin 4e §1.5：Additional Exercises 12个原号
+
+Oscar Levin [第4版 Additional 原文](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西补充教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。同版 PDF 的本批在 PDF p.114–115（印页94–95）。这是外部教材参考，不是科大试卷。原题与中文派生保留 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），不适用代码 MIT；独立中文转述、分组与格式为改动，不转载源图或已有解析。
+
+| 原号 | 可答目标 | 对账 | 核对说明 |
+| --- | ---: | --- | --- |
+| [1](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-2) | 2 | `229001-sol-tb-77` | 精确专用已证的格刻画 $a\vee b=b\iff a\le b$：普通包含的幂集格里，并就是最小上界（同时包含两集的最小集合）。同节首包 Worksheet #2 的(2)(3)(4)也给普通包含的两个方向。 |
+| [2](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-3) | 2 | `229001-sol-tb-77` | 精确专用同一格刻画：改用逆包含次序，此时交为并算子。取 $a=B,b=A$，于是 $a\preccurlyeq b\iff B\supseteq A$，$a\vee b=b\iff B\cap A=A$；两个方向均由旧证。 |
+| [3](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-4) | 1 | `229001-levin4-structures-add-03-04` | 任取原两集的元素，分别进并再进第三集；与第4原号合组但独立答。 |
+| [4](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-5) | 1 | `229001-levin4-structures-add-03-04` | 同一结论的反方向，按元素来自并的哪一支分别处理；仍保第4原锚。 |
+| [5](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-6) | 1 | `229001-sol-tb-04` | 整复旧充要题中的至少这一方向。旧显示的多余等号不引用：若 $A\setminus B=A$，则 $A\cap B=(A\setminus B)\cap B=\varnothing$，末步直接由差集定义。 |
+| [6](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-7) | 1 | `229001-levin4-structures-add-06` | 相等的两个差集交为空，均为空后用双包含。 |
+| [7](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-8) | 2 | `229001-levin4-structures-add-07` | 交集的像只需一个共同见证；另给严格常值例。 |
+| [8](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-9) | 3 | `229001-levin4-structures-add-08` | 像和并的两个包含各证，再得平等。 |
+| [9](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#ex-inv-image) | 7 | `229001-levin4-structures-add-09` | 平方原像三计算，加两种像/原像复合包含及两严格例；保特锚 ex-inv-image。 |
+| [10](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-11) | 1 | `229001-levin4-structures-add-10` | 用任意X,Y中逐元素的原像资格等价证交；不能只链旧测度题把公式当已知。 |
+| [11](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-12) | 1 | `229001-levin4-structures-add-11` | 用任意X,Y中逐元素的原像资格等价证并；不是像的并。 |
+| [12](https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html#exercises-logic-structures-13) | 4 | `229001-levin4-structures-add-12` | 依次整除、实序、垂直、相似，分别证明或反例。 |
+
+12个原编号共26个目标，其中3原号精确复用、涵盖5个目标；其余9原号的21个目标以8条新记录完整作答（第3、第4各自的证明保留在同一条）。结合上一批，本节明确题位已分开对账；自由提问与正文已解示例不另计，不宣称其他章节或全书无缺。
+
+## Levin 4e §1.2 Implications：Preview 与 Reading
+
+Oscar Levin [第4版 §1.2 Implications](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西补充教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。这是教材数学参考，非科大试卷。原题与中文派生材料按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享）；非代码 MIT。数学独立改述、题目合组与排版为修改，不转载源图、原题措辞或互动组件。
+
+| 原位 | 对账 | 核对说明 |
+| --- | --- | --- |
+| [Preview · Investigate](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#subsec-introduction-2) | `229001-levin4-implications-preview-dessert` | 原约定允许吃完却不给；同一场景的议论和逻辑结论均答。 |
+| [Preview 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#pa-sec-logic-implications-tommy) | `229001-levin4-implications-preview-dessert` | 四个改写，仅第2项等价。末项原网页反馈的否定说法不沿用，独立给正确否定。 |
+| [Preview 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#pa-sec-logic-implications-falseimp) | `229001-levin4-rules-preview-03` | 整复完整蕴含真值表：设P为借车、Q为获食物，四种P/Q的 TT/TF/FT/FF 分别 T/F/T/T，唯一选2，即借车而没得到。 |
+| [Preview 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#pa-sec-logic-implications-quant) | `229001-levin4-implications-preview-quantified` | 三个代入、全称和反例存在，共五项，前4真。 |
+| [Preview 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#pa-sec-logic-implications-equiv) | `229001-levin4-implications-preview-movie-necessity` | 五个自然语言改写选2/3/5，分别解释。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#rq-logic-implications-rephrase) | `229001-levin4-implications-reading-stipulated-premise` | 以题设分类蕴含为前提，选四项中的1/3/4，不扩大作经验论断。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#rq-logic-implications-false-converse) | `229001-levin4-proofs-add-04` | 整复现有完整语言例：任一偶整数的8倍为偶是直接式；反过来不成立，因为1的8倍为偶而1不是偶数。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#rq-logic-implications-q) | 开放提问 | 请读者写自己仍存的疑问，无统一数学答案。 |
+
+旧标说明：`229001-levin4-rules-01` 对应[实际原锚](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-imp)；`229001-levin4-rules-02` 对应[实际原锚](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt-false)；`229001-levin4-rules-03` 对应[实际原锚](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#ww-prop-tt2)。三条旧引文将小节印作 §1.2，但原 URL、题式和作者实际小节均为 §1.3 Rules of Logic；只在本账标记，不重写旧题或原出处字段，也不计为当前 §1.2 的已覆盖题。
+
+本批7个客观原提示另1项自由提问：4条新记录（相同甜点场景的2原位在同一记录分答）、2个原位整复。按每选项分别核对的口径，一共有24项客观判断或回答（1+4+4+5+5+4+1），不是24道独立题。Practice 与 Additional 原题另批，故不宣称整节已覆盖。
+
+## Levin 4e §1.2 Implications：Practice 与 Additional
+
+Oscar Levin [第4版 §1.2 Implications](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西补充教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。本批是教材练习，非科大试卷。原题与中文派生材料按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），非代码 MIT。独立中文转述和编排为修改，不搬原图、控件或教材解析。
+
+| 原练习 | 可答目标 | 对账 | 核对说明 |
+| --- | ---: | --- | --- |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ww-statements-shape-color) | 5 | `229001-levin4-implications-practice-01` | 五项真值依次不定、不定、假、真、真；每个图形只有一色是第三项所需条件。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ww-statements-shape-color-f-conv) | 4 | `229001-levin4-implications-practice-02` | 四项假、真、真、假。原公开 WeBWorK 键也确认第三项是双假双条件故为真；不沿误读。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ww-statements-conv-cont) | 6 | `229001-levin4-implications-practice-03` | 六项分类区别句法与语义：第1项在句法不属两要求之一，但逻辑上与逆命题等价。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ww-statements-rephrase) | 5 | `229001-levin4-implications-practice-04` | 只判断方向，不试图证实题设谓词。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ww-statements-rephrase2) | 5 | `229001-levin4-implications-practice-05` | 原五句按方向分类，不把仅当倒读。 |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ex-logic-implications-2) | 4 | `229001-levin4-implications-additional-01` | 保留四式及量词次序，按原只翻译。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ex-logic-implications-3) | 5 | `229001-levin4-implications-additional-02` | 原五个子问逐一答，区分不同信息量。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ex-logic-implications-4) | 7 | `229001-levin4-implications-additional-03` | 七句逐一忠实方向，只做翻译不把其中必要条件当真实建议。 |
+| [Additional 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ex-logic-implications-5) | 2 | `229001-levin4-implications-additional-04` | 原文请尽量改写，给两个方向各五种；语言只指许可，无因果主张。 |
+| [Additional 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ex-logic-implications-6) | 1 | `229001-levin4-implications-additional-05` | 旧 `229001-levin4-review-05`(5)只处理命题变换。本条点态必要、充分两向并给连续但不可导反例。 |
+| [Additional 6](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html#ex-logic-implications-7) | 5 | `229001-levin4-implications-additional-06` | 第(1)(2)与 `229001-levin4-review-05`(4)可精确复核；`229001-levin4-proofs-add-11`只作三种证明骨架。10代入、8反驳逆命题及集合关系均新。 |
+
+Practice 5原号25个选项判断，Additional 6原号24个编号或主任务，合计11原号49个目标，均保留新记录；前条中的部分复用不算整题重复。第4附加题按正/逆两个原主任务计，多种改写均保留。结合前一批，§1.2 四处明确题目均已对账，自由提问单列；不宣称整章或全书完成。
+
+## Levin 4e §1.1 Mathematical Statements：Preview 与 Reading
+
+Oscar Levin [第4版 §1.1 原文](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html)与[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)，[也西补充参考索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。原题和中文派生保留 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），不是科大试卷，也不是代码 MIT。中文独立重述、合题和改排为改动；不搬原图、互动控件或教材答案。
+
+| 原位 | 可答目标 | 对账 | 核对说明 |
+| --- | ---: | --- | --- |
+| [Preview · Investigate](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#sec_logic-statements-3-2) | 1 | `229001-levin4-statements-preview-bridge` | 三位 T/F/T，逐条回验。旧两人关系谜或四人视线谜的命题条件不同，不做整复。 |
+| [Preview · Try it 1.1.2](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#ip_sec_logic-statements) | 1 | `229001-levin4-statements-preview-bridge` | 假设1号说谎，2号和3号为真话者恰两位，使1号话反而为真。 |
+| [Preview Worksheet 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#pa-logic-statements-vs-sentences) | 5 | `229001-levin4-statements-preview-statement-vs-sentence` | 只选3、5，分别是正确和错误但均为命题的断言。 |
+| [Preview Worksheet 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#pa-logic-statements-tf-and) | 4 | `229001-levin4-statements-preview-and` | 选1、4；第四按同一评价者，拒绝混合场景和“半真”。 |
+| [Preview Worksheet 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#pa-logic-statements-tf-if-then) | 4 | `229001-levin4-statements-preview-if-counterexample` | 选四项中的2；只用分类与全称反例的逻辑，不评真实影片。 |
+| [Preview Worksheet 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#pa-logic-statement-tf-or-all) | 4 | `229001-levin4-statements-preview-bridge` | 同桥谜第3号话的四个理由；仅1成立，三个源位置合一条。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rq-logic-statements-connective-type) | 4 | `229001-levin4-statements-reading-connectives` | 原四公式与合取、蕴含、析取、否定配对。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rq-logic-statements-free-vars) | 4 | `229001-levin4-statements-reading-free-variable` | 选四项中的2、3，区分自由变元、全称闭包及代10/5。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rq-logic-statements-q) | 0 | 开放提问 | 读者提交自己的疑问，没有统一客观解。 |
+
+8个客观原位、27个可答问题或逐选项判断；1项开放意见另外注明，不计数学题。桥上三位守卫的3个原位完整同条，余每原位独立记录，故一共6条新记录。Practice 和 Additional 尚不在本批。
+
+## Levin 4e §1.1 Mathematical Statements：Practice 与 Additional
+
+Oscar Levin [第4版 §1.1 原文](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西补充教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)；本批为教材练习，不是科大试卷。数学原题与中文派生部分按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），非代码 MIT。独立中文改写、部分示例替换及排版为改动；歌曲中的原句不引用、不翻译、不转载，互动控件、源图和教材解析也未搬入。
+
+| 原位 | 可答目标 | 对账 | 核对说明 |
+| --- | ---: | --- | --- |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#ww-statements-classify) | 3 | `229001-levin4-statements-practice-01` | 用新造句分别模拟合取、单一断言及命令；原歌词未复制或翻译。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#ww-statements-classify-type) | 5 | `229001-levin4-statements-practice-02` | 按原命题逻辑外层标签，给量化句的单一断言分类并明确严格一阶语法下非原子；原来源实例不复制。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#ww-statements-favnum) | 6 | `229001-levin4-statements-practice-03` | 保留六个具体代入，不假称知道个人偏好。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rs-statements-quant-translate) | 4 | `229001-levin4-rules-add-13`（整复） | 按同一人/时刻论域及谓词重命名，依次为 $\exists x\forall y$、$\forall x\exists y$、$\forall y\exists x$、$\exists y\forall x$，四配对为旧实解的完整前段。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rs-statements-quant-neg) | 4 | `229001-levin4-statements-practice-05` | 原单选正确为第1，四个备选的不同量词作用均独立核对。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rs-statements-quant-interpretation) | 5 | `229001-levin4-statements-practice-06` | 原第五选项说明逻辑非等价（有一个解释分离），不是任意解释都必一真一假。 |
+| [Practice 7](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#ww-statements-quant1) | 3 | `229001-levin4-statements-practice-07` | 样本点为假只直接否定全称；`229001-levin4-proofs-add-01` 的一般判据可参考，指定代入与额外全域奇性另算。 |
+| [Practice 8](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#ww-statements-quant2) | 3 | `229001-levin4-statements-practice-08` | 样本点为真只直接建立存在；一般判据同前，给指定输入及额外反例。 |
+| [Practice 9](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#rs-statements-quant-free-variables) | 4 | `229001-levin4-statements-practice-09` | 原四选中正确3、4；保留两个绑定作用域。 |
+| [Practice 10](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#ww-statements-binary-pred) | 4 | `229001-levin4-statements-practice-10` | 原四行按x行y列，分别核F/T/T/F，纯数学数据无原图。 |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#exercises_intro-statements-2) | 6 | `229001-levin4-statements-additional-01` | 末段的两个不同事实分成两个可答目标。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#exercises_intro-statements-3) | 5 | `229001-levin4-statements-additional-02` | 五个符号任务，区分互斥与由否定析取得到的其他奇偶公式。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html#exercises_intro-statements-4) | 3 | `229001-levin4-statements-additional-03` | 三组各保按相同式子的真假论域和说明，(c)用闭区间。 |
+
+Practice 10原号、41个逐选项或原问目标（第5虽为单选，四个备选逻辑都逐项核对），Additional 3原号、14个目标（第三题有3组真假论域，每组两例），合计13原号55个目标。12新记录覆盖51项，1组旧解完整复用涵盖4项。结合前一批，§1.1 的上述明确题位齐全；开放意见单列，只对这版原题范围说完成，不把教材他章或仓库全来源标为齐。
+
+## Levin 4e §2.1 Problems and Definitions：Preview 与 Reading
+
+Oscar Levin [第4版 §2.1 原文](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西补充教材索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。本批是教材参考，非科大真题。原题与中文派生按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），不适用代码 MIT；独立数学边表、中文转述、合题及排版为改动，不转载原图、原解析或交互控件。
+
+| 原位 | 图或问题目标 | 对账 | 对账说明 |
+| --- | ---: | --- | --- |
+| [Preview · Investigate](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#subsec-gt-intro-preview-2) | 1 | `229001-levin4-graph21-preview-bridges` | 四点、七桥，以独立边表保留平行桥。四个奇点使路线不可能。`011040-sakura-ch6-01`仅供同奇度方法（Herschel图不是本桥图）。 |
+| [Preview Worksheet 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#pa-gt-intro-1) | 8 | `229001-levin4-graph21-preview-four-graphs` | 四图各给点数、边数；全部图数据只用重新表示的邻接关系。 |
+| [Preview Worksheet 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#pa-gt-intro-2) | 4 | `229001-levin4-graph21-preview-four-graphs` | 四个降序度列，有重数。 |
+| [Preview Worksheet 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#pa-gt-intro-3) | 12 | `229001-levin4-graph21-preview-four-graphs` | 针对四图各核连通、含圈、删到生成树，附生成树构造。 |
+| [Preview Worksheet 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#pa-gt-intro-4) | 4 | `229001-levin4-graph21-preview-four-graphs` | 两个六圈加弦与路径显平面；Petersen 由围长、面长与Euler矛盾，不能只说图上有交叉。 |
+| [Preview Worksheet 5](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#pa-gt-intro-5) | 4 | `229001-levin4-graph21-preview-four-graphs` | 四图色数及上下界；Petersen 色数的一个旧表法可见 `011040-lecture-7-petersen-color`，只局部同题，本组另给外圈内星的显式染色。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#rq-gt-intro-same) | 1 | `229001-levin4-graph21-reading-graph-same` | 两个连通非同构例，同样5点6边，用有无三角形区分；另明确固定标签与同构的计数区别。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#ww-rq-gt-intro-edgecount) | 1 | `011040-cs-2019f-final-4-2`（整复） | 实旧题完整证明每条边贡献两次度；代入10点、每点度4，边数为10×4÷2=20。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#rq-gt-intro-q) | 0 | 开放提问 | 询问读者仍有何疑问，没有固定答案。 |
+
+[正文同构的一笔画问句](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#subsec-gt-intro-preview-4)与[紧接的等价说明](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#subsec-gt-intro-preview-6)均映到同一七桥题，不另计。五道预习共用的[四图数据](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#PA-gt-intro-2)改用独立邻接关系，不复制原矢量图。
+
+合计8个客观原位、35个按图或原问检查的目标；重复的“以上皆无”作为选择控件不另算一个图。另1项自由提问。3条新记录和1处完整旧解专用，Worksheet五原号同用图数据而各自完整作答。Practice 与 Additional 另批。
+
+## Levin 4e §2.1 Problems and Definitions：Practice 五个原号
+
+Oscar Levin [第4版 §2.1 Practice](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#practice_gt-intro)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西参考索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。本批不是科大真题。原题与派生严格按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、同方式共享），非代码 MIT。图中数学边与孤点改记为独立的数据表；不带原图、模板或种子代码。
+
+| 原号 | 目标数 | 对账 | 核对说明 |
+| ---: | ---: | --- | --- |
+| [1](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#ww-gt-isom-mc) | 2 | `229001-levin4-graph21-practice-01` | 将本题四图重新记顶点和边，保留孤点；选择A，并按原定A到F的顺序写出映射。下面所有候选都排查；绘图交叉非顶点。 |
+| [2](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#ww-gt-isomorphic) | 1 | `229001-levin4-graph21-practice-02` | 4图全比对，只有A与B同构，给逐边检验的双射；其他用边数、三角形区分。 |
+| [3](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#ww-gt-degree-sum) | 3 | `011040-cs-2019f-final-4-2`（整复） | 实旧证明建立 $\sum d(v)=2|E|$；三式依次为 $|E|=7\cdot4/2=14$、$8k=40$ 得 $k=5$、$4v=32$ 得 $v=8$。 |
+| [4](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#ww-gt-degseq) | 1 | `011040-cs-2019f-final-4-2`（整复） | 现有握手引理完整专用：度和 $5\cdot8+4\cdot7=68$，故边数34。若复核存在性，取 $K_9$ 删除两条不相交边即可。 |
+| [5](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#ww-gt-subgraph) | 4 | `229001-levin4-graph21-practice-05` | 四项最大值6、7、1、3；原定义P_n有n条边，诱导子图不能任意去边。 |
+
+五个原号、11个可答目标。两组图的八张原图只用于复核题设，数学边表及答案已完整，原图数不等于题数。新增3条（7个目标），完整复用2组（4个目标）。本批不含 §2.1 Additional。
+
+## Levin 4e §2.1 Problems and Definitions：Additional 第1–8号
+
+Oscar Levin [第4版 §2.1 Additional](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及[也西补充来源](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。本批是教材题，非科大试卷。原题与中文派生按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（署名、非商业、相同方式共享），非代码 MIT。所有图仅写为数学关系与独立标签，未引原图、素材或交互程序。
+
+| 原号 | 目标 | 对账 | 说明 |
+| ---: | ---: | --- | --- |
+| [1](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-2) | 2 | `229001-levin4-graph21-add-01` | 同时保留计数45及完全图数学模型。 |
+| [2](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-3) | 2 | `229001-levin4-graph21-add-02` | 两友构造五圈，三友奇度和不可能；后者使用旧握手结论只局部。 |
+| [3](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-4) | 2 | `229001-levin4-graph21-reading-graph-same`（整复） | 整复已发阅读的两个不同构见证：$K_{2,3}$ 与五圈加弦均5点6边、度序列同为 $(3,3,2,2,2)$，有无三角形不同。原举 $(1,2,2,3,4)$ 为示例而非限制；若强行固定这个度序列，度4点是全邻点，删去它余点度为 $(0,1,1,2)$ 只可能是一孤点和三点路，故此固定例反而唯一。 |
+| [4](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-5) | 3 | `229001-levin4-graph21-add-04` | 两数学边表同标签不同边而同构，给逐边映射。 |
+| [5](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-6) | 3 | `229001-levin4-graph21-add-05` | 检验给定失败映射、另求正确映射、第三图不相同构，三问均保。 |
+| [6](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-7) | 3 | `229001-levin4-graph21-add-06` | 简单图K10、二部K5,5、任意10点树，分别给上界及达成。第(1)项同本批第1题的完全图计数，第(3)项可专用 `011040-eng-source-2-05` 的森林边数式(分量数取1)；二部上界与取等另证。 |
+| [7](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-8) | 4 | `229001-levin4-graph21-add-07` | 四图依次按K2,3、C6、C7及K1,8的独立构造核实，指出交叉不是额外顶点。 |
+| [8](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-9) | 1 | `229001-hw7-07`（整复） | 整复二部图无奇圈的必要性，用旧题的沿圈每步换部证明奇 $n$ 不行；对该特殊图说明充分性：偶 $n$ 沿 $C_n$ 交替分部，闭合边也跨部，故恰偶 $n$。这里不依赖旧详解中未特指共前缀的最短路拼接。 |
+
+本批第1–8号共20个数学目标；6条新记录涵盖17目标，两整复涵盖3目标。第3号的图例与度例在账明确，未重录同一见证；第9–16号尚不在本批。
+
+## Levin 4e §2.1 Problems and Definitions：Additional 第9–16号
+
+Oscar Levin [第4版原题](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西教材参考索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。教材题非科大真题。中文派生按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，即署名、非商业、相同方式共享，不适用代码 MIT；边表、数学关系和中文表述为独立改动，无原图、源解、版式或互动控件。
+
+| 原号 | 明确目标数 | 对账 | 说明 |
+| ---: | ---: | --- | --- |
+| [9](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-10) | 4 | `229001-levin4-graph21-add-09` | 四组条件和例/反例齐；第(4)只可用已发Additional#2的奇数度和推论，不复整条。 |
+| [10](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-11) | 4 | `229001-levin4-graph21-add-10` | 四真假和反例/证明齐；第(2)与此前 Practice#5 的完全图诱导结构有关，原组合非复。 |
+| [11](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-12) | 14 | `229001-levin4-graph21-add-11` | 按原五段解答，四组邻域、四个极值、两个全邻判断、两个孤点判断、两个集合定义，全保。 |
+| [12](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-13) | 3 | `229001-levin4-graph21-add-12` | 三个关系，给完全确定图的点边规则或不能为简单图的反例，无图复制。 |
+| [13](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-14) | 2 | `229001-levin4-graph21-add-13` | 两个尖锐边阈值、极端构造与小n边界；不只给充分上界。 |
+| [14](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-15) | 1 | `229001-sol-tb-33`（整复） | 整复旧真解：简单图的度位于0到n−1，而有孤点时不可能有度n−1的点；至少缺一档，抽屉原理给两个同度点。 |
+| [15](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exr-degree1handshake) | 1 | `011040-eng-source-2-05`、`011040-sakura-ch2-02`（整复） | 整复两个已证明的目标：第一条中的等号刻画 $m=n-c$，取连通分量数 $c=1$ 得图为树；第二条实证非平凡树至少两叶，故有1度点。也可直接用本题提示：总度 $2(n-1)<2n$ 迫有点度至多1，而连通且 $n>1$ 排除度0。 |
+| [16](https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html#exercises_gt-intro-17) | 3 | `229001-levin4-graph21-add-16` | 原九幅图分别改记为数学边表或相同的组合结构；另有原最后两个点边集。无标签同构、固定标签相等以及两最终点边集的关系分清。 |
+
+第9–16号八个原号、32个按指定输出或判定计的目标，新增6条覆盖30项，2原号完整复用。结合前批，§2.1 Additional 16个原号齐，§2.1 其他三块明确数学题亦另有对账；个人疑问只单列，不宣称整章或全书齐。
+
+## Levin 4e §2.2 Trees：Preview 与 Reading
+
+Oscar Levin [作者第4版网页](https://discrete.openmathbooks.org/dmoi4/sec_trees.html)、[同版原PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)、[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与[也西补充来源](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)。也西固定条目 openbook-229001-levin-dmoi4 指此PDF，2,401,424字节、SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，作者同一 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可；本批范围内网页与PDF明确练习的数学条件一致。独立中文改述、图的邻接数据表达及排版为改动，非代码MIT、非科大试卷；不付原图、控件或原有解析。
+
+| 原位 | 可答目标 | 对账 | 对账说明 |
+| --- | ---: | --- | --- |
+| [Preview · Investigate](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#sec_trees-3-2) | 3 | `229001-levin4-graph22-preview-two-extrema` | PDF p.137（印页117）的原7点图仅改成邻接数据；两种具体生成树构造、6边两个最优性、一般不是巧合均答。 |
+| [Preview Worksheet 1](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#pa-gt-trees-1) | 4 | `011040-eng-source-2-05`（整复） | PDF p.138–139（印页118–119）四个原填答为7、是树、7、是树。旧解的森林边数式及连通极小等号证完全适用；可取8点路径作为两次构造。连通至少7边，等号恰树；无圈最多7边，等号时分量必为1，所以两构造所得都是树。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#rq-gt-tree-facts) | 4 | `229001-levin4-graph22-reading-tree-facts` | PDF p.145（印页125）。前3项分别证唯一路、删边断开、添边成圈；恰两个叶子的说法用10点星反证。删边断开可精确用 `210037-archive-final-iv-05` 作为子证，整组仍独立作答。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#rs-rq-gt-trees-edgecount) | 1 | `011040-eng-source-2-05`（整复） | PDF p.145（印页125）。树是单一连通分量的森林，现有已证公式 $m=n-c$ 代20点、$c=1$ 得19。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#rq-gt-trees-q) | 0 | 开放提问 | 可自选仍有疑问的内容，无客观统一答句。 |
+
+正文随文检查另记：[7点的树能否有7或5条边](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#sec_trees-4-14)两者都不行，`011040-eng-source-2-05`专用给 $7-1=6$；[同父兄弟为何不相邻](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#subsec-rooted-trees-8) 因若相邻就与共同父点成三角圈，也可用 `229001-tb-open-13` 的根距奇偶证明：它们同层，邻点必异层奇偶。这是正文确认，不冒作新正式组。
+
+本批4个客观正式原位、12数学目标（2新记录7目标、2精确旧复5目标），另1项自由提问和上列随文核对，均不增正式题数。Practice、Additional 另批；不把此时网页与PDF一致推广到随后可能不同的练习。
+
+## Levin 4e §2.2 Trees：Practice 五原号，网页及PDF变体
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_trees.html)，并与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=145) p.145–146（印页125–126）核对。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 与网页相同。只解网页实际显示的题项及固定PDF印出的对应变体，不搜索或枚举随机题库。独立中文数学转述、解法和编排为改动，非代码MIT、非科大试卷；不复制题库代码、控件或答案模板。
+
+| 作者原号（网页锚） | 两版可答目标 | 对账 | 网页 / PDF 各自答案 |
+| --- | ---: | --- | --- |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ww-gt-treeTF) | 10 | `229001-levin4-graph22-practice-tree-claims` | 网页判断依次为真、真、假、真、假；PDF 判断依次为真、假、假、假、真。PDF第一项单独可用 `229001-tb-open-13` 的根距奇偶证明；其余分别按对应条件作答。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ww-gt-forest-components) | 2 | `011040-eng-source-2-05`（两版整复） | 森林有 $c=n-m$ 个分量。网页 $(n,m)=(50,44)$，得6；PDF $(30,21)$，得9。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ww-gt-spanning-tree) | 4 | `011040-eng-source-2-05`（两版整复） | 每棵生成树保留 $n-1$ 条边，故同一图不论选哪棵，最少和最多删除数都为 $m-(n-1)$。网页 $(12,17)$，两空均6；PDF $(22,29)$，两空均8。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ww-gt-tree-avgdeg) | 2 | `011040-eng-source-2-05`、`011040-cs-2019f-final-4-2`（合用，两版整复） | 单一树有 $n-1$ 条边，度和是 $2(n-1)$，两版都由给定平均度反推顶点数：网页 $2-2/n=1.96$，$n=50$；PDF $2-2/n=1.992$，$n=250$。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ww-gt-tree-degree-seq) | 4 | `011040-sakura-ch2-02`（两版整复） | 固定四个非叶度数 $d_i$，已证叶数 $2+\sum_i(d_i-2)$，故每版最少和最多相同。网页 $(10,7,4,2)$ 得17；PDF $(8,6,5,3)$ 得16。分别按所列顺序排成四点路径，给四点各接 $(9,5,2,1)$ 或 $(7,4,3,2)$ 个新叶即实际达到；也见 `011040-sakura-ch2-08` 的一般树度数构造。 |
+
+本批5个正式原号，两版一共22个可答目标；1新记录（两版共10目标）加4整复（两版共12目标）。同号的两种题项或数字不增原号，仍各自给解。Additional Exercises另批。
+
+## Levin 4e §2.2 Trees：Additional Exercises 1–9
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_trees.html)及[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=146) p.146–147（印页126–127）此九个原号的客观数学条件及方法相同；网页另有部分提示，不增题。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文数学转述、解法和编排为改动，不分发原文或组件；非代码MIT、非科大试卷。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-2) | 4 | `229001-levin4-graph22-add-01` | 四个边集依次给圈、路径、星、不连通图，分别判否、是、是、否。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ex-tree-deg-seq) | 4 | `229001-levin4-graph22-add-02` | 区分题给度序列的所有实现与可选实现；依次必是、不可能、有时是、不可能。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-4) | 4 | `229001-levin4-graph22-add-03` | 依次不可能、有时是、不可能、必是；旧 `011040-sakura-ch2-08` 只涵盖树的度数能否实现，不代替判断有无非树实现。 |
+| [Additional 4](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-5) | 1 | `229001-levin4-graph22-practice-tree-claims`（网页版第5项整复） | 同一条件 $v=e+1$ 并不保证是树；原解已构造三角形与孤点，4点3边但有圈且不连通。 |
+| [Additional 5](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-6) | 1 | `011040-eng-source-2-05`（整复） | 沿旧解的生成树下界作反证：若连通，生成树需 $v-1$ 条边，所以 $e\ge v-1$；与给出的 $v>e+1$ 矛盾。 |
+| [Additional 6](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-7) | 1 | `011040-eng-source-2-05`（整复） | 有圈。若此连通图无圈，则是单一分量的森林，旧等式给 $e=v-1$，与 $e>v-1$ 不合。 |
+| [Additional 7](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#ex-forest) | 3 | `011040-eng-source-2-05`（整复） | 无圈图的每个连通分量均为树；有 $m$ 个分量、共 $v$ 点时边数为 $v-m$；按作者非空顶点集的定义 $m\ge1$，边数若大于 $v-1$ 则不可能为森林，必含圈。此问不需要连通。若另准零顶点空图，则 $v=e=0$ 是字面上的反例；这并非教材定义（§2.1 Definition 2.1.2）所允许的图。 |
+| [Additional 8](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-9) | 2 | `229001-levin4-graph22-add-08` | 两方向指定逆否，分别截取相异路径的首个分合、使用圈上边与余路。旧 `229001-levin4-graph22-reading-tree-facts` 仅覆盖树内唯一路这个相关方向。 |
+| [Additional 9](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-10) | 1 | `229001-levin4-graph22-add-09` | 保留题目要求的顶点数最小反例、删叶后复染。旧 `229001-tb-open-13` 用根距奇偶证同结论，但不替代指定证明法。 |
+
+本批9个正式原号、21个可答目标；5新（15目标）加4整复（6目标）。作者网页及固定PDF的相同原号只计一次。Additional 10–16 不混入。
+
+## Levin 4e §2.2 Trees：Additional Exercises 10–16
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_trees.html)及[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=147) p.147–148（印页127–128）此七个原号的客观数学条件及方法相同；网页另有部分提示，不增题。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文数学转述、解法和编排为改动，不分发原文或组件；非代码MIT、非科大试卷。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 10](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-11) | 4 | `229001-levin4-graph22-add-10` | 按四个原列小题，逐点列有根关系、核换根时孩子数和孙辈数、给非根点通式和另一树例；原图只独立记边。 |
+| [Additional 11](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-12) | 1 | `229001-levin4-graph22-add-11` | 两祖先在根到共同后代的同一路上，按先后即得；采用作者包含自身的后代定义。 |
+| [Additional 12](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-13) | 3 | `229001-levin4-graph22-add-12` | 同一四点完全图给路径与星两个反例；边数相同是 `011040-eng-source-2-05` 的树边数特用，但不能覆盖另两问。 |
+| [Additional 13](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-14) | 3 | `229001-levin4-graph22-add-13` | 边表重述原图，左三选乘右八选找全24棵，并给六个同构类的证明、边集见证及分组计数。 |
+| [Additional 14](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-15) | 1 | `229001-exam-2023f-f-05`（整复） | 取七边的简单圈 $C_7$，是旧证的唯一圈情形；从唯一圈删任一条边仍连通无圈，得到7个互异生成树。反过来，任何生成树须有6条边，故恰好遗漏这7边之一，无其他。 |
+| [Additional 15](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-16) | 1 | `229001-levin4-graph22-add-15` | 用任一额外边把原图的一棵生成树扩成单圈子图，沿圈至少有三种删边结果；旧 `229001-exam-2023f-f-05` 只给单圈工具，不代替在任意非树连通图中的构造。 |
+| [Additional 16](https://discrete.openmathbooks.org/dmoi4/sec_trees.html#exercises_gt-trees-17) | 2 | `229001-levin4-graph22-add-16` | 连通口径下，必选边当且仅当桥；圈图无桥，三角形接一叶恰一桥。若原图非连通则无生成树，不能混淆这一定义所指的实际存在。 |
+
+本批7个正式原号、15个可答目标；6新（14目标）加1整复（1目标）。作者网页与固定PDF的相同原号只计一次。结合此前覆盖的 Preview、客观 Reading、双版本 Practice、Additional 1–9，本节正式可答范围至此核齐：25个原号、70个核对目标，其中14新记录、11完整复用（Practice同号两版的客观选项各解，原号只算一次；个人开放提问和正文随文检查另列）。这不是全书覆盖。
+
+## Levin 4e §2.3 Planar Graphs：Preview 与 Reading
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html)及[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=149)，Preview Investigate 在PDF p.149（印页129），Worksheet 在p.150–151（印页130–131），Reading在p.157（印页137），本批数学内容一致。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、作图方法、计算与排版为改动；非代码MIT、非科大试卷，不附原图、互动代码或解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Preview · Investigate](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#sec_gt-planar-3-2) | 2 | `229001-levin4-graph23-preview-same-v-e-f` | 原两问分别给同量不同构构造，以及固定顶点边数时的连通不可能和不连通例。`229001-levin4-graph21-add-09`（1）的四点路径、三叶星是第一问的两个旧构造；平面嵌入与面数仍按此处答。 |
+| [Preview Worksheet 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#pa-gt-planar-1) | 3 | `229001-levin4-graph23-preview-worksheet`（1） | 三阶段按原五点条件作无交叉构造，计数 $(5,5,2),(5,6,3),(6,7,3)$。 |
+| [Preview Worksheet 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#pa-gt-planar-2) | 3 | `229001-levin4-graph23-preview-worksheet`（2） | 三个至少六点的连通平面例子，每个实际画法和顶点、边、面计数都给出。 |
+| [Preview Worksheet 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#pa-gt-planar-3) | 3 | `229001-levin4-graph23-preview-worksheet`（3） | 两种扩展各自的三元增量及不变量 $v-e+f=2$；`229001-hw7-14` 的连通欧拉式是局部已解，本条另给嵌入操作与独立生成树论证。 |
+| [Preview Worksheet 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#pa-gt-planar-4) | 2 | `011186-tb-12`（1）、`229001-hw7-14`（连通情形，合用整复） | 三维立方体 $k$ 维面数 $\binom3k2^{3-k}$，代 $k=0,1,2$ 依次得 $8,12,6$。将一个方形面作为外部面，平面嵌入连通，$8-12+6=2$，符合上题猜测。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#rq-gt-planar-cross) | 1 | `011040-cs-2022f-final-9-3`（整复） | 旧证明任意四点简单图都是平面图。原图的交叉不是新顶点，从上左、上右、下左、下右再回上左的四条边组成圈；把此环上的四点按这个顺序移到正方形四角，只沿四边画，就直接给出无交叉嵌入。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#rq-gt-planar-euler) | 1 | `229001-levin4-graph23-reading-face-range` | 保留原题未限定连通，可能面数6、7、8、9；给独立固定嵌入森林计数、分量边数上界与四种实现。若另要求连通则仅6。旧`229001-hw7-14`与`229001-exam-2024f-f-16`  只给所用公式或简单图边数界，不替代全值构造。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#rq-gt-planar-q) | 0 | 开放提问 | 读者自选尚有疑问的话题，无客观标准答案。 |
+
+本批7个客观原位、15个数学目标：3新记录（12目标，其中Worksheet 1–3相连合一）与2整复（3目标）。逐阶段与作图任务计目标，非按每个填空控件计，所有顶点/边/面数字仍分别写明。另1个自由提问不计。正文 [Investigate 完全图](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#sec_gt-planar-5-4)、[Investigate 正多面体](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#sec_gt-planar-6-2) 为客观数学提示，留另批；Practice 和 Additional 也不混入。
+
+## Levin 4e §2.3 Planar Graphs：两个正文 Investigate 与双版本 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html)及[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=152)。正文两处 Investigate 分别在PDF p.152（印页132）和p.154（印页134），网页数学同；Practice 网页实显与PDF p.157–158（印页137–138）存在不同的选项或数据，以下逐一给出两版，不穷举随机题库。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、作图方法、计算与排版为改动；非代码MIT、非科大试卷，不附原图、互动代码或原解析。
+
+### 正文明确数学提示（2原位、11目标）
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [正文 Investigate：完全图与完全二部图](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#sec_gt-planar-5-4) | 7 | `229001-levin4-graph23-body-complete-graphs` | 五个顶点/边/面计数组（后面三种的面数只是假设）和两类图各自的完整平面性判据。旧 `011040-cs-2019f-final-1-2` 的 $K_5$ 与 `229001-hw7-15` 的二部图边数界是局部旧工具，不替代本组。 |
+| [正文 Investigate：正多面体](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#sec_gt-planar-6-2) | 4 | `229001-levin4-graph23-body-platonic-counts` | 给出四面体、八面体、十二面体、二十面体各自顶点棱数，证明面边双计数、点边双计数和欧拉关系。 |
+
+### Practice（5原号、两版合计36目标）
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#ww-gt-planar-tf) | 16 | `229001-levin4-graph23-body-complete-graphs`（同批专用） | 按各原显示顺序。网页：$K_{3,6}$ 平面（假）、$K_{2,5}$ 非平面（假）、$K_6$ 非平面（真）、$K_{2,4}$ 平面（真）、$K_{3,10}$ 非平面（真）、$K_{4,5}$ 平面（假）、$K_{2,10}$ 非平面（假）、$K_8$ 非平面（真）。PDF：$K_7$ 平面（假）、$K_6$ 非平面（真）、$K_5$ 平面（假）、$K_{3,3}$ 平面（假）、$K_{4,4}$ 非平面（真）、$K_{4,5}$ 平面（假）、$K_{3,10}$ 非平面（真）、$K_{2,5}$ 非平面（假）。按上栏的 $n\le4$ 或 $\min(m,n)\le2$ 就能逐项判。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#ww-gt-planar-v) | 2 | `229001-hw7-14`（连通版专用，两版整复） | 由 $v=2+e-f$。网页给 $(e,f)=(22,10)$，所以 $v=14$；PDF给 $(15,6)$，所以 $v=11$。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#ww-gt-planar-degrees) | 4 | `011040-cs-2019f-final-4-2`、`229001-hw7-14`（连通版合用，两版整复） | 由 $e=vd/2$，若平面则 $f=2-v+e$。网页是 $v=5,d=2$，所以 $e=5$、$f=2$；PDF是 $v=14,d=4$，所以 $e=28$、$f=16$。两题均把面数置于平面假设下，不误认为给任意这样的图都保证平面。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#ww-gt-planar-proof) | 12 | `229001-exam-2024f-f-16`（连通时面长界）、`011040-cs-2019f-final-1-2`（完全图证明方法，两版整复） | 网页 $K_8$ 的前3空是8、28、假设面数22；PDF $K_{11}$ 的前3空是11、55、假设面数46。两版后两引导空同为每面至少3条边、每边恰两次面边关联；若平面则每边在圈上，确分隔两侧面。最后一空分别 $\lfloor56/3\rfloor=18$ 和 $\lfloor110/3\rfloor=36$，都小于前面的假设面数。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#ww-gt-planar-euler-gen) | 2 | `229001-levin4-graph23-reading-face-range`（一般欧拉式，两版整复） | 网页 $c=4$；可在四个互不相交的小圆盘内各画一条边，$(v,e,f)=(8,4,1)$，再在每个圆盘画一个三角形替代边，得 $(12,12,5)$，两图均得 $v-e+f=5$。PDF $c=7$；同样可画七条彼此分离的边给 $(14,7,1)$，再画七个分离三角形给 $(21,21,8)$，均得8。一般式 $v-e+f=c+1$ 由链接中的固定嵌入生成森林证明，不要求各分量恰好画在别的分量之外。 |
+
+本批7个客观原位、47个目标，正文2新记录（11目标），Practice 5组用已证论证专用并逐项给出两版答案（36目标，其中1组用同批正文解、4组用既有真解）。同号网页/PDF不重复计原号。Practice 5将每版构造与公式作为一项复合任务，两个实例和数值仍分别给出。Additional Exercises 另批。
+
+## Levin 4e §2.3 Planar Graphs：Additional Exercises 1–7
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=158) p.158–159（印页138–139），七个原号数学一致，第7题跨页并明确印有可答附加问。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、证明、嵌入的作图规则和编排为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-2) | 1 | `229001-levin4-graph23-reading-face-range`（整复） | 按已证一般式，若 $v=6,e=10$，则 $f=e-v+c+1=5+c\ge6$，不能是5。这里未假设连通。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-3) | 3 | `229001-levin4-graph23-add-02` | 次数和得10边；删唯一通用顶点确定其余图同构型，以三角面中加点给平面实现，连通欧拉式给6面。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-4) | 1 | `229001-hw7-14`（连通式专用，整复） | 若原7点10边连通图真有平面嵌入，应有 $f=2-7+10=5$，不是4。 |
+| [Additional 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-5) | 1 | `229001-levin4-graph23-add-04` | 网页与固定PDF均只写10个顶点，边数前无单列数值。给存在性充要范围 $9\le e\le24$ 与整区间构造；若将10同时读为边数则十点圈是例子。没有断言范围内每个图都平面。 |
+| [Additional 5](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-6) | 1 | `229001-exam-2023f-f-07`（整复） | 旧证已给连通简单平面图必有度至多5的点，直接排除每点度6。原题的奇数面条件还可由 $e=3v$ 和连通欧拉式推出 $f=2+2v$，为偶数，独立矛盾。 |
+| [Additional 6](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-7) | 1 | `229001-levin4-graph23-add-06` | 12面、11点，球面/凸语境由欧拉及面边双计数得最后一面为五边形；非同一拓扑型另按欧拉特征。旧 `229001-tb-open-14` 只有计面边次数的共同工具且数据不同，不替全组。 |
+| [Additional 7](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-8) | 4 | `229001-levin4-graph23-add-07` | 保留正八面体平面构造和三计数、截角二十面体三计数和可复画的平面嵌入附加问、第三种面配置的顶点度矛盾。旧 `229001-levin4-graph23-body-platonic-counts` 只覆盖八面体计数，不覆盖绘制或余问。 |
+
+本批7个正式原号、12个可答目标；4新（9目标，含第7题截角二十面体可复画嵌入）及3整复（3目标）。网页和作者PDF此段同一原号只计一次。Additional 8–15 留另批。
+
+## Levin 4e §2.3 Planar Graphs：Additional Exercises 8–15
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=159) p.159–160（印页139–140）；第14题题干在p.159，图接p.160，原数学与网页一致。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、证明、边集合和编排为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 8](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-9) | 1 | `229001-levin4-graph23-add-08` | 严格取边数最少的反例；树直接满足，非树可删一条圈边并合两面，保不变量而减少边数。 |
+| [Additional 9](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-10) | 1 | `229001-levin4-graph23-add-09` | 严格取顶点数最少的反例；生成树叶点的所有非树关联边逐次删去，再删去叶点，保不变量而减少顶点。 |
+| [Additional 10](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-11) | 2 | `229001-levin4-graph23-reading-face-range`（整复） | 在固定平面嵌入中取生成森林：有 $v-c$ 边及一面；放回其余 $e-v+c$ 边，各增加一面，故 $v-e+f=c+1$。两个分量给3；$k$ 个分量给 $k+1$。无需把嵌套分量的外面视为同一个。 |
+| [Additional 11](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-12) | 1 | `229001-levin4-graph21-preview-four-graphs` G1 第（4）问（整复） | 实际旧题同一 Petersen 图，已按两个五圈、对应连边证明围长5；假设平面时 $v=10,e=15,f=7$，需要至少35条面边侧却只有30，完整回答。 |
+| [Additional 12](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-13) | 1 | `229001-levin4-graph23-add-12` | 未加 $v\ge3$ 的原句有两个小图反例；另证 $v\ge3$ 时含非连通情形。旧 `229001-exam-2024f-f-16` 的连通面边侧证只局部复用，不替代原句审校。 |
+| [Additional 13](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-14) | 1 | `229001-exam-2023f-f-07`（整复） | 原章节的图有至少一个顶点。任选一个连通分量，真旧证给出其中有度不超过5的顶点；该点在全图的度没有变。 |
+| [Additional 14](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exr-grotzsch-nonplanar) | 1 | `229001-levin4-graph23-add-14` | 第一幅图独立重述为11点20边的边规则，证明围长4及无桥，用假设的11面与40次边侧矛盾。 |
+| [Additional 15](https://discrete.openmathbooks.org/dmoi4/sec_gt-planar.html#exercises_gt-planar-16) | 2 | `229001-levin4-graph23-add-15` | 第二幅图只加五条内圈边，出现三角形，25边时按三边界计数不出矛盾；删内圈边得已证非平面子图。 |
+
+本批8个正式原号、10个可答目标；5新（6目标）及3整复（4目标）。结合此前的 Preview/Reading、两个正文 Investigate、双版本 Practice 与 Additional 1–7，本节29个客观原位、84个题内目标已对账，共14新记录、13组全复用（工作纸三个原位合入一个新记录，双版本Practice不重复计原号）。个人开放提问另列；这不是全书覆盖。
+
+## Levin 4e §2.4 Euler Trails and Circuits：Preview 与 Reading
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=161)。Investigate 在PDF p.161（印页141），六图活动p.162（印页142），有序对p.163（印页143），Reading p.165（印页145）。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、图的边规则与解法为改动；非代码MIT、非科大试卷，不附原图或控件。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Preview Investigate](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#sec_gt-paths-14-2) | 1 | `229001-levin4-graph24-preview-octahedron-spider` | 正八面体跨面取对偶立方体图，八点度3；不是原几何体顶点度4的问题。 |
+| [网页 Worksheet 1 / PDF 无号分类](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#pa-gt-paths-1) | 6 | `229001-levin4-graph24-preview-six-graphs` | 六图分别无、有迹无回路、两者均有、有迹无回路、两者均有、无。四个存在例另外给逐边走法。图容器 `PA-gt-paths-2` 同属本项。 |
+| [网页 Worksheet 2 / PDF Worksheet 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#pa-gt-paths-2) | 7 | `229001-levin4-graph24-preview-six-graphs` | 六个按非增排序的度序列及两版都明确提出的度数奇偶猜想。G5与 `229001-levin4-graph22-preview-two-extrema` 是同一图，旧求生成树，不移作这两问的解；欧拉判据局部可用 `011040-eng-source-6-07`。 |
+| [网页 Worksheet 3 / PDF Worksheet 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#pa-gt-paths-3) | 13 | `229001-levin4-graph24-preview-oriented-incidences` | 有序边对一组、配对填写的六个度数与出现次数行、第(b)的4次、以及末(c)五条选择逐判（仅2、5）。固定PDF保同题句但未列选句，五条具体选项取网页显示；不重复计题号。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#rq-gt-paths-vs-circuits) | 1 | `011040-eng-source-6-07`（整复） | 旧解明确回路为闭合的逐边一次行走，因而必同时是欧拉迹。不可能存在只具回路却无迹的图。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#rq-gt-paths-trees) | 2 | `011040-sakura-ch2-02`、`011040-sakura-ch6-01`、`011040-sakura-ch2-03`、`011040-eng-source-6-07`（合用整复） | 非平凡树至少两片叶，度1皆为奇。若能沿遍每条边，最多两个奇度点，故恰两叶；两片叶的树是路径，沿路径走即充分。非平凡树绝无欧拉回路；若采已证算法的零边约定，单点树有平凡的闭欧拉迹/回路，若要求非零行走则排除这项。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#rq-gt-paths-q) | 0 | 开放提问 | 读者自选仍有疑问的问题，无标准答。 |
+
+正文讲解的七桥例不额外计题：`229001-levin4-graph21-preview-bridges` 已用同一四个地点和七座桥（包括平行边）的边表、四奇点和进出配对，完整回答为何无迹。
+
+本批6个客观原位、30个目标；3新记录27目标（六图分类与度序列保留各原位后合一）、2整复3目标。每个顶点的度数与出现次数按一对计目标而非两个字段；网页/PDF同题原号不重复计。另1个开放反馈，Practice与Additional后续单批。
+
+## Levin 4e §2.4 Euler Trails and Circuits：Practice 网页与印本
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html)和[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=166) 的Practice四个原号。印本 p.166（印页146）为第1–3题，p.167（印页147）为第4题；每个原号两版图或题面表示不同，均分列数据与答案，仅保实际网页定版和纸版，不枚举交互题库其他随机样本。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、数学边表与解答为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 网页原位 | 两版可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#ww-gt-eulertrail) | 2 | `229001-levin4-graph24-practice-01` | 网页17边、奇点 $F,K$；固定PDF 9边、奇点 $d,f$。两版都列出完整顶点经过次序并核实边只用一次。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#ww-gt-eulercirc) | 8 | `229001-levin4-graph24-practice-02` | 网页 B/D 有回路，A/C 无；印本仅(b)有，且列出该13边回路。印本(a)(b)(c)均含 $bc,cg,ge,eb$ 四边，故 $g$ 不孤立；实际边数分别12、13、12。欧拉闭迹按逐边定义只要求有边顶点同一分量，若存在真正的孤点不改该条件。作者连通图定理可在有边支撑上使用。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#ww-gt-iseuler) | 14 | `229001-levin4-graph24-practice-03` | 网页 A两者都有、B两者皆无、C有迹无回路、D两者皆无；印本三种表示分别有迹无回路、两者均有、均无。每张图分别判断迹与回路；检验边支撑连通与奇度。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#ww-gt-addforeuler) | 4 | `229001-levin4-graph24-practice-04` | 网页原图已经有开放欧拉迹，仍依原任务加一条不同的边，取 $ST$ 并写新迹；印本原有四奇点，取新边 $be$ 把奇点降为两个后给新迹。两版均不是加重边。 |
+
+欧拉判据和构造算法已在 `011040-eng-source-6-07` 证得；本批四组需对各版的不同实际输入求走法、判断或改图，非相同原题整复。PDF第2题明确要求对选中的图找回路，网页给的成功实例回路只是核对，不增原目标。
+
+本批4个正式原号（两版不重复计号）、28个可答目标、4新记录；Additional另册。
+
+## Levin 4e §2.4 Euler Trails and Circuits：Additional Exercises 1–6
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=167) p.167–168（印页147–148）；第1–2题p.167，第3题跨页，第4–6题p.168。网页与纸版此六原号数学相同。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、解答与边集编排为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-2) | 3 | `229001-levin4-graph24-add-01` | 九个地区数学边表有14条相邻边，给实走法与 $NV,UT$ 端点唯一性，奇点判据完整。四州的一点接触不是共享一段边界，不另加边；九点均实际访问。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-3) | 12 | `229001-levin4-graph24-preview-six-graphs`（已证全判据专用，整复） | 六图都连通且有边。依原顺序，$K_4$ 各度3，四个奇点，迹无、回路无；$K_5$ 各度4，迹有、回路有；$K_{5,7}$ 的两部各点分别为度7与5，十二个奇点，迹无、回路无；$K_{2,7}$ 两部各点分别度7与2，两个奇点，迹有、回路无；$C_7$ 全度2，迹有、回路有；非平凡路径 $P_7$ 两端度1其余2，迹有、回路无。路径下标读作点数或边数均不影响这里的判断。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-4) | 3 | `229001-levin4-graph24-add-03` | 七房门图原三问：用每扇门时在 $C,E$ 之间、完整给迹；逐房访问一次给 Hamilton 路；只在室内添门不能使七度全奇。 |
+| [Additional 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-5) | 1 | `229001-levin4-graph24-preview-six-graphs`（已证全偶判据专用，整复） | 正整数 $n$ 时，完全图每点邻接其余 $n-1$ 点。对 $n\ge2$，$K_n$ 连通且有边，回路存在恰当 $n-1$ 为偶，即 $n$ 奇。$n=1$ 依已证算法的零边闭迹约定有平凡回路；若约定回路至少一边则只有奇数 $n\ge3$。 |
+| [Additional 5](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-6) | 2 | `229001-levin4-graph24-add-05` | 正部大小 $m,n$ 的完全二部图，各部的点度为对部大小。分四种奇偶型给完整充要关系，特别保留 $K_{1,1}$ 及一奇一偶且偶部恰有2个点。 |
+| [Additional 6](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-7) | 2 | `011040-eng-source-6-12`（完全图构造专用，整复） | 旧解对每个 $n\ge3$ 已构造了实际 Hamilton 圈（奇阶、偶阶皆有）。从任一该圈删一边即给 Hamilton 路，也可直接按任意排列沿相邻点走。$n=2$ 的唯一边是 Hamilton 路，$n=1$ 是单点零边路，因此所有正 $n$ 都有 Hamilton 路；简单圈必须至少三点，故 Hamilton 圈恰在 $n\ge3$ 存在。 |
+
+本批6个正式原号、23个目标；3新（8目标）加3整复（15目标）。以明确任务计数；第3题（1）的存在及起终点是同一复合目标，事实都写明。两版相同原位只计一次。Additional 7–12 另册。
+
+## Levin 4e §2.4 Euler Trails and Circuits：Additional Exercises 7–12
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=168) p.168–169（印页148–149）；第7–10题p.168，第11题跨页，第12题p.169，两版数学条件一致。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、解释与边集/牌面数学数据为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 7](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-8) | 2 | `229001-levin4-graph24-add-07` | 分别给 Hamilton 路与圈的必要条件、构造及 $K_{1,1}$ 的简单圈边界。旧 `229001-hw7-08` 与 `011040-lecture-6-bipartite-ham-pack` 分别提供圈的等部必要性及等部充分性，不替本原号的完整路径条件。 |
+| [Additional 8](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-9) | 1 | `229001-levin4-graph21-preview-bridges`、`229001-levin4-graph24-practice-04`（纸版，合用整复） | 最少1座。旧七桥图有四个奇点，0座无解；按真旧练习第4题的奇偶翻转法，在原无边的 $N,S$ 间加一桥，恰剩 $L,R$ 两奇点，连通仍在。一个实际新迹为 $L-N-L-S-L-R-N-S-R$，前面的两条 $LN$ 和两条 $LS$ 分别走不同旧桥。若另要求回到起点，则至少2座并可在 $NS$ 和 $LR$ 各加一条（原图允许平行桥）；原问只要求一次过边，不要求闭合。 |
+| [Additional 9](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-10) | 2 | `229001-levin4-graph24-add-09` | 实际朋友图为9点（不从SVG文件名猜点数）；纸图 $58$ 有重合的线笔画，朋友关系仍是同一条简单边，16种邻接；完整给围坐及 Hamilton 圈与欧拉回路的区别。 |
+| [Additional 10](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-11) | 1 | `229001-levin4-graph24-add-10` | 八牌数字对各有一条边，验证链存在且两端必为1、4，所求和5。 |
+| [Additional 11](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-12) | 2 | `229001-levin4-graph24-add-11` | Hamilton 路中度1点至多两且路径可达到；连通 $K_{2,4}$ 无度1却无 Hamilton 路，用两部交替的必要性。 |
+| [Additional 12](https://discrete.openmathbooks.org/dmoi4/sec_gt-paths.html#exercises_gt-paths-13) | 4 | `229001-levin4-graph24-add-12` | 十一点原图边表，找到 Hamilton 路并判断该路不能闭合、给大小5/6的二部分解、排除任一 Hamilton 圈、证明一般的部大小差至少2排除 Hamilton 路。未复制图。 |
+
+本批6个正式原号、12个目标；5新（11目标）加1整复（1目标）。第12题（1）的构造与其能否闭合按一个原列复合项计，两问均独立解释。计入既有 Preview/Reading、双版本 Practice 与 Additional 1–6，本节已核对22个正式原位、93个目标，15新记录、6整复（预览同一组六图在两个原位合成一个记录，Practice两版不重计原号）。开放反馈和已讲解的七桥例不冒算新题；这不是全书覆盖。
+
+## Levin 4e §2.5 Coloring：Preview 与 Reading
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=170) 对应地图p.170（印页150）、工作纸p.171–172（印页151–152）、Reading p.178（印页158），原数学一致。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述、邻接边集和编排为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Preview Investigate](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#sec_coloring-3-2) | 1 | `229001-levin4-graph25-preview-map-colors` | 原地图13区域、29条正长度邻接。直接4色证书和3色矛盾；短 $IK$ 实为邻接，不把角接触纳入。 |
+| [Preview Worksheet 1](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#pa-gt-coloring-1) | 2 | `229001-levin4-graph25-preview-six-colorings`（1） | $K_6$ 各点各一色；全相邻给下界6。 |
+| [Preview Worksheet 2](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#pa-gt-coloring-2) | 2 | `229001-levin4-graph25-preview-six-colorings`（2） | $K_{5,3}$ 同部同色，每部一色，有边排除1色。 |
+| [Preview Worksheet 3](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#pa-gt-coloring-3) | 2 | `229001-levin4-graph25-preview-six-colorings`（3） | $C_8$ 交替两色并证最优，偶圈与二部性的旧证明 `229001-hw7-07` 仅作局部佐证。 |
+| [Preview Worksheet 4](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#pa-gt-coloring-4) | 2 | `229001-levin4-graph25-preview-six-colorings`（4） | $C_7$ 两色不可能，具体给3色；奇圈非二部性可复 `229001-hw7-07` 的局部结论。 |
+| [Preview Worksheet 5](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#pa-gt-coloring-5) | 2 | `229001-levin4-graph25-preview-six-colorings`（5） | 给13点12边的具体二分证书及1色不行，`229001-tb-open-13` 的根距二分是局部旧法。 |
+| [Preview Worksheet 6](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#pa-gt-coloring-6) | 2 | `229001-levin4-graph25-preview-six-colorings`（6） | 给13点原图的四组与三色矛盾。原路径把 $AI$ 笔画重描，alt称28但实为27条不同简单边；只保唯一无向邻接。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#rq-gt-coloring-degree) | 1 | `229001-tb-open-13`（整复） | 假。五叶星 $K_{1,5}$ 的中心度为5；根距奇偶二分可用两色（中心一色、所有叶子另一色），而有一条边不能1色，所以 $\chi=2$，不是至少5。完整应用已证树二分。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#rq-gt-coloring-edges) | 1 | `229001-levin4-graph25-reading-number-vs-index` | 解释相邻顶点异色与同端点的边异色，分别取最小颜色数；用五叶星的2/5作区分。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#rq-gt-coloring-q) | 0 | 开放提问 | 读者自选尚有疑问的内容，不计客观题。 |
+
+工作纸共同前言 [归纳题](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#PA-coloring-vertices) 是上述六号共享的1个额外目标，`229001-levin4-graph25-preview-six-colorings` 给完全图、非空完全二部图、奇偶圈、非平凡树的一般色数；两版同问，非第七个工作纸原号。
+
+本批9个正式客观原位、16个目标（合计表中15与共同归纳1）；3新记录15目标（六题合为一个记录）、1整复1目标；开放反馈另列。正文明确的课程排程Investigate、其它随文目标及Practice/Additional留后分批。
+
+## Levin 4e §2.5 Coloring：正文 Investigate 与 Practice 两版
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html)和[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=172)：正文明确的课程排程Investigation见固定PDF p.172–173（印页152–153），Practice 1–4见p.178–179（印页158–159），网页另有实际Practice 5。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述、图数据、证明和编排为改动，非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+### 正文正式提问（1原位、2目标）
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [正文 Investigate：冲突课程](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#sec_coloring-4-2) | 2 | `229001-levin4-graph25-body-course-slots` | 十课15条冲突边；模型、三角下界、三组最优时段逐一给出。 |
+
+### Practice（5原号、两版39目标）
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#ww-gt-coloring-apps) | 8 | `229001-levin4-graph25-practice-01` | 网页四项依次顶点、边、顶点、顶点；PDF依次顶点、边、边、顶点。按各版真实情景解释，不假造数值输入。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#ww-gt-chromatic-number) | 10 | `229001-levin4-graph25-preview-six-colorings`、`229001-levin4-graph22-add-09`（两版整复） | 网页 $P_{15},C_6,C_5,K_{5,15},K_5$：2,2,3,2,5；PDF $P_{13},C_4,C_{13},K_{6,8},K_7$：2,2,3,2,7。前题已证完全图、完全二部图和奇偶圈的通式，路径是有边的树可交替染且至少需两色，不依赖路径下标计点还是计边。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#ww-gt-chromatic-index) | 10 | `011040-cs-2020f-final-4-1`、`011040-sakura-ch7-09`、`011040-eastwind-5-05`（两版合用整复） | 网页 $P_5,C_{14},C_9,K_{5,15},K_{14}$：2,2,3,15,13；PDF $P_{14},C_{12},C_5,K_{4,9},K_8$：2,2,3,9,7。路径相邻边交替用两色，内点度2为下界。圈按边位成为一个同长度的顶点圈，偶圈原证交替，奇圈末端两色不能闭合、第三色填最后一边，恰3；也可直接专用 `229001-levin4-graph25-preview-six-colorings` 的圈上顶点色数证明。二部图的边色数由已证的二部图度数等式得到最大度15/9；偶完全图由实际完全匹配分解给13/7色，度数给下界。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#ww-gt-chromatic-TF) | 8 | `229001-levin4-graph25-practice-04` | 网页假、真、真、假；PDF真、真、假、真。给网页度上界和奇完全图反例、纸版平面星反例，及两版共享的圈和度数证明。 |
+| [Practice 5（仅作者网页）](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#ww-gt-chromnum) | 3 | `229001-levin4-graph25-practice-05` | 三静态图按网页顺序为立方体、$K_5$、六圈加中心的轮图，色数2、5、3；逐图给着色下界。固定PDF p.179在Practice 4后结束此栏，并非漏录一个共通纸版号。 |
+
+正文随文校验另记：[六人赛示范的括号内着色要求](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#sec_coloring-5-4-2-4) 可用 `011040-eastwind-5-05`（1）：把六点标作 $\infty,0,1,2,3,4$，每轮模5取 $\infty$ 配 $r$、$r-1$ 配 $r+1$、$r-2$ 配 $r+2$（$r=0,\dots,4$），正好5轮。[Ramsey随文问题](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#sec_coloring-5-9-3)：在 $K_5$ 给一个五圈染红，余边正成另一个五圈并染蓝，两个色类无三角形；限制到四点得 $K_4$ 例。$K_6$ 任何红蓝两色必出单色三角形，由 `229001-sol-combi-05` 的六点证明完整覆盖，故最多5点。两者均不假装成另一个正式题号；开放研究提示不计数。
+
+本批6个正式原位、41目标（4新21、2组整复20）。Practice每个原号两版并列、不加倍计题号，未纳入随机题库变体。Additional留下一批。
+
+## Levin 4e §2.5 Coloring：Additional Exercises 1–7
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html)和[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=180) p.180–181（印页160–161），原号1–5在p.180，6跨页，7在p.181；两版此段数学条件一致。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、图边数据、证明和编排为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-2) | 1 | `229001-levin4-graph25-preview-six-colorings`（整复） | 真旧解已得两部非空完全二部图的色数2；$K_{4,5}$ 按两部分各用一色，有跨边排除一色。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-3) | 2 | `229001-levin4-graph25-preview-six-colorings`、`229001-levin4-graph23-body-complete-graphs`（合用整复） | 取六点、连全部15对的 $K_6$；六点全相邻，色数6。它不是平面图：六点简单平面图最多 $3\cdot6-6=12$ 边，或用旧阈值 $K_n$ 平面当且仅当 $n\le4$。本问所画的 $K_6$ 因而不平面；一般平面图的四色定理也排除需要6色的平面图。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-4) | 5 | `229001-levin4-graph25-preview-six-colorings`、`011040-sakura-ch7-20`、`011040-lecture-7-petersen-color`（合用整复） | 依实图顺序：$K_{2,3}$ 为2（两部染）；$C_7$ 为3（奇圈，交替前六点并给末点第三色）；五外点加一轮心为4（旧色多项式取 $v=6$，$k[(k-2)^5-(k-2)]$ 在 $k=3$ 为0、$k=4$ 为120）；$K_5$ 为5（两两相邻）；Petersen 为3（外五圈否定2，旧证给三色）。按外 $a_0,\ldots,a_4$、内 $b_0,\ldots,b_4$ 编号，一组具体证书为外$(1,2,1,2,3)$、内$(2,1,3,3,2)$，内圈每边跨相差2的下标，辐边同下标。 |
+| [Additional 4](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-5) | 4 | `229001-levin4-graph25-add-04` | 两群体限制下是二部图，按是否有冲突给最少1/2及例；真表(b)的五圈及邻接圈上全部点的 $F$ 逼4色，有明确四组。与第7题的另一实表不合并。 |
+| [Additional 5](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-6) | 1 | `229001-levin4-graph25-practice-05` 第1图（整复） | 同一个立方体：可用二进制角标三个坐标相邻恰翻一位，按坐标和奇偶染两色；旧边表给两组 $ACFH/BDEG$。图有边不可一色，所以恰2。 |
+| [Additional 6](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-7) | 6 | `229001-tb-open-13`、`229001-hw7-07`、`229001-levin4-graph22-add-09`（合用整复） | （a）左叶红、唯一邻点蓝、它其余四邻都是红（回到左叶仍红）；按距根逐层交替，实图各层数 $1,1,4,5,3,3,9,2$，两类17与11点。（b）圈若偶长才两色，奇长首尾冲突。（c）树连通使每点终能按唯一根路入层；每条边两端的深度相差1（否则有另一条路且成圈），所以不会冲突。（d）用单点可一色作归纳基：至少两点时取最长路端的叶，删叶余树规模减一，归纳两色后把叶涂成邻点的异色；原树至少有边所以恰2。原句漏掉单点树，此树色数实际为1。 |
+| [Additional 7](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-8) | 6 | `229001-levin4-graph25-add-07` | 五队赛是完全图边着色，用10场/日最多2，下界5并给逐日配对；另一拼车表是顶点着色，独立证 $A-B-D-F-J-A$ 奇圈逼3及三组。赛程可参阅已证 `011040-eastwind-5-05`（从 $K_6$ 的配对中移除一个点），但不能替代第二个原问。 |
+
+本批7个正式原号、25个目标，2新记录（10目标）、5组精准整复（15目标）。目标按题中明确的步骤、构造与判断分别计数；图和共同源中的同一原号不翻倍。两个拼车问题的原冲突表各自独立。Additional 8–14另批。
+
+## Levin 4e §2.5 Coloring：Additional Exercises 8–14
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html)和[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=181) p.181–182（印页161–162）：第8–9题在p.181，第10题题头与题图跨两页，第11–14题在p.182。两版原任务一致，作者网页第10题另明方法限制，第13题另有提示。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、图边数据、证明和编排为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 8](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-9) | 1 | `229001-levin4-graph25-add-08` | 在任一非空连通分量使用 `229001-exam-2023f-f-07` 的低度点定理；这是部分依据。按顶点数归纳删低度点、着色其余图、放回用未被至多5邻点占用的颜色。按原题不借四色定理。 |
+| [Additional 9](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-10) | 1 | `011040-sakura-ch7-20`（整复） | 取五圈 $C_5$ 外加一个与圈上五点都相邻的轮心。旧真解对这一六点轮图给 $P(k)=k[(k-2)^5-(k-2)]$，$P(3)=0$、$P(4)=120$，所以 $\chi=4$。任何四点团若含轮心，要求外圈中有三角形；若不含轮心则完全在外圈也不可能。因此无 $K_4$。 |
+| [Additional 10](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-11) | 1 | `229001-levin4-graph25-add-10` | 两版同11点20边Grötzsch图。`229001-levin4-graph23-add-14` 同图旧问只证非平面；本题独立以影色复制给四色，再证假设三色可将原色3的外点改成对应影色，得到五圈两色矛盾。不用四色、Brooks或团下界。 |
+| [Additional 11](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-12) | 1 | `229001-levin4-graph25-add-11` | 度严格小于 $\Delta$ 的顶点作根；依到根距离递减着色，非根至少有一较近邻点尚未着色；根本身度至多 $\Delta-1$。每步留有一色。 |
+| [Additional 12](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-13) | 1 | `229001-levin4-graph25-preview-six-colorings` 的有边树结论（整复） | 26个字母按字母表顺序作顶点，只在相邻位置间连边，构成25边的路径，不加末位与首位的边。旧解已证明任一有边树恰需两色，故最少两箱；编号奇、偶各一箱是一种实际分配，相邻的前两个字母已排除一箱。 |
+| [Additional 13](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-14) | 2 | `229001-levin4-graph25-add-13` | 一般保证当且仅当 $\Delta\ge5$；五边实例 $K_{1,5}$，除孤点外唯一。作者提示中的 $K_5$ 两个互补五圈给平衡反例，不另计目标。必要性用两个副本按度差加可分辨平行边补成4正则，各分量沿偶长Euler闭迹红蓝交替（参考 `011040-eng-source-6-07` 和 `011040-cs-2020f-final-4-2` 的局部引理），逐次成对进出得2红2蓝；删辅助边并限制回一个副本。 |
+| [Additional 14](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-15) | 1 | `229001-sol-combi-05`（整复） | 旧解已对同一个 $K_6$ 证明：固定一点，其五条关联边中至少三条同色。其另一端三点若有一条同色边，则和该点构成同色三角形；若全无，则三点彼此的三边均为另一色。这里的红蓝任意染边并非恰当边着色。 |
+
+本批7个正式原号、8个作答目标，4新记录（5目标）、3组精准整复（3目标）。一道求数值并证明按一个完整目标计；第13题的五边图与一般判据分别计，提示中的完全图反例另外给出而不当作新原位。
+
+§2.5 本节已对完29个客观原位、90个可答目标，包含导入、阅读、正文Investigate、作者网页/固定印本的已核练习版本与附加题；13个新记录、11组精确复用。六个同组Worksheet原位合为一条新记录，仍逐原位作答；网页与印本变体不把原号翻倍，个人反馈不计。这是本节范围，不是章末其余内容或全书。
