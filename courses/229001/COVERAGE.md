@@ -905,3 +905,46 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_g
 | [Review 23](https://discrete.openmathbooks.org/dmoi4/sec_gt-conc.html#exercises_gt-conc-24) | 1 | `229001-levin4-graph28-review-23` | 不借 Euler；唯一圈的树状附件叶点可删，点边同减1，对圈外顶点数归纳。 |
 
 本批11个正式原号、31个可答目标，8新记录26目标、3组整复5目标。第20题按原列四项计，其中第三项仍逐一解答二部、完全、完全二部三种分类；不因同一数学任务见于网页和印本而重计。这一片段只覆盖 Review 13–23。
+
+## Levin 4e §3.1 Pascal’s Arithmetical Triangle：预习、阅读、正文 Try it 与 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html) 与 [同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=212) p.212–224（印页192–204）。预习在p.212–213，正文明确试做在p.221，阅读在p.222，Practice在p.223–224。作者网页与固定印本存在四处数值变体：Practice 2、7、9、10，各版本答案均保留，原号不翻倍。取当前作者网页可见题面，不枚举未现出的控件随机题。[也西固定补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节、SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。题意、计算、数表和编排独立撰写，不附作者图片、排版或计算控件，不属代码MIT、非科大试卷。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#sec_counting-pascal-4-2) | 2 | `229001-levin4-count31-preview-rook` | 相邻单位步 $D/R$ 从左上到右下得到3432；与14种材料任选7种以 $D$ 的位置作可逆对应。 |
+| [Preview Activity 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#pa-counting-pascal-1) | 1 | `229001-levin4-count31-preview-rook` | 列到第3行第3列的全部六个步串。 |
+| [Preview Activity 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#pa-counting-pascal-2) | 2 | `229001-levin4-count31-preview-rook` | 列到第4行第2列的四条步串并给数量；复问同一数量不重复计。 |
+| [Preview Activity 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#pa-counting-pascal-3) | 4 | `229001-levin4-count31-preview-rook` | 逐列末步右、末步下两类；没有第三类，总数10。 |
+| [Preview Activity 4](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#pa-counting-pascal-4) | 2 | `229001-levin4-count31-preview-rook` | 给出全棋盘数表和左上初值、边界、上格与左格的递推；右下3432。 |
+| [正文 Try it 3.1.9](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#chkpt-counting-pascal-1) | 2 | `229001-hw5-13`（可特化整复） | 把幂指数改为10。旧完整二项展开取 $n=10,c=1$；从常数到十次项的系数是 $1,10,45,120,210,252,210,120,45,10,1$，$x^6$ 的系数210；只说明数学操作，不复制或执行控件。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#rq-counting-pascal-equiv) | 1 | `229001-drill-l19-03`（特化整复） | 旧题按上步位置唯一编码路径。取总长8、上步5；每个上步位置写1、其余写0，反读0为右、1为上，得到双向对应，数为56。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#rq-counting-pascal-not) | 4 | `229001-levin4-count31-reading-binomial-models` | A应是16步，数4368；B/C/D均数462。C明确链接真旧 `229001-tb-open-16`，只相同一个选项，整组仍四判。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#rq-counting-pascal-recurrence) | 1 | `229001-levin4-count31-reading-subset-split` | 按含8/不含8分割，第一类删8、第二类原集合不变；数 $56=21+35$。 |
+| [Reading 4](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#rq-counting-pascal-q) | 0 | `229001-levin4-count31-reading-open-question`（开放示例，不进客观目标） | 没有唯一答案；示范怎样用改变一个条件组织一个可检验疑问，不代作者书中读者表达个人感受。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#ww-pascal-numbers) | 6 | `229001-levin4-count31-practice-triangle-entries` | 通过三角读数/递推按序得21、35、56、252、8、78。两版六槽相同。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#ww-pascal-rowsums) | 5 | `229001-hw5-13`（可特化整复） | 对真正已证明的普遍二项展开置 $x=1$，第 $n$ 行和 $2^n$。共同第2/3/4行4、8、16；网页指定第14行16384，PDF指定第13行8192，顶行编号0。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#ww-pascal-latice-path) | 3 | `229001-drill-l19-03`（平移特化整复） | 将起点平移为原点，终点成为 $(5,6)$；长11，横步5，旧选固定一步位置的证法给 $\binom{11}5=462$。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#ww-pascal-latice-path-general) | 1 | `229001-drill-l19-03`（平移/反射整复） | 任意两整数坐标，最短格步的横/纵方向符号由位移决定；平移和必要的坐标反射把终点化为非负位移。取 $n=\lvert c-a\rvert+\lvert d-b\rvert$、$k=\lvert c-a\rvert$，旧证得 $\binom nk$；重合点计唯一空路径。参数与答案合为一目标。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#ww-pascal-bitstring-basic) | 3 | `229001-levin4-count31-practice-bitstrings` | 固定字串长9、权4、同长同权126。原英文一次连接词小误按两个条件读。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#ww-pascal-bitstring-complement) | 4 | `229001-levin4-count31-practice-bitstrings` | 3个1与5个0，两类权重总数均56；写明逐位取反的双射。 |
+| [Practice 7](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#ww-binom-pizza) | 8 | `229001-levin4-count31-practice-subset-include` | 网页12种：792、462、330；PDF 10种：252、126、126。两个版本都用含/不含指定配料互斥分类解释等式。 |
+| [Practice 8](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#ww-pascal-sets) | 3 | `229001-levin4-count31-practice-subset-include` | 8元集六元子集总数28，含指定1有21，不含有7。 |
+| [Practice 9](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#ww-binom-coef-simple) | 2 | `229001-levin4-count31-practice-coefficients` | 网页 $[x^9](x+3)^{17}=159497910$；PDF $[x^{14}](x+3)^{16}=1080$。 |
+| [Practice 10](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#ww-binom-coef-comb) | 2 | `229001-levin4-count31-practice-coefficients` | 网页目标 $x^8$、后项幂18，系数14648331860；PDF目标 $x^9$、后项幂21，系数875963948989；两版均分别算移位和前项的系数再相加。 |
+
+正文已经演算的示范不作额外出题：第 [3.1.3](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#sec_counting-pascal-5-13)、[3.1.5](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#subsec-counting-binom-bitstrings-11)、[3.1.8](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#sec_counting-pascal-7-11) 例，分别与真旧 `229001-tb-open-15`、`229001-tb-open-16`、`229001-tb-open-17` 对应；[3.1.6](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#sec_counting-pascal-7-8) 和 [3.1.11](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#sec_counting-pascal-8-13) 带作者演算。正文的观察问句和即答演示不是独立题号；正文唯一明确试做 Try it 已收入对账。四个 [Additional](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#exercises_counting-binom) 在另包。
+本批19个客观原位/56个目标，另1开放原位供示范。5原位/12客观目标用真旧证明特化整复；7条新数学记录覆盖余下14原位/44客观目标，另1条开放示例。遇同一活动的列举和求数量按确实不同的指令分别计；若同一数量复问只计一次。两种变体的不同值分别计目标，两版同问不重复。目标口径仅限本次已核上文范围。
+
+## Levin 4e §3.1 Pascal’s Arithmetical Triangle：Additional Exercises 1–4
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#exercises_counting-binom)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=224) p.224（印页204）正式题栏均为 Additional Exercises 1–4。两版这些题的数学条件一致，无另版输入或原图；前面的 Preview、Reading、Try it 和 Practice 不属于本批。作者网页本次核对217,592字节，SHA-256 `3495043968e39104317ac2b4d40c96fad3442c1a06ec18bbb004dbc372f404e4`。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；更改为独立中文转述、数学计算与解释，非代码MIT、非科大试卷。不附原图、互动控件或作者答案。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#exercises_counting-binom-2) | 3 | `229001-drill-l19-03`（特化整复） | 旧题的通用单位步计数应用于 $(8,3),(3,8)$，分别为 $\binom{11}{3}=\binom{11}{8}=165$。交换每步的水平/竖直方向（等价于关于 $y=x$ 反射）给出两个路径集合的双射。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#exercises_counting-binom-3) | 8 | `229001-levin4-count31-add-02` | (a)(b)(c) 从五个首上前缀得15、10、6、3、1；(d) 和为35，对应第2列第2–6行求和到第7行第3列，另用 $(3,2)$ 给 $4+3+2+1=10$，并说明一般斜列和。旧 `229001-drill-l19-03` 用于逐类后缀，`229001-hw5-12` 第一式给一般斜列和；两条均非整复。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#exercises_counting-binom-4) | 1 | `229001-hw5-13`、`229001-sol-c3-04`（合用整复） | 旧二项展开通式取八次并齐次化：两系数为 $\binom83,\binom85$。另一旧证明所用的补选对称性在此专用：选3个因子取 $y$，其余5个取 $x$；把全部选择取反就给 $x^3y^5$ 的一项，且可逆。两系数同为56。 |
+| [Additional 4](https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html#exercises_counting-binom-5) | 3 | `229001-levin4-count31-add-04` | (a) 作者已讲 Example 3.1.11 的第5行；仍在三问中完整回答。(b) 实际写分别乘 $x$、乘 $y$ 和逐系数合并；(c) 与直接第6行相比，解释两相邻系数相加，边界仍为1。 |
+
+本批4个正式原号、15个可答目标，2新记录11目标、2组整复4目标。第2题分别计(a)1个、(b)1个、(c)的3个不同案例，以及(d)的总数、三角位置、另一个检验例3个；第4题按(a)至(c)计3个。相同题号的纸本、网页不重计。
