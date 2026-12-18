@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="835" height="422" viewBox="0 0 835 422" role="img" aria-labelledby="title">
+<title id="title">Five-state counter correct stable-state transitions</title>
+<rect width="835" height="422" fill="#fff"/>
+<style>text{font:16px system-ui,sans-serif;fill:#1d2c43}.caption{font-weight:650;font-size:20px}.edge{fill:none;stroke:#2d588f;stroke-width:2.4;marker-end:url(#tip)}.node{fill:#eff5fe;stroke:#2d588f;stroke-width:1.7}.mark{fill:#fff0d1;stroke:#925c12;stroke-width:1.7}</style>
+<defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6z" fill="#2d588f"/></marker></defs>
+<text class="caption" x="21" y="32">Five-state counter</text>
+<text x="21" y="58">Bit order: Q1 Q2 Q3</text>
+<text x="599" y="35">Gold cycle node: Y=0</text>
+<path class="edge" d="M444.18 80.57L606.07 144.63"/>
+<path class="edge" d="M619.72 177.63L566.52 266.80"/>
+<path class="edge" d="M525.66 291.70L317.34 291.70"/>
+<path class="edge" d="M275.02 269.37L221.82 180.20"/>
+<path class="edge" d="M231.14 145.73L393.03 81.67"/>
+<circle class="node" cx="420.00" cy="71.00" r="25"/>
+<text x="420.00" y="76.00" text-anchor="middle">000</text>
+<circle class="node" cx="633.04" cy="155.30" r="25"/>
+<text x="633.04" y="160.30" text-anchor="middle">100</text>
+<circle class="node" cx="551.66" cy="291.70" r="25"/>
+<text x="551.66" y="296.70" text-anchor="middle">110</text>
+<circle class="node" cx="288.34" cy="291.70" r="25"/>
+<text x="288.34" y="296.70" text-anchor="middle">111</text>
+<circle class="mark" cx="206.96" cy="155.30" r="25"/>
+<text x="206.96" y="160.30" text-anchor="middle">011</text>
+<text x="21" y="389">001 to 000; 010 to 100; 101 to 010 to 100.</text></svg>

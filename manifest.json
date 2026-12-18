@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35290,
-    "quarantined": 658,
+    "questions": 35287,
+    "quarantined": 730,
     "by_origin": {
-      "official": 15219,
+      "official": 15194,
       "community": 3836,
-      "ai": 16235
+      "ai": 16257
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 1,
       "by_origin": {
-        "official": 382,
+        "official": 380,
         "community": 14,
-        "ai": 116
+        "ai": 118
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "ec5e7538f0b1401cbf7c861ea214923a29acea657daaacc4aefd62468a188a22",
+        "questions": "c9add89fd02e0c2d6a25a747083e96d3fa8dab939ec9ec9623e2171f5808f0ca",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "00f25c1763f230b2caeb5bdaf30ada8ee9f2f2dc849291db1e321b29832fa5f5"
+        "meta": "a97b0506525ea9c0b7d9bb197fe339708fd1d0340215f7003298f14058a26af6"
       }
     },
     {
@@ -565,12 +565,12 @@
       "name_en": "Mathematical Analysis (A2)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 269,
+      "total": 265,
       "quarantined": 1,
       "by_origin": {
-        "official": 34,
+        "official": 33,
         "community": 21,
-        "ai": 214
+        "ai": 211
       },
       "exam_years": [
         2016,
@@ -590,9 +590,9 @@
         "meta": "courses/MATH1002/meta.json"
       },
       "sha256": {
-        "questions": "c0d4365efe1c5cfdafba5b6e6ba69cd21d97cbb39f7306b99cf8f09513d3ad90",
+        "questions": "8117d07318867d486ebd4d6e0da4eeb1b2bf8edca8a852d49e5e1e130d0dfb88",
         "taxonomy": "656acad64bf4b5745a2133863d64f1ecd01760dde29a0b0d6edec280269aa825",
-        "meta": "40ba8783eeb99ce5e53d4d8af74d1d8ab4f9a7909a2da5a4dc94e639d25ba3c8"
+        "meta": "d0d9e020f4513510432b39b49eda0555fada253aaf5838409533e1e5f4af7696"
       }
     },
     {
@@ -2379,12 +2379,12 @@
       "name_en": "Stochastic Processes B",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 768,
-      "quarantined": 199,
+      "total": 769,
+      "quarantined": 271,
       "by_origin": {
-        "official": 114,
+        "official": 92,
         "community": 14,
-        "ai": 640
+        "ai": 663
       },
       "exam_years": [
         2013,
@@ -2405,9 +2405,9 @@
         "meta": "courses/017144/meta.json"
       },
       "sha256": {
-        "questions": "4103cc523c0aa5a59c4884c29a2f8557ac1fcf7ee07cdb67e46f34981e02144d",
+        "questions": "270758c0fd2d934c66c97dbcab7ac0aaebd4f58e729cf6876c1675dc0310b172",
         "taxonomy": "896b1363f0217ff6b960cc0f816452b4b45ca07fdc420dd12d228f783cdb5b8f",
-        "meta": "ec19af051eefeb511455f904f9a38bf9dbf2978e8de011fc9a1349e5fc590e08"
+        "meta": "3d121edab41ba3185dbd7f95cad1d23a8eba32b874f1b20ca200320ed38d80fc"
       }
     },
     {

@@ -35,3 +35,16 @@ class StochasticBSourceReview(unittest.TestCase):
         self.assertEqual(ROWS['017144-exam-2023-x-12']['quality']['overlap_hint'],
                          '017144-exam-2013-f-10')
         self.assertIn('均值遍历', ROWS['017144-exam-2013-f-10']['stem']['md'])
+
+    def test_2020_lunch_rate_matches_scan_and_marking_scheme(self):
+        row = ROWS['017144-exam-2019f-f-14']
+        self.assertIn('2+t/2', row['stem']['md'])
+        self.assertEqual(2*(5-3) + F(5**2-3**2,4), 8)
+        self.assertIn('e^{-8}', row['answer']['md'])
+        alias = ROWS['017144-exam-2019f-f-15']
+        self.assertIn('2+t/2', alias['stem']['md'])
+        self.assertEqual(alias['quality']['overlap_hint'], row['id'])
+        for key in ['exam-2023-x-82','drill-rev-32','drill-rev-33']:
+            alias = ROWS['017144-'+key]
+            self.assertEqual(alias['quality']['overlap_hint'], row['id'])
+            self.assertNotIn('110/3', alias['answer']['md'])

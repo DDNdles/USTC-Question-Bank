@@ -7,24 +7,24 @@
   "category": "professional",
   "description": "中国科学技术大学《随机过程B》（课号 017144）结构化题库，收录 2013–2026 年20 套随机过程A/B 期中、期末、补考与真题汇编（457 题）、方兆本《随机过程》课后习题（170 题）及复习题、考前补充题、作业解答精选与考题精选（138 题）共 765 题，其中 252 题附原卷参考答案（origin=official）、14 题附学生/助教解答（origin=community）、499 题由模型独立求解与验证。",
   "stats": {
-    "total": 768,
-    "quarantined": 199,
+    "total": 769,
+    "quarantined": 271,
     "taxonomy_nodes": 30,
     "by_origin": {
-      "official": 114,
+      "official": 92,
       "community": 14,
-      "ai": 640
+      "ai": 663
     },
     "by_type": {
-      "blank": 166,
+      "blank": 173,
       "multi": 3,
-      "proof": 81,
-      "single": 67,
-      "solve": 451
+      "proof": 79,
+      "single": 60,
+      "solve": 454
     },
     "by_difficulty": {
       "1": 9,
-      "2": 208,
+      "2": 209,
       "3": 371,
       "4": 168,
       "5": 12
@@ -46,7 +46,7 @@
   "batches": [
     {
       "id": "spb_exams",
-      "count": 460,
+      "count": 461,
       "rights": "third_party_exam",
       "description": "2013–2026 年随机过程B/A 期中、期末、补考与真题汇编（457 题）"
     },
@@ -73,7 +73,7 @@
     "taxonomy": "courses/017144/taxonomy.json"
   },
   "sha256": {
-    "questions": "4103cc523c0aa5a59c4884c29a2f8557ac1fcf7ee07cdb67e46f34981e02144d",
+    "questions": "270758c0fd2d934c66c97dbcab7ac0aaebd4f58e729cf6876c1675dc0310b172",
     "taxonomy": "896b1363f0217ff6b960cc0f816452b4b45ca07fdc420dd12d228f783cdb5b8f"
   }
 }

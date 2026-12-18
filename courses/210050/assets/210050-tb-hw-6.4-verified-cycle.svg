@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="835" height="422" viewBox="0 0 835 422" role="img" aria-labelledby="title">
+<title id="title">Eight-state counter correct stable-state transitions</title>
+<rect width="835" height="422" fill="#fff"/>
+<style>text{font:16px system-ui,sans-serif;fill:#1d2c43}.caption{font-weight:650;font-size:20px}.edge{fill:none;stroke:#2d588f;stroke-width:2.4;marker-end:url(#tip)}.node{fill:#eff5fe;stroke:#2d588f;stroke-width:1.7}.mark{fill:#fff0d1;stroke:#925c12;stroke-width:1.7}</style>
+<defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6z" fill="#2d588f"/></marker></defs>
+<text class="caption" x="21" y="32">Eight-state counter</text>
+<text x="21" y="58">Bit order: Q0 Q1 Q2</text>
+<text x="599" y="35">Gold cycle node: Y=1</text>
+<path class="edge" d="M445.36 76.72L550.10 100.35"/>
+<path class="edge" d="M594.13 127.43L626.44 169.92"/>
+<path class="edge" d="M628.26 213.69L595.95 256.18"/>
+<path class="edge" d="M553.03 284.99L448.29 308.62"/>
+<path class="edge" d="M394.64 309.28L289.90 285.65"/>
+<path class="edge" d="M245.87 258.57L213.56 216.08"/>
+<path class="edge" d="M211.74 172.31L244.05 129.82"/>
+<path class="edge" d="M286.97 101.01L391.71 77.38"/>
+<circle class="node" cx="420.00" cy="71.00" r="25"/>
+<text x="420.00" y="76.00" text-anchor="middle">000</text>
+<circle class="mark" cx="578.39" cy="106.73" r="25"/>
+<text x="578.39" y="111.73" text-anchor="middle">100</text>
+<circle class="node" cx="644.00" cy="193.00" r="25"/>
+<text x="644.00" y="198.00" text-anchor="middle">010</text>
+<circle class="node" cx="578.39" cy="279.27" r="25"/>
+<text x="578.39" y="284.27" text-anchor="middle">101</text>
+<circle class="node" cx="420.00" cy="315.00" r="25"/>
+<text x="420.00" y="320.00" text-anchor="middle">110</text>
+<circle class="node" cx="261.61" cy="279.27" r="25"/>
+<text x="261.61" y="284.27" text-anchor="middle">111</text>
+<circle class="node" cx="196.00" cy="193.00" r="25"/>
+<text x="196.00" y="198.00" text-anchor="middle">011</text>
+<circle class="node" cx="261.61" cy="106.73" r="25"/>
+<text x="261.61" y="111.73" text-anchor="middle">001</text>
+<text x="21" y="389">No unused states. One rising edge per transition.</text></svg>
