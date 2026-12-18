@@ -354,6 +354,12 @@ Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler�
 
 同一作者版另覆盖 §3D（印页 93–95、PDF 物理页 107–109），沿用作者署名、独立改写说明和 CC BY-NC 4.0；随文核验单列，不计入原题数。
 
+### Sheldon Axler：Linear Algebra Done Right（第四版），第三章 §3F
+
+Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订；404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。§3F Exercises #1–33（印 pp.115–118／物理 pp.129–132）依分段覆盖账记录；正文 3.120(a,b) 的留证与 #12 共用，未新增正式题数。
+
+沿用上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。仅独立中文重述与推导，保留署名、改写标记和源链接；不转存原书、原题文或插图，不适用代码 MIT。
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

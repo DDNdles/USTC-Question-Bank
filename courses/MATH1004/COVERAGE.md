@@ -395,3 +395,57 @@
 - **物理 [p.105](https://linear.axler.net/LADR4e.pdf#page=105)／印页 91，定义 3.80 前的单位矩阵检查。** 对同阶方阵 $A$ 与 $I=(\delta_{ij})$，$(AI)_{ij}=\sum_kA_{ik}\delta_{kj}=A_{ij}$，而 $(IA)_{ij}=\sum_k\delta_{ik}A_{kj}=A_{ij}$。故两侧都为 $A$。
 - **物理 [p.106](https://linear.axler.net/LADR4e.pdf#page=106)／印页 92，例 3.83 的数值核验。** 原给 $A=\begin{pmatrix}4&5\\2&3\end{pmatrix}$ 和拟作其逆的 $B=\begin{pmatrix}3/2&-5/2\\-1&2\end{pmatrix}$。逐项相乘有 $AB=\begin{pmatrix}6-5&-10+10\\3-3&-5+6\end{pmatrix}=I_2$，而 $BA=\begin{pmatrix}6-5&(15-15)/2\\-4+4&-5+6\end{pmatrix}=I_2$，所以是两侧逆。仅补核原已给的数字，不称新题。
 - **物理 [p.107](https://linear.axler.net/LADR4e.pdf#page=107)／印页 93，3.86。** 前后同用一组基，令其坐标同构为 $C$。$T$ 可逆时，$A=CTC^{-1}$ 是 $T$ 的表示，$B=CT^{-1}C^{-1}$ 是 $T^{-1}$ 的表示。两侧乘积由 $TT^{-1}=T^{-1}T=I$ 都等于恒等矩阵，故 $B=A^{-1}$。正式 §3D 后段 #22（物理 p.109／Item.259）已经逐方向证明该坐标结论；这里单独定位正文留证，不复制题行。
+
+## Axler《Linear Algebra Done Right》第四版：§3F Exercises #1–16
+
+沿用本章署名。[也西 MATH1004 固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1004.json) 条目 intake-MATH1004-e76e49416a37f96d → [作者发布页](https://linear.axler.net/)及[作者英文第四版 PDF](https://linear.axler.net/LADR4e.pdf)。© 2024 Sheldon Axler，13 December 2026，404 页、2,795,302 字节、SHA-256 **8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2**；上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。只作独立中文重述和推导，不转存原文、插图、原文件。#1–11 在物理 [p.129](https://linear.axler.net/LADR4e.pdf#page=129)／印页 115，#12–16 在物理 [p.130](https://linear.axler.net/LADR4e.pdf#page=130)／印页 116；Item 为实际 PDF 命名目的地。
+
+| 原号／PDF锚 | 独立覆盖／完整专用 |
+| --- | --- |
+| 1／Item.311 | 真旧 **MATH3004-exam-2018f-f-10** 的非零泛函归一与分解，亦见本章 §3E #16 的已核专用。零泛函单列；若 $\varphi\ne0$，取 $\varphi(v)\ne0$，令 $u=v/\varphi(v)$，则 $\varphi(u)=1$。任意标量 $c$ 有原像 $cu$，所以泛函满射。只用代数，不引入旧题的范数与连续性。 |
+| 2／Item.312 | **MATH1004-axler4e-3f-02**：在全体区间实函数上给三种点值泛函并证明两两不同，不借未必存在的积分。 |
+| 3／Item.313 | 真旧 **001673-izquierdo-td6-ex06 (3)** 的域上线性延拓，专用于取值归一：对 $v\ne0$，在 $\operatorname{span}(v)$ 定义 $av\mapsto a$，把 $(v)$ 补作 $V$ 的基，新增基向量赋零，依唯一坐标线性延拓。此泛函满足 $\varphi(v)=1$。 |
+| 4／Item.314 | 同一真旧 **001673-izquierdo-td6-ex06 (3)**，此处选择 $v\notin U$，在 $U+\mathbb Fv$ 定义 $u+av\mapsto a$。因为 $U\cap\mathbb Fv=\{0\}$，分解唯一且该泛函线性；取该子空间的基补齐，余基赋零。所得泛函在 $U$ 上为零，却在 $v$ 上为 $1$，故非零。 |
+| 5／Item.315 | 真旧 **MATH1004-axler4e-3c-03** 明证同一基下提取坐标列保持加法、数乘。将坐标提取限制在有限维的像空间，以 $(w_i)$ 作基，记第 $i$ 个坐标为 $c_i$。则 $\varphi_i=c_i\circ T$；对 $a,b$ 与 $v,v'\in V$，$c_i(T(av+bv'))=c_i(aT(v)+bT(v'))=a\varphi_i(v)+b\varphi_i(v')$。只对像选有限基，不给整个 $V$ 或 $W$ 添加有限维条件。 |
+| 6／Item.316 | 真旧 **MATH3004-exam-2022f-f2-06 (1)** 的归一消核论证完整专用，不移入原旧题的范数或 $\pm1$ 限制。若 $\varphi=0$，核包含给 $\beta=0$，例如取 $c=0$。否则取 $\varphi(u)=1$；对任意 $x$，$x-\varphi(x)u\in\ker\varphi\subseteq\ker\beta$，故 $\beta(x)=\beta(u)\varphi(x)$。反之若 $\beta=c\varphi$，任何被 $\varphi$ 消去的向量也被 $\beta$ 消去。 |
+| 7／Item.317 | 章内已核 **MATH1004-axler4e-3e-03 (a)** 的完整专用，取 $W=\mathbb F$。若 $\iota_i$ 把 $V_i$ 放进第 $i$ 坐标，则 $\eta\mapsto(\eta\circ\iota_i)_i$ 线性；逆映射将 $(\eta_i)_i$ 送到 $(v_i)_i\mapsto\sum_i\eta_i(v_i)$。限制回第 $i$ 坐标得原 $\eta_i$，而把元组写成 $\sum_i\iota_i(v_i)$ 后再用 $\eta$ 的线性得到原 $\eta$，两方向均为恒等。有限个因子即可，不假设各 $V_i$ 有限维。 |
+| 8／Item.318 | **MATH1004-axler4e-3f-08**：用对偶基的取值逐项验证坐标与展开的两个逆式。 |
+| 9／Item.319 | 真旧 **MATH1009-tb-2.5.7** 的导数坐标公式取中心 $c=0$。旧证明给任意 $p$ 在标准多项式基下的第 $k$ 个坐标 $p^{(k)}(0)/k!$；具体在 $x^j$ 上为 $1$ 若 $j=k$，否则为 $0$。该映射逐个 $k$ 都线性并满足对偶基的 Kronecker 取值，故为所求对偶基。 |
+| 10／Item.320（子 Item.321–322） | 同一真旧 **MATH1009-tb-2.5.7** 取 $c=5$。(a) 令 $y=x-5$ 再按 $y$ 展开，任意多项式唯一写成 $\sum_k b_k(x-5)^k$，故给定列表是基；(b) 取第 $k$ 阶导在 $5$ 处并除以 $k!$ 恰读出 $b_k$，对基向量的取值是 $\delta_{kj}$，故独立给出全部对偶泛函 $p\mapsto p^{(k)}(5)/k!$。 |
+| 11／Item.323 | 同批 **MATH1004-axler4e-3f-08** 的对偶坐标展开完整专用。任取 $x$，其展开为 $\sum_i\varphi_i(x)v_i$。对它作用任意 $\psi\in V^{\prime}$，得 $\psi(x)=\sum_i\psi(v_i)\varphi_i(x)$，由于 $x$ 任意即得泛函等式。亦可在每个 $v_j$ 上核两边均为 $\psi(v_j)$。 |
+| 12／Item.324（子 Item.325–326） | **MATH1004-axler4e-3f-12**：按任意泛函与向量逐点证明两条等式。正文 3.120(a,b) 在物理 [p.122](https://linear.axler.net/LADR4e.pdf#page=122)／印页 108 明确留下这两证明，正由本题完成，不重复加题；3.120(c) 的复合反序作者已证。 |
+| 13／Item.327 | 同批 **MATH1004-axler4e-3f-12** 的预复合逐点证明专用到 $I_V$。任一 $\eta\in V^{\prime}$、任一 $v\in V$，$(I_V^{\prime}\eta)(v)=\eta(I_V(v))=\eta(v)$。所以 $I_V^{\prime}$ 固定所有泛函，正是 $I_{V^{\prime}}$，不需 $V$ 有限维。 |
+| 14／Item.328（子 Item.329–330） | **MATH1004-axler4e-3f-14**：分别写满源题两个矩形数值泛函，再分别以定义域的三个对偶基泛函表示。旧方阵转置只作方法线索，不代原数。 |
+| 15／Item.331（子 Item.332–333） | **MATH1004-axler4e-3f-15**：(a) 分别计算二次因子乘积的导数与三阶导后在 $4$ 处取值；(b) 改用积分泛函得到 $19/6$。 |
+| 16／Item.334 | 真旧 **001673-izquierdo-td6-ex06 (3)** 及本节 #3 的完整分离论证专用。$T=0$ 时每个 $\eta\circ T=0$。反之若某 $v$ 有 $T(v)\ne0$，仅在有限维 $W$ 上对 $T(v)$ 用 #3 取 $\eta\in W^{\prime}$ 使 $\eta(T(v))=1$，从而 $(T^{\prime}\eta)(v)=1$，与 $T^{\prime}=0$ 矛盾。所以反向也成立；不要求 $V$ 有限维。 |
+
+**16 个正式原号，20 个源列答题目标**：#10、#12、#14、#15 各两款，其余各一款。若把 #14(a)/(b) 各自的两个泛函输出分别算，另为 22 个细项。**5 条新增、11 个原号完整专用。** 旧库初核真实主线 **3e82a816b63333f0511486c240fddf75ce65e272**；§3D/E 记录实际读取整合候选 **7437ecba455f8e8d0749460921586a1d56c0b3e0** 后纳入查重，不把尚未发布的对象说成前一主线旧题。
+
+## Axler 第4版 §3F（对偶）后段，原 #17–33
+
+- **定版与许可。** [也西 MATH1004 固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1004.json) 的 intake-MATH1004-e76e49416a37f96d；采用[Sheldon Axler 作者英文第4版 PDF](https://linear.axler.net/LADR4e.pdf)／[Springer DOI](https://link.springer.com/book/10.1007/978-3-031-41026-0)。© 2024 Sheldon Axler；作者页 13 December 2026，404物理页、2,795,302字节，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，章三共用归属；只作独立中文重述和独立证明，不搬教材文本、图、排版或解答页；非校内考试。以下对偶一律为代数对偶。
+- **原位与去重。** #17–21 位于物理 p.130／书页116（Item.335–341），#22–31 位于物理 p.131／书页117（Item.342–365），#32–33 位于物理 p.132／书页118（Item.366–373）。以实际主库 3e82a816b63333f0511486c240fddf75ce65e272 的 33,611 条正常记录及同片已完成的证明核查。对偶空间上的零化条件与原空间上的前零化条件区分类型。物理 p.124 的指定基证明在下表 #31 后另列，非新编号题。
+
+| 原号／物理页／锚 | 新 ID、合存或完整复用 | 原目标与处理 |
+| --- | --- | --- |
+| 17／p.130／Item.335 | MATH1004-axler4e-3f-17 第(a) | 复合对偶逆序，得到逆的对偶是对偶的逆；反向分别用分离像和分离核向量证明原映射满射且单射。 |
+| 18／p.130／Item.336 | **同片合存 MATH1004-axler4e-3f-17 第(b)** | 逐向量证取对偶保持线性组合；非零像可以被泛函检出，故操作单射；两线性映射空间维数均为 $(\dim V)(\dim W)$，所以确为同构。 |
+| 19／p.130／Item.337 | **完全覆盖于 MATH3004-exam-2020f-f-03 的零化定义** | 对任意子集 $U\subseteq V$，$U^0$ 的定义要求 $\varphi(u)=0$ 对每个 $u\in U$；这逐值等价于 $u\in\ker\varphi$ 对每个 $u\in U$，也就是 $U\subseteq\ker\varphi$。旧题的赋范空间或连续性不被引入，原问题也不要求 $U$ 是子空间。 |
+| 20／p.130／Item.338 | **完全复用 MATH3004-exam-2024f-f-02** | 两个包含用旧题的双零化分离论证。$u\in U$ 自然被 $U^0$ 中每个泛函消去。反向若 $v\notin U$，$U+\mathbb Fv$ 为直和，可定义 $f(u+av)=a$，在有限维 $V$ 中扩充该子空间的基并给新增向量取零即可延拓，故有 $f\in U^0$ 而 $f(v)=1$。于是共同核不含 $U$ 外任何点。不需旧题的拓扑。 |
+| 21／p.130／Item.339（a–b：340–341） | **完全复用 MATH3004-exam-2024f-f-02 的分离证明** | (a) $U\subseteq W$ 时，消去 $W$ 的泛函必消去 $U$，故 $W^0\subseteq U^0$。若反向给 $W^0\subseteq U^0$，对任意 $u\in U$，所有 $W^0$ 的泛函在 $u$ 上为零；据 #20 所列的同一旧证明（若 $u\notin W$ 则造 $f(u)=1$）得 $u\in W$，故包含还原。(b) 相等即双向包含，把(a)分别用于两个顺序即得反向，相等的子空间显然有同一零化子。 |
+| 22／p.131／Item.342（a–b：343–344） | MATH1004-axler4e-3f-22 | 第一式逐项判消去和；第二式先证包含，再用对偶基计零化子维数与两子空间维数公式得到相等。 |
+| 23／p.131／Item.345（a–c：346–348） | **完全复用 001673-izquierdo-td6-ex06 (1),(3)** | 令 $A(v)=(\varphi_1(v),\ldots,\varphi_m(v))$，$K=\ker A=\bigcap_i\ker\varphi_i$。原(b)与(c)由零化定义相同。线性组合 $\sum_i c_i\varphi_i$ 都消去 $K$，故原(a)包含于(c)。反向若 $\varphi$ 消去 $K$，按旧商因子证明定义 $g(Av)=\varphi(v)$，同像差在 $K$ 故良定义且线性；再按旧扩基延拓到 $\mathbb F^m$，令延拓后 $g(y)=\sum_i c_i y_i$，于是 $\varphi=\sum_i c_i\varphi_i$。这逐一联系三个列出的集合，也允许某些泛函为零。 |
+| 24／p.131／Item.349（a–b：350–351） | MATH1004-axler4e-3f-24 第(a) | 对 $V^{\prime}$ 上的评价映射，分别证明向量张成等价于单射、向量无关等价于满射；既果证可指定值，也证非平凡关系造成的像限制。 |
+| 25／p.131／Item.352（a–b：353–354） | **同片合存 MATH1004-axler4e-3f-24 第(b)** | 对 $V$ 上的评价映射，证明泛函张成等价于单射、泛函无关等价于满射；单射的反向证用任意泛函经像因子化，满射的反向证用消去真像的非零坐标泛函。 |
+| 26／p.131／Item.355 | **完全复用 MATH3004-hw-25 的第二个双零化结论** | 令 $K=\{v\in V:\varphi(v)=0\ \text{对每个 }\varphi\in\Omega\}$。原题右边是 $K^0\subseteq V^{\prime}$；$\Omega\subseteq K^0$ 由定义。反向若 $\psi\notin\Omega$，在 $V^{\prime}$ 中把 $\Omega$ 的基及 $\psi$ 延长为基，取 $g\in V^{\prime\prime}$ 消去 $\Omega$ 且 $g(\psi)=1$。按 #32 的实际评价同构，$g(\varphi)=\varphi(v)$ 对应某 $v\in V$。这正是旧证明的配对分离：$v\in K$ 而 $\psi(v)=1$，故 $\psi\notin K^0$。不诉诸旧题的弱星拓扑；若把 $\Omega$ 的零化子先写在双对偶空间，应通过自然评价同构转回 $V$，不把不同类型的元素直接当相等。 |
+| 27／p.131／Item.356 | **同片完整复用 MATH1004-axler4e-3f-29 第(a)** | 取 $V=W=\mathcal P_5(\mathbb R)$、$\varphi(p)=p(8)$。由 #29(a)，给定 $\ker T^{\prime}=\operatorname{span}\varphi$ 直接推出 $\operatorname{im}T=\ker\varphi=\{p\in\mathcal P_5(\mathbb R):p(8)=0\}$。 |
+| 28／p.131／Item.357 | **同片完整复用 MATH1004-axler4e-3f-24 第(b) 与旧秩零度** | 原 $m$ 个泛函线性无关，故 #25(b) 的评价映射 $B(v)=(\varphi_i(v))_i$ 满到 $\mathbb F^m$；它的核恰是 $\bigcap_i\ker\varphi_i$。在 MATH1004-axler4e-3b-12 证明的有限维秩零度中代入像维数 $m$，即得交的维数 $\dim V-m$。 |
+| 29／p.131／Item.358（a–b：359–360） | MATH1004-axler4e-3f-29 | (a) $\ker T^{\prime}$ 是 $\operatorname{im}T$ 的零化子，取共同核还原；(b) 通过区分 $Tv=0$ 和 $Tv\ne0$，证明 $\operatorname{im}T^{\prime}$ 的共同核就是 $\ker T$。分别代入给定的一维张成，零泛函也包含在证明里。 |
+| 30／p.131／Item.361 | **同片完整复用 MATH1004-axler4e-3f-24 第(b)** | 题给 $\varphi_1,\ldots,\varphi_n$ 是对偶空间的基，因而同时张成与无关。#25 两判据给 $\Gamma(v)=(\varphi_i(v))_i$ 双射；令 $u_i=\Gamma^{-1}(e_i)$，得到 $V$ 的一组基，并有 $\varphi_j(u_i)=\delta_{ji}$，故指定列表正是这组基的对偶基。 |
+| 31／p.131／Item.362（a–c：363–365） | **完全复用 001673-izquierdo-td6-ex06 (1),(3)** | (a) $i^{\prime}(\varphi)=\varphi\big\vert_U$，核恰为 $U^0$，不需有限维。(b) 给任意 $\eta\in U^{\prime}$，将 $U$ 的基扩为 $V$ 的基，沿用原基取值且在新增基上取零，按实际旧延拓论证得 $i^{\prime}$ 满射。(c) 映射 $\widetilde{i^{\prime}}:V^{\prime}/U^0\to U^{\prime}$ 把 $\varphi+U^0$ 送到 $\varphi\big\vert_U$；同类之差消去 $U$ 故良定义；核零由(a)、满射由(b)，线性由逐点运算。公式本身与基的选择无关。 |
+| 32／p.132／Item.366（a–c：367–369） | MATH1004-axler4e-3f-32 | 对向量与泛函变量分别逐值验证线性；逐泛函证明 $T^{\prime\prime}J=JT$；有限维时用分离和等维得到自然同构。 |
+| 33／p.132／Item.370（a–c：371–373） | **完全复用 001673-izquierdo-td6-ex06 (1)** | (a) $\pi$ 满射，所以若 $\psi\circ\pi=0$ 就有 $\psi=0$，即 $\pi^{\prime}$ 单射。(b) $\psi\circ\pi$ 在 $U$ 上为零；反之若 $\varphi\in U^0$，规定 $\psi(v+U)=\varphi(v)$，代表之差消去故良定义、线性且 $\psi\circ\pi=\varphi$。像恰为 $U^0$。(c) (a)(b) 给所需的自然同构；公式不选基，且三步都不依赖任何空间的有限维性。 |
+
+**物理 p.124／书页110，接 #31 的正文随问：按给定基和对偶基证明命题 3.125。** 按作者指定，取 $U$ 的基 $u_1,\ldots,u_m$，延长为 $V$ 的基 $u_1,\ldots,u_n$，令 $\varphi_1,\ldots,\varphi_n$ 为其对偶基。任一 $\psi\in V^{\prime}$ 唯一展开为 $\sum_{i=1}^n \psi(u_i)\varphi_i$；只要在 $U$ 的这 $m$ 个基向量取零，它就消去 $U$，反向亦然。因此 $U^0$ 恰由 $\varphi_{m+1},\ldots,\varphi_n$ 张成。它们是一组对偶基的子列表，所以独立，确为 $U^0$ 的基，故 $\dim U^0=n-m$。本解不以正文随后通过限制映射得到的维数公式替代指定证法；亦计入覆盖，但不另编号。
+
+**后段17正式原号、30个正式目标；5条新增记录、7处实际旧结果或定义完整专用、5处同片覆盖。** #23 的三条等价描述均明确兑现，带(a),(b),(c)的位置按原明分项计；p.124 随问另列不增加正式目标。前半 #1–16 另片，不与后章混计。
