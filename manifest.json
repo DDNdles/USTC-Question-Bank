@@ -13,7 +13,7 @@
   "stats": {
     "courses": 149,
     "questions": 35552,
-    "quarantined": 1712,
+    "quarantined": 1739,
     "by_origin": {
       "official": 14156,
       "community": 3827,
@@ -1414,7 +1414,7 @@
       "department": "物理学院",
       "category": "common",
       "total": 716,
-      "quarantined": 0,
+      "quarantined": 5,
       "by_origin": {
         "official": 414,
         "community": 0,
@@ -1432,9 +1432,9 @@
         "meta": "courses/PHYS1010/meta.json"
       },
       "sha256": {
-        "questions": "cbcddd2985d1f02429d8714305b86e8e7d8e175f1a702f6b3a84603a85d04784",
+        "questions": "20008afce945c1dfffce190aeab0b6c127fbf37b1f78fa2fa0020c3a4e5995fd",
         "taxonomy": "30f60a2283695bd8fbd0406b53127fdd6a4c8d4f8f67c7a84ffc012df924fc27",
-        "meta": "b462e9cd1f65f95a7382ea2b23792dc18d333e681e9c490b676981e9747af268"
+        "meta": "c0ce8efd97eed35cb37300d36711db8bc7ee68f64bbc15a8120e07c5b3f2a389"
       }
     },
     {
@@ -2132,7 +2132,7 @@
       "department": "计算机科学与技术学院",
       "category": "professional",
       "total": 357,
-      "quarantined": 3,
+      "quarantined": 10,
       "by_origin": {
         "official": 233,
         "community": 4,
@@ -2157,9 +2157,9 @@
         "meta": "courses/011146/meta.json"
       },
       "sha256": {
-        "questions": "8fdd050e0431bcf8db20b7f55ef3a491d2b27debf1ffd63be5e9c08bb7b05ae9",
+        "questions": "ce08deacd74d72648081f23344a7b06b8f9f0e55665b175f4c9226cb883a9bb6",
         "taxonomy": "66fe7ee76b35ab65afb2340adbdfb15f1d41a1176afa6904b1cccd314a34e7ac",
-        "meta": "54e59067b3010699567525ded3a2f6d4e7c0e1d0763cc28ebd4e9b42d0de586d"
+        "meta": "af486a32e01b76c397944879f3682edafff77b05fb20894beb001a2726654779"
       }
     },
     {
@@ -2558,7 +2558,7 @@
       "department": "计算机科学与技术学院",
       "category": "professional",
       "total": 426,
-      "quarantined": 13,
+      "quarantined": 20,
       "by_origin": {
         "official": 242,
         "community": 0,
@@ -2580,9 +2580,9 @@
         "meta": "courses/011174/meta.json"
       },
       "sha256": {
-        "questions": "32bc1ea218051834c8e3e619d87fe66be4321f5e8bb469023c515ddaed730600",
+        "questions": "615daa53d6d6b8636be9800411f4f148589a2fef0a316537960353ddf66fae79",
         "taxonomy": "bc90a1e885795810d64fc2b235ced75455d4bfeccc25dfa858dc3f538591594b",
-        "meta": "f8fc06b2dee9ba7f65194e82485c91d4a44a2cc428a580c11b0bdbe61b944461"
+        "meta": "2ad3245250d330bdfe2967d6a668bf14a638b17f9d8f11a2775cd99cccc446a0"
       }
     },
     {
@@ -2655,7 +2655,7 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 853,
-      "quarantined": 0,
+      "quarantined": 4,
       "by_origin": {
         "official": 822,
         "community": 0,
@@ -2671,9 +2671,9 @@
         "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "questions": "c689a081258aa38b49e83b4cc178f4f62136f19bc7f8171a8503ff1583655da7",
+        "questions": "22ceb682e23a1e437c0899b43314d644b73069007f3d1dc67b66ee6d427f8546",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "meta": "0886dadce67a5a6f04ae55e1ed71cb3349ca85191c6a7867f1cadecc1668211a"
+        "meta": "1dbd4dafba5bc128df60b10aed226f2bf393d763cd5647519e07fb4c4e105df5"
       }
     },
     {
@@ -2790,7 +2790,7 @@
       "department": "计算机科学与技术学院",
       "category": "professional",
       "total": 556,
-      "quarantined": 10,
+      "quarantined": 14,
       "by_origin": {
         "official": 482,
         "community": 0,
@@ -2808,9 +2808,9 @@
         "meta": "courses/011119/meta.json"
       },
       "sha256": {
-        "questions": "a7dc484db1d2485f5668a54cb13c89452f0b015a22654666254c4594f34b1351",
+        "questions": "acd1633158fc0606e7afef552280f773e303cf992052c060b1c84fc4d70a250e",
         "taxonomy": "b2ffbbdd001831b47d30fae8be2e68fc85d659c64553ea4cdfeaa1cb548ae960",
-        "meta": "2007c0fd803bd0b07289d72e0053ffb14366e499d9a435335020a9f57991c94b"
+        "meta": "7909304185bd1deacd98bec7ddc120a13384f0245575f01d386773ffd4cb3bbd"
       }
     },
     {
