@@ -140,77 +140,196 @@
 | `EE3502` | verified | 4 | verifier-EE3502-2, verifier-EE3502-3, verifier-EE3502-4, verifier-EE3502-5 |
 | `PHYS1009B` | verified | 3 | verifier-PHYS1009B-1, verifier-PHYS1009B-2, verifier-PHYS1009B-3 |
 
-## 质量抽检：三票盲判与四格表
+## 质量抽检：98% 准确率 / 95% 置信度全池随机抽检
 
-抽检按 `AGENTS.md` 第“批量补题质量抽检规范”执行。最终录入题目总数 $n=1978$，样本量：
+### 抽样规范与抽样框
 
-$$m=\left\lceil \frac{n}{\sqrt{n}} \right\rceil=\left\lceil\sqrt{1978}\right\rceil=45.$$
+- 验收标准：**正确率 98%（允许错误率上界 $\varepsilon=2\%$），置信水平 95%（$\alpha=0.05$）**。
+- 抽样框：本批已录题目 1978 条 + ledger 中 `skipped`/`blocked` 资源摘要 122 条，共 $N=2100$ 条。**注意：正例单位为题目、负例单位仍为资源摘要，属于历史数据限制下的混合单位操作性抽检，不是严格题目级总体推断。** 按要求在本批不强行改造单位，仅按全池简单随机执行并明确该局限。
+- 样本量公式（保守式，写入 `AGENTS.md`/Skill）：
 
-抽检池采用分层抽样：从本批 verified 的正例题目中抽 22 项、从已判定 skipped/未录入的负例材料中抽 23 项，打乱顺序后仅向 3 个独立 subagent 提供匿名内容，不提供真值、ledger 或彼此投票。三项投票以多数决定合议结果；真值为本轮 ledger/verifier 的最终判定。
+$$m=\min\left(N,\left\lceil\frac{\ln(1-0.95)}{\ln(1-0.02)}\right\rceil\right)=\min(2100,149)=149.$$
+
+- 有限总体精确超几何校核：$d=\lfloor0.02N\rfloor+1=43$，最小满足 $P_0\le0.05$ 的 $m=140$；本轮按规范统一采用保守值 **149**。
+- 抽样方法：全池无放回简单随机抽样（不按正负例分层），固定随机种子 `2026121902` 以复现；样本顺序随机打乱后再匿名编号 `S001`–`S149`，交由 3 个独立 subagent 盲判，投票者不接触真值、ledger 或他人投票。
+- 抽样结果：真值构成 **正例 140 条 + 负例 9 条**（自然比例约 94.2%/5.8%，符合全池随机预期）。三票概况：v1: positive 135, negative 14；v2: positive 127, negative 22；v3: positive 132, negative 17。
 
 ### 四格表
 
 | | 合议判为正例 | 合议判为负例 |
-| --- | --- | --- |
-| 真值为正例 | 真阳性 TP = 22 | 假阴性 FN = 0 |
-| 真值为负例 | 假阳性 FP = 0 | 真阴性 TN = 23 |
+| --- | ---: | ---: |
+| 真值为正例 | 真阳性 TP = 132 | 假阴性 FN = 8 |
+| 真值为负例 | 假阳性 FP = 0 | 真阴性 TN = 9 |
 
-- 样本量：45（22 正例 + 23 负例）
-- 三票完全一致：43 / 45；有分歧：2 / 45
-- 准确率：100%（45/45）；精确率：100%（22/22）；召回率：100%（22/22）；F1：100%（分母非零）。
+- 样本量：149；准确率 = (132+9)/149 = 141/149 ≈ 94.63%
+- 精确率 = TP/(TP+FP) = 132/132 = 100.00%；召回率 = TP/(TP+FN) = 132/140 ≈ 94.29%；F1 ≈ 97.06%
+- 特异度 = TN/(TN+FP) = 9/9 = 100.00%
 
-### 分歧与整改
+### 多数票判负的 8 项与解读
 
-- `S11`（EE2004 802.11 隐藏终端题）：1 票判负（认为应为 CTS 而非 RTS），2 票判正；合议正例。抽检发现原来源参考答案 B 的技术错误，已由 author 更正为 C（CTS）并注明来源勘误，经全新 verifier 复核通过。
-- `S32`（EE2004 TCP 场景题）：1 票判负（认为题面引用缺失图），2 票判正；合议正例。已由 author 将题面改写为自包含文字描述并移除缺图引用，经全新 verifier 复核通过。
-- 抽检投票记录保留原始三票，不对历史投票追改；整改后的课程状态以 ledger/verification 为准。
+| 样本 | 真值 | 三票 | 合议 | 参考对象 |
+| --- | --- | --- | --- | --- |
+| S001 | positive | positive/negative/negative | negative | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-187 |
+| S024 | positive | positive/negative/negative | negative | EE3006-xhshelf-computing-exam-feixu-ee3006-2023-a-15 |
+| S033 | positive | positive/negative/negative | negative | 210708-xhshelf-intake-login-210708-944bd6a981b9d7a4-08 |
+| S041 | positive | positive/negative/negative | negative | 210074-xhshelf-computing-study-feixu-210073-210074-lab-manuals-04 |
+| S064 | positive | negative/negative/negative | negative | 210708-xhshelf-intake-login-210708-944bd6a981b9d7a4-07 |
+| S094 | positive | negative/positive/negative | negative | EE2004-xhshelf-eng-exam-ee2004-b318762d-38 |
+| S126 | positive | negative/negative/negative | negative | MIL1001-xhshelf-hum-MIL1001-homework-feixu-29 |
+| S143 | positive | negative/negative/positive | negative | AI1001B-xhshelf-intake-login-AI1001B-6cfbffa52cfc335d-12 |
+
+说明：本轮 8 个假阴性主要来自抽样展示文本的截断或未渲染原图（例如题干引用图、解析被截断），导致投票者无法确认“完整可独立作答”；其中 `S126` 还被全部三票指出知识点答案可能有误（MIL1001 马汉海权条件题）。按本次用户要求，仅重做四格表并更新报告，未据此继续修改课程题目；若作为正式整改轮，应对这些条目补齐原图/完整解析并重新核查。多数票判负不等于已确认全部为真实错题，报告保留原始投票与样本内容供复核。
 
 ### 样本明细
 
 | 样本 | 真值 | 三票（v1/v2/v3） | 合议 | 四格 | 参考对象 |
 | --- | --- | --- | --- | --- | --- |
-| S01 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-39 |
-| S02 | negative | negative/negative/negative | negative | TN | 210078 资源#1 |
-| S03 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-mp-feixu-phys1008a-study-d5f53e87-24 |
-| S04 | negative | negative/negative/negative | negative | TN | 210072 资源#0 |
-| S05 | negative | negative/negative/negative | negative | TN | 221001 资源#1 |
-| S06 | positive | positive/positive/positive | positive | TP | AI2001B-xhshelf-computing-lectures-gh-ustc-course-materi-ai2001a-05 |
-| S07 | negative | negative/negative/negative | negative | TN | CS2003 资源#2 |
-| S08 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-intake-login-PHYS1008B-20ec6963de86f76d-75 |
-| S09 | negative | negative/negative/negative | negative | TN | AI3003 资源#1 |
-| S10 | positive | positive/positive/positive | positive | TP | 210078-xhshelf-intake-login-210078-d5c828d10fe724f2-08 |
-| S11 | positive | negative/positive/positive | positive | TP | EE2004-xhshelf-eng-exam-ee2004-57b73bcd-07 |
-| S12 | positive | positive/positive/positive | positive | TP | 210060-xhshelf-intake-login-210060-85b682714b8ff352-07 |
-| S13 | negative | negative/negative/negative | negative | TN | PHYS1008B 资源#7 |
-| S14 | negative | negative/negative/negative | negative | TN | CS4005 资源#2 |
-| S15 | negative | negative/negative/negative | negative | TN | EE3007 资源#0 |
-| S16 | negative | negative/negative/negative | negative | TN | 210073 资源#1 |
-| S17 | negative | negative/negative/negative | negative | TN | PHYS1008B 资源#0 |
-| S18 | positive | positive/positive/positive | positive | TP | PHYS1009B-xhshelf-intake-login-PHYS1009B-2602370c2efb9e99-13 |
-| S19 | negative | negative/negative/negative | negative | TN | PHYS1008B 资源#2 |
-| S20 | negative | negative/negative/negative | negative | TN | 210706 资源#2 |
-| S21 | negative | negative/negative/negative | negative | TN | 011179 资源#11 |
-| S22 | positive | positive/positive/positive | positive | TP | 210078-xhshelf-intake-login-210078-ca16a68feffefc27-49 |
-| S23 | positive | positive/positive/positive | positive | TP | 011703-xhshelf-computing-lectures-gh-ustc-cs-courses-re-011703-h-03 |
-| S24 | positive | positive/positive/positive | positive | TP | 210004-xhshelf-intake-login-210004-0b462886857e13c8-18 |
-| S25 | negative | negative/negative/negative | negative | TN | HS1531 资源#0 |
-| S26 | negative | negative/negative/negative | negative | TN | CS4004 资源#3 |
-| S27 | negative | negative/negative/negative | negative | TN | 210706 资源#1 |
-| S28 | positive | positive/positive/positive | positive | TP | EE3006-xhshelf-computing-homework-feixu-ee3006-answers-23 |
-| S29 | positive | positive/positive/positive | positive | TP | CS3701-xhshelf-computing-lectures-web-cs3701-01 |
-| S30 | positive | positive/positive/positive | positive | TP | EE3006-xhshelf-computing-exam-feixu-ee3006-2023-a-18 |
-| S31 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-intake-login-PHYS1008B-20ec6963de86f76d-06 |
-| S32 | positive | negative/positive/positive | positive | TP | EE2004-xhshelf-eng-exam-ee2004-6ccfbd8d-25 |
-| S33 | negative | negative/negative/negative | negative | TN | CS4001 资源#2 |
-| S34 | negative | negative/negative/negative | negative | TN | 210078 资源#3 |
-| S35 | positive | positive/positive/positive | positive | TP | MIL1001-xhshelf-hum-MIL1001-homework-feixu-45 |
-| S36 | negative | negative/negative/negative | negative | TN | 011044 资源#0 |
-| S37 | positive | positive/positive/positive | positive | TP | 033002-xhshelf-computing-lectures-gh-ustc-learning-mate-033002-3sp-information-theory-a-17 |
-| S38 | negative | negative/negative/negative | negative | TN | 210514 资源#1 |
-| S39 | negative | negative/negative/negative | negative | TN | CS4004 资源#0 |
-| S40 | positive | positive/positive/positive | positive | TP | PHYS1009B-xhshelf-intake-login-PHYS1009B-2602370c2efb9e99-64 |
-| S41 | positive | positive/positive/positive | positive | TP | MIL1001-xhshelf-hum-MIL1001-homework-feixu-12 |
-| S42 | negative | negative/negative/negative | negative | TN | 011704 资源#5 |
-| S43 | negative | negative/negative/negative | negative | TN | EE2004 资源#9 |
-| S44 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-intake-login-PHYS1008B-20ec6963de86f76d-66 |
-| S45 | positive | positive/positive/positive | positive | TP | CS3001H-xhshelf-computing-notes-gh-ustc-course-resour-cs3001h-h-08 |
+| S001 | positive | positive/negative/negative | negative | FN | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-187 |
+| S002 | positive | positive/positive/positive | positive | TP | 221001-xhshelf-intake-login-221001-1d0e0f6c05185769-20 |
+| S003 | positive | positive/positive/positive | positive | TP | 219001-xhshelf-intake-login-219001-ef8d01e47f446782-23 |
+| S004 | positive | positive/positive/positive | positive | TP | EE2004-xhshelf-eng-exam-ee2004-159a90f7-15 |
+| S005 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-intake-login-PHYS1008B-20ec6963de86f76d-60 |
+| S006 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-83 |
+| S007 | positive | positive/positive/positive | positive | TP | 210078-xhshelf-intake-login-210078-ca16a68feffefc27-23 |
+| S008 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-intake-login-PHYS1008B-20ec6963de86f76d-29 |
+| S009 | positive | positive/positive/positive | positive | TP | 011187-xhshelf-intake-011187-e72270ce45e3e50d-10 |
+| S010 | positive | positive/positive/positive | positive | TP | 210078-xhshelf-intake-login-210078-ca16a68feffefc27-38 |
+| S011 | positive | positive/positive/positive | positive | TP | PHYS1009B-xhshelf-intake-login-PHYS1009B-2602370c2efb9e99-66 |
+| S012 | positive | positive/positive/positive | positive | TP | 210004-xhshelf-intake-login-210004-0b462886857e13c8-24 |
+| S013 | positive | positive/positive/positive | positive | TP | CS4001-xhshelf-computing-exam-guch-cs4001-digitalimageprocessinganalysis2026s-pdf-26 |
+| S014 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-230 |
+| S015 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-268 |
+| S016 | positive | positive/positive/positive | positive | TP | 221001-xhshelf-intake-login-221001-1d0e0f6c05185769-03 |
+| S017 | positive | positive/positive/positive | positive | TP | 210031-xhshelf-intake-login-210031-b9844a23e512b2d0-20 |
+| S018 | positive | positive/positive/positive | positive | TP | MIL1001-xhshelf-hum-MIL1001-homework-feixu-10 |
+| S019 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-188 |
+| S020 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-231 |
+| S021 | positive | positive/positive/positive | positive | TP | 219001-xhshelf-intake-login-219001-0f25c8a9207932b3-11 |
+| S022 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-140 |
+| S023 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-284 |
+| S024 | positive | positive/negative/negative | negative | FN | EE3006-xhshelf-computing-exam-feixu-ee3006-2023-a-15 |
+| S025 | positive | positive/positive/positive | positive | TP | 210078-xhshelf-intake-login-210078-ca16a68feffefc27-15 |
+| S026 | negative | negative/negative/negative | negative | TN | 010009 资源#2 |
+| S027 | positive | positive/positive/positive | positive | TP | 210004-xhshelf-intake-login-210004-0b462886857e13c8-20 |
+| S028 | positive | positive/positive/positive | positive | TP | 210708-xhshelf-intake-login-210708-ee02c3bb33998d21-11 |
+| S029 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-intake-login-PHYS1008B-20ec6963de86f76d-61 |
+| S030 | positive | positive/positive/positive | positive | TP | 210074-xhshelf-computing-lectures-gh-ustc-learning-mate-210074-2sp-electronic-technology-experiment-ii-03 |
+| S031 | positive | positive/positive/positive | positive | TP | 210060-xhshelf-intake-login-210060-a4ce9e517dd6cccb-12 |
+| S032 | positive | positive/positive/positive | positive | TP | EE2004-xhshelf-eng-exam-ee2004-159a90f7-25 |
+| S033 | positive | positive/negative/negative | negative | FN | 210708-xhshelf-intake-login-210708-944bd6a981b9d7a4-08 |
+| S034 | positive | positive/positive/positive | positive | TP | 011704-xhshelf-computing-projects-gh-ustc-ds-undergradu-011704-17 |
+| S035 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-141 |
+| S036 | positive | positive/negative/positive | positive | TP | 219001-xhshelf-intake-login-219001-ef8d01e47f446782-13 |
+| S037 | positive | positive/positive/positive | positive | TP | PHYS1009B-xhshelf-intake-login-PHYS1009B-2602370c2efb9e99-100 |
+| S038 | positive | positive/positive/positive | positive | TP | 210078-xhshelf-intake-login-210078-d5c828d10fe724f2-07 |
+| S039 | positive | positive/positive/positive | positive | TP | EE2004-xhshelf-eng-exam-ee2004-b318762d-04 |
+| S040 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-61 |
+| S041 | positive | positive/negative/negative | negative | FN | 210074-xhshelf-computing-study-feixu-210073-210074-lab-manuals-04 |
+| S042 | positive | positive/positive/positive | positive | TP | 221001-xhshelf-intake-login-221001-1d0e0f6c05185769-09 |
+| S043 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-66 |
+| S044 | positive | positive/positive/positive | positive | TP | PHYS1009B-xhshelf-intake-login-PHYS1009B-2602370c2efb9e99-01 |
+| S045 | positive | positive/positive/positive | positive | TP | PHYS1009B-xhshelf-intake-login-PHYS1009B-2602370c2efb9e99-97 |
+| S046 | positive | positive/negative/positive | positive | TP | 219001-xhshelf-intake-login-219001-0f25c8a9207932b3-14 |
+| S047 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-13 |
+| S048 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-mp-feixu-phys1008a-study-d5f53e87-09 |
+| S049 | positive | positive/positive/positive | positive | TP | 219001-xhshelf-intake-login-219001-ef8d01e47f446782-18 |
+| S050 | positive | positive/positive/positive | positive | TP | PHYS1009B-xhshelf-intake-login-PHYS1009B-2602370c2efb9e99-35 |
+| S051 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-intake-login-PHYS1008B-20ec6963de86f76d-14 |
+| S052 | positive | positive/positive/positive | positive | TP | PHYS1009B-xhshelf-intake-login-PHYS1009B-2602370c2efb9e99-108 |
+| S053 | negative | negative/negative/negative | negative | TN | 210060 资源#3 |
+| S054 | positive | positive/positive/positive | positive | TP | 210060-xhshelf-intake-login-210060-85b682714b8ff352-07 |
+| S055 | positive | positive/positive/positive | positive | TP | 011704-xhshelf-computing-projects-gh-ustc-ds-undergradu-011704-06 |
+| S056 | positive | positive/positive/positive | positive | TP | CS3001H-xhshelf-computing-notes-gh-ustc-course-resour-cs3001h-h-03 |
+| S057 | positive | positive/positive/positive | positive | TP | 011704-xhshelf-computing-projects-gh-ustc-ds-undergradu-011704-05 |
+| S058 | positive | positive/positive/positive | positive | TP | 210078-xhshelf-intake-210078-ffff68f1debfef37-06 |
+| S059 | positive | positive/positive/positive | positive | TP | 210073-xhshelf-computing-lectures-gh-ustc-learning-mate-210073-2fa-electronic-technology-experiment-i-06 |
+| S060 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-04 |
+| S061 | positive | positive/positive/positive | positive | TP | 210716-xhshelf-computing-lectures-gh-ustc-learning-mate-210716-3sp-deep-learning-practice-07 |
+| S062 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-267 |
+| S063 | positive | positive/positive/positive | positive | TP | EE3006-xhshelf-computing-exam-feixu-ee3006-2024-a-19 |
+| S064 | positive | negative/negative/negative | negative | FN | 210708-xhshelf-intake-login-210708-944bd6a981b9d7a4-07 |
+| S065 | positive | positive/positive/negative | positive | TP | 023317-xhshelf-intake-login-023317-5286e5bda74f2a10-14 |
+| S066 | positive | positive/positive/positive | positive | TP | 210004-xhshelf-intake-login-210004-0b462886857e13c8-13 |
+| S067 | positive | positive/negative/positive | positive | TP | 210514-xhshelf-ustcgit-210514-ypb-assignments-labs-08 |
+| S068 | positive | negative/positive/positive | positive | TP | 033002-xhshelf-computing-lectures-gh-ustc-learning-mate-033002-3sp-information-theory-a-20 |
+| S069 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-119 |
+| S070 | positive | positive/positive/positive | positive | TP | EE2004-xhshelf-eng-exam-ee2004-57b73bcd-19 |
+| S071 | positive | positive/positive/positive | positive | TP | 210078-xhshelf-intake-login-210078-ca16a68feffefc27-29 |
+| S072 | positive | positive/positive/positive | positive | TP | PHYS1009B-xhshelf-intake-login-PHYS1009B-2602370c2efb9e99-53 |
+| S073 | positive | positive/positive/positive | positive | TP | AI1001A-xhshelf-computing-projects-gh-ustc-ai-sgy-source-experiment-01 |
+| S074 | positive | positive/negative/positive | positive | TP | 010209-xhshelf-intake-login-010209-cc0e149ae480af85-02 |
+| S075 | positive | positive/positive/positive | positive | TP | 210060-xhshelf-intake-login-210060-85b682714b8ff352-01 |
+| S076 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-275 |
+| S077 | positive | positive/positive/positive | positive | TP | 210716-xhshelf-computing-lectures-gh-ustc-learning-mate-210716-3sp-deep-learning-practice-01 |
+| S078 | positive | positive/positive/positive | positive | TP | 210060-xhshelf-intake-login-210060-a4ce9e517dd6cccb-22 |
+| S079 | positive | positive/positive/positive | positive | TP | 011179-xhshelf-computing-lectures-gh-ustc-cs-courses-re-011179-web-07 |
+| S080 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-174 |
+| S081 | positive | positive/positive/positive | positive | TP | EE2004-xhshelf-eng-exam-ee2004-27b02309-11 |
+| S082 | positive | positive/positive/positive | positive | TP | 011704-xhshelf-computing-projects-gh-ustc-ds-undergradu-011704-03 |
+| S083 | positive | positive/positive/positive | positive | TP | 219001-xhshelf-intake-login-219001-f40f1ef1cd619548-02 |
+| S084 | positive | positive/positive/positive | positive | TP | PHYS1009B-xhshelf-intake-login-PHYS1009B-2602370c2efb9e99-225 |
+| S085 | positive | positive/positive/positive | positive | TP | 210031-xhshelf-intake-login-210031-b9844a23e512b2d0-18 |
+| S086 | positive | positive/positive/positive | positive | TP | EE2004-xhshelf-eng-exam-ee2004-b318762d-09 |
+| S087 | positive | positive/positive/positive | positive | TP | 210074-xhshelf-computing-lectures-gh-ustc-learning-mate-210074-2sp-electronic-technology-experiment-ii-05 |
+| S088 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-332 |
+| S089 | positive | positive/positive/positive | positive | TP | 011179-xhshelf-intake-login-011179-9167b97eda02f8c4-06 |
+| S090 | positive | positive/positive/positive | positive | TP | EE2004-xhshelf-eng-exam-ee2004-57b73bcd-13 |
+| S091 | positive | positive/positive/positive | positive | TP | 006502-xhshelf-intake-login-006502-327417b85687da4f-08 |
+| S092 | positive | positive/positive/positive | positive | TP | MIL1001-xhshelf-hum-MIL1001-homework-feixu-46 |
+| S093 | positive | positive/positive/positive | positive | TP | 033002-xhshelf-computing-lectures-gh-ustc-learning-mate-033002-3sp-information-theory-a-08 |
+| S094 | positive | negative/positive/negative | negative | FN | EE2004-xhshelf-eng-exam-ee2004-b318762d-38 |
+| S095 | positive | positive/positive/positive | positive | TP | 210077-xhshelf-intake-login-210077-4c737cd4fc74ec43-06 |
+| S096 | positive | positive/positive/positive | positive | TP | PHYS1009B-xhshelf-intake-login-PHYS1009B-2602370c2efb9e99-114 |
+| S097 | negative | negative/negative/negative | negative | TN | 011152 资源#0 |
+| S098 | positive | positive/positive/positive | positive | TP | 210078-xhshelf-intake-210078-ffff68f1debfef37-11 |
+| S099 | positive | positive/positive/positive | positive | TP | PHYS1009B-xhshelf-intake-login-PHYS1009B-2602370c2efb9e99-31 |
+| S100 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-intake-login-PHYS1008B-20ec6963de86f76d-75 |
+| S101 | positive | positive/positive/positive | positive | TP | 210060-xhshelf-intake-login-210060-85b682714b8ff352-18 |
+| S102 | positive | positive/positive/positive | positive | TP | PHYS1009B-xhshelf-intake-login-PHYS1009B-2602370c2efb9e99-144 |
+| S103 | positive | positive/positive/positive | positive | TP | 210031-xhshelf-intake-login-210031-b9844a23e512b2d0-17 |
+| S104 | positive | positive/positive/positive | positive | TP | EE2004-xhshelf-eng-exam-ee2004-6ccfbd8d-10 |
+| S105 | negative | negative/negative/negative | negative | TN | 033001 资源#0 |
+| S106 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-intake-login-PHYS1008B-20ec6963de86f76d-08 |
+| S107 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-intake-login-PHYS1008B-20ec6963de86f76d-63 |
+| S108 | positive | positive/positive/positive | positive | TP | EE2004-xhshelf-eng-exam-ee2004-b318762d-11 |
+| S109 | positive | positive/positive/positive | positive | TP | EE2004-xhshelf-eng-exam-ee2004-57b73bcd-03 |
+| S110 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-36 |
+| S111 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-191 |
+| S112 | positive | positive/positive/positive | positive | TP | EE2004-xhshelf-eng-exam-ee2004-57b73bcd-20 |
+| S113 | positive | positive/positive/positive | positive | TP | EE3006-xhshelf-computing-exam-feixu-ee3006-2024-a-08 |
+| S114 | positive | positive/positive/positive | positive | TP | 210514-xhshelf-ustcgit-210514-ypb-assignments-labs-30 |
+| S115 | positive | positive/positive/positive | positive | TP | AI2001B-xhshelf-computing-lectures-gh-ustc-course-materi-ai2001a-30 |
+| S116 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-intake-login-PHYS1008B-20ec6963de86f76d-70 |
+| S117 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-214 |
+| S118 | positive | positive/negative/positive | positive | TP | 219001-xhshelf-intake-login-219001-0f25c8a9207932b3-07 |
+| S119 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-271 |
+| S120 | positive | positive/positive/positive | positive | TP | CS3001H-xhshelf-intake-login-CS3001H-4f16788faa6b7713-08 |
+| S121 | positive | positive/positive/positive | positive | TP | 210708-xhshelf-intake-login-210708-ee02c3bb33998d21-05 |
+| S122 | positive | positive/positive/positive | positive | TP | CS3001H-xhshelf-intake-login-CS3001H-4f16788faa6b7713-04 |
+| S123 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-211 |
+| S124 | negative | negative/negative/negative | negative | TN | CS2701 资源#0 |
+| S125 | positive | positive/positive/positive | positive | TP | 210078-xhshelf-intake-210078-ffff68f1debfef37-12 |
+| S126 | positive | negative/negative/negative | negative | FN | MIL1001-xhshelf-hum-MIL1001-homework-feixu-29 |
+| S127 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-326 |
+| S128 | positive | positive/positive/positive | positive | TP | EE2004-xhshelf-eng-exam-ee2004-4a5f8c3b-01 |
+| S129 | negative | negative/negative/negative | negative | TN | 210078 资源#7 |
+| S130 | positive | positive/positive/positive | positive | TP | CS4001-xhshelf-computing-exam-guch-cs4001-digitalimageprocessinganalysis2026s-pdf-30 |
+| S131 | negative | negative/negative/negative | negative | TN | EE2004 资源#6 |
+| S132 | positive | positive/positive/positive | positive | TP | EE2004-xhshelf-eng-lectures-ee2004-34e82ff7-04 |
+| S133 | negative | negative/negative/negative | negative | TN | HS1531 资源#1 |
+| S134 | positive | positive/negative/positive | positive | TP | AI1001B-xhshelf-ustcgit-ai1001b-2026fa-05-cnn-gnn-06 |
+| S135 | negative | negative/negative/negative | negative | TN | 010217 资源#0 |
+| S136 | positive | positive/positive/positive | positive | TP | EE3006-xhshelf-computing-exam-feixu-ee3006-2023-a-08 |
+| S137 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-112 |
+| S138 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-intake-login-PHYS1008B-20ec6963de86f76d-15 |
+| S139 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-136 |
+| S140 | positive | positive/positive/positive | positive | TP | 219001-xhshelf-intake-login-219001-0f25c8a9207932b3-09 |
+| S141 | positive | positive/positive/positive | positive | TP | AI1001B-xhshelf-ustcgit-ai1001b-2026fa-05-cnn-gnn-02 |
+| S142 | positive | positive/positive/positive | positive | TP | PHYS1008B-xhshelf-intake-login-PHYS1008B-20ec6963de86f76d-04 |
+| S143 | positive | negative/negative/positive | negative | FN | AI1001B-xhshelf-intake-login-AI1001B-6cfbffa52cfc335d-12 |
+| S144 | positive | positive/positive/positive | positive | TP | 219001-xhshelf-intake-login-219001-0f25c8a9207932b3-17 |
+| S145 | positive | positive/positive/positive | positive | TP | 006502-xhshelf-intake-login-006502-4fe2a801250f10df-05 |
+| S146 | positive | positive/positive/positive | positive | TP | 219001-xhshelf-intake-login-219001-ef8d01e47f446782-28 |
+| S147 | positive | positive/positive/positive | positive | TP | PHYS1009B-xhshelf-intake-login-PHYS1009B-2602370c2efb9e99-140 |
+| S148 | positive | positive/positive/positive | positive | TP | EE3502-xhshelf-intake-EE3502-2a260bfe54f27aef-157 |
+| S149 | positive | positive/positive/positive | positive | TP | 006502-xhshelf-intake-login-006502-327417b85687da4f-02 |
