@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35332,
-    "quarantined": 341,
+    "questions": 35335,
+    "quarantined": 344,
     "by_origin": {
-      "official": 15472,
+      "official": 15471,
       "community": 3834,
-      "ai": 16026
+      "ai": 16030
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 1,
       "by_origin": {
-        "official": 394,
+        "official": 393,
         "community": 14,
-        "ai": 104
+        "ai": 105
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "26826e616325574cf727ff511810027532d27b0dcbdb7a549c5ac44e5a9bea2b",
+        "questions": "14521dd6e72340543c3e998a1494cb7a923aa210072e59cb42abb13effd13807",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "b5aba176156e6539f34dad8d1d568839f07bb298f59fc6746a39e7c6a35f183a"
+        "meta": "bd9ebf6ee1742448e1a0c7ae8efc4652b38c6fda1a8c8b484a4f56599aa32faf"
       }
     },
     {
@@ -1749,9 +1749,9 @@
         "meta": "courses/MATH3002/meta.json"
       },
       "sha256": {
-        "questions": "2418af44d9ea76d289ca1f8783b2d5216d2494b106e6fcf2584eccf6924284b7",
+        "questions": "34e2d4ef96bb7352a9e7fe3f2cb70ef815a9c71e484cae7fca9a3efbe76b1224",
         "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7",
-        "meta": "6dae9b572cb81a2082e73d02dd99caf3ecbf17e66cd5c20cfac405c4c095445e"
+        "meta": "b27a7aac2127229d4c060171103c7cc892e42a3570be9410a60f59292bd92f19"
       }
     },
     {
@@ -2380,7 +2380,7 @@
       "department": "数学科学学院",
       "category": "professional",
       "total": 765,
-      "quarantined": 0,
+      "quarantined": 3,
       "by_origin": {
         "official": 252,
         "community": 14,
@@ -2405,9 +2405,9 @@
         "meta": "courses/017144/meta.json"
       },
       "sha256": {
-        "questions": "ec5ee969016e895c124c7f52482331845d72b0be099d1ed24cf5588af81c78d0",
+        "questions": "a506094be58e56641ca7eee48439476db0b52bb6747b025fa232bd9a424f9345",
         "taxonomy": "896b1363f0217ff6b960cc0f816452b4b45ca07fdc420dd12d228f783cdb5b8f",
-        "meta": "1ce230c1129150d8436d920da39b9adbc474d9c988275b11f3e1ba6ec65eb6e1"
+        "meta": "a58831a7be532050676feb396bba19ad13be6c2e39e4fd17c02e03284ebc215c"
       }
     },
     {
@@ -4010,12 +4010,12 @@
       "name_en": "Stochastic Processes A",
       "department": "统计与金融系",
       "category": "professional",
-      "total": 19,
+      "total": 22,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 19
+        "ai": 22
       },
       "exam_years": [
         2017
@@ -4026,9 +4026,9 @@
         "meta": "courses/017131/meta.json"
       },
       "sha256": {
-        "questions": "5fecac672302e42dedac1575ddf073c85617cb363489dea5162bae681420be42",
+        "questions": "af741bb3a849757e0b1960c1524103942d1bf3ab203dc2337790fbece1c39c9b",
         "taxonomy": "df5150ed3200da11e6a95488ca61e4247edd8de552ca4bdc9da6e1ef841fee1c",
-        "meta": "1bb3b3b825142b233014cbe62b4514f51b89bbd26b166285a63eb22181f32d1d"
+        "meta": "273f77d65153c291cde4359763a355bc34d5f59e339ec1fe15138e2b2d83d820"
       }
     },
     {

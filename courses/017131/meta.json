@@ -7,23 +7,23 @@
   "category": "professional",
   "description": "随机过程 A 两套 2017 春季公开卷的逐题覆盖；同题关联既有条目，详情见 COVERAGE.md。",
   "stats": {
-    "total": 19,
+    "total": 22,
     "quarantined": 0,
     "taxonomy_nodes": 5,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 19
+      "ai": 22
     },
     "by_type": {
-      "blank": 6,
+      "blank": 7,
       "proof": 2,
-      "solve": 11
+      "solve": 13
     },
     "by_difficulty": {
-      "1": 5,
+      "1": 6,
       "2": 10,
-      "3": 4,
+      "3": 6,
       "4": 0,
       "5": 0
     },
@@ -35,19 +35,19 @@
     {
       "id": "stoch_a_2017s_final",
       "rights": "third_party_exam",
-      "description": "2017-06-12 春季期末（卷面半开卷），12 条独立记录；二、三沿用既有题与对账补解。",
-      "count": 12
+      "description": "2017-06-12 春季期末（卷面半开卷），14组完整原题；流星与骰子各保留全部同题小问。",
+      "count": 14
     },
     {
       "id": "stoch_a_2017s_mid",
       "rights": "third_party_exam",
-      "description": "2017-05-08 春季期中，7 条独立记录；其余同题及解释按题号对账。",
-      "count": 7
+      "description": "2017-05-08 春季期中，8组完整题；其余5组整题交叉映射。",
+      "count": 8
     }
   ],
   "known_notes": [
     "也西仅收录该课程两套公开卷，每套两页。按 017131 归档，与随机过程 B、017129 实用随机过程、MATH3006 应用随机过程区别。",
-    "两份卷的 27 题组与 45 个计明确填空的作答项均逐项对账；8 组引用既有题，其中期末二、期中一.6 的完整说明见 COVERAGE.md。",
+    "两份卷的 27 题组与 45 个计明确填空的作答项逐项对账：22组在本科目有完整记录，另外5组整组引用既有题。原期中一.2和期末二、三不再以跨课分散的片段代替完整作答。",
     "期中五按并行补位与单服务通道分别求生灭链及长期分布，条件未明确处不猜原意。仅数学重述和独立解，不转载扫描、原选项、版式或原解答。"
   ],
   "files": {
@@ -55,7 +55,7 @@
     "taxonomy": "courses/017131/taxonomy.json"
   },
   "sha256": {
-    "questions": "5fecac672302e42dedac1575ddf073c85617cb363489dea5162bae681420be42",
+    "questions": "af741bb3a849757e0b1960c1524103942d1bf3ab203dc2337790fbece1c39c9b",
     "taxonomy": "df5150ed3200da11e6a95488ca61e4247edd8de552ca4bdc9da6e1ef841fee1c"
   }
 }
