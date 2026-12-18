@@ -13,7 +13,7 @@
   "stats": {
     "courses": 149,
     "questions": 35552,
-    "quarantined": 1704,
+    "quarantined": 1712,
     "by_origin": {
       "official": 14156,
       "community": 3827,
@@ -503,7 +503,7 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 505,
-      "quarantined": 0,
+      "quarantined": 6,
       "by_origin": {
         "official": 123,
         "community": 0,
@@ -519,9 +519,9 @@
         "meta": "courses/EE2003/meta.json"
       },
       "sha256": {
-        "questions": "a5c69e2a6c7ea64974bcb90833c2aceae30977f83f45728920a1af3c99607965",
+        "questions": "233202c0a20aca1e51f7a8fe93a9721f23278ced916856004250fd035252a8bd",
         "taxonomy": "dfde976ca54c9c51f5dc6d9ccec5579918d851afde72c676b37d918d7f1a3e77",
-        "meta": "b7fc905c852a8b3e4be57166418733f96133a3be8d18d908b5249e538c765973"
+        "meta": "4bd70a579209e8bf88aedf8a0bd3e79c5064031f50f4e8e4442c5a4972f01fe4"
       }
     },
     {
@@ -2683,7 +2683,7 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 220,
-      "quarantined": 2,
+      "quarantined": 4,
       "by_origin": {
         "official": 217,
         "community": 0,
@@ -2698,9 +2698,9 @@
         "meta": "courses/010196/meta.json"
       },
       "sha256": {
-        "questions": "c7300f0da53df93a7e79693a4809ce691b476a60f064fe390ffe1b876575fe84",
+        "questions": "835deff317d53e7b639a71ae2e769fa2ba495a916df210865220be027b43dfaa",
         "taxonomy": "1f68a1981e020d3df1647919deac16be971874ccbee1a8f8002beea17ba07611",
-        "meta": "3c208945ac5f110241418294f98d41da247c1d6acf295fe8ce2c8bdce66a2fcf"
+        "meta": "a7117f9fa3153b4ad48a28af41e959312994d898dfe6c5cac8e5d324f11810ec"
       }
     },
     {
