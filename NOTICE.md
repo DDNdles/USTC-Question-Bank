@@ -256,6 +256,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `001702` 实分析(H) | `realh_23s_midterm`、`realh_23s_final`、`realh_20s_midterm`、`realh_21s_midterm`、`realh_21s_final`、`realh_19s_midterm`、`realh_19s_final`、`realh_16s_midterm`、`realh_16s_final`、`realh_17s_midterm`、`realh_25s_midterm` | `third_party_exam` | [荣誉课索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001702.json)的 2016、2019、2021、2023 春公开两卷、2017/2020 春期中及 2025 春期中回忆；独立复述与推导。[逐题覆盖与课号归属](courses/001702/COVERAGE.md)。不转载试卷或已有评分参考。 |
 
 | `210037` 数理逻辑与图论 | `mlgt_archive_final_01` | `third_party_exam` | [公开归档期末题本](https://github.com/guch8017/USTC_CS_EXAM/blob/57645848ed8749cdbb8fc693aa32d344d05325cc/Exams/MathLogicGT2025F.pdf)；课号已证而实际考试年份未定，独立重述与推导，不转载原卷、原图或助教答案。[逐题覆盖](courses/210037/COVERAGE.md)。 |
+| `CS4014` 计算机体系结构 | `ca2019_lab1`、`ca2019_lab3`、`ca2019_lab4`、`ca2019_lab5` | `third_party_notes` | 中国科大 2019 夏季《计算机体系结构》Lab1 设计短问及 Lab3–5 可独立回答的课程练习（非试卷），[原课程固定发布](https://github.com/Summer-Summer/ComputerArchitectureLab/tree/8ad310416c1909d1e3bc42500b2dd870a675c592)；Copyright (c) 2019 HaojunXia，[上游 MIT 原文](courses/CS4014/SOURCE-LICENSE-MIT.txt)，[Lab1–5 覆盖与版权边界](courses/CS4014/COVERAGE.md)。仅独立重述与推导，不转存课件、代码或第三方资料。 |
 
 ## 3. Downstream Usage Responsibility
 

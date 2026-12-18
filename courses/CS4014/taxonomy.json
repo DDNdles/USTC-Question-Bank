@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "course_code": "CS4014",
+  "nodes": [
+    {
+      "id": "ca.isa",
+      "parent_id": null,
+      "level": 1,
+      "name": "指令系统与硬件描述",
+      "chapter_ref": null
+    },
+    {
+      "id": "ca.isa.rv32i",
+      "parent_id": "ca.isa",
+      "level": 2,
+      "name": "RV32I 指令语义、格式与操作数",
+      "chapter_ref": "Lab1"
+    },
+    {
+      "id": "ca.isa.hdl",
+      "parent_id": "ca.isa",
+      "level": 2,
+      "name": "Verilog 类型及硬件语义",
+      "chapter_ref": "Lab1"
+    },
+    {
+      "id": "ca.pipeline",
+      "parent_id": null,
+      "level": 1,
+      "name": "处理器流水线",
+      "chapter_ref": null
+    },
+    {
+      "id": "ca.pipeline.datapath",
+      "parent_id": "ca.pipeline",
+      "level": 2,
+      "name": "五级流水数据通路",
+      "chapter_ref": "Lab1–2"
+    },
+    {
+      "id": "ca.pipeline.memory",
+      "parent_id": "ca.pipeline",
+      "level": 2,
+      "name": "段寄存器、同步 RAM 与子字访问",
+      "chapter_ref": "Lab1–2"
+    },
+    {
+      "id": "ca.pipeline.control",
+      "parent_id": "ca.pipeline",
+      "level": 2,
+      "name": "流水控制、链接与下一 PC",
+      "chapter_ref": "Lab1–2"
+    },
+    {
+      "id": "ca.pipeline.hazard",
+      "parent_id": "ca.pipeline",
+      "level": 2,
+      "name": "相关、前递、暂停与冲刷",
+      "chapter_ref": "Lab1–2"
+    },
+    {
+      "id": "ca.pipeline.branch",
+      "parent_id": "ca.pipeline",
+      "level": 2,
+      "name": "控制相关与分支预测",
+      "chapter_ref": "Lab1–4"
+    },
+    {
+      "id": "ca.memory",
+      "parent_id": null,
+      "level": 1,
+      "name": "存储层次结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "ca.memory.cache",
+      "parent_id": "ca.memory",
+      "level": 2,
+      "name": "Cache 地址映射、组织与访问",
+      "chapter_ref": "实验资料"
+    },
+    {
+      "id": "ca.memory.coherence",
+      "parent_id": "ca.memory",
+      "level": 2,
+      "name": "多 Cache 一致性",
+      "chapter_ref": "实验资料"
+    },
+    {
+      "id": "ca.ilp",
+      "parent_id": null,
+      "level": 1,
+      "name": "指令级并行",
+      "chapter_ref": null
+    },
+    {
+      "id": "ca.ilp.tomasulo",
+      "parent_id": "ca.ilp",
+      "level": 2,
+      "name": "Tomasulo 调度与数据相关",
+      "chapter_ref": "实验资料"
+    }
+  ]
+}

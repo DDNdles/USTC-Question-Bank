@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "code": "CS4014",
+  "name": "计算机体系结构",
+  "name_en": "Computer Architecture",
+  "department": "计算机科学与技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《计算机体系结构》课程资料题库：2019 夏季 Lab1 的 15 道 RV32I 流水线设计短问，及 Lab3–5 的 7 组可独立作答的缓存、分支预测、动态调度和一致性题。Lab2、个人验收/实验报告及依赖未附仿真配置的结果逐项在覆盖账说明，均非试卷。",
+  "stats": {
+    "total": 22,
+    "quarantined": 0,
+    "taxonomy_nodes": 14,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 22
+    },
+    "by_type": {
+      "solve": 22
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 12,
+      "3": 10,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2019
+    ]
+  },
+  "batches": [
+    {
+      "id": "ca2019_lab1",
+      "count": 15,
+      "rights": "third_party_notes",
+      "description": "2019 夏季 Lab1 CPU 设计报告的 15 道编号设计短问：独立题面与解答；非考试。"
+    },
+    {
+      "id": "ca2019_lab3",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "2019 夏季 Lab3：组相联写回及替换设计，独立题面和参考解，本批 1 条；非考试。"
+    },
+    {
+      "id": "ca2019_lab4",
+      "count": 2,
+      "rights": "third_party_notes",
+      "description": "2019 夏季 Lab4：BTB 与 BHT 及八行真值表，独立题面和参考解，本批 2 条；非考试。"
+    },
+    {
+      "id": "ca2019_lab5",
+      "count": 4,
+      "rights": "third_party_notes",
+      "description": "2019 夏季 Lab5：RAW 相关与三道通用综合问，独立题面和参考解，本批 4 条；非考试。"
+    }
+  ],
+  "known_notes": [
+    "也西书架只用于找到课程发布者；版权和许可证来自发布者固定修订中的 MIT 文件，保留完整原许可，详见 COVERAGE 与 SOURCE-LICENSE-MIT.txt。",
+    "不附作者原 PDF、代码、图像，不转存第三方规范、编译工具、SDK、测试程序或仿真资产；不把课程实验要求误写成考试真题。",
+    "与计算机组成原理 011145 有理论交叉；本批按实际教学模板题目逐号比对，无完全重复可整复。"
+  ],
+  "files": {
+    "questions": "courses/CS4014/questions.jsonl",
+    "taxonomy": "courses/CS4014/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "a63b64d7a8f20f13da5046286441f32da51eea8eed33ac3c61fe22722cdf8ad6",
+    "taxonomy": "9fb27d966b18a845e6f1da4ff4b82c8dc74fcca08272056108fc6e525deaa493"
+  }
+}

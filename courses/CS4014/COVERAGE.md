@@ -1,0 +1,79 @@
+# CS4014 计算机体系结构：来源与逐项覆盖
+
+## 2019 夏季 Lab1 CPU 设计报告（15/15）
+
+- **入口与身份。** [也西书架 CS4014](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/main/data/agent/courses/CS4014.json)，资源编号 **intake-CS4014-cbf781e5033030c3**，链接回课程发布者。发布者 [Summer-Summer/ComputerArchitectureLab 的 README](https://github.com/Summer-Summer/ComputerArchitectureLab/blob/8ad310416c1909d1e3bc42500b2dd870a675c592/README.md) 自称中国科大 2019 年夏季学期；保留这一称呼。资料是课程实验设计要求，不是考试、回忆试卷或已完成的学员报告。2018 年[中国科大教务处课程对应表 p.2](https://www.teach.ustc.edu.cn/wp-content/uploads/2018/12/C9%E9%AB%98%E6%A0%A1%E8%AF%BE%E7%A8%8B%E5%AF%B9%E5%BA%9320181214.pdf#page=2) 曾在中国科大栏列同名课 011135，这是历史对照；不把 011135 注入没有课码的 2019 原 PDF，入库码按当前书架 CS4014。
+- **固定原件。** [Lab1 PDF](https://github.com/Summer-Summer/ComputerArchitectureLab/blob/8ad310416c1909d1e3bc42500b2dd870a675c592/5_DetailDocuments/Lab1-CPU%E8%AE%BE%E8%AE%A1%E6%8A%A5%E5%91%8A.pdf) 物理 p.1，125,562 字节，Git blob 570cbda96f32f155b7f907fd54bc2f5cb047600a，SHA-256 99c5076ea4662bdc934bb5f0c470b3c70019bd9aea8599d43f555e58e3df70d2。同一目录的 [DOCX](https://github.com/Summer-Summer/ComputerArchitectureLab/blob/8ad310416c1909d1e3bc42500b2dd870a675c592/5_DetailDocuments/Lab1-CPU%E8%AE%BE%E8%AE%A1%E6%8A%A5%E5%91%8A.docx) 是同报告的文字版本，原号同为 1–15，不计成两份。固定[接口目录](https://github.com/Summer-Summer/ComputerArchitectureLab/tree/8ad310416c1909d1e3bc42500b2dd870a675c592/1_VerilogSourceCode/1_CPUCore_src)与[CPU 设计图](https://github.com/Summer-Summer/ComputerArchitectureLab/blob/8ad310416c1909d1e3bc42500b2dd870a675c592/4_ProjectDesignFiles/CPU%E8%AE%BE%E8%AE%A1%E5%9B%BE.pdf)只用于核对原作者的连线、阶段、位宽和端口。设计图 Git blob 28b856bea565b57d738800dc15cb45dc24d0d233。
+- **署名与版权。** Copyright (c) 2019 HaojunXia；发布者仓库 [固定 MIT LICENSE](https://github.com/Summer-Summer/ComputerArchitectureLab/blob/8ad310416c1909d1e3bc42500b2dd870a675c592/LICENSE) 原样保存在 [SOURCE-LICENSE-MIT.txt](SOURCE-LICENSE-MIT.txt)。MIT 在此是发布者对其软件及配套文档给出的许可，不覆盖其另引的手册、工具链、SDK、第三方测试、图片或模拟器，也不是本题库的 MIT 重新授权来源题。只保存原位、独立中文重述与独立推导，不转载实验原件、设计图、原始实现、测试、截图或联系方式。
+- **标准与推导口径。** ISA 语义对照 [RISC-V International RV32I](https://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html)；Verilog 默认符号依 IEEE Std 1364-2005 第 4.3 与 5.5.1 节。#6、#8、#9、#10、#12–14 涉及教学骨架：核端口语义、实际接线，按明确假设推导正确设计，不虚报作者给出完整译码或已运行。
+- **已有题核对。** 本批查同名/同课号、固定来源和计算机组成原理（011145）的 RAM、寄存器、RISC-V 与流水线题。011145-tb-193 是一般存储芯片地址划分；011145-exam-2025s-x-07 涉及分离式存储端口；011145-exam-2025s-f-08 为特定 load-use 示例；011145-exam-2025s-x-26 为不同七级流水线的冲刷情形。均是局部重合，不可整代五级同步接口和逐原号要求，不改已入库旧题。
+
+| 原号（PDF p.1） | 新题 ID | 原任务及已解决内容 | 固定配套证据 |
+| --- | --- | --- | --- |
+| 1 | CS4014-ca2019-lab01-01-sync-stage-memory | 两块同步存储器兼任阶段边界；同步读再登记多一拍；与 PC、WB 控制同拍。 | IDSegReg、WBSegReg、两同步 RAM |
+| 2 | CS4014-ca2019-lab01-02-word-address | 字索引 A[31:2]（整除 4）；低位选通道、顺序 PC 按字节。 | InstructionRam、DataRam 的字地址端口 |
+| 3 | CS4014-ca2019-lab01-03-subword-load | 小端字内选择、符号/零扩展；自然对齐与跨字区别。 | DataExt 只接一字，接收写回类型 |
+| 4 | CS4014-ca2019-lab01-04-subword-store | SB/SH 移数据与掩码，保留其它字节；不虚称跨字支持。 | ControlUnit、WBSegReg、DataRam 的四路写使能 |
+| 5 | CS4014-ca2019-lab01-05-register-clock | 原时钟下降沿写、组合读；ID/EX 用下一上升沿采样。 | RegisterFile 实际过程与顶层时钟 |
+| 6 | CS4014-ca2019-lab01-06-npc-priority | 最老有效重定向优先，EX 压 ID；EX JALR 与分支互斥。 | NPC_Generator 的端口阶段与顶层连线 |
+| 7 | CS4014-ca2019-lab01-07-verilog-signedness | 向量网线默认无符号，区分 SLT/SLTU 及两侧解释。 | ALU 输入类型与 IEEE 规范 |
+| 8 | CS4014-ca2019-lab01-08-alu-src1-pc | 置 1 取本指令 PC，AUIPC 用它与 U 立即数相加。 | 顶层 Operand1、跳转与链接分路 |
+| 9 | CS4014-ca2019-lab01-09-alu-src2-shamt | 01 是原五位字段，直接用于三个立即数移位；空译码不支持唯一编码断言。 | 顶层 Operand2、ControlUnit |
+| 10 | CS4014-ca2019-lab01-10-link-pc-select | JAL、JALR 取 PC+4 链接，区别跳转目标。 | ControlUnit、EXSegReg、MEMSegReg、顶层 ResultM |
+| 11 | CS4014-ca2019-lab01-11-loaded-byte-lane | 低两位与有效地址、RAM 返回字及保存类型对齐。 | WBSegReg 与 DataExt |
+| 12 | CS4014-ca2019-lab01-12-pipeline-bubbles | 真实近邻 load-use 暂停，普通 ALU RAW 可前递，重定向冲刷；本题不启用后续缓存等待。 | HarzardUnit 端口与五级通路 |
+| 13 | CS4014-ca2019-lab01-13-not-taken-flush | EX 已取分支更新 PC、清 D/E，不误清 PC；不取继续顺序执行。 | IFSegReg、IDSegReg、EXSegReg 使能／清零 |
+| 14 | CS4014-ca2019-lab01-14-forward-source-mask | RegReadE 高低位表示 EX 源一/二真读，未用字段不会误触发前递。 | ControlUnit、EXSegReg、HarzardUnit |
+| 15 | CS4014-ca2019-lab01-15-x0-forwarding | x0 恒零，不能成为前递写者或 load-use 目的匹配，不删除其它架构行为。 | RegisterFile 与 RV32I |
+
+Lab1 另要求了解指令范围、按路径设计模块、选是否改图并说明理由，是报告范围/自由设计说明，不是有独立原号的额外题；课前工具、引用网站、设计图和课堂讲解不另计题。**15 编号原位，15 新题，0 整复，0 题待补输入**；共同上下文并入题目，不重复计数。
+
+## 2019 夏季 Lab2 实现验收（核完 2 页，0 个固定独立题）
+
+[原 PDF](https://github.com/Summer-Summer/ComputerArchitectureLab/blob/8ad310416c1909d1e3bc42500b2dd870a675c592/5_DetailDocuments/Lab2-CPU%E4%BB%A3%E7%A0%81%E5%AE%9E%E7%8E%B0%E9%AA%8C%E6%94%B6%E6%A0%87%E5%87%86%E5%92%8C%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A%E8%A6%81%E6%B1%82.pdf) 135,464 字节，Git blob dec3689fbc249b688163a57f808949f547505f98，SHA-256 e59b561e3ed700f7569813d055f73fa9d661223c698755222530a6977a5d3159。配套讲解的 Lab2 内容为工具、导入、仿真和测试演示，不新增固定独立问。
+
+| 原位置 | 课程目标或要求 | 录入处置 |
+| --- | --- | --- |
+| p.1 开头 | 三阶段验收、工具与报告时限 | 行政／实验说明，不生成题或成绩。 |
+| p.1 阶段一（30%） | 测试整型运算、移位、LUI、AUIPC 等；说明自选测试为何可验证正确性及其期望寄存器值；可隔空指令以暂时避开相关。 | 测试设计与现场陈述：序列和初值自选，没有固定寄存器题，不编输入或输出。 |
+| p.1 阶段二（30%） | 测试跳转、分支与读写存储，说明自选用例和期望状态，仍按本阶段要求规避数据相关。 | 实现验收，不虚构选定路径、存储器初值或波形。 |
+| pp.1–2 阶段三（20%） | 用所给测试验证设计，完成相关处理；课程说明以 x3 递增表示其测试进度，以结束时 x3=1 为该测试的判定。 | 原文已有的验收标准，不是独立问或通用 ISA 保证；未运行或转存第三方测试，也不当作实测。 |
+| p.2 报告（20%） | 写个人环境、实现经过、各阶段工作、耗时、收获与改进意见。 | 个人报告，不代编结果或体验。 |
+
+Lab2 无固定题干和数据，不创建空题批，也不把验收百分比、工具动作或个人观察当成固定问题。
+
+## 2019 夏季 Lab3–5：设计与概念问答
+
+- 也西发布索引：https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/CS4014.json，条目 `intake-CS4014-cbf781e5033030c3`，现代课码 CS4014。原作者仓库的 README 只印 USTC 体系结构课与2019夏季，没印现代码，勿冒称2019卷面编码；原README列Lab5而索引摘要少写。固定提交 `8ad310416c1909d1e3bc42500b2dd870a675c592`。
+- 原仓库MIT直证 [LICENSE](https://github.com/Summer-Summer/ComputerArchitectureLab/blob/8ad310416c1909d1e3bc42500b2dd870a675c592/LICENSE)；blob `359b73b0a575341ba7f43c3b1673aa91168c9f05`，SHA256 `fb74782ea8cd448ddf146e9f3304932c06c1042afc986af61a241fec85549ea8`。仅独立重述作者自有任务，不假定对第三方模拟器、测试、课本图或素材有转载权。不复制源图、代码、测试、报告或评分。
+- Lab3 [要求](https://github.com/Summer-Summer/ComputerArchitectureLab/blob/8ad310416c1909d1e3bc42500b2dd870a675c592/5_DetailDocuments/Lab3-Cache%E5%AE%9E%E9%AA%8C-%E5%AE%9E%E9%AA%8C%E8%A6%81%E6%B1%82.docx) Git blob `e19a9b1df57aad333730316a3aaebca96b7d59e3`，SHA256 `06a6c2a84cf1f407779041d038b1c2169a195a6cc91750b644d22b54d982bdde`，主标题/阶段写Lab3，时间说明误称Lab4，索引按Lab3。阶段一给可核一组架构设计；原文配置为缓存命中1周期、模拟DDR访问延迟50周期，非测得端到端整块耗时。阶段二是把它接到CPU并验证程序，第三阶段是比较实际程序周期、缺失率、综合报告资源，无独立固定观测值。三份补充附件是指导及已有答FAQ，不计新增练习。作者指导注明快排序列规模可调，以及用无乘法CPU的访存模拟型矩阵测试，均不冒称固定性能或真实矩阵结果。
+- Lab4 [正式说明](https://github.com/Summer-Summer/ComputerArchitectureLab/blob/8ad310416c1909d1e3bc42500b2dd870a675c592/5_DetailDocuments/lab4-%E5%88%86%E6%94%AF%E9%A2%84%E6%B5%8B.pdf) Git blob `243c5f6a08396e16d4c6f5bbd470c3af923b973d`，SHA256 `dac8e384e7e64a16593984df0ee9c10b669905ccd2642ec999a8f6f65df0fdd5`；[真实图表PPT](https://github.com/Summer-Summer/ComputerArchitectureLab/blob/8ad310416c1909d1e3bc42500b2dd870a675c592/5_DetailDocuments/%E8%AF%BE%E5%A0%82ppt/lab4-%E5%88%86%E6%94%AF%E9%A2%84%E6%B5%8B-%E5%AE%9E%E9%AA%8C%E6%8C%87%E5%AF%BC.pptx) Git blob `25a8d6c5a545dc2f235024b92732a64043ba94a7`，SHA256 `91ab1cf697ab191564681f498db4971ef7d2b8baa476d7232b0e17319fc0199e`。分支目录README的同名PPT路径不在固定树中，以 `5_DetailDocuments/课堂ppt` 的同名真本为准。p.1两阶段分别必做，阶段1在结算时重新匹配当前目标表项的标记；阶段2包含PPT slide9的八行补表以及slide10解释；slide 6/8是已解演示示例，不当原题；末页12只有运行前后统计、策略比较、CPI与加速比报告，未给足可独立作答的数据。slide7状态图未复刻且不宣称已验证全部原编码。绝不运行或复制实验测试。
+- Lab5 [任务](https://github.com/Summer-Summer/ComputerArchitectureLab/blob/8ad310416c1909d1e3bc42500b2dd870a675c592/5_DetailDocuments/Lab5-%E5%A4%9ACache%E4%B8%80%E8%87%B4%E6%80%A7%E4%B8%8ETomasulo%E6%A8%A1%E6%8B%9F%E5%99%A8%E4%BD%BF%E7%94%A8.docx) Git blob `97a30266e04e6b0479e89d48dbd2d2337af31729`，SHA256 `3adc9c8c903a8fb581a40f2989e8b9e63bf98480b21aa00b94055a0deb0d9055`。原分组及处置：
+  - Tomasulo第1、2、4、5问，即正文段19、20、22、23：分别是2/3周期加载状态、乘法开始前后状态、15/16周期差异和结束时钟。这里无模拟器版本/配置、功能单元/站数、派发与广播时序、同周期旁通规定、初始状态等，不报唯一时钟或视觉输出。题末的“CBD”应指通行 CDB；完成全部指令时不等于最后一条按程序顺序的指令首先写回。可确定的不变量：等F2加载结果后乘法方可执行，除法又等乘法读F0；具体时钟需定义上述规则。Tomasulo第3问正文段21可自足作答并已录入；相关生产者是第二条浮点加载 L.D、目标F2，不是Lab3的32位整字读写。
+  - 监听法原表10访问行（正文段31、35、39、43、47、51、55、59、63、67）；目录法9访问行（段77、79、81、83、85、87、89、91、93）。原位问替换、写回、协议状态或最后快照。固定仓库树没有绑定的两套模拟器配置，主DOCX没有嵌入媒体或外链，README明说自行获取第三方软件；只凭访问顺序和无效/共享/独占用语，不足以确定索引映射、路数、初态、精确状态协议及传送/写回规则。不得猜逐行替换和写回；保留已给原访问号的覆盖账，不转载图或工具。
+  - 综合3个独立问题为正文段98–100，均已有独立试稿。截图、报告、操作流程和评分不列题。
+- 最新正常库检查：课程 CS4014 与历史码 011135 均无目录。不找到具体原任务整复；EE2003-tb-hw-2.16 只是BTB术语，011145-tb-825 是不同指令的RAW/WAR/WAW辨别，011145常规Cache做单独实例，不覆盖本题可调N路、FIFO/LRU、写回写分配和控制设计。七个可答组：Lab3 1／Lab4 2（阶段2含八正式补行）／Lab5 4。以下是七条记录的稳定ID；只提供独立推导，没有运行第三方模拟器、测试、仿真或综合。
+
+| 实际原位 | 题库ID及批次 |
+| --- | --- |
+| Lab3阶段一；主文段25、42–44 | `CS4014-ca2019-lab03-nway-dcache`；`ca2019_lab3` |
+| Lab4阶段一；PDF p.1 | `CS4014-ca2019-lab04-btb-stage`；`ca2019_lab4` |
+| Lab4阶段二及独立八行；PDF p.1、PPT slides 9–10 | `CS4014-ca2019-lab04-bht-truth-table`；`ca2019_lab4` |
+| Lab5 Tomasulo第三问；正文段21 | `CS4014-ca2019-lab05-mul-raw`；`ca2019_lab5` |
+| Lab5综合第一问；正文段98 | `CS4014-ca2019-lab05-coherence-directory-snoop`；`ca2019_lab5` |
+| Lab5综合第二问；正文段99 | `CS4014-ca2019-lab05-tomasulo-scoreboard`；`ca2019_lab5` |
+| Lab5综合第三问；正文段100 | `CS4014-ca2019-lab05-tomasulo-hazards`；`ca2019_lab5` |
+
+### 非固定结果或不另成题的原位
+| 原位 | 状态 |
+| --- | --- |
+| Lab3阶段二（主文段28–32） | CPU联调与原程序验证，依实际代码运行，不作一个定值题、不猜结果。 |
+| Lab3阶段三/报告（主文段35–37） | 不同参数/程序的周期、缺失统计与资源面积属实测，原料不够给固定数；操作和报告不另成题。 |
+| Lab4 PDF p.1–2检查与报告、PPT slide12 | 基于运行比较总周期、分支动态数、正确/错误计数、CPI及加速比，未给实测参数；不另作数值题，不报告“已运行”。 |
+| Lab4 PPT slides 4–8 | 示图、两段已解例及状态定义；不另成题、不搬原图。第7张嵌图不用于冒认作者4个状态的具体位编码。 |
+| Lab5 T1 段19 | 第2/3周期加载部件变化：缺发射/事件次序和缓冲配置。 |
+| Lab5 T2 段20 | 乘法开始前后状态：可知F2须就绪，具体同周期的寄存器、站与加载缓冲状态缺规则。 |
+| Lab5 T4 段22 | 第15/16周期变化：同样缺运行模型。 |
+| Lab5 T5 段23 | 最终完成周期缺配置、结果通道争用和同周期更新规则；CDB勘误见上。 |
+| Lab5 监听 S1–S10（段31、35、39、43、47、51、55、59、63、67），末快照段71 | 原10次访问均有定位；不会把替换/写回/状态假定为固定唯一解。 |
+| Lab5 目录 D1–D9（段77、79、81、83、85、87、89、91、93），末快照段95 | 原9次访问均有定位；同样缺绑定缓存和消息规则。 |
