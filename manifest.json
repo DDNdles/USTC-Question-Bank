@@ -13,7 +13,7 @@
   "stats": {
     "courses": 149,
     "questions": 35552,
-    "quarantined": 1618,
+    "quarantined": 1656,
     "by_origin": {
       "official": 14159,
       "community": 3827,
@@ -28,7 +28,7 @@
       "department": "数学科学学院",
       "category": "professional",
       "total": 586,
-      "quarantined": 0,
+      "quarantined": 7,
       "by_origin": {
         "official": 240,
         "community": 26,
@@ -56,9 +56,9 @@
         "meta": "courses/001548/meta.json"
       },
       "sha256": {
-        "questions": "bf6434e1e69acc76f783ce96c602209b2549eff8d9957b1d2355648237b56da2",
+        "questions": "fdc34b99dc6d36db2af2a8d92945b0c947d2ff2e1b78b515d96354b42121207b",
         "taxonomy": "3ad9d35e865c3c994901b9c4a25ad066f68a968c7924cbbd456bcdb7f07e6fcf",
-        "meta": "c0170fe395b721158800b0d3041c26b84587f44c2e8b46eaf76c693a31532081"
+        "meta": "ea1022bcbe68db2a96b84909a98652ae37c2e0955f2bc11dcdcf39dc7e697117"
       }
     },
     {
@@ -1444,7 +1444,7 @@
       "department": "化学与材料科学学院",
       "category": "common",
       "total": 1559,
-      "quarantined": 2,
+      "quarantined": 33,
       "by_origin": {
         "official": 726,
         "community": 0,
@@ -1470,9 +1470,9 @@
         "meta": "courses/019011/meta.json"
       },
       "sha256": {
-        "questions": "13a7e5665c649c51ece1a0b0fd5f006de5c8e1ce685e392fc578e34c66860c96",
+        "questions": "b1f926eb5717087168563b60773dcd1a55dcc9b84095372943344283e06f94ca",
         "taxonomy": "0dadf63d5ed2f1e1f1d999558e16d09f30f79aa435199dd2f6f3ac5b23c6fbef",
-        "meta": "4e36a03173d814b0bdd84b1403f46263ec06882ef430916082429b01e394d064"
+        "meta": "95741be79aee4f795aba09d23a51a595244f261e9abfbe780da9baebeeeddd10"
       }
     },
     {
