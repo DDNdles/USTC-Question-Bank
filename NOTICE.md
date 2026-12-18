@@ -498,6 +498,14 @@ Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler�
 
 沿用 MATH1004/ladr4e_ch09 与上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。只收独立中文重述与证明，保留作者署名、源链接和改写标记，限非商业；不转存原文件、题文、图或答案，仓库代码许可不替代教材许可。
 
+### CS4014：Oyyko 未标年计算机体系结构作业 HW1（根目录）
+
+也西索引 `intake-CS4014-0cf32ce0b2ac8c13` 指向 Oyyko 学生课程归档；[固定根文件](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/HW1.pdf) 是本批出处，SHA-256 ecc09efa8a66e4128e58bec7aa485ee403782ae133f9c77424ead35bd5b1f4ec。未核实上游再分发许可；仓库只记录独立改写、解释与来源指针，不转存原文件、图片、原题措辞、学生解答及个人内容，不标为正式试卷，也不根据仓库日期猜学期。另版重复原号合并引用。
+
+### CS4014：Oyyko 公开归档，HW1 替代版
+
+[Oyyko 固定题页](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/1/HW1.pdf)，关联也西 CS4014 项 intake-CS4014-0cf32ce0b2ac8c13。来源为未标学期的学生公开归档，未核实再发布许可，不能以本仓库代码 MIT 推断题卷授权。仅根据可独立表述的课程数学事实独立改述与推导并附来源，未转存 PDF、原题表图、个人解或课程报告；不充作校方答案。
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:
