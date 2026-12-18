@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35084,
-    "quarantined": 991,
+    "questions": 35073,
+    "quarantined": 1025,
     "by_origin": {
-      "official": 14980,
-      "community": 3825,
-      "ai": 16279
+      "official": 14947,
+      "community": 3820,
+      "ai": 16306
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 2,
       "by_origin": {
-        "official": 340,
+        "official": 333,
         "community": 14,
-        "ai": 158
+        "ai": 165
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "52cb16c60513991e7a528de29b2a6c34510cafe1612e24b9b3ddd32d4486c362",
+        "questions": "8b58a24aa6ab4707627a9a114d77ce20dd80a98b02e6b3b96d306e5e970d21cd",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "462156a0afb148998ca945faa97e5d289e7844614b8a28942fefd538be5ca09a"
+        "meta": "d9b7a77b36d9c8fe0e54a7bf4b090494b5a7fbf548b0d497e3ea0c2ca6feed9f"
       }
     },
     {
@@ -2060,12 +2060,12 @@
       "name_en": "Foundations of Geometry",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 98,
+      "total": 87,
       "quarantined": 1,
       "by_origin": {
-        "official": 15,
+        "official": 5,
         "community": 54,
-        "ai": 29
+        "ai": 28
       },
       "exam_years": [
         2021,
@@ -2079,9 +2079,9 @@
         "meta": "courses/MATH2003/meta.json"
       },
       "sha256": {
-        "questions": "7ee4550ab39316585540fbea18dfefcdc192d5183b1a1112dd2c486cfdc7b9f9",
+        "questions": "783bd7cfe756675226f527c89280a9aac72c7b794634de3822249774ae9fbe4f",
         "taxonomy": "2baf7fbfaf312baa59492e486830b16baf74af8e5e80bcc275592a6f665118d5",
-        "meta": "a38d59da2b4a97bee44a853ab58ea0d44563a84456649982d8ad375e101bb44c"
+        "meta": "1780abbf42b19642c332b3aa937fa30f158a4342dcb75de2192ac3252e561acf"
       }
     },
     {
@@ -2208,11 +2208,11 @@
       "department": "物理学院",
       "category": "professional",
       "total": 306,
-      "quarantined": 0,
+      "quarantined": 34,
       "by_origin": {
-        "official": 255,
+        "official": 239,
         "community": 0,
-        "ai": 51
+        "ai": 67
       },
       "exam_years": [
         2016,
@@ -2232,9 +2232,9 @@
         "meta": "courses/022062/meta.json"
       },
       "sha256": {
-        "questions": "245e8595f8297fd226d32c6d22abbc516afd7425ad19cc5e10d2f020a6b5d858",
+        "questions": "1385c5834a0033646fd7112820705e51deb21343cf909ba9f338f79e41bd2497",
         "taxonomy": "7c880ca7c3293b5bfb43fefc55bbc58e6d651a1060c8cb90639ab15ada1c9786",
-        "meta": "a0e8e070ceb9bfc19950cc45d702a588b7e7d940c49b2a10184e90b45c06080a"
+        "meta": "c220f4a1d64b40238ca8aaff06546853374d03f6fdc85b3c4401d19ff7053300"
       }
     },
     {
@@ -3273,8 +3273,8 @@
       "quarantined": 7,
       "by_origin": {
         "official": 0,
-        "community": 8,
-        "ai": 68
+        "community": 3,
+        "ai": 73
       },
       "exam_years": [
         2022,
@@ -3287,9 +3287,9 @@
         "meta": "courses/006200/meta.json"
       },
       "sha256": {
-        "questions": "1bd314b0e110befe73f599eb9eb0fc1359094361ebb9975aafd711391e751ead",
+        "questions": "a26270113258912ea10f1b7d81b5ea139391c11492c180312ba3ebc3a72b88c0",
         "taxonomy": "b21fa4919fc83053eefccd6ce5c10ef29ec5df87dd6d4285c93533bd6a95e3a0",
-        "meta": "8dc3c5470cce7abd5339c214239d80052aac783a40769e78f3dffed906b8154f"
+        "meta": "aecc71272eecd37e10683f137c979a52f0159aadf88f76cc0e765169a00c600e"
       }
     },
     {

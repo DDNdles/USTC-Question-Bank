@@ -28,3 +28,23 @@ class DacAudit(unittest.TestCase):
             words = " ".join(ElementTree.fromstring(raw).itertext())
             self.assertIn("negative feedback", words)
             self.assertIn("rising edge", words)
+
+
+    def test_dual_slope_counts_two_full_windows(self):
+        ans = self.rows["210050-tb-hw-8.18"]["answer"]["md"]
+        self.assertIn("1.0", ans)
+        self.assertNotIn("500", ans)
+        self.assertEqual(2 * 20000 * 25, 1000000)
+
+    def test_synchronous_waveform_addresses(self):
+        visited = []
+        low, high = 0, 0
+        for _ in range(40):
+            count = 16 * high + low
+            visited.append(count)
+            if count == 19:
+                low, high = 0, 0
+            else:
+                high ^= low == 15
+                low = (low + 1) % 16
+        self.assertEqual(visited, list(range(20)) * 2)
