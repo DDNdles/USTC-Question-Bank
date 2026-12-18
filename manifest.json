@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35214,
-    "quarantined": 911,
+    "questions": 35183,
+    "quarantined": 961,
     "by_origin": {
-      "official": 15049,
+      "official": 15044,
       "community": 3854,
-      "ai": 16311
+      "ai": 16285
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 2,
       "by_origin": {
-        "official": 367,
+        "official": 363,
         "community": 14,
-        "ai": 131
+        "ai": 135
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "acde7fbb4bf64f90d243fc03fe12de89b30af7e18c456df3f28bd5ea097ad198",
+        "questions": "be4b62c74b55ebe0d2996d06c015a0eb639ab931bf12c342d873bb7f90fc7a3b",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "47aeb964d301ab6cc5309a6f10aeca453704d3709b03b2e8f93e934891b699a2"
+        "meta": "1c0c89b8ef0814b6a27d79ba1550930234c4f8b5167a08c128d9add3fdb3642b"
       }
     },
     {
@@ -1759,12 +1759,12 @@
       "name_en": "Probability Theory",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 220,
-      "quarantined": 12,
+      "total": 227,
+      "quarantined": 62,
       "by_origin": {
-        "official": 18,
+        "official": 17,
         "community": 0,
-        "ai": 202
+        "ai": 210
       },
       "exam_years": [
         2013,
@@ -1786,9 +1786,9 @@
         "meta": "courses/MATH3007/meta.json"
       },
       "sha256": {
-        "questions": "af1d9671ad0fbf05349d15c9c823fd504ba91e7d39af595f5e96541abcd6aeb8",
+        "questions": "10a8a2286863fbecef78454c63dda0d5a4d05bea98242d6afe7fb44960a65d8f",
         "taxonomy": "8bcbb167e8a45a6cbdb0de108504d8967f876c57452ed4e03339bd136536a8c5",
-        "meta": "0c5f6cba78bd238bcb25e1b64a8ee9611ce1f07ac4278018f3de465bb9afcb2f"
+        "meta": "54b0efce2a846cb02e5596dd253e885ad82738fb243659726732652ef3584dba"
       }
     },
     {
@@ -1959,12 +1959,12 @@
       "name_en": "Foundations of Algebra",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 241,
+      "total": 203,
       "quarantined": 6,
       "by_origin": {
         "official": 64,
         "community": 0,
-        "ai": 177
+        "ai": 139
       },
       "exam_years": [
         2021,
@@ -1979,9 +1979,9 @@
         "meta": "courses/MATH2004/meta.json"
       },
       "sha256": {
-        "questions": "f392fcc7cd32142a3c2fd430e280ddd1f2f0ba4ad72453ab471417e38b96535c",
+        "questions": "68de522d90d1d88ee1379393ff75585f2f39fc706256239acb24ba0124f3d9e6",
         "taxonomy": "38068dc3fac82696081a2808016d6f3d1e3f9c543ae1a88613ca9ef31e37257d",
-        "meta": "108405c2fae577a0d6f1575c6cc47c5726ca378f33b432ff93fa22432ded9bbf"
+        "meta": "f332beec6e3c2f7c92ff8914030732f07343c381c6c1544fed60bef96ddf839c"
       }
     },
     {
