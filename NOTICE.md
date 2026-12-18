@@ -316,6 +316,12 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `229001` 离散数学 | `dmath_levin4_graph26_practice` | `third_party_textbook` | Oscar Levin，[第4版 §2.6 Relations and Graphs](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html) Practice 1–6 作者网页及[固定作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=197)，[版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)；独立数学转述、符号表及编排为改动，派生 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，非代码MIT；见[覆盖账](courses/229001/COVERAGE.md)。 |
 | `229001` 离散数学 | `dmath_levin4_graph26_additional` | `third_party_textbook` | Oscar Levin，[第4版 §2.6 Additional Exercises](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html)；独立数学重述与解，派生 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，非代码MIT；见[覆盖账](courses/229001/COVERAGE.md)。 |
 
+### Sheldon Axler：Linear Algebra Done Right（第四版）
+
+Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler。[作者发布页](https://linear.axler.net/)与[官方英文 PDF](https://linear.axler.net/LADR4e.pdf)，本批核验 13 December 2026 版、404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2；§1A 印页 10–11、PDF 物理页 24–25，§1B 印页 16–17、PDF 物理页 30–31。
+
+上游为 [Creative Commons Attribution-NonCommercial 4.0 International（CC BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/)，不是 CC BY-NC-SA，也不改为仓库代码的 MIT。MATH1004 的 ladr4e_ch01 批仅为非商业中文独立改述与新编解答；未转存作者的 PDF、原文或插图，不表示作者或出版社背书。复用及原题位见覆盖账。再分发来源改写应保留署名、许可链接和独立改写标记，并遵守上游非商业条件。
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:
