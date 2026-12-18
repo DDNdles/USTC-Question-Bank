@@ -384,6 +384,18 @@ Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler�
 
 沿用批次 MATH1004/ladr4e_ch05 及上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。仅独立中文重述与证明，保留署名、原始链接和改写标记，限非商业；不分发教材原文件、题文或插图，代码许可不替代上游许可。
 
+### Sheldon Axler：Linear Algebra Done Right（第四版），第五章 §5D
+
+Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。§5D Exercises 全 #1–23 在印 pp.172–174／物理 pp.186–188；明确随文核验以覆盖账的各自原位为准，不增加正式题数。
+
+继续使用批次 MATH1004/ladr4e_ch05 与上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。独立中文重述和推导，保留署名、源链接与改写说明，限非商业；不转存源 PDF、题文、图或答案，也不把项目代码许可当作教材许可。
+
+### Sheldon Axler：Linear Algebra Done Right（第四版），第五章 §5E
+
+Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。§5E Exercises 全部 #1–10 位于印 pp.179–180／物理 pp.193–194；物理 p.191 的随文核验按覆盖账另列，不计入正式题数。
+
+沿用 MATH1004/ladr4e_ch05 与上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。仅独立中文重述与证明，保留作者署名、源链接和改写标记，限非商业；不转存教材原文件、题文、插图或答案，仓库代码许可不替代教材许可。
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:
