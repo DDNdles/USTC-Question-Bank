@@ -110,3 +110,90 @@ class DigitalPracticePaperAudit(unittest.TestCase):
                 self.assertTrue(old['quality']['quarantined'])
                 self.assertEqual(old['quality']['overlap_hint'],prefix+'01')
                 self.assertFalse(old['stem']['figures'])
+
+    def test_fifth_paper_priority_enable_and_actual_async_counter(self):
+        def priority(active):
+            bankcodes = [7,7,7]
+            nr = None
+            for group in (2,1,0):
+                sel = [j for j in range(8) if 8*group+j in active and 8*group+j<20]
+                if sel:
+                    bankcodes[group] = max(sel) ^ 7
+                    nr = group
+                    break
+            low = (bankcodes[0] & bankcodes[1] & bankcodes[2]) ^ 7
+            return ((nr or 0)*8 + low), nr is not None
+        self.assertEqual(priority(set()), (0, False))
+        for j in range(20):
+            self.assertEqual(priority({j}), (j, True))
+            for k in range(j):
+                self.assertEqual(priority({j,k}), (j, True))
+        def edge(value):
+            hi, lo = divmod(value,16)
+            load = bool(hi & 4 and lo & 5 == 5)
+            low_c = lo == 15
+            lo2 = 0 if load else (lo+1)%16
+            if low_c and lo2 != 15:
+                hi = 0 if load else (hi+1)%16
+            return 16*hi+lo2
+        seq = [0]
+        for _ in range(81):
+            seq.append(edge(seq[-1]))
+        self.assertEqual(seq[:70], list(range(70)))
+        self.assertEqual(seq[70:], list(range(64,70))*2)
+        self.assertAlmostEqual(-102.4/1023, -.10009775, places=8)
+        q = {i['id']: i for i in map(json.loads, Path('courses/210050/questions.jsonl').read_text(encoding='utf-8').splitlines())}
+        self.assertIn('64', q['210050-paper5-07-01']['answer']['md'])
+        fig = q['210050-paper5-07-01']['solution']['figures'][0]
+        self.assertEqual(sha256((Path('courses/210050')/fig['path']).read_bytes()).hexdigest(),fig['sha256'])
+
+    def test_sixth_paper_restored_waveforms_and_carry(self):
+        root = Path('courses/210050')
+        rows = {r['id']: r for r in map(json.loads, (root/'questions.jsonl').read_text(encoding='utf-8').splitlines())}
+        r = rows['210050-paper6-03-01']
+        self.assertEqual(len(r['solution']['steps']),5)
+        for key in ('03-02','03-03','03-04','03-05'):
+            other=rows['210050-paper6-'+key]
+            self.assertTrue(other['quality']['quarantined'])
+            self.assertEqual(other['quality']['overlap_hint'],r['id'])
+        for mode in ('stem','solution'):
+            figure,=r[mode]['figures']
+            src=(root/figure['path']).read_bytes()
+            self.assertEqual(sha256(src).hexdigest(),figure['sha256'])
+            for phrase in (b'SR latch',b'D flip-flop',b'JK flip-flop',b'master-slave JK',b'master-slave T'):
+                self.assertIn(phrase,src)
+        for mode in (0,1):
+            maxq=9 if mode==1 else 6
+            for q in range(maxq+1):
+                term=((q&9)==9 if mode==1 else (q&6)==6)
+                self.assertEqual(term,q==maxq)
+                self.assertNotEqual(q,15)
+        for d,hz in [(0,596),(512,480),(1023,369)]:
+            h=6+3*d/1024
+            from math import log
+            f=1000/(2.02*log((12-h/2)/(12-h))+1.24*log(2))
+            self.assertAlmostEqual(f,hz,delta=.5)
+
+    def test_seventh_paper_logic_and_three_group_consolidations(self):
+        root = Path('courses/210050')
+        rows = {r['id']: r for r in map(json.loads, (root/'questions.jsonl').read_text(encoding='utf-8').splitlines())}
+        self.assertIn('8 ms', rows['210050-paper7-06-01']['answer']['md'])
+        for addr in range(16):
+            d,m=divmod(addr,8)
+            active_first=[i for i in range(8) if i==8*d+m]
+            active_second=[8+i for i in range(8) if i==8*(1-d)+m]
+            self.assertEqual(active_first+active_second,[addr])
+        state=0; order=[]
+        for tick in range(9):
+            order.append(state)
+            state=((state>>1) + (8 if not state&1 else 0))
+        self.assertEqual(order,[0,8,12,14,15,7,3,1,0])
+        for suffix, head in [('01-05','01-01'),('05-02','05-01'),('06-02','06-01'),('07-02','07-01')]:
+            item=rows['210050-paper7-'+suffix]
+            self.assertTrue(item['quality']['quarantined'])
+            self.assertEqual(item['quality']['overlap_hint'],'210050-paper7-'+head)
+        w=rows['210050-paper7-01-01']['solution']['figures'][0]
+        b=(root/w['path']).read_bytes()
+        self.assertEqual(w['sha256'],sha256(b).hexdigest())
+        for s in (b'Z2 NAND',b'Z3 XNOR',b'Z4 is driven only after C falls'):
+            self.assertIn(s,b)

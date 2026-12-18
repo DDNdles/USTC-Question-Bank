@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 34964,
-    "quarantined": 1249,
+    "questions": 34902,
+    "quarantined": 1279,
     "by_origin": {
-      "official": 14624,
-      "community": 3831,
-      "ai": 16509
+      "official": 14577,
+      "community": 3819,
+      "ai": 16506
     }
   },
   "courses": [
@@ -441,11 +441,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 512,
-      "quarantined": 22,
+      "quarantined": 37,
       "by_origin": {
-        "official": 289,
+        "official": 265,
         "community": 14,
-        "ai": 209
+        "ai": 233
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "dd2378085d9c1d8eff169ea41efa15ef94f8d3aa9e93414e6253fec3780ad358",
+        "questions": "c0cf149dd54b6f184bcc9bf61e167898f7b8a2373213beb6d32d3cc500494d21",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "d52f95e69dcaa9eb9d855adb8935f9a02d21cd3b8c41d78c4ad9f500ae29f6b6"
+        "meta": "53ed8b9ae2a3f4729601dccd99ee81407b185a47606f6a3164699141e7beec7a"
       }
     },
     {
@@ -750,12 +750,12 @@
       "name_en": "Linear Algebra (B2)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 131,
-      "quarantined": 3,
+      "total": 65,
+      "quarantined": 0,
       "by_origin": {
-        "official": 10,
-        "community": 51,
-        "ai": 70
+        "official": 6,
+        "community": 39,
+        "ai": 20
       },
       "exam_years": [
         2021,
@@ -770,9 +770,9 @@
         "meta": "courses/MATH1010/meta.json"
       },
       "sha256": {
-        "questions": "3416114063747256de8be8e5b76a29b10d6d9cff6ca5b6f6c6e74a688661da9a",
+        "questions": "1057e142d4745855cc95fb52912df313f8bd066a8d819d6dbb618a4fa442ff09",
         "taxonomy": "3e73aa3af0b17d77ac86a83503b3eb6e026cf163976c4a26899ad05e28e8ccc3",
-        "meta": "ff11f28a83f6409f0b929afd5141838452d4c7d34fb4b7f8b5f8fcc37a785c4e"
+        "meta": "8b3090e1683af4187ccb5bd6cfc04614f9b6d2b6afc246e1a136810117eb0bf6"
       }
     },
     {
@@ -1538,12 +1538,12 @@
       "name_en": "Theoretical Mechanics (A)",
       "department": "物理学院",
       "category": "professional",
-      "total": 293,
-      "quarantined": 25,
+      "total": 297,
+      "quarantined": 43,
       "by_origin": {
-        "official": 65,
+        "official": 46,
         "community": 0,
-        "ai": 228
+        "ai": 251
       },
       "exam_years": [
         2016,
@@ -1563,9 +1563,9 @@
         "meta": "courses/022392/meta.json"
       },
       "sha256": {
-        "questions": "9745fe4fe35fa3e07b03cc8bd337c4124b21a2e49a999e506abd5b406eb0801e",
+        "questions": "46ccb0097ccba0372e1572085f723a992ca68e8a4448b98fdfa0251be4c3565e",
         "taxonomy": "1a835ed4247da7ee3e20d229d4a8435023bfd362c8a48633bac83705fbdccf10",
-        "meta": "6ab5aa141bbb61eba50060d1d1a21b2ed3c1a5ea41e129b0d170cab906da8ee3"
+        "meta": "1ca96e164c5c4cfb99f620ee035d1387a83b6d32767d98c5f0cbc5e1b42aa3ca"
       }
     },
     {

@@ -5,28 +5,27 @@
   "name_en": "Linear Algebra (B2)",
   "department": "数学科学学院",
   "category": "common",
-  "description": "中国科学技术大学《线性代数(B2)》（课号 MATH1010）结构化题库，收录 2021–2025 学年期中/期末真题与整理卷共 12 份 131 题，覆盖 30 个二级知识点，其中 10 题附课程参考解答（origin=official）、51 题来自学生整理与手写解答（origin=community）、70 题由模型独立推导。",
+  "description": "中国科学技术大学线性代数（B2）公开试题，2021–2025 学年。按考试与题号整合重复的学生整理版及独立解答，保留不同年份的真实重考。",
   "stats": {
-    "total": 131,
-    "quarantined": 3,
+    "total": 65,
+    "quarantined": 0,
     "taxonomy_nodes": 45,
     "by_origin": {
-      "official": 10,
-      "community": 51,
-      "ai": 70
+      "official": 6,
+      "community": 39,
+      "ai": 20
     },
     "by_type": {
-      "blank": 32,
-      "proof": 55,
-      "single": 2,
-      "solve": 42
+      "blank": 16,
+      "proof": 29,
+      "solve": 20
     },
     "by_difficulty": {
       "1": 0,
-      "2": 10,
-      "3": 56,
-      "4": 52,
-      "5": 13
+      "2": 4,
+      "3": 29,
+      "4": 28,
+      "5": 4
     },
     "exam_years": [
       2021,
@@ -39,22 +38,23 @@
   "batches": [
     {
       "id": "lab2_exams",
-      "count": 131,
+      "count": 65,
       "rights": "third_party_exam",
-      "description": "2021–2025 学年 12 份线性代数(B2)期中/期末真题与学生整理含解卷（131 题）"
+      "description": "2021–2025 秋季学期期中和期末试卷、学生回忆稿及解答。"
     }
   ],
   "known_notes": [
-    "公开站点的 `2023LAB2mid.pdf` 与 `2023B2期末.pdf` 为同一份 2023 期末扫描件错标文件名归档，公开版已跳过错标的重复件仅保留 2023 期末各版本；`2021`/`2022`/`2023`/`2024` 期末同时收录 NULIOUS 学生整理含解版（origin=community）与同卷独立拆题版（origin=ai），可按需去重。",
-    "评课社区所附「2023 秋期中参考答案」实为 2021–2022 第一学期期中试卷与手写解答，已按真实学期归入 2021 秋期中（origin=official）；2024 期中手写解答与 NULIOUS 四届期末整理版归为 origin=community。",
-    "原 5 道低置信度题已对照扫描原卷恢复 2 题，全库仅余 3 题因原卷确实缺字/裁断/暂无（2021 秋期末第 11 题、2023 秋期中第 6(2) 题、2025 秋期中回忆版第 1 题）标记为 quality.quarantined=true；2021–2024 期中/期末多处原答案计算笔误已订正并在 quality.note 说明。"
+    "2021、2022、2023、2024 四届期末各有重复整理，已按同一试卷逐题对照去重；可用时保留 NULIOUS 署名解答，实质修正或补全另说明。",
+    "2021 期中可复查公开两页题面；评课社区另列手写参考答案。官方/社区是既有答案出处分类，不表示网页题本每页均附解，也不表示本次已核清所有手写原件。",
+    "2023 秋期中：评课社区课程帖列有相应附件，本次未取得可独立核验的扫描正文。现有转录跳过第四题，亦缺第六题第(2)问“使得”之后的文字，不以猜测代填。公开档案 2023LAB2mid.pdf 实为当届期末扫描页，勿作期中来源。",
+    "2025 秋期中公开回忆件第一题只有“暂无”，记为缺题而不列为练习。原卷失误、题面存在约定差异处，在对应解答或质量说明中区分。"
   ],
   "files": {
     "questions": "courses/MATH1010/questions.jsonl",
     "taxonomy": "courses/MATH1010/taxonomy.json"
   },
   "sha256": {
-    "questions": "3416114063747256de8be8e5b76a29b10d6d9cff6ca5b6f6c6e74a688661da9a",
+    "questions": "1057e142d4745855cc95fb52912df313f8bd066a8d819d6dbb618a4fa442ff09",
     "taxonomy": "3e73aa3af0b17d77ac86a83503b3eb6e026cf163976c4a26899ad05e28e8ccc3"
   }
 }
