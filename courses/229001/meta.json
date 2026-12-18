@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 790,
+    "total": 802,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 255,
       "community": 2,
-      "ai": 533
+      "ai": 545
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 551
+      "solve": 563
     },
     "by_difficulty": {
-      "1": 40,
-      "2": 321,
-      "3": 277,
+      "1": 41,
+      "2": 329,
+      "3": 280,
       "4": 119,
       "5": 33
     },
@@ -419,6 +419,18 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §4.1 Describing Sequences，Additional Exercises 1–16；本批新增 13 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
       "count": 13
+    },
+    {
+      "id": "dmath_levin4_seq42_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.2 Rate of Growth，预习、阅读、正文及练习；本批新增 5 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 5
+    },
+    {
+      "id": "dmath_levin4_seq42_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.2 Rate of Growth，Additional Exercises 1–8；本批新增 7 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 7
     }
   ],
   "known_notes": [
@@ -441,7 +453,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "dc460e21a97de6df5f08698893ffea67a7e124d7b750ef16a9a4299b22026bf1",
+    "questions": "e95de5ef09984268d94220eb3af114fef6ace703fb0b8ad3677a35aa6760b0dc",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }

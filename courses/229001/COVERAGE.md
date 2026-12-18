@@ -1351,3 +1351,47 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_s
   - 一般 $a_1=1$（0）；$a_2=2$（00、1）；把空串计为 $a_0=1$。按首0或首1拆去第一个字符，剩下总代价分别是 $n-1$ 和 $n-2$，故与旧块证明一样有 $a_n=a_{n-1}+a_{n-2}$（$n\ge2$）。从 $n=0$ 起为 $1,1,2,3,5,8,\ldots$。
   - 在从第0行编号的帕斯卡三角形中，固定 $n$ 取行/列为 $(n-k,k)$ 的项；在相邻的行里每下降列1格，行号就增加1格。这条浅斜线的和为 $\sum_{k=0}^{\lfloor n/2\rfloor}\binom{n-k}{k}=F_{n+1}$，每条浅斜线给相邻的斐波那契数。
 - **#16**：旧项实际证明了长1块及互不交叠长2块的唯一分解、同一初值和递推。这里空板一种。首列上格若由竖牌覆盖，则这一列独自铺满，对应一个长1块；若由横牌覆盖，首列下格不能再竖铺，只能用另一块横牌与上面的横牌平行填满前两列，对应长2块。删首块、在余板重复，和从左读出块再唯一放回每块的两种局部铺法互逆。因此 $t_0=t_1=1,\ t_n=t_{n-1}+t_{n-2}$（$n\ge2$），从原题指定的 $t_1$ 列起为 $1,2,3,5,8,13,21,\ldots$。
+
+## Levin 4e §4.2 Rate of Growth：预习、阅读和 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=347) p.347–355（印页327–335）。Investigate p.347，三个Worksheet p.348，Reading及Practice 1–2 p.354、Practice 3–9 p.355。Practice 1–5、9 有实际变体，6–8同纸网。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 和 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述、推导和新点阵示意为改动，不附原图、控件、代码或作者答案文案；非代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#investigation-seqdots) | 12 | `229001-levin4-seq42-preview-three-dot-growth` | 三图计数分别13/54/15，逐每图给下一图坐标示意、增长、递推初值及闭式。A两条对角斜臂延伸，B上下镜像分枝三点，C第五行添五点。只抽象现有模式并独立作新图，无作者图片复用。 |
+| [Preview 1](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#pa-sec-growth-1) | 7 | `229001-levin4-seq42-preview-three-dot-growth` | 下一两幅13、17；在加或乘中选加、常数4；递推$a_n=a_{n-1}+4$、$a_0=1$；闭式$1+4n$。 |
+| [Preview 2](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#pa-sec-growth-2) | 7 | `229001-levin4-seq42-preview-three-dot-growth` | 下一两幅54、162；选乘、常数3；递推$b_n=3b_{n-1}$、$b_0=2$；闭式$2\cdot3^n$。 |
+| [Preview 3](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#pa-sec-growth-3) | 5 | `229001-levin4-seq42-preview-three-dot-growth` | 下一两幅15、21；递推$c_n=c_{n-1}+n$、$c_1=1$；闭式$n(n+1)/2$。第三列非等差亦非等比。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#rq-seq-arithgeom-match) | 4 | `229001-levin4-seq42-reading-types-and-differences` | 四个表达式按含下标/含前项及加/倍对应分类；印本和网页展示换位，不把换位当数学变体。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#rq-seq-arithgeom-fr-difference) | 2 | `229001-levin4-seq42-reading-types-and-differences` | 以差分恢复原数列必须保首个差。检查固定差/固定乘数，分别用三角部分和及$2^{n+1}-1$作例。旧`EE2006A-mid-2017-01.2`只实证固定信号差分，不整代本题。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#rq-seq-arithgeom-q) | 0 | `229001-levin4-seq42-reading-open-question`（开放参考） | 自由提出一个问题；无唯一答案、不替读者表达疑问，不计客观目标。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#ww-arithgeom-solve-recurrence-arith) | 8 | `MATH1009-tb-2.5.10`（特化整复） | 旧真(2)明确从零开始的等差向量$a(1,\ldots,1)+d(0,\ldots,n-1)$；依各初值专用。网页公差9：初值16的五项16,25,34,43,52及$16+9n$，初值3的3,12,21,30,39及$3+9n$；印本公差7：初值17的17,24,31,38,45及$17+7n$，初值1的1,8,15,22,29及$1+7n$。每前五项列表按一个目标。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#ww-arithgeom-solve-recurrence-geom) | 8 | `010197-drill-rev-22`（特化整复） | 旧真实证明初始量乘正公比的每一步及一般指数。网页公比9：初值9的9,81,729,6561,59049及$9\cdot9^n$，初值12的12,108,972,8748,78732及$12\cdot9^n$；印本公比7：初值10的10,70,490,3430,24010及$10\cdot7^n$，初值17的17,119,833,5831,40817及$17\cdot7^n$。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#ww-arithgeom-seq-to-formula-1) | 2 | `010197-drill-rev-22`（特化整复） | 网页2,4,8,16,32,⋯，相邻比2、初值2，旧乘法得$2\cdot2^n$；印本3,27,243,2187,19683,⋯，相邻比9、初值3，得$3\cdot9^n$。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#ww-arithgeom-seq-to-formula-2) | 2 | `MATH1009-tb-2.5.10`（特化整复） | 网页15,18,21,24,27,⋯，公差3、初值15得$15+3n$；印本16,26,36,46,56,⋯，公差10、初值16得$16+10n$。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#ww-arithgeom-seq-info) | 6 | `229001-levin4-seq42-practice-membership` | 纸网各要求选择有效递推、闭式、某指定值是非。网页递推候选第3、$3+5n$、2598是$a_{519}$（成员题候选第5）；印本递推候选第4、$1+6n$、3007是$a_{501}$。保错误候选内容与拒绝理由，实际成员选择按一个问计。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#ww-arithgeom-arith-application) | 1 | `MATH1009-tb-2.5.10`（特化整复） | 纸网同：第1周1000，其后每周多50，套旧第0项到第9项或首周到第10周，更新9次；该周$1000+9\cdot50=1450$，不是十周总和。 |
+| [Practice 7](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#ww-arithgeom-geom-application) | 1 | `010197-drill-rev-22`（特化整复） | 纸网同：第1周1000、正公比1.05，旧逐次乘法做9次得$1000(1.05)^9\approx1551.33$美元，按最终舍至美分。 |
+| [Practice 8](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#ww-arithgeom-middle-terms1) | 4 | `229001-levin4-seq42-practice-middle-terms` | 纸网同，首末125和1。等差两中项$251/3,127/3$；等比$25,5$。两法各有两坐标，实际四填项。 |
+| [Practice 9](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#ww-arithgoem-middle-terms2) | 8 | `229001-levin4-seq42-practice-middle-terms` | 首末网页5和44：等差18/31，等比$5r,5r^2$，$r=\sqrt[3]{44/5}$。印本4和31：等差13/22，等比$4r,4r^2$，$r=\sqrt[3]{31/4}$。实数立方根唯一。原网页锚 arithgoem 的拼写如实保留。 |
+
+正文版式无新增 Try it；艺术品销量、两种迭代及等差/等比增长的例子由作者当场完整解出，不另加题位。三角数的差分同前点阵与后Reading有交，按已解正文定位，不再计独立题。正式 [Additional Exercises 1–8](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#exercises_seq-growth) 另批。
+本批15客观原位77目标：4新数学记录覆盖9原位55目标、6原位22目标由真旧证明精确专用，另1无唯一答案的读后参考（共新增5条）。三图各计四个要件，Worksheet保实际填项；两版重复的问不重计，等差/等比中项按每个坐标答。
+
+#### Levin 4e §4.2 Rate of Growth：Additional Exercises
+
+- [作者正式网页版](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#exercises_seq-growth)和[固定作者 PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)末段八题同序同条件，PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，物理355–357页（印335–337）；#2跨页。#6网页另外显示裂项提示，但并无多一道需回答的题，两版答案相同。教材由[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)定位，[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)适用 CC BY-NC-SA 4.0，与代码 MIT 分开；本处为独立中文表达以及作答，不附原图或互动程序。
+- 8个正式原题号、14个末级问位（#1两问、#4四问、#7三问、余5个无编号小问），细含29个作答目标。新增7记录覆盖28目标；#6一组真旧完整特化覆盖1目标。只记末段。
+
+| 原号 | 作者锚 / 固定 PDF 物理页 | 目标数 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 1 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#exercises_seq-growth-2) / 355 | 2 | 新：`229001-levin4-seq42-add-01`；库存与整份余数。 |
+| 2 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#exercises_seq-growth-3) / 355–356 | 1 | 新：`229001-levin4-seq42-add-02`；同端点整数插值的存在例。 |
+| 3 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#exercises_seq-growth-4) / 356 | 2 | 新：`229001-levin4-seq42-add-03`；共同数列的分类及零数列边界。 |
+| 4 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#exercises_seq-growth-5) / 356 | 9 | 新：`229001-levin4-seq42-add-04`；双尺寸及周长、递推、差商行为。 |
+| 5 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#exercises_seq-growth-6) / 356 | 1 | 新：`229001-levin4-seq42-add-05`；连乘抵消证明及零公比。 |
+| 6 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#ex-telescoping-sum) / 356 | 1 | 整组复用：`229001-tb-open-34`、`229001-sol-c6-04`，见下。 |
+| 7 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#exercises_seq-growth-8) / 357 | 7 | 新：`229001-levin4-seq42-add-07`；双例的差值与加法递推再推广。 |
+| 8 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-growth.html#exercises_seq-growth-9) / 357 | 6 | 新：`229001-levin4-seq42-add-08`；三列共同差分、通项、对应的二次规律。 |
+
+- **#6 整组特化。** 旧三角数求和已证 $T_k=1+\cdots+k=k(k+1)/2$；故 $1/T_k=2/[k(k+1)]=2/k-2/(k+1)$。旧递推题实际对同一差式 $1/k-1/(k+1)$ 累加，除去它自己的初值1，得到 $1-1/(n+1)$。应用其计算并乘2，原问前 $n$ 项和就是 $2-2/(n+1)=2n/(n+1)$（$n=0$ 也为空和0）。网页提示仅举同一差式的中间项，不另计。
