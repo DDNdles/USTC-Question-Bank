@@ -5,26 +5,26 @@
   "name_en": "Partial Differential Equations",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《偏微分方程》（课号 001122）结构化题库，收录 2020–2025 年4 套《常微分方程、偏微分方程》期末真题（42 题）及 2025 秋章俊彦班第 1–4 次课程作业（61 题）共 103 题，覆盖 28 个二级知识点，其中 59 题附官方解答（origin=official）、44 题由模型独立求解。",
+  "description": "中国科学技术大学《偏微分方程》（课号 001122）题库，现有 107 条：2020–2025 年期末题 42 条，2025 秋章俊彦班作业 61 条，2025 秋两班课堂小测新增 4 条。两班小测各有独立来源；章班另 1 道完整复用既有条目。",
   "stats": {
-    "total": 103,
+    "total": 107,
     "quarantined": 0,
     "taxonomy_nodes": 36,
     "by_origin": {
       "official": 59,
       "community": 0,
-      "ai": 44
+      "ai": 48
     },
     "by_type": {
-      "proof": 63,
-      "solve": 40
+      "proof": 64,
+      "solve": 43
     },
     "by_difficulty": {
       "1": 1,
       "2": 7,
-      "3": 36,
-      "4": 38,
-      "5": 21
+      "3": 38,
+      "4": 39,
+      "5": 22
     },
     "exam_years": [
       2020,
@@ -45,18 +45,25 @@
       "count": 61,
       "rights": "third_party_notes",
       "description": "2025 秋偏微分方程（章俊彦班）第 1–4 次课程作业（61 题）"
+    },
+    {
+      "id": "pde_2025f_class_quiz_dual",
+      "count": 4,
+      "rights": "third_party_exam",
+      "description": "2025 秋偏微分方程两班课堂小测：章俊彦班、赵立丰班各补 2 条，章班另 1 道完整复用既有记录，覆盖见来源账"
     }
   ],
   "known_notes": [
     "2025 秋偏微分方程（章俊彦班）第 2–4 次作业及 2025 期末真题共 59 题附官方参考解答（origin=official）；作业 1 与 2020/2022/2024 期末真题共 44 题由模型独立推导（origin=ai）。",
-    "2025 秋作业 1 第 9(2) 题已由径向微积分基本定理完成 $t>0$ 全区间严格证明，全库已清零隔离（quarantined=0）。"
+    "2025 秋作业 1 第 9(2) 题已由径向微积分基本定理完成 $t>0$ 全区间严格证明，全库已清零隔离（quarantined=0）。",
+    "2025 秋两班课堂小测共 5 个原题组；新增解答独立推导，章班半平面 Dirichlet 题由既有作业记录完整覆盖，不重复计数。章班有日期的来源为课堂测验参考答案册；赵班题页仅标秋季。"
   ],
   "files": {
     "questions": "courses/001122/questions.jsonl",
     "taxonomy": "courses/001122/taxonomy.json"
   },
   "sha256": {
-    "questions": "b4dd5867ec27ae167e29886341f53b3885b0ee89467a7c368165f46333628f55",
+    "questions": "c31b0b9b1d75a4e56a09c9ffe59f0dae14a30a6575f3facfbd171040033da3c6",
     "taxonomy": "b3f455ac6780171f60a18b5023c1e28c2ecc89e9af0a93d2b3c6a0f375df02eb"
   }
 }
