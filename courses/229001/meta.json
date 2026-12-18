@@ -7,22 +7,22 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 952,
+    "total": 959,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 255,
       "community": 2,
-      "ai": 695
+      "ai": 702
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 713
+      "solve": 720
     },
     "by_difficulty": {
-      "1": 49,
-      "2": 442,
+      "1": 53,
+      "2": 445,
       "3": 309,
       "4": 119,
       "5": 33
@@ -539,6 +539,24 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §6.2 Introduction to Number Theory，Exercises 1–18；本批新增 8 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
       "count": 8
+    },
+    {
+      "id": "dmath_levin4_intro01_investigate_and_reading",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §0.1 离散数学导入；独立数学转述与解析，新增 3 条，精确复用、开放参考和正文核查见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 3
+    },
+    {
+      "id": "dmath_levin4_intro02_investigate_and_reading",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §0.2 离散结构导入；独立数学转述与解析，新增 3 条，精确复用、开放参考和正文核查见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 3
+    },
+    {
+      "id": "dmath_levin4_count37_monty_contextual_supplement",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.7 三门问题；独立数学转述与解析，新增 1 条，精确复用、开放参考和正文核查见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 1
     }
   ],
   "known_notes": [
@@ -561,7 +579,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "3679807c06d69ab9f7d201ad827ca609e29faf2dafad3309998062d86e8697a9",
+    "questions": "890da9784d2f1b3923e802ada8834125f7ff1fb5326ce85000c9954cdc50506f",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }

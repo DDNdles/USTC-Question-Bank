@@ -1847,3 +1847,53 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_a
 - #15 整复专用：先把方程同除以2得 $3x+5y=16$，取模5必有 $3x\equiv16\equiv1$。因 $3\cdot2\equiv1$ 且互素，旧通解给 $x=2+5k$；回代 $y=(16-3x)/5=2-3k$ 为整数。代回原式为32，因此这一族既充分又必要。$k$ 遍历整数。
 - #16 整复专用：模8约化为 $17x\equiv31\pmod8$，即 $x\equiv7\pmod8$。以 $-1$ 为代表，通解 $x=-1+8k$；回代 $y=(31-17x)/8=6-17k$。任何整数 $k$ 给原式31，且从任意整数解取模得到同一整族。
 - #17 整复专用：按原要求先模35得 $47y\equiv1$，即 $12y\equiv1\pmod{35}$；$12\cdot3=36$，互素，故 $y=3-35k$（把任意整参数取反只换记法）。代回 $x=(1-47y)/35=-4+47k$，总式恒为1。由所有 $y$ 的必要同余类与回代验证，整族穷尽；也符合既有 coprime $ax+by=1$ 真实通解。
+
+## Levin 4e 第0章开篇及 §0.1 What is Discrete Mathematics?
+
+第0章[作者章首入口](https://discrete.openmathbooks.org/dmoi4/ch_intro.html)与[章首 Introduction](https://discrete.openmathbooks.org/dmoi4/ch_intro-2.html)没有独立题，介绍内容在[固定版 p.21](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=21)；§0.1 [作者网页](https://discrete.openmathbooks.org/dmoi4/sec_intro-intro.html)及固定 p.21–24（印页1–4），调查 p.22、关联建模说明 p.23、两条 Reading p.24。纸网数学与目标一致。§0.2作者题另批。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 对应 openbook-229001-levin-dmoi4，PDF 2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；独立中文重述，未复制原图、原答案文案或代码，非代码MIT。
+
+| 调查分组／阅读原位 | 原答槽 | 关联建模 | 对账 | 具体覆盖 |
+| --- | ---: | ---: | --- | --- |
+| [Investigate 1 握手](https://discrete.openmathbooks.org/dmoi4/sec_intro-intro.html#sec_intro-intro-8-2-1-1) | 1 | 1 | `229001-levin4-graph21-add-01`（整复） | 完全同样的10人、异人两两一次。人是顶点，每对异人无序配对对应一条 $K_{10}$ 边、一次握手。已证 $\binom{10}{2}=45$；不算自己或换序。 |
+| [Investigate 2 热狗](https://discrete.openmathbooks.org/dmoi4/sec_intro-intro.html#sec_intro-intro-8-2-1-2) | 2 | 1 | `229001-levin4-seq41-add-01`（整复） | 把人数下标作整数；第 $n$ 人的食用量映为 $a_n$，前 $n$ 人累积另列 $b_n$。旧题实证同一起点1和步长2，$a_n=2n-1$、$b_n=n^2$。专用第26人51份、总数676份。 |
+| [Investigate 3 刻文](https://discrete.openmathbooks.org/dmoi4/sec_intro-intro.html#sec_intro-intro-8-2-1-3) | 1 | 1 | `229001-levin4-intro01-investigate-two-treasure-inscriptions` | 用命题独立表示两条刻文真值和两个“有宝”断言；右刻文为 $(L\Rightarrow x)\land(R\Rightarrow y)$。分别取 $R$ 真或假均得到 $y$ 真，不能把 $L$ 的陈述当外部条件。 |
+| [Investigate 4 五城道路](https://discrete.openmathbooks.org/dmoi4/sec_intro-intro.html#sec_intro-intro-8-2-1-4) | 1 | 1 | `229001-levin4-graph23-body-complete-graphs`（整复） | 顶点为五个城市，所有异城无序对都要直达，所以恰为简单 $K_5$，十条边，路可弯也不改变平面性。只许道路在共同端点相遇，也不能用桥隧避开交叉；旧证五点简单平面图至多 $3\cdot5-6=9$ 边，故不可能。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_intro-intro.html#rq-intro-intro-about) | 0 | 0 | `229001-levin4-intro01-reading-open-describe-discrete-math` | 原请用一两句向朋友说明。仅给一个非唯一的数学概况写法，不代写任何人的真实陈述。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_intro-intro.html#rq-intro-intro-q) | 0 | 0 | `229001-levin4-intro01-reading-open-ask-a-question` | 原请提出自己读后想追问的问题。给一个五城平面道路放宽版本的可检验示例。 |
+
+[p.23 随后提出的建模要求](https://discrete.openmathbooks.org/dmoi4/sec_intro-intro.html#sec_intro-intro-9) 直接针对上述四组，并各有配套提示；每组都实际给模型，不再新增第五组。§0.1的3处正式文章锚（调查及两条阅读）共调查4组、5原答＋4关联建模目标；3个调查组（4原答＋3模型）精确复用，双箱一组（1原答＋1模型）新增；另2开放原位及相应两条参考。本批共新增3条。
+
+## Levin 4e §0.2 Discrete Structures：调查、开放试做、阅读及正文核查
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_intro-structures.html) 与[固定版 p.25–31](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=25)（印页5–11）。调查与 Try 均在p.25；集合与递推随问分别p.26、p.27；Reading p.31。纸网页数学相同，网页的三空反馈/开放输入框只是作答形式，不代表新变体。无独立 Practice 或正式 Exercises。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 对应 openbook-229001-levin-dmoi4，PDF 2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；独立中文重述、数学说明及开放参考，无原图、互动代码或作者答案文案，非代码MIT。
+
+| 原位 | 类型 | 客观目标 | 对账 | 具体覆盖 |
+| --- | --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_intro-structures.html#sec_intro-structures-2-2) | 正式 | 3 | `229001-sol-combi-17`（整复） | 每种牌按点数的出现次数编码成 $n+1$ 个非负变量，其和为2（双牌就是某个变量为2）。隔板法给 $\binom{n+2}{n}=\binom{n+2}{2}=(n+1)(n+2)/2$。双六取28，双九取55，一般双 $n$ 用该式。亦可用 $n+1$ 张双牌加 $\binom{n+1}{2}$ 张异点牌核对。 |
+| [Try it 0.2.2](https://discrete.openmathbooks.org/dmoi4/sec_intro-structures.html#mp_intro_structures) | 开放正式 | 0 | `229001-levin4-intro02-try-open-domino-strategies` | 保留两三句的探索要求，给可尝试的分类和要检查的双牌边界，不冒作唯一答案或强要完整求解。 |
+| [集合去重随问](https://discrete.openmathbooks.org/dmoi4/sec_intro-structures.html#subsec_structures-sets-6-2-2-1) | 正文核查 | 1 | 直接在账回答 | $1+1=2$ 与已列的2重复，$1+2=3$、$2+2=4$，所以集合为 $\{1,2,3,4\}$，恰有4个元素。正文已经声称四种写法是同一集合并提示不是5；这里把未写的计算明列，不把已解段变成另一个库内题。 |
+| [递推取第5值随问](https://discrete.openmathbooks.org/dmoi4/sec_intro-structures.html#subsec_structures-functions-9) | 正文核查 | 1 | `229001-levin4-seq42-add-05`（整复） | 原段只算至 $f(2)=12$ 就问 $f(5)$。旧真等比证明代 $a_0=3,r=2,n=5$，得 $3\cdot2^5=96$；沿原递推逐项补得 $f(3)=24,f(4)=48,f(5)=96$。同页较早的 $f(n)=3n+1$ 是不同的闭式例，不混。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_intro-structures.html#rq-intro-structures-domino-set) | 正式 | 2 | `229001-levin4-intro02-reading-domino-types` | 第一问外层可为普通的牌型集合（标准每种一块）；第二问每一块的内部应为含重数的无序二元组，或先按不降序排序的有序对。翻转不另计且双牌不丢一端。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_intro-structures.html#rq-intro-structures-domino-sequence) | 正式 | 3 | `229001-sol-combi-17`（整复） | 题首双0和双1已有1、3；把双 $n$ 的旧隔板式依次专用到 $n=2,3,4$，得到6、10、15。每次抬高最大点数 $n$，新增与 $0,\ldots,n$ 搭配的 $n+1$ 种，也验证这三个空。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_intro-structures.html#rq-intro-structures-q) | 开放正式 | 0 | `229001-levin4-intro02-reading-open-ask-a-question` | 给一处关于无序三个位置的非唯一可检验提问；不代写本人的疑问。 |
+
+另外，[Example 0.2.3](https://discrete.openmathbooks.org/dmoi4/sec_intro-structures.html#subsec_structures-functions-6) 已把倍乘图的三个点全给出；[序列例](https://discrete.openmathbooks.org/dmoi4/sec_intro-structures.html#subsec_structures-sequences-6) 已给每辆4轮的规律（100辆即400），[斐波那契例](https://discrete.openmathbooks.org/dmoi4/sec_intro-structures.html#subsec_structures-sequences-9) 当段直接给从1编号时第4项为3；[和为7的图](https://discrete.openmathbooks.org/dmoi4/sec_intro-structures.html#subsec_structures-graphs-3) 已给三组端点，后继同奇偶的图也已画出，不另立题。函数取固定输入的唯一性、关系与图对话都是定义解释，不能从其叙述虚增练习。
+5处正式原位（3个客观原位8目标、2个开放原位），另2处正文算值核查共2目标。正式新增1数学记录覆盖Reading 1的2目标、其余两正式客观原位6目标由真实旧证专用；两个正文随问一处账内补算、一处真实旧证专用。另增2条开放参考，合计新增3条，不含§0.1。
+
+## Levin 4e 第3章 Counting：章首三个动机问（既有覆盖）
+
+本段位于[第3章作者导言](https://discrete.openmathbooks.org/dmoi4/ch_counting-4.html)和[固定印本 p.211](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=211)（印页191），在 §3.1 及其目标以前。纸网同问；是三条动机示例而非后续的 Preview 或正式 Exercises。本次只补源位与答案对照，不新增题目、批次或计数。
+
+| 导言原位 | 已证来源 | 明确回答 |
+| --- | --- | --- |
+| [1 十人握手](https://discrete.openmathbooks.org/dmoi4/ch_counting-4.html#ch_counting-4-1-1-1) | `229001-levin4-graph21-add-01` | 一场握手对应无序的两个人，各对一次；恰有 $\binom{10}{2}=45$ 次，与旧题的条件完全相同。 |
+| [2 十块饼干分给七人](https://discrete.openmathbooks.org/dmoi4/ch_counting-4.html#ch_counting-4-1-1-2) | `229001-sol-combi-17` ＋ `229001-hw6-12` | 原句没有指定饼干是否相同，也没有要求每人至少分到一块。相同饼干、七人可辨而允许有人分不到时，解 $x_1+\cdots+x_7=10$，得 $\binom{16}{6}=8008$；若每人至少1块，先各发1块，余3块分给七人，得 $\binom{9}{6}=84$。若十块彼此不同且不限制空份，每块可独立选七人之一，得 $7^{10}=282475249$，即旧函数计数取恒等置换的十个单点轮换。 |
+| [3 字母重排](https://discrete.openmathbooks.org/dmoi4/ch_counting-4.html#ch_counting-4-1-1-3) | `229001-levin4-count34-practice-anagrams` | 原词 anagram 有7个字母，a出现3次，其他4个字母各不同。旧题印本七字母的一类恰三重与本题逐字母改名双射，一共有 $7!/3!=840$ 种；或先挑3个位置放a，余下4个字母排列。 |
+
+## Levin 4e §3.7 补充对账：条件概率正文的 Monty Hall 提问
+
+[第4版作者正文](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#sec-counting-probability-6-3) 与[固定同版作者PDF p.303](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=303)（印页283）同一段明确问是否换门、换后得车概率；段落只引出条件概率，没有回答该局。它是一个非编号正文原位，不增加 Reading、Practice 或 Additional 题号。固定作者PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，只作独立中文重述与计算，代码MIT不覆盖本题。
+
+| 原位 | 客观目标 | 对账 | 解释 |
+| --- | ---: | --- | --- |
+| [开羊门后是否改选](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#sec-counting-probability-6-3) | 2 | `229001-levin4-count37-body-monty-hall` | 若知情主持总开未选羊门并给改选，改选当且仅当初选失误，胜率 $2/3$；若主持无知等概率乱开，条件于开出羊则 $1/2$。标准主持下观察到特定门号时再由同分支择门率 $q$ 条件计算，改选胜率 $1/(1+q)$；这不覆盖或替代相邻的独立性和条件概率正式题。 |
