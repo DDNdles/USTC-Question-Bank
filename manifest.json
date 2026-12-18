@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35326,
-    "quarantined": 336,
+    "questions": 35328,
+    "quarantined": 341,
     "by_origin": {
       "official": 15472,
-      "community": 3843,
-      "ai": 16011
+      "community": 3834,
+      "ai": 16022
     }
   },
   "courses": [
@@ -530,11 +530,11 @@
       "name_en": "Mathematical Analysis (A1)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 169,
+      "total": 168,
       "quarantined": 2,
       "by_origin": {
         "official": 42,
-        "community": 18,
+        "community": 17,
         "ai": 109
       },
       "exam_years": [
@@ -554,9 +554,9 @@
         "meta": "courses/MATH1001/meta.json"
       },
       "sha256": {
-        "questions": "8b93ad013cdcf5c8b2f470bccb14aa9a1c4c48237f1e2e4fba68ef167e36b903",
+        "questions": "b7e2653a22682dcac1a5f9a3910d58d5b390f67f6df484c96a2e754a44d897c6",
         "taxonomy": "35105be87d67191ce4ebb4db4eff8cb9bdf44e7d196b9aa52ecbba12b4e76e89",
-        "meta": "6740989cbb7938fef6e829b7b4e9e1e11d7bd640133229e026968af39901f55f"
+        "meta": "7e63b51de8f41d03d4791448a2a509f3b5a06a4ba551e8062410841cc969f881"
       }
     },
     {
@@ -1749,9 +1749,9 @@
         "meta": "courses/MATH3002/meta.json"
       },
       "sha256": {
-        "questions": "26e2bd9390d3f35e80cce8dd6b30dab1b811ca8185ff6aa09e18742ffa84c517",
+        "questions": "4004ab97857e886b3f5cd848ffb92fe1ea9ce63c6386ba9d81f596732163df89",
         "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7",
-        "meta": "02d52b6f43e0d8d8b8d016f5dfe1fde0604080b520876dfaf8a000a184200f36"
+        "meta": "437b4376802049a9b29a9fa4de6e02d9632ed213900b86f4ab6c2db9f067ae53"
       }
     },
     {
@@ -3629,12 +3629,12 @@
       "name_en": "Operations Research",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 38,
-      "quarantined": 0,
+      "total": 41,
+      "quarantined": 5,
       "by_origin": {
         "official": 0,
-        "community": 21,
-        "ai": 17
+        "community": 13,
+        "ai": 28
       },
       "exam_years": [
         2018,
@@ -3648,9 +3648,9 @@
         "meta": "courses/MATH3011/meta.json"
       },
       "sha256": {
-        "questions": "8429d7d7c397b37b212a0c19793f0ede7605986d2ac3d84bfcf0c2c3ee36b8fa",
+        "questions": "5053bb6e8aa3ee7f9b85fe725c1447f47b66c1ac8f137af8c04141491a9cf051",
         "taxonomy": "6d6c10f0b5e186252c29b97ea53c4a6326f52195c52f439a1ed8c1558d8ddfdb",
-        "meta": "693c252f6bec513362b112e20983c8c4a68713a05d4f75ec79eb4b596d1664ae"
+        "meta": "31d062dbea3c264235a82bb9955fe60deba823da391889c931b7b97bae72dec7"
       }
     },
     {
@@ -4216,9 +4216,9 @@
         "meta": "courses/CS4012/meta.json"
       },
       "sha256": {
-        "questions": "bc47a780d1a08a88495fcf1af65b3cb45036410026c48f4d725b277ac6b9b86d",
+        "questions": "383c2b1d3a1afbe2d022e90deceb7b006a63cfdda6f5fbc60a23315d9fa50fdd",
         "taxonomy": "d473bbd52755bd71a25cc76258da23c94c2a2170b105be31be45f8e80cf2a7d9",
-        "meta": "b035e6cd576747f36bee922d59a5569582a4b9a1de4ccf82c98446ff32f15862"
+        "meta": "246dcbc0fd66cdef9e62ee2d7ec6d12671c908a9c9b8b2831695a1a1e3b569da"
       }
     },
     {

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 228" width="460" height="228" role="img" aria-labelledby="title desc">
+<title id="title">Linear program feasible region</title>
+<desc id="desc">Feasible polygon with vertices (0,0), (8,0), (6,2) and (0,2).</desc>
+<rect width="460" height="228" fill="white"/>
+<path d="M60 165 L380 165 L300 85 L60 85 Z" fill="#c8e7ed" stroke="#12647a" stroke-width="2"/>
+<path d="M44 165H423 M60 182V38" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="m423 165-6-3v6z M60 38l-3 6h6z" fill="#222"/>
+<g fill="#172c40"><circle cx="60" cy="165" r="3"/><circle cx="380" cy="165" r="3"/><circle cx="300" cy="85" r="3"/><circle cx="60" cy="85" r="3"/></g>
+<g font-family="DejaVu Sans, sans-serif" font-size="14" fill="#172c40"><text x="35" y="202">(0,0)</text><text x="355" y="192">(8,0)</text><text x="297" y="73">(6,2)</text><text x="10" y="85">(0,2)</text><text x="426" y="171">x₁</text><text x="52" y="27">x₂</text></g>
+</svg>

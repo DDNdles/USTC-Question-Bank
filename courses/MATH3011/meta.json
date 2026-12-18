@@ -16,7 +16,7 @@
     {
       "id": "or_2025f_final",
       "rights": "third_party_exam",
-      "description": "2025 秋运筹学期末考试 6 页完整卷（icourse #review-99460）；原卷无标答，均经独立求解与 Python/SciPy 数值验算。",
+      "description": "2025 秋期末题库转录；第一大题合并五项判断，原分项 ID 保留为隔离入口。",
       "count": 10
     },
     {
@@ -28,20 +28,20 @@
     {
       "id": "or_ch1_homework",
       "rights": "third_party_notes",
-      "description": "运筹学第一章习题解答（2018-10-25，guidongnan 仓库作业/习题资料）；跳过第 5 题（原件缺失第二条约束右端项）。",
-      "count": 6
+      "description": "2018 第一章习题；第5题的约束不完整，保留隔离。",
+      "count": 7
     },
     {
       "id": "or_hw4_constrained",
       "rights": "third_party_notes",
-      "description": "约束优化习题讲义（2021-06-03，guidongnan 仓库“第四次作业.pdf”）；跳过依赖未收录教材编号公式 (124)(125) 的 Exercise 4。",
-      "count": 4
+      "description": "2021 约束优化讲义；第4题据同一页证明恢复 KKT 残差与牛顿步定义。",
+      "count": 5
     },
     {
       "id": "or_recital2_net_dp",
       "rights": "third_party_notes",
-      "description": "第二次习题课讲义（网络流与动态规划，guidongnan 仓库）；跳过依赖未定义公式 (63) 的 Exercise 2.3。",
-      "count": 5
+      "description": "网络流与动态规划讲义；由第1–2页的正反向更新证明恢复第2.3题。",
+      "count": 6
     },
     {
       "id": "or_recital3_ucp",
@@ -53,26 +53,26 @@
   "known_notes": [
     "2021 回忆稿第 1 题明确缺原始数值；第 2、3 题原表述缺必要条件，不据回忆补造原卷；第 4、6 题明确写出标准光滑与正则性条件。",
     "非索引出版教材 opt_for_data.pdf（Wright & Recht）、纯收敛性定理讲义 recital_v1.pdf 及无独立封闭题面的 3 份课程实验报告未录入题库。",
-    "ch1_sol.pdf 第 2 题原件手写解答误将约束 x1+x2<=8 写为 x1+2x2+x3=8，题库按原题面重新求解并标注 origin=ai。"
+    "ch1_sol.pdf 第 2 题原件手写解答误将约束 x1+x2<=8 写为 x1+2x2+x3=8，题库按原题面重新求解并标注 origin=ai。",
+    "第一章第2题附按正确约束独立绘制的可行域解答图。第一章第5题的第二条约束缺关系符和右端，不能由公布的简答唯一反推。"
   ],
   "stats": {
-    "total": 38,
-    "quarantined": 0,
+    "total": 41,
+    "quarantined": 5,
     "taxonomy_nodes": 20,
     "by_origin": {
       "official": 0,
-      "community": 21,
-      "ai": 17
+      "community": 13,
+      "ai": 28
     },
     "by_type": {
-      "proof": 19,
-      "single": 5,
-      "solve": 14
+      "proof": 21,
+      "solve": 20
     },
     "by_difficulty": {
       "1": 2,
-      "2": 8,
-      "3": 12,
+      "2": 9,
+      "3": 14,
       "4": 14,
       "5": 2
     },
@@ -88,7 +88,7 @@
     "taxonomy": "courses/MATH3011/taxonomy.json"
   },
   "sha256": {
-    "questions": "8429d7d7c397b37b212a0c19793f0ede7605986d2ac3d84bfcf0c2c3ee36b8fa",
+    "questions": "5053bb6e8aa3ee7f9b85fe725c1447f47b66c1ac8f137af8c04141491a9cf051",
     "taxonomy": "6d6c10f0b5e186252c29b97ea53c4a6326f52195c52f439a1ed8c1558d8ddfdb"
   }
 }
