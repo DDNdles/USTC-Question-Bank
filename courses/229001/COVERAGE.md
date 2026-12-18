@@ -748,3 +748,19 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_c
 正文随文校验另记：[六人赛示范的括号内着色要求](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#sec_coloring-5-4-2-4) 可用 `011040-eastwind-5-05`（1）：把六点标作 $\infty,0,1,2,3,4$，每轮模5取 $\infty$ 配 $r$、$r-1$ 配 $r+1$、$r-2$ 配 $r+2$（$r=0,\dots,4$），正好5轮。[Ramsey随文问题](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#sec_coloring-5-9-3)：在 $K_5$ 给一个五圈染红，余边正成另一个五圈并染蓝，两个色类无三角形；限制到四点得 $K_4$ 例。$K_6$ 任何红蓝两色必出单色三角形，由 `229001-sol-combi-05` 的六点证明完整覆盖，故最多5点。两者均不假装成另一个正式题号；开放研究提示不计数。
 
 本批6个正式原位、41目标（4新21、2组整复20）。Practice每个原号两版并列、不加倍计题号，未纳入随机题库变体。Additional留下一批。
+
+## Levin 4e §2.5 Coloring：Additional Exercises 1–7
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html)和[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=180) p.180–181（印页160–161），原号1–5在p.180，6跨页，7在p.181；两版此段数学条件一致。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、图边数据、证明和编排为改动；非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-2) | 1 | `229001-levin4-graph25-preview-six-colorings`（整复） | 真旧解已得两部非空完全二部图的色数2；$K_{4,5}$ 按两部分各用一色，有跨边排除一色。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-3) | 2 | `229001-levin4-graph25-preview-six-colorings`、`229001-levin4-graph23-body-complete-graphs`（合用整复） | 取六点、连全部15对的 $K_6$；六点全相邻，色数6。它不是平面图：六点简单平面图最多 $3\cdot6-6=12$ 边，或用旧阈值 $K_n$ 平面当且仅当 $n\le4$。本问所画的 $K_6$ 因而不平面；一般平面图的四色定理也排除需要6色的平面图。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-4) | 5 | `229001-levin4-graph25-preview-six-colorings`、`011040-sakura-ch7-20`、`011040-lecture-7-petersen-color`（合用整复） | 依实图顺序：$K_{2,3}$ 为2（两部染）；$C_7$ 为3（奇圈，交替前六点并给末点第三色）；五外点加一轮心为4（旧色多项式取 $v=6$，$k[(k-2)^5-(k-2)]$ 在 $k=3$ 为0、$k=4$ 为120）；$K_5$ 为5（两两相邻）；Petersen 为3（外五圈否定2，旧证给三色）。按外 $a_0,\ldots,a_4$、内 $b_0,\ldots,b_4$ 编号，一组具体证书为外$(1,2,1,2,3)$、内$(2,1,3,3,2)$，内圈每边跨相差2的下标，辐边同下标。 |
+| [Additional 4](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-5) | 4 | `229001-levin4-graph25-add-04` | 两群体限制下是二部图，按是否有冲突给最少1/2及例；真表(b)的五圈及邻接圈上全部点的 $F$ 逼4色，有明确四组。与第7题的另一实表不合并。 |
+| [Additional 5](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-6) | 1 | `229001-levin4-graph25-practice-05` 第1图（整复） | 同一个立方体：可用二进制角标三个坐标相邻恰翻一位，按坐标和奇偶染两色；旧边表给两组 $ACFH/BDEG$。图有边不可一色，所以恰2。 |
+| [Additional 6](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-7) | 6 | `229001-tb-open-13`、`229001-hw7-07`、`229001-levin4-graph22-add-09`（合用整复） | （a）左叶红、唯一邻点蓝、它其余四邻都是红（回到左叶仍红）；按距根逐层交替，实图各层数 $1,1,4,5,3,3,9,2$，两类17与11点。（b）圈若偶长才两色，奇长首尾冲突。（c）树连通使每点终能按唯一根路入层；每条边两端的深度相差1（否则有另一条路且成圈），所以不会冲突。（d）用单点可一色作归纳基：至少两点时取最长路端的叶，删叶余树规模减一，归纳两色后把叶涂成邻点的异色；原树至少有边所以恰2。原句漏掉单点树，此树色数实际为1。 |
+| [Additional 7](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#exercises_gt-coloring-8) | 6 | `229001-levin4-graph25-add-07` | 五队赛是完全图边着色，用10场/日最多2，下界5并给逐日配对；另一拼车表是顶点着色，独立证 $A-B-D-F-J-A$ 奇圈逼3及三组。赛程可参阅已证 `011040-eastwind-5-05`（从 $K_6$ 的配对中移除一个点），但不能替代第二个原问。 |
+
+本批7个正式原号、25个目标，2新记录（10目标）、5组精准整复（15目标）。目标按题中明确的步骤、构造与判断分别计数；图和共同源中的同一原号不翻倍。两个拼车问题的原冲突表各自独立。Additional 8–14另批。
