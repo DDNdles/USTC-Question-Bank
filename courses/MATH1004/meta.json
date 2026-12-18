@@ -5,25 +5,25 @@
   "name_en": "Linear Algebra (A1)",
   "department": "数学科学学院",
   "category": "common",
-  "description": "中国科学技术大学线性代数(A1) 2014–2026年期中、期末题；按原卷大题与独立选作版本保存，注明来源及必要的题面歧义。",
+  "description": "中国科学技术大学线性代数(A1) 2014–2026年期中、期末题；按原卷大题与独立选作版本保存，注明来源及必要的题面歧义。 另附 Axler《Linear Algebra Done Right》第四版全书正式练习的独立中文题解与逐号覆盖账（上游 CC BY-NC 4.0）。",
   "stats": {
-    "total": 429,
+    "total": 445,
     "quarantined": 0,
     "taxonomy_nodes": 47,
     "by_origin": {
       "official": 91,
       "community": 10,
-      "ai": 328
+      "ai": 344
     },
     "by_type": {
       "blank": 27,
       "proof": 122,
-      "solve": 280
+      "solve": 296
     },
     "by_difficulty": {
       "1": 28,
-      "2": 215,
-      "3": 129,
+      "2": 223,
+      "3": 137,
       "4": 48,
       "5": 9
     },
@@ -95,9 +95,9 @@
     },
     {
       "id": "ladr4e_ch09",
-      "count": 8,
+      "count": 24,
       "rights": "third_party_textbook",
-      "description": "Axler《Linear Algebra Done Right》第四版 §9A–9B：17 个原题号逐一对账，8 道独立中文题解；其余原号映射至已有或合录题解。上游 CC BY-NC 4.0；非考题。"
+      "description": "Axler《Linear Algebra Done Right》第四版第 9 章 §9A–9D：51 个原题号逐一对账，24 道独立中文题解；其余原号映射至已有或合录题解。上游 CC BY-NC 4.0；非考题。"
     }
   ],
   "known_notes": [
@@ -110,7 +110,7 @@
     "taxonomy": "courses/MATH1004/taxonomy.json"
   },
   "sha256": {
-    "questions": "7ce226ed02cf7ef59d238256710020590796f3c0987b794c94057c487acfa8ec",
+    "questions": "3cd894b70ebe6ecc9dc880ac21f79f18e531c776f985898fbedcc995ccbf8f56",
     "taxonomy": "1ae57c0bb8bda78daef4a225c99f15a94a6cae6b46180d85273458b5f794f82e"
   }
 }

@@ -1371,3 +1371,102 @@ Exercises 9B 全 #1–7，物理 pp.366–367／印 pp.352–353；物理 p.368 
 - [物理 p.360／印 p.346](https://linear.axler.net/LADR4e.pdf#page=360)，定义 9.25 后。把所有 $V^m\to\mathbb F$ 的函数看成按点相加、数乘的向量空间。若 $\alpha,\beta$ 各自逐槽线性，则固定某槽之外的输入后，$a\alpha+b\beta$ 在该槽是两个线性函数的线性组合，仍线性；零函数也逐槽线性。所以 $V^{(m)}$ 是函数空间的线性子空间，从而本身是向量空间。
 - [物理 p.361／印 p.347](https://linear.axler.net/LADR4e.pdf#page=361)，定义 9.27 后。两个交错形式的线性组合仍逐槽线性；当任意两个不同槽给相同向量，原两个形式的值都为零，线性组合亦为零。零形式满足相同条件，故 $V_{\mathrm{alt}}^{(m)}$ 是 $V^{(m)}$ 的子空间。$m=1$ 时无重复槽约束，也包含在此证明。
 - [物理 p.365／印 p.351](https://linear.axler.net/LADR4e.pdf#page=365)，定理 9.37 证明中的式 9.38。固定某个位置 $k$ 之外的全部输入。该式每个置换项在槽 $k$ 只出现一个因子 $\varphi_{\sigma(k)}(v_k)$，其余都是常数，而 $\varphi_{\sigma(k)}$ 是基的线性坐标泛函。因此各项及有限总和都对 $v_k$ 线性。位置任意，故式 9.38 确是 $n$ 线性形式。原文随后已经证明交错性以及在标准基元组取值 $1$，不再当作另题。
+
+# Axler 第四版 §9C 习题 #1–10 原位与覆盖
+
+固定来源：Sheldon Axler *Linear Algebra Done Right*（第四版），© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。[也西固定索引 MATH1004](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1004.json) 条目 `intake-MATH1004-e76e49416a37f96d`，上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。仅独立中文重述与证明，不转存原文件、题文、图或答案。
+
+Exercises 9C 全 #1–21，物理 pp.381–383／印 pp.367–369；物理 p.384 起 §9D。此前片 #1–10 都在 p.381，**10 个正式原号、10 个按题的显式目标**，4 条新记录、6 个完整专用。对账主库真实远端 `408f40e7258873a75d122de7224a363f8317bf91` 的正常记录；不使用隔离题。
+
+| 原号 | 物理 / 印页与锚 | 目标 | 覆盖说明 |
+|---|---|---|---|
+| #1 | [p.381 / 367](https://linear.axler.net/LADR4e.pdf#page=381)，Item.1234 | 判断行列式对算子加法是否可加 | 完整专用 `MATH1009-tb-4.1.15` 第 (4) 款已证同一命题为假：取 $V=\mathbb F^2$、$S=T=I$，则 $\det(S+T)=\det(2I)=4$，且 $\det S+\det T=1+1=2$。矩阵反例在标准基下就是原题的算子反例。 |
+| #2 | [p.381 / 367](https://linear.axler.net/LADR4e.pdf#page=381)，Item.1235 | 首列仅首项可非零时的行列式降阶 | 完整专用 `MATH1009-tb-3.1.6` 解中已实际写出的通用有号置换公式：$\det A=\sum_{\sigma\in S_n}\operatorname{sgn}(\sigma)\prod_i a_{i,\sigma(i)}$。只有 $\sigma(1)=1$ 的项可能非零，否则第 $1$ 列在别的行被取到，因题设为零。每一余项都含有 $a_{11}$，且固定 $1$ 的置换限制在 $2,\ldots,n$ 上不改符号；剩余求和恰为删去首行首列的 $\det B$。若 $n=1$，空阶行列式为 $1$，仍同式。 |
+| #3 | [p.381 / 367](https://linear.axler.net/LADR4e.pdf#page=381)，Item.1236 | 幂零算子加单位的行列式 | 完整专用已有 §8A #25 的真实覆盖及书 8.18(c)：幂零算子在原域 $\mathbb R$ 或 $\mathbb C$ 上有严格上三角基（旧账再证明可保持前缀而取标准正交基）。取该基，$I+T$ 是对角全 $1$ 的上三角矩阵。置换展开中，可能非零的项必须满足每个 $\sigma(i)\ge i$；两边总和相等，迫使所有 $\sigma(i)=i$，故行列式是对角乘积 $1$。未把实域一般算子都可上三角化当作前提。 |
+| #4 | [p.381 / 367](https://linear.axler.net/LADR4e.pdf#page=381)，Item.1237 | 酉与行列式模、算子范数均为1的等价 | 新增 `MATH1004-axler4e-9c-04`，完整作答。 |
+| #5 | [p.381 / 367](https://linear.axler.net/LADR4e.pdf#page=381)，Item.1238 | 任意多块上三角的行列式乘积 | 新增 `MATH1004-axler4e-9c-05`，完整作答。 |
+| #6 | [p.381 / 367](https://linear.axler.net/LADR4e.pdf#page=381)，Item.1239 | 任意列置换改变行列式的符号 | 完整专用 `MATH1009-tb-3.1.6` 实写的有号置换公式，并用 `022148-exam-2025f-f-11` 真证的带号重指标：记 $\pi(j)=m_j$，换列后的矩阵为 $B$，有 $b_{ij}=a_{i,\pi(j)}$。在 $\det B$ 的每个置换项中，改用 $\rho=\pi\circ\sigma$；它一一遍历所有置换，且 $\operatorname{sgn}\sigma=\operatorname{sgn}\pi\,\operatorname{sgn}\rho$。因此 $\det B=\operatorname{sgn}\pi\sum_\rho\operatorname{sgn}\rho\prod_i a_{i,\rho(i)}=\operatorname{sgn}(\pi)\det A$，按原题排列顺序无需再换回。 |
+| #7 | [p.381 / 367](https://linear.axler.net/LADR4e.pdf#page=381)，Item.1240 | 可逆算子的逆特征多项式倒序公式 | 新增 `MATH1004-axler4e-9c-07`，完整作答。 |
+| #8 | [p.381 / 367](https://linear.axler.net/LADR4e.pdf#page=381)，Item.1241 | 无特征值的算子行列式必正 | 完整专用 `MATH1004-axler4e-8b-23` (a,b) 实际证明的实算子复化后共轭根等重。复域的非零有限维算子必有特征值，故无谱情形确在实域；把其同一个实矩阵放到复域，谱中没有实根，特别没有 $0$。所有复特征值按代数重数配成 $\lambda,\overline\lambda$ 两个一组；每对对行列式的谱乘积贡献 $\lambda\overline\lambda=\lvert\lambda\rvert^2>0$。实矩阵与其复化的行列式相同，所以原行列式为正。 |
+| #9 | [p.381 / 367](https://linear.axler.net/LADR4e.pdf#page=381)，Item.1242 | 实偶维负行列式至少有两个不同特征值 | 新增 `MATH1004-axler4e-9c-09`，完整作答。 |
+| #10 | [p.381 / 367](https://linear.axler.net/LADR4e.pdf#page=381)，Item.1243 | 不用最小多项式证明实奇维有特征值 | 完整专用 `MATH1004-axler4e-8b-23` (c,d) 实际已证的共轭成对、奇数总重数迫使实根，以及实根对应实特征向量，整个论证不使用最小多项式。按本节语言也可直接取 $p(z)=\det(zI-T)$：它是实系数奇次首一多项式，在充分大的正负实数处值异号，由介值定理有实根 $\lambda$，故 $T-\lambda I$ 有非零核。两种专用表述都满足原题禁止使用最小多项式的要求。 |
+
+## 随文留给读者的证明（不计正式原号）
+
+- [物理 p.375／印 p.361](https://linear.axler.net/LADR4e.pdf#page=375)，定理 9.57 (a)–(c) 的续证，陈述见物理 p.374。行列式视为对列的交错多线性形式；对行亦如此，因为转置不改行列式。**(a)** 两列相同则交错性令行列式为零；两行相同同理。**(b)** 固定其他槽，把两待换槽都置为 $u+v$，交错性给零；逐槽展开，两个对角项因两槽相同而零，故含 $(u,v)$ 与 $(v,u)$ 的值相加为零。所以上述两列或两行互换，行列式变号。**(c)** 固定其余各列，仅其中一列乘 $c$，该槽的线性性使整个值乘 $c$；行以转置同理，包括 $c=0$。原文已证明 (d)、(e)，不另补号。
+
+### Axler 第四版 §9C 后段（原 #11–21）
+
+- [固定作者英语第四版](https://linear.axler.net/LADR4e.pdf#page=381) PDF SHA-256 `8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2`。后段物理 p.381–383／书页 367–369，全节同范围共 #1–21，p.384 进入 §9D。全节许可与物理 p.375 随文证明由前段统一，此后段不重计。独立中文重述和证明，不转存原书文件或题页。
+- 真主去重基准为 `408f40e7258873a75d122de7224a363f8317bf91`；对初扫基准 `0e419cf30013a298b878ea6ec0eee193edba7a76` 的 §8C/§8D 新增逐行再核。后段 11 个原号、13 个编号/字母目标（#13、#19 各两款）；新增 6 行，3 原号同组完整答或专用，2 原号完整专用真旧。全节 21 原号、23 个编号/字母目标。
+
+| 原号 | 物理页与原锚 | 处理 | 对应原题的答案与论证 |
+| --- | --- | --- | --- |
+| #11 | p.381，Item.1244 | 新 `MATH1004-axler4e-9c-11` | 实域反例是 $\operatorname{diag}(-1,-2)$，行列式为 $2$。平方根若存在就与原矩阵交换，保持两个一维实特征空间，其在 $-1$ 特征线上限制为实标量，平方不能为 $-1$。源对照的复域可逆算子有平方根不否定此反例；真 §8C #4 的偶维负单位阵恰有实平方根，也不能误作本题反例。 |
+| #12 | p.382，Item.1245 | 真旧 `MATH1009-tb-6.7.4` 的首一特征多项式与乘法完整专用 | 给 $S$ 可逆，$zS-T=S(zI-S^{-1}T)$，所以 $\det(zS-T)=\det S\cdot\chi_{S^{-1}T}(z)$。旧特征多项式按根计重写成首一乘积；若 $S^{-1}T$ 为实矩阵而未必在实域分裂，可在复数域看该矩阵，其式中的系数仍为实。也可以直接用列多线性，只有全选 $zI$ 的各列才贡献 $z^n$，系数为 $1$。因此 $\chi$ 为 $n=\dim V$ 次首一，且 $\det S\ne0$，故原多项式次数为 $n$、首项系数为 $\det S$。 |
+| #13(a)(b) | p.382，Item.1246；子项 1247、1248 | 新 `MATH1004-axler4e-9c-13` | 按重数将特征多项式写为 $\prod_i(z-\lambda_i)$。取恰两个常数项，$z^{n-2}$ 系数为 $\sum_{i<j}\lambda_i\lambda_j$；仅从第 $j$ 个因子取 $z$ 后对 $j$ 求和，$z$ 项系数为 $(-1)^{n-1}\sum_j\prod_{i\ne j}\lambda_i$。不假设根非零，不用根的倒数。具体三次、四次旧韦达例不足以覆盖本原位两个任意阶次公式。 |
+| #14 | p.382，Item.1249 | 新 `MATH1004-axler4e-9c-14`(a) | $P=\sqrt T$ 为正，其特征值均非负，故 $\det P\ge0$。$P^2=T$ 给 $(\det P)^2=\det T$，非负根即 $\det\sqrt T=\sqrt{\det T}$，奇异亦可。 |
+| #15 | p.382，Item.1250 | 同组完整答于 `MATH1004-axler4e-9c-14`(b) | **用极分解** $T=UP$ 且 $P=\sqrt{T^*T}$；酉矩阵的行列式模为 $1$，所以 $\lvert\det T\rvert=\det P$，再由同组第 (a) 款得 $\sqrt{\det(T^*T)}$。与书中 9.60 直接用 $\det(T^*)\det T$ 的路线不同，没有借用 $T$ 可逆。 |
+| #16 | p.382，Item.1251 | 新 `MATH1004-axler4e-9c-16` | 按原希望不套复杂显式公式。由列多线性，一阶项仅从一列选 $x$ 乘 $T$ 的列；其余为单位矩阵列。线性展开被替换的第 $j$ 列后，凡不是第 $j$ 个坐标都会重复已有的一列，贡献为零，只余 $t_{jj}$。因此 $g'(0)=\sum_jt_{jj}=\operatorname{tr}T$，不借全排列或 Jacobi 公式。 |
+| #17 | p.382，Item.1252 | 真旧 `MATH1002-exam-2022s-m3-04` 真实椭球体积伸缩的完整专用 | 取 $\Omega=\{(u,v,w)\in\mathbb R^3:u^2+v^2+w^2<1\}$，其体积 $\int_{-1}^1\pi(1-w^2)\,dw=4\pi/3$。令 $L(u,v,w)=(au,bv,cw)$；原 $a,b,c>0$，代入椭球不等式恰恢复原球，逆代 $(x/a,y/b,z/c)$ 也给严格小于 $1$，因此像恰是指定开椭球。旧证明实际用这三个轴缩放，体积比为 $\lvert\det L\rvert=abc$，结果 $4\pi abc/3$；求的是立体体积，不是曲面面积。 |
+| #18 | p.382，Item.1253 | 新 `MATH1004-axler4e-9c-18`(a) | 可逆时各 Gram–Schmidt 残量都非零，取正对角 QR 后 $\lvert\det A\rvert$ 等于这些残量长度的乘积，每个不大于对应列长度。正因子乘积取等恰等价于每一列在此前各列张成的空间上的投影为零，也就是两两正交；两向成立。旧三维混合积例要看定向，不能代此任意阶/实复的绝对值结论。 |
+| #19(a)(b) | p.382，Item.1254；子项 1255、1256 | 同组完整答于 `MATH1004-axler4e-9c-18`(b) | (a) 对 $P=\sqrt T$ 的列 $Pe_j$ 用 Hadamard 后平方，得到 $\det T\le\prod_j\langle Te_j,e_j\rangle$，不要求可逆。(b) 若 $T$ 可逆则 $P$ 可逆，由本组第 (a) 款的等号判据，恰当且仅当各 $Pe_j$ 两两正交；因为 $\langle Pe_i,Pe_j\rangle=\langle Te_i,e_j\rangle$，这恰当且仅当题给 $e_j$ 都是 $T$ 的特征向量。 |
+| #20 | p.383，Item.1257 | 同组 `MATH1004-axler4e-9c-18` 的 Hadamard 证明定量专用 | 每列至多 $n$ 个模不超过 $c$ 的项，列范数至多 $c\sqrt n$。可逆时由同组 QR 得 $\lvert\det A\rvert\le(c\sqrt n)^n=c^n n^{n/2}$；奇异时左为零，也成立。原后说明（不另正式题）：$c=1,n=100$ 时全排列界 $100!\approx9.33\times10^{157}$，本界为 $10^{100}$。取 $H_1=[1]$，$H_{2m}=\begin{pmatrix}H_m&H_m\\H_m&-H_m\end{pmatrix}$；逐块相乘若 $H_m^{\mathsf T}H_m=mI$，则 $H_{2m}^{\mathsf T}H_{2m}=2mI$，且元素全为 $\pm1$。对 $n=2^k$，$A=cH_n$ 以 $\lvert\det A\rvert=c^n n^{n/2}$ 达到界（$c=0$ 也成立）。 |
+| #21 | p.383，Item.1258 | 新 `MATH1004-axler4e-9c-21` | $\delta(I)=1$，对可逆 $P$ 有 $\delta(P)\delta(P^{-1})=1$，由乘法立得相似不变。复酉算子可谱对角化，故 $\delta$ 在酉因子上等于行列式。任意复方阵取完整 SVD $A=U\Sigma V^*$，中间对角值由假设给定、左右酉值也确定，所以乘得 $\delta(A)=\det A$。奇异时中间有零仍有效，不借连续性、多线性或一般方阵可对角化。 |
+
+# Axler 第四版 §9D 习题 #1–6 原位与覆盖
+
+固定来源：Sheldon Axler *Linear Algebra Done Right*（第四版），© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。[也西固定索引 MATH1004](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1004.json) 条目 `intake-MATH1004-e76e49416a37f96d`，上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。仅独立中文重述与证明，不转存原文件、题文、图或答案。
+
+Exercises 9D 全 #1–13，物理 pp.394–396／印 pp.380–382，p.397 起辅助章节。此片 #1–6 为 **6 个正式原号、6 个目标**，3 条新增及 3 个完整专用。真主去重基线 `408f40e7258873a75d122de7224a363f8317bf91`；不使用隔离题。物理 p.394 的 Item.1263、1264 对应正文 9.92 (a,b)，不计正式题。
+
+| 原号 | 物理 / 印页与锚 | 目标 | 覆盖说明 |
+|---|---|---|---|
+| #1 | [p.394 / 380](https://linear.axler.net/LADR4e.pdf#page=394)，Item.1265 | 纯张量为零的充要条件 | 新增 `MATH1004-axler4e-9d-01`，完整作答。 |
+| #2 | [p.394 / 380](https://linear.axler.net/LADR4e.pdf#page=394)，Item.1266 | 六异向量构成三项不比例零和 | 新增 `MATH1004-axler4e-9d-02`，完整作答。 |
+| #3 | [p.394 / 380](https://linear.axler.net/LADR4e.pdf#page=394)，Item.1267 | 第一因子线性无关时分离第二因子 | 完整专用 `001673-izquierdo-td5-ex16` 真旧的“对独立第一因子逐个评价而分离第二因子”证明。将 $(v_j)$ 扩为一组基，取坐标泛函 $\varphi_i$ 使 $\varphi_i(v_j)=\delta_{ij}$。对任意 $\psi\in W^\prime$，把零张量等式在 $(\varphi_i,\psi)$ 处取值，得 $0=\sum_j\varphi_i(v_j)\psi(w_j)=\psi(w_i)$。若 $w_i\ne0$，可扩基取 $\psi(w_i)=1$，矛盾，故所有 $w_i=0$。 |
+| #4 | [p.394 / 380](https://linear.axler.net/LADR4e.pdf#page=394)，Item.1268 | 纯张量集合不对加法封闭 | 新增 `MATH1004-axler4e-9d-04`，完整作答。 |
+| #5 | [p.395 / 381](https://linear.axler.net/LADR4e.pdf#page=395)，Item.1269 | 纯张量的矩阵恰为秩至多一 | 完整专用 `MATH1009-tb-4.6.3` 的矩形满秩分解。例 9.76 的乘积基坐标下，$v\otimes w$ 对应矩阵 $vw^{\mathsf T}$，第 $(i,j)$ 项为 $v_iw_j$，复数也不取共轭。它的列均为 $v$ 的倍数，秩至多一。若 $A$ 的秩为一，真旧分解 $A=BC$ 中 $B$ 是一列、$C$ 是一行，写成 $B=v,C=w^{\mathsf T}$ 即可；若秩为零，取 $v=0$。 |
+| #6 | [p.395 / 381](https://linear.axler.net/LADR4e.pdf#page=395)，Item.1270 | 两个纯张量之和刻画秩至多二 | 完整专用 `MATH1009-tb-4.6.3` 的同一任意矩形分解。秩至多二的矩阵恰为 $\{v_1w_1^{\mathsf T}+v_2w_2^{\mathsf T}:v_1,v_2\in\mathbb F^m,\ w_1,w_2\in\mathbb F^n\}$，即两个纯张量之和按上题对应的系数矩阵。此式每列在 $\operatorname{span}(v_1,v_2)$ 中，秩至多二。反向，秩 $r=1$ 或 $2$ 时，真旧给 $A=BC$，将 $B$ 拆为 $r$ 列 $v_i$、$C$ 拆为 $r$ 行 $w_i^{\mathsf T}$，乘积就是 $\sum_i v_iw_i^{\mathsf T}$。秩一补一个零项，秩零取两个零项，不要求 $m,n\ge2$。 |
+
+## 随文核验与多因子推广（不计正式原号）
+
+- [物理 p.384／印 p.370](https://linear.axler.net/LADR4e.pdf#page=384)，定义 9.68 后。把 $\mathcal B(V,W)$ 放进所有 $V\times W\to\mathbb F$ 的函数空间，使用点态加法和数乘。若两个函数都双线性，其线性组合在固定任一个输入后仍是线性泛函；零函数也双线性。因此该集合是函数空间的线性子空间，运算公理继承，且加法单位是零函数。
+- [物理 p.385／印 p.371](https://linear.axler.net/LADR4e.pdf#page=385)，定理 9.70。在两组基 $(e_i),(f_j)$ 下令 $M(\beta)_{ij}=\beta(e_i,f_j)$，并令 $\beta_C(\sum_i x_ie_i,\sum_j y_jf_j)=\sum_{i,j}C_{ij}x_iy_j$。后式逐槽线性，两种映射也都随输入线性。逐槽展开任意 $\beta$ 得 $\beta_{M(\beta)}=\beta$；反向代入 $(e_i,f_j)$ 得 $\beta_C(e_i,f_j)=C_{ij}$，即 $M(\beta_C)=C$。复域同样无共轭。
+- [物理 p.390／印 p.376](https://linear.axler.net/LADR4e.pdf#page=390)，式 9.81。乘积基中系数唯一；该式是 $\sum_{i,j}b_{ij}\overline{c_{ij}}$，首槽线性、第二槽共轭线性，交换两输入后得原值的复共轭；两输入相同时为非负实数 $\sum_{i,j}\lvert b_{ij}\rvert^2$，仅在所有系数为零时等于零。故定义了内积，此处不得漏掉共轭。
+- [物理 pp.392–393／印 pp.378–379](https://linear.axler.net/LADR4e.pdf#page=392)，多因子 9.87、9.89、9.90。固定各 $V_k$ 的基 $e_j^{(k)}$ 及对偶基 $\varphi_j^{(k)}$。多线性泛函由有序基元组的取值唯一决定；任给取值数组 $c_J$，取 $\sum_J c_J\prod_k\varphi_{j_k}^{(k)}(v_k)$ 即得到逐槽线性且基上取规定值的函数，故维数等于各因子维数之积。对各 $V_k^\prime$ 用同一证明，其维数仍为原因子维数，得到张量积维数。乘积基张量在对应对偶基元组取 $1$，其余元组取 $0$，对应数组空间的单位坐标，从而确为一组基。
+- [物理 p.394／印 p.380](https://linear.axler.net/LADR4e.pdf#page=394)，定理 9.92 (a,b)，Item.1263、1264。**(a)** 把每个乘积基张量 $e_{j_1}^{(1)}\otimes\cdots\otimes e_{j_m}^{(m)}$ 送到 $\Gamma(e_{j_1}^{(1)},\ldots,e_{j_m}^{(m)})$ 后线性延拓。任意纯张量及对应的 $\Gamma$ 值按各槽坐标展开具有相同的系数乘积，故延拓给指定值；乘积基也迫使其唯一。**(b)** 给定线性 $T$，式 $T^\#(v_1,\ldots,v_m)=T(v_1\otimes\cdots\otimes v_m)$ 唯一确定 $T^\#$；张量关于每个因子线性，再与 $T$ 复合仍逐槽线性。任意目标 $U$ 不需有限维。
+
+### Axler 第四版 §9D 后段（原 #7–13；全书末题）
+
+- [固定作者英语第四版](https://linear.axler.net/LADR4e.pdf#page=395)，PDF SHA-256 `8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2`。后段物理 p.395–396／书页381–382；整个 Exercises 9D 为 p.394–396 的 #1–13。#13 在物理 p.396，是全书最后一道正式练习。p.397 是照片署名，p.398 为符号索引，p.399–404 为索引，不虚加题号。前段附全节署名及 p.392、p.394 随文核验（含 9.92 两向），此处不重复。
+- 真主查重以 `9c701c2dc75b36f4a5780347ead38ddaa31d6b13` 为准。后段 7 个正式原号，新增 3 行、1 个原号同组完整答、3 个原号完整专用真实旧证。#10 的充要条件及逆公式、#12 的唯一性和范数说明均逐项回答；不是额外正式编号。第九章 $V,W$ 的非零有限维约定在 #10 原样保留，$\mathbb F$ 为实域或复域。
+
+| 原号 | 物理页与锚 | 处理 | 原位与答解对应 |
+| --- | --- | --- | --- |
+| #7 | p.395，Item.1271 | 真旧 `MATH1009-tb-4.6.3` 矩形秩分解及同节 #6 识别桥完整专用 | 选两空间的基 $(e_i),(f_j)$，各至少有三项。把纯基张量 $e_i\otimes f_j$ 对应到矩阵单位 $E_{ij}$，那么单个纯张量的坐标矩阵是两列坐标的外积 $ab^{\mathsf T}$（普通转置，不取共轭），秩至多1；两项之和的列空间包含在至多两列向量的张成中，秩至多2。实际另取 $\sum_{i=1}^3 e_i\otimes f_i$，其矩形坐标矩阵左上块是 $I_3$、其余全为零，秩恰3，因此不在题给集合内。这是在旧矩形秩机制上明做的原抽象反例。 |
+| #8 | p.395，Item.1272 | 真旧 `001683-rosso-s11-07` 的泛性质与纯张量张成完整专用 | 旧证明确使用双线性映射在线性张量积上有唯一延拓，应用到任意陪域 $U$ 的 $\Gamma$，把线性映射 $\widehat\Gamma$ 作用于原张量关系，得 $\sum_i\Gamma(v_i,w_i)=\widehat\Gamma(0)=0$。若不依赖符号，取两基写 $v_i=\sum_j a_{ij}e_j$、$w_i=\sum_k b_{ik}f_k$。原关系使每个基坐标 $\sum_i a_{ij}b_{ik}$ 为零，逐槽展开目标和正是 $\sum_{j,k}(\sum_i a_{ij}b_{ik})\Gamma(e_j,f_k)$，故为零。没有假定 $U$ 一维或在其中自行施加额外结构。 |
+| #9 | p.395，Item.1273 | 真旧 `001673-izquierdo-td5-ex16` 的逐分量端同态比较映射完整专用 | 旧第三比较映射确在纯张量上逐分量作用。取真旧里的同一规则，以两基的乘积向量为基，指定 $A(e_i\otimes f_j)=Se_i\otimes Tf_j$，延为线性。对 $v=\sum_i a_ie_i,w=\sum_j b_jf_j$，逐展开得 $A(v\otimes w)=\sum_{i,j}a_i b_j(Se_i\otimes Tf_j)=Sv\otimes Tw$，覆盖任意纯张量。纯张量张成，任何同作用的算子必同一；按原注记它为 $S\otimes T$。 |
+| #10 | p.395，Item.1274 | 新 `MATH1004-axler4e-9d-10` | 若两因子都逆，$S^{-1}\otimes T^{-1}$ 与 $S\otimes T$ 的两个复合在所有纯张量为恒等，从而给全空间双侧逆。若某个因子不可逆，取它的非零核向量和另一空间的一非零向量；所得纯张量非零（可用两泛函乘积测得1），却被张量积算子消去。原两空间非零，不去掉此条件。 |
+| #11 | p.395，Item.1275 | 新 `MATH1004-axler4e-9d-11` | 对两个纯张量，乘积内积给 $\langle Sv,x\rangle\langle Tw,y\rangle=\langle v,S^*x\rangle\langle w,T^*y\rangle$；两槽各由纯张量张成，按首槽线性、次槽共轭线性展开即给任意两个张量的伴随恒等式，再用伴随唯一性。 |
+| #12 | p.395，Item.1276 | 新 `MATH1004-axler4e-9d-12`(a) | 以乘积基的唯一坐标先定义标准内积，首槽乘标量乘其自身、次槽乘标量乘其共轭，正定。纯张量的乘积坐标使内积的有限求和逐因子分解，正好等于各因子内积之积，且标量从任一因子移到张量外面在两槽都兼容。给定纯张量内积式固定全部基对，故存在且唯一；原后注取同一纯张量自配对并开平方得范数乘积。 |
+| #13 | p.396，Item.1277 | 同组完整答于 `MATH1004-axler4e-9d-12`(b)，仍记全书末号 | 任取每个因子的标准正交基。张量基定理先保证各基向量的多重纯积是一个向量空间基。它们在 #12 所定内积下的配对为 $\prod_k\delta_{j_k,\ell_k}$，当且仅当每个指标相同才取1，故是标准正交基。在 #12 的式中标量落在任一个因子时，首槽乘 $\lambda$，次槽乘 $\overline\lambda$，两向均与外部标量一致；不能把两槽都按复线性处理。 |
+
+## Axler 第四版全书覆盖汇总
+
+固定作者英文版 13 December 2026（PDF SHA-256：`8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2`）。第 9 章 §9D #13（物理 p.396）为末题。按作者的正式编号，各章完整对账如下；明确要求另证的随文核验已在各节单列，不计入正式原题号。
+
+| 章 | 正式原题号 | 独立新条目 |
+| --- | ---: | ---: |
+| 1 | 47 | 38 |
+| 2 | 51 | 29 |
+| 3 | 143 | 51 |
+| 4 | 14 | 9 |
+| 5 | 119 | 53 |
+| 6 | 81 | 36 |
+| 7 | 151 | 53 |
+| 8 | 75 | 22 |
+| 9 | 51 | 24 |
+| **合计** | **732** | **315** |
+
+每个原题号和明确小问对应其新记录、合录记录或可完整专用的现有题解；上表计的是原题号与条目，不将余下的原号简单称为旧库重复。保留原有 130 条考试题，原书许可及署名见 NOTICE。

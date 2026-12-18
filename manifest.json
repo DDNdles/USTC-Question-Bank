@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 149,
-    "questions": 35413,
+    "questions": 35429,
     "quarantined": 1602,
     "by_origin": {
       "official": 14167,
       "community": 3827,
-      "ai": 17419
+      "ai": 17435
     }
   },
   "courses": [
@@ -682,12 +682,12 @@
       "name_en": "Linear Algebra (A1)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 429,
+      "total": 445,
       "quarantined": 0,
       "by_origin": {
         "official": 91,
         "community": 10,
-        "ai": 328
+        "ai": 344
       },
       "exam_years": [
         2014,
@@ -705,9 +705,9 @@
         "meta": "courses/MATH1004/meta.json"
       },
       "sha256": {
-        "questions": "7ce226ed02cf7ef59d238256710020590796f3c0987b794c94057c487acfa8ec",
+        "questions": "3cd894b70ebe6ecc9dc880ac21f79f18e531c776f985898fbedcc995ccbf8f56",
         "taxonomy": "1ae57c0bb8bda78daef4a225c99f15a94a6cae6b46180d85273458b5f794f82e",
-        "meta": "a99492f4c14b1323e2e06a51a071d3f437e4c696e9133057bd7e702903b513cd"
+        "meta": "8ac877501947ffd0fa3bc56d28116e90ea24218d9510f86b74d7abdb36af72eb"
       }
     },
     {
