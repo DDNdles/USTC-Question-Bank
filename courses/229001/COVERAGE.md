@@ -802,3 +802,39 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_g
 正文p.192[随文问](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#subsec-properties-of-relations-12-5) 已在 Reading 2 合答，不再增目标。[Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#rq-gt-rel-q) 邀读者本人提出疑问，不是固定数学题。正文已带解的三个例子[模2性质](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#eg_cong-mod-2)、[倍数关系类](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#subsec-equivalence-classes-and-partitions-4)、[模2等价类](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#subsec-equivalence-classes-and-partitions-5) 已分别有 `229001-tb-open-08`、`229001-tb-open-09`、`229001-tb-open-10`，仅交叉定位；不把它们当作独立新题。`MATH2003-exam-2021-m-09` 的一般分拆论证并未填模7指定集合，`011103-exam-2020s-quiz-07` 中的空关系例未给简单图的充要分类；不是本批整组复用。
 
 本批5个可作答的正式原位、44个可答目标、4新记录。预习1和2用同一记录但分别保留20和15个目标；作者已给的转盘对照不另计，阅读2的例证与解释作为一个完整目标。正文例、开放反馈不重计，Practice和Additional另作包。
+
+## Levin 4e §2.6 Relations and Graphs：Practice 1–6
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html)与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=197) p.197–199（印页177–179）。固定印本第1题跨p.197–198，第2–5题在p.198，第6题在p.199。实录作者网页可见版本及固定印本，未枚举网页控件的隐藏随机版本。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 所记PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文转述、符号表、计算与证明为改动；非代码MIT、非科大试卷，不附控件、原解析或版面。
+
+| 原位 | 作答位置 | 记录 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#ww-gt-relations-reflexive) | 10 | `229001-levin4-graph26-practice-01` | 网页5项只选3、4；固定印本5项只选3、5。对角代入说明 $2x$ 必偶、平方非负、零差可整除，并给失败选项。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#ww-gt-relations-symmetric) | 10 | `229001-levin4-graph26-practice-02` | 网页5项只选2、3、5；固定印本5项均选。两种非对称条件各有交换后失败的有序对。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#ww-gt-relations-transitive) | 11 | `229001-levin4-graph26-practice-03` | 网页6槽只选3、4、5；第1和第2槽字面均为 $x+y>0$，两个位置同假、共用一个反例，不把重复槽伪作不同关系。固定印本5项只选4、5。整数对专问化为两坐标差相等。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#ww-gt-relations-pairs) | 43 | `229001-levin4-graph26-practice-04` | 相同六个有序对集合。纸版列满六行五性质（30位置），网页判断全部13声明（含否定式，选6、7、8、10、11）。用缺失的返回弧、缺失传递弧或分块结构逐组证明。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#ww-gt-relations-tree) | 20 | `229001-levin4-graph26-practice-05` | 两版同四个人物属性、同五性质，只是网页每问的属性顺序不同，解给共用20格和网页各组选项序号。共同祖父母的自反按每人至少一位的通常读法，非传递有交叉集合反例。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#ww-gt-relations-algebraic) | 20 | `229001-levin4-graph26-practice-06` | 两版同四个谓词、同五性质；共用20格和网页各组选项序号。第二问因论域是整数而为全关系；末问是 $xy>1$，不与纸版第3题的 $xy>0$ 混。 |
+
+`011103-exam-2019s-f-01` 在自然数上论证偶数和关系的自反、传递，和本批整数域的局部算式相同；`229001-levin4-graph26-preview-mod-seven` 的差整除只提供纸版模10项的同类方法，都不替代任一版完整选项。
+
+本批6个原号、114个需判断的位置、6新记录。第1–4题分别保留网页和印本的异项位置；第5–6题两版问同一组性质，仅选项次序异，合用一个矩阵不翻倍。网页第3题的两个重复正和位置均回答但共用一条数学解释，原号仍只计一次。Additional不混入。
+
+## Levin 4e §2.6 Relations and Graphs：Additional Exercises 1–10
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html)和[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=199) p.199–200（印页179–180）：第1–7题见物理p.199，第8题跨两页，第9–10题见p.200。网页与固定印本的数学任务一致。网页本次核对为333,831字节，SHA-256 `b8883eb95f8ddae83353607f91c35fb40995dee46d3cf11bd8eec34fb47bd8e1`；[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的固定PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。参见[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。更改为独立中文转述、完整弧集／画图规则与证明；材料非代码MIT、非科大试卷。不附作者图、互动控件或作者解答。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#exercises_gt-relations-2) | 3 | `229001-levin4-graph26-add-01` | 按数值给两张完整有向图，各28弧且无自环；逆为严格小于，非小于等于。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#exercises_gt-relations-3) | 1 | `229001-levin4-graph26-add-02` | 对称等价于关系等于自身的逆，再用逆运算是对合。 |
+| [Additional 3](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#exercises_gt-relations-4) | 1 | `229001-levin4-graph26-add-03` | 右先左后；复合自反当且仅当原关系值域满。仅有 $1\to2$ 时，复合仅有 $2$ 的自环。 |
+| [Additional 4](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#exercises_gt-relations-5) | 3 | `011103-exam-2020s-quiz-06`（同底同构造，整复） | 取四个自环，再加 $1\leftrightarrow2$、$2\leftrightarrow3$ 两条双向连接，这就是全部八条弧；四个环保证自反，逆弧均在保证对称，$1\to2\to3$ 但缺 $1\to3$，不传递。 |
+| [Additional 5](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#exercises_gt-relations-6) | 3 | `011103-exam-2020s-quiz-10`（直接专用，整复） | 取旧题的四个自环及 $1\to2,2\to3,1\to3$，共七条弧。它自反；两条非自环可拼接只需已在的 $1\to3$，故传递；$1\to2$ 无反向，故不对称。旧题虽要求反对称，使用它的具体有非对角弧的关系完成本问，不把两性质混同。 |
+| [Additional 6](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#exercises_gt-relations-7) | 3 | `011103-exam-2020s-quiz-07`（同底同构造，整复） | 全弧只有 $1,2,3$ 各自的环，顶点4是孤立点且无环。各弧反向不变，所以对称；若 $(x,y),(y,z)$ 在其中，必 $x=y=z$，所需 $(x,z)$ 就是原自环。缺 $(4,4)$，不是自反。此处统一重写旧解的两个前件变量，不改旧记录。 |
+| [Additional 7](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#exercises_gt-relations-8) | 1 | `229001-levin4-graph26-add-07` | 传递性的结论应为 $aRa$ 而非重复 $aRb$；还需证明任意 $a$ 至少有一条出弧以启动前提。第6题的反例只作局部依据。 |
+| [Additional 8](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#exercises_gt-relations-9) | 3 | `229001-levin4-graph26-add-08` | 完整描述含自环的双向完全块，给两种六元素划分及两张全弧图。`MATH2003-exam-2021-m-09` 的等价类划分定理和 `011103-exam-2020s-quiz-09` 四元素旧例只作局部复用。 |
+| [Additional 9](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#exercises_gt-relations-10) | 3 | `229001-levin4-graph26-add-09` | 原有 $(5,1)$ 重复，按集合仅计一次；原问的 $a\in R$ 按 $a\in A$ 理解。逐点列出五个出邻类，辨析等价关系并给相交但不相等的类。 |
+| [Additional 10](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html#exercises_gt-relations-11) | 2 | `011103-exam-2017s-f-04`（恒等映射特化，整复） | 取已证的 $f=\mathrm{id}_A$。$f(a)=f(b)$ 正好等于 $a=b$，故自反、对称、传递；旧解的纤维公式给 $[a]=f^{-1}(\{f(a)\})=\{a\}$。 |
+
+本批10个正式原号、23个可答目标，6新记录（12目标）、4组整复（11目标）。第4–6题的构造有序对、给全弧的有向图和性质核对各计一个目标，第8题的一般形态及两幅具体图各计一个。两版同号不重复计数；这不是全书覆盖。

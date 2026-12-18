@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 646,
+    "total": 658,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 255,
       "community": 2,
-      "ai": 389
+      "ai": 401
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 407
+      "solve": 419
     },
     "by_difficulty": {
       "1": 24,
-      "2": 228,
-      "3": 245,
+      "2": 237,
+      "3": 248,
       "4": 116,
       "5": 33
     },
@@ -263,6 +263,18 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §2.6 Relations and Graphs：Preview 与 Reading 的5个客观原位、44目标；两张共用模7关系与划分表，合为一记录且全部作答。4新记录，无外部整复。派生CC BY-NC-SA 4.0。",
       "count": 4
+    },
+    {
+      "id": "dmath_levin4_graph26_practice",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §2.6 Relations and Graphs：Practice 1–6，6原号、114可答位置；两版异项分判，共同项不重复录入。6新记录，无外部整复。派生CC BY-NC-SA 4.0。",
+      "count": 6
+    },
+    {
+      "id": "dmath_levin4_graph26_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 4e §2.6 Relations and Graphs — Additional Exercises 1–10，10原号、23个作答目标，6条新增、4组整复；独立重述、CC BY-NC-SA 4.0。",
+      "count": 6
     }
   ],
   "known_notes": [
@@ -285,7 +297,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "37fad1ada705eadc2737f9c2c362eed9881ab01b8ee0cc92d4a9689fad45d907",
+    "questions": "f2d3d642ce3735644741bcfea485b1a94e255119f3c4ea366aaeff11601ca53c",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }
