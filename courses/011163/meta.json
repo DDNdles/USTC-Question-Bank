@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《编译原理和技术》（课号 011163）结构化题库，收录 2014–2025 年 10 套期中/期末真题、回忆卷与《历年真题》（149 题）、期中前后两次作业答案（44 题）以及《期末复习（Final review）》与练习（33 题）共 226 题，其中 112 题附原卷或讲义作业参考解答（origin=official）、114 题由模型独立求解与验证。",
   "stats": {
     "total": 226,
-    "quarantined": 26,
+    "quarantined": 28,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 112,
@@ -67,7 +67,7 @@
     "taxonomy": "courses/011163/taxonomy.json"
   },
   "sha256": {
-    "questions": "41715a8d467347e514d9233a976a34f093329edfdd9d329da279dff579c88aae",
+    "questions": "05987fad70135c4fea93ba81b6f8240e66bac0e0e4dad6e4ac354b33bca7582b",
     "taxonomy": "a81318b68b5c405991ad20003ca81b011dbf8aaf448b58c63b46e6162619c546"
   }
 }

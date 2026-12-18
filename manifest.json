@@ -13,7 +13,7 @@
   "stats": {
     "courses": 149,
     "questions": 35552,
-    "quarantined": 1758,
+    "quarantined": 1779,
     "by_origin": {
       "official": 14156,
       "community": 3827,
@@ -901,7 +901,7 @@
       "department": "化学与材料科学学院",
       "category": "common",
       "total": 132,
-      "quarantined": 0,
+      "quarantined": 1,
       "by_origin": {
         "official": 92,
         "community": 0,
@@ -916,9 +916,9 @@
         "meta": "courses/019161/meta.json"
       },
       "sha256": {
-        "questions": "55c9731207e7e096fde760b4fc47add4eb64853c2378ee5224fe837adc87f031",
+        "questions": "0ede7e355b7c5fc93c0cdba1472e1c059f2c32bd9b370617dc123d078c72da2a",
         "taxonomy": "3b96aca15743ebf5d1f95f1cabb674338e2d5d564d7beb1a91f8a035ffb4ea25",
-        "meta": "2cc2caa5026d14c4495c5de413557402ae7021974d9677d8d2d7a327b1e319fe"
+        "meta": "fdf0c44d9dc1ef7a81d841349f649436e4169aec6c747c2fffc6d4c10195ba60"
       }
     },
     {
@@ -1033,7 +1033,7 @@
       "department": "计算机科学与技术学院",
       "category": "common",
       "total": 351,
-      "quarantined": 0,
+      "quarantined": 1,
       "by_origin": {
         "official": 136,
         "community": 0,
@@ -1052,9 +1052,9 @@
         "meta": "courses/CS1002A/meta.json"
       },
       "sha256": {
-        "questions": "d21dc8d6a8c4938239417d59c51c009d8d8cd1b1f4c5ed80498db24fb567f996",
+        "questions": "b2fe809b8272599bba0e9e9e347bd32837c954804eeae5bf0103933b13587a13",
         "taxonomy": "fefae4e8fb1e8aa91b666663c238b981c99627ccc118acce919fef95afb6cf67",
-        "meta": "8058a52070c780e449b0afbb31eba04f1fd1eff0614ca93dec519fcb16693998"
+        "meta": "4cc4f73f4fb9cf700f5c8f391b84adb57dc80103948de54ba67f071641ec5bc1"
       }
     },
     {
@@ -1229,7 +1229,7 @@
       "department": "物理学院",
       "category": "common",
       "total": 156,
-      "quarantined": 0,
+      "quarantined": 1,
       "by_origin": {
         "official": 85,
         "community": 0,
@@ -1248,9 +1248,9 @@
         "meta": "courses/PHYS1005B/meta.json"
       },
       "sha256": {
-        "questions": "e80a529d31768283466c6aa093a495be98960588450c345c9b12f99adc37efee",
+        "questions": "7c7f20aa055ff5d9cc23e444d4116e188cf0da6c683d97d279a8d3115b3cbdd2",
         "taxonomy": "977f2a7220db2d4636f786bd42bb7826c1c194782b84f07a94622f1c2d7e0704",
-        "meta": "741ce37bee3d86ff8c0cde35669b6420d4ce45594ba0d7233bc10ac1da205c66"
+        "meta": "3ae15dab0240b8a928169f9c75f3b3a1fe36786ed6f559b024121d2ae4d7ad9f"
       }
     },
     {
@@ -1389,7 +1389,7 @@
       "department": "工程科学学院",
       "category": "professional",
       "total": 236,
-      "quarantined": 9,
+      "quarantined": 10,
       "by_origin": {
         "official": 94,
         "community": 0,
@@ -1402,9 +1402,9 @@
         "meta": "courses/009501/meta.json"
       },
       "sha256": {
-        "questions": "db797f90d1bf9b685880bafcfbe59fcb4851f2a73432d58575e8120bbbad3ed9",
+        "questions": "8d5cafaf0a7fe7657afb50de4f8439c55e19633f3d82f920c7c1faa0335e3b32",
         "taxonomy": "703437c399ba98a2b947d8e5dd0f68b67807ea99202978179b792357b78273bb",
-        "meta": "b9cf79df243add484dc3b40d950c9c57143cd7d7fcf0118b34f142e348b0c80f"
+        "meta": "2fd4d26f1387673413f12f7319bf765c40cc7ab4d8994222d8d7b9be581ac033"
       }
     },
     {
@@ -1482,7 +1482,7 @@
       "department": "化学与材料科学学院",
       "category": "common",
       "total": 99,
-      "quarantined": 0,
+      "quarantined": 1,
       "by_origin": {
         "official": 51,
         "community": 0,
@@ -1499,9 +1499,9 @@
         "meta": "courses/019012/meta.json"
       },
       "sha256": {
-        "questions": "4b1fe77e2fade33db21f11a1b27c7ffcc04320c71ba64ba61b636f099d3d8106",
+        "questions": "ad39fa7d0b57ffaa8f3071bed1b921daaeb72d3e02f35e9016695a927656cd4b",
         "taxonomy": "1beb230b7c03e9c464fcad004a8728b20f37d938b9fcf8b7f9ace53a169b31f9",
-        "meta": "c1468fc48423e5a2311b17a769d648e806f1600bc97b522add19873cd217c9f3"
+        "meta": "752c0b64336728bf0113a2ba12aabe37b18e2cddb0bb9921a7bd5abcd3f20cb2"
       }
     },
     {
@@ -1511,7 +1511,7 @@
       "department": "化学与材料科学学院",
       "category": "common",
       "total": 193,
-      "quarantined": 0,
+      "quarantined": 9,
       "by_origin": {
         "official": 131,
         "community": 0,
@@ -1527,9 +1527,9 @@
         "meta": "courses/019047/meta.json"
       },
       "sha256": {
-        "questions": "527514ab697502ad1bc584b015cad5eb849214de23eb82522308590519e299d5",
+        "questions": "e452646e21b68183566220b9d37d7214d4f7288635a72cd2145a4f5496329505",
         "taxonomy": "48592dca178b6982a31073111ab4112c7fc34aecab9707c373196148e300af37",
-        "meta": "7f99266150d1124694876604e031dc6952c2f2b94404007bd406655adf61db5f"
+        "meta": "92987a19ac2de55958a9fb28cfb74b4e1b891eeacdbd57844151656c0eb79f22"
       }
     },
     {
@@ -1609,7 +1609,7 @@
       "department": "数学科学学院",
       "category": "professional",
       "total": 182,
-      "quarantined": 1,
+      "quarantined": 2,
       "by_origin": {
         "official": 75,
         "community": 0,
@@ -1637,9 +1637,9 @@
         "meta": "courses/001506/meta.json"
       },
       "sha256": {
-        "questions": "a7b67a59a0b7691391a1d8285617d06a3756b72a94eaafe28eb16c00f0d1349c",
+        "questions": "5698b9e0267c26474fbcf1a7b1c9673a3ba11a86d56940e9deae244cc0e3af00",
         "taxonomy": "a6b52d6bbdf3cac787577bbd447050d3bc3d591ebe49746394a9a9e4fb2b2035",
-        "meta": "e1b2a499ed5b4cf6813d9d957a35ae643364fefe322826ff4c844e7458bcb835"
+        "meta": "8284f2398ea44944c2fa5758234d79b9984cd5876220ef489e845606e0897ca4"
       }
     },
     {
@@ -1991,7 +1991,7 @@
       "department": "计算机科学与技术学院",
       "category": "professional",
       "total": 120,
-      "quarantined": 3,
+      "quarantined": 4,
       "by_origin": {
         "official": 0,
         "community": 0,
@@ -2013,9 +2013,9 @@
         "meta": "courses/011103/meta.json"
       },
       "sha256": {
-        "questions": "64b04fdf14f8ae827b9bc5d48a301b2e4b29069f642859ce082bf9764f33edc1",
+        "questions": "4f762d05aca4a802c80efdf5ab9d49a2a10535a5be16aa5c8c9e30701d128442",
         "taxonomy": "32b9b6462ed5efbc3192b7bb859f33744473ece48738f3b273fdfe4a701a71c3",
-        "meta": "c2876e59ab5955315366f63db7d8204b4e3a4b05198eedd597f7ecfc918f4ab9"
+        "meta": "43ef0f07be11445ec263f9073a4105aeb16d79892498641762d07ce5df73734c"
       }
     },
     {
@@ -2461,7 +2461,7 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 157,
-      "quarantined": 2,
+      "quarantined": 3,
       "by_origin": {
         "official": 139,
         "community": 0,
@@ -2479,9 +2479,9 @@
         "meta": "courses/010177/meta.json"
       },
       "sha256": {
-        "questions": "335a7beda90bbaf40fd2205b50759862cbfc159aa85549f206caf9c28310f518",
+        "questions": "bb63e93e7c29b9ac929ffa85e708d199f2466e612e2ae48a33157c92ea2ee87f",
         "taxonomy": "0394d86da10426e33d21b3e6ee506f01017e2ec696311c4d20bd472e0c626294",
-        "meta": "2a1ba7afb9d701f6dae2c25aecf11ab2c502a60566e5bb6292fa48e40132eafe"
+        "meta": "e78ec677a9216f02f5f741246629c9b2a281b00be3ac7f46911d9659df564800"
       }
     },
     {
@@ -2621,7 +2621,7 @@
       "department": "计算机科学与技术学院",
       "category": "professional",
       "total": 226,
-      "quarantined": 26,
+      "quarantined": 28,
       "by_origin": {
         "official": 112,
         "community": 0,
@@ -2643,9 +2643,9 @@
         "meta": "courses/011163/meta.json"
       },
       "sha256": {
-        "questions": "41715a8d467347e514d9233a976a34f093329edfdd9d329da279dff579c88aae",
+        "questions": "05987fad70135c4fea93ba81b6f8240e66bac0e0e4dad6e4ac354b33bca7582b",
         "taxonomy": "a81318b68b5c405991ad20003ca81b011dbf8aaf448b58c63b46e6162619c546",
-        "meta": "d5168c53ff12608a358f2ccae112b0ca3f1999aa7339bd47b9e4e691e48e3482"
+        "meta": "615fd4b25cfb69583134d8acac787d44a1c9c86370e2742335873d680a146292"
       }
     },
     {
@@ -2820,7 +2820,7 @@
       "department": "计算机科学与技术学院",
       "category": "professional",
       "total": 341,
-      "quarantined": 0,
+      "quarantined": 1,
       "by_origin": {
         "official": 3,
         "community": 0,
@@ -2837,9 +2837,9 @@
         "meta": "courses/011186/meta.json"
       },
       "sha256": {
-        "questions": "8b8a46d96bf674a0bcc808c48fe3e56d0117bb645aee6464e12e2cb2948ef35e",
+        "questions": "dd921194d0db7579cec58558bcd3dcfe41a9d1cecbfef45807c4a13f84ab50ec",
         "taxonomy": "4e9cf2910d92c92a46ef6f097c8b8278deca9de63e1478e0a57b8a8b7322c1cf",
-        "meta": "c1e3d0850230fb4634ddedf38cadb9abc57f841b1d0a9303f06e39cc64d39bc3"
+        "meta": "81fe93b915be2b43e344eaed80b1b558bfed2f692dde6420c1c9ae101b9b2d9f"
       }
     },
     {
@@ -2966,7 +2966,7 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 232,
-      "quarantined": 7,
+      "quarantined": 8,
       "by_origin": {
         "official": 172,
         "community": 0,
@@ -2983,9 +2983,9 @@
         "meta": "courses/006174/meta.json"
       },
       "sha256": {
-        "questions": "324ebbc5a56ba0da9c66b961e944331c5e6d007c6587595d4c00c6998b04d16a",
+        "questions": "265b5d7bbbed1e194eba1839e1c280e6e91d5f7f5da7bc06dde8ccebc7a01c25",
         "taxonomy": "5b45796f4814ae6d5c62eee2045357119921660a950fb4a341eedbe190038d2f",
-        "meta": "a62a0f5b5c055cc8ddbdf857ab6f19defc95e628ab70a6f9ec59b20248614336"
+        "meta": "11783537a32c5a4613149b3137a7a7125499f3669de54a6af1ad6f399309e467"
       }
     },
     {

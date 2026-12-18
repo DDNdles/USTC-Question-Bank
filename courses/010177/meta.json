@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《现代控制理论》（课号 010177）结构化题库，收录 2007–2026 学年5 份期末试卷与合订真题（含 07-08 至 17-18 六套附解答真题，94 题）以及《证明题汇编》《复习题》（63 题）共 157 题，其中 139 题附原卷或合订本参考解答（origin=official）、18 题由模型独立求解与验证。",
   "stats": {
     "total": 157,
-    "quarantined": 2,
+    "quarantined": 3,
     "taxonomy_nodes": 32,
     "by_origin": {
       "official": 139,
@@ -57,7 +57,7 @@
     "taxonomy": "courses/010177/taxonomy.json"
   },
   "sha256": {
-    "questions": "335a7beda90bbaf40fd2205b50759862cbfc159aa85549f206caf9c28310f518",
+    "questions": "bb63e93e7c29b9ac929ffa85e708d199f2466e612e2ae48a33157c92ea2ee87f",
     "taxonomy": "0394d86da10426e33d21b3e6ee506f01017e2ec696311c4d20bd472e0c626294"
   }
 }
