@@ -1152,3 +1152,51 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_c
 - **#9**：同一真旧末段已证明按首次向上步分类的一般式。若 $n\ge1$，取其横步参数 $h=n-1$ 与纵步参数 $v=2$。在 $n+1$ 个位置选两个上步得到 $\binom{n+1}2$。若第一个上步在第 $j+1$ 位，第二个有 $n-j$ 个位置，其中 $j=0,\ldots,n-1$，所以另一数法给 $n+(n-1)+\cdots+1$；$n=0$ 是空和。
 - **#10**：同一真旧一般式取 $h=4,v=2$，把横、竖步译为0、1。(a)–(c) 首个1分别在第1、2、3位，另一个1有5、4、3个位置。(d) 其余首个1在第4位（000110、000101）或第5位（000011），合计3条。(e) 总数15。(f) 按首个1分类与直接选两个1的位置计数相等，故 $\binom51+\binom41+\binom31+\binom21+\binom11=\binom62$。
 - **#14**：三证分别是：(1) 旧 drill-l19-01 按成员入或不入、以及按子集大小 $k$ 分类，数同一个幂集。(2) 旧 sol-tb-11 真实给子集与指示串的双向映射；旧 coin-rows 以两个自由类型逐位置数 $2^n$。恰有 $k$ 个1则选 $k$ 个位置，共 $\binom nk$；按 $k$ 相加就是所有串。(3) 旧 drill-l19-03 给任意端点的格路位置计数。此处取所有恰走 $n$ 步的向右/向上路径，逐步二选为 $2^n$，而终点 $(k,n-k)$ 的组恰有 $\binom nk$ 条。都不是教材已示范的用配料情境。
+
+## Levin 4e §3.7 Applications to Probability：预习、随文模拟、阅读和 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=293) p.293–308（印页273–288）。预习p.293–295，Reading p.305–306，Practice p.306–308。Practice 2–4 的实际网页和固定印本参数不同，各自完整保留；其它五原号数学相同只计一组。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述、推导和实作参考为改动，不附原图、源代码、控件或答案文案；非代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#sec-counting-probability-3-2) | 3 | `229001-levin4-count37-preview-dice-gambles` | 一骰4试至少一个6为$1-(5/6)^4\approx0.517747$，两骰24试至少一对6为$1-(35/36)^{24}\approx0.491404$。两期望次数均$2/3$，不是至少一次的概率；机会比较仅数学。从`MATH3007-exam-2023-m-03`可验证零成功公式，仍需建模与比较。 |
+| [可选模拟](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#sec-counting-probability-3-5) | 0 | `229001-levin4-count37-preview-dice-simulation`（实作参考） | 原提示改为重复1000个整组。给独立运行固定种子结果516/490及期望517.75/491.40，记每组是否出现目标而非事件发生的累计次数；结果可随复验改变，不抄或执行原脚本。可选提示另标，不计客观目标。 |
+| [Preview 1](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#pa-counting-probability-1) | 2 | `229001-levin4-count37-preview-dice-outcomes` | 公平六面骰出6概率$1/6$，出偶数概率$3/6=1/2$。 |
+| [Preview 2](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#pa-counting-probability-2) | 4 | `229001-levin4-count37-preview-dice-outcomes` | 颜色区分有序结果：两骰总36、异点30、比例$5/6$；三骰全异120/216=$5/9$。旧`STAT2002-exam-2010s-f-01`实证三骰全异分子120，仅此局部。 |
+| [Preview 3](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#pa-counting-probability-3) | 5 | `229001-levin4-count37-preview-birthday-collision` | 生日等可能且独立、365日。30人总$365^{30}$、无重复$(365)_{30}$、无重复/碰撞概率约0.293684/0.706316；40人约0.891232，41人约0.903152，首次严格超过90%。`011186-tb-147`只取真实旧解开头的精确乘积，不依赖其无关渐近阈值。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#rq-counting-probability-union) | 4 | `229001-levin4-count37-reading-probability-domains` | 原四判断仅A成立。独立非互斥，除非交概率为零；新记录给一般式及正概率独立反例。旧`011119-tb-170`证明只覆盖概率加法公式本身。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#rq-counting-probability-intersection) | 4 | `229001-levin4-count37-reading-probability-domains` | 按作者意图选B/C并分写$P(A)>0$、$P(B)>0$；相应条件概率在零分母下未定义。A仅独立时，D有具体反例。无正分母限制的字面题不存在全域公式。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#rq-counting-probability-q) | 0 | `229001-levin4-count37-reading-open-question`（开放参考） | 保留自主提问，不冒充读者；给非唯一参考，另标不计客观目标。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ww-probability-coins) | 5 | `229001-levin4-count37-practice-coins-three` | 纸网相同，列出8条样本、4条过半正面事件，三概率$1/2,3/8,1/8$。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ww-probability-manyflips-comp) | 12 | `MATH3007-exam-2023-m-03` ＋ `229001-hw2020-02`（特化整复） | 公平反复掷币的等可能序列总量$2^n$，旧真二项质量乘$2^n$给恰8次的计数；用旧有限集合计数/概率归一化取补。网页($n=18$)：总262144、恰8数43758及概率43758/262144、补数218386，补比为218386/262144，亦等于$1-43758/262144$。印本($n=15$)：总32768、恰8数6435及6435/32768、补数26333，补比26333/32768，亦等于$1-6435/32768$。两法各保各槽。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ww-probability-manyflips-sum) | 20 | `MATH3007-exam-2023-m-03` ＋ `011119-tb-170`（特化整复） | 两不同正面次数不交，旧二项质量乘$2^n$和真概率加法足以专用。网页$n=19$、次数3/15：总524288，单事件969/3876个、并4845个；$969/524288+3876/524288=4845/524288$，用计数则$4845\div524288=4845/524288$。印本$n=16$、次数4/12：总65536，单事件1820/1820个、并3640个；$1820/65536+1820/65536=3640/65536$，用计数则$3640\div65536=3640/65536$。每版4个计数、两条算式各3栏。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ww-probability-mms-conditional) | 6 | `MATH3007-exam-2015s-m-02` ＋ `011119-tb-170`（特化整复） | 按蓝、红、橙、绿、棕、黄，网页(1,4,2,1,1,5)，印本(5,4,1,1,2,3)。旧真异色抽球解同时给组合计数与按指定序列不放回相乘；以 $b,y$ 为蓝、黄量，$N$为总数，再用不交性质得三概率$(b+y)/N,\ by/\binom N2,\ b\,y/[N(N-1)]$。网页$N=14$得$3/7,5/91,5/182$，印本$N=16$得$1/2,1/8,1/16$。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ww-probability-cards-vs-coins) | 2 | `MATH3007-exam-2023-m-03` ＋ `MATH3007-exam-2015s-m-02`（特化整复） | 纸网同样的两掷反面为旧二项模型$p=1/2,X=2$给$1/4$。标准牌不放回，两红概率为旧单色抽取式$(26/52)(25/51)=\binom{26}2/\binom{52}2=25/102$；不可用$1/4$替代。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ww-probability-three-cards) | 15 | `MATH3007-exam-2023-m-03` ＋ `MATH3007-exam-2015s-m-02`（特化整复） | 纸网同样用旧二项极端与旧同色无放回计数：$k$次皆反面$2^{-k}$，牌堆四红四黑，抽取全红$\binom4k/\binom8k$；$k=5$为0。按(硬币,牌,前者减后者)，$k=1$给(1/2,1/2,0)，2给(1/4,3/14,1/28)，3给(1/8,1/14,3/56)，4给(1/16,1/70,27/560)，5给(1/32,0,1/32)。十五槽逐个兑现。 |
+| [Practice 7](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ww-probability-different-dice) | 4 | `229001-levin4-count37-practice-three-dice` | 纸网同4、6、8面骰。和3的1项、和6的10项、全同4项、条件池10中仅(2,2,2)，四答1/192、5/96、1/48、1/10。条件池概率10/192为正。`229001-sol-combi-17`只支撑非负解计数，骰面上限与条件样本另证。 |
+| [Practice 8](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ww-probability-dice-no-repeats) | 4 | `229001-levin4-count37-practice-three-dice` | 纸网页同一错误条件句：既非全同也非全异的情形确实可能，不能说概率为零。以(1,1,2)反证并数恰一对90种。三概率5/9、1/36、5/12，另保可否提问。 |
+
+[Example 3.7.9](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#subsec-probability-rules-8) 是双骰预习的作者回解，不重复计；其它正文定义及已有解例不当新题。预习的短过渡举例「8位小写随机串」按假定独立均匀有 $26^8$ 种，固定单串概率 $1/26^8$，仅说明计数如何转成概率。正式 [Additional Exercises 1–8](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ex-counting-probability) 列在另一片段。
+本批14客观原位90目标：6条新数学记录覆盖9原位/35目标，5原位/55目标由真旧证明精确专用；另1开放自提疑问、1可选模拟参考（合计新增8行）。P2两补法两槽；P3两个算式的可填分量分开保留；P8三概率以外保「是否可能」；不重复网页相同的嵌套部件或印本的相同数据。
+
+#### Levin 4e §3.7：Additional Exercises
+
+- [作者正式网页](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ex-counting-probability)与[固定作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)的末段同题同序。PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，物理第308–309页（印第288–289页）。[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)索引到该教材，[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)为 CC BY-NC-SA 4.0，与代码 MIT 分开。本表及题项为独立中文表达、独立作答，不复制作者原文、原解或图片。
+- 8个原题号、10个末级问位（前两题各有两个编号答法，另6题单号不再逐项编号）；计入前两题各自的比较、及第7题的条件区别，细分为13项目标。新增5题涵盖10项目标，3组旧真证明的完整特化涵盖3项目标。第2、5、6、7、8题备用信息模型或字面歧义不是新增原题号；不含本节预习、阅读或 Practice。
+
+| 原题 | 作者锚 / PDF物理页 | 目标数 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 1 | [原位](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ex-counting-probability-2) / 308 | 3 | 新：`229001-levin4-count37-add-01`；葫芦的无序与有序概率并比较。 |
+| 2 | [原位](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ex-counting-probability-3) / 308–309 | 3 | 新：`229001-levin4-count37-add-02`；五数字的有序计数、排序权重与均匀多重集的区别。 |
+| 3 | [原位](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ex-counting-probability-4) / 309 | 1 | 整组复用：`011119-tb-170`，直接特化见下。 |
+| 4 | [原位](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ex-counting-probability-5) / 309 | 1 | 整组复用：`011186-tb-147`，直接特化见下。 |
+| 5 | [原位](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ex-counting-probability-6) / 309 | 1 | 新：`229001-levin4-count37-add-05`；365日模型的最小越线人数与恰好一半。 |
+| 6 | [原位](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ex-counting-probability-7) / 309 | 1 | 新：`229001-levin4-count37-add-06`；至少一猫及边际和报告假设。 |
+| 7 | [原位](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ex-counting-probability-8) / 309 | 2 | 新：`229001-levin4-count37-add-07`；固定取得较早标签、与存在条件的区别。 |
+| 8 | [原位](https://discrete.openmathbooks.org/dmoi4/sec-counting-probability.html#ex-counting-probability-9) / 309 | 1 | 整组复用：`STAT2002-exam-2011s-f-11`，直接特化见下。 |
+
+**旧证明的三组原题特化。**
+
+- **#3** `011119-tb-170`：真旧解按互斥的三类可能世界的概率相加，已证一般加法式。不论底空间是否均匀，把三个块记作 $A\setminus B$、$A\cap B$、$B\setminus A$：$A\cup B$ 的概率是三块之和，$\Pr(A)+\Pr(B)$ 对中块加了两次，减 $\Pr(A\cap B)$ 得一般式。若互斥，中块为空，故直接得 $\Pr(A\cup B)=\Pr(A)+\Pr(B)$。这同时对应 PDF 物理300页定理3.7.10的两种情形。
+- **#4** `011186-tb-147`：该正常旧解第一段在独立均匀、有放回的标号模型精确证明无重复概率 $\prod_{i=0}^{m-1}(1-i/N)$，此处不用其渐近估计。十人各从各自完整牌堆独立抽一张，以点数与花色的组合为52个标号，各人独立、允许同标号，取 $N=52,m=10$。所求是无重复的补事件，故 $1-\prod_{i=0}^{9}(1-i/52)=1-\frac{52\cdot51\cdots43}{52^{10}}\approx0.60286630$。不是十人从同一副牌不放回抽。
+- **#8** `STAT2002-exam-2011s-f-11`：真实旧题把两球颜色的联合分布算成双色相同两类各 $1/3$，混色也 $1/3$，并分别证明只知至少一红时双红为 $1/2$、指定等概率抽出的一球为红时双红为 $2/3$。新三杯按杯均匀选，绿绿、绿红、红红三种组成恰也各占 $1/3$，因此颜色换名后完全是同一两球联合分布。随机显露时，绿绿的两个位置和绿红的一个绿色位置共有3个等权见证，双绿占2个，故 $2/3$；若只被告知杯中有绿，仅排除红红杯，余杯各半，故 $1/2$。原句未完全指定看球机制，保留两读。

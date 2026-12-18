@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 742,
+    "total": 755,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 255,
       "community": 2,
-      "ai": 485
+      "ai": 498
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 503
+      "solve": 516
     },
     "by_difficulty": {
-      "1": 33,
-      "2": 289,
-      "3": 268,
+      "1": 35,
+      "2": 299,
+      "3": 269,
       "4": 119,
       "5": 33
     },
@@ -371,6 +371,18 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §3.6 Combinatorial Proofs，Additional Exercises 1–16；本批新增 12 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
       "count": 12
+    },
+    {
+      "id": "dmath_levin4_count37_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.7 Applications to Probability，预习、阅读、正文及练习；本批新增 8 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 8
+    },
+    {
+      "id": "dmath_levin4_count37_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.7 Applications to Probability，Additional Exercises 1–8；本批新增 5 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 5
     }
   ],
   "known_notes": [
@@ -393,7 +405,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "cc1ac908aa7622ac967e82e27f64cc73263b172adf013af12523f9b39f90ff54",
+    "questions": "311418f494fea144ef4f83f24f0aaef8f4a909661ae1a3dec7db95882d6a59ae",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }
