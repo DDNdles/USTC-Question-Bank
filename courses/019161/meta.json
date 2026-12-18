@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《化学原理A》（课号 019161）结构化题库，收录 2024 秋期末真题（35 题）、化学原理历年真题汇编（热学小测/期中/期末/选择题 81 题）及 2022 秋第三次习题课例题（16 题）共 132 题，覆盖 29 个二级知识点，其中 92 题附原卷参考解答（origin=official）、40 题由模型独立求解，并附 4 题次（1 幅去重）灰度 WebP 晶胞配图。",
   "stats": {
     "total": 132,
-    "quarantined": 0,
+    "quarantined": 1,
     "taxonomy_nodes": 47,
     "by_origin": {
       "official": 92,
@@ -55,7 +55,7 @@
     "taxonomy": "courses/019161/taxonomy.json"
   },
   "sha256": {
-    "questions": "55c9731207e7e096fde760b4fc47add4eb64853c2378ee5224fe837adc87f031",
+    "questions": "0ede7e355b7c5fc93c0cdba1472e1c059f2c32bd9b370617dc123d078c72da2a",
     "taxonomy": "3b96aca15743ebf5d1f95f1cabb674338e2d5d564d7beb1a91f8a035ffb4ea25"
   }
 }

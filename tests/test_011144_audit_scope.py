@@ -1,0 +1,122 @@
+"""Regression checks for audited Computer Networks (011144) records."""
+import json
+import math
+import unittest
+from pathlib import Path
+
+COURSE = Path(__file__).resolve().parents[1] / "courses" / "011144"
+ROWS = {
+    q["id"]: q
+    for q in map(json.loads, (COURSE / "questions.jsonl").read_text(encoding="utf-8").splitlines())
+    if q
+}
+
+
+class TestComputerNetworksAudit(unittest.TestCase):
+    def test_internet_checksum_networking_verified(self):
+        data = b"Networking"
+        words = [(data[i] << 8) + data[i + 1] for i in range(0, len(data), 2)]
+        total = sum(words)
+        while total >> 16:
+            total = (total & 0xFFFF) + (total >> 16)
+        cksum = (~total) & 0xFFFF
+        self.assertEqual(cksum, 0xF3DF)
+        q = ROWS["011144-tb-268"]
+        self.assertFalse(q["quality"]["quarantined"])
+        self.assertIn("11110011 11011111", q["answer"]["md"])
+        self.assertIn("0xf3df", q["answer"]["md"])
+
+    def test_utilization_90_percent_and_gbn_sr_window_bounds(self):
+        n_needed = math.ceil(0.90 * 30.012 / 0.012)
+        self.assertEqual(n_needed, 2251)
+        q117 = ROWS["011144-tb-117"]
+        self.assertFalse(q117["quality"]["quarantined"])
+        self.assertIn("2251", q117["answer"]["md"])
+        self.assertNotIn("0.98", q117["answer"]["md"])
+
+        q120 = ROWS["011144-tb-120"]
+        self.assertFalse(q120["quality"]["quarantined"])
+        self.assertIn("k-1", q120["answer"]["md"])
+        self.assertIn("k/2", q120["answer"]["md"])
+
+    def test_duplicate_quarantine_preserves_official_record(self):
+        dup = ROWS["011144-exam-2018f-f-04"]
+        canon = ROWS["011144-exam-2018-f-08"]
+        self.assertTrue(dup["quality"]["quarantined"])
+        self.assertEqual(dup["quality"]["quarantine_reason"], "duplicate_source_question")
+        self.assertEqual(dup["quality"]["overlap_hint"], "011144-exam-2018-f-08")
+        self.assertFalse(canon["quality"]["quarantined"])
+        self.assertEqual(canon["answer"]["origin"], "official")
+
+    def test_missing_required_figure_quarantines_and_text_solvable_preserved(self):
+        quarantined_figs = [
+            "011144-exam-2017s-f-21",
+            "011144-exam-2017s-f-25",
+            "011144-exam-2017s-f-27",
+            "011144-exam-2018f-f2-04",
+            "011144-exam-2020-f-18",
+            "011144-exam-2020s-f-25",
+            "011144-exam-2020f-m-22",
+            "011144-exam-2022f-f-19",
+            "011144-exam-2022f-f-20",
+            "011144-tb-109",
+            "011144-tb-136",
+            "011144-tb-137",
+            "011144-tb-194",
+            "011144-tb-198",
+            "011144-tb-201",
+            "011144-tb-202",
+            "011144-tb-204",
+            "011144-tb-228",
+            "011144-tb-242",
+            "011144-tb-244",
+            "011144-tb-245",
+            "011144-tb-246",
+            "011144-tb-261",
+            "011144-tb-263",
+            "011144-tb-278",
+            "011144-tb-279",
+            "011144-tb-285",
+            "011144-tb-286",
+            "011144-tb-287",
+            "011144-tb-288",
+            "011144-tb-289",
+            "011144-tb-292",
+            "011144-tb-294",
+            "011144-tb-295",
+            "011144-tb-319",
+            "011144-tb-320",
+            "011144-tb-365",
+            "011144-tb-375",
+            "011144-tb-378",
+            "011144-drill-rev-13",
+            "011144-drill-rev-17",
+            "011144-drill-rev-19",
+            "011144-drill-rev-21",
+            "011144-drill-rev-31",
+            "011144-drill-rev-41",
+            "011144-drill-rev-42",
+            "011144-drill-tut-40",
+        ]
+        for qid in quarantined_figs:
+            q = ROWS[qid]
+            self.assertTrue(q["quality"]["quarantined"], msg=qid)
+            self.assertEqual(q["quality"]["quarantine_reason"], "missing_required_figure", msg=qid)
+
+        # Text-solvable items referencing figures only casually must remain active
+        for qid in (
+            "011144-exam-2018-f-21",
+            "011144-exam-2019-m-09",
+            "011144-tb-48",
+            "011144-tb-49",
+            "011144-tb-50",
+            "011144-tb-235",
+            "011144-tb-238",
+            "011144-tb-325",
+            "011144-tb-368",
+            "011144-tb-369",
+            "011144-drill-rev-14",
+            "011144-drill-rev-34",
+            "011144-drill-tut-27",
+        ):
+            self.assertFalse(ROWS[qid]["quality"]["quarantined"], msg=qid)

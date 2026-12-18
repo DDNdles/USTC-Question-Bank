@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《大数据算法》（课号 011186）结构化题库，收录 2022–2026 年 6 套期中/期末真题（71 题）、Blum 等《Foundations of Data Science》课后习题（240 题）及课程作业与讲义练习（19 题）共 330 题，其中 3 题附课程资料参考解答（origin=official）、327 题由模型独立求解与验证（0 隔离）。",
   "stats": {
     "total": 341,
-    "quarantined": 0,
+    "quarantined": 1,
     "taxonomy_nodes": 25,
     "by_origin": {
       "official": 3,
@@ -63,7 +63,7 @@
     "taxonomy": "courses/011186/taxonomy.json"
   },
   "sha256": {
-    "questions": "8b8a46d96bf674a0bcc808c48fe3e56d0117bb645aee6464e12e2cb2948ef35e",
+    "questions": "dd921194d0db7579cec58558bcd3dcfe41a9d1cecbfef45807c4a13f84ab50ec",
     "taxonomy": "4e9cf2910d92c92a46ef6f097c8b8278deca9de63e1478e0a57b8a8b7322c1cf"
   }
 }

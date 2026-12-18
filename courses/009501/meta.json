@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《工程制图》（课号 009501《机械制图及CAD基础》/ 009171《机械制图及CAD(B)》）结构化题库，收录机械制图及 CAD 模拟考题（8 题）、《制图与CAD》第 0–8 讲课件例题（86 题）及《机械制图多媒体教程》分章课件习题（142 题）共 236 题，覆盖 39 个二级知识点，并附 70 题次（86 张）精裁 CAD 题图与参考解图。",
   "stats": {
     "total": 236,
-    "quarantined": 9,
+    "quarantined": 10,
     "taxonomy_nodes": 49,
     "by_origin": {
       "official": 94,
@@ -52,7 +52,7 @@
     "taxonomy": "courses/009501/taxonomy.json"
   },
   "sha256": {
-    "questions": "db797f90d1bf9b685880bafcfbe59fcb4851f2a73432d58575e8120bbbad3ed9",
+    "questions": "8d5cafaf0a7fe7657afb50de4f8439c55e19633f3d82f920c7c1faa0335e3b32",
     "taxonomy": "703437c399ba98a2b947d8e5dd0f68b67807ea99202978179b792357b78273bb"
   }
 }

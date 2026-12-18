@@ -8,12 +8,12 @@
   "description": "中国科学技术大学《计算机网络》（课号 011144，含计算机网络B 补充卷）结构化题库，收录 2016–2025 年 12 套期中/期末真题与回忆卷（256 题）、《计算机网络：自顶向下方法（第 7 版）》课后习题官方解答（387 题）以及 2021 秋期末复习补充习题与习题课讲义（90 题）共 733 题，其中 546 题附原书/原卷/讲义官方解答（origin=official）、187 题由模型独立推导与验算。",
   "stats": {
     "total": 843,
-    "quarantined": 2,
+    "quarantined": 50,
     "taxonomy_nodes": 35,
     "by_origin": {
-      "official": 626,
+      "official": 623,
       "community": 0,
-      "ai": 217
+      "ai": 220
     },
     "by_type": {
       "blank": 50,
@@ -68,7 +68,7 @@
     "taxonomy": "courses/011144/taxonomy.json"
   },
   "sha256": {
-    "questions": "2dd70e972c33b8133f97597e04682455be128483d1ad0214acc08c17d96fa311",
+    "questions": "b9ba817d8a5a6bc8791347628fce4932abba28d5794d0e49f477d67b8af31eb7",
     "taxonomy": "e400ea97e6b604b1de6fa4c04e510cb5f17a818673ffc3ec605ceefcd3d570c6"
   }
 }

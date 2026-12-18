@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《原子物理B》（课号 PHYS1005B）结构化题库，收录 2015–2025 年期中/期末真题与习题集共 7 卷（99 题）及分章讲义与五次习题课例题（57 题）共 156 题，覆盖 13 个二级知识点，其中 85 题附原卷/讲义解答（origin=official）、71 题由模型独立求解，并附 3 幅能级分裂与精细结构参考解图。",
   "stats": {
     "total": 156,
-    "quarantined": 0,
+    "quarantined": 1,
     "taxonomy_nodes": 20,
     "by_origin": {
       "official": 85,
@@ -66,7 +66,7 @@
     "taxonomy": "courses/PHYS1005B/taxonomy.json"
   },
   "sha256": {
-    "questions": "e80a529d31768283466c6aa093a495be98960588450c345c9b12f99adc37efee",
+    "questions": "7c7f20aa055ff5d9cc23e444d4116e188cf0da6c683d97d279a8d3115b3cbdd2",
     "taxonomy": "977f2a7220db2d4636f786bd42bb7826c1c194782b84f07a94622f1c2d7e0704"
   }
 }
