@@ -99,6 +99,34 @@
       "level": 2,
       "name": "Tomasulo 调度与数据相关",
       "chapter_ref": "实验资料"
+    },
+    {
+      "id": "ca.performance",
+      "parent_id": null,
+      "level": 1,
+      "name": "计算机性能定量分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "ca.performance.cpi",
+      "parent_id": "ca.performance",
+      "level": 2,
+      "name": "指令混合、CPI 与流水线性能",
+      "chapter_ref": null
+    },
+    {
+      "id": "ca.ilp.vector",
+      "parent_id": "ca.ilp",
+      "level": 2,
+      "name": "向量处理与 GPU 数据并行",
+      "chapter_ref": "2020 春期末"
+    },
+    {
+      "id": "ca.memory.consistency",
+      "parent_id": "ca.memory",
+      "level": 2,
+      "name": "共享存储的顺序一致性与 TSO",
+      "chapter_ref": "2020 春期末"
     }
   ]
 }

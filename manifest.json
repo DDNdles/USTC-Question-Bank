@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 149,
-    "questions": 34843,
+    "questions": 34853,
     "quarantined": 1443,
     "by_origin": {
       "official": 14416,
       "community": 3805,
-      "ai": 16622
+      "ai": 16632
     }
   },
   "courses": [
@@ -4582,15 +4582,16 @@
       "name_en": "Computer Architecture",
       "department": "计算机科学与技术学院",
       "category": "professional",
-      "total": 22,
+      "total": 32,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 22
+        "ai": 32
       },
       "exam_years": [
-        2019
+        2019,
+        2020
       ],
       "paths": {
         "questions": "courses/CS4014/questions.jsonl",
@@ -4598,9 +4599,9 @@
         "meta": "courses/CS4014/meta.json"
       },
       "sha256": {
-        "questions": "a63b64d7a8f20f13da5046286441f32da51eea8eed33ac3c61fe22722cdf8ad6",
-        "taxonomy": "9fb27d966b18a845e6f1da4ff4b82c8dc74fcca08272056108fc6e525deaa493",
-        "meta": "4e442109fe794f1b93368c8c07f0b1f22fe740324053e525cafadc367b6b3013"
+        "questions": "74fcd384bbcb81688a73c8485d35e955a7c99e46d14e626669c73f04a82467b6",
+        "taxonomy": "1a7a9f5e2baa4018e28921bcdedbb43647639cd2114844c13fc4c2995fbd7156",
+        "meta": "68efa9e4b9b2ab7b7a12232685b5572e19679328e69f814fa0079347ea2e8b69"
       }
     }
   ]

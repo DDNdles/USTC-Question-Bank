@@ -5,28 +5,29 @@
   "name_en": "Computer Architecture",
   "department": "计算机科学与技术学院",
   "category": "professional",
-  "description": "中国科学技术大学《计算机体系结构》课程资料题库：2019 夏季 Lab1 的 15 道 RV32I 流水线设计短问，及 Lab3–5 的 7 组可独立作答的缓存、分支预测、动态调度和一致性题。Lab2、个人验收/实验报告及依赖未附仿真配置的结果逐项在覆盖账说明，均非试卷。",
+  "description": "中国科学技术大学《计算机体系结构》课程资料题库：2019 夏季 Lab1 的 15 道 RV32I 流水线设计短问，及 Lab3–5 的 7 组可独立作答的缓存、分支预测、动态调度和一致性题。Lab2、个人验收/实验报告及依赖未附仿真配置的结果逐项在覆盖账说明，均非试卷。 另收录2020春原印旧码011135的10道期末题，题意与证明独立表达。",
   "stats": {
-    "total": 22,
+    "total": 32,
     "quarantined": 0,
-    "taxonomy_nodes": 14,
+    "taxonomy_nodes": 18,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 22
+      "ai": 32
     },
     "by_type": {
-      "solve": 22
+      "solve": 32
     },
     "by_difficulty": {
       "1": 0,
-      "2": 12,
-      "3": 10,
-      "4": 0,
+      "2": 13,
+      "3": 17,
+      "4": 2,
       "5": 0
     },
     "exam_years": [
-      2019
+      2019,
+      2020
     ]
   },
   "batches": [
@@ -53,6 +54,12 @@
       "count": 4,
       "rights": "third_party_notes",
       "description": "2019 夏季 Lab5：RAW 相关与三道通用综合问，独立题面和参考解，本批 4 条；非考试。"
+    },
+    {
+      "id": "ca2020s_final",
+      "count": 10,
+      "rights": "third_party_exam",
+      "description": "2020 春闭卷期末原卷第1–10题；原印旧码011135，按也西CS4014索引归档。全部按原号独立重述、补解及原位对账，不转载原卷、原图或附解。"
     }
   ],
   "known_notes": [
@@ -65,7 +72,7 @@
     "taxonomy": "courses/CS4014/taxonomy.json"
   },
   "sha256": {
-    "questions": "a63b64d7a8f20f13da5046286441f32da51eea8eed33ac3c61fe22722cdf8ad6",
-    "taxonomy": "9fb27d966b18a845e6f1da4ff4b82c8dc74fcca08272056108fc6e525deaa493"
+    "questions": "74fcd384bbcb81688a73c8485d35e955a7c99e46d14e626669c73f04a82467b6",
+    "taxonomy": "1a7a9f5e2baa4018e28921bcdedbb43647639cd2114844c13fc4c2995fbd7156"
   }
 }
