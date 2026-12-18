@@ -330,6 +330,8 @@ Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler�
 
 [上游许可 CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，不是 CC BY-NC-SA，亦不适用仓库代码 MIT。MATH1004 的 ladr4e_ch02 批是非商业用途的独立中文改述和新编解答，未转存作者 PDF、源题文或图，不表示作者或出版社背书。再分发来源改写须保留署名、许可证链接及改写标记，并遵守非商业等上游条件。
 
+章二同一作者快照补入 §2C（印页 48–50、PDF 物理页 62–64），仍依据前述署名、独立改写标记与 CC BY-NC 4.0；详见 [MATH1004 逐题覆盖](courses/MATH1004/COVERAGE.md)。
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:
