@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 149,
-    "questions": 35548,
+    "questions": 35550,
     "quarantined": 1602,
     "by_origin": {
       "official": 14167,
       "community": 3827,
-      "ai": 17554
+      "ai": 17556
     }
   },
   "courses": [
@@ -1684,12 +1684,12 @@
       "name_en": "Complex Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 312,
+      "total": 314,
       "quarantined": 2,
       "by_origin": {
         "official": 13,
         "community": 0,
-        "ai": 299
+        "ai": 301
       },
       "exam_years": [
         2011,
@@ -1711,9 +1711,9 @@
         "meta": "courses/MATH3008/meta.json"
       },
       "sha256": {
-        "questions": "1a12f75fe51246f1cb15cd6a593000ebbf3021238177466f837eb273b9c11f10",
+        "questions": "2f3b6e723fe9d2baea6b0904461c96b294a84b3aab1ab9eeb1aff68ad2886ffc",
         "taxonomy": "e03e318d384a7d49316a0e4cc76149bcdf8607e4ecde593f01312b1f42ae3cf8",
-        "meta": "55efd278a98476c00a475a0758214060989aacbaccb77cfc4cbbc85c156257ba"
+        "meta": "9fcaba48eb4dc0a33ac3c36a18eda9ee353f47230b12bac95b8fda679821c275"
       }
     },
     {
