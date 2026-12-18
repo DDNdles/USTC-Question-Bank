@@ -232,3 +232,79 @@ $$A^{\mathsf T}P(t)+P(t)A=e^{tA^{\mathsf T}}Qe^{tA}-Q.$$
 ## Barilari 第 1–4 章明确练习覆盖汇总
 
 按固定 72 页的 2018-03-06 作者参考讲义逐页核对。第 1 章 p.9、13、16、21 四处，第 2 章 p.29 一处，第 3 章 pp.49–50 一处，第 4 章 p.70 一处，共 7 个明确未解原位：6 个新条目及 1 个完整复用；额外明确随文核验单列。原书已完整演算的例题与普通正文命题未另造题。来源与版权说明见 NOTICE。
+
+### Le Gall 2006 第一部分 pp.7–88：八个显式留题（1新，7完整专用）
+
+[也西固定课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001672.json)关联 [Igor Kortchemski 教师主页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)；其 [Le Gall 参考讲义](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf) 和[作者版](https://www.imo.universite-paris-saclay.fr/~jean-francois.le-gall/IPPA2.pdf) 同为 248 页、1,451,378 字节，SHA-256 5f4cf8b2b8f31dc427746300aff4aaec6592cb300635c72eef8e7e131e7bc189。公开可读不等于可再发，不转存源 PDF、题文、图或答案。去重基于真主正常题 ff63f855bf6569c3b40dcddb21d04d1a1abcaceb。
+
+| 本版物理／印页 | 实际留题 | 新行／旧证专用 |
+|---|---|---|
+| [p.10](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=10) §1.1 第一处 | 实轴 Borel：三种开族、各自的闭版。 | 完整专用 001672-lecture24-2-05：有理端点开左射线向上取并得到任意实端点开左射线，向右递降取交得到闭左射线，再取差得到开区间；有理开区间是可数基。反用 $(-\infty,a)=\bigcup_{q<a,\ q\in\mathbb Q}(-\infty,q]$，实端或有理端的闭左射线族也生成；有界闭区间则由从内缩的 $[a+1/n,b-1/n]$（去掉空项）取并得到开区间。六种族自身都由 Borel 集组成，故各生成相同的 Borel $\sigma$ 代数。 |
+| [p.10](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=10) §1.1 第二处 | 平面 Borel 等于两个实轴 Borel 的乘积。 | 完整专用 MATH3002-wang18s-pset8-1-q04 (2)，两因子维数均为 1：平面开集由可数个有理开矩形并成，故属于乘积 $\sigma$ 代数；任意 Borel 矩形是两个连续坐标投影的 Borel 原像之交，故反向也成立。 |
+| [p.28](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=28) §2.3 | 无点原子测度下，求正部核参数积分的导数。 | 完整专用 001672-lecture24-3-33 (c)：$\varphi,x\varphi\in L^1(\mu)$ 保参数积分 $F(u)=\int (u-x)_+\varphi(x)\,d\mu(x)$ 适定，由 $\lvert u\rvert+\lvert x\rvert$ 乘 $\lvert\varphi(x)\rvert$ 控制。正部函数 1-Lipschitz，乘了 $\varphi$ 的差商被 $\lvert\varphi\rvert$ 支配；在 $x\ne u$ 趋于 $\mathbf1_{x<u}\varphi(x)$。支配收敛且 $\mu(\{u\})=0$，得 $F'(u)=\int_{(-\infty,u]}\varphi\,d\mu$；无需总测度有限。 |
+| [p.34](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=34) §3.2 定理 3.2.2(iii) | 有限开盒覆盖闭盒的初等体积界。 | 新增 001672-legall06-p034-finite-box-cover，将各轴端点统一切格，用乘积分配律计初等体积后逐格归属。近旧 MATH3002-wang18s-lec17-rectangle-premeasure 虽有共同网格，但从给定分量可加性出发；001672-2024s-mid-ex3 (5) 只办一维二进半开区间，MATH3002-wang18s-pset2-1-q01 仅调用下界；均不代独立的任意维闭／开盒几何证明。 |
+| [p.45](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=45) §4.1 | Hölder 取等条件，含零函数。 | 完整专用 001672-lecture24-5-04。若一方范数为0，自动取等，取该方系数1另方0。两范数为正时设 $F=\lvert f\rvert/\lVert f\rVert_p,G=\lvert g\rvert/\lVert g\rVert_q$。Young 差 $F^p/p+G^q/q-FG$ 非负，其积分为零等价于 $F^p=G^q$ 几乎处处，恢复为 $\alpha\lvert f\rvert^p=\beta\lvert g\rvert^q$，$\alpha,\beta\ge0$ 不全零；反向两正范数迫两系数正，再积分恢复归一等式。原问为 $\int\lvert fg\rvert$，无相位假设。 |
+| [p.46](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=46) §4.1 | 有限测度上 $L^p$ 范数趋于本质上确界。 | 完整专用 001672-lecture24-5-07：零测度直接。令 $M=\lVert f\rVert_\infty$，若有限，上界为 $M\mu(E)^{1/p}$。每个 $0<a<M$ 有 $\mu(\{\lvert f\rvert>a\})>0$，给下界 $a\mu(\{\lvert f\rvert>a\})^{1/p}$；先 $p\to\infty$ 再 $a\uparrow M$。$M=0$ 由上界处理，$M=\infty$ 时任意大的阈值都给同法下界。无需概率归一或范数随 $p$ 单调。 |
+| [p.48](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=48) §4.2 | 有限测度、几乎处处收敛和一致更高阶积分控制推出 $L^p$ 收敛。 | 完整专用 001672-lecture24-5-15-proof：Fatou 给 $f\in L^r$，故 $g_n=\lvert f_n-f\rvert$ 的 $r$ 阶积分一致有界。对固定 $K>0$，$g_n^p\wedge K^p$ 在有限测度上由支配收敛积分趋零；超过 $K$ 的尾积分至多 $K^{p-r}\sup_n\int g_n^r$，先取 $n$ 极限再令 $K\to\infty$，涵盖原题 $1\le p<r$。旧条另外的端点反例不混算。 |
+| [p.81](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=81) §7.1 Proposition 7.1.1 后 | 奇异仿射像落在超平面并为零测。 | 完整专用 MATH3002-wang18s-pset7-2-q03。对 $f(x)=Mx+b$ 取 $a\ne0$ 满足 $M^\mathsf T a=0$，像满足 $a^\mathsf T f(x)=a^\mathsf T b$。沿 $a$ 的一处非零系数对应坐标，仿射超平面的每个截面至多一点，Tonelli 得其零测，任意子集仍为 Lebesgue 零测。不借待证的可逆换元。 |
+
+### Le Gall 2006 第二部分 pp.89–160：p.97、102、113（其余两处另片）
+
+[也西固定课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001672.json)关联 [Igor Kortchemski 教师主页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)；其 [Le Gall 参考讲义](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf) 和[作者版](https://www.imo.universite-paris-saclay.fr/~jean-francois.le-gall/IPPA2.pdf) 同为 248 页、1,451,378 字节，SHA-256 5f4cf8b2b8f31dc427746300aff4aaec6592cb300635c72eef8e7e131e7bc189。公开可读不等于可再发，不转存源 PDF、题文、图或答案。去重基于真主正常题 ff63f855bf6569c3b40dcddb21d04d1a1abcaceb。
+
+| 本版物理／印页 | 实际留题 | 新行／旧证专用 |
+|---|---|---|
+| [p.97](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=97) §8.1.4 | Bertrand 第三种取弦法：沿半径均匀选弦的中点。 | 完整专用 001672-lecture24-8-10。单位圆里 $D\sim U[0,1]$，弦长 $L=2\sqrt{1-D^2}$，方向不影响长度。$0\le \ell\le2$ 的分布函数是 $1-\sqrt{1-\ell^2/4}$，区间外续成0、1；内段密度 $\ell/(4\sqrt{1-\ell^2/4})$。$\mathbb E L=\int_0^1 2\sqrt{1-d^2}\,dd=\pi/2$；$L>\sqrt3$ 等价于 $D<1/2$，概率 $1/2$，端点无质量；不是圆盘面积均匀。 |
+| [p.102](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=102) §8.2.1 | 确定性矩形矩阵作用下的协方差。 | 完整专用 001672-lecture24-8-17。对 $A\in\mathbb R^{n\times d}$、二阶可积的 $X$，令 $Y=AX$。先中心化得 $Y-\mathbb E Y=A(X-\mathbb E X)$，取外积再逐项取期望，得 $K_Y=A K_XA^\mathsf T$。无须 $A$ 方阵、可逆或 $X$ 各分量独立。 |
+| [p.113](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=113) §9.2，推论9.2.3前 | 实随机变量独立于自身必为几乎处处常数。 | 新增 001672-legall06-p113-self-independent：事件自独立给阈值概率仅0或1；两端概率连续性质保证有限分界，再用有理阈值的两个可数并排除分界两侧。STAT2002-exam-2012f-f-02 只有事件步骤；STAT2002-exam-2020f-m-recovered-I03 的附近反例不含此结论。 |
+
+
+#### Le Gall（2006 年 9 月）Part II：p.141 中心高斯向量
+
+Jean-François Le Gall，*Intégration, Probabilités et Processus Aléatoires*，[课程页托管 PDF](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf)，2006 年 9 月，248 页、1,451,378 字节，SHA-256 5f4cf8b2b8f31dc427746300aff4aaec6592cb300635c72eef8e7e131e7bc189。此片限以下原位置，不表示卷内其余 Part II 页已完成。本资料为讲义，不是校方试题。公开可读不等于获准转发；本片仅保独立数学重述、解与定位，不转 PDF、源图、法语题面或排版。
+
+| 源位置 | 原题作答目标 | 处理 |
+| --- | --- | --- |
+| [p.141，§10.4.3，命题 10.4.3 及其备注后的无编号练习](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=141) | 仅中心高斯向量：若存在全维 Lebesgue 密度则协方差非退化；若协方差非退化则有该密度；计算密度。 | 001672-legall06-p141-gaussian-density 新增一条；物理/印刷同 p.141。前面已证的中心高斯存在性及紧邻非中心定义不新编原题。 |
+
+去重：真主 ff63f855bf6569c3b40dcddb21d04d1a1abcaceb，149 课程、33841 条非隔离记录。MATH3007-exam-2023-m-07(1) 实证方差为零导致线性组合常值，对中心向量取常值零；MATH3002-wang18s-pset7-2-q03 实证超平面切片零测及线性换元因子；006125-notes-l07-05 使用同一高斯公式求熵而未证明其存在与退化方向。题中正定方向还须从独立标准正态经协方差方根构造得到同特征函数，再换元明确给式，因此不把这些局部旧证当成全问重复。双向判别和公式保留为同一原题，不拆成三条。
+
+#### Le Gall（2006 年 9 月）Part II：p.154 联合密度下依赖两变量的条件期望
+
+本原位使用上面同一份教师托管 248 页讲义及相同 SHA-256。不把 Part II 其他章节的可读范围默认为已入库。
+
+| 源位置 | 原目标 | 处理 |
+| --- | --- | --- |
+| [p.154，§11.4.2，命题 11.4.1 后无编号练习](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=154) | 在已有联合密度与给定条件概率核的条件下，把积分公式推广到同时依赖 $X,Y$ 的任意非负 Borel 函数。 | 001672-legall06-p154-conditional-kernel 新增一条，物理/印刷 p.154。p.153–154 的正文已经处理 $h(X)$，不把它重立为另一原题；§11.4.3 的高斯条件化从同页下半才开始，非本题。 |
+
+完整原目标中，参数积分的可测性、以 $\{Y\in D\}$ 检验条件期望、零或无穷的边缘切片、非负积分允许无穷，均在独立解中列出。真主 ff63f855bf6569c3b40dcddb21d04d1a1abcaceb 的 149 课程、33841 条非隔离记录中，MATH3007-exam-2016s-f-01 和 STAT2002-exam-2003s-f-02 是具体模型的条件密度/期望计算；没有给任意非负二元 $h(x,y)$ 的一般条件核恒等，因此只作近例，不当完整复用。
+
+本片 p.141、p.154 共两处、两条实际新增；p.141 的原题与解保持冻结版本，只统一两条的 Part II 批号为 analyse4_legall_2006_part02。Part II 前段 p.113 的核对不纳入本片计数。
+
+
+#### Le Gall（2006 年 9 月）Part III：p.161–248 原位覆盖
+
+Jean-François Le Gall，*Intégration, Probabilités et Processus Aléatoires*，[教师页托管 PDF](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf)，2006 年 9 月，248 页、1,451,378 字节，SHA-256 5f4cf8b2b8f31dc427746300aff4aaec6592cb300635c72eef8e7e131e7bc189。逐页查 Part III：p.161–162 为分部页，章 12 p.163–190 无独立编号练习或措辞明确的留题；章 13 p.191–218 两处，章 14 p.219–246 两处；p.247–248 是书目。正文已自解的例题、证明中的一般过渡和纯背景评论不计。例如 p.236 提出的边界连续性问题在 p.239 的定理 14.6.6 继续证明，并非留给读者的额外题。四处皆未编号，物理与印刷页相同。资料为讲义参考，不是考试；只留独立数学解与定位，不转原文、图、排版或 PDF。
+
+| 源位置 | 实际留题 | 处理 |
+| --- | --- | --- |
+| [p.211，§13.5 例尾、§13.6 前](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=211) | 同一反射半轴链，证明 $p=1/2$ 零常返、$p>1/2$ 暂留；$p<1/2$ 正常返在正文已证。 | 完整专用真旧 017144-exam-2019f-f-01 的对称游走零常返、017129-exam-2022-f-01(1) 的同反射链、017144-drill-bkt-14 的首达边界递推。两分支仍逐一写证。 |
+| [p.212，§13.6，引理 13.6.3 证明中](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=212) | 过去各游程的累计和 $Z_j(f)$（$j<k$）对 $\mathcal F_{T_k}$ 可测。 | 明示随文验证，下给完整截断证明，不另开题。引理其余独立同分布论证作者已给。 |
+| [p.242，§14.7，定理 14.7.1 证明中](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=242) | 与已知停时 $H$ 比较，验证 $F\mathbf1_{\{s<H\}}$ 对确定时刻的 $\mathcal F_s$ 可测。 | 明示随文验证，下给完整证明；不停在“乘积可测”的省略说法。 |
+| [p.243，§14.7，命题 14.7.3 后备注](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf#page=243) | 一维 Brownian 运动从 $a<x<b$ 出发，证明先撞 $a$ 而非 $b$ 的概率为 $(b-x)/(b-a)$。 | MATH3006-2016-final-02(2–4) 为同一退出问题的完整真旧证，旧卷问先到上端；此处取互补，并保原提示的一维 Dirichlet 解法。 |
+
+**p.211：反射链的阈值。** 从 $0$ 必走到 $1$；在 $j\ge1$ 向右概率 $p$，向左概率 $q=1-p$，其中 $0<p<1$，故不可约。在 $0<j<N$ 先讨论杀在两端的过程。每一段 $N$ 步内有至少 $q^N>0$ 的均匀概率沿左步抵达边界，故吸收几乎必然且时间可积。令 $h_N(j)=\mathbb P_j(\tau_0<\tau_N)$。旧 017144-drill-bkt-14 正是同一边界递推：$h_N(j)=p\,h_N(j+1)+q\,h_N(j-1)$ 且 $h_N(0)=1,h_N(N)=0$。由边界固定两个系数，无偏时 $h_N(j)=1-j/N$；当 $p>1/2$ 时取 $r=q/p$，有 $h_N(j)=(r^j-r^N)/(1-r^N)$。从 $j=1$ 令 $N\to\infty$，事件 $\{\tau_0<\tau_N\}$ 递增到 $\{\tau_0<\infty\}$（有限次行走先到 $0$ 时此前经过的最大状态有限）。所以从 $0$ 的回返概率在后一情形为 $r<1$，整个类暂留；公平情形回返概率为一。公平时退出平均时间 $m_j$ 满足 $m_0=m_N=0$ 和 $m_j=1+(m_{j-1}+m_{j+1})/2$，解为 $j(N-j)$：代入即可验证，差是端点都为零的线性序列，故唯一。因此从 $1$ 到 $0$ 的平均时间 $\mathbb E_1\tau_0\ge m_1=N-1$ 对每个 $N$ 成立，平均回返无限，整个类零常返。对称情形也可用整数对称游走取绝对值，转移及从零首次回返时刻不变，对应旧 017144-exam-2019f-f-01 的真零常返证明；017129-exam-2022-f-01(1) 也实际使用同一个反射边界而非吸收或自环边界。
+
+**p.212：已完成游程的可测性。** 在该反复回返的不可约链中，$T_j$ 为第 $j$ 次回返停时（$T_0=0$，各次几乎必然有限），$Z_j(f)=\sum_{m=T_j}^{T_{j+1}-1}f(X_m)$。固定 $j<k$ 和确定整数 $n\ge0$。截断量
+$$S_{j,n}=\sum_{0\le m<n}\mathbf1_{\{T_j\le m<T_{j+1}\}} f(X_m)$$
+是 $\mathcal F_n$ 可测：各停时事件和 $X_m$ 都在 $\mathcal F_m$ 下可测，可取未落区间的项为零。在 $\{T_k\le n\}$ 上有 $T_{j+1}\le n$，因此 $S_{j,n}=Z_j(f)$。对每个 Borel 集合 $D$，$\{Z_j(f)\in D\}\cap\{T_k\le n\}=\{S_{j,n}\in D\}\cap\{T_k\le n\}\in\mathcal F_n$，这正是 $\mathcal F_{T_k}$ 可测性的判据；无须先证明游程独立，也不能把随机截断当作确定时刻。
+
+**p.242：停时事件乘积。** 在证明所在位置，$H$ 已是从开集退出的停时。因此对于确定的 $s\ge0$，$\{s<H\}$ 是 $\{H\le s\}$ 的补集，属于 $\mathcal F_s$。其示性函数和题设的有界 $\mathcal F_s$ 可测随机变量 $F$ 都在同一个 σ 代数下可测；实数乘法可测，故乘积也 $\mathcal F_s$ 可测。这里既不要求 $F$ 与退出独立，也没有把严格不等号换掉。
+
+**p.243：一维两端先达。** 令 $\tau=\tau_a\wedge\tau_b$。真旧 MATH3006-2016-final-02(2–4) 已证：从区间内任何起点，单位时间正态增量的绝对值超过 $b-a$ 时必然在这段时间已退出，概率有统一正下界；迭代得 $\tau$ 几乎必然有限。连续路径保证 $B_\tau$ 只能是 $a$ 或 $b$，且二者的先达事件无交叠；停止过程留在闭区间 $[a,b]$，是有界鞅，故 $\mathbb E_x B_\tau=x$。若 $w$ 为先达下端的概率，$x=aw+b(1-w)$，即 $w=(b-x)/(b-a)$。按原提示的同型 Dirichlet 方法也可直接找一维调和函数：$h''=0,\ h(a)=1,\ h(b)=0$，唯一解 $h(x)=(b-x)/(b-a)$；退出期望 $\mathbb E_x h(B_\tau)$ 等于 $h(x)$，因为 $h$ 仿射而上述停止过程有界，边值恰指示先达下端。
+
+真主基线 ff63f855bf6569c3b40dcddb21d04d1a1abcaceb。Part III 共四处明确留题：p.211 与 p.243 两处旧证完整回答，p.212 与 p.242 两处证明内可测性验证完整归账；按原动作计 p.211 两项、其余各一项。零新题，不新增空批次。
+
+## Le Gall（2006）全书明确练习覆盖汇总
+
+固定 248 页 PDF，教师页和作者发布的同一 SHA-256 只计一份。共 17 处明确待答位置（第一部分 8、第二部分 5、第三部分 4）：4 个新条目、11 处完整复用既有证明、2 处自足随文验证（p.212、242；不新造题行）。这些位置通常没有正式题号，按物理页追溯，未把已完成例题计入。第三部分 p.211 的两个分支是同一位置。

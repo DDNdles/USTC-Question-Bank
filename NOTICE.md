@@ -533,6 +533,15 @@ Barilari（2018-03-06）讲义覆盖延伸到第 2–3 章：p.29 矩阵方程�
 
 库内独立重述可核数学条件与证明，保留作者及来源；未核实上游再分发许可，不转存原文件、图、题面或答案。出版版日期只在出处，不标考试年。
 
+### Jean-François Le Gall：Intégration, Probabilités et Processus Aléatoires（ENS FIMFA，2006 年 9 月）
+
+[分析 IV 教师页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)所列的[参考 PDF](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf)和[作者教学页](https://www.imo.universite-paris-saclay.fr/~jean-francois.le-gall/teaching.html)给出的[讲义](https://www.imo.universite-paris-saclay.fr/~jean-francois.le-gall/IPPA2.pdf)字节相同，248页、1,451,378 B，SHA-256 5f4cf8b2b8f31dc427746300aff4aaec6592cb300635c72eef8e7e131e7bc189。[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001672.json)指向课程页面，不把此书列作科大真题。其他同题名副本不作为本批校对基线。
+
+此来源声明适用于本书各批。公开可读未证明有再分发许可；仅收独立中文数学重述、证明与原位，不转存讲义 PDF、段落、图或现成答案。2006 为讲义版年，不计考试年份。
+
+
+Jean-François Le Gall，*Intégration, Probabilités et Processus Aléatoires*（2006 年 9 月）[教师页托管版本](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf) Part II p.141、p.154 各一处留题，仅独立数学重述和推导。讲义公开可读，不等于有再分发许可；原文件、原题面、图及排版未纳入，不以本仓库代码的 MIT 许可覆盖讲义。
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

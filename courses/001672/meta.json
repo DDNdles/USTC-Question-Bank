@@ -84,6 +84,18 @@
       "count": 1,
       "rights": "third_party_notes",
       "description": "Davide Barilari 2018 Équations différentielles 第4章 p.70 一道正式留题、pp.71–72 三处正文核验；001672 课程参考。"
+    },
+    {
+      "id": "analyse4_legall_2006_part01",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "Jean-François Le Gall 2006 第一部分，8个确留原位，1个独立重述和证明，7个精确专用。"
+    },
+    {
+      "id": "analyse4_legall_2006_part02",
+      "count": 3,
+      "rights": "third_party_notes",
+      "description": "Le Gall 2006《Intégration, Probabilités et Processus Aléatoires》第二部分：物理页 97、102、113、141、154 逐位对账；3 道独立重述与证明、2 道完整复用；非考题。"
     }
   ],
   "known_notes": [
@@ -92,21 +104,21 @@
     "仅独立数学重述、推导与自画相图；不转载原始 PDF、发行方题面或教师答案文本。"
   ],
   "stats": {
-    "total": 65,
+    "total": 69,
     "quarantined": 0,
     "taxonomy_nodes": 3,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 65
+      "ai": 69
     },
     "by_type": {
-      "solve": 65
+      "solve": 69
     },
     "by_difficulty": {
       "1": 0,
       "2": 15,
-      "3": 27,
+      "3": 31,
       "4": 12,
       "5": 11
     },
@@ -123,7 +135,7 @@
     "taxonomy": "courses/001672/taxonomy.json"
   },
   "sha256": {
-    "questions": "706ec60cc654928276358accb1dba3dd6844824e669ac43c0bd4af9f86d177a3",
+    "questions": "810aeb3ffc17642fc79cad6c427ff8959621ad85a45b21015c1e84f992b6ac74",
     "taxonomy": "9e4f7c18df7f42d91c8ea8bd63d59d09ea3e735c05eb12d8c4617e0fcca6e740"
   }
 }
