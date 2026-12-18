@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35183,
-    "quarantined": 961,
+    "questions": 35141,
+    "quarantined": 983,
     "by_origin": {
-      "official": 15044,
-      "community": 3854,
-      "ai": 16285
+      "official": 15005,
+      "community": 3861,
+      "ai": 16275
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 2,
       "by_origin": {
-        "official": 363,
+        "official": 359,
         "community": 14,
-        "ai": 135
+        "ai": 139
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "be4b62c74b55ebe0d2996d06c015a0eb639ab931bf12c342d873bb7f90fc7a3b",
+        "questions": "482f904b42c07ceae8b2d9938d68dd225d34b596c576d3e9065857c8af4c40f5",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "1c0c89b8ef0814b6a27d79ba1550930234c4f8b5167a08c128d9add3fdb3642b"
+        "meta": "b3324c7dc2c3292f3cbad9428ca8aa31a8afe8de7361c9dfdcb1147246f5bcbd"
       }
     },
     {
@@ -1760,7 +1760,7 @@
       "department": "数学科学学院",
       "category": "professional",
       "total": 227,
-      "quarantined": 62,
+      "quarantined": 84,
       "by_origin": {
         "official": 17,
         "community": 0,
@@ -1786,9 +1786,9 @@
         "meta": "courses/MATH3007/meta.json"
       },
       "sha256": {
-        "questions": "10a8a2286863fbecef78454c63dda0d5a4d05bea98242d6afe7fb44960a65d8f",
+        "questions": "6d5f9b71147e3bd21aade70d81eabad016e41a329982bd91fbe019768d1e6fe7",
         "taxonomy": "8bcbb167e8a45a6cbdb0de108504d8967f876c57452ed4e03339bd136536a8c5",
-        "meta": "54b0efce2a846cb02e5596dd253e885ad82738fb243659726732652ef3584dba"
+        "meta": "fe0bb94d33ffafcc6e645e6d265773cd7efcfaa9d33b7990fbadc442ec628b28"
       }
     },
     {
@@ -1959,12 +1959,12 @@
       "name_en": "Foundations of Algebra",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 203,
+      "total": 161,
       "quarantined": 6,
       "by_origin": {
-        "official": 64,
-        "community": 0,
-        "ai": 139
+        "official": 29,
+        "community": 7,
+        "ai": 125
       },
       "exam_years": [
         2021,
@@ -1979,9 +1979,9 @@
         "meta": "courses/MATH2004/meta.json"
       },
       "sha256": {
-        "questions": "68de522d90d1d88ee1379393ff75585f2f39fc706256239acb24ba0124f3d9e6",
+        "questions": "1f3b0227c5d248dd0e2b698ce7cd9054925e356eedc7785c0bb2ea16c89b61bd",
         "taxonomy": "38068dc3fac82696081a2808016d6f3d1e3f9c543ae1a88613ca9ef31e37257d",
-        "meta": "f332beec6e3c2f7c92ff8914030732f07343c381c6c1544fed60bef96ddf839c"
+        "meta": "f25806de884e8c45f7d7e98f30e280a0ace3d325a8d72d7e61e5007ca876a0b2"
       }
     },
     {

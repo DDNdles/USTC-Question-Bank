@@ -7,25 +7,25 @@
   "category": "professional",
   "description": "中国科学技术大学《代数学基础》（课号 MATH2004）结构化题库，收录 2021–2025 年10 套期中/期末真题、2 套期中模拟及《代数学基础往年题精选》（共 13 份材料 241 题），覆盖 19 个二级知识点，其中 64 题附原卷参考解答（origin=official）、177 题由模型独立推导与证明。",
   "stats": {
-    "total": 203,
+    "total": 161,
     "quarantined": 6,
     "taxonomy_nodes": 25,
     "by_origin": {
-      "official": 64,
-      "community": 0,
-      "ai": 139
+      "official": 29,
+      "community": 7,
+      "ai": 125
     },
     "by_type": {
       "blank": 6,
-      "proof": 89,
-      "solve": 108
+      "proof": 79,
+      "solve": 76
     },
     "by_difficulty": {
       "1": 2,
-      "2": 42,
-      "3": 98,
-      "4": 54,
-      "5": 7
+      "2": 35,
+      "3": 75,
+      "4": 43,
+      "5": 6
     },
     "exam_years": [
       2021,
@@ -38,7 +38,7 @@
   "batches": [
     {
       "id": "algbase_exams",
-      "count": 203,
+      "count": 161,
       "rights": "third_party_exam",
       "description": "2021–2025 年代数学基础期中/期末真题、模拟卷与往年题精选（13 份，241 题）"
     }
@@ -52,7 +52,7 @@
     "taxonomy": "courses/MATH2004/taxonomy.json"
   },
   "sha256": {
-    "questions": "68de522d90d1d88ee1379393ff75585f2f39fc706256239acb24ba0124f3d9e6",
+    "questions": "1f3b0227c5d248dd0e2b698ce7cd9054925e356eedc7785c0bb2ea16c89b61bd",
     "taxonomy": "38068dc3fac82696081a2808016d6f3d1e3f9c543ae1a88613ca9ef31e37257d"
   }
 }
