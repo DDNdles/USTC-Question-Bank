@@ -518,6 +518,12 @@ Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler�
 
 固定提交 2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147：[根 HW6.pdf](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/HW6.pdf) 和 [2/HW6.pdf](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/2/HW6.pdf) 字节相同（SHA-256 c24876759042452bb9f5bb5daed105260ca447f7753e7409d40af7b158c53342）；[1/HW6.pdf](https://github.com/Oyyko/USTC-Computer-Architecture/blob/2e9d8f6bc223f5fedb9a8a2f95af7c3fd27bc147/1/HW6.pdf) 为另版（SHA-256 933f292d693c127124087a8299e57732d28f2bbf14895a788870a9831eaa38b8）。也西条目 `intake-CS4014-0cf32ce0b2ac8c13`。本归因覆盖根版 pp.1–2 的 I–III 与另版 p.1 的 I–II。公开学生归档未声明逐文件再分发许可；仅收独立中文重述、求解与来源指针，不转存原文件、文字、图、学生解、报告或个人内容。未标学年学期，不当正式考试。
 
+### Davide Barilari：Équations différentielles（2018-03-06），第1章
+
+[作者参考讲义 PDF](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf)，Davide Barilari，L3 Math 2017–2018，2018-03-06 版，578631 字节、72 页，SHA-256 68b64b618a02564b058d142d6837dc7acfd13d178fcadd149873e23e04dcff43。第1章位于物理／印 pp.7–26；p.27 起第2章。[Igor Kortchemski 的分析 IV 公共课程页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)在参考文献中直链该书，并可从[也西 001672 的固定课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001672.json)追溯老师页。该讲义是课程参考资料，不是中国科学技术大学期末试卷，也不是 Igor 编写的讲义。
+
+本章只记可独立改写的数学任务和新作证明，原位逐条对账；未核实上游有再分发许可，不转存原 PDF、原题措辞、原图或答案。代码库的许可证不授予对参考讲义的额外权利。本条供本章各片段共同归因。
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

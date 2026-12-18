@@ -66,6 +66,12 @@
       "count": 16,
       "rights": "third_party_notes",
       "description": "Stéphane Nonnenmacher 2024版183页讲义，15个编号及2个明确留作练习任务逐号对账；16条独立讲义记录、1组跨课复用；共同使用数据的独立题号保留各自题面。不是考试。"
+    },
+    {
+      "id": "analyse4_barilari_2018_ch01",
+      "count": 4,
+      "rights": "third_party_notes",
+      "description": "Davide Barilari《Équations différentielles》2018 年 3 月 6 日版第1章：物理页 9、13、16、21 四个原位的独立中文题解；p.14 随文验证另记。分析 IV 教师课页参考，非考题。"
     }
   ],
   "known_notes": [
@@ -74,21 +80,21 @@
     "仅独立数学重述、推导与自画相图；不转载原始 PDF、发行方题面或教师答案文本。"
   ],
   "stats": {
-    "total": 59,
+    "total": 63,
     "quarantined": 0,
     "taxonomy_nodes": 3,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 59
+      "ai": 63
     },
     "by_type": {
-      "solve": 59
+      "solve": 63
     },
     "by_difficulty": {
       "1": 0,
-      "2": 12,
-      "3": 25,
+      "2": 15,
+      "3": 26,
       "4": 11,
       "5": 11
     },
@@ -105,7 +111,7 @@
     "taxonomy": "courses/001672/taxonomy.json"
   },
   "sha256": {
-    "questions": "daa0ac3f95da8e5dc9c03f638095a6e5b23ece24b6ce3638747204d8468945b0",
+    "questions": "4af53050d6fb703f91f713d6ecc2696b053311631cae4cc0cab7eeb1ae8bbe5d",
     "taxonomy": "9e4f7c18df7f42d91c8ea8bd63d59d09ea3e735c05eb12d8c4617e0fcca6e740"
   }
 }

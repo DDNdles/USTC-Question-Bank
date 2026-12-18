@@ -147,3 +147,35 @@
 | Kortchemski 16份手写教师讲义 | 独立练习须后续逐页区分，未纳入。 |
 | CFMath 法语笔记 | 索引目录及6个正文页已读，未定位独立标号题；不将此结果外推至教师讲义。 |
 | [Nonnenmacher 课堂录像与 iPad 笔记](https://www.imo.universite-paris-saclay.fr/~stephane.nonnenmacher/enseign/USTC_2026.html) | 录像6个链接、笔记5份（索引另注明03-03笔记链接404，未收）；未按逐帧/页核，不计原题。 |
+
+### Davide Barilari《常微分方程》第1章：两个明列留题，pp.9、13
+
+[也西固定 001672 索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001672.json) 关联 [Igor Kortchemski 的科大中法班分析 IV 教师页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)；教师页 References 直链 [Davide Barilari 法文讲义](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf)。也西不是对这份 PDF 逐书许可或原卷认证。作者文件为法国 L3 数学 2017–2018 年材料，2018-03-06 版，578631 字节、72物理页，SHA-256 `68b64b618a02564b058d142d6837dc7acfd13d178fcadd149873e23e04dcff43`。这两页物理页码与印页码相同。文件公开可访问，未核实上游再分发许可，故在此只给数学条件的独立中文表达、推导以及原位，不转存原讲义、题文、图或答案。
+
+本片只覆盖第1章 §1.1 / §1.1.1 的两个未解、无编号的正式标记练习，共2个原位、2条新记录。以实际远端主库 `6b2860db742477b8fb76ee09c4551cf15e91d2f9` 的正常条目对账；未使用隔离题。
+
+| 原位 | 原目标与边界 | 覆盖 |
+|---|---|---|
+| [物理／印 p.9](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=9)，§1.1 不连续右端举例后 | 零初值的分段符号方程没有开区间经典解；保零点取值为1、方程前置负号与$t_0$/0的表述区别。 | `001672-barilari18-ch01-p09-no-solution`；时移与平方单调的右侧反证。 |
+| [物理／印 p.13](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=13)，§1.1.1 末 | 任意实初值、实立方根的存在与唯一；保接点及零/非零两种初值。 | `001672-barilari18-ch01-p13-cubic-root`；全局显式式与所有解型，旧平方根题只局部相似。 |
+
+- [物理／印 p.12](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=12) 的 (1.5) Taylor 明列 Exercice 但作者已在同页完成推导，不将它算作本片未解题。物理 pp.14、16、21 的正文留核另分账，不计入这两条。
+
+
+#### Barilari（2018-03-06）第 1 章后段：p.14、p.16、p.21
+
+[教师课程页托管讲义](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf)：Davide Barilari，*Équations différentielles*，L3 Math 2017/2018，2018-03-06 版；72 页、578631 字节，SHA-256 68b64b618a02564b058d142d6837dc7acfd13d178fcadd149873e23e04dcff43。下列页同时为 PDF 物理页与印刷页。该讲义不标校方原卷、考次或答卷，本批为 notes / third_party_notes。公开可读不是再分发许可；本片只给独立数学陈述、解及位置，不纳入 PDF、源图、法语题文、图形排版或原解。
+
+| 源位置 | 原作答目标 | 记录或处理 |
+| --- | --- | --- |
+| [p.14，§1.1.3，命题 1.7 的证明起首](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=14) | 校验一个标量 $n$ 阶方程改写为 $n$ 维一阶系统的向量场。作者已写出式子，留其验证给读者。 | 正文随文核验，以下给双向独立证明，不另计正式题。 |
+| [p.16，§1.2.1，命题 1.9 的证明末尾](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=16) | 两个开区间上的解在交叠上已一致，验证拼接后仍是解。命题在 p.15 陈述；共同初值推出交叠上一致的部分在 p.16 已证，未再设一个新问。 | 独立新增 001672-barilari18-ch01-p16-gluing。 |
+| [p.21，§1.2.4，式 (1.23) 后](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=21) | 证明指定自治场 $F(u,v)=(v,-u^3)$ 不满足 p.18 定理 1.13 的统一至多线性增长条件。 | 独立新增 001672-barilari18-ch01-p21-cubic-growth。与第 4 章的比较提示及相邻算式勘误见下，不另计正式题。 |
+
+**p.14 短证明。** 令 $n\ge1$。标量方程 $y^{(n)}=\phi(t,y,y',\ldots,y^{(n-1)})$ 在开域 $U\subset\mathbb R\times\mathbb R^n$ 上讨论。在原解的每个时刻取 $x_j=y^{(j-1)}$：当 $j<n$ 时 $x_j'=x_{j+1}$，末分量 $x_n'=\phi(t,x_1,\ldots,x_n)$，因此右端确是 $(x_2,\ldots,x_n,\phi(t,x))$。反之，若 $x$ 为此系统的 $C^1$ 解且 $(t,x(t))\in U$，令 $y=x_1$。前 $n-1$ 个方程逐次迫使 $x_j=y^{(j-1)}$；而 $x_n$ 可微使 $y\in C^n$，末方程正还原原式。初始导数 $y^{(j-1)}(t_0)$ 与 $x_j(t_0)$ 一一对应，两个问题的状态域条件也相同。若原 $\phi$ 对空间变量在所考察局部集合的 Lipschitz 常数为 $L$，位移向量前 $n-1$ 个分量由状态差的子向量构成，平方欧氏范数估计给右端常数 $\sqrt{1+L^2}$；这一估计作者已有，不另计。旧题 001101-exam-2024-m-10 的射击法使用二阶特化，并未证明任意 $n$ 的等价，本处不以它冒充完整复用。
+
+**p.21 比较及勘误。** 定理 1.13 给的是增长充分条件；本例不满足它，仍可由正能量 $E(u,v)=v^2/2+u^4/4$ 守恒和紧子水平集推出双向全局延拓。这也给第 4 章所说的 Lyapunov 式控制：能量在原点外严格正，沿流导数为零，故小初始能量使轨道留在任给的小邻域；非零初始能量不会衰减到原点，因此这里不推出渐近稳定。原页 (1.22) 的两项中第二项漏负号：由 $U'=-g$，该两项应为 $v\,g(u)-g(u)\,v$。若照 p.21 的积分估计同时控制两时间方向，应该使用 $\sqrt{2(c-c_0)}$ 的速度上界，并对位移用 $|t-t_0|\sqrt{2(c-c_0)}$；不能把正向积分的界直接沿用到负时间。以上是原例核查，不再生成新题。
+
+去重基线：真主 6b2860db742477b8fb76ee09c4551cf15e91d2f9，实读并扫描 149 个课程的 33834 条非隔离记录。001672-2023s-final-cours3 陈述局部存在唯一性，001672-2024s-final-ex3 和 001672-2023s-final-ex4a 讨论不同标量方程的最大解或有限端点；均未回答开区间重叠拼接步骤或本系统的增长反例，不作整题复用。
+
+本片 2 个显式留题（原未编号）2 条新增，另 1 个短随文核验归账；p.21 的比较/勘误不另外计入。批次与第 1 章前片合并，不单建批次。
