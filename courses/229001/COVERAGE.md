@@ -724,3 +724,27 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_c
 工作纸共同前言 [归纳题](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#PA-coloring-vertices) 是上述六号共享的1个额外目标，`229001-levin4-graph25-preview-six-colorings` 给完全图、非空完全二部图、奇偶圈、非平凡树的一般色数；两版同问，非第七个工作纸原号。
 
 本批9个正式客观原位、16个目标（合计表中15与共同归纳1）；3新记录15目标（六题合为一个记录）、1整复1目标；开放反馈另列。正文明确的课程排程Investigate、其它随文目标及Practice/Additional留后分批。
+
+## Levin 4e §2.5 Coloring：正文 Investigate 与 Practice 两版
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html)和[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=172)：正文明确的课程排程Investigation见固定PDF p.172–173（印页152–153），Practice 1–4见p.178–179（印页158–159），网页另有实际Practice 5。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)及 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述、图数据、证明和编排为改动，非代码MIT、非科大试卷，不附原图、控件或原解析。
+
+### 正文正式提问（1原位、2目标）
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [正文 Investigate：冲突课程](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#sec_coloring-4-2) | 2 | `229001-levin4-graph25-body-course-slots` | 十课15条冲突边；模型、三角下界、三组最优时段逐一给出。 |
+
+### Practice（5原号、两版39目标）
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#ww-gt-coloring-apps) | 8 | `229001-levin4-graph25-practice-01` | 网页四项依次顶点、边、顶点、顶点；PDF依次顶点、边、边、顶点。按各版真实情景解释，不假造数值输入。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#ww-gt-chromatic-number) | 10 | `229001-levin4-graph25-preview-six-colorings`、`229001-levin4-graph22-add-09`（两版整复） | 网页 $P_{15},C_6,C_5,K_{5,15},K_5$：2,2,3,2,5；PDF $P_{13},C_4,C_{13},K_{6,8},K_7$：2,2,3,2,7。前题已证完全图、完全二部图和奇偶圈的通式，路径是有边的树可交替染且至少需两色，不依赖路径下标计点还是计边。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#ww-gt-chromatic-index) | 10 | `011040-cs-2020f-final-4-1`、`011040-sakura-ch7-09`、`011040-eastwind-5-05`（两版合用整复） | 网页 $P_5,C_{14},C_9,K_{5,15},K_{14}$：2,2,3,15,13；PDF $P_{14},C_{12},C_5,K_{4,9},K_8$：2,2,3,9,7。路径相邻边交替用两色，内点度2为下界。圈按边位成为一个同长度的顶点圈，偶圈原证交替，奇圈末端两色不能闭合、第三色填最后一边，恰3；也可直接专用 `229001-levin4-graph25-preview-six-colorings` 的圈上顶点色数证明。二部图的边色数由已证的二部图度数等式得到最大度15/9；偶完全图由实际完全匹配分解给13/7色，度数给下界。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#ww-gt-chromatic-TF) | 8 | `229001-levin4-graph25-practice-04` | 网页假、真、真、假；PDF真、真、假、真。给网页度上界和奇完全图反例、纸版平面星反例，及两版共享的圈和度数证明。 |
+| [Practice 5（仅作者网页）](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#ww-gt-chromnum) | 3 | `229001-levin4-graph25-practice-05` | 三静态图按网页顺序为立方体、$K_5$、六圈加中心的轮图，色数2、5、3；逐图给着色下界。固定PDF p.179在Practice 4后结束此栏，并非漏录一个共通纸版号。 |
+
+正文随文校验另记：[六人赛示范的括号内着色要求](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#sec_coloring-5-4-2-4) 可用 `011040-eastwind-5-05`（1）：把六点标作 $\infty,0,1,2,3,4$，每轮模5取 $\infty$ 配 $r$、$r-1$ 配 $r+1$、$r-2$ 配 $r+2$（$r=0,\dots,4$），正好5轮。[Ramsey随文问题](https://discrete.openmathbooks.org/dmoi4/sec_coloring.html#sec_coloring-5-9-3)：在 $K_5$ 给一个五圈染红，余边正成另一个五圈并染蓝，两个色类无三角形；限制到四点得 $K_4$ 例。$K_6$ 任何红蓝两色必出单色三角形，由 `229001-sol-combi-05` 的六点证明完整覆盖，故最多5点。两者均不假装成另一个正式题号；开放研究提示不计数。
+
+本批6个正式原位、41目标（4新21、2组整复20）。Practice每个原号两版并列、不加倍计题号，未纳入随机题库变体。Additional留下一批。
