@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "code": "010209",
+  "name": "系统工程概论",
+  "name_en": "System Engineering",
+  "department": "自动化系",
+  "category": "professional",
+  "description": "本批收录《系统工程概论》评课社区原帖公开的 2026 春考试回忆版中题面完整的 6 道题目（5 道简答题与 1 道 12 硬币称量设计题），涵盖系统与系统工程概念、系统的结构与功能、耗散结构/协同/突变/混沌理论、系统工程方法论、系统分析要素与步骤、系统分析/优化/决策的关系以及逻辑方案设计等内容。",
+  "stats": {
+    "total": 0,
+    "quarantined": 0,
+    "taxonomy_nodes": 11,
+    "by_origin": {"official": 0, "community": 0, "ai": 0},
+    "by_type": {},
+    "by_difficulty": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0},
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_study",
+      "count": 0,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区《系统工程概论》（陈宗海）2026 春原帖公开点评文字中的考试回忆版题目；原帖附件（讲义与习题课 PDF）需登录评课社区，当前会话未登录未能下载核读"
+    }
+  ],
+  "known_notes": [
+    "xh_study：原帖附件（系统工程本科讲义、习题课 PDF）需登录评课社区下载，当前会话未登录未能下载核读；题目取自同一原帖公开的 2026 春考试回忆文字，已逐题对照原帖核对。"
+  ],
+  "files": {
+    "questions": "questions.jsonl",
+    "taxonomy": "taxonomy.json"
+  },
+  "sha256": {
+    "questions": "",
+    "taxonomy": ""
+  }
+}

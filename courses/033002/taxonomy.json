@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "course_code": "033002",
+  "nodes": [
+    {
+      "id": "k1",
+      "parent_id": null,
+      "level": 1,
+      "name": "熵与互信息基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.1",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "熵、联合熵与条件熵",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.2",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "相对熵与互信息",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.3",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "信息不等式与链式法则",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2",
+      "parent_id": null,
+      "level": 1,
+      "name": "渐近均分性与信源编码",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.1",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "渐近均分性与信源信道编码定理",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.2",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "前缀码与 Kraft 不等式",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.3",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "Huffman 编码与 Shannon 码",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3",
+      "parent_id": null,
+      "level": 1,
+      "name": "信道容量",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.1",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "离散无记忆信道容量",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.2",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "连续与带限高斯信道容量",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.3",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "马尔可夫链与熵率",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.4",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "信道组合、级联与并联",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4",
+      "parent_id": null,
+      "level": 1,
+      "name": "微分熵与高斯信道",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.1",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "微分熵、线性变换与联合高斯分布",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5",
+      "parent_id": null,
+      "level": 1,
+      "name": "率失真理论",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5.1",
+      "parent_id": "k5",
+      "level": 2,
+      "name": "离散信源率失真函数与失真变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5.2",
+      "parent_id": "k5",
+      "level": 2,
+      "name": "并联高斯信源率失真与反注水法",
+      "chapter_ref": null
+    },
+    {
+      "id": "k6",
+      "parent_id": null,
+      "level": 1,
+      "name": "信息论与信息安全",
+      "chapter_ref": null
+    },
+    {
+      "id": "k6.1",
+      "parent_id": "k6",
+      "level": 2,
+      "name": "完善保密性与 Equivocation",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -6,7 +6,7 @@
 <text x="150" y="168" font-size="13">0.1</text><text x="250" y="168" font-size="13">1</text><text x="350" y="168" font-size="13">10</text>
 <text x="20" y="195" font-size="15">相频特性</text>
 <line class="t" x1="60" y1="300" x2="520" y2="300"/><line class="t" x1="60" y1="200" x2="60" y2="330"/>
-<polyline points="60,215 150,225 250,295 360,305" fill="none" stroke="#1565c0" stroke-width="2"/>
+<polyline points="60,215 150,257 250,292 360,300" fill="none" stroke="#1565c0" stroke-width="2"/>
 <text x="15" y="225" font-size="13">0°</text><text x="15" y="310" font-size="13">-90°</text>
 <text x="150" y="325" font-size="13">0.1</text><text x="250" y="325" font-size="13">1</text><text x="350" y="325" font-size="13">10</text>
 <text x="260" y="360" font-size="14">频率 (rad/s)</text></svg>
