@@ -7,22 +7,22 @@
   "category": "common",
   "description": "中国科学技术大学《数学分析(A2)》（课号 MATH1002）结构化题库，收录 2016–2026 年 30 套期中、期末及单元测试/小测真题（含 7 份评课社区附件，共 299 题），覆盖多元微分、重积分与曲线曲面积分等 15 个二级知识点。",
   "stats": {
-    "total": 278,
+    "total": 269,
     "quarantined": 1,
     "taxonomy_nodes": 27,
     "by_origin": {
       "official": 34,
-      "community": 26,
-      "ai": 218
+      "community": 21,
+      "ai": 214
     },
     "by_type": {
-      "solve": 278
+      "solve": 269
     },
     "by_difficulty": {
       "1": 7,
-      "2": 70,
-      "3": 126,
-      "4": 69,
+      "2": 69,
+      "3": 123,
+      "4": 64,
       "5": 6
     },
     "exam_years": [
@@ -41,7 +41,7 @@
   "batches": [
     {
       "id": "maa2_exams",
-      "count": 278,
+      "count": 269,
       "rights": "third_party_exam",
       "description": "2016–2026 年 30 套期中、期末及单元测试/小测真题（含 7 份评课社区附件，299 题）"
     }
@@ -57,7 +57,7 @@
     "taxonomy": "courses/MATH1002/taxonomy.json"
   },
   "sha256": {
-    "questions": "507e849187e37f5cd9d71cf329d40e6ee2c14dc432642ddc269d096500f32302",
+    "questions": "1648d928b961b83b8a632c1376bbb13c95e5496866e3d22627a0fe1445636ce6",
     "taxonomy": "656acad64bf4b5745a2133863d64f1ecd01760dde29a0b0d6edec280269aa825"
   }
 }

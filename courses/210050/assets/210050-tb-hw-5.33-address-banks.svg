@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="895" height="435" viewBox="0 0 895 435" role="img" aria-labelledby="title">
+<title id="title">Eight banks of 1K by 8 SRAM</title>
+<rect width="895" height="435" fill="#fff"/>
+<style>text{font-family:system-ui,sans-serif;fill:#17243b}.sub{font-size:15px}.cap{font-weight:650;font-size:17px}.wire{fill:none;stroke:#3662a0;stroke-width:2}.box{fill:#f5f8ff;stroke:#55719b;stroke-width:1.4}</style>
+<text class="cap" x="26" y="29">8K x 8 SRAM bank organization</text>
+<path class="wire" d="M21 85H219 M219 85H863"/>
+<text class="sub" x="26" y="68">Shared A9:A0 and R/W</text>
+<text class="sub" x="26" y="114">A12:A11:A10</text>
+<rect class="box" x="26" y="128" width="169" height="99" rx="6"/>
+<text class="cap" x="43" y="157">74HC138</text>
+<text class="sub" x="43" y="182">E1=0, E2=0, E3=1</text>
+<text class="sub" x="43" y="206">Y0#-Y7# to CS#</text>
+<path class="wire" d="M195 183H218V345 M212 118L219 118 M219 115V345"/>
+<text class="sub" x="26" y="375"># denotes active low.</text>
+<text class="sub" x="26" y="404">Each bank: one 2114 on each nibble; unselected banks are high impedance.</text>
+<rect class="box" x="238" y="115" width="145" height="98" rx="5"/>
+<text class="cap" x="248" y="139">Bank 0: Y0#</text>
+<text class="sub" x="248" y="166">2114: D3:D0</text>
+<text class="sub" x="248" y="193">2114: D7:D4</text>
+<rect class="box" x="394" y="115" width="145" height="98" rx="5"/>
+<text class="cap" x="404" y="139">Bank 1: Y1#</text>
+<text class="sub" x="404" y="166">2114: D3:D0</text>
+<text class="sub" x="404" y="193">2114: D7:D4</text>
+<rect class="box" x="550" y="115" width="145" height="98" rx="5"/>
+<text class="cap" x="560" y="139">Bank 2: Y2#</text>
+<text class="sub" x="560" y="166">2114: D3:D0</text>
+<text class="sub" x="560" y="193">2114: D7:D4</text>
+<rect class="box" x="706" y="115" width="145" height="98" rx="5"/>
+<text class="cap" x="716" y="139">Bank 3: Y3#</text>
+<text class="sub" x="716" y="166">2114: D3:D0</text>
+<text class="sub" x="716" y="193">2114: D7:D4</text>
+<rect class="box" x="238" y="232" width="145" height="98" rx="5"/>
+<text class="cap" x="248" y="256">Bank 4: Y4#</text>
+<text class="sub" x="248" y="283">2114: D3:D0</text>
+<text class="sub" x="248" y="310">2114: D7:D4</text>
+<rect class="box" x="394" y="232" width="145" height="98" rx="5"/>
+<text class="cap" x="404" y="256">Bank 5: Y5#</text>
+<text class="sub" x="404" y="283">2114: D3:D0</text>
+<text class="sub" x="404" y="310">2114: D7:D4</text>
+<rect class="box" x="550" y="232" width="145" height="98" rx="5"/>
+<text class="cap" x="560" y="256">Bank 6: Y6#</text>
+<text class="sub" x="560" y="283">2114: D3:D0</text>
+<text class="sub" x="560" y="310">2114: D7:D4</text>
+<rect class="box" x="706" y="232" width="145" height="98" rx="5"/>
+<text class="cap" x="716" y="256">Bank 7: Y7#</text>
+<text class="sub" x="716" y="283">2114: D3:D0</text>
+<text class="sub" x="716" y="310">2114: D7:D4</text>
+<path class="wire" d="M238 352H863 M238 371H863"/>
+<text class="sub" x="250" y="348">Shared D3:D0</text>
+<text class="sub" x="680" y="367">Shared D7:D4</text>
+</svg>
