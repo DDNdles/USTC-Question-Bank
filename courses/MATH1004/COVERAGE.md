@@ -869,3 +869,109 @@ Exercises 6C 全节 #1–23，物理 pp.238–240／印 pp.224–226；物理 p.
 | #21(a–c) | p.240，Item.775；子项 776–778 | 新 `MATH1004-axler4e-6c-21` | 满射 $A=\begin{pmatrix}1&1&1\\0&2&3\end{pmatrix}$ 的核是 $\mathbb Fw$，$w=(1,-3,2)^{\mathsf T}$；求解原像并加正交于 $w$ 得 $B=\frac1{14}\begin{pmatrix}13&-5\\3&1\\-2&4\end{pmatrix}$。在原两种顺序下均实际乘算：$AB=I_2$ 与 $BA=I_3-ww^*/14$ 分别为所求投影；真旧的抽象判据不能代这两算。 |
 | #22 | p.240，Item.779 | 真旧 `MATH1009-tb-9.9.9` 的两个三积性质完整专用 | 旧实解四个 Moore–Penrose 条件专门含这两恒等式。仍按原空间分块且只假设 $\dim V$ 有限：由 #20 的 $A$ 和 $T^\dagger=A^{-1}P_R$，得 $TT^\dagger=P_R$，$T^\dagger T=P_{K^\perp}$。因为 $Tv\in R$，$TT^\dagger T=P_R T=T$；因为 $T^\dagger w\in K^\perp$，$T^\dagger TT^\dagger=P_{K^\perp}T^\dagger=T^\dagger$。$W$ 不需有限维。 |
 | #23 | p.240，Item.780 | 真旧 `MATH1009-tb-9.9.9` 的分块互逆完整专用 | 这次两空间均有限。将 $T^\dagger:W\to V$ 的核与像写为 $R^\perp,K^\perp$，其在 $(R^\perp)^\perp=R$ 到 $K^\perp$ 的双射恰是 $A^{-1}$。再作一次伪逆，便在 $K^\perp$ 上用 $A$，在 $K$ 上置零，得到 $AP_{K^\perp}=T$。也可由真旧四条件交换 $A$ 和 $A^+$ 后保持、再用唯一性推出；无须假设原映射可逆。 |
+
+# Axler 第四版 §7A 习题 #1–16 原位与覆盖
+
+固定来源：Sheldon Axler *Linear Algebra Done Right*（第四版），© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。[也西固定索引 MATH1004](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1004.json) 条目 `intake-MATH1004-e76e49416a37f96d`。上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)；仅收独立中文重述与论证，不存原扫描、题文、图或参考解。
+
+Exercises 7A 全节 #1–32，物理 pp.253–256／印 pp.239–242；物理 p.257 已是 §7B。本片段只覆盖 #1–16：**16 个正式原号、24 个题号／字母答题目标**；7 条新增记录承载 7 个原号，9 个原号完整专用（其中 #6–8 的五个目标各自在表中落实）。#17–32 另有片段。查实际主分支对象 `59e9b271e6d5d0fbfec0bfb0f4131781666de627` 的正常题；隔离条目未用。第七章的非零有限维内积空间语境从物理 p.241 起。
+
+| 原号 | 物理 / 印页与锚 | 目标 | 覆盖说明 |
+|---|---|---|---|
+| #1 | [p.253 / 239](https://linear.axler.net/LADR4e.pdf#page=253)，Item.807 | 单问 | 完整专用 `MATH3004-exam-2020f-f-07` 的真实坐标式中，加权右移的伴随按反向移位、各权重取共轭。取前 $n-1$ 个权都为 $1$，在前 $n$ 个坐标压缩到标准 $\mathbb F^n$（其余权可取非零且趋零）。在实域，同一坐标恒等式没有共轭歧义。直接验证：对 $x,y\in\mathbb F^n$，$\langle Tx,y\rangle=\sum_{j=1}^{n-1}x_j\overline{y_{j+1}}=\langle x,(y_2,\ldots,y_n,0)\rangle$，所以原 $T^*(z_1,\ldots,z_n)=(z_2,\ldots,z_n,0)$。$n=1$ 时即零算子。不搬旧题的无限维谱结论。 |
+| #2 | [p.253 / 239](https://linear.axler.net/LADR4e.pdf#page=253)，Item.808 | 单问 | 完整专用 `MATH1009-tb-9.6.6` 真证 $\ker A=\ker(A^*A)$ 及零算子判据。换成内积坐标，$\lVert Tx\rVert^2=\langle x,T^*Tx\rangle$，故 $T^*T=0$ 必有 $Tx=0$ 对所有 $x$；反向显然。对 $T^*$ 应用同式，$TT^*=0$ 当且仅当 $T^*=0$；双伴随给 $T^*=0$ 当且仅当 $T=0$，四断言全等价。此推导正确区分 $T$ 的定义域与陪域，不搬旧矩阵解的坐标维度笔误。 |
+| #3 | [p.253 / 239](https://linear.axler.net/LADR4e.pdf#page=253)，Item.809 | 单问 | 新增 `MATH1004-axler4e-7a-03`；按原号逐项作答。 |
+| #4 | [p.253 / 239](https://linear.axler.net/LADR4e.pdf#page=253)，Item.810 | 单问 | 完整专用 `MATH1009-tb-9.5.4` 真证从 $T(U)\subseteq U$ 得 $T^*(U^\perp)\subseteq U^\perp$：若 $u\in U,w\in U^\perp$，有 $\langle u,T^*w\rangle=\langle Tu,w\rangle=0$。反向若 $T^*w\in U^\perp$ 恒成立，则同一等式给 $Tu$ 垂直于每个 $w\in U^\perp$；有限维下 $(U^\perp)^\perp=U$，故 $Tu\in U$。 |
+| #5 | [p.253 / 239](https://linear.axler.net/LADR4e.pdf#page=253)，Item.811 | 单问 | 新增 `MATH1004-axler4e-7a-05`；按原号逐项作答。 |
+| #6 | [p.253 / 239](https://linear.axler.net/LADR4e.pdf#page=253)，Item.812；子项 813–814 | (a)–(b) | 完整专用 `MATH1009-tb-9.6.6` 的一般矩形核等式及其秩比较（计算见原 #7(b) 行）：若 $n=\dim V,m=\dim W$，则 $\operatorname{rank}T=\operatorname{rank}T^*$。(a) $T$ 单射当且仅当 $\operatorname{rank}T=n$，这当且仅当 $T^*:W\to V$ 的像有 $n$ 维，即 $T^*$ 满射。(b) $T$ 满射当且仅当 $\operatorname{rank}T=m$，这当且仅当 $T^*$ 的秩是其定义域维数 $m$，即 $T^*$ 单射。两向分别给出。 |
+| #7 | [p.253 / 239](https://linear.axler.net/LADR4e.pdf#page=253)，Item.815；子项 816–817 | (a)–(b) | 完整专用 `MATH1009-tb-9.6.6` 已证 $\ker(A^*A)=\ker A$，因为 $A^*Ax=0$ 蕴含 $0=\langle x,A^*Ax\rangle=\lVert Ax\rVert^2$，反向直接。因此 $\operatorname{rank}(A^*A)=\operatorname{rank} A$；又 $\operatorname{im}(A^*A)\subseteq\operatorname{im}A^*$，所以 $\operatorname{rank}A\le\operatorname{rank}A^*$。对 $A^*$ 重复，得反向不等式。取 $T$ 的单位正交坐标矩阵 $A$，即得 (b) $\dim\operatorname{im}T^*=\dim\operatorname{im}T$。由两边各自秩–零度公式，$\dim\ker T^*=\dim W-\operatorname{rank}T^*=\dim W-\dim V+\dim\ker T$，即 (a)。此推导同时适用于实矩阵。 |
+| #8 | [p.253 / 239](https://linear.axler.net/LADR4e.pdf#page=253)，Item.818 | 单问 | 完整专用 `MATH1009-tb-9.6.6` 的秩定理已经在原 #7(b) 行专用；按本问指定使用该式。给任意 $m$ 行 $n$ 列实或复矩阵 $A$，视其为标准内积空间间映射 $T:\mathbb F^n\to\mathbb F^m$；$A^*=\overline A^{\mathsf T}$ 表示 $T^*$。$A^*$ 的列就是 $A$ 各行转为列再逐项共轭。由于把关系的向量及系数一起取共轭即可双向传递非平凡线性关系，所选的行、列族线性无关性一致。于是 $A$ 的行秩等于 $A^*$ 的列秩，依 #7(b) 又是 $A$ 的列秩。未用其他行列秩定理。 |
+| #9 | [p.253 / 239](https://linear.axler.net/LADR4e.pdf#page=253)，Item.819 | 单问 | 完整专用 `MATH1009-tb-9.7.2`(2) 真证复 Hermite 乘积判据，实域同式去共轭。在同一单位正交基下直接用矩阵旧证，或由伴随的反序性质得到：$A^*=A,B^*=B$ 时 $(AB)^*=B^*A^*=BA$。故乘积 $AB$ 自伴当且仅当 $AB=BA$。 |
+| #10 | [p.253 / 239](https://linear.axler.net/LADR4e.pdf#page=253)，Item.820 | 单问 | 新增 `MATH1004-axler4e-7a-10`；按原号逐项作答。 |
+| #11 | [p.254 / 240](https://linear.axler.net/LADR4e.pdf#page=254)，Item.821；子项 822–824 | (a)–(c) | 新增 `MATH1004-axler4e-7a-11`；按原号逐项作答。 |
+| #12 | [p.254 / 240](https://linear.axler.net/LADR4e.pdf#page=254)，Item.825 | 单问 | 新增 `MATH1004-axler4e-7a-12`；按原号逐项作答。 |
+| #13 | [p.254 / 240](https://linear.axler.net/LADR4e.pdf#page=254)，Item.826；子项 827–828 | (a)–(b) | 完整专用 `MATH1009-tb-4.1.12` (1)–(3) 的真实对称／斜对称基与直和证明。选实正交单位基识别 $\mathcal L(V)$ 与实 $n$ 阶矩阵，则 $\mathcal A(T)=T^*$ 正是线性转置。转置平方恒等，旧证 $M_n=S\oplus K$ 恰将 $\mathcal A$ 写为分别在 $S,K$ 上乘 $1,-1$ 的两块。$S$ 总含非零 $I$；$K$ 仅在 $n\ge2$ 时包含 $E_{12}-E_{21}\ne0$。所以 (a) $n=1$ 的谱是 $\{1\}$，$n\ge2$ 的谱是 $\{1,-1\}$。(b) 最小首一多项式在现有各特征值必须有根，且对应根乘积已消去直和两块，因此两情形分别为 $z-1$、$z^2-1$。原章明设 $n=\dim V>0$。 |
+| #14 | [p.254 / 240](https://linear.axler.net/LADR4e.pdf#page=254)，Item.829；子项 830–831 | (a)–(b) | 新增 `MATH1004-axler4e-7a-14`；按原号逐项作答。 |
+| #15 | [p.254 / 240](https://linear.axler.net/LADR4e.pdf#page=254)，Item.832；子项 833–834 | (a)–(b) | 新增 `MATH1004-axler4e-7a-15`；按原号逐项作答。 |
+| #16 | [p.254 / 240](https://linear.axler.net/LADR4e.pdf#page=254)，Item.835；子项 836–837 | (a)–(b) | 完整专用 `MATH1009-tb-4.1.12` (1) 真实证明对称矩阵空间的线性闭包与完整基；用实正交单位基把伴随换成转置。(a) 实数 $a,b$ 下，若 $A^*=A,B^*=B$，则 $(aA+bB)^*=aA+bB$，含零且封闭。(b) 所有自伴算子的坐标矩阵是实对称矩阵，任意对角元和每对镜像非对角元中一个可自由取。旧基 $E_{ii}$ 与 $E_{ij}+E_{ji}$（$i<j$）适用，维数为 $n+n(n-1)/2=n(n+1)/2$，其中 $n=\dim V$。 |
+
+## 明确随文核验（不计正式题数）
+
+- [物理 p.248／印 p.234](https://linear.axler.net/LADR4e.pdf#page=248)，定理 7.13 证明中的极化恒等式，作者明确要求核算。在复内积空间取任意线性算子 $B$，不假设自伴；置 $Q(v)=\langle Bv,v\rangle$、$a=\langle Bu,w\rangle$、$b=\langle Bw,u\rangle$。按首槽线性，实方向差 $Q(u+w)-Q(u-w)=2(a+b)$；虚方向因 $\langle Bu,iw\rangle=-i\langle Bu,w\rangle$、$\langle iBw,u\rangle=i\langle Bw,u\rangle$，有 $Q(u+iw)-Q(u-iw)=2i(b-a)$。前差加 $i$ 倍后差即 $4a$，除以 $4$ 得到 $\langle Bu,w\rangle$，验证了全式。正式 #10 专用 $B=T-T^*$；随文核验是任意 $B$，单列不增加题数。
+- [物理 p.246／印 p.232](https://linear.axler.net/LADR4e.pdf#page=246) 明接正式 #32 的 Riesz 识别，后片段覆盖；物理 p.250 与 p.252 分别指向正式 #3、#12，不另立题。
+
+局部对照：`MATH1009-tb-9.7.2`(1) 同于 #15(a) 的可逆自伴结论，未覆盖 (b) 的正规性双向，故 #15 留一独立记录。#8 指定以 #7(b) 推导，不用已有普通行列秩方法替代。
+
+## Axler 第4版 §7A（自伴与正规算子）后段，原 #17–32
+
+原源：Sheldon Axler，*Linear Algebra Done Right*，英文第4版作者正式PDF，©2024，作者页 13 December 2026。[物理 p.254／书页240](https://linear.axler.net/LADR4e.pdf#page=254)、[物理 p.255／书页241](https://linear.axler.net/LADR4e.pdf#page=255)、[物理 p.256／书页242](https://linear.axler.net/LADR4e.pdf#page=256)；p.257 已进 §7B。固定 PDF 404 页，SHA-256 `8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2`。[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，独立中文重述与证明，未复制书页或原图；沿用本节统一署名。
+
+**口径：** 16 个正式原号、20 个字母分款细项（#20 三款，#26 与 #31 各两款，其余各一；#27 的两个等式若分列，则为 21 个目标）。6 条新题记录；其余 5 原号在这些记录中各有完整答位，另 5 原号真旧完整专用。最新真主 `299a79824d4b85c414a7a93da716a9a918bc7f16` 的 33,707 条正常题已去重。按第7章总设，向量空间非零且有限维；内积首槽线性。记号 $T^*$ 表伴随算子，$T^{\prime}$ 表代数对偶映射，两者不能当作同一复线性作用。
+
+| 原题 | 物理页及定位 | 处置 | 对应论证 |
+| --- | --- | --- | --- |
+| #17 | p.254，Item.838 | 真旧整复 `MATH1005-exam-2025f-f-01` | 该旧解实际取 Hermite 的 $I$ 作乘 $i$ 后不再自伴的反例。章设 $V\ne0$，所以 $I^*=I$，但 $(iI)^*=-iI\ne iI$。目标集合对复数乘不封闭，故不是复线性子空间；不否定其实线性结构。 |
+| #18 | p.254，Item.839 | 新 `MATH1004-axler4e-7a-18`(a) | 在正交二维块上取 $S=\operatorname{diag}(1,0)$ 与反自伴旋转 $J$，分别为自伴与反自伴，从而都正规；其和为 $A=\begin{pmatrix}1&-1\\1&0\end{pmatrix}$，实际算得 $A^*A\ne AA^*$，更高维把两者在正交余空间置零。 |
+| #19 | p.255，Item.840 | 同组完整答于 `MATH1004-axler4e-7a-18`(b) | 任意标准正交基下，$\sum_j\lVert Te_j\rVert^2=\sum_j\lVert T^*e_j\rVert^2$，二者都等于全部矩阵元素模平方和。因假设对所有向量成立，每项差非负，故全为零；将任意单位向量放入这类基中即可得全空间的等范数性，再对 $T^*T-TT^*$ 极化推出正规。正文的无限维警示不另外计目标，与 #29 特定一组基的假设严格区分。 |
+| #20(a–c) | p.255，Item.841；子项 842–844 | 真旧 `MATH3004-exam-2016f-f-02` 与 `MATH3004-hw-17`(1)(2) 完整专用 | 源先给 $P^2=P$；真旧用 $x=Px+(I-P)x$ 和自伴性证明像、核正交，从而 (a)$\Leftrightarrow$(c)。自伴自然正规。为补全 (b)$\Rightarrow$(c)，由正规得 $\lVert Pv\rVert=\lVert P^*v\rVert$，故 $\ker P=\ker P^*$，从而 $\operatorname{im}P=(\ker P^*)^\perp=(\ker P)^\perp$。幂等让 $P$ 在像上等于恒等，在核上等于零，正是到像的正交投影。反向投影自伴并正规，三条件俱全。 |
+| #21 | p.255，Item.845 | 同组完整答于 `MATH1004-axler4e-7a-27`(b) | 在 $P_8$ 上，一阶导数 $D$ 满足 $D^9=0$ 却 $D(x)=1\ne0$。任何使 $D$ 正规的内积都将迫使 $\ker D=\ker D^9=V$，矛盾。因此无论内积如何选都不能实现。 |
+| #22 | p.255，Item.846 | 真旧 `MATH1004-axler4e-5e-10` 的具体矩阵完整专用 | 取该旧题实际的旋转直和算子 $J\oplus(2)$ 于标准 $\mathbb R^3$。$J^{\mathsf T}=-J$ 且 $J^{\mathsf T}J=JJ^{\mathsf T}=I_2$，右侧标量块的两个乘积都是 $(4)$，因此整矩阵正规；第一块不等于转置，故不自伴。旧题问实谱和积，答案中的同一矩阵在此完整验两性质。 |
+| #23 | p.255，Item.847 | 新 `MATH1004-axler4e-7a-23`(a) | 正规移位保持正规性，核与伴随核相同，故若 $Tw=\mu w$ 则 $T^*w=\overline\mu w$。用伴随定义使不同特征值的两向量正交；源给 $3,4$ 和长度均为 $2$，算得平方范数 $36+64=100$，所求 $10$。 |
+| #24 | p.255，Item.848 | 新 `MATH1004-axler4e-7a-24` | 固定源横线逐个盖住系数，并不盖变量。$q(T)^*=\overline q(T^*)$ 中横线代表逐系数共轭；零化条件按取双伴随可反转，最小次数两向相等，再用首一唯一性。以代数对偶不共轭的形式代替将错失复域目标。 |
+| #25 | p.255，Item.849 | `MATH1004-axler4e-5c-14` 的真转置与 §5D #20 覆盖完整专用 | #5C14 实算对应代数对偶基中的矩阵是普通转置；#5D20 的真实账已用它完成双向对角化。此处按同一个相似桥但在标准正交基下矩阵伴随为共轭转置：若 $A=SDS^{-1}$，则 $A^*=(S^{-1})^*D^*S^*$。$D^*$ 只是逐项共轭的对角矩阵，且 $S^*$ 可逆，故伴随可对角化；对 $T^*$ 再用 $(T^*)^*=T$ 得反向。无需 $T$ 正规，也无需实域的任意多项式分裂。 |
+| #26(a)(b) | p.255，Item.850；子项 851、852 | 新 `MATH1004-axler4e-7a-26` | 真算 $T^*w=\langle w,x\rangle u$；非零情形，两个正反复合的像分别为 $\mathbb F x$、$\mathbb F u$，正规要求同像即相关。相关时把它写成 $c\lVert u\rVert^2$ 倍的一维正交投影，给任意实或复正规，以及实倍数的自伴；若一向量零则是零算子。 |
+| #27 | p.255，Item.853 | 新 `MATH1004-axler4e-7a-27`(a) | 由正规得 $\ker T=\ker T^*$，故 $\operatorname{im}T=(\ker T)^\perp$。在有限维的像空间上，$T$ 将像映到像且核零，故限制可逆。在正交分块 $\ker T\oplus\operatorname{im}T$ 上取正幂，零块和可逆块的子空间不变，两条等式完整得出。 |
+| #28 | p.255，Item.854 | 同组完整答于 `MATH1004-axler4e-7a-27`(c) | $N=T-\lambda I$ 正规；若 $(z-\lambda)^2q(z)$ 是最小多项式，则 $q(T)v\in\ker N^2=\ker N$ 对所有 $v$ 成立，故更低次数的 $(z-\lambda)q(z)$ 也消去 $T$，矛盾。此方法对实、复均成立。 |
+| #29 | p.256，Item.855 | 同组完整答于 `MATH1004-axler4e-7a-18`(c) | #18 的实际 $A$ 每个对应行、列平方范数都相等（依次为 $2,1$），因此特定标准正交基符合本题假设；但两种乘积不同，$A$ 不正规。不能用这条弱条件代 #19 的全向量条件。 |
+| #30 | p.256，Item.856 | 同组完整答于 `MATH1004-axler4e-7a-23`(b) | 零向量无须讨论；非零核向量对应特征值 $0$，所给 $(1,1,1)$ 对应特征值 $2$，用同一组已证的不同特征值正交性，得 $0=\langle(z_1,z_2,z_3),(1,1,1)\rangle=z_1+z_2+z_3$。实、复标准内积都如此。 |
+| #31(a)(b) | p.256，Item.857；子项 858、859 | 新 `MATH1004-axler4e-7a-31` | 生成函数求导仍保在同一三角多项式空间；周期端点使分部积分边界消失，故 $D^*=-D$，正规且 $D(\sin x)=\cos x\ne0$，因而非自伴。二阶算子 $T=D^2$，取伴随得 $T^*=(-D)^2=T$。两款都验证，不能将一般函数的边界项自动丢掉。 |
+| #32 | p.256，Item.860 | 真旧 `MATH1004-axler4e-3f-08`、`MATH1004-axler4e-3f-17` 的逐点对偶规则完整专用 | 旧题实给对偶泛函逐点评价以及 $T^{\prime}(\varphi)=\varphi\circ T$。在两个内积空间的 Riesz 识别下，对任意 $v\in V,w\in W$，有 $(T^{\prime}\phi_w)(v)=\phi_w(Tv)=\langle Tv,w\rangle=\langle v,T^*w\rangle=\phi_{T^*w}(v)$。对每个 $v$ 值相同，故所求泛函相同；两端的 Riesz 识别在复域都共轭线性，不能漏掉。 |
+
+# Axler 第四版 §7B 习题 #1–12 原位与覆盖
+
+固定来源：Sheldon Axler *Linear Algebra Done Right*（第四版），© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。[也西固定索引 MATH1004](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1004.json) 条目 `intake-MATH1004-e76e49416a37f96d`。上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)；仅收独立中文重述与论证，不存原扫描、题文、图或参考解。
+
+Exercises 7B 全节 #1–25，物理 pp.261–264／印 pp.247–250；物理 p.265 已起 §7C。本片段只覆盖 #1–12：**12 个正式原号，无字母子问**（若将 #6 的自伴、幂等两个结论单计，共 13 个细目标）；3 条新增记录承载 8 个原号（#1–4 与 #6 为谱后果同记录，#10/11 为两种开根的同记录），4 个原号完整专用。#13–25 另有片段。查实际主分支对象 `59e9b271e6d5d0fbfec0bfb0f4131781666de627` 的正常题；隔离条目未用。
+
+| 原号 | 物理 / 印页与锚 | 目标 | 覆盖说明 |
+|---|---|---|---|
+| #1 | [p.261 / 247](https://linear.axler.net/LADR4e.pdf#page=261)，Item.867 | 自伴与全实谱等价 | 新增 `MATH1004-axler4e-7b-01` 的原 #1 专款，完整作答。 |
+| #2 | [p.261 / 247](https://linear.axler.net/LADR4e.pdf#page=261)，Item.868 | 唯一特征值迫标量算子 | 同一新增 `MATH1004-axler4e-7b-01` 的原 #2 专款，完整作答。 |
+| #3 | [p.261 / 247](https://linear.axler.net/LADR4e.pdf#page=261)，Item.869 | 谱含于 0、1 与投影等价 | 同一新增 `MATH1004-axler4e-7b-01` 的原 #3 专款，完整作答。 |
+| #4 | [p.261 / 247](https://linear.axler.net/LADR4e.pdf#page=261)，Item.870 | 反自伴与纯虚谱等价 | 同一新增 `MATH1004-axler4e-7b-01` 的原 #4 专款，完整作答。 |
+| #5 | [p.262 / 248](https://linear.axler.net/LADR4e.pdf#page=262)，Item.871 | 普通可对角不推出正规 | 完整专用 `MATH1004-axler4e-5d-17` 的实际解给出幂等因而可对角化的 $E_{ii}+E_{ij}$。在原 $\mathbb C^3$ 标准单位正交基取 $A=E_{11}+E_{12}$，旧证的像／核直和给可对角化，而 $AA^*=\operatorname{diag}(2,0,0)$，$A^*A$ 左上 $2$ 阶块为全 $1$、其余为 $0$，两者不等，故不正规。不是仅用普通可对角化就暗称有正交单位基。 |
+| #6 | [p.262 / 248](https://linear.axler.net/LADR4e.pdf#page=262)，Item.872 | 高次幂恒等推出自伴、幂等 | 同一新增 `MATH1004-axler4e-7b-01` 的原 #6 专款，完整作答。 |
+| #7 | [p.262 / 248](https://linear.axler.net/LADR4e.pdf#page=262)，Item.873 | 同高次幂、非幂等反例 | 完整专用 `MATH1004-axler4e-5d-17` 实际证明 $E_{ij}^2=0$（$i\ne j$），亦可参照 `MATH1004-exam-2021s-f-05` 的非零二阶幂零反例机制。在 $\mathbb C^2$ 取 $N=E_{12}$；$N\ne0$ 且 $N^2=0$，故高于一次的所有幂都为零，特别是 $N^9=N^8$，但 $N^2\ne N$。原题未要求 $N^2$ 非零或规定空间维数。 |
+| #8 | [p.262 / 248](https://linear.axler.net/LADR4e.pdf#page=262)，Item.874 | 共同特征向量的正规性判据 | 新增 `MATH1004-axler4e-7b-08` 的原 #8 专款，完整作答。 |
+| #9 | [p.262 / 248](https://linear.axler.net/LADR4e.pdf#page=262)，Item.875 | 伴随为其多项式的正规性判据 | 完整专用 `MATH1010-exam-2023f-f-12` 的真实双向证明在复酉特征基上给 $A^*=\operatorname{diag}(\overline{\lambda_j})$ 并对各互异特征值插值。直接保留该复数步骤：正规 $T$ 有酉特征基，对其互异特征值选取 $p\in\mathcal P(\mathbb C)$ 满足 $p(\lambda)=\overline\lambda$（例如 Lagrange 插值）；比较每个基向量，得 $p(T)=T^*$。这里不需旧题额外的实系数论证。反向若 $T^*=p(T)$，则 $Tp(T)=p(T)T$，从而 $TT^*=T^*T$。 |
+| #10 | [p.262 / 248](https://linear.axler.net/LADR4e.pdf#page=262)，Item.876 | 复正规算子的平方根 | 新增 `MATH1004-axler4e-7b-10` 的原 #10 专款，完整作答。 |
+| #11 | [p.262 / 248](https://linear.axler.net/LADR4e.pdf#page=262)，Item.877 | 实或复自伴算子的立方根 | 同一新增 `MATH1004-axler4e-7b-10` 的原 #11 专款，完整作答。 |
+| #12 | [p.262 / 248](https://linear.axler.net/LADR4e.pdf#page=262)，Item.878 | 交换性传到伴随 | 完整专用 `MATH1010-exam-2023f-f-12` 的复酉谱基与共轭值插值已按原 #9 专用：有限维正规 $T$ 有复多项式 $p$ 使 $T^*=p(T)$。若 $ST=TS$，归纳有 $ST^k=T^kS$（基 $k=0$、从 $k$ 到 $k+1$ 把一个 $T$ 交换过去）；线性合并各幂得 $Sp(T)=p(T)S$，故 $ST^*=T^*S$。这完整推出本题的有限维结论，不延伸解释为以同法证明无限维 Fuglede 定理。 |
+
+## 随文明确核验（不计正式题数）
+
+- [物理 p.261／印 p.247](https://linear.axler.net/LADR4e.pdf#page=261)，例 7.33。原算子为 $T(w,z)=(2w-3z,3w+2z)$，待核向量为 $e_+=(i,1)/\sqrt2$、$e_-=(-i,1)/\sqrt2$。两个平方范数都是 $(1+1)/2=1$，交叉内积为 $(i\overline{-i}+1)/2=(i^2+1)/2=0$；在 $\mathbb C^2$ 因而组成单位正交基。逐项代入：$T(i,1)=(2i-3,3i+2)=(2+3i)(i,1)$，$T(-i,1)=(-2i-3,-3i+2)=(2-3i)(-i,1)$。归一化不改变特征值，所以在原指定顺序下矩阵为 $\operatorname{diag}(2+3i,\,2-3i)$。这项逐向量计算是随文核验，不再计为正式题。
+
+相关但非全同：`MATH1005-exam-2020f-m-05` 给实可逆矩阵的立方根（用 Jordan 链），而 #11 包括奇异自伴算子并直接按实谱（也允许复内积的自伴算子）；`MATH1004-exam-2021s-f-04` 反驳任意复矩阵都有平方根，不覆盖 #10 对正规算子的正向构造。
+
+## Axler 第4版 §7B（谱定理）后段，原 #13–25
+
+原源：Sheldon Axler，*Linear Algebra Done Right*，英文第4版作者正式PDF，©2024，作者页 13 December 2026。[物理 p.262／书页248](https://linear.axler.net/LADR4e.pdf#page=262)、[物理 p.263／书页249](https://linear.axler.net/LADR4e.pdf#page=263)、[物理 p.264／书页250](https://linear.axler.net/LADR4e.pdf#page=264)；p.265 转入 §7C，#25 是本节末号。固定 PDF 404 页，SHA-256 `8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2`。[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，独立中文重述与独立证明，未复制书页或原图；沿用本节统一署名。
+
+**口径：** 13 个原号、19 个正式小项（#19 三款、#20 四款、#24 两款，其余各一）。5 条新记录，3 原号在同组内完整合答，5 原号由真实旧证明完整专用；#13 账包含作者指定的 Schur 推法，不作额外新号。以真主 `299a79824d4b85c414a7a93da716a9a918bc7f16` 逐类查重，再核最新真主 `59e9b271e6d5d0fbfec0bfb0f4131781666de627` 的新增 §6B/§6C（今共 33,728 条正常题）；可复用的 §6B #20 已在该主线上，新增题中未见本节的完全相同问。
+
+| 原题 | 物理页及定位 | 处置 | 对应论证 |
+| --- | --- | --- | --- |
+| #13 | p.262，Item.879 | 真旧 `MATH1004-axler4e-5e-09`(b) 与 §6B #20 的共同标准正交 Schur 证明完整专用 | 按源指定取 $\mathcal E=\{T,T^*\}$；正规性保证两者交换。旧 #5E9 给前缀全族不变的共同上三角基，对它按顺序 Gram–Schmidt 保存各前缀张成，得到 §6B #20 已证的共同标准正交上三角基。此时 $A$ 与 $A^*$ 都上三角；$A^*$ 上三角意味着 $A$ 下三角，故 $A$ 对角。全程不调用复谱定理，正是原要求的替代证明。 |
+| #14 | p.262，Item.880 | 新 `MATH1004-axler4e-7b-14`(a) | 实自伴时，实谱定理给标准正交特征基。逐项比较坐标得每个特征空间只由该特征值的基向量张成，所以不同特征空间正交且直和为全空间。反方向在各块中各取标准正交基、合并；在实标准正交基下实对角矩阵自伴。 |
+| #15 | p.262，Item.881 | 同组完整答于 `MATH1004-axler4e-7b-14`(b) | 复正规时用复谱定理，得到同样的不同特征空间正交及直和；反向合并各块基得复对角矩阵，它与逐项共轭的对角矩阵交换，故正规。只说不同特征值所属向量正交，不说同一特征空间中所有向量都彼此正交。 |
+| #16 | p.262，Item.882 | 新 `MATH1004-axler4e-7b-16`(a) | 复域双向：必要性由同一正交基上的对角矩阵；充分性按空间维数归纳，取非标量成员的各正交特征空间，其余成员因交换都保持各块，所有伴随也分块，限制正规且彼此交换，逐块归纳。覆盖空族及可无限族。 |
+| #17 | p.263，Item.883 | 同组完整答于 `MATH1004-axler4e-7b-16`(b) | 对实自伴族在实域执行同一归纳：实自伴谱定理给出实的特征空间正交分解，限制保持自伴，最后合并的是实标准正交基。真旧 `MATH1009-exam-2023f-f-14` 只给两个实对称矩阵的正向构造，不以此直接替换任意族的双向结论。 |
+| #18 | p.263，Item.884 | 真旧 `MATH1004-axler4e-5e-10` 的旋转块完整专用 | 取该旧题真实旋转块 $J(x,y)=(-y,x)$ 于实内积空间 $\mathbb R^2$，它满足 $J^2=-I$。令 $b=0,c=1$，则 $b^2=0<4c$ 而 $J^2+bJ+cI=0$ 不可逆，给删除 7.26 自伴假设的反例。 |
+| #19(a–c) | p.263，Item.885；子项 886–888 | 新 `MATH1004-axler4e-7b-19`(a) | 对 $v\in U^\perp,u\in U$，因 $T=T^*$ 且 $Tu\in U$，有 $\langle Tv,u\rangle=\langle v,Tu\rangle=0$，故 $U^\perp$ 不变。现 $U$ 与 $U^\perp$ 均由 $T$ 保持，把原自伴等式分别限制到两块内，正是两个限制自伴所需的等式。单证正交补保持，并未覆盖另外两款。 |
+| #20(a–d) | p.263，Item.889；子项 890–893 | 同组完整答于 `MATH1004-axler4e-7b-19`(b) | 以 $U\oplus U^\perp$ 的标准正交基写 $T=\begin{pmatrix}A&B\\0&C\end{pmatrix}$，正规性比较左上块得 $A^*A=AA^*+BB^*$，取迹则 $\operatorname{tr}(BB^*)=0$，故 $B=0$。两块对 $T,T^*$ 都不变；$A^*$ 同时是限制的伴随和伴随的限制。然后两对角块分别满足正规性等式。没有用复谱定理来证明这一可反推谱定理的题。 |
+| #21 | p.263，Item.894 | 真旧 §5A #30 的多项式作用证明与谱基完整专用 | 取自伴算子的标准正交特征基。对任一基向量 $v$，有 $T^jv=\mu^jv$，所以 $(T^2-5T+6I)v=(\mu-2)(\mu-3)v=0$，因为 $\mu$ 是 $2$ 或 $3$。既然逐基消去，算子为零；同一证明适用于实域和复域，不靠复最小多项式分裂来替实域论证。 |
+| #22 | p.263，Item.895 | 真旧 `MATH1004-axler4e-5d-11` 平移完整专用 | 真旧实际矩阵为 $J_2(6)\oplus(7)$，减 $4I$ 便为 $J_2(2)\oplus(3)$，上三角故其谱恰为 $2,3$。写二阶块 $2I+N$，$N\ne0,N^2=0$；则 $(T-2I)(T-3I)$ 的这块为 $N(N-I)=-N\ne0$，故原多项式作用非零。不仅断言不可对角化。 |
+| #23 | p.263，Item.896 | 新 `MATH1004-axler4e-7b-23` | 在自伴的标准正交特征基下写单位向量 $v=\sum_i a_i e_i$。残差平方为 $\sum_i\lvert a_i\rvert^2\lvert\mu_i-\lambda\rvert^2$，权重和为 $1$。若每个谱距离至少 $\epsilon$，则残差平方至少 $\epsilon^2$，与严格假设矛盾。复域中的给定 $\lambda$ 不要求实。 |
+| #24(a)(b) | p.264，Item.897；子项 898、899 | 新 `MATH1004-axler4e-7b-24` | 可对角化时选特征基；实对角等于转置，复对角和共轭转置交换。反向原 $U$ 不预设内积，故主动以题给基定义坐标内积，使之成为标准正交基，把矩阵条件分别转成实自伴、复正规，再由各自谱定理得特征基。与 #14/15 已预先有内积的命题不同。 |
+| #25 | p.264，Item.900 | 真旧 `MATH1009-tb-9.9.9` 的取逆块结构完整专用 | 真实旧解对非零块取逆，对零块置零。按题给标准正交特征基，零特征值项张成 $K=\ker T$，其余项张成 $\operatorname{im}T=K^\perp$；按同一伪逆分块，前一块置零，后一块用原限制的逆，因此 $T^\dagger e_k=0$ 或 $\lambda_k^{-1}e_k$，依 $\lambda_k=0$ 或非零决定。复特征值也取普通倒数，不取其共轭的倒数。 |
