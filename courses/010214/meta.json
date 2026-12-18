@@ -8,12 +8,12 @@
   "description": "中国科学技术大学《计算机控制》（课号 010214）结构化题库，收录 2001–2025 学年22 套期末真题（305 题）与李嗣福《计算机控制》教材课后习题解答（89 题）共 394 题，其中 76 题附教材解答手册参考解答（origin=official）、318 题由模型依据李嗣福教材规范独立求解并经数值仿真验算，26 道含图题附 20 幅精裁灰度 WebP 配图。",
   "stats": {
     "total": 394,
-    "quarantined": 10,
+    "quarantined": 26,
     "taxonomy_nodes": 32,
     "by_origin": {
-      "official": 76,
+      "official": 68,
       "community": 0,
-      "ai": 318
+      "ai": 326
     },
     "by_type": {
       "blank": 8,
@@ -74,7 +74,7 @@
     "taxonomy": "courses/010214/taxonomy.json"
   },
   "sha256": {
-    "questions": "26a121b2ac489774744aca09917c59e90818ee659e2e5a0825c61864a74e7241",
+    "questions": "ca7924622bd3de0b5f52b245fe29d59d6ddcd0ca6ca47228b6720a91f1492c40",
     "taxonomy": "936a0d3a0486b08ef551cba4d0239747704ccfb5aa530110b57e640c914eb612"
   }
 }
