@@ -7,23 +7,23 @@
   "category": "professional",
   "description": "中国科学技术大学《计算机体系结构》课程资料题库：2019 夏季 Lab1 的 15 道 RV32I 流水线设计短问，及 Lab3–5 的 7 组可独立作答的缓存、分支预测、动态调度和一致性题。Lab2、个人验收/实验报告及依赖未附仿真配置的结果逐项在覆盖账说明，均非试卷。 另收录2020春原印旧码011135的10道期末题，题意与证明独立表达。 另对账2016春闭卷的9道原题，新增8条、1组完全复用。 2019 春社区整理版对账10个原号，新增9条、1组完整复用；不是经校方认证的卷面或标答。 2023 春作业归档 HW01–02 的六组题已独立解答。",
   "stats": {
-    "total": 55,
+    "total": 63,
     "quarantined": 0,
     "taxonomy_nodes": 19,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 55
+      "ai": 63
     },
     "by_type": {
-      "solve": 55
+      "solve": 63
     },
     "by_difficulty": {
       "1": 0,
       "2": 16,
-      "3": 31,
-      "4": 8,
-      "5": 0
+      "3": 36,
+      "4": 10,
+      "5": 1
     },
     "exam_years": [
       2016,
@@ -86,6 +86,24 @@
       "count": 3,
       "rights": "third_party_notes",
       "description": "2023 春 CS4014 学生课程归档 HW02 原三组：五级时序、静态多功能流水及控制/数据停顿。独立重述、原位全核，不转载原图和答案。"
+    },
+    {
+      "id": "ca2023s_hw03",
+      "count": 3,
+      "rights": "third_party_notes",
+      "description": "2023 春 CS4014 HW03：原三组全核，缓存、DRAM 功耗、分层存储；独立重述与推导。"
+    },
+    {
+      "id": "ca2023s_hw04",
+      "count": 4,
+      "rights": "third_party_notes",
+      "description": "2023 春 CS4014 HW04：原四组全核，循环展开、动态调度和分支预测；独立重述与推导。"
+    },
+    {
+      "id": "ca2023s_hw05",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "2023 春 CS4014 HW05：原两组全核；新增一题，另一题完整复用 2020 春期末旧解。"
     }
   ],
   "known_notes": [
@@ -98,7 +116,7 @@
     "taxonomy": "courses/CS4014/taxonomy.json"
   },
   "sha256": {
-    "questions": "1ffac84bcb9081100aa8e4fc20133abab3097fac0db3b0e5b64d7c1c6fab5133",
+    "questions": "f7a55ea1a419e55d7de502762cccb79d818ef9260ddd3abd6e51b0325ff9b899",
     "taxonomy": "bdb139a34929069383dd2f165c5c533a259a925e71e64becaa5a10cd71cd1bb0"
   }
 }
