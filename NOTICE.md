@@ -426,6 +426,18 @@ Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler�
 
 沿用 MATH1004/ladr4e_ch07 与上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。只收独立的中文改写和证明，保留作者署名、源链接和改写标记，限非商业；不转存教材原文件、题文、插图或答案，仓库代码许可不替代教材许可。
 
+### Sheldon Axler：Linear Algebra Done Right（第四版），第七章 §7C
+
+Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。Exercises 7C 正式 #1–25 位于印 pp.255–257／物理 pp.269–271；物理 pp.265、266、268 四处共五个随文核算不计为原号。本条归因适用于全 §7C 前后片段。
+
+沿用 MATH1004/ladr4e_ch07 与上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。只收独立的中文改写和证明，保留作者署名、源链接和改写标记，限非商业；不转存教材原文件、题文、插图或答案，仓库代码许可不替代教材许可。
+
+### Sheldon Axler：Linear Algebra Done Right（第四版），第七章 §7D
+
+Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。Exercises 7D 正式 #1–20 位于印 pp.268–269／物理 pp.282–283；物理 p.279 例 7.60 的 QR 数值核验另列，不计正式原号。本条共同适用于 §7D 前后两片段。
+
+沿用 MATH1004/ladr4e_ch07 与上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。只收独立的中文改写和证明，保留作者署名、源链接和改写标记，限非商业；不转存教材原文件、题文、插图或答案，仓库代码许可不替代教材许可。
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:
