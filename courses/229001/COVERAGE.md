@@ -1563,3 +1563,40 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_s
 - #7 同批前段整复 `229001-levin4-seq45-practice-fibonacci-sum-order`：P7 的实际解专门给保留 $F_0$ 的归纳：$Q(0)$ 是 $F_0=F_2-1=0$；对任意 $k\ge0$，在 $Q(k)$ 两边加 $F_{k+1}$，用递推合并 $F_{k+2}+F_{k+1}-1=F_{k+3}-1$ 即 $Q(k+1)$。严格保留指定归纳；既有 §4.1 Additional 2 的望远镜证不属于整复。
 - #10 既有整复 `229001-hw5-12`：真实旧解第一式与 $j^2=2\binom j2+\binom j1$ 合用，得 $\sum_{j=1}^n j^2=2\binom{n+1}3+\binom{n+1}2=n(n+1)(2n+1)/6$。原文只说证明；也可按本节归纳，$n=0$ 为空和，且 $\frac{k(k+1)(2k+1)}6+(k+1)^2=\frac{(k+1)(k+2)(2k+3)}6$。
 - #25 题内指回[§1.3 Additional #10](https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html#exercises-logic-rules-11)，后者是两个箭头的有效推论；本题的任意长归纳独立保留。以上不冒称已涵盖早段源原位。
+
+## Levin 4e §4.6 Strong Induction：预习、随文、阅读和 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=397) p.397–402（印页377–382）。开篇 p.397；随文两项归纳的单独核查 p.398；Worksheet p.398–399；Reading p.401；Practice p.401–402。纸网页一致，排序是呈现差异，不是另一套数学题。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。只保独立中文重述、几何描述、推导与勘误，未复制原图、控件、作者脚本或原答案文字；非代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#subsec-going-farther-back-2) | 1 | `229001-levin4-seq46-preview-square-dissection` | 若切出严格较小正方形，则4或任何 $n\ge6$。证2、3、5不可行；不切才有1。先给6/7/8的独立构造，再从 $n-3$ 的归纳假设把一块改成4块，得题末 Additional 8 所要求的同一强归纳方法。 |
+| [随文核查（Example 4.6.2 后）](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#subsec-going-farther-back-4-2-2) | 1 | `229001-levin4-seq46-body-order-two-base-gap` | 作者明确问两项归纳是否有效；同两版的实际 $k\ge2$ 漏掉 $a_2$，应改为 $k\ge1$，或补 $a_2=4$。旧 `MATH1009-tb-2.8.2` 只同递推系数，初值、下标和指定任务不同，不能当成这里完整证明；已解例不另计。 |
+| [Preview Worksheet](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#pa-strong-indcution-1) | 16 | `229001-levin4-seq46-preview-practice-chocolate-breaks` | (a) 2；(b) 3,1,3；(c) 5,2,5,1,3,5；(d) $n-1$；(e) $a-1,b-1,1+(a-1)+(b-1),n,n-1$。组合成同一强归纳，以 $P(1)$ 为起点，保两种拆法及对任意拆法的含义。原锚的 indcution 拼写故保。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#rq-seq-strong-induction-tf) | 1 | `229001-levin4-seq46-reading-practice-strong-induction-rule` | 假；强归纳从域内的既往命题推下一项，不反向。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#rq-seq-strong-induction-compare) | 4 | `229001-levin4-seq46-reading-practice-strong-induction-rule` | 网页实际键仅 A/D，纸本列同一四条。按字面“可改写”为等价命题，B也真：令 $Q(k)=\bigwedge_{j=m}^kP(j)$，在 $Q$ 上用普通归纳即得；强的是局部假设，不是原则的证明力。C假。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#rq-seq-strong-induction-q) | 0 | `229001-levin4-seq46-reading-open-question`（开放） | 给一个步长为3为何需覆盖三余类的参考提问；无唯一答案，不代写真实个人感受。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#mc-strong-induction-step) | 5 | `229001-levin4-seq46-reading-practice-strong-induction-rule` | 固定印本/网页 A/B，两种同义正向陈述；C/D逆，E只限至少一个 $k$ 且小下标可能不在定义域。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#parsons-strong-induction-chocolate) | 8 | `229001-levin4-seq46-preview-practice-chocolate-breaks` | 一维巧克力八个原卡全用，印本排序 5,3,1,4,6,8,7,2。固定网站给同一套逻辑步骤，没有另一数学变体。初始一掰不受位置限制，两子条均使用强归纳假设。 |
+
+正文[强归纳模板](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#sec_seq-strong-induction-6-8) 基例为 $P(0)$，末句写 $n>0$ 只是漏列已证的0；完整范围为 $n\ge0$。正文[矩形巧克力命题](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#prop-chocolate) 文本从2起，但分支可能取到1；明确用 $P(1)$（一格不需掰）补上，已随 Worksheet/Practice 2 同解记入，不复制有解例。正文[称谓段](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#sec_seq-strong-induction-6-15) 所谓“强”应读为局部归纳假设较强，与 Reading 2 的原理等价不冲突。
+其余已解例、比喻叙述和同一控件的嵌套子题均不再立原位；正式 [Additional Exercises 1–8](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#exercises_seq-strong-induction) 另批，其中8的构造与归纳证明可以精确引用但其原位只在末段登记。
+7客观原位36目标：调查1、随文1、Worksheet 16、Reading 5、Practice 13。含4条新数学记录和1条单列开放参考，共新增5条；不以旧相似题代掉原位。
+
+#### Levin 4e §4.6 Strong Induction：Additional Exercises
+
+- [作者页](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#exercises_seq-strong-induction)与[固定作者 PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)末栏同8题，题序、数据相同。固定 PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，物理402–404页（印382–384页）。正式网页有额外提示，例如第4题可进一步选不相邻的下标，不增加正式题位。教材经[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)定位，依[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)沿用 CC BY-NC-SA 4.0，与代码 MIT 隔离。仅独立中文重述和解答，未复制图片及排版。
+- 8个原号、10个末级问位（第7题3小款，其余每题1个）；11个独立作答目标（第7题分三款及正文对角平方和，其余各1）。7条新增覆盖10目标；第8题整复同批前段的实际强归纳，覆盖另1目标。
+
+| 原号 | 作者锚 / 固定 PDF 物理页 | 目标数 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 1 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#exercises_seq-strong-induction-2) / 402 | 1 | 新增：`229001-levin4-seq46-add-01`；三基与 n−3 的强归纳；§4.5旧解是三连联合命题的普通归纳，方法分列。 |
+| 2 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#exercises_seq-strong-induction-3) / 402 | 1 | 新增：`229001-levin4-seq46-add-02`；切开任意对角线并对两较小顶点数使用强假设；与§4.5的普通一阶剪角论证区分。 |
+| 3 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#exercises_seq-strong-induction-4) / 402 | 1 | 新增：`229001-levin4-seq46-add-03`；选最大2幂，余数用更小的互异幂。 |
+| 4 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#exercises_seq-strong-induction-5) / 403 | 1 | 新增：`229001-levin4-seq46-add-04`；处理0和重复的1，最大斐波那契项配较小余数；不相邻是提示加强。 |
+| 5 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#exercises_seq-strong-induction-6) / 403 | 1 | 新增：`229001-levin4-seq46-add-05`；两树各用一个顶点副本，边无增减；不借旧的树边数定理或删叶法。 |
+| 6 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#exercises_seq-strong-induction-7) / 403 | 1 | 新增：`229001-levin4-seq46-add-06`；非零实数的倒数幂和，二阶整系数递推。 |
+| 7 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#exercises_seq-strong-induction-8) / 403 | 4 | 新增：`229001-levin4-seq46-add-07`；固定第一指标为0作普通归纳、固定第二指标作强归纳、量词与实例解释，并在对角取平方和。 |
+| 8 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html#exercises_seq-strong-induction-9) / 403–404 | 1 | 同批前段整复：`229001-levin4-seq46-preview-square-dissection`；示例与完整强归纳见下。 |
+
+- #8 整复 `229001-levin4-seq46-preview-square-dissection`：印版和官方网页均示意六块。文字构造是把 $3\times3$ 网格的一处角上 $2\times2$ 合成一块，剩下五个单位正方形，共6；可用沿较大块边界的两条局部横竖切线分出长条再细分，不穿过大块。7由四等分整张后再四等分其中一块，8由 $4\times4$ 网格中角上的 $3\times3$ 合成一块并保留七个单位格。对任给 $n\ge9$，假设6至 $n-1$ 均已可分；取 $n-3$ 的布局，将其中一块沿平行于边的中线四等分，块数恰加3而仍为允许的分割。这是所指定的强归纳，不仅是几何例子；原图未转载。
