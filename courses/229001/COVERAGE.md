@@ -1756,3 +1756,43 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_s
 - #25 整复专用：既有实际握手归纳解已给无人时0次；增添第 $n+1$ 人只会与已有 $n$ 人各新增一次，且没有其它新增握手。因此完整递推是 $f(0)=0,\ f(n+1)=f(n)+n$（$n\ge0$），不是仅复用闭式。
 - #29 整复专用：既有实际 -08 已分双向证明 $f(A\cup B)=f(A)\cup f(B)$ 对所有函数恒真：原像见证属于至少一集合等价于输出属于那一侧的像。-07 已证 $f(A\cap B)\subseteq f(A)\cap f(B)$ 并有严格例：在 $\{0,1\}$ 上取常值0及 $A=\{0\},B=\{1\}$，左空而右为 $\{0\}$。取恒等映射或 $A=B$ 又相等，故交集的等号是有时成立而非总成立。
 - #30 整复专用：原像的并与交两个等式都恒成立。旧 -11 逐元素证 $x$ 属于原像的并恰为 $f(x)\in A$ 或 $f(x)\in B$；旧 -10 同证交等价于 $f(x)\in A$ 且 $f(x)\in B$。这些分别是并与交右端的成员条件，因而原等式左右两集合相同，不需 $f$ 可逆。
+
+## Levin 4e 第6章章首及 §6.1 Generating Functions：随文核查
+
+§5.2 作者页两个 Next 均指向[第6章入口](https://discrete.openmathbooks.org/dmoi4/ch_additionalTopics.html)，该入口只有导航（直接列6.1和6.2），与[固定PDF p.441](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=441) 相符，无章首活动。§6.1 [作者网页](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html)、[固定版 p.441–449](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=441) 在 Exercises 前没有独立 Preview、Worksheet、Reading、Practice 或开放问题。唯一明确让读者自行核验的是[构造生成函数中的随文提示](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#sec_addtops-genfun-4-14)（p.444/印页424）；[Exercises 1–16](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun) 始于p.449、止于p.451，另批。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 对应 openbook-229001-levin-dmoi4，PDF 2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；独立中文改写及解答，不复制原图、作者控件或题解文案，非代码MIT。
+
+| 原位 | 客观目标 | 对账 |
+| --- | ---: | --- |
+| [逐项相加的随文核查](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#sec_addtops-genfun-4-14) | 1 | `229001-levin4-gen61-body-parity-generating-functions`。两版均通过括注要求读者自行核验，作者给结果但未展示通分或比系数。用 $1-x^2=(1-x)(1+x)$ 在形式级数中通分约分，并用偶、奇次数互补再次检查，均得 $1/(1-x)$；解析理解取 $\lvert x\rvert<1$。旧 `229001-hw5-12` 有一般有限几何和，未核此无限偶奇互补。 |
+
+正文六个 Example 均已有解；平移、微分、作差和卷积的问句随叙述立即作答，不当独立题。这里是一个明确的随文核查、不是正式 Exercises 题号，保留1原位1客观目标和1条数学记录。
+
+#### Levin 4e §6.1 Generating Functions：Exercises
+
+- [作者网页](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun)与[固定作者 PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)的末栏均为 **Exercises**，同16原号、同条件、同题序。固定 PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，物理449–451页（印429–431）。#3三法跨449–450页；#16全在451页。经[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)定位；独立中文重述和解答沿用[作者许可](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) CC BY-NC-SA 4.0，与代码 MIT 隔离。这里不包含正文中的已解例或已另录的随文核验。
+- 16原号、36显式问位/目标，无须分开作答的数值版本。细看第16题(2)原问同一小款要求“差序列”和“独立生成函数”两项，故实际答37个细槽。13条新增覆盖33目标/34细槽，另3个原位整复对应3目标/3细槽，其中 #7 是同一末段明确证出的两条结果的直接专用。
+- 下标0是生成函数常数项。#3主答按正三角数从1、3、6开始，另说明从三角数0开始如何改。#6从 $F_0$ 起，而 #13 已明确给从 $F_1$ 作常数项的级数；不可静默混用。#16普通相邻差从 $5-3=2$ 起。
+
+| 原号 | 作者锚 / 固定 PDF 物理页 | 显式问位 / 细槽 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 1 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-1) / 449 | 7/7 | 新增：`229001-levin4-gen61-exercise-01`；缩放、平移和间插零的生成函数。 |
+| 2 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-2) / 449 | 5/5 | 新增：`229001-levin4-gen61-exercise-02`；从普通生成函数提取零起系数。 |
+| 3 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-3) / 449–450 | 3/3 | 新增：`229001-levin4-gen61-exercise-03`；求导、差分和柯西积三种严格方法。 |
+| 4 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-4) / 450 | 1/1 | 新增：`229001-levin4-gen61-exercise-04`；前向差分和常数项。 |
+| 5 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-5) / 450 | 1/1 | 新增：`229001-levin4-gen61-exercise-05`；递推移项与保留两个初始系数。 |
+| 6 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-6) / 450 | 1/1 | 新增：`229001-levin4-gen61-exercise-06`；斐波那契普通生成函数的两个起点。 |
+| 7 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-7) / 450 | 1/1 | 同批精确专用：`229001-levin4-gen61-exercise-03`、`229001-levin4-gen61-exercise-06`；完整证见下。 |
+| 8 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-8) / 450 | 1/1 | 新增：`229001-levin4-gen61-exercise-08`；两个几何序列的线性组合。 |
+| 9 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-9) / 450 | 1/1 | 新增：`229001-levin4-gen61-exercise-09`；合并级数、提取系数与常数项。 |
+| 10 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-10) / 450 | 1/1 | 新增：`229001-levin4-gen61-exercise-10`；柯西积的单项系数计算。 |
+| 11 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-11) / 450 | 1/1 | 既有整复：`MATH1006-tb-7.3.3`；完整证见下。 |
+| 12 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-12) / 450 | 4/4 | 新增：`229001-levin4-gen61-exercise-12`；在已知生成函数上用替换、平移和累计。 |
+| 13 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-13) / 450 | 4/4 | 新增：`229001-levin4-gen61-exercise-13`；斐波那契生成函数的尺度、移位与前缀。 |
+| 14 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-14) / 450 | 1/1 | 既有整复：`MATH3008-exam-2020-f2-07`；完整证见下。 |
+| 15 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-15) / 450 | 1/1 | 新增：`229001-levin4-gen61-exercise-15`；平移尾数列后补最初两项。 |
+| 16 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_addtops-genfun.html#exercises_addtops-genfun-16) / 451 | 3/4 | 新增：`229001-levin4-gen61-exercise-16`；差分、线性差列与返回原生成函数。 |
+
+- #7 完整专用：同批第6题系数递推确证从 $F_0=0,F_1=1$ 起的 $F(x)=x/(1-x-x^2)$；第3题第三法实际证明任意 $A(x)$ 乘全1序列的 $1/(1-x)$，第 $n$ 项便是 $\sum_{j=0}^n a_j$（柯西积）。此处代 $a_j=F_j$，所以 $S(x)=F(x)\cdot 1/(1-x)=x/[(1-x)(1-x-x^2)]$，第一项依然是 $S_0=F_0=0$，再为1、2、4、7。原指定乘法而非仅给斐波那契求和通项，已完整覆盖。
+- #11 完整专用：正常既有第(2)小问有实际逐项求导：$x/(1-x)=\sum_{n\ge0} x^{n+1}$，故其导数为 $\sum_{n\ge0}(n+1)x^n=1/(1-x)^2$，从常数项1起正好生成1、2、3、…。形式级数也可逐项求导，无须把收敛区当作额外的题目条件。
+- #14 完整专用：正常既有外环展开实际证明 $3/(z+2)=3\sum_{n\ge0}(-2)^n z^{-n-1}$（$|z|>2$）。代 $x=1/z$，两边都含因子 $3x$；消去它（形式幂级数或对 $0<|x|<1/2$ 约去再延至0），得 $1/(1+2x)=\sum_{n\ge0}(-2)^nx^n$，正好常数项1及以后 $-2,4,-8,16,\ldots$。
+- #6 不是既有 MATH3010-exam-2024f-m-06 的楼梯输入：该条首项 $A_1=1,A_2=2$ 却把 $x^2$ 的系数1误判为2。按其自己题意从指数1求和应为 $x(1+x)/(1-x-x^2)$。此处只给实际 $F_0,F_1$ 的递推，不把错误现解计入整复，也不改旧记录。

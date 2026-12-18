@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 929,
+    "total": 943,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 255,
       "community": 2,
-      "ai": 672
+      "ai": 686
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 690
+      "solve": 704
     },
     "by_difficulty": {
-      "1": 48,
-      "2": 423,
-      "3": 306,
+      "1": 49,
+      "2": 434,
+      "3": 308,
       "4": 119,
       "5": 33
     },
@@ -515,6 +515,18 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §5.2 Functions，Exercises 1–30；本批新增 24 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
       "count": 24
+    },
+    {
+      "id": "dmath_levin4_gen61_contextual_check",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §6.1 Generating Functions，随文核查；本批新增 1 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 1
+    },
+    {
+      "id": "dmath_levin4_gen61_exercises",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §6.1 Generating Functions，Exercises 1–16；本批新增 13 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 13
     }
   ],
   "known_notes": [
@@ -537,7 +549,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "7272715cb968c5ee3efb2b6b6e280e396c21e00c49aa4bba3a1c275e487293b3",
+    "questions": "7d2b6dc862990acd592820e0b649cc176c15a1184b467a193ed42a5bc352d186",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }
