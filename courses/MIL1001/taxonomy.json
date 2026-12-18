@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "course_code": "MIL1001",
+  "nodes": [
+    {
+      "id": "k1",
+      "parent_id": null,
+      "level": 1,
+      "name": "第一章 战略环境与国家安全",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.1",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "中国战略地理与邻国关系",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.2",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "总体国家安全观与非传统安全",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2",
+      "parent_id": null,
+      "level": 1,
+      "name": "第二章 中国国防",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.1",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "国防主体、职能与国防实力",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.2",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "国防类型与国际比较",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.3",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "国防动员与武装力量",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3",
+      "parent_id": null,
+      "level": 1,
+      "name": "第三章 军事思想",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.1",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "克劳塞维茨与《战争论》",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.2",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "马汉与海权论",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4",
+      "parent_id": null,
+      "level": 1,
+      "name": "第四章 抗日战争与毛泽东军事思想",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.1",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "第二次世界大战进程",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.2",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "中国抗日战争",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.3",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "毛泽东军事思想",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5",
+      "parent_id": null,
+      "level": 1,
+      "name": "第五章 现代军事技术与武器装备",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5.1",
+      "parent_id": "k5",
+      "level": 2,
+      "name": "海军舰艇与航空母舰",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5.2",
+      "parent_id": "k5",
+      "level": 2,
+      "name": "舰载武器与导弹系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5.3",
+      "parent_id": "k5",
+      "level": 2,
+      "name": "军事高技术",
+      "chapter_ref": null
+    }
+  ]
+}

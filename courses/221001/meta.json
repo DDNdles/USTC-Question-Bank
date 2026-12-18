@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "code": "221001",
+  "name": "网络空间安全导论",
+  "name_en": "Introduction to Cyberspace Security",
+  "department": "网络空间安全学院",
+  "category": "professional",
+  "description": "本批收录《网络空间安全导论》评课社区习题答案资源中带完整题干的课后习题与复习题，共 31 题，覆盖古典密码与一次一密、密码学基本概念与密码攻击、网络攻击分类与常见形式、入侵检测系统、VPN、操作系统安全与系统思维、代码完整性与 PUF、Web 安全（XSS）、网络空间生态系统、身份认证与数字证书、网络安全与隐私保护法规及区块链等入门内容。",
+  "stats": {
+    "total": 0,
+    "quarantined": 0,
+    "taxonomy_nodes": 14,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 0
+    },
+    "by_type": {},
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_homework",
+      "count": 0,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区课程 23468 点评 96681 附件《网络空间安全导论答案》（P1~P7 部分网络答案与 P8~P12 习题课 PPT 摘录）中带完整题干的作业/复习题"
+    }
+  ],
+  "known_notes": [
+    "xh_homework：附件第 1–7 页多为部分答案要点或仅有主题词、无完整题干的笔记，未录入；第 6.5 题（k-匿名）附件仅标注教材页码，无书面答案，答案由模型独立推导（answer.origin=ai）。"
+  ],
+  "files": {
+    "questions": "questions.jsonl",
+    "taxonomy": "taxonomy.json"
+  },
+  "sha256": {
+    "questions": "",
+    "taxonomy": ""
+  }
+}

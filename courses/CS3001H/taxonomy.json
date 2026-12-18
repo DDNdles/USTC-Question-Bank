@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "course_code": "CS3001H",
+  "nodes": [
+    {
+      "id": "co.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "计算机系统概论",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.intro.arch",
+      "parent_id": "co.intro",
+      "level": 2,
+      "name": "冯·诺依曼结构与哈佛结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.intro.perf",
+      "parent_id": "co.intro",
+      "level": 2,
+      "name": "性能指标与加速比",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.isa",
+      "parent_id": null,
+      "level": 1,
+      "name": "指令系统与数据表示",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.isa.endian",
+      "parent_id": "co.isa",
+      "level": 2,
+      "name": "字节顺序与数据存放",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.cpu",
+      "parent_id": null,
+      "level": 1,
+      "name": "CPU 设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.cpu.datapath",
+      "parent_id": "co.cpu",
+      "level": 2,
+      "name": "单周期与多周期数据通路",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.cpu.pipeline",
+      "parent_id": "co.cpu",
+      "level": 2,
+      "name": "流水线性能分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.cpu.hazard",
+      "parent_id": "co.cpu",
+      "level": 2,
+      "name": "流水线冒险与处理",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.cpu.exception",
+      "parent_id": "co.cpu",
+      "level": 2,
+      "name": "异常与中断处理",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.memory",
+      "parent_id": null,
+      "level": 1,
+      "name": "存储系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.memory.chip",
+      "parent_id": "co.memory",
+      "level": 2,
+      "name": "存储器芯片与 CPU 连接",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.memory.cache",
+      "parent_id": "co.memory",
+      "level": 2,
+      "name": "Cache 与地址映射",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.memory.vm",
+      "parent_id": "co.memory",
+      "level": 2,
+      "name": "虚拟存储器",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.memory.check",
+      "parent_id": "co.memory",
+      "level": 2,
+      "name": "校验码（CRC 与海明码）",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.memory.disk",
+      "parent_id": "co.memory",
+      "level": 2,
+      "name": "磁盘与辅助存储器",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.io",
+      "parent_id": null,
+      "level": 1,
+      "name": "总线与 I/O 系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.io.bus",
+      "parent_id": "co.io",
+      "level": 2,
+      "name": "总线性能与带宽",
+      "chapter_ref": null
+    },
+    {
+      "id": "co.io.serial",
+      "parent_id": "co.io",
+      "level": 2,
+      "name": "异步串行通信",
+      "chapter_ref": null
+    }
+  ]
+}

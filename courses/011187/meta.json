@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "011187",
+  "name": "数据隐私的方法伦理和实践",
+  "name_en": "Methodology, Ethics and Practice of Data privacy",
+  "department": "计算机科学与技术系",
+  "category": "professional",
+  "description": "中国科学技术大学《数据隐私的方法伦理和实践》（课号 011187）结构化题库，收录来自两个公开 GitHub 课程资料仓库的课程练习与作业题共 29 题：Course Exercise #1（6 题）、Course Exercise #2（4 题）、Course Exercise #3（5 题）、Data Privacy Homework 1（4 题）、Homework 2（5 题）、Homework 3（5 题），覆盖匿名化、l-多样性、t-closeness、差分隐私、本地差分隐私、密码学基础与安全多方计算等知识点；跳过重复题、数据矛盾题与实验报告类无独立题面材料。",
+  "stats": {
+    "total": 0,
+    "quarantined": 0,
+    "taxonomy_nodes": 21,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 0
+    },
+    "by_type": {
+      "solve": 0,
+      "proof": 0
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_homework",
+      "count": 0,
+      "rights": "third_party_notes",
+      "description": "公开仓库中的课程练习与作业题面（Course Exercise #1-#3、Data Privacy Homework 1-3）及配套公开学生解答对照，共 29 题；不含原始 PDF/图片附件。"
+    }
+  ],
+  "known_notes": [
+    "本批题目来源为 Wloner0809/ustc-course-resource 与 Melmaphother/ustc-course-resources 两个公开 GitHub 仓库的数据隐私目录；题面 PDF 为电子文本/嵌图 PDF，非扫描件直读。",
+    "Course Exercise #3 Q6 与 Data Privacy Homework 3 Q3(c) 题干与证明完全相同，仅在 Homework 3 Q3 中保留以避免重复；Homework 2 Q3 与 Course Exercise #2 Q2.3 同型，未重复录入。",
+    "Data Privacy Homework 1 Q4(b) 表格数值与题干 X∈{0,...,100} 的分布矛盾（表格对应 0..1000 版本），整题未录。",
+    "部分表格与图（Exercise #1 Table 1/Fig.1、Homework 1 Q2/Q3/Q5、Homework 2 Table 1）已转述进题干以便题目自包含；实验报告与代码无独立可作答题目，未录题。"
+  ],
+  "files": {
+    "questions": "courses/011187/questions.jsonl",
+    "taxonomy": "courses/011187/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "",
+    "taxonomy": ""
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "code": "010009",
+  "name": "模式识别导论",
+  "name_en": "Introduction to Pattern Recognition",
+  "department": "自动化系",
+  "category": "professional",
+  "description": "中国科学技术大学《模式识别导论》（课号 010009）结构化题库，本批收录 2026 春课程作业（第二章几何分类法作业 4 题、第三章概率分类法作业 5 题，共 9 题），覆盖 2 个一级、10 个二级知识点；9 题答案均依据同课程《第二章习题课》《第三章习题课》课件参考解答（origin=official）并逐题独立验算，均为完整可独立作答的题面。",
+  "stats": {
+    "total": 0,
+    "quarantined": 0,
+    "taxonomy_nodes": 12,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 0
+    },
+    "by_type": {},
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_homework",
+      "count": 0,
+      "rights": "third_party_notes",
+      "description": "2026 春《模式识别导论》课程作业（第二章几何分类法作业 4 题、第三章概率分类法作业 5 题），来源 USTC 评课社区原帖 https://icourse.club/course/23043/#review-104683 的两个作业附件，参考解答据同帖第二/三章习题课课件核对"
+    }
+  ],
+  "known_notes": [
+    "本批 9 道题全部来自 2026 春第二章、第三章作业 PDF；同帖资源 1 中《模式识别导论第二章习题课.pdf》《第三章习题课.pdf》给出了这些题目的参考解答（用于 official 答案核对），题目与资源 0 完全重复，按去重原则未在资源 1 下重复录题。",
+    "资源 1 其余 5 份附件（第0章前言、第一章绪论、第二章几何分类法课件、第三章概率分类法课件、第五章句法分析方法课件）为课程讲义，无独立成题；资源 2（2020 秋三个实验源码）经核查无完整独立可作答题目，均已在 ledger 中标注 skipped 及原因。",
+    "作业 PDF 为电子排版文档（文字层加公式图片），入库时逐页渲染对照原图录入公式、表格与样本数值，非扫描手写直读；所有数值型解答均经独立计算/积分核验。"
+  ],
+  "files": {
+    "questions": "courses/010009/questions.jsonl",
+    "taxonomy": "courses/010009/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "",
+    "taxonomy": ""
+  }
+}

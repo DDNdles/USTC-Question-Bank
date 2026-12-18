@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "code": "CS3001H",
+  "name": "计算机组成原理(H)",
+  "name_en": "Computer Organization and Design(H)",
+  "department": "计算机科学与技术系",
+  "category": "professional",
+  "description": "中国科学技术大学《计算机组成原理(H)》（课号 CS3001H）结构化题库，收录 2025 年组成原理期末考试回忆版（9 题，含流水线、存储芯片连接、CRC、大小端等）和公开复习资料/笔记中的完整例题与简答题（10 题：Melmaphother/ustc-course-resources《计算机组成原理复习概要》9 道计算例题、Wloner0809/ustc-course-resource 复习笔记 review.md 1 道简答题），共 19 题；其中 9 道回忆版试题为模型独立求解（origin=ai），10 道复习资料例题/简答题答案源自公开笔记并已复核（origin=community）。",
+  "stats": {
+    "total": 0,
+    "quarantined": 0,
+    "taxonomy_nodes": 19,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 0
+    },
+    "by_type": {},
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_exams",
+      "count": 0,
+      "rights": "third_party_exam",
+      "description": "2025年组成原理期末考试回忆版（USTC 评课社区课程 25194 点评 #review-93443 附件）：录入 9 题；第8题（矩阵乘法两种常用运算部件）因题干缺少上下文且答案不唯一未录入。"
+    },
+    {
+      "id": "xh_study",
+      "count": 0,
+      "rights": "third_party_notes",
+      "description": "公开复习资料与笔记：Melmaphother/ustc-course-resources《计算机组成原理复习概要》第31/32/35/36/43/47/55页例题 9 题，Wloner0809/ustc-course-resource 复习笔记 review.md CH1 简答题 1 题，共 10 题。"
+    }
+  ],
+  "known_notes": [
+    "2025 年组成原理期末考试回忆版来自 USTC 评课社区课程 25194 点评 #review-93443；第1题方案 D 的加速卡名称在原卷回忆中缺失（按“只提升 IO 到 5 倍”录入），第3题程序为回忆近似（按卷面指令序列分析），均已在对应题目解析中注明；第8题“矩阵乘法可以使用哪两种常用运算部件”因题干缺少上下文、答案不唯一未录入。",
+    "《计算机组成原理复习概要》为学生整理的复习讲义，其中录入 9 道含完整题面与数值的例题并标注 community 且已独立复算；同目录《组成原理习题答案.pdf》为英文教材课后习题答案（仅答案无题干）、《RISCV ISA.pdf》为指令集参考手册，均未录题。",
+    "Wloner0809 复习笔记 review.md 的 CH1 简答题录入 1 题（community）；同仓库 HW 答案幻灯片与 ustc-codh-2023 实验报告/课件、Kobe972/ustc_course_plus 实验报告与课件、Zhenyu-Bo/CODH-2024 实验报告均无完整独立可作答题目，未录题。"
+  ],
+  "files": {
+    "questions": "courses/CS3001H/questions.jsonl",
+    "taxonomy": "courses/CS3001H/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "",
+    "taxonomy": ""
+  }
+}

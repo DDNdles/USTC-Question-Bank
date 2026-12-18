@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "CS2003",
+  "name": "系统程序设计基础",
+  "name_en": "Fundamentals of Systems Programming",
+  "department": "计算机科学与技术系",
+  "category": "professional",
+  "description": "中国科学技术大学《系统程序设计基础》（课号 CS2003）结构化题库，收录 2026 春期末机考回忆版（4 题）与课程主页（USTC ISP）实验三/四/五编程题目（5 题），共 9 题，覆盖字符串与指针、动态内存、文件操作、链表与 LRU 缓存、程序性能优化等知识点；无官方书面答案，均由模型独立求解并给出 C 语言实现及样例/对拍验证（origin=ai）。",
+  "stats": {
+    "total": 0,
+    "quarantined": 0,
+    "taxonomy_nodes": 14,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 0
+    },
+    "by_type": {},
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_exams",
+      "count": 0,
+      "rights": "third_party_exam",
+      "description": "guch8017/USTC_CS_EXAM 公开的《系统程序设计基础 2026 春回忆版（马建辉、王志强班）》Markdown（4 题：二进制加法、文件平均数、动态成绩表、平方求和优化）；评课社区原帖附件《期末机考.md》与同一内容字节相同，已去重不重复录入"
+    },
+    {
+      "id": "xh_study",
+      "count": 0,
+      "rights": "third_party_notes",
+      "description": "系统程序设计基础（USTC ISP）课程主页实验指导：实验三 指针练习 3 题、实验四 链表练习 LRU 1 题、实验五 卷积性能优化 1 题，共 5 题"
+    }
+  ],
+  "known_notes": [
+    "xh_exams：《系统程序设计基础 2026 春回忆版（马建辉、王志强班）》为公开 GitHub Markdown 文字版；评课社区原帖附件《期末机考.md》与其字节完全相同（SHA-256 fbe05df62f800762fe71cf8fba39ae02b8ee335635c1eacd1074a6aec071dbbb），按重复来源跳过，不重复录题。",
+    "xh_study：课程主页为结构化 HTML 文字页面（非扫描件），仅录入实验三、四、五中题干完整且可独立作答的 5 道编程题；实验一/二为环境与构建工具实验要求，大抄 PDF 为 46 页扫描复习提纲，均无完整可独立作答题目而跳过。"
+  ],
+  "files": {
+    "questions": "questions.jsonl",
+    "taxonomy": "taxonomy.json"
+  },
+  "sha256": {
+    "questions": "",
+    "taxonomy": ""
+  }
+}

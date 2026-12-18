@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "code": "006502",
+  "name": "信号与系统B",
+  "name_en": "Signals and Systems B",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "本批收录《信号与系统B》往年题合集扫描卷、2022-2023 学年期末试题含解析、2020-2021 与 2023-2024 学年期末试题以及期末练习题目中的完整可作答题目，共 29 题，覆盖连续/离散信号与系统、傅里叶变换、拉普拉斯变换、Z 变换及 DFT 等核心内容。",
+  "stats": {
+    "total": 0,
+    "quarantined": 0,
+    "taxonomy_nodes": 16,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 0
+    },
+    "by_type": {},
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_exams",
+      "count": 0,
+      "rights": "third_party_exam",
+      "description": "评课社区原帖附件中的《信号与系统B 往年题合集》扫描卷及 2020-2021、2022-2023、2023-2024 学年期末试题（含 2022-2023 试题解析）"
+    },
+    {
+      "id": "xh_homework",
+      "count": 0,
+      "rights": "third_party_notes",
+      "description": "评课社区原帖附件《信号与系统B 期末练习题目》扫描页（附手写解答）"
+    }
+  ],
+  "known_notes": [
+    "xh_exams：扫描图直读，已自查，待人工复查（仅《信号与系统B 往年题合集》扫描卷第 1、5 页相关题目按扫描图像直读录入，quality.note 标注“扫描图直读，待复查”；其余题目取自附件《2022-2023信号系统期末试题含解析》《2020-2021信号系统期末试题》《2023-2024信号系统期末试题》的 PDF 文字层）。",
+    "xh_homework：扫描图直读，已自查，待人工复查（《信号与系统B 期末练习题目》扫描页第 4–8 题按扫描图像直读录入，quality.note 标注“扫描图直读，待复查”）。",
+    "附件《2022-2023信号系统期末试题含解析》第 10、11、12 题书面解答存在符号或逻辑疏漏，入库答案已独立推导更正；建议人工复核。"
+  ],
+  "files": {
+    "questions": "questions.jsonl",
+    "taxonomy": "taxonomy.json"
+  },
+  "sha256": {
+    "questions": "",
+    "taxonomy": ""
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "course_code": "EE3006",
+  "nodes": [
+    {
+      "id": "k1",
+      "parent_id": null,
+      "level": 1,
+      "name": "控制系统数学模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.1",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "拉普拉斯变换与传递函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.2",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "状态空间模型与矩阵指数",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.3",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "机理建模与微分方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2",
+      "parent_id": null,
+      "level": 1,
+      "name": "离散系统与Z变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.1",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "采样、保持与零阶保持器",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.2",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "Z变换与Z传递函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.3",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "差分方程与离散状态空间",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3",
+      "parent_id": null,
+      "level": 1,
+      "name": "稳定性分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.1",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "劳斯判据与连续系统稳定性",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.2",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "W变换与离散系统稳定性",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4",
+      "parent_id": null,
+      "level": 1,
+      "name": "稳态误差与系统型别",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.1",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "系统型别与连续误差常数",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.2",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "离散系统稳态误差",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5",
+      "parent_id": null,
+      "level": 1,
+      "name": "时域与频域性能分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5.1",
+      "parent_id": "k5",
+      "level": 2,
+      "name": "二阶系统动态性能指标",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5.2",
+      "parent_id": "k5",
+      "level": 2,
+      "name": "根轨迹与闭环极点分布",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5.3",
+      "parent_id": "k5",
+      "level": 2,
+      "name": "伯德图与频率稳定裕度",
+      "chapter_ref": null
+    },
+    {
+      "id": "k6",
+      "parent_id": null,
+      "level": 1,
+      "name": "控制器与补偿器设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "k6.1",
+      "parent_id": "k6",
+      "level": 2,
+      "name": "PID控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "k6.2",
+      "parent_id": "k6",
+      "level": 2,
+      "name": "超前与滞后补偿",
+      "chapter_ref": null
+    },
+    {
+      "id": "k6.3",
+      "parent_id": "k6",
+      "level": 2,
+      "name": "离散等效与数字控制器",
+      "chapter_ref": null
+    },
+    {
+      "id": "k7",
+      "parent_id": null,
+      "level": 1,
+      "name": "状态空间分析与综合",
+      "chapter_ref": null
+    },
+    {
+      "id": "k7.1",
+      "parent_id": "k7",
+      "level": 2,
+      "name": "能控性与能观性",
+      "chapter_ref": null
+    },
+    {
+      "id": "k7.2",
+      "parent_id": "k7",
+      "level": 2,
+      "name": "极点配置与观测器设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "k7.3",
+      "parent_id": "k7",
+      "level": 2,
+      "name": "输出反馈与分离原理",
+      "chapter_ref": null
+    },
+    {
+      "id": "k8",
+      "parent_id": null,
+      "level": 1,
+      "name": "计算机控制系统分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "k8.1",
+      "parent_id": "k8",
+      "level": 2,
+      "name": "采样系统闭环脉冲传递函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "k8.2",
+      "parent_id": "k8",
+      "level": 2,
+      "name": "计算机控制系统基本概念",
+      "chapter_ref": null
+    }
+  ]
+}

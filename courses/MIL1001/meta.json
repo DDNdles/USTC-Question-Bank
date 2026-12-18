@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "code": "MIL1001",
+  "name": "军事理论",
+  "name_en": "Military Theory",
+  "department": "党委人民武装部",
+  "category": "common",
+  "description": "本批收录飞絮资料站《军事理论在线测试答案》（智慧树在线测试第一章至第五章）中题干与选项完整、可独立作答的题目，共 50 题（单选 25 题、多选 25 题），覆盖战略环境与国家安全、中国国防、军事思想、抗日战争与毛泽东军事思想、现代军事技术与武器装备等内容。",
+  "stats": {
+    "total": 0,
+    "quarantined": 0,
+    "taxonomy_nodes": 18,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 0
+    },
+    "by_type": {},
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_homework",
+      "count": 0,
+      "rights": "third_party_notes",
+      "description": "飞絮资料站《军事理论在线测试答案》Markdown/PDF（智慧树在线测试第一章至第五章题目与参考答案）"
+    }
+  ],
+  "known_notes": [],
+  "files": {
+    "questions": "questions.jsonl",
+    "taxonomy": "taxonomy.json"
+  },
+  "sha256": {
+    "questions": "",
+    "taxonomy": ""
+  }
+}

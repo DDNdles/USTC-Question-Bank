@@ -455,7 +455,7 @@ ORDER BY rank, q.id;
 目标是覆盖中科大尽可能多的本科核心课程（大物、数理方法、计科、电子信息与各院专业课）。单人维护覆盖全校非常吃力，**欢迎所有中科大同学与校友加入共建**：
 
 - 认领一门你熟悉的课程，哪怕先补录 1 套结构化真题
-- 用 Agent 补题：在 fork 的工作区说「给 `001046` 数值分析补题」。查找题源、补解和提交规则见 [AGENTS.md](AGENTS.md)
+- 用 Agent 补题：在 fork 的工作区说「给 `001046` 数值分析补题」。查找题源、补解和提交规则见 [AGENTS.md](AGENTS.md)；大规模编排与非强制工作流参考见 [docs/intake-orchestration-skill/SKILL.md](docs/intake-orchestration-skill/SKILL.md)，批次质量抽检报告见 [docs/xinzhi-shelf-intake-report/REPORT.md](docs/xinzhi-shelf-intake-report/REPORT.md)
 - 刷题顺手提 [勘误 Issue](.github/ISSUE_TEMPLATE/errata.yml) 或 PR（详见 [CONTRIBUTING.md](CONTRIBUTING.md)）
 - 帮忙核对低置信题、重绘清晰 SVG/WebP 题图，或基于本库构建刷题/Anki/组卷工具
 
