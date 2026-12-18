@@ -45,3 +45,15 @@ class AppliedStochasticReview(unittest.TestCase):
         self.assertEqual(r['source']['year'],2021)
         self.assertIn('2019级',r['source']['ref'])
         self.assertIn('2021Sstochmid.pdf',r['source']['url'])
+
+    def test_2025_final_variance_and_absorbed_walk(self):
+        # Brownian covariance kernel, independent of the increment proof.
+        v = sum(min(i,j) for i in (1,2,3) for j in (1,2,3))
+        self.assertEqual(v, 14)
+        self.assertIn(f'N(0,{v})', ROWS['017129-exam-2025-f-11']['answer']['md'])
+        K = 7
+        def drift(i):
+            dest = [i,i] if i in (0,K) else [i-1,i+1]
+            return sum(F(j) - F(j**3-i**3,3) for j in dest)/2
+        self.assertEqual([drift(i) for i in range(K+1)], [0]*K+[K])
+        self.assertIn('并非鞅',ROWS['017129-exam-2025-f-13']['answer']['md'])

@@ -8,16 +8,16 @@
   "description": "中国科学技术大学《实用随机过程》（课号 017129）结构化题库，收录 2011–2026 年15 套期中/期末真题（含 2019 级统计学专业期中试题及 2024 期中/期末、2025 期中完整试卷，共 204 题），覆盖 30 个二级知识点，其中 79 题附原卷参考解答（origin=official）、125 题由模型独立推导并配分步解析。",
   "stats": {
     "total": 204,
-    "quarantined": 72,
+    "quarantined": 106,
     "taxonomy_nodes": 40,
     "by_origin": {
-      "official": 48,
+      "official": 19,
       "community": 0,
-      "ai": 156
+      "ai": 185
     },
     "by_type": {
-      "proof": 26,
-      "solve": 178
+      "proof": 21,
+      "solve": 183
     },
     "by_difficulty": {
       "1": 0,
@@ -56,7 +56,7 @@
     "taxonomy": "courses/017129/taxonomy.json"
   },
   "sha256": {
-    "questions": "beafd5013adcdadda037d248bbd9458694fa2229c8fb784fc2587cacc11fbc17",
+    "questions": "e3deb7edfdbf27963e6627daa2cdf619c92a5b7bc12494ed210ca63a24a75167",
     "taxonomy": "bb6941b4a854d00bb968a5f525afdab13328e3b614d3c89800dc34ac233dffb1"
   }
 }
