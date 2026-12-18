@@ -7,25 +7,25 @@
   "category": "professional",
   "description": "中国科学技术大学《几何学基础》（课号 MATH2003）结构化题库，收录 2021–2025 年5 套期中/期末真题（2021 期中、2023 期中/期末、2024 期中与 2025 期末，共 67 题），覆盖 16 个二级知识点，其中 18 题附原卷参考解答（origin=official）、49 题由模型独立证明与求解。",
   "stats": {
-    "total": 121,
-    "quarantined": 0,
+    "total": 98,
+    "quarantined": 1,
     "taxonomy_nodes": 24,
     "by_origin": {
-      "official": 18,
+      "official": 15,
       "community": 54,
-      "ai": 49
+      "ai": 29
     },
     "by_type": {
-      "blank": 10,
-      "proof": 65,
-      "solve": 46
+      "blank": 1,
+      "proof": 56,
+      "solve": 41
     },
     "by_difficulty": {
       "1": 8,
-      "2": 48,
-      "3": 35,
-      "4": 24,
-      "5": 6
+      "2": 37,
+      "3": 30,
+      "4": 18,
+      "5": 5
     },
     "exam_years": [
       2021,
@@ -37,7 +37,7 @@
   "batches": [
     {
       "id": "geom_exams",
-      "count": 67,
+      "count": 44,
       "rights": "third_party_exam",
       "description": "2021–2025 年几何学基础期中/期末真题（5 套，67 题）"
     },
@@ -57,7 +57,7 @@
     "taxonomy": "courses/MATH2003/taxonomy.json"
   },
   "sha256": {
-    "questions": "38542572d14ccdbb3de4c403f5c2e5ffda5b137d10d984a51e3bdd02369d5a5e",
+    "questions": "7ee4550ab39316585540fbea18dfefcdc192d5183b1a1112dd2c486cfdc7b9f9",
     "taxonomy": "2baf7fbfaf312baa59492e486830b16baf74af8e5e80bcc275592a6f665118d5"
   }
 }

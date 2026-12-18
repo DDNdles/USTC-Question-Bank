@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 148,
-    "questions": 35107,
-    "quarantined": 989,
+    "questions": 35084,
+    "quarantined": 991,
     "by_origin": {
-      "official": 14993,
-      "community": 3857,
-      "ai": 16257
+      "official": 14980,
+      "community": 3825,
+      "ai": 16279
     }
   },
   "courses": [
@@ -443,9 +443,9 @@
       "total": 512,
       "quarantined": 2,
       "by_origin": {
-        "official": 350,
+        "official": 340,
         "community": 14,
-        "ai": 148
+        "ai": 158
       },
       "exam_years": [
         2015,
@@ -462,9 +462,9 @@
         "meta": "courses/210050/meta.json"
       },
       "sha256": {
-        "questions": "a23414280ffa928ded21e8d34527d787fd4e721b629532ae822a8e785ef18ad4",
+        "questions": "52cb16c60513991e7a528de29b2a6c34510cafe1612e24b9b3ddd32d4486c362",
         "taxonomy": "2c16cb5964e5d55589aca9b857e4d1a251ca4df54a205ad5602909c445238253",
-        "meta": "6db4a500641d0bc83d946e947a4e5b4546ce172e4ad8a65cf3215e48dd157937"
+        "meta": "462156a0afb148998ca945faa97e5d289e7844614b8a28942fefd538be5ca09a"
       }
     },
     {
@@ -2060,12 +2060,12 @@
       "name_en": "Foundations of Geometry",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 121,
-      "quarantined": 0,
+      "total": 98,
+      "quarantined": 1,
       "by_origin": {
-        "official": 18,
+        "official": 15,
         "community": 54,
-        "ai": 49
+        "ai": 29
       },
       "exam_years": [
         2021,
@@ -2079,9 +2079,9 @@
         "meta": "courses/MATH2003/meta.json"
       },
       "sha256": {
-        "questions": "38542572d14ccdbb3de4c403f5c2e5ffda5b137d10d984a51e3bdd02369d5a5e",
+        "questions": "7ee4550ab39316585540fbea18dfefcdc192d5183b1a1112dd2c486cfdc7b9f9",
         "taxonomy": "2baf7fbfaf312baa59492e486830b16baf74af8e5e80bcc275592a6f665118d5",
-        "meta": "8c8f3ea7a3cbd6b77595bdbfc2d3495da21fb033ace3e0324eadb4879efdbe77"
+        "meta": "a38d59da2b4a97bee44a853ab58ea0d44563a84456649982d8ad375e101bb44c"
       }
     },
     {
@@ -3270,11 +3270,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 76,
-      "quarantined": 6,
+      "quarantined": 7,
       "by_origin": {
         "official": 0,
-        "community": 40,
-        "ai": 36
+        "community": 8,
+        "ai": 68
       },
       "exam_years": [
         2022,
@@ -3287,9 +3287,9 @@
         "meta": "courses/006200/meta.json"
       },
       "sha256": {
-        "questions": "103b03b9c69b34f6898e6b602041b96c299b942b55008259573c2b077769b198",
+        "questions": "1bd314b0e110befe73f599eb9eb0fc1359094361ebb9975aafd711391e751ead",
         "taxonomy": "b21fa4919fc83053eefccd6ce5c10ef29ec5df87dd6d4285c93533bd6a95e3a0",
-        "meta": "84033fe6a72b9138cd7d5ef77991e0ed26e0b5f9d70bbbc19077e4b9c597bd37"
+        "meta": "8dc3c5470cce7abd5339c214239d80052aac783a40769e78f3dffed906b8154f"
       }
     },
     {
