@@ -524,6 +524,15 @@ Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler�
 
 本章只记可独立改写的数学任务和新作证明，原位逐条对账；未核实上游有再分发许可，不转存原 PDF、原题措辞、原图或答案。代码库的许可证不授予对参考讲义的额外权利。本条供本章各片段共同归因。
 
+
+Barilari（2018-03-06）讲义覆盖延伸到第 2–3 章：p.29 矩阵方程的逐列证明完整专用旧证，p.49–50 定理 3.9 的留证独立重述及证明。p.36 非齐次仿射措辞、p.50 中心半单措辞均只作核查附注；不重新发布原文件、原文或图，不以仓库代码的 MIT 许可覆盖讲义。
+
+### Davide Barilari：Équations différentielles（2018-03-06），第4章
+
+[法文参考讲义 PDF](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf)，Davide Barilari，L3 Math 2017–2018，2018-03-06 版，72 页，578631 字节，SHA-256 68b64b618a02564b058d142d6837dc7acfd13d178fcadd149873e23e04dcff43。第4章物理／印页 pp.53–72；本次对应 p.70 正式留题以及 pp.71–72 三个正文核验。[Igor Kortchemski 的分析 IV 教师课页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)将该讲义列为参考；[也西 001672 固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001672.json)关联该教师课页。本讲义不是科大分析 IV 真题。
+
+库内独立重述可核数学条件与证明，保留作者及来源；未核实上游再分发许可，不转存原文件、图、题面或答案。出版版日期只在出处，不标考试年。
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

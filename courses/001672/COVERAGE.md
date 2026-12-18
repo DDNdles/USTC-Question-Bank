@@ -179,3 +179,56 @@
 去重基线：真主 6b2860db742477b8fb76ee09c4551cf15e91d2f9，实读并扫描 149 个课程的 33834 条非隔离记录。001672-2023s-final-cours3 陈述局部存在唯一性，001672-2024s-final-ex3 和 001672-2023s-final-ex4a 讨论不同标量方程的最大解或有限端点；均未回答开区间重叠拼接步骤或本系统的增长反例，不作整题复用。
 
 本片 2 个显式留题（原未编号）2 条新增，另 1 个短随文核验归账；p.21 的比较/勘误不另外计入。批次与第 1 章前片合并，不单建批次。
+
+
+#### Barilari（2018-03-06）第 2–3 章：一处旧证专用，一处新增
+
+[教师课程页托管讲义](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf)：Davide Barilari，*Équations différentielles*，L3 Math 2017/2018；2018-03-06 版，72 页、578631 字节，SHA-256 68b64b618a02564b058d142d6837dc7acfd13d178fcadd149873e23e04dcff43。物理页与印刷页一致。第 2 章查物理 p.27–36，第 3 章查 p.37–52：各有一处独立的明确留题；已解示例、定理证明与邻近勘误不另计。资料不是校方试卷；公开访问不表示许可转发原件。本片仅有独立数学表述、解和来源索引，不存讲义原文、排版、图或原文件。
+
+| 源位置 | 原目标及处理 | 新题或旧证 |
+| --- | --- | --- |
+| [p.29，§2.2，命题 2.3 后的留题](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=29) | 给定 $x'=A(t)x$ 的一组解空间基，写成按列矩阵后证明其矩阵微分方程；紧邻的逐时可逆性一并证明。 | 001101-exam-2020-m-04 的逐列推导完整专用，辅以本页已证的逐时评价同构，全文见下。无新增记录、无空批次。 |
+| [p.36，§2.4.1，命题 2.11 及其后备注](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=36) | 改正齐次与非齐次的解集类型及 Wronskian 基判据。 | 附注，不是留题，不计原号。 |
+| [p.49 末留证，p.50 定理 3.9](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=49) | 同一原位：稳定正向趋零、不稳定反向趋零、中心双向的轨道上下界；另有稳定正向指数上界及反向指数下界，不稳定正向指数下界及反向指数上界。共三项刻画、四个估计。 | 新增 001672-barilari18-ch03-p49-asymptotic-subspaces；实域经共轭稳定的复谱分解限制回实，复域用 Jordan 块。 |
+| [p.50，定理 3.9 后的备注](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=50) | 字面把中心的 $M=0$ 与整个矩阵可对角化等同；逆向不成立。 | 原题解附纠正：全体中心轨道可取 $M=0$ 仅等价于中心限制半单；每个固定初值和整个中心空间的条件不可混。不是额外原题。 |
+
+**p.29 完整专用。** 设 $J$ 为时域区间，$A:J\to M_n(\mathbb R)$ 连续，且 $u_1,\ldots,u_n$ 是此齐次方程的解空间的一组基。定义 $W(t)$ 的第 $j$ 列为 $u_j(t)$。每一列是 $C^1$，按分量求导给 $(W'(t))_j=u_j'(t)=A(t)u_j(t)=(A(t)W(t))_j$，故在每个 $t\in J$ 上 $W'(t)=A(t)W(t)$，无须假设各时刻的 $A$ 互相交换。固定任意 $t_*\in J$；若 $W(t_*)c=0$，则 $u=\sum_j c_j u_j$ 是同一齐次系统的解，且 $u(t_*)=0$。全区间的线性初值唯一性推出 $u\equiv0$，由解空间基的独立性得 $c=0$，$n\times n$ 矩阵 $W(t_*)$ 因而可逆。这个论证也解释 p.29 命题 2.2–2.3 的逐时评价同构；不能只验一个时刻后就无理由断言其余时刻。真旧 001101-exam-2020-m-04 在数值常系数例的解中实际逐列验出 $\Phi'=A\Phi$；此处明确把相同的列运算专用于任意连续 $A(t)$，并补写唯一性，不宣称两道题的题面相同。兼参 001101-hw3-15：其题给变系数矩阵方程，不能用其假设取代本题的证明。
+
+**p.36 仿射勘误。** 把标量方程写作 $L y=\beta$，$L$ 为给定的线性 $n$ 阶算子。设 $y_p$ 是任一特解，则全部解为 $y_p+\ker L$：两个特解之差满足齐次式，反向加任何齐次解仍满足原式。齐次核由连续系数全区间初值唯一存在性是一份 $n$ 维向量空间。若 $\beta\not\equiv0$，原解集不含零，是 $n$ 维仿射空间；若 $\beta\equiv0$ 才是该向量空间本身。对非齐次式要选 $n+1$ 个解 $y_p,y_1,\dots,y_n$ 作仿射基，等价于对齐次差值 $y_j-y_p$ 应用 Wronskian 可逆判据，不是对 $n$ 个未平移的非齐次解应用向量基判据。
+
+**p.49–50 量词核查。** 四条指数估计在固定 $\alpha$ 后可选统一常数；中心下界是对每个固定初值，并不声称中心指数矩阵的最小伸长率对大时间有统一正下界。二阶中心幂零块的指数 $\begin{pmatrix}1&t\\0&1\end{pmatrix}$ 把随时间变化的单位向量 $(-t,1)/\sqrt{1+t^2}$ 送到范数趋零的向量，不妨碍每条固定非零轨道的下界。无非零实部时两个指数空间皆为零。p.50 的备注只在中心限制可对角化（在复数域）时才可对所有中心轨道取 $M=0$；$[0]\oplus J_2(-1)$ 是整矩阵不可对角化的反例。有限维范数等价，故刻画及估计不依赖所选范数。
+
+去重基线：真主 0a4c0057cb118cdfeef700e731ddda232ec06151 的 149 课程、33835 条非隔离记录。001672-2023s-review-14 确有线性化中左谱衰减及临界反例，001101-exam-2020-m-04 确求一个含正负实部与 Jordan 链的基解矩阵；均未给定任意维的三类初值双向刻画与四个带速率估计。第 3 章因此保留一条新记录，不以同主题旧题冒充完整覆盖。
+
+### Barilari 第4章：保守力非双曲与二次 Lyapunov 核验
+
+[001672 也西固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001672.json) 关联 [Igor Kortchemski 中法班分析 IV 公开课程页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)，教师页参考文献直链 [Davide Barilari 讲义](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf)。实际核对 2018-03-06 法文版，72 页、578631 B，SHA-256 `68b64b618a02564b058d142d6837dc7acfd13d178fcadd149873e23e04dcff43`。第4章为物理／印 pp.53–72；本片目标均在 §4.5.3。讲义无确证再分发许可，仅独立表达数学条件、证明与来源位置，不转载原文、图、PDF 或解答，不列作科大真题。
+
+正式标记留题 1 个，新记录 1 条。p.71 两个“为什么”和 p.72 一个二次型验证为 3 个正文核验，均完整作答但不增正式题数。章4其余处未发现另有这样的直接待证指令；p.57的导入设问随后已由作者处理。真远端主基线 `0a4c0057cb118cdfeef700e731ddda232ec06151` 的 33,835 条正常记录查重，未取隔离条目。
+
+| 原位 | 目标与严格边界 | 覆盖 |
+|---|---|---|
+| [物理／印 p.70](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=70)，§4.5.3(b) 保守力例末第二条备注 | 证明严格局部势能极小的保守系统平衡非双曲；允许 Hessian 只是半正定，不能改成不稳定。 | `001672-barilari18-ch04-p70-nonhyperbolic`。用 Hessian 谱分解把相空间 Jacobian 拆成 $2\times2$ 块；旧教材中单具体势或一般稳定定理不是同题。 |
+
+#### 随文核验 1：二次型的指数衰减
+
+[物理／印 p.71](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=71)，定理 4.13 的 (ii)⇒(i)，第一个“为什么”。设 $L(x)=x^{\mathsf T}Px$，$P=P^{\mathsf T}>0$，$A^{\mathsf T}P+PA=-Q$，$Q=Q^{\mathsf T}>0$。沿 $\dot x=Ax$，
+$$\frac{d}{dt}L(x(t))=x^{\mathsf T}(A^{\mathsf T}P+PA)x=-x^{\mathsf T}Qx\le-\beta L(x),\qquad\beta=\frac{\lambda_{\min}(Q)}{\lambda_{\max}(P)}>0.$$
+
+乘积分因子可见 $\frac d{dt}\big(e^{\beta t}L(x(t))\big)\le0$，故 $L(x(t))\le e^{-\beta t}L(x(0))$。无需除以 $L$，零解也适用。源页中间印有 $2x^{\mathsf T}APx$；一般正确合并为 $2x^{\mathsf T}PAx$（也等于 $2x^{\mathsf T}A^{\mathsf T}Px$），所以直接保对称和写法。由于 $\lambda_{\min}(P)\lVert x\rVert^2\le L(x)\le \lambda_{\max}(P)\lVert x\rVert^2$，该估计还给出实线性流的指数衰减。
+
+#### 随文核验 2：积分极限是矩阵方程的平衡
+
+[物理／印 p.71](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=71)，定理 4.13 的 (i)⇒(iii)，第二个“为什么”。对 Hurwitz 矩阵 $A$，令 $P(t)=\int_0^t e^{sA^{\mathsf T}}Qe^{sA}\,ds$，$P=\lim_{t\to\infty}P(t)$。计算被积式的导数并积分，得到
+
+$$A^{\mathsf T}P(t)+P(t)A=e^{tA^{\mathsf T}}Qe^{tA}-Q.$$
+
+因为 $A$ 的特征值实部严格为负，矩阵指数衰减到零，所以右边趋于 $-Q$。左边由矩阵运算连续性趋于 $A^{\mathsf T}P+PA$，故 $A^{\mathsf T}P+PA+Q=0$，即矩阵微分方程的平衡。这里不使用不成立的普遍推断“函数收敛就必有导数趋零”。
+
+#### 随文核验 3：二次型是线性化方程的严格 Lyapunov 函数
+
+[物理／印 p.72](https://igor-kortchemski.perso.math.cnrs.fr/USTC/Barilari.pdf#page=72)，§4.5.3(e) 开头的“请验证”（$P$ 的构造见 p.71）。令 $A=Df(0)$（原平衡已平移到零），取满足 $A^{\mathsf T}P+PA=-I_n$ 的实对称正定矩阵 $P$。则 $L(y)=y^{\mathsf T}Py$ 在零点为零，非零处为正。沿线性化方程 $\dot y=Ay$，有 $\dot L(y)=y^{\mathsf T}(A^{\mathsf T}P+PA)y=-\lVert y\rVert^2<0$（$y\ne0$）。这就核验该处明列的线性严格 Lyapunov 性质；后续非线性余项与局部稳定性是原文已讲解的背景，不另列原号。
+
+## Barilari 第 1–4 章明确练习覆盖汇总
+
+按固定 72 页的 2018-03-06 作者参考讲义逐页核对。第 1 章 p.9、13、16、21 四处，第 2 章 p.29 一处，第 3 章 pp.49–50 一处，第 4 章 p.70 一处，共 7 个明确未解原位：6 个新条目及 1 个完整复用；额外明确随文核验单列。原书已完整演算的例题与普通正文命题未另造题。来源与版权说明见 NOTICE。
