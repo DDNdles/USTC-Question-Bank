@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 149,
-    "questions": 35458,
+    "questions": 35466,
     "quarantined": 1602,
     "by_origin": {
       "official": 14167,
       "community": 3827,
-      "ai": 17464
+      "ai": 17472
     }
   },
   "courses": [
@@ -1897,12 +1897,12 @@
       "name_en": "Ordinary Differential Equations",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 137,
+      "total": 145,
       "quarantined": 0,
       "by_origin": {
         "official": 77,
         "community": 0,
-        "ai": 60
+        "ai": 68
       },
       "exam_years": [
         2016,
@@ -1918,9 +1918,9 @@
         "meta": "courses/001101/meta.json"
       },
       "sha256": {
-        "questions": "48aab615f801a7e3db8ff46553067572ab3a669a756db4f8861059c779b5ab69",
+        "questions": "2c1ec6b365da8f0d7e1654c3c7e71d8cefca44f9370da5a2fdc3bc5b9c2d9cb3",
         "taxonomy": "162a1ebd0fc4e5025c1a7fd35eacb77cfb69290e4bdf624cce41c40842150e58",
-        "meta": "3a56a8d240a7f31f94ef1b44b143bc1c86067b986f27bca43d78197e161bad9e"
+        "meta": "e69b5d0983593fda8884c6e205f715ebade4a946d309532b6ad089f16711a90e"
       }
     },
     {
