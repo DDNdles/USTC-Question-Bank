@@ -9,7 +9,7 @@
 1. **输入固定**：候选课程/书架资源/官方课程名片缓存固化，查重后生成队列与逐课 ledger；
 2. **切片录入**：author subagent 逐课、按资源切片处理，原始下载、抽取、题目片段、配图与跳过原因实时落盘；
 3. **独立复核**：每门课程由全新 verifier 独立对照原件核查；`needs_fix` 回原 author 修复，再由全新 verifier 分级复核，最多三轮；
-4. **三模型合议抽检**：按 98% 正确率/95% 置信度设计样本量，三个**互不相同且不同于 author/verifier** 的模型盲判，负例单位与正例统一为题项级，合议结果作为标准结果；
+4. **三模型合议抽检**：主指标为精确率 PPV≥98%、置信度 95%，针对预测正例题项抽样（零假阳性下至少 149 个预测正例，双侧 95% 建议 183 个），三个**互不相同且不同于 author/verifier** 的模型盲判，负例单位与正例统一为题项级，合议结果作为标准结果；
 5. **仓库收尾**：主对话统一合并 NOTICE/贡献记录，运行同步、校验、单测与 SQLite 构建，并以频繁 git commit 检查点交付 Draft PR。
 
 流程规范见 [AGENTS.md](AGENTS.md)，可复用编排说明见 [docs/intake-orchestration-skill/SKILL.md](docs/intake-orchestration-skill/SKILL.md)，批次质量报告见 [docs/xinzhi-shelf-intake-report/REPORT.md](docs/xinzhi-shelf-intake-report/REPORT.md)。
