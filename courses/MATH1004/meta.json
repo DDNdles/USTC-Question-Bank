@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学线性代数(A1) 2014–2026年期中、期末题；按原卷大题与独立选作版本保存，注明来源及必要的题面歧义。",
   "stats": {
-    "total": 248,
+    "total": 257,
     "quarantined": 0,
     "taxonomy_nodes": 47,
     "by_origin": {
       "official": 91,
       "community": 10,
-      "ai": 147
+      "ai": 156
     },
     "by_type": {
       "blank": 27,
-      "proof": 100,
-      "solve": 121
+      "proof": 104,
+      "solve": 126
     },
     "by_difficulty": {
       "1": 20,
-      "2": 100,
-      "3": 75,
+      "2": 107,
+      "3": 77,
       "4": 44,
       "5": 9
     },
@@ -62,6 +62,12 @@
       "count": 51,
       "rights": "third_party_textbook",
       "description": "Axler《Linear Algebra Done Right》第四版第 3 章 §3A–3F：143 个原题号逐一对账，51 道独立中文题解；其余原号映射至已有或合录题解。上游 CC BY-NC 4.0；非考题。"
+    },
+    {
+      "id": "ladr4e_ch04",
+      "count": 9,
+      "rights": "third_party_textbook",
+      "description": "Axler《Linear Algebra Done Right》第四版第 4 章：14 个原题号逐一对账，9 道独立中文题解；其余原号映射至已有或合录题解。上游 CC BY-NC 4.0；非考题。"
     }
   ],
   "known_notes": [
@@ -74,7 +80,7 @@
     "taxonomy": "courses/MATH1004/taxonomy.json"
   },
   "sha256": {
-    "questions": "cbc698198a1813667e5cb9b2e507f5b6e2908c40792967c554154a7c707d8a61",
+    "questions": "600885efe40be185f8d73adbbcfa8be74fa436cc9c06fc39cf58979363fcfb4d",
     "taxonomy": "1ae57c0bb8bda78daef4a225c99f15a94a6cae6b46180d85273458b5f794f82e"
   }
 }

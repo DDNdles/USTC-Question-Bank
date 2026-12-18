@@ -360,6 +360,12 @@ Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler�
 
 沿用上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。仅独立中文重述与推导，保留署名、改写标记和源链接；不转存原书、原题文或插图，不适用代码 MIT。
 
+### Sheldon Axler：Linear Algebra Done Right（第四版），第四章 Polynomials
+
+Sheldon Axler，*Linear Algebra Done Right*，第四版，© 2024 Sheldon Axler；[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。第四章只有一个正式习题栏 Exercises 4，#1–14 位于印 pp.129–131／物理 pp.143–145；随文明确核验另按覆盖账指定页码，不计入正式题。
+
+批次 MATH1004/ladr4e_ch04 是在上游 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 条件下的独立中文重述与证明；保留作者署名、源链接和改写标记，限非商业，不适用仓库代码许可。未转载原教材、源题文或插图；不表示作者背书。
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:
