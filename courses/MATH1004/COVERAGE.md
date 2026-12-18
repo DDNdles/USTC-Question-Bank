@@ -711,3 +711,67 @@
 ### §5E 随文明确核验：不计正式题
 
 **Example 5.79，物理 [p.191](https://linear.axler.net/LADR4e.pdf#page=191)／印页 177。** 在总次数不超过 $m$（$m\ge0$）的二元多项式空间中，$D_w^{m+1}$ 和 $D_z^{m+1}$ 都是零算子，因为重复作偏导会耗尽对应变量的次数。若任一者有特征向量 $p\ne0$ 和特征值 $\lambda$，则其 $(m+1)$ 次幂给 $\lambda^{m+1}p=0$，故 $\lambda=0$；常数 $1$ 在两核中，所以 $0$ 实际出现。再按单项式系数比较，$D_wp=0$ 恰好清空所有正 $w$ 次数项，故其核是 $\operatorname{span}(1,z,\ldots,z^m)$；$D_zp=0$ 同理，核是 $\operatorname{span}(1,w,\ldots,w^m)$。这同时验证了正文列出的两个 $0$-特征空间，交只含常数。正文已经证明的 5.72 偏导交换不计另一题。
+
+# Axler 第四版 §6A 习题 #1–17 原位与覆盖
+
+固定来源：Sheldon Axler *Linear Algebra Done Right*（第四版），© 2024 Sheldon Axler，[作者英文 PDF](https://linear.axler.net/LADR4e.pdf)，13 December 2026 修订，404 页，SHA-256 8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2。[也西固定索引，MATH1004](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1004.json) 条目 `intake-MATH1004-e76e49416a37f96d`。源上 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)；授权范围内独立中文重述与证明，不存原文、原图、源文件或作者解答。
+
+范围：Exercises 6A 全节原号 #1–35，物理 pp.205–210／印 pp.191–196。本片段仅 #1–17，共 **17 个原号、21 个以字母子问或单题计的答题目标**；8 个新增条目、9 个已有证明完整专用。#18–35 由另片段覆盖。非习题诗句不计。正常库依据实际主分支对象 `dd7ef2bcd88e595d4826182b5cea642eeae1a6c4`；隔离条目未用。
+
+| 原号 | 物理 / 印页与锚 | 目标 | 覆盖说明 |
+|---|---|---|---|
+| #1 | [p.205 / 191](https://linear.axler.net/LADR4e.pdf#page=205)，Item.624 | 单问 | 新增 `MATH1004-axler4e-6a-01`；对应原条件与全部要求，见独立题解。 |
+| #2 | [p.205 / 191](https://linear.axler.net/LADR4e.pdf#page=205)，Item.625 | 单问 | 新增 `MATH1004-axler4e-6a-02`；对应原条件与全部要求，见独立题解。 |
+| #3 | [p.205 / 191](https://linear.axler.net/LADR4e.pdf#page=205)，Item.626；子项 627–628 | (a)–(b) | 新增 `MATH1004-axler4e-6a-03`；对应原条件与全部要求，见独立题解。 |
+| #4 | [p.205 / 191](https://linear.axler.net/LADR4e.pdf#page=205)，Item.629 | 单问 | 新增 `MATH1004-axler4e-6a-04`；对应原条件与全部要求，见独立题解。 |
+| #5 | [p.206 / 192](https://linear.axler.net/LADR4e.pdf#page=206)，Item.630；子项 631–633 | (a)–(c) | 完整专用 `MATH1009-tb-9.1.2`(4)：(a) 在实内积中 $\langle u+v,u-v\rangle=\lVert u\rVert^2-\langle u,v\rangle+\langle v,u\rangle-\lVert v\rVert^2=\lVert u\rVert^2-\lVert v\rVert^2$，交叉项因对称性抵消；旧证明虽以欧氏空间陈述，展开不使用维数，故同样适用于任意实内积空间。(b) 等范数令右侧为零，故两组和差正交。(c) 从菱形同一顶点取等长邻边 $u,v$，两个对角方向为 $u+v$、$u-v$（或其反向），套 (b) 即垂直。 |
+| #6 | [p.206 / 192](https://linear.axler.net/LADR4e.pdf#page=206)，Item.634 | 单问 | 完整专用 `MATH3002-wang18s-pset11-2-q01`(2)：若 $v=0$，两条件皆成立。若 $v\ne0$ 且对所有 $a$ 都有 $\lVert u\rVert\le\lVert u+av\rVert$，取 $a=-\langle u,v\rangle/\lVert v\rVert^2$；沿用旧证的精确余量式 $\lVert u+av\rVert^2=\lVert u\rVert^2-\lvert \langle u,v\rangle\rvert^2/\lVert v\rVert^2$，因此内积必须为零。反向，正交使平方展开的两交叉项均为零，$\lVert u+av\rVert^2=\lVert u\rVert^2+\lvert a\rvert^2\lVert v\rVert^2\ge\lVert u\rVert^2$ 对所有标量成立。包括实、复两域。 |
+| #7 | [p.206 / 192](https://linear.axler.net/LADR4e.pdf#page=206)，Item.635 | 单问 | 新增 `MATH1004-axler4e-6a-07`；对应原条件与全部要求，见独立题解。 |
+| #8 | [p.206 / 192](https://linear.axler.net/LADR4e.pdf#page=206)，Item.636 | 单问 | 完整专用 `MATH3002-wang18s-pset11-2-q01`(2)：令 $w=(a,b,c,x,y)$、$t=(1,1,1,4,9)$；$\lVert t\rVert=\sqrt{1+1+1+16+81}=10$。将旧证 Cauchy–Schwarz 用于实欧氏内积，得 $\langle w,t\rangle\le\lvert \langle w,t\rangle\rvert\le\lVert w\rVert\lVert t\rVert\le10$。若问上界是否可达，$w=t/10$ 即可。 |
+| #9 | [p.206 / 192](https://linear.axler.net/LADR4e.pdf#page=206)，Item.637 | 单问 | 新增 `MATH1004-axler4e-6a-09`；对应原条件与全部要求，见独立题解。 |
+| #10 | [p.206 / 192](https://linear.axler.net/LADR4e.pdf#page=206)，Item.638 | 单问 | 新增 `MATH1004-axler4e-6a-10`；对应原条件与全部要求，见独立题解。 |
+| #11 | [p.206 / 192](https://linear.axler.net/LADR4e.pdf#page=206)，Item.639 | 单问 | 完整专用 `AI3001-2025f-hw1-04`(2a)：对 $w=(1,2),\,d=(1,3)$，沿用旧证 $\langle w-td,d\rangle=0$ 的解 $t=\langle w,d\rangle/\langle d,d\rangle=7/10$。故 $u=(7/10,21/10)$、$v=w-u=(3/10,-1/10)$；核对 $\langle v,d\rangle=3/10-3/10=0$，且两者和为 $w$。比例因子由线性方程唯一确定。 |
+| #12 | [p.206 / 192](https://linear.axler.net/LADR4e.pdf#page=206)，Item.640；子项 641–642 | (a)–(b) | 完整专用 `MATH3002-wang18s-pset11-2-q01`(2)：(a) 对 $x=(\sqrt a,\sqrt b,\sqrt c,\sqrt d)$、$y=(1/\sqrt a,1/\sqrt b,1/\sqrt c,1/\sqrt d)$，有 $x\cdot y=4$，故 Cauchy–Schwarz 的平方形式给 $\lVert x\rVert^2\lVert y\rVert^2\ge16$，恰是原式。(b) 由旧证余量平方为零当且仅当 $x$ 是 $y$ 的倍数，这要求 $a,b,c,d$ 全为同一正数。反之四数全等使两向量成比例，故等号成立。 |
+| #13 | [p.206 / 192](https://linear.axler.net/LADR4e.pdf#page=206)，Item.643 | 单问 | 完整专用 `MATH3002-wang18s-pset11-2-q01`(2)：取 $x=(a_1,\ldots,a_n)$ 与 $y=(1,\ldots,1)$，$n\ge1$；旧证给 $(\sum a_i)^2\le(\sum a_i^2)n$。除以 $n^2$，即 $(n^{-1}\sum a_i)^2\le n^{-1}\sum a_i^2$，对任意实数有效，不要求它们非负。 |
+| #14 | [p.206 / 192](https://linear.axler.net/LADR4e.pdf#page=206)，Item.644 | 单问 | 新增 `MATH1004-axler4e-6a-14`；对应原条件与全部要求，见独立题解。 |
+| #15 | [p.206 / 192](https://linear.axler.net/LADR4e.pdf#page=206)，Item.645 | 单问 | 完整专用 `MATH1009-tb-9.1.2`(2)：在实平面取两向量从原点出发，三个顶点的几何余弦定理给 $\lVert u-v\rVert^2=\lVert u\rVert^2+\lVert v\rVert^2-2\lVert u\rVert\lVert v\rVert\cos\theta$（同向、反向时也直接成立）；另一方面实内积展开给同一左侧等于 $\lVert u\rVert^2+\lVert v\rVert^2-2\langle u,v\rangle$。比较即 $\langle u,v\rangle=\lVert u\rVert\lVert v\rVert\cos\theta$。按原提示用几何余弦定理作为输入，而不从待证内积式导出该输入。 |
+| #16 | [p.207 / 193](https://linear.axler.net/LADR4e.pdf#page=207)，Item.646 | 单问 | 完整专用 `MATH3002-wang18s-pset11-2-q01`(2)：实欧氏空间的内积为实数，且原题 $x,y$ 都非零，所以 $\lVert x\rVert\lVert y\rVert>0$。Cauchy–Schwarz 给 $\lvert \langle x,y\rangle\rvert/(\lVert x\rVert\lVert y\rVert)\le1$。这使原式的有号比值属于实反余弦的定义域 $[-1,1]$，其角值可唯一取在 $[0,\pi]$。 |
+| #17 | [p.207 / 193](https://linear.axler.net/LADR4e.pdf#page=207)，Item.647 | 单问 | 完整专用 `MATH3002-wang18s-pset11-2-q01`(2)：把实向量坐标取为 $x_k=\sqrt{k}\,a_k$、$y_k=b_k/\sqrt{k}$，$1\le k\le n$。于是 $x\cdot y=\sum a_kb_k$，两平方范数分别为 $\sum ka_k^2$ 与 $\sum b_k^2/k$，代入旧证平方形式即得到原不等式，零向量情形也无除零。 |
+
+## 明确随文核验，不计正式题数
+
+- [物理 p.202／印 p.188](https://linear.axler.net/LADR4e.pdf#page=202)，6.13 前公式后的明示核验。设 $v\ne0$，置 $c=\langle u,v\rangle/\|v\|^2$、$w=u-cv$；按首槽线性，$\langle w,v\rangle=\langle u,v\rangle-c\langle v,v\rangle=0$，且由定义 $u=cv+w$。若 $u=dv+y$ 且 $\langle y,v\rangle=0$，同一等式迫 $d=c$ 进而 $y=w$。该计算与 `MATH3002-wang18s-pset11-2-q01`(2) 的正式旧证相同；上表 #11 再专用于给定平面坐标。
+
+## Axler 第4版 §6A（内积与范数）后段，原 #18–34
+
+原源：Sheldon Axler，*Linear Algebra Done Right*，英文第4版作者正式PDF（版权 2024，作者页 13 December 2026 的取得版本），[物理 p.207／书页193](https://linear.axler.net/LADR4e.pdf#page=207)、[物理 p.208／书页194](https://linear.axler.net/LADR4e.pdf#page=208)、[物理 p.209／书页195](https://linear.axler.net/LADR4e.pdf#page=209)。固定 PDF 404 页，SHA-256 `8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2`。[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)；题干独立中文重述，解答独立推导，未复制书页或图；沿用本节共同署名许可。
+
+**口径：** 17 个正式原号、21 个细项（#18 两款、#30 两款、#33 三款，其余各一）。6 条独立记录；#22 和 #30 分别与 #21、#29 合存，#31、#34 完整专用同组已证恒等式；其他原号复用真旧或保持新。查过正式 GitHub main `08f93c3ac8057f94ad31b30b47fd381a2a649452` 的 33,677 条正常数据，并对同节前稿去重。依 Axler 约定，内积首槽线性，复数第二槽共轭线性。本节较早正文的正交分解随文验证由前段记，不额外占原号。
+
+| 原题 | 物理页及定位 | 处置 | 对应论证 |
+| --- | --- | --- | --- |
+| #18(a)(b) | p.207，Item.648；子项 649、650 | 新 `MATH1004-axler4e-6a-18` | 在每个有限 $[1,R]$ 对 $xf$ 和 $x^{-1}$ 作柯西–施瓦茨，后者平方积分不超过 $1$；两边随 $R$ 上升，允许右边无穷。若 $c=\int_1^\infty f$ 且右边有限，则 $\int_1^\infty(xf-c/x)^2$ 是两边之差，等号由连续性强制 $f=c/x^2$ 且 $c\ge0$，反向直接积分。真 `MATH3004-exam-2021f-m-02` 仅估计不同定义域上的线性泛函，没有原条件及有限等号判据。 |
+| #19 | p.207，Item.651 | 真旧整复 `MATH1004-exam-2024s-f-10` 后段 | 该真实解的酉 Schur 块证明更强的全谱平方和不超过 Frobenius 平方，其子论证适用任意复方阵（不依赖旧题开头的实 SVD）。取任一特征值就得界。初等特用：任意给定基下 $Ax=\lambda x$ 且坐标列 $x\ne0$，第 $j$ 行柯西–施瓦茨给 $\lvert\lambda x_j\rvert^2\le(\sum_k\lvert a_{jk}\rvert^2)(\sum_k\lvert x_k\rvert^2)$。求和约去 $\sum_k\lvert x_k\rvert^2>0$ 即得原目标；这里只用坐标欧氏范数，不需原基正交，也不需章后定理。 |
+| #20 | p.207，Item.652 | 真旧整复 `MATH1002-exam-2020s-quiz-04`(1) 所实用的反向三角不等式 | 旧题证连续时明确采用此不等式；其推导只用三角不等式，在这里完整写出：由 $u=(u-v)+v$ 有 $\lVert u\rVert-\lVert v\rVert\le\lVert u-v\rVert$，交换 $u,v$ 得 $\lVert v\rVert-\lVert u\rVert\le\lVert v-u\rVert=\lVert u-v\rVert$，合成绝对值界。章4第2题的复数模是同一特例，不用它代一般空间。 |
+| #21 | p.207，Item.653 | 新 `MATH1004-axler4e-6a-21`(a) | 两个加减向量的范数平方和为 $16+36=2(9+\lVert v\rVert^2)$，故 $\lVert v\rVert=\sqrt{17}$。新行实际展开内积给平行四边形恒等式，复内积的实交叉项也相消。 |
+| #22 | p.207，Item.654 | 同组完整答于 `MATH1004-axler4e-6a-21`(b) | 取 $a=\lVert u+v\rVert,b=\lVert u-v\rVert$，由 $(a-b)^2\ge0$ 得 $ab\le(a^2+b^2)/2=\lVert u\rVert^2+\lVert v\rVert^2$；不加 #21 的特定长度条件。 |
+| #23 | p.207，Item.655 | 新 `MATH1004-axler4e-6a-23` | 在全部符号组中翻转一个符号，逐对消去展开的实交叉项；平方范数的平均为 $\sum_j\lVert v_j\rVert^2\le m$，必有一组不超过平均，开方得 $\sqrt m$；源排版的根号覆盖 $m$。 |
+| #24 | p.208，Item.656 | 真旧 `MATH3002-wang18s-pset11-2-q02`(1) 的完整限制特用 | 旧证用不交半区间的示性函数；其带上确界范数的二维张成与坐标最大值空间等距。在坐标的两单位轴 $e_1,e_2$ 上，$\lVert e_1\rVert_\infty=\lVert e_2\rVert_\infty=\lVert e_1\pm e_2\rVert_\infty=1$，平方范数平行四边形式两边为 $2$ 和 $4$。所以不可能所有向量的内积范数都等于最大值，原存在命题成立。 |
+| #25 | p.208，Item.657 | 同一真旧 `MATH3002-wang18s-pset11-2-q02`(1) 的完整限制特用 | 有限 $p>0$ 时旧证亦明确包含 $p<1$ 的幂积分量。将两半区间示性函数同时乘 $2^{1/p}$，其张成与题目的二维幂公式等距。直接在坐标两轴算得两范数为 $1$、和差范数各为 $2^{1/p}$；若来自内积，平行四边形式要求 $2\cdot2^{2/p}=4$，即 $p=2$。反方向标准点积确给 $p=2$，无须先保证 $p<1$ 时这公式是一个范数。 |
+| #26 | p.208，Item.658 | 真旧 `MATH1010-exam-2024f-f2-02` 的实值展开专用 | 旧证逐项展开第一对平方范数；在实内积中两交叉项为 $\pm2\langle u,v\rangle$。故两平方范数相减得 $4\langle u,v\rangle$，再除 $4$ 即题式；不用复共轭来代实对称。 |
+| #27 | p.208，Item.659 | 真旧整复 `MATH1010-exam-2024f-f2-02` | 旧题首槽共轭线性，且目标刻意写作旧约定的 $(v,u)$，即这题的首槽线性 $\langle u,v\rangle$。在 Axler 记号 $z=\langle u,v\rangle$ 下，第一对平方范数之差为 $4\operatorname{Re}z$；由 $\langle u,iv\rangle=-iz$，带 $iv$ 的一对差为 $4\operatorname{Im}z$。第一差加上 $i$ 乘第二差，再除以 $4$，恰为 $z$。此符号在复域不可颠倒。 |
+| #28 | p.208，Item.660 | 真旧整复 `MATH3002-wang18s-pset11-2-q02`(2) | 旧解实有任意实/复范数空间的完整 Jordan–von Neumann 证明，无完备假设。取 $q(x)=\lVert x\rVert^2$、$B(x,y)=(q(x+y)-q(x-y))/4$。它实对称，且 $B(x,x)=q(x)$。两次用平行四边形式得 $B(x+z,y)+B(x-z,y)=2B(x,y)$；取 $z=x$ 得倍增，再以中点与半差替换 $x,z$，得第一槽可加。于是对有理数齐次，范数连续性推广到实数；对称性给双线性。在复空间的实底空间上另有 $B(ix,iy)=B(x,y)$，故 $B(ix,y)=-B(x,iy)$，由对称性有 $B(ix,x)=0$。置 $H(x,y)=B(x,y)-iB(ix,y)$；$H(ix,y)=iH(x,y)$、$H(y,x)=\overline{H(x,y)}$，对角值为 $q(x)$，因此复内积正定并诱导原范数。 |
+| #29 | p.208，Item.661 | 新 `MATH1004-axler4e-6a-29`(a) | 给同域各因子原内积逐项相加；首槽线性、共轭对称均逐项；对角值为各因子范数的平方和，仅当所有坐标为零才为零。不假设各因子共用一种内积。 |
+| #30(a)(b) | p.208，Item.662；子项 663、664 | 同组完整答于 `MATH1004-axler4e-6a-29`(b)(c) | 按 $i(u+iv)=-v+iu$ 验首槽乘 $i$ 相容，与实线性合得复线性；交换两项令虚部反号；对角值为 $\lVert u\rVert^2+\lVert v\rVert^2$，所以正定，实嵌入的虚部为零，确还原实内积。§1B #8 的代数复化用于定义，并不替代内积公理验证。 |
+| #31 | p.209，Item.665 | 同组完整答于 `MATH1004-axler4e-6a-32` 的第一步 | 对 $w-u,w-v$ 用两平方范数和的平行四边形式。和为 $2w-u-v$，差为 $v-u$；除 $4$ 再移项即 $\lVert w-(u+v)/2\rVert^2=(\lVert w-u\rVert^2+\lVert w-v\rVert^2)/2-\lVert u-v\rVert^2/4$。这是 #31 的任意三向量恒等式，独立于 #32 的最短性。 |
+| #32 | p.209，Item.666 | 新 `MATH1004-axler4e-6a-32` | 若两不同点以距离 $d$ 同为最近，中点距离平方由上式等于 $d^2-\lVert u-v\rVert^2/4<d^2$，而中点仍在集内，矛盾。只证至多一个，不取闭集、有限维或存在；旧 `AI3001-2025f-hw1-04` 为有限维实列空间投影，不能代这项一般结论。 |
+| #33(a–c) | p.209，Item.667；子项 668–670 | 新 `MATH1004-axler4e-6a-33` | (a) 对每个坐标乘积求导再求和；(b) 令 $g=f$，对固定半径的范数平方求导；(c) 以径向为法向、切速度为正交方向，零速度仍满足正交但不单独决定方向。既有 `MATH1007-tb-9.4.2` 归一后恰覆盖 (b)(c)；其解只用乘积法则，而本题 (a) 明确要求证明这一通用法则，仍并列作答。 |
+| #34 | p.209，Item.671 | 同组 #31 恒等式在三角形的完整内积专用 | 在欧氏平面取边 $c$ 的两端为 $u,v$、对顶为 $w$，则 $\lVert u-v\rVert=c$，$\lVert w-u\rVert,\lVert w-v\rVert$ 为 $a,b$（次序不限），$\lVert w-(u+v)/2\rVert=d$。代上面经内积证明的恒等式得 $d^2=(a^2+b^2)/2-c^2/4$，移项得 $a^2+b^2=c^2/2+2d^2$；完成源指定的内积证明。 |
+
+## Axler 第4版 §6A 正式末题补尾：#35
+
+Sheldon Axler，*Linear Algebra Done Right*，英文第4版作者正式PDF [物理 p.210／书页196](https://linear.axler.net/LADR4e.pdf#page=210)，Item.672。固定 PDF 404 页，SHA‑256 `8a9db7fd315dabc0ec5b809e7c089e5b9525f52bdbc0c079c467198e9f53b2e2`；©2024 Sheldon Axler，作者页 13 December 2026，许可 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。本小封补 #18–34 之后唯一正式原号；物理 p.211 已进入 §6B。p.210 后半的诗是正文旁栏而非数学任务，不录，不复制。查重主库 `08f93c3ac8057f94ad31b30b47fd381a2a649452` 正常数据未见此指定方法及同目标；邻近的 Dirichlet 边值题不代任意多项式边值的有限维构造。
+
+| 原题 | 定位 | 处置 | 数学响应 |
+| --- | --- | --- | --- |
+| #35 | p.210，Item.672 | 新 `MATH1004-axler4e-6a-35`，一原号一目标 | $d\le1$ 或零多项式直接取 $p=q$；其余令 $W$ 为总次数至多 $d-2$ 的多项式空间。按源提示用 $T(r)=\Delta((1-\lVert x\rVert_2^2)r)$ 从 $W$ 到自身。核中乘积调和且球面为零，由准用的唯一性和非零因子推出 $r=0$。有限同维得满射，取目标 $-\Delta q$ 的原像构造 $p$，确与 $q$ 在球面相等。 |
