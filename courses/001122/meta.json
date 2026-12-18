@@ -5,25 +5,25 @@
   "name_en": "Partial Differential Equations",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《偏微分方程》（课号 001122）题库，现有 107 条：2020–2025 年期末题 42 条，2025 秋章俊彦班作业 61 条，2025 秋两班课堂小测新增 4 条。两班小测各有独立来源；章班另 1 道完整复用既有条目。",
+  "description": "中国科学技术大学《偏微分方程》（001122）题库，现有 110 条：期末题 42 条、2025 秋课程作业 61 条、2025 秋两班小测新增 4 条，以及 2026 秋作业 3 新增 3 条。相同题目只做来源映射，不重复计数。",
   "stats": {
-    "total": 107,
+    "total": 110,
     "quarantined": 0,
     "taxonomy_nodes": 36,
     "by_origin": {
       "official": 59,
       "community": 0,
-      "ai": 48
+      "ai": 51
     },
     "by_type": {
-      "proof": 64,
-      "solve": 43
+      "proof": 66,
+      "solve": 44
     },
     "by_difficulty": {
       "1": 1,
-      "2": 7,
-      "3": 38,
-      "4": 39,
+      "2": 8,
+      "3": 39,
+      "4": 40,
       "5": 22
     },
     "exam_years": [
@@ -51,19 +51,26 @@
       "count": 4,
       "rights": "third_party_exam",
       "description": "2025 秋偏微分方程两班课堂小测：章俊彦班、赵立丰班各补 2 条，章班另 1 道完整复用既有记录，覆盖见来源账"
+    },
+    {
+      "id": "pde_2026f_hw3",
+      "count": 3,
+      "rights": "third_party_notes",
+      "description": "2026 秋偏微分方程（章俊彦班）作业 3；9 个原题组中补 3 条，另外 6 个原题组复用，见来源账"
     }
   ],
   "known_notes": [
     "2025 秋偏微分方程（章俊彦班）第 2–4 次作业及 2025 期末真题共 59 题附官方参考解答（origin=official）；作业 1 与 2020/2022/2024 期末真题共 44 题由模型独立推导（origin=ai）。",
     "2025 秋作业 1 第 9(2) 题已由径向微积分基本定理完成 $t>0$ 全区间严格证明，全库已清零隔离（quarantined=0）。",
-    "2025 秋两班课堂小测共 5 个原题组；新增解答独立推导，章班半平面 Dirichlet 题由既有作业记录完整覆盖，不重复计数。章班有日期的来源为课堂测验参考答案册；赵班题页仅标秋季。"
+    "2025 秋两班课堂小测共 5 个原题组；新增解答独立推导，章班半平面 Dirichlet 题由既有作业记录完整覆盖，不重复计数。章班有日期的来源为课堂测验参考答案册；赵班题页仅标秋季。",
+    "2026 秋章俊彦班作业 3 的 9 个原题组逐题核对：3 条新增，6 个原题组沿用既有证明并在覆盖账注明适用条件；新解均为独立推导。"
   ],
   "files": {
     "questions": "courses/001122/questions.jsonl",
     "taxonomy": "courses/001122/taxonomy.json"
   },
   "sha256": {
-    "questions": "c31b0b9b1d75a4e56a09c9ffe59f0dae14a30a6575f3facfbd171040033da3c6",
+    "questions": "afac618d6bdc611fb0e99ddd7f91f51eadd3ba9c73a1c5f6796569e1e06b326b",
     "taxonomy": "b3f455ac6780171f60a18b5023c1e28c2ecc89e9af0a93d2b3c6a0f375df02eb"
   }
 }
