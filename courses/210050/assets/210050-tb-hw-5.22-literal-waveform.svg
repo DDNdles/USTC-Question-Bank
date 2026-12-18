@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="245" viewBox="0 0 810 245" role="img" aria-labelledby="title">
+<title id="title">Original wiring: Q is constant, and v0 is inverted v1</title>
+<rect width="810" height="245" fill="#fff"/>
+<text x="28" y="27" font-family="system-ui,sans-serif" font-size="18" fill="#192e46">Result for the circuit as shown</text>
+<path d="M240 44V218 M360 44V218 M480 44V218 M600 44V218" stroke="#becad9" stroke-dasharray="4 4"/>
+<g fill="#192e46" font-family="system-ui,sans-serif" font-size="18"><text x="28" y="91">v1</text><text x="28" y="148">Q</text><text x="28" y="205">v0</text><text x="769" y="218">t</text></g>
+<g fill="none" stroke="#143864" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M105 100H240V72H360V100H480V72H600V100H755"/>
+<path d="M105 157H755"/>
+<path d="M105 184H247V212H367V184H487V212H607V184H755"/>
+</g></svg>

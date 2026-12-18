@@ -31,3 +31,12 @@ class DigitalLatchEvidenceTests(unittest.TestCase):
         r = self.rows["210050-tb-hw-5.9"]
         self.assertIn("00 \u4fdd\u6301\u300101 \u6e05\u96f6\u300110 \u7f6e\u4f4d\u300111 \u7ffb\u8f6c", r["solution"]["md"])
         self.assertIn("0\u30010\u30011\u30010\u30011", r["answer"]["md"])
+
+    def test_literal_feedback_is_distinct_from_corrected_pulse_design(self):
+        r = self.rows["210050-tb-hw-5.22"]
+        self.assertIn("$D=Q", r["solution"]["steps"][0])
+        self.assertIn(r"$D=\bar Q", r["solution"]["steps"][2])
+        self.assertEqual(r["answer"]["origin"], "ai")
+        refs = {f["sha256"] for f in r["solution"]["figures"]}
+        self.assertEqual(len(refs), 2)
+        self.assertNotIn(r["stem"]["figures"][0]["sha256"], refs)
