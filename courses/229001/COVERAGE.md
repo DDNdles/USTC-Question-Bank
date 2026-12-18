@@ -1451,3 +1451,50 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_s
 - **#9**：该真旧给从 $n=1$ 的通式 $a_1+(n-1)e+d(n-1)(n-2)/2$，其中 $e$ 是第一处相邻差、$d$ 是一阶差的公差。代入 $a_1=a+b+c,e=3a+b,d=2a$ 并展开，确为此处 $an^2+bn+c$，因此同一列的后向差为 $3a+b+2a(n-2)=2an+(b-a)$。也可直接相减验证此式对允许的每个相邻下标成立。它是公差 $2a$ 的等差数列，$a=0$ 就退成常差。
 - **#11**：真旧已证等比数列的一阶差仍以原公比变化，前向差将 $A r^n$ 变成 $A(r-1)r^n$。此处 $A=2,r=3$，每做一次只把系数乘2且保留指数底数3；归纳得第 $j$ 阶为 $\Delta^j a_n=2^{j+1}3^n$（从0编号）。对于每个有限 $j$，两项之比仍为3且非零，不可能成为常数。采用后向差只改变起始下标，不影响结论。
 - **#9 引用。** 两版写承接 [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-arithgoem-arith-sum2)，但该题是等差求和。实际同问法是 [Practice 10](https://discrete.openmathbooks.org/dmoi4/sec_seq-polynomial.html#ww-poly-diff) 的 $a_n-a_{n-1}$；网页默认二次式为 $3n^2-3n-5$，印本物理370页为 $2n^2+3n+2$。这里只登记误指，未重录前段的两个变体；本末段一般式两版相同。
+
+## Levin 4e §4.4 Exponential Sequences：预习、随文、阅读和 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=373) p.373–380（印页353–360）。开篇调查p.373，Worksheet p.374；随文糖果 p.374–375、试代 p.377；Reading p.379–380，Practice p.380。六个Practice均有真实纸网参数差别。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html) 与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。有限和推导、独立中文重述与源勘误均为改动，不附原图、控件、代码和作者答案文案；非代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#sec_seq-exponential-4-2) | 4 | `229001-levin4-seq44-preview-colored-strip-tilings` | 无色长15为987、有色为858993459。提示3/4→5在无色3+5=8，有色$3\cdot205+4\cdot51=819$，基例和两个递推都写清。「较容易」指根4、−1是整数，不夸是所有算法都较易。旧`229001-levin4-graph27-exercise-04`仅与无色长度1或2的分解同模型，不覆盖有色。 |
+| [Preview 1](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#pa-seq-exponential) | 6 | `MATH1009-tb-2.8.2`（特化整复） | 旧真同递推$a_n=5a_{n-1}-6a_{n-2}$由根2、3写$a_n=A2^n+B3^n$，本题第一项$a_0$而非旧下标1。新首项对(1,2)给前五项1,2,4,8,16与$2^n$；(1,3)给1,3,9,27,81与$3^n$；(2,5)给2,5,13,35,97与$2^n+3^n$。每组列表与通项都保。 |
+| [随文糖果题](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#subsec-sum-geometric-3) | 1 | `229001-levin4-seq44-body-doubling-candy-count` | 原问前10次，实际$\sum_{j=0}^9 2^j=1023$，教材网页及固定印本2047是11项。保原问、算式和错因，不静默替换。 |
+| [随文试代](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#sec_seq-exponential-6-5) | 1 | `MATH1009-tb-2.4.3` ＋ `MATH1009-tb-2.6.3`（特化整复） | 原文明确“试代”：对$u_n=A(-2)^n+B3^n$代入$u_n-u_{n-1}-6u_{n-2}$，得到$A(-2)^{n-2}[(-2)^2-(-2)-6]+B3^{n-2}(3^2-3-6)=0$。旧线性分配及齐次递推叠加证明都适用；旧非齐次的系数和1限制不挪作已齐次题的限制。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#rq-seq-recurrence-mc) | 5 | `229001-levin4-seq44-reading-characteristic-root-conditions` | 按作者印本静态次序A/B适用；C已闭式、D有额外常数、E只有特征方程。网页E的评语把一处较早项误写成$a_n$；正文A仍须$a_{n-2}$，故A的实际特征方程为$x^2-3x-1=0$。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#rq-seq-recurrence-fr) | 2 | `MATH1009-tb-2.8.2` ＋ `MATH1009-tb-2.6.3`（特化整复） | 先由递推系数求根和解空间基；代初项只在解组合系数时做。以根2、3为例，$A+B=a_0$、$2A+3B=a_1$唯一解；省略初项仍有两参数，$2^n,3^n$都是不同候选，并非递推无解。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#rq-seq-recurrence-q) | 0 | `229001-levin4-seq44-reading-open-question`（开放参考） | 自拟的重根问题属可检验例子，不代写个人感受，单列不计客观槽。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#ww-arithgeom-geom-sm) | 2 | `229001-hw5-12`（特化整复） | 代旧$(1+x)$有限几何公式的$x=r-1$，必用真实末指数。网页$3\sum_{j=0}^{18}2^j=3(2^{19}-1)=1572861$；印本$6\sum_{j=0}^{19}5^j=6(5^{20}-1)/4=143051147460936$。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#ww-arithgeom-goem-fraction-sum) | 2 | `229001-hw5-12`（特化整复） | 网页$r=-3/5$、指数0至27，和$\frac58(1-(3/5)^{28})$；印本$r=-7/4$、指数0至37，和$\frac4{11}(1-(7/4)^{38})$。指数来自项数而不是最后位次；有限和不要求公比绝对值小于1。原网页 goem 拼写保留。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#ww-rec-tel-itr) | 2 | `229001-sol-c6-04` ＋ `229001-hw5-12`（特化整复） | 两版确实均加$2^n$，累加$a_j-a_{j-1}$给$a_n=a_0+\sum_{j=1}^n2^j=a_0+2^{n+1}-2$。网页$a_0=3$得$2^{n+1}+1$，印本$a_0=-2$得$2^{n+1}-4$，不要从$j=0$再加1。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#ww-rec-croots1) | 2 | `229001-levin4-seq44-practice-characteristic-roots` | 网页根2,−5及首项(2,−3)，故$2^n+(-5)^n$；印本根6,−4、首项(2,2)，故$6^n+(-4)^n$。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#ww-rec-croots-diff-inits) | 4 | `229001-levin4-seq44-practice-characteristic-roots` | 网页两组根4,−3，系数(1,1)、(25/7,10/7)。印本根2,−1，系数(1,1)、(23/3,4/3)。每组按真实独立的首两项求定；不得因根相同忽略第二组。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#ww-rec-croots2) | 2 | `229001-levin4-seq44-practice-characteristic-roots` | 网页根3,−2、初项(1,16)，通项$[18\cdot3^n-13(-2)^n]/5$；印本根2,−1、初项(4,17)，通项$7\cdot2^n-3(-1)^n$。 |
+
+[斐波那契导入](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#sec_seq-exponential-4-4)的首差应从$1,0,1,1,2,\ldots$起；正文列的是移后的尾部。取$\Delta F_n=F_{n+1}-F_n$时，$\Delta F_0=1$、且$n\ge1$有$\Delta F_n=F_{n-1}$。[等比增量](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#sec_seq-exponential-4-6)一般是$\Delta a_n=(r-1)a_n$，不是任意公比都原样复制此序列。[试代段](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#sec_seq-exponential-6-5)中的$0$不是该式$x^2-x-6$的根；$n=2$代入即排除。重复根通常写$(A+Bn)r^n$须$r\ne0$；若重根为0，递推退化为$n\ge2$全零、首两项可自由给定。上述是正文边界与错字，不作为额外原位。
+其它有解例，以及「能看出为何算术反向配对不适用吗」等紧随解释的过渡语，不另立客观题。正式 [Additional Exercises 1–10](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#exercises-sec-recurrence) 另批，本文试代不代替尾段更一般的叠加证明任务。
+本批12个客观原位33目标：4条新数学记录答6原位18目标，6原位15目标由真实解精确特化，另1读后开放位置和1条非唯一参考（共新增5条）。调查的3/4→5提示确实兑现，两个明确随文动作分开，未把同一网页控件的嵌套部件另立题号。
+
+#### Levin 4e §4.4 Exponential Sequences：Additional Exercises
+
+- [作者正式网页](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#exercises-sec-recurrence)与[固定作者 PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf)末段10题同题同序。PDF SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`，物理380–382页（印360–362），末题跨381–382。教材经[也西课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json)定位，依[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)采用 CC BY-NC-SA 4.0，不混入代码 MIT。只发表独立中文重述与作答，不复制原图或答案。
+- 10个原题号、22个末级问位（详列小标号19个、另3题不再编号）。以独立作答目标数28对账；第1题分别给两个后继项，第5题分别计递推、通项和指定根法，第8题先给通解再按三个明问特化，第10题分列七种情况、总数与抵消等式。8条新增涵盖23目标；2组真旧证完整特用涵盖5目标。两版无额外参数变体，也不重复早段练习。
+
+| 原号 | 作者锚 / 固定 PDF 物理页 | 目标数 | 覆盖 |
+| ---: | --- | ---: | --- |
+| 1 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#exercises-sec-recurrence-2) / 380 | 4 | 新：`229001-levin4-seq44-add-01`；后两项、二阶递推与特征根。 |
+| 2 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#exercises-sec-recurrence-3) / 380 | 4 | 新：`229001-levin4-seq44-add-02`；率、递推、两根闭式及任意阶差。 |
+| 3 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#exercises-sec-recurrence-4) / 380 | 1 | 新：`229001-levin4-seq44-add-03`；4的幂代回验证。 |
+| 4 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#exercises-sec-recurrence-5) / 381 | 1 | 整组复用：`MATH1009-tb-2.4.3`、`MATH1009-tb-2.6.3`；完整专用见下。 |
+| 5 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#exercises-sec-recurrence-6) / 381 | 3 | 新：`229001-levin4-seq44-add-05`；四倍糖数的递推与一阶特征法。 |
+| 6 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#exercises-sec-recurrence-7) / 381 | 3 | 新：`229001-levin4-seq44-add-06`；4/5色条带分首块、前六项和根。 |
+| 7 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#exercises-sec-recurrence-8) / 381 | 2 | 新：`229001-levin4-seq44-add-07`；2/3色条带的递推与根。 |
+| 8 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#exercises-sec-recurrence-9) / 381 | 4 | 整组复用：`229001-tb-open-29`；完整专用见下。 |
+| 9 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#exercises-sec-recurrence-10) / 381 | 3 | 新：`229001-levin4-seq44-add-09`；二重根的通解和两初值。 |
+| 10 | [原位](https://discrete.openmathbooks.org/dmoi4/sec_seq-exponential.html#exercises-sec-recurrence-11) / 381–382 | 3 | 新：`229001-levin4-seq44-add-10`；数字分0至6类、求和及差消去。 |
+
+**旧真解的完整专用。**
+
+- **#4**：真旧先把矩阵沿线性组合作 $L(cX+dY)=cL(X)+dL(Y)$，该恒等式不依赖旧题后面所需的非零右端限定；在同一递推的特例中另一旧解也真正用该性质验证封闭性。对任意 $n$，取一行 $L=(1,-\alpha,-\beta)$，并取 $X=(r^n,r^{n-1},r^{n-2})^\top$、$Y=(q^n,q^{n-1},q^{n-2})^\top$。由已知是两解，$L(X)=L(Y)=0$。于是同一行作用于 $cX+dY$ 仍给0，正是其第 $n$ 项的递推关系；逐 $n$ 即证。无需两根相异，也不把线性组合性质冒充张成全部解。
+- **#8**：真旧同一递推已证 $a_n-a_{n-1}$ 恒定。令起差 $d=a_1-a_0$，旧方法直接给所有解 $a_n=a_0+nd=(1-n)a_0+na_1$；反向代入同样成立。原三项：(1) 取 $(1,2)$ 得 $a_n=n+1$；(2) $a_9=30$ 当且仅当 $9a_1-8a_0=30$，全部实初值为 $(a_0,a_1)=(30-9d,30-8d)$、$d$ 任意；若初值限整数，令 $d\in\mathbb Z$（如 $d=3$ 得 $(3,6)$）；(3) 任意实 $x$ 可达，取 $a_0=a_1=x$。若另要求整数初值，则恰所有整数 $x$ 可达，因为表达式整数而同一个常数方案提供每个整数。

@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 813,
+    "total": 826,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 255,
       "community": 2,
-      "ai": 556
+      "ai": 569
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 574
+      "solve": 587
     },
     "by_difficulty": {
-      "1": 42,
-      "2": 333,
-      "3": 286,
+      "1": 44,
+      "2": 339,
+      "3": 291,
       "4": 119,
       "5": 33
     },
@@ -443,6 +443,18 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §4.3 Polynomial Sequences，Additional Exercises 1–12；本批新增 7 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
       "count": 7
+    },
+    {
+      "id": "dmath_levin4_seq44_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.4 Exponential Sequences，预习、阅读、正文及练习；本批新增 5 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 5
+    },
+    {
+      "id": "dmath_levin4_seq44_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §4.4 Exponential Sequences，Additional Exercises 1–10；本批新增 8 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 8
     }
   ],
   "known_notes": [
@@ -465,7 +477,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "b99da82c7420ae1382aa2990bad0de6b86749524e4c5057bda4cc00da57cd429",
+    "questions": "59ed932f59587b41399d784569382242d5b812e9f19be721aeff225e9aa3367c",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }
