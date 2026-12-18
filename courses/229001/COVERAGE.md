@@ -1024,3 +1024,43 @@ Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_c
 | [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-non-disjoint.html#exercises_counting-repeats-3) | 3 | `229001-levin4-count33-add-02` | 数值450；给固定前两位的乘法计数、末位交换的无固定点配对两证。旧 `229001-drill-l19-02` 的奇偶子集配对不是此数位题。 |
 
 本批2个正式原号、3条原列主问，分别计数值与要求的两种证明得5个可答目标；两原号均为新记录，无精准整复。作者提示不加新题，前段 Preview、Reading、Practice 留在各自账中。
+
+## Levin 4e §3.4 Combinations and Permutations：预习、阅读和 Practice
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html) 与[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=250) p.250–262（印页230–242）。预习p.250–252，阅读p.261，Practice p.261–262。十一个Practice原号均有网页与固定印本真变体（第5题两版词不同、答案碰巧相同；第1题的两个相同子问只计一次）。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) 的 openbook-229001-levin-dmoi4 PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`；[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)、[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。独立中文重述和推导为改动，不附原图片、控件或解答文案；非代码MIT。
+
+| 原位 | 客观目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Investigate](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#sec_counting-combperm-5-2) | 1 | `229001-levin4-count34-preview-wand` | 两端无标：五道互异色带排法 $P(10,5)$ 两两成逆序对，得15120；端点可辨才是30240。正文 Example 3.4.13 是作者回解，不重复计。 |
+| [Preview 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#pa-counting-combperm-1) | 7 | `229001-levin4-count34-preview-chip-stacks` | 列出自底到顶十项，分别填加法三空5/5/10、乘法三空2/5/10。允许同色。 |
+| [Preview 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#pa-counting-combperm-2) | 1 | `229001-levin4-count34-preview-chip-stacks` | 前题的十个排列当底、中央两层，再分别加三色之一作顶，共30。 |
+| [Preview 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#pa-counting-combperm-3) | 8 | `229001-levin4-count34-preview-chip-stacks` | 本题五色限各一次，固定蓝底与指定中层的三问3/3/3，蓝底中层选择和合计4/12，全体底层选择和合计5/60，四层120。 |
+| [Preview 4](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#pa-counting-combperm-4) | 6 | `229001-levin4-count34-preview-chip-stacks` | 指定三色的两问均6堆，依颜色集合分组的三空60/6/10，选四色得5。 |
+| [Reading 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#rq-counting-combperm-2) | 1 | `229001-levin4-count34-reading-digit-orders` | 二个互异数字组成一集合对应2条序列，故原说法真，90=2×45。 |
+| [Reading 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#rq-counting-combperm-3) | 1 | `229001-levin4-count34-reading-digit-orders` | 三个互异数字组成一集合对应6条序列，非3条，720=6×120。 |
+| [Reading 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#rq-counting-combperm-q) | 0 | `229001-levin4-count34-reading-open-question`（开放参考） | 保留提出感兴趣问题的开放原位，提供非唯一示例，不替读者宣称个人感受，也不把开放问计入客观目标。 |
+| [Practice 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#ww-cvp-pizza) | 4 | `229001-hw5-02` ＋ `229001-sol-c2-06` ＋ `229001-tb-open-23`（特化整复） | 网页8种恰选4种 $\binom84=70$，印本恰选2种 $\binom82=28$：旧递增序列解给每个子集的唯一编号记法。共通的所有披萨由旧非空幂集加空集为 $255+1=256$；左列自身须排列4个不同配料，按旧逐位选择法得 $8\cdot7\cdot6\cdot5=1680$，不另算右列。 |
+| [Practice 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#ww-cvp-lock) | 2 | `229001-tb-open-23`（特化整复） | 锁的三个位置有顺序、不可重复，照旧逐位选三个互异值。网页45种刻度得 $45\cdot44\cdot43=85140$，印本41种得 $41\cdot40\cdot39=63960$。 |
+| [Practice 3](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#ww-cvp-digits) | 6 | `229001-hw6-12` ＋ `229001-tb-open-23` ＋ `229001-hw5-02`（特化整复） | 数字2至9无前导零问题。允许重用取恒等置换、每位一个独立轮换，在旧任取像公式中设 $n=8$；不重用依次选剩余数字；递增则每个集合只有一个次序。网页长度3：$8^3=512,\ P(8,3)=336,\binom83=56$；印本长度7：$8^7=2097152,\ P(8,7)=40320,\binom87=8$。 |
+| [Practice 4](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#ww-cvp-books) | 6 | `229001-tb-open-23` ＋ `229001-hw5-02` ＋ `229001-drill-l18-01`（特化整复） | 一组给定入选书仅有一种作者字母顺序；按自由次序则该组有 $k!>1$ 种，所以两版都应先判断自由排列更多，倍数分别为14!和19!。网页18选14：$18!/4!=266765571072000,\binom{18}{14}=3060$；印本30选19：$30!/11!=6645143393563388313600000,\binom{30}{19}=54627300$。按作者序给书编号，恰是旧严格递增双射；自由次序为旧逐位选不同项。 |
+| [Practice 5](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#ww-cvp-anagrams-unique) | 2 | `229001-drill-l18-01`（特化整复） | 网页用 troublemakings，印本用 ambidextrously；逐字检查均有14个字母且各不相同。旧圆排列证开头的线性全排列 $n!$ 正是此问所需，不能套圆旋转相除；两版均 $14!=87178291200$。 |
+| [Practice 6](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#ww-cvp-anagrams-two) | 2 | `229001-levin4-count34-practice-anagrams` | 网页 voodoo 固定 v 得 $5!/4!=5$；印本 seeded 固定 s 得 $5!/(3!2!)=10$。`229001-sol-combi-15`只作多重集分母形式的局部线索，新增固定首字母及等纤维理由。 |
+| [Practice 7](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#ww-cvp-anagrams-one-rep) | 2 | `229001-levin4-count34-practice-anagrams` | 网页 academia、印本 goggles 均仅一类重复3次，但字长分别8/7，结果 $8!/3!=6720$ 和 $7!/3!=840$。 |
+| [Practice 8](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#ww-cvp-golf) | 4 | `229001-levin4-count34-practice-golf` | 网页24人6组、印本40人10组。组号固定、组内无序时总数 $(4k)!/(4!)^k$；有 $k$ 位董事、每组一名时总数 $k!(3k)!/(3!)^k$，不能省去董事到组号的 $k!$。 |
+| [Practice 9](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#ww-cvp-round-table) | 2 | `229001-drill-l18-01`（特化整复） | 旧证不同人物圆排按旋转轨道除以总人数；以亚瑟王为锚等价。网页17人得 $16!=20922789888000$，印本14人得 $13!=6227020800$；镜像未被原题等同。 |
+| [Practice 10](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#ww-cvp-functions) | 4 | `229001-hw6-12` ＋ `229001-tb-open-23`（特化整复） | 指定定义域任意编号；旧置换取恒等，每个输入独立选一个像，单射再逐个排除已经用过的像。网页定义域/陪域14/21：$21^{14},21!/7!$；印本13/22：$22^{13},22!/9!$。 |
+| [Practice 11](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#ww-cvp-functions-inc) | 6 | `229001-hw6-12` ＋ `229001-tb-open-23` ＋ `229001-hw5-02`（特化整复） | 与前一位同数任意映射及无重复选像；递增时每个所选像集只可按一个顺序分配。网页域/陪域6/7得 $7^6=117649,\ P(7,6)=5040,\binom76=7$；印本5/6得 $6^5=7776,\ P(6,5)=720,\binom65=6$。 |
+
+正文未另出现可分立的正式练习或 Try it；子节的阶乘、函数、选取示例都有作者解，其中 [Example 3.4.13](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#subsec-quotient-principle-10) 回答同一个魔杖预习问题，明确两端调转视为同一设计，仅作为第一个位置的解释。正式 [Additional Exercises 1–2](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#exercises_counting-combperm) 是独立片段，不在本批。
+本批18个客观原位、65个目标：5条新数学记录覆盖10原位/33目标，8原位/32目标由真旧证明精确特化；另1开放原位和1条非唯一参考（合计新增6条）。预习1的列表按一个交付物计；同原号内每一填项仍保留。Practice 4 两版的先比较要求分别计入；网页印本不双算原号，只有实质不同变体分计目标。
+
+## Levin 4e §3.4 Combinations and Permutations：Additional Exercises 1–2
+
+Oscar Levin [第4版作者网页](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#exercises_counting-combperm)及[同版作者PDF](https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=263) p.263（印页243）的正式 Additional 栏均只有1–2号，两版数学条件相同。第1题独立核了[作者SVG](https://discrete.openmathbooks.org/dmoi4/generated/latex-image/triangle-dots.svg)（3,338字节，SHA-256 `e11dfe378aba2094b91a1380bd3bea2349dd6ef9b3da1eae37e788f6ed0ecc41`）及固定PDF矢量，都是纵5点、横7点，角点共用一次，故11个点。只用等价坐标表示，不重刊图。作者网页本次核对238,527字节，SHA-256 `e099fc3c71d3342c621e75036d97a921c49c50075d835b3b7d121e905769d731`。固定[也西补充索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/229001.json) openbook-229001-levin-dmoi4 的作者PDF为2,401,424字节，SHA-256 `da85572c79111d63ce90e18a116e0551732c6a3725b7bc08aa16b3f4557d55ac`。[作者版权页](https://discrete.openmathbooks.org/dmoi4/front-colophon.html)与 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；更改为独立中文、点坐标数据和证明，非代码MIT、非科大试卷。不附原图、控件或作者解答。
+
+| 原位 | 可答目标 | 对账 | 解答范围 |
+| --- | ---: | --- | --- |
+| [Additional 1](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#exercises_counting-combperm-2) | 1 | `229001-levin4-count34-add-01` | 11点组成的直角双臂中，去掉完全在任一轴上的共线三点，得165−10−35=120。直角与非直角的三角形均可计入；共角不重复。 |
+| [Additional 2](https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html#exercises_counting-combperm-3) | 5 | `229001-levin4-count34-add-02` | 给12取5有序栈的95040；分别说明全栈的12!及给定前缀后余枚全排列的7!；解释按等大小尾部补全分组并推广至n,k。旧 `229001-tb-open-23`、`229001-drill-l18-01`、`229001-drill-l20-03` 仅供逐层选、全排列及固定位置补全的局部依据，未对本题完成前缀商法的两问。 |
+
+本批2个正式原号、5条原列问；把第2题（2）要求的两个阶乘含义分别计数，共6个可答目标。2条新记录，无精准整复。作者提示不另计题；正式栏前的 Preview、Reading、Practice 另行对账。

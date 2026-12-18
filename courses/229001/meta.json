@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
-    "total": 709,
+    "total": 717,
     "quarantined": 14,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 255,
       "community": 2,
-      "ai": 452
+      "ai": 460
     },
     "by_type": {
       "blank": 2,
       "proof": 237,
-      "solve": 470
+      "solve": 478
     },
     "by_difficulty": {
-      "1": 29,
-      "2": 266,
-      "3": 262,
+      "1": 31,
+      "2": 271,
+      "3": 263,
       "4": 119,
       "5": 33
     },
@@ -335,6 +335,18 @@
       "rights": "third_party_textbook",
       "description": "Oscar Levin 第4版 §3.3 Non-Disjoint Outcomes，Additional Exercises 1–2；本批新增 2 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
       "count": 2
+    },
+    {
+      "id": "dmath_levin4_count34_explicit_before_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.4 Combinations and Permutations，预习、阅读、正文及练习；本批新增 6 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 6
+    },
+    {
+      "id": "dmath_levin4_count34_additional",
+      "rights": "third_party_textbook",
+      "description": "Oscar Levin 第4版 §3.4 Combinations and Permutations，Additional Exercises 1–2；本批新增 2 条，网页、印本输入与复用逐项见覆盖账。派生 CC BY-NC-SA 4.0。",
+      "count": 2
     }
   ],
   "known_notes": [
@@ -357,7 +369,7 @@
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "20174cc80c1fe53bf7b37fc7ad92de04721a71c7e9e17ebdcd855ae11da0e55e",
+    "questions": "ca9db78532f08d33f1e54ad74153c7a95b13f583f438e44e8a72e00b3eb04466",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }
