@@ -18,9 +18,6 @@ def load_course(code: str) -> dict[str, dict]:
 class TestBatch7Audit(unittest.TestCase):
     def test_duplicate_quarantines(self):
         dup_checks = {
-            "001506": {
-                "001506-exam-2015s-f2-15": "001506-exam-2015s-f-14",
-            },
             "010177": {
                 "010177-exam-2007f-x-32": "010177-drill-proof-19",
             },
@@ -48,6 +45,16 @@ class TestBatch7Audit(unittest.TestCase):
                 )
                 self.assertEqual(rows[dup]["quality"]["overlap_hint"], canon, msg=dup)
                 self.assertFalse(rows[canon]["quality"]["quarantined"], msg=canon)
+
+    def test_rechecked_2015_duplicate_points_to_source_limitation(self):
+        rows = load_course("001506")
+        duplicate = rows["001506-exam-2015s-f-14"]
+        source = rows["001506-exam-2015s-f2-15"]
+        self.assertTrue(duplicate["quality"]["quarantined"])
+        self.assertEqual(duplicate["quality"]["overlap_hint"], source["id"])
+        self.assertTrue(source["quality"]["quarantined"])
+        self.assertIsNone(source["quality"]["overlap_hint"])
+        self.assertIn("题面与参考栏相互冲突", source["quality"]["quarantine_reason"])
 
     def test_missing_figure_quarantines(self):
         mfig_checks = {
