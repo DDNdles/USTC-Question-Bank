@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 157,
-    "questions": 35387,
+    "questions": 35388,
     "quarantined": 3344,
     "by_origin": {
       "official": 11436,
       "community": 3736,
-      "ai": 20215
+      "ai": 20216
     }
   },
   "courses": [
@@ -3192,12 +3192,12 @@
       "name_en": "Mathematical Modeling",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 17,
+      "total": 18,
       "quarantined": 4,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 17
+        "ai": 18
       },
       "exam_years": [],
       "paths": {
@@ -3206,9 +3206,9 @@
         "meta": "courses/001139/meta.json"
       },
       "sha256": {
-        "questions": "82314bca43ccc10faf656c0dcfc2e552a5032cbeae9810de5d26f9c7e5b6b3e4",
+        "questions": "abb9af87894e630646a4466315b25b59f38a77531b054cc0ee25f562ceca2da9",
         "taxonomy": "de5004756d9ab1bd8864a19922cb634603f4d9a79dcf99324605fb54032138a7",
-        "meta": "925c3e13aa6fe4c30a429a709eb3292b520875d56c294d7b3d5e078881b52223"
+        "meta": "c5d30558f81f136ba823b7622043ed1efc3adb7967c837490643a43a11c85dad"
       }
     },
     {
