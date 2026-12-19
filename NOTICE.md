@@ -892,6 +892,9 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 | `BADM2003` 会计学原理 | `xhs2-study` | third_party_notes | GitHub @15172658790/Blog 仓库 branch_1 经管类/会计学原理 目录（另见 @ustcwpz/USTC-CS-Courses-Resource 镜像）中的《会计学原理》分章教学幻灯片（第1—13章 PPT）与《会计学重点.txt》；课件版权归原作者，仓库声明 CC BY-NC-SA 4.0，仅用于结构化题目转录与独立解答。 |
 | `CHEM1501` 生活中的化学科普实验 | `xhs2-study` | third_party_notes | USTC 评课社区原帖 https://icourse.club/course/4612/#review-91401 附件《【实验讲义】柠檬酸法制备固体燃料电池SDC粉体.pdf》中的 4 道实验思考题；同附件的花朵色素提取与手工皂讲义无思考题，逐条登记排除项。 |
 | `BIO3701` 生物医学论文写作 | `xhs2-study` | third_party_notes | USTC 评课社区原帖附件《生物医学论文写作 期末试卷讲解-本科生.docx》（2025 秋期末试卷重点题目解析，教师发布、学生上传）；仅结构化转录其中题面完整的题目（含第 24 题及裁出的 Fig.1 题图），未转载原始文档；版权归原作者，见 NOTICE.md。 |
+| `CS1507` Python与深度学习基础 | `xhs2-study` | third_party_notes | 课程课件《深度学习框架介绍-pytorch-v2.pptx》随堂练习 1–11（练习1 含两段代码分别列为两题）与《卷积神经网络.pptx》第55页思考题；取自 USTC 评课社区登录附件《往年课件.zip》（原课件作者：张越一、熊志伟、郑歆慰、程栋梁等，2019 年春季）。 |
+| `EE4001` 芯片设计实践 | `xhs2-study` | third_party_notes | 来自 starkerfirst/USTC_2022FA_ICdesign 的 EDA 理论讲义与 Cadence 数字设计实验教程，均为公开课程资料，按仓库规范录入并署名 third_party_notes。 |
+| `ESS2006` 地球和空间科学基础 | `xhs2-study` | third_party_notes | USTC 评课社区共享的《地球和空间科学基础 笔记》（地概笔记.docx）中的嵌入式思考题、节内问题和幻灯片问题；版权归原作者，见 NOTICE.md。 |
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 258,
-    "questions": 39728,
+    "courses": 261,
+    "questions": 39755,
     "quarantined": 2859,
     "by_origin": {
-      "official": 12217,
-      "community": 6394,
-      "ai": 21117
+      "official": 12227,
+      "community": 6405,
+      "ai": 21123
     }
   },
   "courses": [
@@ -7514,6 +7514,83 @@
         "questions": "fd4ee81f016ca4f9874fd641a089f51f583e870820dbb8552648ad11e5bd76b8",
         "taxonomy": "60f6c869f01c2c93e51d14c2bae816092e961459ba2b519d7562196bc3191efe",
         "meta": "ecafd70ee77351b828f5128db4d27dda3c46ba088d2eea7645c2ca523a111f5f"
+      }
+    },
+    {
+      "code": "CS1507",
+      "name": "Python与深度学习基础",
+      "name_en": "Python and Deep Learning Basics",
+      "department": "信息科学技术学院",
+      "category": "common",
+      "total": 13,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 10,
+        "community": 0,
+        "ai": 3
+      },
+      "exam_years": [
+        2019
+      ],
+      "paths": {
+        "questions": "courses/CS1507/questions.jsonl",
+        "taxonomy": "courses/CS1507/taxonomy.json",
+        "meta": "courses/CS1507/meta.json"
+      },
+      "sha256": {
+        "questions": "09b7de60c8bdde8a4b603e0f21ccbbac56abf389cc321765effaeb29b7f81b7c",
+        "taxonomy": "ce62807f1f4554ea690f89b067e49714c52b7c4f22d2a8ca41516fcd55ae9ca8",
+        "meta": "b41d39ee88bf873dbeec7c89eb6a049b9d00f1ee2a4a9b87e5b4db69a304dd4e"
+      }
+    },
+    {
+      "code": "EE4001",
+      "name": "芯片设计实践",
+      "name_en": "The Practice of Chip Design",
+      "department": "集成电路学院（国家示范性微电子学院）",
+      "category": "professional",
+      "total": 3,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 3
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/EE4001/questions.jsonl",
+        "taxonomy": "courses/EE4001/taxonomy.json",
+        "meta": "courses/EE4001/meta.json"
+      },
+      "sha256": {
+        "questions": "621474e48386305ce91013d619eb906314bcfe110dc9e2b7fc02395dd2687d99",
+        "taxonomy": "0a92b6bf9a61fab34bf4d035b8db7cb1e993dae1c892852d06f415c1b6a62048",
+        "meta": "e3a3ad8a33e06be9073b74242c20cc91f9ab94d73ab0630ef951409c9c948e51"
+      }
+    },
+    {
+      "code": "ESS2006",
+      "name": "地球和空间科学基础",
+      "name_en": "Fundamentals of Earth and Space Sciences",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 11,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 11,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/ESS2006/questions.jsonl",
+        "taxonomy": "courses/ESS2006/taxonomy.json",
+        "meta": "courses/ESS2006/meta.json"
+      },
+      "sha256": {
+        "questions": "afc27dae2b0de7493e25c6a57933a10c0f6465b44e3a676481d5d06136f5f372",
+        "taxonomy": "41334ae4b8f8f9e3849bb48e020f055534a3b7a2e6abcd829c42a9535febd3c6",
+        "meta": "f35c2529d185fde4538b280d9390df8f25a99541f92dbb5b287b8977b28a88f5"
       }
     }
   ]

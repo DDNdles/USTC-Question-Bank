@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "course_code": "ESS2006",
+  "nodes": [
+    {
+      "id": "cess2006.solar-nebula",
+      "parent_id": null,
+      "level": 1,
+      "name": "太阳星云与太阳系形成",
+      "chapter_ref": null
+    },
+    {
+      "id": "cess2006.meteorite",
+      "parent_id": null,
+      "level": 1,
+      "name": "陨石与太阳系物质",
+      "chapter_ref": null
+    },
+    {
+      "id": "cess2006.moon",
+      "parent_id": null,
+      "level": 1,
+      "name": "月球形成与演化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cess2006.habitability",
+      "parent_id": null,
+      "level": 1,
+      "name": "行星宜居性",
+      "chapter_ref": null
+    },
+    {
+      "id": "cess2006.aurora",
+      "parent_id": null,
+      "level": 1,
+      "name": "极光与空间物理",
+      "chapter_ref": null
+    },
+    {
+      "id": "cess2006.mars",
+      "parent_id": null,
+      "level": 1,
+      "name": "火星探测与行星改造",
+      "chapter_ref": null
+    },
+    {
+      "id": "cess2006.geomagnetism",
+      "parent_id": null,
+      "level": 1,
+      "name": "地磁学与地磁应用",
+      "chapter_ref": null
+    },
+    {
+      "id": "cess2006.earth-interior",
+      "parent_id": null,
+      "level": 1,
+      "name": "地球内部结构与重力",
+      "chapter_ref": null
+    },
+    {
+      "id": "cess2006.plate-tectonics",
+      "parent_id": null,
+      "level": 1,
+      "name": "板块构造与海底扩张",
+      "chapter_ref": null
+    }
+  ]
+}

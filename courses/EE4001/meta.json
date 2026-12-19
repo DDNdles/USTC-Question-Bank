@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "code": "EE4001",
+  "name": "芯片设计实践",
+  "name_en": "The Practice of Chip Design",
+  "department": "集成电路学院（国家示范性微电子学院）",
+  "category": "professional",
+  "description": "芯片设计实践课程（2022秋）围绕数字集成电路前端到后端流程，涵盖EDA工具使用、静态时序分析、逻辑综合与物理设计；题目来自公开课程资料中的EDA理论讲义思考题与Cadence数字设计实验思考题。",
+  "stats": {
+    "total": 3,
+    "quarantined": 0,
+    "taxonomy_nodes": 4,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 3
+    },
+    "by_type": {
+      "solve": 3
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 3,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 3,
+      "rights": "third_party_notes",
+      "description": "来自 starkerfirst/USTC_2022FA_ICdesign 的 EDA 理论讲义与 Cadence 数字设计实验教程，均为公开课程资料，按仓库规范录入并署名 third_party_notes。"
+    }
+  ],
+  "known_notes": [
+    "资源 starkerfirst/USTC_2022FA_ICdesign 为 2022 秋芯片设计实践公开课程资料；未发现明确再分发许可证，仅作结构化题目收录并在 NOTICE 署名 starkerfirst。",
+    "DA-Lecture06 时序练习原图从 PDF 第24页截取保存为 assets 配图；题干表格与参数按第25页转录。",
+    "数字实验03/04 的思考题仅录入不依赖实验数据即可独立作答的流程归纳题；需在服务器运行 EDA 工具读取实验数据的思考题已逐条登记为排除项。"
+  ],
+  "files": {
+    "questions": "courses/EE4001/questions.jsonl",
+    "taxonomy": "courses/EE4001/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "621474e48386305ce91013d619eb906314bcfe110dc9e2b7fc02395dd2687d99",
+    "taxonomy": "0a92b6bf9a61fab34bf4d035b8db7cb1e993dae1c892852d06f415c1b6a62048"
+  }
+}

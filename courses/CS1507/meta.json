@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "code": "CS1507",
+  "name": "Python与深度学习基础",
+  "name_en": "Python and Deep Learning Basics",
+  "department": "信息科学技术学院",
+  "category": "common",
+  "description": "本课程介绍 Python 语法与进阶应用、神经网络与卷积神经网络基础、PyTorch 深度学习框架及代码实战。题目来源为也西书架收录的 2019 年春季课程资料 USTC 评课社区登录附件《往年课件.zip》（SqrtiZhang/USTC 仓库同名课件中的 Python 课件小练习与课程 210716 已录题目重复，按 duplicate 登记不重录），含 PyTorch 随堂练习 1–11 与卷积神经网络课堂思考题。",
+  "stats": {
+    "total": 13,
+    "quarantined": 0,
+    "taxonomy_nodes": 5,
+    "by_origin": {
+      "official": 10,
+      "community": 0,
+      "ai": 3
+    },
+    "by_type": {
+      "single": 8,
+      "solve": 5
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 5,
+      "3": 6,
+      "4": 2,
+      "5": 0
+    },
+    "exam_years": [
+      2019
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 13,
+      "rights": "third_party_notes",
+      "description": "课程课件《深度学习框架介绍-pytorch-v2.pptx》随堂练习 1–11（练习1 含两段代码分别列为两题）与《卷积神经网络.pptx》第55页思考题；取自 USTC 评课社区登录附件《往年课件.zip》（原课件作者：张越一、熊志伟、郑歆慰、程栋梁等，2019 年春季）。"
+    }
+  ],
+  "known_notes": [
+    "课程名片依据中科大官方课程目录 API：number=CS1507、name=Python与深度学习基础、ename=Python and Deep Learning Basics、dept=信息科学技术学院；书架 kind=general，按 common 归类。",
+    "资源0《往年课件.zip》（97,015,714 字节）内 12 份课件与资源1 GitHub 目录 课件/ 下同名文件逐个 Git blob SHA 一致，题目只录入一次，资源1 中对应题项按 duplicate 登记。",
+    "课件为 2019 年春季课程资料，非扫描件；选择题答案按课件动画页下划线标出选项录入并独立复核。",
+    "练习1 第一段代码（a=300, b=300）按课件交互式分句执行语境作答；若在同一编译单元内执行，相同整数字面量可能被常量池合并，结果会变为 True，已在题解与 quality.note 注明。",
+    "LeNet 练习7 的选项答案 C（48K）为课件所标；逐层计算带偏置参数量约 61.7K，四个选项中 48K 最接近。",
+    "SqrtiZhang/USTC 仓库 课件/python02/Python_Lesson_02.pdf 第12页杨辉三角与第19页 Frac 分数类两题与 courses/210716 已录 210716-xhshelf-computing-lectures-gh-ustc-learning-mate-210716-3sp-deep-learning-practice-01/02 完全同题，按跨课程去重记 duplicate，不在本课重复录入。"
+  ],
+  "files": {
+    "questions": "courses/CS1507/questions.jsonl",
+    "taxonomy": "courses/CS1507/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "09b7de60c8bdde8a4b603e0f21ccbbac56abf389cc321765effaeb29b7f81b7c",
+    "taxonomy": "ce62807f1f4554ea690f89b067e49714c52b7c4f22d2a8ca41516fcd55ae9ca8"
+  }
+}
