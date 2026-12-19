@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001013",
+  "nodes": [
+    {
+      "id": "dg.forms",
+      "parent_id": null,
+      "level": 1,
+      "name": "微分形式及外微分",
+      "chapter_ref": null
+    },
+    {
+      "id": "dg.surface",
+      "parent_id": null,
+      "level": 1,
+      "name": "曲面的局部外蕴几何",
+      "chapter_ref": null
+    },
+    {
+      "id": "dg.surface.param",
+      "parent_id": "dg.surface",
+      "level": 2,
+      "name": "正则参数与切基",
+      "chapter_ref": null
+    },
+    {
+      "id": "dg.surface.forms",
+      "parent_id": "dg.surface",
+      "level": 2,
+      "name": "曲面的第一、第二基本形式",
+      "chapter_ref": null
+    },
+    {
+      "id": "dg.surface.curvature",
+      "parent_id": "dg.surface",
+      "level": 2,
+      "name": "形算子、法曲率与主曲率",
+      "chapter_ref": null
+    },
+    {
+      "id": "dg.surface.ruled",
+      "parent_id": "dg.surface",
+      "level": 2,
+      "name": "柱面与直纹面",
+      "chapter_ref": null
+    },
+    {
+      "id": "dg.metric",
+      "parent_id": null,
+      "level": 1,
+      "name": "曲面度量与映射",
+      "chapter_ref": null
+    },
+    {
+      "id": "dg.metric.isometry",
+      "parent_id": "dg.metric",
+      "level": 2,
+      "name": "比较曲面度量、等距与参数定义域",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 154,
-    "questions": 35308,
+    "courses": 155,
+    "questions": 35312,
     "quarantined": 2385,
     "by_origin": {
       "official": 12757,
       "community": 3780,
-      "ai": 18771
+      "ai": 18775
     }
   },
   "courses": [
@@ -4756,6 +4756,31 @@
         "questions": "feb80fde5b4a3c1ad74332648de03b37cc5b3ac01fd0337e60230f0e71e7b081",
         "taxonomy": "72f1f5586e4288afa5f52bbe00299229695641844042ceaa53a91485c8709830",
         "meta": "4e99aedf6e60023657577ebad5ba79fcaad3f5a348fe483761e2c97eec042167"
+      }
+    },
+    {
+      "code": "001013",
+      "name": "微分几何",
+      "name_en": "Differential Geometry",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 4
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/001013/questions.jsonl",
+        "taxonomy": "courses/001013/taxonomy.json",
+        "meta": "courses/001013/meta.json"
+      },
+      "sha256": {
+        "questions": "c2d537a1af3082693bd748e0064a8a6e44505a19674cb278a6557f20c4c51fca",
+        "taxonomy": "3a6d05152863b3d0e375cbd1c9bab41a26f256751e48882f8a7a2b19ccdac042",
+        "meta": "cfcf0ffc27801aec37bc81cc588aaad1419f03af85bb9a5735c04e99a9ce4b00"
       }
     }
   ]

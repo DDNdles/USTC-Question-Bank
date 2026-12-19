@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "001013",
+  "name": "微分几何",
+  "name_en": "Differential Geometry",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学数学科学学院历史普通微分几何（001013，4 学分、80 学时）。本批仅整理刘世平 2020 秋课程网页直接公开的七份、七页教师手写作业；不代表全学期，不混入微分几何(H)或现代 MATH3009。",
+  "stats": {
+    "total": 4,
+    "quarantined": 0,
+    "taxonomy_nodes": 8,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 4
+    },
+    "by_type": {
+      "proof": 3,
+      "solve": 1
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 2,
+      "3": 2,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "dg_2020f_spliu_homework",
+      "count": 4,
+      "rights": "third_party_notes",
+      "description": "刘世平 2020 秋普通微分几何公开手写作业 HW3/4/12/14/18/19/21，七个物理题页、二十六个正式作答位置；重复曲线和曲面案例在覆盖账中逐项对应，不另作卷面编号。只为未覆盖目标或确有条件缺口另立记录。"
+    }
+  ],
+  "known_notes": [
+    "也西 001705 的条目是教师教学总页的入口；由该入口抵达的 2020 秋普通班独立页面和公开历史班次 00101302、教务历史培养表共同支持正式归类 001013，不改动 001705 或 MATH3009 既有内容。",
+    "教师题页均单页、无附解。保留手稿原课次和题位；仅按曲面定义域、正则性及选取的法向辨析相关陈述。没有题面 PDF 的课次及群内、口头或仅书目编号的题目不计。",
+    "仅保存出处引用、独立数学重述及论证，不转载教师 PDF、手写图或附解；资料权利与仓库代码许可分开。"
+  ],
+  "files": {
+    "questions": "courses/001013/questions.jsonl",
+    "taxonomy": "courses/001013/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "c2d537a1af3082693bd748e0064a8a6e44505a19674cb278a6557f20c4c51fca",
+    "taxonomy": "3a6d05152863b3d0e375cbd1c9bab41a26f256751e48882f8a7a2b19ccdac042"
+  }
+}

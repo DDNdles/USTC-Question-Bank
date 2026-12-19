@@ -303,6 +303,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `EE2007` 运筹学A（自动化系） | `auto_or_problem_session_lp_nlp` | `third_party_notes` | [公开线性习题课](https://github.com/EpiHio/USTC_Automation/blob/f3a539fede85b86c7362a2924d2fd3724ecea73a/3A%E7%A7%8B%20%E8%BF%90%E7%AD%B9%E5%AD%A6A/%E5%A4%8D%E4%B9%A0/%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92%E4%B9%A0%E9%A2%98%E8%AF%BE.pdf)及[公开非线性习题课](https://github.com/EpiHio/USTC_Automation/blob/f3a539fede85b86c7362a2924d2fd3724ecea73a/3A%E7%A7%8B%20%E8%BF%90%E7%AD%B9%E5%AD%A6A/%E5%A4%8D%E4%B9%A0/%E9%9D%9E%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92%E4%B9%A0%E9%A2%98%E8%AF%BE%281%29.pdf)，只重述完整题并独立答，不转载图、手写解；见[逐页覆盖账](courses/EE2007/COVERAGE.md)。 |
 
 | `001705` 微分几何(H) | `dgh_22_spliu_public_hw` | `third_party_notes` | 刘世平[2022 秋教师课程归档](http://staff.ustc.edu.cn/~spliu/Teach_DG2022.html)12份手写作业的数学题独立重述、自解和逐题重复映射；第31次课堂讲义仅用于核记法。不转载作业原文、图、答案或 PDF；[完整题号与来源](courses/001705/COVERAGE.md#刘世平-2022-秋教师手写作业)。 |
+| `001013` 微分几何（普通） | `dg_2020f_spliu_homework` | `third_party_notes` | [2020 秋教师课程归档](http://staff.ustc.edu.cn/~spliu/Teach_DG2020.html)的七份可取作业；[逐题覆盖与来源](courses/001013/COVERAGE.md)，不转载手写原页。 |
 
 | `001702` 实分析(H) | `realh_23s_midterm`、`realh_23s_final`、`realh_20s_midterm`、`realh_21s_midterm`、`realh_21s_final`、`realh_19s_midterm`、`realh_19s_final`、`realh_16s_midterm`、`realh_16s_final`、`realh_17s_midterm`、`realh_25s_midterm` | `third_party_exam` | [荣誉课索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001702.json)的 2016、2019、2021、2023 春公开两卷、2017/2020 春期中及 2025 春期中回忆；独立复述与推导。[逐题覆盖与课号归属](courses/001702/COVERAGE.md)。不转载试卷或已有评分参考。 |
 | `001702` 实分析(H) | `realh_2026s_mid` | `third_party_exam` | [2026 春期中汇编节录](https://ustcmathexam.github.io/USTC/2026realHmid.pdf)；[逐题对照](courses/001702/COVERAGE.md)，不转载原页。 |
@@ -681,6 +682,26 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 此附件是学生答案整理本，并非认证原卷。封面日期 2024 年 7 月 13 日属于整理本，不用作考试日。只使用物理第 1–6 页分别列出的原一至原六题面段；它们与同页后部作答区可分离，作答区不纳入。前两题与王新茂链接所载题相同，后四大题的数学内容不同；不据此推断两个独立官方场次。六个大题号共十二个细目标，二、三、五各三项，一、四、六各一项；原第三题的三个新细目标承载于一条独立记录，余九项完整专用已入库证明。
 
 公开可读不等于授权再分发。只纳入题位索引、来源证明、独立数学重述与推导；不转载附件、同页作答、题文或图像，不将仓库代码授权扩大至第三方材料。
+
+### 001013 普通微分几何 2020 秋刘世平教师公开作业（dg_2020f_spliu_homework）
+
+也西固定索引 [001705.json](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001705.json)（Git blob 8a50b5533167511e1bc5b210fb6e0de1ca6ab63d）的条目 intake-001705-d83b1fd07d85af63 指向[教师教学总页](http://staff.ustc.edu.cn/~spliu/Teaching.html)，该页另外直接链接[2020 秋普通微分几何班页](http://staff.ustc.edu.cn/~spliu/Teach_DG2020.html)。总页及班页分别实取 5,990／6,959 B，SHA-256 分别为 3f8068c6e9f17c8e30dc0a0ad55fdec88fec632bb0de1068fd36852bdcc03394、11dc2c77476bf1f437cc97686b01d8c9ee336577846de075ac2b92727c52dfbf。
+
+教师 2020 页标题不含 H；[该历史秋班的公开班级记录](https://www.icourse.club/course/13474/?sort_by=pubtime&term=20201)列普通微分几何 00101302，[教务历史培养表物理第六页](https://www.teach.ustc.edu.cn/wp-content/uploads/legacy/documents/C9/ustcpy.pdf#page=6)列普通课程编号 001013（4 学分、80 学时）。也西把教师总入口放在 H 类索引，不改变这个旧班课号；不迁移其他课号下的历史记录，也不把本批作业混入 001705 H、现代 MATH3009 或考试档。
+
+7 件共 7 个物理页，分别是班页在对应课次明确直接链接的手写题面。按源所列作答位置（共享条件不按曲线或曲面重复增计）共 26 位。保留完整题位对应；只为缺少的数学目标及必要的字面条件辨析另立 4 条，其余按覆盖账专用既有证明。未附题页的教材编号、课堂口头题和课程群内材料不在本批，不能据此认定该学期或该课程材料全部收录。
+
+| 班页课次及附件 | 字节数 | SHA-256 |
+| --- | ---: | --- |
+| [HW3](http://staff.ustc.edu.cn/~spliu/2020DG/hw3.pdf) | 169,374 | `d22ac285280ddbc73f2a7ed56c5af1e634bdbc4ea4e386ebfd02905a2da7e7d4` |
+| [HW4](http://staff.ustc.edu.cn/~spliu/2020DG/hw4.pdf) | 163,984 | `94061cc9989cb7e1eceb436feb0ea9951597c34d233f6192191420a289070174` |
+| [HW12](http://staff.ustc.edu.cn/~spliu/2020DG/hw12.pdf) | 151,548 | `673e498cf993bfcf43ef0f2804ff906f83c312d32e3b3700cd47b983fb177bb3` |
+| [HW14](http://staff.ustc.edu.cn/~spliu/2020DG/hw14.pdf) | 202,815 | `c6d48c4dc9a2bf560face83cfb42cb62564c6a8ac4d443f0d691a77bc7c82c66` |
+| [HW18](http://staff.ustc.edu.cn/~spliu/2020DG/hw18.pdf) | 155,248 | `eac9b16f83feba9b767ae9ccbd3b951e726d0297e94c396a7a497e8e3ab523f9` |
+| [HW19](http://staff.ustc.edu.cn/~spliu/2020DG/hw19.pdf) | 256,507 | `46d62cca6c326d4f967d292f6f4333bd62ce950b6b6bb2103e198683a66828f9` |
+| [HW21](http://staff.ustc.edu.cn/~spliu/2020DG/hw21.pdf) | 245,500 | `7ccfd817e01d2529a01f83bc299c7bb1e84c4aa128e1510d2462351abe573b04` |
+
+公开可读并不等于获准再分发。只保留题位、链接、独立重述和数学论证，不复制手写 PDF、原文、图像或任何附解；代码许可不因此覆盖这些第三方教学材料。
 
 ## 3. Downstream Usage Responsibility
 
