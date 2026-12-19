@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "001524",
+  "name": "线性代数(B2)",
+  "name_en": "Linear Algebra (B2)",
+  "department": "数学科学学院",
+  "category": "common",
+  "description": "中国科学技术大学历史课程线性代数（B2），课程号 001524（4 学分、80 学时）。本条目只覆盖 2020 秋可核期中题页；现代 MATH1010 同名课程另存，跨课已有证明在覆盖账对照。",
+  "stats": {
+    "total": 4,
+    "quarantined": 0,
+    "taxonomy_nodes": 10,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 4
+    },
+    "by_type": {
+      "proof": 2,
+      "solve": 2
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 2,
+      "5": 0
+    },
+    "exam_years": [
+      2020
+    ]
+  },
+  "batches": [
+    {
+      "id": "la_b2_2020f_mid_chen",
+      "count": 4,
+      "rights": "third_party_exam",
+      "description": "2020 秋线性代数（B2）期中题面（卷印 2020-12-13）。物理 pp.1–6，6 大题 / 15 原标签 / 17 细输出；4 条新独立题解覆盖 8 细输出，其余 9 细输出完整专用。"
+    }
+  ],
+  "known_notes": [
+    "历史编号见 2019 年教务处 C9 课程对应表、2019 培养方案及 2020 秋班次号 00152402；卷印日期和科目，未印课程号。档案目录列 B2 统考并列授课者，扫描上方另有编辑来源信息，不据此认定唯一命题人。",
+    "也西入口在现代 MATH1010 名下；这不是改动或迁移现代题库的依据。公开可访问不等于获准再分发；本条目仅数学条件的独立重述及解答，不收扫描、手写注记或后附答案。"
+  ],
+  "files": {
+    "questions": "courses/001524/questions.jsonl",
+    "taxonomy": "courses/001524/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "c42777baded88036abd44b23693268f1b125c031ef4b8ce9e57c47f7553cfce4",
+    "taxonomy": "eae1c033b2c24a93a0f17a6f3a425c083325937ae71a2a52f9ecb264fb8f4083"
+  }
+}

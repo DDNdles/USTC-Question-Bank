@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 152,
-    "questions": 35589,
+    "courses": 153,
+    "questions": 35593,
     "quarantined": 1779,
     "by_origin": {
       "official": 14156,
       "community": 3827,
-      "ai": 17606
+      "ai": 17610
     }
   },
   "courses": [
@@ -4687,6 +4687,33 @@
         "questions": "cccc87dc604a31b2125ad98e0e53cdec0cec8d1e5e767f2503ef52de84eb10d3",
         "taxonomy": "643fa1f65b2701ac27fa2b158adb66006545af5507f20dd514ccb6a16ccd73d7",
         "meta": "ccf281abe6c8421ef9e3e408ae5273cd7f23c670f22a9c2fde1bbfed8244b4be"
+      }
+    },
+    {
+      "code": "001524",
+      "name": "线性代数(B2)",
+      "name_en": "Linear Algebra (B2)",
+      "department": "数学科学学院",
+      "category": "common",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 4
+      },
+      "exam_years": [
+        2020
+      ],
+      "paths": {
+        "questions": "courses/001524/questions.jsonl",
+        "taxonomy": "courses/001524/taxonomy.json",
+        "meta": "courses/001524/meta.json"
+      },
+      "sha256": {
+        "questions": "c42777baded88036abd44b23693268f1b125c031ef4b8ce9e57c47f7553cfce4",
+        "taxonomy": "eae1c033b2c24a93a0f17a6f3a425c083325937ae71a2a52f9ecb264fb8f4083",
+        "meta": "b2863bf004c546b2fb1d1aba332db743ffc96ba153bbaca19262764e092d1413"
       }
     }
   ]

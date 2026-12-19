@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001524",
+  "nodes": [
+    {
+      "id": "la.matrix",
+      "parent_id": null,
+      "level": 1,
+      "name": "矩阵运算",
+      "chapter_ref": null
+    },
+    {
+      "id": "la.matrix.power",
+      "parent_id": "la.matrix",
+      "level": 2,
+      "name": "矩阵幂与旋转",
+      "chapter_ref": null
+    },
+    {
+      "id": "la.matrix.inverse",
+      "parent_id": "la.matrix",
+      "level": 2,
+      "name": "求逆与分块",
+      "chapter_ref": null
+    },
+    {
+      "id": "la.matrix.product",
+      "parent_id": "la.matrix",
+      "level": 2,
+      "name": "矩阵乘积与矩阵方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "la.det",
+      "parent_id": null,
+      "level": 1,
+      "name": "行列式",
+      "chapter_ref": null
+    },
+    {
+      "id": "la.det.adjugate",
+      "parent_id": "la.det",
+      "level": 2,
+      "name": "经典伴随与行列式",
+      "chapter_ref": null
+    },
+    {
+      "id": "la.operator",
+      "parent_id": null,
+      "level": 1,
+      "name": "线性算子",
+      "chapter_ref": null
+    },
+    {
+      "id": "la.operator.nilpotent",
+      "parent_id": "la.operator",
+      "level": 2,
+      "name": "幂零算子",
+      "chapter_ref": null
+    },
+    {
+      "id": "la.spectrum",
+      "parent_id": null,
+      "level": 1,
+      "name": "特征结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "la.spectrum.diagonal",
+      "parent_id": "la.spectrum",
+      "level": 2,
+      "name": "特征基与对角化",
+      "chapter_ref": null
+    }
+  ]
+}
