@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "017162",
+  "name": "多元统计分析A",
+  "name_en": "多元统计分析A",
+  "department": "统计与金融系",
+  "category": "professional",
+  "description": "中国科学技术大学《多元统计分析A》（017162，专业核心课，3.5 学分）。本批从 USTC 评课社区原帖的 2026 期末试卷回忆版录入 4 道可独立作答的题目（主成分、SVD 极值、Wishart 二次型、球对称与 Beta 分布），解答均为独立推导；同帖课程课件与 Johnson–Wichern 数据集压缩包无独立习题，未录题。",
+  "stats": {
+    "total": 4,
+    "quarantined": 0,
+    "taxonomy_nodes": 4,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 4
+    },
+    "by_type": {
+      "proof": 3,
+      "solve": 1
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 2,
+      "5": 0
+    },
+    "exam_years": [
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 4,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区《多元统计分析A（杨亚宁）》原帖（https://icourse.club/course/22474/#review-103648）附件《26多元统计分析A期末.pdf》，2026 春期末回忆版；用户回忆整理，无官方答案。"
+    }
+  ],
+  "known_notes": [
+    "2026 期末试卷为 USTC 评课社区用户上传的回忆版（附件《26多元统计分析A期末.pdf》），非官方原卷，无官方答案；所录题目解答均为独立推导。",
+    "回忆版第一题缺少相关系数矩阵 R 与因子载荷 L 的具体数值、第二题缺少距离矩阵 D，无法独立作答，未录入；第四题第（3）问缺少 u、v 的非负/同号条件，按题面条件命题不成立（取非负矩阵 $A$ 的近似反例可使左端超过 $2\\sigma_1$），故仅录第四题第（1）（2）问。",
+    "另一资源《多元统计分析.zip》（课程 1707 原帖附件，12 份课件 PDF 与 103 份 Johnson–Wichern 教材数据集）逐份核读后确认无独立可作答习题，未录题。"
+  ],
+  "files": {
+    "questions": "courses/017162/questions.jsonl",
+    "taxonomy": "courses/017162/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "9f34c6251149b516e664deced6b1bdf57c58d6808c29ba5ae567fc23101ade74",
+    "taxonomy": "e1c03187cc8be8a140413ea53fcdf4bb93bf492c311e737c312c92c2f4579963"
+  }
+}

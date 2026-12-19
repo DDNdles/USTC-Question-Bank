@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "code": "008185",
+  "name": "分子生物学I",
+  "name_en": "Molecular Biology I",
+  "department": "生命科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学生命科学学院专业核心课《分子生物学I》题库。收录也西书架索引的 USTC 评课社区课程资料：2025春分子生物学回忆卷（填空题、名词解释、判断题、简答题）与《分子生物学提纲》（各章思考题、课后思考及转录部分小测/作业题），涵盖遗传物质与DNA结构、基因组与染色质、DNA复制、转录与转录调控、RNA加工、翻译、遗传密码与突变、基因组进化等内容。",
+  "stats": {
+    "total": 90,
+    "quarantined": 0,
+    "taxonomy_nodes": 10,
+    "by_origin": {
+      "official": 0,
+      "community": 27,
+      "ai": 63
+    },
+    "by_type": {
+      "blank": 9,
+      "single": 18,
+      "solve": 63
+    },
+    "by_difficulty": {
+      "1": 11,
+      "2": 53,
+      "3": 26,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 42,
+      "rights": "third_party_exam",
+      "description": "2025春《分子生物学回忆卷》（USTC评课社区课程21223点评附件，考生回忆整理）；版权归原作者，仅结构化录题并署名。"
+    },
+    {
+      "id": "xhs2-study",
+      "count": 48,
+      "rights": "third_party_notes",
+      "description": "《分子生物学提纲》（吴炳睿整理，USTC评课社区课程13247点评附件）；版权归原作者，仅结构化录题并署名。"
+    }
+  ],
+  "known_notes": [
+    "xhs2-exams：2025春分子生物学回忆卷为考生凭记忆整理的回忆版，非学校官方试卷原件；判断题顺序与原卷不同，填空题回忆缺失1空（“可能是第4题里的”，已录入可复原题面），题面与答案均需结合原资料核对。",
+    "xhs2-study：《分子生物学提纲》（吴炳睿，PB24081512）为学生整理的学习提纲，含第1/7章思考题、第17/34/41章课后思考、第50章复制计算题以及第65.3节“转录部分小测&作业”；提纲原文附有参考答案的题目标注 answer.origin=community，未附答案的思考题/计算题由 AI 独立求解标注 ai。",
+    "两资源均无扫描图直读题；本课程未附原始文件，仅以结构化题目入库。"
+  ],
+  "files": {
+    "questions": "courses/008185/questions.jsonl",
+    "taxonomy": "courses/008185/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "350d04ce811a48f97485c7ce814e883f648f6a8c8c00ce568082ba7df4028b51",
+    "taxonomy": "8c69ce9b6243c5279db7fbf94b0a3e3bcb6dc903a493d713e9ad85e5b70836f3"
+  }
+}
