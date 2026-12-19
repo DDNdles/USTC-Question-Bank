@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "course_code": "BADM2003",
+  "nodes": [
+    {
+      "id": "cbadm2003.basics",
+      "parent_id": null,
+      "level": 1,
+      "name": "会计学基础与会计恒等式",
+      "chapter_ref": "第1章 会计学基础"
+    },
+    {
+      "id": "cbadm2003.cycle",
+      "parent_id": null,
+      "level": 1,
+      "name": "会计循环与借贷记账法",
+      "chapter_ref": "第2章 会计循环"
+    },
+    {
+      "id": "cbadm2003.receivables",
+      "parent_id": null,
+      "level": 1,
+      "name": "货币资金与应收项目",
+      "chapter_ref": "第4章 货币资金与应收项目"
+    }
+  ]
+}

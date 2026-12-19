@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "BADM2003",
+  "name": "会计学原理",
+  "name_en": "Principles of Accounting",
+  "department": "工商管理系",
+  "category": "professional",
+  "description": "中国科学技术大学《会计学原理》（BADM2003，工商管理系专业课，2学分）。本批从 GitHub 学生镜像仓库的《会计学原理》分章幻灯片与重点目录（第1—13章 PPT、《会计学汇总_6_slides_per_page.pdf》、《会计学重点.txt》）中录入 4 道可独立作答的题目：第1章案例分析（债权债务转让）、经济业务对会计恒等式的影响、会计恒等式填表计算，以及第4章坏账准备计提练习；解答均为独立推导/分析。其余章节为知识点讲授及无独立设问的课件案例/例题，未录题。",
+  "stats": {
+    "total": 4,
+    "quarantined": 0,
+    "taxonomy_nodes": 3,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 4
+    },
+    "by_type": {
+      "solve": 4
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 1,
+      "3": 3,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 4,
+      "rights": "third_party_notes",
+      "description": "GitHub @15172658790/Blog 仓库 branch_1 经管类/会计学原理 目录（另见 @ustcwpz/USTC-CS-Courses-Resource 镜像）中的《会计学原理》分章教学幻灯片（第1—13章 PPT）与《会计学重点.txt》；课件版权归原作者，仓库声明 CC BY-NC-SA 4.0，仅用于结构化题目转录与独立解答。"
+    }
+  ],
+  "known_notes": [
+    "题目来自课程分章教学幻灯片（第1—13章 PPT，未标注学年/学期），非试卷原卷；幻灯片未附标准答案，所录 4 题答案与解析均为独立推导/分析。",
+    "目录中《第9章  负债 (1).pptx》与《第9章  负债.pptx》字节一致（SHA-256 相同），《会计学汇总_6_slides_per_page.pdf》为13章 PPT 的6合1缩印汇总（27页，159页幻灯片），均按重复/汇总资料处理，不重复录题；《会计学重点.txt》为考点提纲，无独立习题。",
+    "第1章第7页案例分析为开放性讨论题，课件未附标准答案，答案依据会计主体假设及债权债务承担规则独立分析；第4章第6页练习原文“年末应收账款月余额”按“年末应收账款余额”理解。",
+    "其余课件案例/例题（第1章第11页8项业务之外的知识点、第2章第6页试算平衡举例、第4章第11—13页高龄应收账款案例、第5章第5页存货跌价举例、第9章第12—14页秦池案例等）无独立设问或为已给答案的课堂例题，未录题，详见 ledger 的 rejected_items。"
+  ],
+  "files": {
+    "questions": "courses/BADM2003/questions.jsonl",
+    "taxonomy": "courses/BADM2003/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "fb89dbb14dfad314a1a6dcbd3572e64a68756f33e2397a16f0a6525badbf2e8b",
+    "taxonomy": "ac253e73407001b501611e23499d57c726c8b730e06364cd1cdae1fab05621c0"
+  }
+}

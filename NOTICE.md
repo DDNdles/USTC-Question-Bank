@@ -885,6 +885,12 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 | `008193` 免疫生物学II | `xhs2-study` | third_party_community | USTC 评课社区《免疫生物学II》课程原帖附件《免疫生物学II 考试复习整理（考前版）》（学生整理复习资料，含参考作答） |
 | `008508` 分子生物学 | `xhs2-study` | third_party_notes | USTC 评课社区课程 18306 点评附件《分子生物学归纳.rar》内 4 份学生课程笔记 PDF（Note1.pdf、Note2-转录与翻译.pdf、Note3-1-原核生物基因表达调控.pdf、Note3-2-真核生物基因表达调控.pdf）中的 HW、复习思考题与本章总结；版权归原作者，仅结构化录题并署名。 |
 | `015039` 市场营销学 | `xhs2-study` | third_party_notes | GitHub 15172658790/Blog branch_1 经管类/市场营销 目录下 8 份《市场营销学讲课幻灯片》（PPT，共 511 页；含第五讲重复版本）中题面完整的课堂思考题、章末作业题与案例分析题；课件版权归原作者/授课教师，仓库声明无特别声明资料 CC BY-NC-SA 4.0，仅收录整理后的题目与解析，不提交原件。 |
+| `014007` 固体材料结构基础 | `xhs2-study` | third_party_notes | 引自 YIXUAN CHE 个人主页 http://home.ustc.edu.cn/~zz0312/StrucMater.html 公开的《固体材料结构基础 复习指导（Guidance Manual，014007 Fall 2023）》MatStruct.pdf 习题与参考答案（第 1–32 题共 32 题）；原 PDF 未转存入库。 |
+| `019151` 有机化学基础实验(上) | `xhs2-study` | third_party_notes | USTC 评课社区 2026 春《有机化学基础实验(上)》课程原帖（https://icourse.club/course/26278/#review-103058）点评附件《有机化学实验_考点总结与模拟卷.pdf》（15 页）第四部分模拟试卷及第五部分参考答案；该资料由上传者自述借助 AI 生成，非官方试卷，题面与答案版权归原作者，本题库仅作结构化整理与独立核验。 |
+| `019176` 分析化学II | `xhs2-study` | third_party_notes | 评课社区用户上传的《仪器分析——光谱法.pdf》复习问答（81题），非官方试卷；按讲义问答要点结构化录入。 |
+| `038011` 量子信息导论 | `xhs2-study` | third_party_notes | 也西书架 study 类资源《量子信息导论 复习资料》（made by cxy，USTC 评课社区附件）p.31 CSS 码课件中的 1 道作业题；资源为扫描版 PDF，答案由独立推导给出。 |
+| `BADM2003` 会计学原理 | `xhs2-study` | third_party_notes | GitHub @15172658790/Blog 仓库 branch_1 经管类/会计学原理 目录（另见 @ustcwpz/USTC-CS-Courses-Resource 镜像）中的《会计学原理》分章教学幻灯片（第1—13章 PPT）与《会计学重点.txt》；课件版权归原作者，仓库声明 CC BY-NC-SA 4.0，仅用于结构化题目转录与独立解答。 |
+| `CHEM1501` 生活中的化学科普实验 | `xhs2-study` | third_party_notes | USTC 评课社区原帖 https://icourse.club/course/4612/#review-91401 附件《【实验讲义】柠檬酸法制备固体燃料电池SDC粉体.pdf》中的 4 道实验思考题；同附件的花朵色素提取与手工皂讲义无思考题，逐条登记排除项。 |
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

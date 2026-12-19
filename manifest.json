@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 251,
-    "questions": 39554,
+    "courses": 257,
+    "questions": 39717,
     "quarantined": 2859,
     "by_origin": {
       "official": 12207,
-      "community": 6239,
-      "ai": 21108
+      "community": 6393,
+      "ai": 21117
     }
   },
   "courses": [
@@ -7333,6 +7333,160 @@
         "questions": "2205a395978717dd37c9031b593440b8bb3f933812f66746b30c1178c0e2f418",
         "taxonomy": "38609df064fe3eab0bc9967485e484eed6885f08f575804a24da3803bab7fcd4",
         "meta": "e1b5b319c025ff7722a90410313f6c36c930170cd7080db6c395c2bb6fa2fdea"
+      }
+    },
+    {
+      "code": "014007",
+      "name": "固体材料结构基础",
+      "name_en": "Basic Structures of Solid Materials",
+      "department": "材料科学与工程系",
+      "category": "professional",
+      "total": 32,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 32,
+        "ai": 0
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/014007/questions.jsonl",
+        "taxonomy": "courses/014007/taxonomy.json",
+        "meta": "courses/014007/meta.json"
+      },
+      "sha256": {
+        "questions": "a230b20fd50d6ba87edd19fb8ac478e70e787a95bf569bd1b34c5f62a8838838",
+        "taxonomy": "d017ccfe77cbc549a673371c5b09a5f72ad3afa325d144911c624fda0a3ebb39",
+        "meta": "c8f21075a4c547fdd55b6861456293c4ec0ccd081a74f6c38bf094d5e4798194"
+      }
+    },
+    {
+      "code": "019151",
+      "name": "有机化学基础实验(上)",
+      "name_en": "Experiment of Organic Chemistry I",
+      "department": "化学系",
+      "category": "professional",
+      "total": 41,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 41,
+        "ai": 0
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/019151/questions.jsonl",
+        "taxonomy": "courses/019151/taxonomy.json",
+        "meta": "courses/019151/meta.json"
+      },
+      "sha256": {
+        "questions": "0a07a14282f58d2027d16ce5db3cf68c95b1ad62406a5de5e4d399563589f779",
+        "taxonomy": "ce9825cca4c506d5ff37d02faa7dfcbf473b435d14efade048909e5f74f847d0",
+        "meta": "9ef39566c6e3c022426eb42377b71593825c4dd05707dfe22b709a8f706824ac"
+      }
+    },
+    {
+      "code": "019176",
+      "name": "分析化学II",
+      "name_en": "Analytical Chemistry II",
+      "department": "化学系",
+      "category": "professional",
+      "total": 81,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 81,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/019176/questions.jsonl",
+        "taxonomy": "courses/019176/taxonomy.json",
+        "meta": "courses/019176/meta.json"
+      },
+      "sha256": {
+        "questions": "5c90214de5d6c92a43ac7fce948c1661e8f9e94b0b3b5b7da7cd5493bc0fd647",
+        "taxonomy": "1131db2a8ba1561d6370df08cf4ab7280d404d646f8ee20154b340e5269b35c7",
+        "meta": "632e31506ea556bed2b2457f59466f79d5e7fc21ea8c4858cbe5f5ff97487b35"
+      }
+    },
+    {
+      "code": "038011",
+      "name": "量子信息导论",
+      "name_en": "Introduction to Quantum Information",
+      "department": "光学与光学工程系",
+      "category": "professional",
+      "total": 1,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 1
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/038011/questions.jsonl",
+        "taxonomy": "courses/038011/taxonomy.json",
+        "meta": "courses/038011/meta.json"
+      },
+      "sha256": {
+        "questions": "41b42a7173d1c9de5690999db4ebbe9912efe7dfda2cfa4360891cc2a595a84c",
+        "taxonomy": "a33fe8da390d6ba61b112bba36c243cb48467a0f78f2db01cf787dfacca1b968",
+        "meta": "3ad28b3b2afae848d4282cb303c09f93f661421e33226373c56bc52f5f9baf24"
+      }
+    },
+    {
+      "code": "BADM2003",
+      "name": "会计学原理",
+      "name_en": "Principles of Accounting",
+      "department": "工商管理系",
+      "category": "professional",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 4
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/BADM2003/questions.jsonl",
+        "taxonomy": "courses/BADM2003/taxonomy.json",
+        "meta": "courses/BADM2003/meta.json"
+      },
+      "sha256": {
+        "questions": "fb89dbb14dfad314a1a6dcbd3572e64a68756f33e2397a16f0a6525badbf2e8b",
+        "taxonomy": "ac253e73407001b501611e23499d57c726c8b730e06364cd1cdae1fab05621c0",
+        "meta": "f32ce979e5dae1e0ef6b05958e63c7078c677bbc72e85505c14fb1face4492ff"
+      }
+    },
+    {
+      "code": "CHEM1501",
+      "name": "生活中的化学科普实验",
+      "name_en": "The Popular Science Experiments of Chemistry in Life",
+      "department": "化学系",
+      "category": "common",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 4
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/CHEM1501/questions.jsonl",
+        "taxonomy": "courses/CHEM1501/taxonomy.json",
+        "meta": "courses/CHEM1501/meta.json"
+      },
+      "sha256": {
+        "questions": "ec98de42b57bcbbfec500e83083669e368fa714a059d06702532adf9f5e60ebc",
+        "taxonomy": "b529af0648b8f06327ad5763c3047c45aee7c49e900aad0ce6ad703e35e27262",
+        "meta": "727dfec4d0bd8638ad44ce09481ccd96613cbcb795db14bb60a18bc4265cc954"
       }
     }
   ]
