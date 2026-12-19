@@ -149,6 +149,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `MATH2003` 几何学基础 | `geom_exams`, `geom_recital` | `third_party_exam` / `third_party_notes` | 中国科学技术大学《几何学基础》（MATH2003）2021–2025 年期中/期末真题及参考解答与习题课讲义习题（源自 [USTC_Study_Materials_Navigation](https://github.com/TwinJades/USTC_Study_Materials_Navigation)、[ustcmathexam](https://ustcmathexam.github.io/) 与 [feixu 镜像](https://share.feixu.site/)） |
 | `MATH2003` 几何学基础 | `geom_2022f_pset08_13_wang` | `third_party_notes` | [2022 秋教师课程页](http://staff.ustc.edu.cn/~wangzuoq/Courses/22F-Geometry/index.html)所列 8-2、13-1；[逐题覆盖与来源](courses/MATH2003/COVERAGE.md)。 |
 | `MATH2003` 几何学基础 | `geom_2022f_pset04_05_wang` | `third_party_notes` | [2022 秋教师课程页](http://staff.ustc.edu.cn/~wangzuoq/Courses/22F-Geometry/index.html)所列 4-1、5-2；[逐题覆盖与来源](courses/MATH2003/COVERAGE.md)。 |
+| `MATH2003` 几何学基础 | `geom_2022f_pset09_wang` | `third_party_notes` | [2022 秋教师课程页](http://staff.ustc.edu.cn/~wangzuoq/Courses/22F-Geometry/index.html)所列 9-1、9-2；[逐题覆盖与来源](courses/MATH2003/COVERAGE.md)。 |
 | `MATH2001` 计算方法 | `num_exams`, `num_hw` | `third_party_exam` / `third_party_notes` | 中国科学技术大学《计算方法》（MATH2001）2005–2025 学年期中/期末与模拟真题、2023/2025 春课程作业（含补充题）与计算方法练习题（源自 [USTC_Study_Materials_Navigation](https://github.com/TwinJades/USTC_Study_Materials_Navigation)、[feixu 镜像](https://share.feixu.site/) 与 [评课社区](https://icourse.club/)） |
 | `MATH3011` 运筹学 | `or_2021f_recall`, `or_2025f_final`, `or_2023f_quiz`, `or_ch1_homework`, `or_hw4_constrained`, `or_recital2_net_dp`, `or_recital3_ucp` | `third_party_exam` / `third_party_notes` | 中国科学技术大学《运筹学》（MATH3011）2025 秋期末完整卷、2023 秋期中小测（源自 [评课社区](https://icourse.club/course/23685/#review-99460)）、[`guidongnan`](https://github.com/guidongnan/ustc_ds_undergraduate_course) 2021 秋期末回忆稿与第 1/4 章作业及习题课讲义 |
 | `MATH3011` 运筹学 | `or_2021f_final_recall_pdf` | `third_party_exam` | 2021 秋期末回忆 PDF，同场补缺；[逐题覆盖与来源](courses/MATH3011/COVERAGE.md)。 |
@@ -757,6 +758,17 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 | [PSet05-2.pdf](http://staff.ustc.edu.cn/~wangzuoq/Courses/22F-Geometry/PSets/PSet05-2.pdf) | 1 页／241,272 B | `2dff102616d2160f6d581a00c5984c5a2144b3db0320a096caf383148dbbf3f3` | 2022-10-18 课前 |
 
 本批仅处理这两件固定题页可独立确认的任务：4-1 (3) 的正交化与补全，5-2 明示选做中的三项球面几何，包括适用条件的校勘。仅由课本编号或页码指定的要求按原位置留待核实，不从外部版本拼题。补全题只保留三个符号坐标，不读取、使用或索取个人数字。作业截止不是考试日期；不涉及同课其余讲次和作业。公开页面和索引不构成再分发许可；仅保留出处并收入独立数学重述和证明，不转载题页、语句或图形。
+
+### MATH2003 几何学基础：王作勤 2022 秋作业 9-1 与 9-2（geom_2022f_pset09_wang）
+
+[中国科大数学科学学院王作勤教师的 2022 秋课程主页](http://staff.ustc.edu.cn/~wangzuoq/Courses/22F-Geometry/index.html)直接链接这两件历史作业；[同学期班次记录](https://www.icourse.club/course/21922/?sort_by=score&term=20221)旁证班号 MATH200301。[也西固定 MATH2003 目录](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH2003.json)以 intake-MATH2003-e5f5d2eebde2a761 链接教师主页（索引文件 Git blob 8bf100e2b05ea9372165a73a7f4fee0a0d4df5dc）。两件作业题页不另印课号。
+
+| 题页 | 物理页数／大小 | SHA-256 | 题页所印截止 |
+| --- | --- | --- | --- |
+| [PSet09-1.pdf](http://staff.ustc.edu.cn/~wangzuoq/Courses/22F-Geometry/PSets/PSet09-1.pdf) | 1 页／32,717 B | `3e9fc48e3989cea25d2056b2978b38a66811ed75baa53dd516b62833af83008f` | 2022-11-17 课前 |
+| [PSet09-2.pdf](http://staff.ustc.edu.cn/~wangzuoq/Courses/22F-Geometry/PSets/PSet09-2.pdf) | 1 页／42,560 B | `c16003c2404439fdceb0b9abc65169336634b022cfffe63fd79a6717a33211ab` | 2022-11-17 课前 |
+
+批次只处理两题页明确写出的任务：9-1 (3) 的矩阵乘积，9-2 (1) 的小阶群与空间旋转、(2) 的乘法群与行列式。已完整覆盖的目标链接正常旧题；指向课本编号但不印题面的要求仍分别留账，不把读书指引另写为新题。矩阵中的字母只作为符号参数。截止时间不作考试日，也不涉及教师页其余日次的作业。公开检索和索引不授予再分发许可；只保留出处并收入独立数学重述和解答，不转载原题页或图。
 
 ## 3. Downstream Usage Responsibility
 
