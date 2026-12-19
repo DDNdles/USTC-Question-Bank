@@ -144,6 +144,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `MATH2001` 计算方法 | `num_exams`, `num_hw` | `third_party_exam` / `third_party_notes` | 中国科学技术大学《计算方法》（MATH2001）2005–2025 学年期中/期末与模拟真题、2023/2025 春课程作业（含补充题）与计算方法练习题（源自 [USTC_Study_Materials_Navigation](https://github.com/TwinJades/USTC_Study_Materials_Navigation)、[feixu 镜像](https://share.feixu.site/) 与 [评课社区](https://icourse.club/)） |
 | `MATH3011` 运筹学 | `or_2021f_recall`, `or_2025f_final`, `or_2023f_quiz`, `or_ch1_homework`, `or_hw4_constrained`, `or_recital2_net_dp`, `or_recital3_ucp` | `third_party_exam` / `third_party_notes` | 中国科学技术大学《运筹学》（MATH3011）2025 秋期末完整卷、2023 秋期中小测（源自 [评课社区](https://icourse.club/course/23685/#review-99460)）、[`guidongnan`](https://github.com/guidongnan/ustc_ds_undergraduate_course) 2021 秋期末回忆稿与第 1/4 章作业及习题课讲义 |
 | `001046` 数值分析 | `numanal_exams`, `numanal_notes` | `third_party_exam` / `third_party_notes` | 中国科学技术大学《数值分析》（001046）2023–2026 春期中/期末真题及回忆版（源自 [USTC Math Exam](https://ustcmathexam.github.io/)）与 2026 课件思考题（源自 [评课社区](https://icourse.club/course/25072/#review-102390)）；2025 春期中含学生手写作答与打印版非官方解答，均按 `community` 标注 |
+| `001046` 数值分析 | `numanal_2023_final_q4` | `third_party_exam` | 2023 春归档第 4 题，依原网格独立求解；见[全卷逐题对照](courses/001046/COVERAGE.md)及下方来源说明。 |
 | `MATH3014` 数值分析进阶 | `numadv_2026s_final` | `third_party_exam` | 2026 春公开排版期末回忆卷；见[课程来源对账](courses/MATH3014/COVERAGE.md)及下方独立来源说明。不转载归档题面。 |
 | `001125` 数值代数 | `numalg_exams` | `third_party_exam` | 中国科学技术大学《数值代数》（001125）2022 秋与 2023 秋期末试卷（源自 [评课社区](https://icourse.club/course/13476/) `#review-54841` 与 `#review-73906`） |
 | `001549` 数理方程B | `mpeb_exams`, `mpeb_mock`, `mpeb_hw` | `third_party_exam` / `third_party_notes` / `third_party_textbook_and_community` | 中国科学技术大学《数理方程B》（001549）2003–2021 学年 10 套期末真题、2020 春考前模拟与第 1–5 章课后习题助教解析（源自 [USTC_Study_Materials_Navigation](https://github.com/TwinJades/USTC_Study_Materials_Navigation)、[feixu 镜像](https://share.feixu.site/)、[`USTC-Resource/USTC-Course`](https://github.com/USTC-Resource/USTC-Course)、高源助教主页与 [评课社区](https://icourse.club/)） |
@@ -594,6 +595,14 @@ Jean-François Le Gall，*Intégration, Probabilités et Processus Aléatoires*�
 扫描印有《线性代数（B2）期中考试》、2020-12-13，没有课程号。[科大教务处 C9 对应表](https://www.teach.ustc.edu.cn/wp-content/uploads/2019/12/C9%E9%AB%98%E6%A0%A1%E8%AF%BE%E7%A8%8B%E5%AF%B9%E5%BA%94%E5%BA%932019.12.pdf#page=1)明确此历史课程号为 001524（4 学分、80 学时），另见[学校培养方案](https://cybersec.ustc.edu.cn/2019/0830/c23821a468171/page.htm)和[陈小伍 2020 秋班 00152402 课程登记](https://icourse.club/course/18947/)。[档案目录](https://ustcmathexam.github.io/Services/)将其列为 2020 年 B2 统考并列授课者；整理扫描上方的授课资料不是卷面署名，不据此认定唯一命题人。[也西固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1010.json)条目 mp-feixu-math1010-exams-2edb47 是发现入口，不作为当年课号的依据；不改同名现代课程 MATH1010。
 
 未见上游赋予此文件再分发许可。这里仅收数学条件的独立重述、独立推导和原题号覆盖关系，不转载扫描、上游原文、题图或答案；归类 third_party_exam，与仓库代码许可分开。
+
+### 001046 数值分析 2023 春期末公开整理本（numanal_2023_final_q4）
+
+[公开归档](https://ustcmathexam.github.io/USTC/2023NumAnalfinal.pdf)｜[固定存档](https://github.com/ustcmathexam/ustcmathexam.github.io/blob/f4764712d77a76461a8ee3815c2fd1254973e63b/USTC/2023NumAnalfinal.pdf)。3 个物理页，121,818 B，SHA-256 5ccaa965746691f57aa1b4bc64921a14647e35be1cf7accc85fe2079db83e7ff；Git blob c134320e6f7cb040a1aa8bc91343e049e3d52968。[也西固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001046.json)条目 mp-uexam-001046-2023-final-d96be7。
+
+这是含题目、作答和注记的排版整理本，不是认证原卷、官方答案或确切考试日凭据。本次只据各题面。首页日期为 2023-05-29，与 PDF 制作同日；不把页面所记日期认作考试日期。[课程归档](https://ustcmathexam.github.io/AMCM/)另标作 2023 年普通数值分析期末，[科大教师开课目录](https://faculty.ustc.edu.cn/yxu/en/zdylm/987557/list/index.htm)确认普通 001046 于 2023 春开设，沿用仓内同源记录的春季分类，不据此认定命题人，也不并入进阶 MATH3014。
+
+6 大题、11 原标单位、15 细输出；#4 的最高精度与权值两输出由 1 条新独立题解补齐，其余 13 项同源复用。公开获取不等于许可再分发；本批仅独立重述数学条件、作答和来源对照，不转载 PDF、上游原句、图或附录作答，归为 third_party_exam，与仓库代码许可分开。
 
 ## 3. Downstream Usage Responsibility
 

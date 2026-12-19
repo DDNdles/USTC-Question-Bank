@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 153,
-    "questions": 35593,
+    "questions": 35594,
     "quarantined": 1779,
     "by_origin": {
       "official": 14156,
       "community": 3827,
-      "ai": 17610
+      "ai": 17611
     }
   },
   "courses": [
@@ -3125,12 +3125,12 @@
       "name_en": "Numerical Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 34,
+      "total": 35,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 7,
-        "ai": 27
+        "ai": 28
       },
       "exam_years": [
         2023,
@@ -3143,9 +3143,9 @@
         "meta": "courses/001046/meta.json"
       },
       "sha256": {
-        "questions": "14454f1573bf208b72349c5f4fd88dbfc2a47205ab10290eaa775e7ad37aadae",
+        "questions": "edac14d04d589de70530b6c9114a48795cc6d74e92aa1779889ae55ebbfa04ff",
         "taxonomy": "54e5eeb91e1d9521c0127d4b37daae8eb0320a12c2e0a7fbf663748b68e3c530",
-        "meta": "50f9f95e486a74fa4f89686bb5b0e5f140eff3f311e970673406481e9e404f70"
+        "meta": "8468dca2c4c7419ab4cdf0ada595b10d5ce737d1073852b55798add41e8388b7"
       }
     },
     {
