@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "course_code": "017166",
+  "nodes": [
+    {
+      "id": "c017166.convex-sets",
+      "parent_id": null,
+      "level": 1,
+      "name": "仿射集、凸集与透视映射",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017166.convex-functions",
+      "parent_id": null,
+      "level": 1,
+      "name": "凸函数、对数行列式与共轭函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017166.quasiconvex",
+      "parent_id": null,
+      "level": 1,
+      "name": "拟凸函数与矩阵秩",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017166.duality",
+      "parent_id": null,
+      "level": 1,
+      "name": "Lagrange 对偶与强对偶",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017166.kkt",
+      "parent_id": null,
+      "level": 1,
+      "name": "KKT 条件与约束优化",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017166.descent",
+      "parent_id": null,
+      "level": 1,
+      "name": "最速下降方向与对偶范数",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017166.quadratic",
+      "parent_id": null,
+      "level": 1,
+      "name": "二次规划与最优解唯一性",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "course_code": "017048",
+  "nodes": [
+    {
+      "id": "c017048.events",
+      "parent_id": null,
+      "level": 1,
+      "name": "随机事件与概率",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017048.conditional",
+      "parent_id": null,
+      "level": 1,
+      "name": "条件概率与贝叶斯公式",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017048.discrete",
+      "parent_id": null,
+      "level": 1,
+      "name": "离散型随机变量与常见分布",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017048.continuous",
+      "parent_id": null,
+      "level": 1,
+      "name": "连续型随机变量与常见分布",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017048.joint",
+      "parent_id": null,
+      "level": 1,
+      "name": "多维随机变量与独立性",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017048.transform",
+      "parent_id": null,
+      "level": 1,
+      "name": "随机变量函数的分布",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017048.moments",
+      "parent_id": null,
+      "level": 1,
+      "name": "数字特征与条件期望",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017048.limits",
+      "parent_id": null,
+      "level": 1,
+      "name": "极限定理与收敛性",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017048.random-walk",
+      "parent_id": null,
+      "level": 1,
+      "name": "随机游动与马尔可夫链",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017048.characteristic",
+      "parent_id": null,
+      "level": 1,
+      "name": "特征函数与概率母函数",
+      "chapter_ref": null
+    }
+  ]
+}

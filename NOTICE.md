@@ -825,6 +825,14 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 | `007282` 空间探测仪器原理与方法 | `xhs2-homework` | third_party_community | USTC 评课社区原帖 https://icourse.club/course/5177/#review-62702 点评附件《空间探测仪器原理与方法作业20221028.docx》中的 2022 年秋季课程作业第 1 题及学生书面解答。 |
 | `007290` 矿床学与矿相学 | `xhs2-exams` | third_party_exam | 2025 春《矿床学与矿相学》期末考试回忆版本（USTC 评课社区原帖 https://icourse.club/course/24066/#review-95221，附件《矿床学考试（回忆版本）.pdf》，1 页）。题面按回忆版原文转写，无官方答案，答案与解析均为独立整理（answer.origin=ai）。 |
 | `008198` 基础生态学 | `xhs2-homework` | third_party_exam | USTC 评课社区《基础生态学》课程（2026春）课堂小测帖子所附《课堂小测.docx》：含 3/20、3/27 两次课堂小测题目与 4/10 课堂小测幻灯片照片；答案来自附件所列答案序列或 AI 独立求解，版权归原作者/课程教师，见 NOTICE.md。 |
+| `004139` 等离子体物理导论 | `xhs2-exams` | third_party_exam | 2025 秋季《等离子体物理导论》期末回忆版（25FaIPPFinal.pdf，马锦秀老师课程；USTC 物理课程往年试卷站收录），共 12 题 |
+| `004139` 等离子体物理导论 | `xhs2-study` | third_party_notes | 2022 秋季《等离子体物理导论》课程资料压缩包中的第1–6章作业 PDF（共 8 份，原帖 USTC 评课社区 review-61791），共 38 题 |
+| `008185` 分子生物学I | `xhs2-exams` | third_party_exam | 2025春《分子生物学回忆卷》（USTC评课社区课程21223点评附件，考生回忆整理）；版权归原作者，仅结构化录题并署名。 |
+| `008185` 分子生物学I | `xhs2-study` | third_party_notes | 《分子生物学提纲》（吴炳睿整理，USTC评课社区课程13247点评附件）；版权归原作者，仅结构化录题并署名。 |
+| `013149` 工程热力学B | `xhs2-exams` | third_party_exam | 评课社区课程 22471（工程热力学B，赵旸）原帖附件《试卷.zip》内的 2013-2014、2014-2015、2015-2016 学年第二学期工程热力学考试试卷及 2023 年试卷（部分含书面参考答案） |
+| `017048` 概率论 | `xhs2-exams` | third_party_exam | 也西书架 017048 单课资源「概率论 历年试卷、答案与课件压缩包(2014–2020)」（评课社区 review-21630 附件，提取 34 份 PDF）中的历年期中、期末试卷；含 2017 胡班期中、2018 冯班期中、2019 春期中、2018 秋 WC 卷、2016–2017 春期末以及数院非重复试题等。 |
+| `017162` 多元统计分析A | `xhs2-exams` | third_party_exam | USTC 评课社区《多元统计分析A（杨亚宁）》原帖（https://icourse.club/course/22474/#review-103648）附件《26多元统计分析A期末.pdf》，2026 春期末回忆版；用户回忆整理，无官方答案。 |
+| `017166` 凸优化 | `xhs2-exams` | third_party_exam | USTC 评课社区《凸优化（金百锁, 张靖南）》原帖（https://icourse.club/course/24082/#review-98834）附件《2025秋凸优化(张靖南,金百锁)期末考试试卷.pdf》，2025 秋期末考试试卷（考试日期 2026-1-17）；无官方答案，所录解答为独立推导。 |
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "course_code": "017162",
+  "nodes": [
+    {
+      "id": "c017162.pca",
+      "parent_id": null,
+      "level": 1,
+      "name": "主成分分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017162.svd",
+      "parent_id": null,
+      "level": 1,
+      "name": "矩阵代数与奇异值分解",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017162.wishart",
+      "parent_id": null,
+      "level": 1,
+      "name": "Wishart 分布与多元正态二次型",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017162.spherical",
+      "parent_id": null,
+      "level": 1,
+      "name": "球对称分布与 Beta 分布",
+      "chapter_ref": null
+    }
+  ]
+}

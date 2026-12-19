@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 203,
-    "questions": 37513,
+    "courses": 209,
+    "questions": 37772,
     "quarantined": 2859,
     "by_origin": {
       "official": 12149,
-      "community": 4990,
-      "ai": 20374
+      "community": 5090,
+      "ai": 20533
     }
   },
   "courses": [
@@ -6034,6 +6034,176 @@
         "questions": "866ca601a455ca032a762cef3437a19143155f518f2512e8b0f0de7b8ff16330",
         "taxonomy": "645ef730e79645cfd80d56e26d76c8ac646d1259aabeafe1f15fd8e9aa3a68f1",
         "meta": "094153643ac2678630c1eb7d41569bdf70ef9a7c4723b3c1b323dc6db281cc21"
+      }
+    },
+    {
+      "code": "004139",
+      "name": "等离子体物理导论",
+      "name_en": "Introduction to Plasma Physics",
+      "department": "核科学技术学院",
+      "category": "professional",
+      "total": 50,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 50
+      },
+      "exam_years": [
+        2022,
+        2026
+      ],
+      "paths": {
+        "questions": "courses/004139/questions.jsonl",
+        "taxonomy": "courses/004139/taxonomy.json",
+        "meta": "courses/004139/meta.json"
+      },
+      "sha256": {
+        "questions": "e8f797f8cb55a54d4fae8a86ce3adf896b96f384b1b6f8e5affdb89e075a0b9d",
+        "taxonomy": "9bd10bec24886a1372d7087054052cd212fcfb7db8829090a32b4fe09cdc1699",
+        "meta": "1ae036dd247c43b1ba1eaa88211b2250b0ac4d8f01dc7e89607097c1d31a3c31"
+      }
+    },
+    {
+      "code": "008185",
+      "name": "分子生物学I",
+      "name_en": "Molecular Biology I",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 90,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 27,
+        "ai": 63
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/008185/questions.jsonl",
+        "taxonomy": "courses/008185/taxonomy.json",
+        "meta": "courses/008185/meta.json"
+      },
+      "sha256": {
+        "questions": "350d04ce811a48f97485c7ce814e883f648f6a8c8c00ce568082ba7df4028b51",
+        "taxonomy": "8c69ce9b6243c5279db7fbf94b0a3e3bcb6dc903a493d713e9ad85e5b70836f3",
+        "meta": "ed62534053cc67fdcac3bf68ed050de29bfc093b544e094d6907d31db4d73fba"
+      }
+    },
+    {
+      "code": "013149",
+      "name": "工程热力学B",
+      "name_en": "Engineering Thermodynamics B",
+      "department": "热科学和能源工程系",
+      "category": "professional",
+      "total": 51,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 42,
+        "ai": 9
+      },
+      "exam_years": [
+        2014,
+        2015,
+        2016,
+        2023
+      ],
+      "paths": {
+        "questions": "courses/013149/questions.jsonl",
+        "taxonomy": "courses/013149/taxonomy.json",
+        "meta": "courses/013149/meta.json"
+      },
+      "sha256": {
+        "questions": "2abd35fb5b35f7775e8e5ffb19ffbd0df0b87ada41a89d273d4a275575c75944",
+        "taxonomy": "3d1b4f8b39baa012c099d935b9fb8c9d147e28f2e1030cdc807482571dfee300",
+        "meta": "2b6aeeeca0bb66c5f8607acfed553032a2bbf969719f2713f22e07b2523efd52"
+      }
+    },
+    {
+      "code": "017048",
+      "name": "概率论",
+      "name_en": "Probability Theory",
+      "department": "管理学院",
+      "category": "professional",
+      "total": 57,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 31,
+        "ai": 26
+      },
+      "exam_years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "paths": {
+        "questions": "courses/017048/questions.jsonl",
+        "taxonomy": "courses/017048/taxonomy.json",
+        "meta": "courses/017048/meta.json"
+      },
+      "sha256": {
+        "questions": "ac24b21ca599e8cd2155f94b0556bf54a1d800c24711d7ce825831ec7684a09b",
+        "taxonomy": "c4341ef98ebf9398a8f41b618c514728353491b16673d5a21e5f8775b9d7930e",
+        "meta": "adff7fd6d31805d6148badb39b20b8b7002184af0948dae671390381a479a83c"
+      }
+    },
+    {
+      "code": "017162",
+      "name": "多元统计分析A",
+      "name_en": "多元统计分析A",
+      "department": "统计与金融系",
+      "category": "professional",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 4
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/017162/questions.jsonl",
+        "taxonomy": "courses/017162/taxonomy.json",
+        "meta": "courses/017162/meta.json"
+      },
+      "sha256": {
+        "questions": "9f34c6251149b516e664deced6b1bdf57c58d6808c29ba5ae567fc23101ade74",
+        "taxonomy": "e1c03187cc8be8a140413ea53fcdf4bb93bf492c311e737c312c92c2f4579963",
+        "meta": "7a8ef684c275428a9fafe3068c23538f19784c9a5f7ebedb092929cda8a70158"
+      }
+    },
+    {
+      "code": "017166",
+      "name": "凸优化",
+      "name_en": "Convex Optimization",
+      "department": "统计与金融系",
+      "category": "professional",
+      "total": 7,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 7
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/017166/questions.jsonl",
+        "taxonomy": "courses/017166/taxonomy.json",
+        "meta": "courses/017166/meta.json"
+      },
+      "sha256": {
+        "questions": "698a54d4f7a8245008992c6d9375602c1074f88af240fc79efc3dc81dd2bebac",
+        "taxonomy": "4fa95147f5a07643b4f668d368479eb65a8c09cbfe290a826206fc329a06d56a",
+        "meta": "20b4a59afdee0765422bb4474affb03bc1b30a492c4cb0dfde631f7a8b5a4857"
       }
     }
   ]
