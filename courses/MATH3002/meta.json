@@ -7,23 +7,23 @@
   "category": "professional",
   "description": "中国科学技术大学《实分析》（MATH3002）题库，收录历年考试、课程作业和讲义。2026 春新增李皓昭班期中 B 卷与普通班统考期末卷的逐题对照。",
   "stats": {
-    "total": 315,
+    "total": 317,
     "quarantined": 1,
     "taxonomy_nodes": 37,
     "by_origin": {
       "official": 0,
       "community": 39,
-      "ai": 276
+      "ai": 278
     },
     "by_type": {
       "blank": 1,
-      "proof": 269,
-      "solve": 45
+      "proof": 270,
+      "solve": 46
     },
     "by_difficulty": {
       "1": 3,
-      "2": 28,
-      "3": 190,
+      "2": 29,
+      "3": 191,
       "4": 83,
       "5": 11
     },
@@ -119,6 +119,12 @@
       "count": 2,
       "rights": "third_party_exam",
       "description": "2025 年实分析普通班期末归档题面：7 道原题，细分 19 项作答要求；新增 2 条覆盖 4 项，其余 15 项完整复用。"
+    },
+    {
+      "id": "real_2026s_hw0413_liu",
+      "count": 2,
+      "rights": "third_party_notes",
+      "description": "刘聪文 2026 春普通实分析课程 4 月 13 日的一张历史习题页：六个原题组中独立新解第 2、6 题，其余四组完整专项复用。"
     }
   ],
   "known_notes": [
@@ -134,14 +140,15 @@
     "2018春三份讨论讲记原件、题目、复讲与残缺位置见 COVERAGE.md，不表示复原或验证了正式期中原卷。",
     "2026-05-13 李皓昭班期中：8 道原题，12 原列问组，细分 14 项要求；第 4、8 题新增，其余完整复用。",
     "2026 春普通班统考期末：7 道原题，15 个原列问组，细分 17 项作答要求；新增 3 条覆盖 5 项，其余 12 项完整复用。",
-    "2025 年实分析普通班期末归档题面：7 道原题，细分 19 项作答要求；新增 2 条覆盖 4 项，其余 15 项完整复用。"
+    "2025 年实分析普通班期末归档题面：7 道原题，细分 19 项作答要求；新增 2 条覆盖 4 项，其余 15 项完整复用。",
+    "刘聪文 2026 春 4 月 13 日历史作业的课程、班别与日期来自教师课程表和同学期课程档，不是题页正文印记。只对照一张题页，结构化年份、学期和考试类型留空；六原号逐项见 COVERAGE.md。"
   ],
   "files": {
     "questions": "courses/MATH3002/questions.jsonl",
     "taxonomy": "courses/MATH3002/taxonomy.json"
   },
   "sha256": {
-    "questions": "6ef35cee1916ab07dbce1aedc91165482fea35abf2e31861136f74ea78102bbe",
+    "questions": "9c17df3871f314c03e2213e4ebbbac809d1b238470a795bc446d2994c374b3ce",
     "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7"
   }
 }
