@@ -8,6 +8,41 @@
       "level": 1,
       "name": "相平面、平衡点与局部相图",
       "chapter_ref": null
+    },
+    {
+      "id": "dei.linear_pde",
+      "parent_id": null,
+      "level": 1,
+      "name": "常系数与基础偏微分方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "dei.linear_pde.characteristics",
+      "parent_id": "dei.linear_pde",
+      "level": 2,
+      "name": "二阶方程化简与特征方向",
+      "chapter_ref": null
+    },
+    {
+      "id": "dei.linear_pde.wave_energy",
+      "parent_id": "dei.linear_pde",
+      "level": 2,
+      "name": "波方程能量与边界通量",
+      "chapter_ref": null
+    },
+    {
+      "id": "dei.linear_pde.fourier_heat",
+      "parent_id": "dei.linear_pde",
+      "level": 2,
+      "name": "热方程与 Fourier 估计",
+      "chapter_ref": null
+    },
+    {
+      "id": "dei.linear_pde.harmonic",
+      "parent_id": "dei.linear_pde",
+      "level": 2,
+      "name": "调和函数与弱解正则性",
+      "chapter_ref": null
     }
   ]
 }
