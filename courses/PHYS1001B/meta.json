@@ -8,18 +8,18 @@
   "description": "中国科学技术大学《力学B》（课号 PHYS1001B）结构化题库，收录 2005–2025 学年 30 套期中/期末真题、回忆版及力学历年考题合集（含 154 道与力学A同源按 B 树重标知识点复用题）、2025 春习题课一/三讲稿与课程作业共 379 题，覆盖 35 个二级知识点，并附 157 张（123 幅去重）SVG/WebP 配图。",
   "stats": {
     "total": 379,
-    "quarantined": 3,
+    "quarantined": 23,
     "taxonomy_nodes": 46,
     "by_origin": {
-      "official": 161,
-      "community": 12,
-      "ai": 206
+      "official": 130,
+      "community": 3,
+      "ai": 246
     },
     "by_type": {
       "blank": 19,
-      "multi": 6,
+      "multi": 2,
       "proof": 12,
-      "single": 8,
+      "single": 12,
       "solve": 334
     },
     "by_difficulty": {
@@ -85,7 +85,7 @@
     "taxonomy": "courses/PHYS1001B/taxonomy.json"
   },
   "sha256": {
-    "questions": "d3bef2dc932ded86dc3bf98049355009c482e107d6f94d689141be326092e760",
+    "questions": "670b047a649f2b31aca9c42864ea3e06b73f2a88752b522c5a8244bea4b471dd",
     "taxonomy": "15eed523d72c7a377f71cdc1b5059cb2c63c768ff72343971d4ff5feb214d5ca"
   }
 }

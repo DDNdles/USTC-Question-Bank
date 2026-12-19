@@ -135,7 +135,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_mb = self.bank.get("PHYS1001B-exam-2018-f-03")
         self.assertEqual(q_mb.course_code, "PHYS1001B")
-        self.assertEqual(q_mb.answer_origin, "community")
+        self.assertEqual(q_mb.answer_origin, "ai")  # independent result; the cited student answer page is unavailable
         self.assertEqual(len(q_mb.stem_figures), 1)
 
         q_tb = self.bank.get("PHYS1002B-exam-2022s-f-05")
@@ -395,9 +395,9 @@ class TestQuestionBank(unittest.TestCase):
             ("STAT2002", 1, 1),
             ("PHYS1003A", 23, 22),
             ("210050", 341, 341),
-            ("023181", 315, 309),
+            ("023181", 311, 305),  # canonical P5.4/P5.5 and 5.3.4 diagrams shared with legacy pointers
             ("EE2003", 20, 20),
-            ("PHYS1001B", 145, 145),
+            ("PHYS1001B", 144, 143),  # legacy fragments replaced by one diagram; one noisy scan retained only as context
             ("PHYS1002B", 35, 35),
             ("PHYS1004H", 10, 10),
             ("PHYS1004C", 40, 40),  # duplicate subpart images have one canonical figure,
@@ -420,7 +420,7 @@ class TestQuestionBank(unittest.TestCase):
             ("001101", 1, 1),
             ("210045", 27, 27),
             ("011146", 7, 7),
-            ("022148", 5, 5),
+            ("022148", 7, 6),  # verified restored source/solution illustrations; one historical alternative kept
             ("MATH3003", 2, 2),
             ("017144", 5, 5),
             ("010214", 26, 23),

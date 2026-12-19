@@ -7,23 +7,23 @@
   "category": "professional",
   "description": "中国科学技术大学《量子力学A》（课号 022148）结构化题库，收录 2012–2025 秋25 套期中/期末真题与郑惠南班分章试题解析（去重后 302 题）、12 周周作业（92 题），以及张鹏飞、阮图南、朱栋培、吴强著《量子力学习题解答与剖析》（一~四册共 293 题，曾谨言《量子力学（第四版）》全解），去重后共 687 题。",
   "stats": {
-    "total": 687,
-    "quarantined": 0,
+    "total": 691,
+    "quarantined": 148,
     "taxonomy_nodes": 43,
     "by_origin": {
-      "official": 399,
+      "official": 336,
       "community": 0,
-      "ai": 288
+      "ai": 355
     },
     "by_type": {
       "proof": 181,
-      "single": 21,
-      "solve": 485
+      "single": 20,
+      "solve": 490
     },
     "by_difficulty": {
       "1": 15,
-      "2": 108,
-      "3": 265,
+      "2": 111,
+      "3": 266,
       "4": 245,
       "5": 54
     },
@@ -46,9 +46,9 @@
   "batches": [
     {
       "id": "qma_exams",
-      "count": 302,
+      "count": 281,
       "rights": "third_party_exam",
-      "description": "2012–2025 秋量子力学A 25 套期中/期末真题与郑惠南班分章试题解析（去重后 302 题）"
+      "description": "量子力学A历年试卷、公开回忆转录及历史题号导航；卷号及解答性质逐条标示。郑惠南班的两份样卷另立来源批。"
     },
     {
       "id": "qma_hw",
@@ -61,19 +61,24 @@
       "count": 293,
       "rights": "third_party_textbook",
       "description": "张鹏飞、阮图南、朱栋培、吴强《量子力学习题解答与剖析》（一~四册，曾谨言《量子力学（第四版）》全解，293 题）"
+    },
+    {
+      "id": "qma_chapter_practice",
+      "count": 25,
+      "rights": "third_party_notes",
+      "description": "郑惠南班资料所列两份样卷，原帖明确“仅供题型参考”。附件正文需登录；按现有转录独立核算，不当作正式期末或官方答案。"
     }
   ],
   "known_notes": [
-    "2015 秋期中 SMJ 班卷一第 2 题与 2015 秋期中第 2 题同题，已于导出时去重，去重后共 687 题。",
-    "2018–2024 秋部分期末/期中真题与 YHX 班试卷（106 题）及《量子力学习题解答与剖析》（293 题）标记为 origin=official；无标答真题、郑惠南班试题与 12 周周作业（288 题）由模型对照补裁原图与 SymPy 严密推导（origin=ai）。",
-    "原 6 道隔离题已从各期中与作业 PDF 补裁 5 幅干涉仪/Bloch 球面/跃迁图（并从同日 SMJ 班卷一恢复缺失页内容）全部修复，全库已清零隔离（quarantined=0）。"
+    "同一原卷的小问及有出处支持的跨卷同题归入完整主记录，历史ID可直达。不能从目录或标题单独证明是同场卷；2022秋组保留目录、卷头和日期冲突。",
+    "逐项区分可核原卷与参考评分、学生回忆、章节习题及独立解析。郑惠南班学期资料中明确标为样卷的材料不计入正式试卷；附件正文的访问限制逐题说明。原图能定位的题注明图与页，题意或原键实质冲突的保留限制。"
   ],
   "files": {
     "questions": "courses/022148/questions.jsonl",
     "taxonomy": "courses/022148/taxonomy.json"
   },
   "sha256": {
-    "questions": "cfb8dca55cd300e4cc7d558b9d337d5efe22bbb76b85c5054b2a42f8ae0ed98c",
+    "questions": "7b3a2218942eb922f5a9cfe28de47732739fb8401f267c632cef414248d20b7d",
     "taxonomy": "ad68f978f8d212ee527246343f7e26eff6fc37f2df02fa4eb9f5ea3f3dc213d8"
   }
 }
