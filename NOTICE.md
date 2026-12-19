@@ -217,6 +217,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `MA05447` 极值与概率图论 | `extr_graph_jiema_2020s_hw3` | `third_party_notes` | 马杰[2020春教师公开HW3](http://staff.ustc.edu.cn/~jiema/ExtrGT2020/HW3.pdf)，独立数学题解，不转载原文件；见[来源覆盖](courses/MA05447/COVERAGE.md)。 |
 | `MA05447` 极值与概率图论 | `extr_graph_jiema_2020s_hw4` | `third_party_notes` | 马杰[2020春教师公开HW4](http://staff.ustc.edu.cn/~jiema/ExtrGT2020/HW4.pdf)，独立数学题解，不转载原文件；见[来源覆盖](courses/MA05447/COVERAGE.md)。 |
 | `MA05447` 极值与概率图论 | `extr_graph_jiema_2020s_hw5` | `third_party_notes` | 马杰[2020春教师公开HW5](http://staff.ustc.edu.cn/~jiema/ExtrGT2020/HW5.pdf)，独立数学题解，不转载原文件；见[来源覆盖](courses/MA05447/COVERAGE.md)。 |
+| `MA05447` 极值与概率图论 | `extgraph_2020s_lecture_exercises_a` | `third_party_notes` | [2020 春教师讲义](http://staff.ustc.edu.cn/~jiema/ExtrGT2020/) 0302、0316、0401 的四处明确留证；[逐题覆盖](courses/MA05447/COVERAGE.md)，不转载讲义。 |
 | `011040` 图论 | `gt_sakura_core_facts` | `third_party_notes` | 题号与数学内容参考 sakura0423 的 [USTC Graph Theory 作业整理](https://github.com/sakura0423/USTC_Graph_Theory/tree/b89671f4229908542ced08e4be9e191b1beabd23/homework)，由也西书架图论课程页索引。上游仓库的 MIT 声明仅适用于作者有权授权的内容；本批独立重述数学题面并求解，不转载上游解答或试卷正文。 |
 | `011040` 图论 | `gt_cs_public_exam_recollection` | `third_party_exam` | [也西书架计院图论来源账](courses/011040/COVERAGE.md) 所列公开历年考试回忆。仅独立表达数学条件、边表及作答；不上传原扫描、图片、学生参考答案。试卷权利不适用仓库代码 MIT。 |
 | `MATH5006P` 图论 | `graph_2023f_final_tran` | `third_party_exam` | [也西原索引条目](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/011040.json) 把[归档 PDF](https://ustcmathexam.github.io/USTC/2023GTfinal.pdf) 放在 011040 下；[研究生院培养方案](https://gradschool.ustc.edu.cn/static/upload/article/ueditor/6d976814eab843f0baf22d7b036f99f0.pdf#page=3) 的 MATH5006P 数院《图论》、[相关班次记录](https://icourse.club/course/23936/?rating=5&sort_by=pubtime&term=20231) 和[陈峻课程页](https://ustc-comb.github.io/teaching/GT2023.html) 共同校正归属，区别于[计院 011040](https://mooc.course.ustc.edu.cn/course/419670000000812.html)，不并课。评课把[同字节附件](https://icourse.club/uploads/files/4216d50979431a1d3d1dc91c95fda649daaa315c.pdf) 标为期末回忆卷；不因页首署名、日期和排版而认证为官方原卷。教师页确认 2023 秋期末的实际日期为 2024-01-10，不作为材料上传日。单页、28,028 B、SHA-256 64e50d19cc6144744d8bbdfc40a5c88b1ec6cde11e6c62397e97e482d7f93e29、[固定归档对象](https://github.com/ustcmathexam/ustcmathexam.github.io/blob/f4764712d77a76461a8ee3815c2fd1254973e63b/USTC/2023GTfinal.pdf)（Git blob efeff8f7fb35b25c6ee1b24516c8138d26c2d3bf）。#1–6 全部原号，9 个题位、10 项细输出；独立作答或真旧跨课专项覆盖。未见对回忆卷的再分发许可；仅保留出处和题位、独立换述的数学条件与自主证明，不转载原件、原文、版式或现成答案。 |
@@ -703,6 +704,20 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 | [HW21](http://staff.ustc.edu.cn/~spliu/2020DG/hw21.pdf) | 245,500 | `7ccfd817e01d2529a01f83bc299c7bb1e84c4aa128e1510d2462351abe573b04` |
 
 公开可读并不等于获准再分发。只保留题位、链接、独立重述和数学论证，不复制手写 PDF、原文、图像或任何附解；代码许可不因此覆盖这些第三方教学材料。
+
+### MA05447 极值与概率图论 2020 春：三份打字讲义的明确留证（extgraph_2020s_lecture_exercises_a）
+
+[马杰教师的 2020 春课程主页](http://staff.ustc.edu.cn/~jiema/ExtrGT2020/)直接列出当日 notes，三份所用文件如下：
+
+| 日次文件 | 物理页数／大小 | SHA-256 | 使用的题位 |
+| --- | --- | --- | --- |
+| [0302.pdf](http://staff.ustc.edu.cn/~jiema/ExtrGT2020/0302.pdf) | 3 页／60,813 B | `97946b94febd1d5969c9897f7a3f04deb305452a01026e986c56a27bff0f18e4` | p.3 定理 1.9 证明内明确标为习题的禁图子断言 |
+| [0316.pdf](http://staff.ustc.edu.cn/~jiema/ExtrGT2020/0316.pdf) | 2 页／166,447 B | `267f92057cca7e96d422a38f4aceb2eb93d85029663734dbbbdb97796b0e49e0` | p.2 定理 1.2 的一般图移除证明，明确留给读者 |
+| [0401.pdf](http://staff.ustc.edu.cn/~jiema/ExtrGT2020/0401.pdf) | 3 页／169,421 B | `2daa68afccc14d9e354bd5e7ad7b1137c9c2fe43c5594fbdb5071c9d4b311870` | p.2 两个明确标作习题的断言：道路极值等号、单加边的 Hamilton 圈判据 |
+
+[也西固定索引 MATH3015](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH3015.json)（文件 Git blob 204bb903389ceaa6d34c79ed2daae78dc8e00da5）的 intake-MATH3015-d68797468cdba1e2 直接导往该教师旧课页。[中国科大研究生培养方案](https://cybersec.ustc.edu.cn/2018/1030/c23828a468181/page.htm)列极值与概率图论 MA05447、4 学分，[历史班次记录](https://icourse.club/course/12655/)列 2020 春 MA0544701；[教师校方教学页](https://faculty.ustc.edu.cn/majie/zh_CN/skxx/86514/content/1380.htm)只旁证同一学期和链接，其表单内笼统的课号及课程层级不采用。三个文件是该课公开的打字讲义，不是现代组合学进阶 MATH3015 的课卷；文件日次不作考试年或考试日期。
+
+本批范围只含上表三个固定 PDF 中这四个明确留证位置，2 条新记录、2 项完全专用已有证明；将路径长度理解为边数，并说明未限定整除时的字面等号问题。不纳入前后已经有证明的正文、日次手写板书、视频、其他日期讲义或已另列的 HW1–5。公开阅读不构成再分发许可，只保留出处、题位、独立数学重述和证明，不转载原文或 PDF。
 
 ## 3. Downstream Usage Responsibility
 
