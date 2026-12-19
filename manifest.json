@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 153,
-    "questions": 35594,
+    "questions": 35600,
     "quarantined": 1779,
     "by_origin": {
       "official": 14156,
       "community": 3827,
-      "ai": 17611
+      "ai": 17617
     }
   },
   "courses": [
@@ -4227,14 +4227,15 @@
       "name_en": "Honors Topology",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 9,
+      "total": 15,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 9
+        "ai": 15
       },
       "exam_years": [
+        2019,
         2022,
         2023
       ],
@@ -4244,9 +4245,9 @@
         "meta": "courses/001707/meta.json"
       },
       "sha256": {
-        "questions": "7da565830283e002836c7b871f19d8fa7ef66412aa8aa6145e381c6423e73465",
+        "questions": "1b0242b647b10ecdefd512268ca9a27e3ea1c5b3168f08c96ace9e818c657015",
         "taxonomy": "9da64426db43bf5e34c3064503c58925fce7371e370b1abd8112470fb916f1eb",
-        "meta": "cd9bcbe4c3628d56a216aff7e24a8d30b46290ef404de471d8b355a4e6f33b21"
+        "meta": "276c5a3b7b8529eb5994ac2dcc15da280f1da627021547954d7742c06c3060a1"
       }
     },
     {

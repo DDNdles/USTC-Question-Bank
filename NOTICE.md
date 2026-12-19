@@ -259,6 +259,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `001706` 泛函分析(H) | `fah_2017f_final`、`fah_2018f_final`、`fah_2019f_final`、`fah_2020f_final`、`fah_2021f_final`、`fah_2025_final` | `third_party_exam` | [课程索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001706.json)链接的七份公开荣誉班期末。2016秋跨库已有题只记复用，其他旧错解不沿用；原题号、出处、字面歧义、复用与独立解析详见[覆盖记录](courses/001706/COVERAGE.md)。不转载扫描件、原题段落或既有答案。 |
 | `001706` 泛函分析(H) | `fah_lyu_lecture_exercises` | `third_party_notes` | [吕长乐公开《泛函分析(H)讲义》](https://lyuchangle2006.github.io/files/%E6%B3%9B%E5%87%BD%E5%88%86%E6%9E%90(H)%E8%AE%B2%E4%B9%89.pdf)的三处明确练习；按数学条件独立重述、自解，未转载讲义全文、图、答案或 PDF。[来源页与覆盖](courses/001706/COVERAGE.md#吕长乐公开讲义的三处明确练习)。 |
 | `001707` 拓扑学(H) | `topoh_2022f_final`、`topoh_2023f_midterm`、`topoh_2023f_final` | `third_party_exam` | [也西索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001707e.json)中有明确 001707 中文卷头的三份拓扑学(H)期中/期末。按独立课号，数学题独立重述和推导；[覆盖和题号](courses/001707/COVERAGE.md)，不转载扫描件、原图、原参考答案。 |
+| `001707` 拓扑学(H) | `topoh_2019s_mid_wang` | `third_party_exam` | 2019 春王作勤班期中中文整理本；见[逐题对照](courses/001707/COVERAGE.md)及下方来源说明，不转载题面扫描。 |
 | `001707e` 拓扑学(H)(英) | `topoh_e_2025f_final`、`topoh_e_2025f_midterm` | `third_party_exam` | [也西课程索引](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001707e.json)列的同一英语班 2025 秋期中与期末 A；[助教课程页面](https://xiaoshuo-lin.me/001707E.html)核对英语班号。[全部原题号与去重](courses/001707e/COVERAGE.md)。仅独立重述数学条件与推导，不转载试卷、示意图或评分参考。 |
 | `001672` 分析IV | `analyse4_2023_final`, `analyse4_2023_review` | 期末 `third_party_exam`；考前清单 `third_party_notes` | Igor Kortchemski 的[原卷、解答和考前清单](courses/001672/COVERAGE.md)由教师页公开、也西索引；只发布独立数学重述、自绘相图和独立解答，不转载法文题面、教师解答或 PDF。考前资料不计真题。 |
 | `001672` 分析IV | `analyse4_2021_final`, `analyse4_2022_final` | `third_party_exam` | Igor Kortchemski 教师页的[两份期末与逐问覆盖账](courses/001672/COVERAGE.md#2020-2021-与-2021-2022-两份期末)；独立数学陈述、解答和两幅自绘相图，复用题有明确映射。 |
@@ -603,6 +604,14 @@ Jean-François Le Gall，*Intégration, Probabilités et Processus Aléatoires*�
 这是含题目、作答和注记的排版整理本，不是认证原卷、官方答案或确切考试日凭据。本次只据各题面。首页日期为 2023-05-29，与 PDF 制作同日；不把页面所记日期认作考试日期。[课程归档](https://ustcmathexam.github.io/AMCM/)另标作 2023 年普通数值分析期末，[科大教师开课目录](https://faculty.ustc.edu.cn/yxu/en/zdylm/987557/list/index.htm)确认普通 001046 于 2023 春开设，沿用仓内同源记录的春季分类，不据此认定命题人，也不并入进阶 MATH3014。
 
 6 大题、11 原标单位、15 细输出；#4 的最高精度与权值两输出由 1 条新独立题解补齐，其余 13 项同源复用。公开获取不等于许可再分发；本批仅独立重述数学条件、作答和来源对照，不转载 PDF、上游原句、图或附录作答，归为 third_party_exam，与仓库代码许可分开。
+
+### 001707 拓扑学（H）2019 春王作勤期中中文整理本（topoh_2019s_mid_wang）
+
+[公开题面](https://ustcmathexam.github.io/USTC/2019topoHmid.pdf)｜[固定存档](https://github.com/ustcmathexam/ustcmathexam.github.io/blob/f4764712d77a76461a8ee3815c2fd1254973e63b/USTC/2019topoHmid.pdf)。348,384 B，2 个物理页；SHA-256 b196f5f8876a4d8a357525aec5f153ddec1c7f5c3ffef205346aa90f1732aaf1，Git blob 5ed4a465d89316dbb8a8781ba50302355048e8fc。[也西固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001707e.json)条目 mp-uexam-math3003-2019-midterm-f843db；条目 ID 和所在桶不当作卷面课号。
+
+题面首页为 2019 春拓扑学（H）期中、授课王作勤，并注明原版为英语；所用档案是中文题面整理件，不是认证的英文原题卷。未印课程编号或确切考试日期。由[同期课程班登记](https://icourse.club/course/14351/?sort_by=pubtime&term=20182)的 2019 春 00170701、[档案目录](https://ustcmathexam.github.io/GeoTopo/)区分宋百林普通班与王作勤 H 班，再以[科大教务处的历史课程代码](https://www.teach.ustc.edu.cn/notice/notice-exam/4214.html)确认按 001707（数学科学学院拓扑学（H），4 学分）归档。与普通 MATH3003、后来独立 001707e 英语荣誉课程均分开；2019 原卷使用英语不等于课程号有 e 后缀。
+
+收录 I–IX 全部 9 大题、39 个可辨原位。I–III 头部标分折算为 5／10／5 问，实际排印有 6／11／6 位，均对账，不以分数猜测英文原版删项。公开可读不是再分发许可；只收数学条件的独立重述、独立推导与旧证覆盖关系，不转载 PDF、上游题文或其他原件。归类 third_party_exam，与仓库代码许可分开。
 
 ## 3. Downstream Usage Responsibility
 
