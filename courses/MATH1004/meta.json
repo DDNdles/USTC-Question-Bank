@@ -7,23 +7,23 @@
   "category": "common",
   "description": "中国科学技术大学线性代数(A1) 2014–2026年期中、期末题；按原卷大题与独立选作版本保存，注明来源及必要的题面歧义。 另附 Axler《Linear Algebra Done Right》第四版全书正式练习的独立中文题解与逐号覆盖账（上游 CC BY-NC 4.0）。",
   "stats": {
-    "total": 445,
+    "total": 446,
     "quarantined": 0,
     "taxonomy_nodes": 47,
     "by_origin": {
       "official": 91,
       "community": 10,
-      "ai": 344
+      "ai": 345
     },
     "by_type": {
       "blank": 27,
       "proof": 122,
-      "solve": 296
+      "solve": 297
     },
     "by_difficulty": {
       "1": 28,
       "2": 223,
-      "3": 137,
+      "3": 138,
       "4": 48,
       "5": 9
     },
@@ -98,19 +98,26 @@
       "count": 24,
       "rights": "third_party_textbook",
       "description": "Axler《Linear Algebra Done Right》第四版第 9 章 §9A–9D：51 个原题号逐一对账，24 道独立中文题解；其余原号映射至已有或合录题解。上游 CC BY-NC 4.0；非考题。"
+    },
+    {
+      "id": "la_a1_2024s_final_chen_prompt",
+      "count": 1,
+      "rights": "third_party_exam",
+      "description": "2024 春档案陈发来标签的 A1 期末学生伴随稿：只核对六页上各自独立的题目区域，六题共十二项。第 3 题三个 Bernstein 基目标合为一条新记录，九项复用。不据档案标签推定独立场次或具体考日。"
     }
   ],
   "known_notes": [
     "《线性代数(A)历年真题》合集中的 A 套（2013-2014 第二学期期中）、C 套（2019 期中）与 D 套（2019 期末）分别与单卷真题重复，公开版已去重仅保留单卷及合集 B 套（2017-2018 第二学期期中）。",
     "2023期末题保留公开学生解答身份。2024期末与附有评分标准的同卷核对；题号、选作关系和数学修正见各题来源与解析。",
-    "2014期中填空第2问可直接以向量组的秩作答；第3问坐标以手写卷和合集交叉核实。第9问区别“解集作为向量组的秩”与“仿射解空间的维数”。"
+    "2014期中填空第2问可直接以向量组的秩作答；第3问坐标以手写卷和合集交叉核实。第9问区别“解集作为向量组的秩”与“仿射解空间的维数”。",
+    "2024 春档案陈发来标签的 A1 期末学生伴随稿：只核对六页上各自独立的题目区域，六题共十二项。第 3 题三个 Bernstein 基目标合为一条新记录，九项复用。不据档案标签推定独立场次或具体考日。"
   ],
   "files": {
     "questions": "courses/MATH1004/questions.jsonl",
     "taxonomy": "courses/MATH1004/taxonomy.json"
   },
   "sha256": {
-    "questions": "3cd894b70ebe6ecc9dc880ac21f79f18e531c776f985898fbedcc995ccbf8f56",
+    "questions": "0d6f399ebf30182e95739b34b6fdbab2123a7ccaf0e47efa4646fbf0ddf9dd04",
     "taxonomy": "1ae57c0bb8bda78daef4a225c99f15a94a6cae6b46180d85273458b5f794f82e"
   }
 }

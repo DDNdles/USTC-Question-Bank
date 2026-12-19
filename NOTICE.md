@@ -59,6 +59,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `PHYS1001B` 力学B | `mechb1_drill` | `third_party_notes` | 2025 春力学B 习题课一/三讲义及《一次有趣的作业》学生课程作业（后者按 `origin: "community"` 标注，源自 [评课社区](https://icourse.club/)） |
 | `PHYS1002B` 热学B | `thermb1_exams`, `thermb1_quiz`, `thermb1_reuse`, `thermb1_drill` | `third_party_exam` / `third_party_notes` | 中国科学技术大学《热学B》（PHYS1002B）2004–2025 学年期中/期末真题、热学历年真题合集及 2025 春习题课讲稿（源自 [USTC_Study_Materials_Navigation](https://github.com/TwinJades/USTC_Study_Materials_Navigation)、[ustcphyexam](https://ustcphyexam.github.io/)、[feixu 镜像](https://share.feixu.site/) 与 [评课社区](https://icourse.club/)） |
 | `MATH1004` 线性代数(A1) | `laa1_exams` | `third_party_exam` | 中国科学技术大学《线性代数(A1)》（MATH1004）2014–2026 年 13 套期中/期末真题与参考解答；2023 期末（zyx）与 2024 期末学生整理解答按 `origin: "community"` 标注（源自 [USTC_Study_Materials_Navigation](https://github.com/TwinJades/USTC_Study_Materials_Navigation)、[ustcmathexam](https://ustcmathexam.github.io/)、[feixu 镜像](https://share.feixu.site/) 与 [评课社区](https://icourse.club/)） |
+| `MATH1004` 线性代数(A1) | `la_a1_2024s_final_chen_prompt` | `third_party_exam` | 2024 春归档学生伴随稿题目区域；[逐题覆盖与来源](courses/MATH1004/COVERAGE.md)，不转载题面或答案。 |
 | `MATH1005` 线性代数(A2) | `laa2_exams` | `third_party_exam` | 中国科学技术大学《线性代数(A2)》（MATH1005）2014–2026 学年 14 套期中/期末真题及参考答案与评分标准（源自 [USTC_Study_Materials_Navigation](https://github.com/TwinJades/USTC_Study_Materials_Navigation)、[ustcmathexam](https://ustcmathexam.github.io/)、[feixu 镜像](https://share.feixu.site/) 与 [评课社区](https://icourse.club/)） |
 | `MATH1010` 线性代数(B2) | `lab2_exams` | `third_party_exam` | 中国科学技术大学《线性代数(B2)》（MATH1010）2021–2025 学年 12 份期中/期末真题与整理卷；NULIOUS 整理版 2021–2024 期末及 2024 期中手写解答按 `origin: "community"` 标注（源自 [USTC_Study_Materials_Navigation](https://github.com/TwinJades/USTC_Study_Materials_Navigation)、[ustcmathexam](https://ustcmathexam.github.io/)、[feixu 镜像](https://share.feixu.site/) 与 [评课社区](https://icourse.club/)） |
 | `001524` 线性代数（B2） | `la_b2_2020f_mid_chen` | `third_party_exam` | 2020 秋期中公开归档；见[课程来源对账](courses/001524/COVERAGE.md)及下方独立来源说明。不转载归档题面。 |
@@ -672,6 +673,14 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 共 6 个大题号；把第 3 题明确列出的两个子条件分开时有 7 个最细显式编号位。按独立求证或求解输出，合计 12 个：4 条新记录覆盖 5 个细目标，另外 6 个完全专用既有证明，1 个数值目标因遗失系数保留待核。第 1 题只可完成符号线性化，绝不复原未保存的数字；第 2 题区分目标流量可行与费用最优；第 3 题保留停止与无限迭代的不同宣称，明确所用条件；第 4 题记录原负部符号在不等式方向下的歧义及其通常读法的反例，不把经校正的正部证明称为原式。
 
 公开访问不等于再分发许可。仅保留来源链接、原位、独立数学重述和推导，不转载 PDF、归档原文或其他附件。教材与试卷权利不同于本仓库代码许可证。
+
+### MATH1004 线性代数(A1) 2024 春期末，陈发来归档链接所载题面（la_a1_2024s_final_chen_prompt）
+
+[公开附件](https://ustcmathexam.github.io/USTC/2024LAA1final1.pdf)｜[固定归档](https://github.com/ustcmathexam/ustcmathexam.github.io/blob/f4764712d77a76461a8ee3815c2fd1254973e63b/USTC/2024LAA1final1.pdf)：98,176 B、6 个物理页，SHA-256 54c4201805391a83467e81c517c8eaa481212656cff645d30104638851b9b407，Git blob c1795afd92beed9f968d0d3e6805f87daaa08ef3。[也西固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1004.json)条目 mp-uexam-math1004-2024-final-c3b235，索引文件 Git blob ec772eed072d321aac55f0d53027ff403dd0d02b。[通修课程归档](https://ustcmathexam.github.io/Services/)将该文件列在 2024 线性代数 A1 期末的陈发来链接，另列王新茂链接；[中国科大课程页](https://mooc.course.ustc.edu.cn/mooc-ans/course/419670000002080.html)及[数院培养表](https://math.ustc.edu.cn/_t1477/2024/1010/c37186a656181/pagem.htm)支持 MATH1004 和春季开设。教师标签来自归档，不据附件推断授课班号或命题者。
+
+此附件是学生答案整理本，并非认证原卷。封面日期 2024 年 7 月 13 日属于整理本，不用作考试日。只使用物理第 1–6 页分别列出的原一至原六题面段；它们与同页后部作答区可分离，作答区不纳入。前两题与王新茂链接所载题相同，后四大题的数学内容不同；不据此推断两个独立官方场次。六个大题号共十二个细目标，二、三、五各三项，一、四、六各一项；原第三题的三个新细目标承载于一条独立记录，余九项完整专用已入库证明。
+
+公开可读不等于授权再分发。只纳入题位索引、来源证明、独立数学重述与推导；不转载附件、同页作答、题文或图像，不将仓库代码授权扩大至第三方材料。
 
 ## 3. Downstream Usage Responsibility
 
