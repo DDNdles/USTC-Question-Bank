@@ -1,0 +1,221 @@
+status	code	name	kind	exams	homework	study	projects	total_resources	note	shelf_url
+priority	001362	小波分析	professional	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001362.json
+materials	001M06	计算机图形学前沿	professional	0	0	2	1	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/001M06.json
+materials	002122	半导体器件原理	professional	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/002122.json
+materials	003024	统计力学	professional	0	0	4	0	4		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/003024.json
+materials	003044	物理化学实验	professional	0	0	1	1	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/003044.json
+priority	003056	物理化学B	professional	0	1	1	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/003056.json
+priority	003142	物理化学基础实验(上)	professional	0	1	0	4	5		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/003142.json
+materials	003143	物理化学基础实验(下)	professional	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/003143.json
+materials	003145	化学物理进展	professional	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/003145.json
+priority	003151	量子化学	professional	1	0	3	0	4		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/003151.json
+priority	003156	物理化学III	professional	0	1	1	1	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/003156.json
+priority	003158	量子物理	professional	1	1	3	0	5	同名已入库：`PHYS1010`，录入前核对是否别名或重复	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/003158.json
+priority	004031	核电子学实验	professional	0	3	0	0	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/004031.json
+materials	004120	气体放电原理	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/004120.json
+priority	004139	等离子体物理导论	professional	1	0	3	0	4		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/004139.json
+materials	005101	计算力学基础	professional	0	0	0	2	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/005101.json
+materials	005151	实验力学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/005151.json
+skipped	006204	光通信网络基础	professional	0	0	1	0	1	no_question: 资源0为课程页 Week1–Week10 讲义课件（共528页幻灯片），仅含知识点讲授，无完整可独立作答的习题/测验/考试题，未创建课程目录	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/006204.json
+materials	006205	信号建模与算法实践	professional	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/006205.json
+priority	007001	流体力学	professional	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/007001.json
+materials	007167	普通天文学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/007167.json
+priority	007185	等离子体物理	professional	0	2	1	0	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/007185.json
+materials	007249	地球化学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/007249.json
+materials	007277	大气探测学	professional	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/007277.json
+materials	007281	遥感气象学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/007281.json
+priority	007282	空间探测仪器原理与方法	professional	0	1	3	0	4		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/007282.json
+materials	007286	天气学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/007286.json
+priority	007290	矿床学与矿相学	professional	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/007290.json
+materials	007314	科学计算与程序设计	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/007314.json
+materials	008062	植物生理学	professional	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/008062.json
+materials	008074	遗传学	professional	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/008074.json
+materials	008108	生理学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/008108.json
+materials	008137	药物化学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/008137.json
+materials	008144	普通生物学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/008144.json
+priority	008185	分子生物学I	professional	1	0	1	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/008185.json
+materials	008190	免疫生物学I	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/008190.json
+materials	008191	生理学实验	professional	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/008191.json
+materials	008193	免疫生物学II	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/008193.json
+priority	008198	基础生态学	professional	0	1	1	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/008198.json
+materials	008508	分子生物学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/008508.json
+materials	008704	细胞生物学I	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/008704.json
+materials	009103	自动控制原理	professional	0	0	1	0	1	同名已入库：`010159`，录入前核对是否别名或重复	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/009103.json
+priority	009171	机械制图及CAD(B)	professional	1	1	1	0	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/009171.json
+priority	009175	传感器及测试技术	professional	0	1	1	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/009175.json
+skipped	010217	系统与控制实验(1)	professional	0	0	1	1	2	no_question: 两个资源共4个附件均为实验指导书/讲义（2025传感器讲义、自控原理实验指导书、测速发电机、自整角机与旋转变压器实验），仅含实验原理、步骤、数据记录表与依赖实验结果的实验报告思考题，无完整可独立作答的试题/习题，未创建课程目录	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/010217.json
+skipped	011044	计算机导论	professional	0	0	1	0	1	no_question: 资源0为4页课程报告《计算思维在计算机学科中的体现》（PDF+TeX，作者孙旭磊），仅含议论文正文与参考文献，无可独立作答的题目/题号/选项/答案，未创建课程目录	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/011044.json
+skipped	011152	模拟与数字电路实验	professional	0	0	1	3	4	no_question: 四个资源分别为数字逻辑实验课件PPT、数字逻辑实验指导讲义、数字逻辑进阶实验课件/报告/工程目录与数字电路实验LED大作业生成器项目，均为课件、实验指导或工程代码，仅含依赖实验装置/学生本人设计的实验任务，无完整可独立作答的题目，未创建课程目录	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/011152.json
+priority	013149	工程热力学B	professional	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/013149.json
+materials	013X08	张量初步	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/013X08.json
+materials	014007	固体材料结构基础	professional	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/014007.json
+priority	014014	固体物理	professional	0	1	2	0	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/014014.json
+priority	014127	材料物性	professional	0	2	2	0	4		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/014127.json
+materials	014145	材料制备与加工	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/014145.json
+materials	015005	微观经济学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/015005.json
+materials	015039	市场营销学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/015039.json
+priority	017048	概率论	professional	1	0	0	0	1	同名已入库：`MATH3007`，录入前核对是否别名或重复	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/017048.json
+materials	017123	计量经济学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/017123.json
+materials	017137	金融学导论	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/017137.json
+priority	017162	多元统计分析A	professional	1	0	1	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/017162.json
+priority	017164	时间序列分析A	professional	2	0	1	0	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/017164.json
+priority	017166	凸优化	professional	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/017166.json
+priority	017703	金融衍生品	professional	0	1	1	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/017703.json
+materials	019029	仪器分析实验	professional	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/019029.json
+materials	019040	环境化学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/019040.json
+priority	019060	物理有机化学	professional	1	1	3	0	5		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/019060.json
+materials	019080	普通化学实验	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/019080.json
+priority	019128	化工原理	professional	2	0	3	0	5		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/019128.json
+materials	019147	无机化学基础实验(上)	professional	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/019147.json
+materials	019151	有机化学基础实验(上)	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/019151.json
+priority	019167	合成化学	professional	1	0	3	0	4		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/019167.json
+priority	019172	应用量子化学	professional	0	1	2	0	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/019172.json
+materials	019173	有机结构分析	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/019173.json
+materials	019174	无机与分析化学实验	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/019174.json
+priority	019175	分析化学I	professional	1	1	2	0	4		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/019175.json
+materials	019176	分析化学II	professional	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/019176.json
+materials	020011	高分子化学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/020011.json
+priority	022095	量子力学C	professional	3	0	2	0	5		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/022095.json
+materials	025148	新闻学概论	professional	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/025148.json
+skipped	033001	编译原理B	professional	0	0	0	1	1	资源0为编译原理B实验压缩包（Tiny C 编译器实验代码框架、测试源码与4份实验指导PDF，共12页），仅为实验说明与代码补全任务，无完整可独立作答的题目，未创建课程目录	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/033001.json
+materials	038008	近代光学基础	professional	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/038008.json
+materials	038011	量子信息导论	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/038011.json
+priority	203001	先进光子物理	professional	0	2	0	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/203001.json
+skipped	210067	近世代数与数论	professional	0	0	2	0	2	no_question: 资源0为2019课程主页，所有Course1作业/课件链接均404不可访问（no_accessible_content）；资源1为13页手写复习提纲扫描版，仅知识点/定理总结与讲解示例，无完整可独立作答题目（no_question）；未创建课程目录	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/210067.json
+skipped	210072	算法分析与设计	professional	1	0	0	0	1	全部资源均无完整可独立作答题目：资源 0 为 2021 期末考试回忆版考点清单（only_topic/incomplete_question），未创建课程目录	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/210072.json
+priority	210503	数据结构与数据库	professional	1	0	1	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/210503.json
+skipped	210703	电子设计实践I	professional	0	0	1	0	1	no_question：资源为课程总结/实验报告式学习笔记（7页），仅含实验目的、指标与感受，无完整可独立作答题目，按规范不录题、不建课程	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/210703.json
+skipped	210706	脑与认知科学导论	professional	0	0	3	0	3	no_question: 3 个资源均为评课社区学习资料（复习知识点/总结（上）（下）/知识点总结补充与复习提纲），仅含知识点梳理与背诵提纲，无完整可独立作答的试卷/作业/习题，未创建课程目录	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/210706.json
+materials	219005	数字集成电路设计	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/219005.json
+skipped	219006	集成电路工艺原理	professional	0	0	2	0	2	all_resources_no_question: 两份资源均为课程讲义/笔记，仅含知识点整理与考点提示，无完整可独立作答的题面	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/219006.json
+priority	AI2001A	人工智能导论A	professional	1	0	2	0	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/AI2001A.json
+skipped	AI3003	深度学习基础	professional	0	0	0	2	2	no_question: 资源0为 GitHub 课程大作业项目仓库（cbyybc/deeplearning，含模型代码、实验输出与实验报告 LaTeX），资源1为课程大作业说明 PDF（9页，任务要求/数据说明/提交要求），均无完整可独立作答的题目，按规范不录题、未创建课程目录	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/AI3003.json
+priority	ASTRON1501	天体物理概观	general	2	0	2	0	4		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/ASTRON1501.json
+materials	BADM2003	会计学原理	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/BADM2003.json
+materials	BIO1501	生命科学导论实验	general	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/BIO1501.json
+materials	BIO1502	生命科学与医学导论	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/BIO1502.json
+materials	BIO1504G	人体健康与疾病	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/BIO1504G.json
+materials	BIO1505G	生物技术与生命科学	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/BIO1505G.json
+priority	BIO1506G	脑科学与认知科学导论	general	1	0	1	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/BIO1506G.json
+materials	BIO1510	解码生命信息	general	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/BIO1510.json
+priority	BIO2701	生命科学前沿I	professional	0	1	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/BIO2701.json
+materials	BIO3001	生物化学A1	professional	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/BIO3001.json
+materials	BIO3002	生物化学A2	professional	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/BIO3002.json
+materials	BIO3004	分子生物学研讨	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/BIO3004.json
+materials	BIO3005	细胞生物学研讨	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/BIO3005.json
+materials	BIO3701	生物医学论文写作	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/BIO3701.json
+materials	CHEM1501	生活中的化学科普实验	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CHEM1501.json
+priority	CHEM3002	分子光谱学基础	professional	1	0	2	0	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CHEM3002.json
+materials	CHEM3003	化学动力学基础	professional	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CHEM3003.json
+priority	CHEM4004	金属有机化学导论	professional	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CHEM4004.json
+materials	CS1502	计算机系统详解	general	0	0	0	2	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CS1502.json
+materials	CS1505	Java软件开发基础	general	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CS1505.json
+materials	CS1507	Python与深度学习基础	general	0	0	1	1	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CS1507.json
+materials	CS1514	面向交叉学科的Python程序设计与跨学科实践	general	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CS1514.json
+materials	CS1515	Python科学计算基础	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CS1515.json
+alias	CS2502A	数据结构A	professional	1	0	5	3	9	并入 210070	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CS2502A.json
+materials	CS2502B	数据结构B	professional	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CS2502B.json
+skipped	CS2701	图论(H)	professional	0	0	1	0	1	no_question：资源为45页手写课堂讲义（定义、定理与证明），无作业/考试题面，未录入题目	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CS2701.json
+skipped	CS4004	区块链技术与应用	professional	0	0	5	0	5	no_question: 5个资源均为评课社区学习资料（2026大抄、课程知识点与共识协议复习笔记、期末大抄、速查表、以太坊专题扫描书页），仅含知识点整理、公式速查与概念介绍，无完整可独立作答的题目，未创建课程目录	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CS4004.json
+skipped	CS4009	程序设计进阶与实践	professional	0	0	1	2	3	no_question: 资源0为 01117502 程序设计II 教师课程网站（11 讲 C/C++ 课件 PDF，共745页，仅讲授知识点与 POJ 例题/思考题引用，无完整试卷或习题集，且课程号与 CS4009 不一致）；资源1为单人 Java 大作业源码仓库（无题面）；资源2为 2022 春实验源码/学生实验报告与12份软件工程课件（共1227页/张，无独立习题或试卷）。全部跳过，未创建课程目录	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CS4009.json
+skipped	CS4027	人工智能安全	professional	0	0	0	2	2	no_question: 资源0为机器学习/深度学习课程仓库（含人工智能安全考核报告、PPT、实验报告/代码与算法笔记），资源1为 MNIST 入门教学代码仓库（README、讲稿、代码与数据集），两资源均无完整可独立作答的题面，未创建课程目录	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CS4027.json
+skipped	CS4033	网络系统实验	professional	0	0	0	1	1	no_question: 资源0为 GitHub Kobe972/ustc_course_plus 仓库“网络系统实验”实验项目目录（1093个文件：RIP 与 exp1–exp7 实验源码、测试、实验 README、学生实验报告与综合实验讲解 PPT），无完整可独立作答的题目，未创建课程目录	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/CS4033.json
+materials	EE1501	物联网导论	general	0	0	1	1	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/EE1501.json
+materials	EE1506	单片机应用	general	0	0	0	2	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/EE1506.json
+materials	EE1508	电子设计实践基础	general	0	0	14	1	15		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/EE1508.json
+materials	EE1513	文本表征学习	general	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/EE1513.json
+materials	EE2501	电子技术基础	professional	0	0	5	0	5		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/EE2501.json
+priority	EE2502	数字电路	professional	2	1	2	0	5		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/EE2502.json
+skipped	EE3007	机器人创新实践	professional	0	0	1	0	1	no_question: 两个附件均为 RoboPRO 软件中文手册与慧鱼小车拼装手册，无完整可独立作答的题目；不创建课程目录	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/EE3007.json
+materials	EE4001	芯片设计实践	professional	0	0	3	1	4		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/EE4001.json
+skipped	EE4501	脑机接口	professional	0	0	0	1	1	no_question	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/EE4501.json
+materials	ESS1509	地球物理与地球演化	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/ESS1509.json
+materials	ESS2006	地球和空间科学基础	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/ESS2006.json
+materials	ESS4002	航天电子电路设计	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/ESS4002.json
+materials	ESS4004	航天器轨道动力学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/ESS4004.json
+materials	FIN1503	证券理论与实务	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FIN1503.json
+priority	FIN2001	经济学基础	professional	1	1	3	0	5		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FIN2001.json
+materials	FIN3002	货币金融学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FIN3002.json
+materials	FL1003	英语交流I	common	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FL1003.json
+priority	FL1004	英语交流II	common	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FL1004.json
+materials	FL1005	英语读写I	common	0	0	3	0	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FL1005.json
+materials	FL1006	英语读写II	common	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FL1006.json
+materials	FL1007	英语交流进阶I	common	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FL1007.json
+materials	FL1008	英语交流进阶II	common	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FL1008.json
+materials	FL1010	英语读写进阶I	common	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FL1010.json
+materials	FL1011	英语读写进阶II	common	0	0	3	0	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FL1011.json
+materials	FL1103A	跨文化交流	common	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FL1103A.json
+priority	FL1105A	学术英语读写	common	0	1	0	1	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FL1105A.json
+materials	FL1506	德国语言与文化(初级)	general	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FL1506.json
+priority	FL1507	德国语言与文化(中级)	general	0	1	1	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FL1507.json
+blocked	FS1001	“科学与社会”研讨课	general	0	0	1	1	2	blocked_download: 资源0为梁永祺《怎样写一篇(学位)论文》（2021-05-11）公开写作指南 HTML，仅含写作规范建议，无可独立作答的题目；资源1为 GitHub 项目仓库链接，当前返回 404（API 404、Wayback 无快照、GitHub 搜索无同名仓库），无法访问且未发现题目。两资源均无题，未创建课程目录。	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/FS1001.json
+materials	GEOP3003	重力与固体潮	professional	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/GEOP3003.json
+materials	GEOP3005	空间探测基础实习	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/GEOP3005.json
+priority	GEOP3006	空间探测综合实验	professional	0	5	0	0	5		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/GEOP3006.json
+priority	GEOP3007	流体力学	professional	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/GEOP3007.json
+materials	GEOP3008	磁流体力学	professional	0	0	3	0	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/GEOP3008.json
+priority	GEOP3009	空间物理学导论	professional	0	2	3	0	5		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/GEOP3009.json
+materials	GEOP4003	地震勘探引论	professional	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/GEOP4003.json
+materials	GEOP4010	空间环境与航天工程	professional	0	0	1	1	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/GEOP4010.json
+priority	GEOP4011	遥感技术	professional	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/GEOP4011.json
+priority	GEOP4013	行星大气	professional	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/GEOP4013.json
+materials	GEOP4017	地质学与大地构造概论	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/GEOP4017.json
+materials	HS1504	科技考古概论	general	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1504.json
+materials	HS1509M	经济与社会：如何用决策思维洞察生活	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1509M.json
+materials	HS1519	中国文化史	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1519.json
+priority	HS1521	天文学史	general	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1521.json
+priority	HS1528	日本社会文化解读(双语课程)	general	0	2	0	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1528.json
+skipped	HS1531	大学生心理学	general	0	1	1	0	2	no_question: 资源0为文献检索作业(1-3)与期末论文指导说明及参考论文样例，资源1为绪论课件PPT，均无完整可独立作答的题目	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1531.json
+priority	HS1534	社会心理学	general	0	1	1	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1534.json
+materials	HS1536	大学生健康教育	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1536.json
+priority	HS1551	交响乐赏析	general	0	2	0	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1551.json
+materials	HS1560	电影音乐艺术	general	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1560.json
+materials	HS1577M	欧洲文明的现代历程	general	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1577M.json
+materials	HS1581	中国传统医学思想与文化	general	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1581.json
+materials	HS1584	当代科技艺术	general	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1584.json
+materials	HS1589	元宇宙导论	general	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1589.json
+materials	HS1590	中国纸墨笔砚	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1590.json
+materials	HS1593	西方文明史	general	0	0	0	3	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1593.json
+materials	HS1606	化学与艺术-手工印染	general	0	0	1	1	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1606.json
+priority	HS1611	当我们谈论科学时	general	1	0	1	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1611.json
+materials	HS1634	宋代美学	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1634.json
+priority	HS1648	生活中的公共事务	general	0	1	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1648.json
+materials	HS1651	西方音乐通史	general	0	0	1	2	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1651.json
+materials	HS1653	音乐来信——走进交响世界	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS1653.json
+materials	HS2001	科学、技术与工程导论	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/HS2001.json
+skipped	IS3002	复杂系统分析	professional	0	0	0	1	1	no_question：书架资源为课程实验报告、项目代码与演示 PPT，核查仓库 2900 个条目后未发现完整可独立作答的题目，不建课程目录。	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/IS3002.json
+materials	MATH1012	微积分II	common	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/MATH1012.json
+priority	MATH2501	复变函数(化学)	professional	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/MATH2501.json
+priority	MATH2502	微分方程概论	professional	2	0	2	0	4		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/MATH2502.json
+materials	MATH3013	概率论进阶	professional	0	0	3	0	3		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/MATH3013.json
+materials	MATH3015	组合学进阶	professional	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/MATH3015.json
+materials	MATH3701	华罗庚讨论班(H)	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/MATH3701.json
+priority	MATH4002	算法基础	professional	0	1	0	1	2	同名已入库：`011146`，录入前核对是否别名或重复	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/MATH4002.json
+materials	MATH4004	现代概率方法导论	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/MATH4004.json
+materials	ME1501	机器人设计与制作	general	0	0	0	2	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/ME1501.json
+priority	ME2006	理论力学B	professional	0	1	1	0	2	同名已入库：`022056`，录入前核对是否别名或重复	https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/ME2006.json
+priority	ME2010	材料力学A	professional	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/ME2010.json
+materials	ME2012	工程计算方法	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/ME2012.json
+materials	ME2013	统计热力学	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/ME2013.json
+priority	ME2015	工程材料及成型技术基础	professional	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/ME2015.json
+materials	ME2501	材料力学B	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/ME2501.json
+materials	ME3008	机械设计基础II	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/ME3008.json
+priority	ME4011	振动理论	professional	0	1	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/ME4011.json
+materials	MED1502	人体结构、功能与疾病	general	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/MED1502.json
+materials	MED2003	生理学	professional	0	0	2	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/MED2003.json
+materials	MNSC3008	数据分析编程基础	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/MNSC3008.json
+materials	NNM1501	VR/AR/MR技术创意设计与应用	general	0	0	0	1	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/NNM1501.json
+priority	NSE3006	反应堆物理	professional	1	0	1	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/NSE3006.json
+materials	NSE4009	加速器理论基础	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/NSE4009.json
+materials	PHYS1006	大学物理I	common	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/PHYS1006.json
+materials	PHYS1007	大学物理II	common	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/PHYS1007.json
+materials	PHYS1008A	大学物理-基础实验A	common	0	0	2	3	5		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/PHYS1008A.json
+materials	PHYS3001	激光原理与技术	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/PHYS3001.json
+priority	PHYS3003	量子精密测量	professional	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/PHYS3003.json
+priority	PHYS3005	受控热核聚变导论	professional	1	3	2	0	6		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/PHYS3005.json
+materials	PHYS4002	核与粒子物理导论	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/PHYS4002.json
+priority	PLNT3006	天体生物学	professional	0	1	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/PLNT3006.json
+priority	STAT3001	机器学习方法	professional	1	0	0	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/STAT3001.json
+priority	STAT3002	实用统计软件	professional	0	1	2	2	5		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/STAT3002.json
+priority	STAT3003	统计算法基础	professional	1	0	1	0	2		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/STAT3003.json
+materials	WZ206001M	人工智能原理与算法	professional	0	0	1	0	1		https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/courses/WZ206001M.json

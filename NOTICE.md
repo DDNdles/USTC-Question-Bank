@@ -815,6 +815,16 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 
 本批仅处理这两件固定题页可独立确认的任务：4-1 (3) 的正交化与补全，5-2 明示选做中的三项球面几何，包括适用条件的校勘。仅由课本编号或页码指定的要求按原位置留待核实，不从外部版本拼题。补全题只保留三个符号坐标，不读取、使用或索取个人数字。作业截止不是考试日期；不涉及同课其余讲次和作业。公开页面和索引不构成再分发许可；仅保留出处并收入独立数学重述和证明，不转载题页、语句或图形。
 
+| `001362` 小波分析 | `xhs2-exams` | third_party_exam | 2026 春《小波分析》期末试卷（USTC 评课社区原帖 https://icourse.club/course/2131/#review-105866 附件《26春小波分析.pdf》，单页、7 道大题、满分 100 分，原卷未附解答）。题面按原卷逐题转写，答案与分步解析由模型独立给出。 |
+| `003142` 物理化学基础实验(上) | `xhs2-homework` | third_party_community | USTC 评课社区原帖 https://icourse.club/course/25994/#review-96993 附件《预习思考题.zip》（02–12.docx，共 11 份）中的预习思考题及学生整理答案；逐题登记缺图/不完整排除项。 |
+| `003142` 物理化学基础实验(上) | `xhs2-projects` | third_party_notes | Gitee 公开仓库 LinweiBi/experiment-of-physical-chemistry-i（木兰公共许可证第 2 版）Kecai_Xuan/exp1、exp7、exp10、exp12 实验讲义中的思考题；与资源 0 重复的题目记为 duplicate 不重录，讲义未给答案的题由模型独立作答。 |
+| `003158` 量子物理 | `xhs2-exams` | third_party_exam | 评课社区课程 25996（2025 秋 量子物理，李微雪/李星星）点评所附学生自编《量子物理期末模拟题》PDF，共 11 道编号题（第二部分第 2 题拆为 (1)(2) 与 (3) 两条，共 12 条题目记录；原卷无答案，答案由模型独立推导）。 |
+| `007001` 流体力学 | `xhs2-exams` | third_party_exam | 2022 年 11 月《流体力学》期中试卷及解答（USTC 评课社区原帖 https://icourse.club/course/21997/#review-79594 附件《流体力学期中测试202211-答案.pdf》，6 页、10 道题、满分 100 分，原附件附解答）。题面按原件转写，答案与解析对照原附件整理并复核；第 1、6 题原解答为嵌入图片，已对照渲染页转写为文字推导并复核。同一附件的《23秋流体力学期中考试解答.pdf》为解答汇编、无完整试卷题干（第 3 页嵌入的教材摘录截图非本试卷原题面），未录入，详见 known_notes。 |
+| `003056` 物理化学B | `xhs2-homework` | third_party_exam | USTC 评课社区《物理化学B：作业与习题》4 个小测附件（扫描照片，含手写或红色标注答案）；版权归原课程教师/上传者，见 NOTICE.md。 |
+| `003056` 物理化学B | `xhs2-study` | third_party_textbook | USTC 评课社区《物理化学B：学习资料》3 个附件（化学势/相图知识整理笔记、表面化学与胶体讲义及教材习题解答）；以教材习题与例题附解答为主（source.rights=third_party_textbook），另含知识整理笔记例题（source.rights=third_party_notes）；版权归原作者，见 NOTICE.md。 |
+| `007282` 空间探测仪器原理与方法 | `xhs2-homework` | third_party_community | USTC 评课社区原帖 https://icourse.club/course/5177/#review-62702 点评附件《空间探测仪器原理与方法作业20221028.docx》中的 2022 年秋季课程作业第 1 题及学生书面解答。 |
+| `007290` 矿床学与矿相学 | `xhs2-exams` | third_party_exam | 2025 春《矿床学与矿相学》期末考试回忆版本（USTC 评课社区原帖 https://icourse.club/course/24066/#review-95221，附件《矿床学考试（回忆版本）.pdf》，1 页）。题面按回忆版原文转写，无官方答案，答案与解析均为独立整理（answer.origin=ai）。 |
+| `008198` 基础生态学 | `xhs2-homework` | third_party_exam | USTC 评课社区《基础生态学》课程（2026春）课堂小测帖子所附《课堂小测.docx》：含 3/20、3/27 两次课堂小测题目与 4/10 课堂小测幻灯片照片；答案来自附件所列答案序列或 AI 独立求解，版权归原作者/课程教师，见 NOTICE.md。 |
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

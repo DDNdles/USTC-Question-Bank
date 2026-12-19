@@ -9,6 +9,7 @@
 - 跳过课程：20 门；阻塞课程：1 门（FS1001）
 - 贡献记录：[CONTRIBUTORS.md](../../CONTRIBUTORS.md)、[COURSE_AUTHORS.md](../../COURSE_AUTHORS.md)
 - 非强制编排流程：[intake-orchestration-skill/SKILL.md](../intake-orchestration-skill/SKILL.md)
+- 其余书架可许愿课程：[课程许愿清单](../course-wishlist/README.md)
 
 ## 课程结果
 

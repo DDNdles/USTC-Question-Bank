@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "007290",
+  "name": "矿床学与矿相学",
+  "name_en": "矿床学与矿相学",
+  "department": "地球和空间科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学地球和空间科学学院课程《矿床学与矿相学》（007290，2025 春）。本题库收录 USTC 评课社区原帖（https://icourse.club/course/24066/#review-95221）附件《矿床学考试（回忆版本）.pdf》（1 页）中的名词解释 1 题和简答题 4 题，共 5 题；原附件为无答案的 2025 春期末考试回忆版，答案与解析均为独立整理（answer.origin=ai）。原附件选择题 5 道均缺少选项（其中第 5 题图件缺失，第 4 题岩石照片完整但缺选项）、填空题 5 道仅为考点缩写，均按规范未录入。",
+  "stats": {
+    "total": 5,
+    "quarantined": 0,
+    "taxonomy_nodes": 7,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 5
+    },
+    "by_type": {
+      "solve": 5
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 2,
+      "3": 3,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 5,
+      "rights": "third_party_exam",
+      "description": "2025 春《矿床学与矿相学》期末考试回忆版本（USTC 评课社区原帖 https://icourse.club/course/24066/#review-95221，附件《矿床学考试（回忆版本）.pdf》，1 页）。题面按回忆版原文转写，无官方答案，答案与解析均为独立整理（answer.origin=ai）。"
+    }
+  ],
+  "known_notes": [
+    "2025 春《矿床学与矿相学》期末考试回忆版本，由 USTC 评课社区用户 llvvv_ 于 2025-07-09 发布在课程点评中，原卷题面为回忆整理，无官方答案；录入题目的答案与解析均为独立整理（answer.origin=ai）。",
+    "原附件选择题 5 道均缺少选项（第 4 题岩石标本照片完整但缺选项；第 5 题黄铜矿图件缺失且缺选项）、填空题 5 道仅为考点缩写，均未录入，逐条登记在 ledger 的 rejected_items 中，未补猜选项或图件。"
+  ],
+  "files": {
+    "questions": "courses/007290/questions.jsonl",
+    "taxonomy": "courses/007290/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "a92824f791cdfa579c8111d6afbc25157aab3e05d8a04119f2f8c1e8bf645486",
+    "taxonomy": "1bb77869b7441cd0233748d0ad42306d3f54b8d3f9fac2e8b27503f32ee75f8e"
+  }
+}

@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 195,
-    "questions": 37303,
+    "courses": 203,
+    "questions": 37513,
     "quarantined": 2859,
     "by_origin": {
-      "official": 12139,
-      "community": 4840,
-      "ai": 20324
+      "official": 12149,
+      "community": 4990,
+      "ai": 20374
     }
   },
   "courses": [
@@ -5820,6 +5820,220 @@
         "questions": "2d7bcc1fd492d648e9f55655bec6112cfdc4b373f0732e976ba612b57c3b15cc",
         "taxonomy": "d0e2bab744dc74ee0aa90eef01a7583d20a2eee535a101c06502b489bd61dd11",
         "meta": "3389c67145be3046e48e5ca014ebac8b3b56ab6200f68199696cfc35f8b23ef1"
+      }
+    },
+    {
+      "code": "001362",
+      "name": "小波分析",
+      "name_en": "Wavelet Analysis",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 7,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 7
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/001362/questions.jsonl",
+        "taxonomy": "courses/001362/taxonomy.json",
+        "meta": "courses/001362/meta.json"
+      },
+      "sha256": {
+        "questions": "4936ac88b6229bf7cf4e255a22ec5b6b73e6beae2cf73f38204169df4084209a",
+        "taxonomy": "8e8f955e62325db406c4b6adcd352dc4c2189fed53fca982a60578255bf2c57c",
+        "meta": "920751ed1234bbcfcaf35ca243d73c3b617cb2b28d0b06b3c911d288858424a7"
+      }
+    },
+    {
+      "code": "003142",
+      "name": "物理化学基础实验(上)",
+      "name_en": "Experiment of Physical Chemistry (I)",
+      "department": "化学物理系",
+      "category": "professional",
+      "total": 97,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 79,
+        "ai": 18
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/003142/questions.jsonl",
+        "taxonomy": "courses/003142/taxonomy.json",
+        "meta": "courses/003142/meta.json"
+      },
+      "sha256": {
+        "questions": "a6c8b315dd4b3bd11c6a3be1398929611a43bcb58a8071b1bc36e91c84295e71",
+        "taxonomy": "a1133b38f566f8e983ca2a9daf94b99bfa8df0fa7ee0f0ef863f2eb0387082b8",
+        "meta": "23e45d821a25d514fe7cae0b032558fcd9b2782b586d025eaf498d3717b6033a"
+      }
+    },
+    {
+      "code": "003158",
+      "name": "量子物理",
+      "name_en": "Quantum Physics",
+      "department": "化学物理系",
+      "category": "professional",
+      "total": 12,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 12
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/003158/questions.jsonl",
+        "taxonomy": "courses/003158/taxonomy.json",
+        "meta": "courses/003158/meta.json"
+      },
+      "sha256": {
+        "questions": "935ad2881e2a7f00cc42f0ad3e16165eb2ef2c97c25dda959ba32b52d8cdc9c2",
+        "taxonomy": "5aacb0c17cb7b3d51e809a6a363609017adb939f91f0691b959ad3d6a26da238",
+        "meta": "e85f542fc97ae85dfc87b7de129aeb62d3c20046e9e7a9103c420fa395f82da6"
+      }
+    },
+    {
+      "code": "007001",
+      "name": "流体力学",
+      "name_en": "Fluid Mechanics",
+      "department": "工程科学学院",
+      "category": "professional",
+      "total": 10,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 10,
+        "community": 0,
+        "ai": 0
+      },
+      "exam_years": [
+        2022
+      ],
+      "paths": {
+        "questions": "courses/007001/questions.jsonl",
+        "taxonomy": "courses/007001/taxonomy.json",
+        "meta": "courses/007001/meta.json"
+      },
+      "sha256": {
+        "questions": "2b09d66fa664f645e2729a771816f4442c7aaff94f0742d1d39665dd35ea2e4a",
+        "taxonomy": "47f6d3c02481c26a0af6c4d84ff3e90ebe2e2bfdad69127f67c664f92ed7d416",
+        "meta": "852221e945ce5834fe1d7110b4b78f55ad5d961dd9e6d68dc8ad7e6f08afc6fa"
+      }
+    },
+    {
+      "code": "003056",
+      "name": "物理化学B",
+      "name_en": "Physical Chemistry B",
+      "department": "化学物理系",
+      "category": "professional",
+      "total": 64,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 61,
+        "ai": 3
+      },
+      "exam_years": [
+        2022
+      ],
+      "paths": {
+        "questions": "courses/003056/questions.jsonl",
+        "taxonomy": "courses/003056/taxonomy.json",
+        "meta": "courses/003056/meta.json"
+      },
+      "sha256": {
+        "questions": "efc7eef50089aae0be716e90d94c94462613047e046298501c936184d24cc501",
+        "taxonomy": "ace9cbd26970158e88b3f26e1998dfea659652bf973e802f304b4ce8ddcef546",
+        "meta": "112cea49ac43df75ea8f396967c866eeb49bde762af7432d0180343e8604df96"
+      }
+    },
+    {
+      "code": "007282",
+      "name": "空间探测仪器原理与方法",
+      "name_en": "空间探测仪器原理与方法",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 1,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 1,
+        "ai": 0
+      },
+      "exam_years": [
+        2022
+      ],
+      "paths": {
+        "questions": "courses/007282/questions.jsonl",
+        "taxonomy": "courses/007282/taxonomy.json",
+        "meta": "courses/007282/meta.json"
+      },
+      "sha256": {
+        "questions": "c3d5778c1bc0633b45e8bf93ca5c90bdf07660b039149b76ce6d12a05466ca3b",
+        "taxonomy": "36c5c28fa153906b843629dcd82f23e7ac5e35953ac45c0d9cde1bf2790bba00",
+        "meta": "a15f468431695f4ee00359ba7fd9f9fba8823879a532dd27afadbeb838822dd8"
+      }
+    },
+    {
+      "code": "007290",
+      "name": "矿床学与矿相学",
+      "name_en": "矿床学与矿相学",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 5,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 5
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/007290/questions.jsonl",
+        "taxonomy": "courses/007290/taxonomy.json",
+        "meta": "courses/007290/meta.json"
+      },
+      "sha256": {
+        "questions": "a92824f791cdfa579c8111d6afbc25157aab3e05d8a04119f2f8c1e8bf645486",
+        "taxonomy": "1bb77869b7441cd0233748d0ad42306d3f54b8d3f9fac2e8b27503f32ee75f8e",
+        "meta": "839106e27c05c9a4e60d9e0ff11ec4ef176f96c865c66213ddbc55a9df2fcdea"
+      }
+    },
+    {
+      "code": "008198",
+      "name": "基础生态学",
+      "name_en": "Fundamentals of Ecology",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 14,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 9,
+        "ai": 5
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/008198/questions.jsonl",
+        "taxonomy": "courses/008198/taxonomy.json",
+        "meta": "courses/008198/meta.json"
+      },
+      "sha256": {
+        "questions": "866ca601a455ca032a762cef3437a19143155f518f2512e8b0f0de7b8ff16330",
+        "taxonomy": "645ef730e79645cfd80d56e26d76c8ac646d1259aabeafe1f15fd8e9aa3a68f1",
+        "meta": "094153643ac2678630c1eb7d41569bdf70ef9a7c4723b3c1b323dc6db281cc21"
       }
     }
   ]
