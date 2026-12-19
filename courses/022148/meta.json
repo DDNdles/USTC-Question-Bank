@@ -8,12 +8,12 @@
   "description": "中国科学技术大学《量子力学A》（课号 022148）结构化题库，收录 2012–2025 秋25 套期中/期末真题与郑惠南班分章试题解析（去重后 302 题）、12 周周作业（92 题），以及张鹏飞、阮图南、朱栋培、吴强著《量子力学习题解答与剖析》（一~四册共 293 题，曾谨言《量子力学（第四版）》全解），去重后共 687 题。",
   "stats": {
     "total": 691,
-    "quarantined": 148,
+    "quarantined": 198,
     "taxonomy_nodes": 43,
     "by_origin": {
-      "official": 336,
+      "official": 104,
       "community": 0,
-      "ai": 355
+      "ai": 587
     },
     "by_type": {
       "proof": 181,
@@ -78,7 +78,7 @@
     "taxonomy": "courses/022148/taxonomy.json"
   },
   "sha256": {
-    "questions": "7b3a2218942eb922f5a9cfe28de47732739fb8401f267c632cef414248d20b7d",
+    "questions": "4df737ff0027246db858baef13ed190e16c2115c2752d8d61567eacc18306ab5",
     "taxonomy": "ad68f978f8d212ee527246343f7e26eff6fc37f2df02fa4eb9f5ea3f3dc213d8"
   }
 }

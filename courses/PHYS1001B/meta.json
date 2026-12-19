@@ -5,15 +5,15 @@
   "name_en": "Mechanics (B)",
   "department": "物理学院",
   "category": "common",
-  "description": "中国科学技术大学《力学B》（课号 PHYS1001B）结构化题库，收录 2005–2025 学年 30 套期中/期末真题、回忆版及力学历年考题合集（含 154 道与力学A同源按 B 树重标知识点复用题）、2025 春习题课一/三讲稿与课程作业共 379 题，覆盖 35 个二级知识点，并附 157 张（123 幅去重）SVG/WebP 配图。",
+  "description": "中国科学技术大学《力学B》试题、跨班历年卷、习题课与作业的结构化索引。同一大题的关联小问归并，保留旧入口和缺题面记录；不能把存档版本数或题号数等同于独立真题数。",
   "stats": {
     "total": 379,
-    "quarantined": 23,
+    "quarantined": 102,
     "taxonomy_nodes": 46,
     "by_origin": {
-      "official": 130,
-      "community": 3,
-      "ai": 246
+      "official": 2,
+      "community": 0,
+      "ai": 377
     },
     "by_type": {
       "blank": 19,
@@ -53,7 +53,7 @@
       "id": "mechb1_exams",
       "count": 145,
       "rights": "third_party_exam",
-      "description": "2018–2025 学年 11 套力学B 期中/期末真题、回忆版及合卷力学部分（145 题）"
+      "description": "2018–2025期中、期末、合卷及回忆型记录；并非每份均有可核阅的完整原卷。"
     },
     {
       "id": "mechb1_quiz",
@@ -71,21 +71,20 @@
       "id": "mechb1_drill",
       "count": 80,
       "rights": "third_party_notes",
-      "description": "2025 春力学B 习题课一/三讲稿及课程趣味作业（3 组，80 题）"
+      "description": "习题课一、三与趣味作业转录；关联小问合并，原编号与旧导航保留。"
     }
   ],
   "known_notes": [
-    "2019–2025 期中/期末参考答案及习题课一/三讲义解答标记为 origin=official（161 题）；2018 期末学生答卷扫描件（含第 4 题远/近日点速率比笔误勘误）与《一次有趣的作业》标记为 origin=community（12 题）；其余无标答真题与历年合集由模型独立求解（206 题，origin=ai）。",
-    "原 7 道低置信度题中已结合原卷恢复 4 道历年合集题，全库仅余 2024 春期末回忆版缺图缺参 3 题标记为 quality.quarantined=true，下游组卷/评测建议默认过滤。",
-    "2020 力学与理论力学期中（B 班）后 6 题与 2020 力学与热学期末力学部分同题异卷，均按原卷保留；2025 期末原答案文件缺失选择题题干与选项（5 题已剔除未收录）；习题课三《9.3》《9.7》《9.16》《9.34》等少数原讲稿缺印插图条目已在 quality.note 补全几何说明。",
-    "全库涉及物理示意图、受力图、矢量三角形与波形图的 145 道含图题目共附 157 张配图（含 123 幅去重原图：45 道复用自 PHYS1001A 与 78 幅精裁/重绘 SVG 与灰度 WebP）已随题导出至 courses/PHYS1001B/assets/。"
+    "两份2020春公开空白卷及历年扫描合集可对照来源；合集与力学A共用时单独标出处，不据跨课转载推定为B班独立施考。其余以每题 source、answer.origin_detail 及 quality 为准。",
+    "公开学生回忆可核对部分年份题型，但不能替代原题选项、图及评分键。2024、2025的缺失部分不伪补；旧分问合并后不再单独抽取。",
+    "含教材/习题课转录、独立核解、来源限制以及不作技术认证的索引。凡隔离记录不供自动出卷；题图与解图分置，必要时独立绘图。"
   ],
   "files": {
     "questions": "courses/PHYS1001B/questions.jsonl",
     "taxonomy": "courses/PHYS1001B/taxonomy.json"
   },
   "sha256": {
-    "questions": "670b047a649f2b31aca9c42864ea3e06b73f2a88752b522c5a8244bea4b471dd",
+    "questions": "5d14d9f7a4b9d4325ae2826e0853957ed5b2ad9d7ef0d9f1283b8826f13d4c5b",
     "taxonomy": "15eed523d72c7a377f71cdc1b5059cb2c63c768ff72343971d4ff5feb214d5ca"
   }
 }

@@ -324,7 +324,7 @@ class TestQuestionBank(unittest.TestCase):
             ("MATH2003-exam-2024-m-01", "MATH2003", "official", 2024),
             ("MATH2001-exam-2006s-f-01", "MATH2001", "ai", 2006),
             ("011146-hw-01", "011146", "official", None),
-            ("022148-tb-v1-01", "022148", "official", None),
+            ("022148-tb-v1-01", "022148", "ai", None),  # independently checked textbook exercise, not a teacher-issued key
             ("022062-exam-2016s-f-01", "022062", "official", 2016),
             ("MATH3004-exam-2016f-f-01", "MATH3004", "ai", 2016),
             ("MATH3003-exam-2016s-m-01", "MATH3003", "ai", 2016),
@@ -397,7 +397,7 @@ class TestQuestionBank(unittest.TestCase):
             ("210050", 341, 341),
             ("023181", 311, 305),  # canonical P5.4/P5.5 and 5.3.4 diagrams shared with legacy pointers
             ("EE2003", 20, 20),
-            ("PHYS1001B", 144, 143),  # legacy fragments replaced by one diagram; one noisy scan retained only as context
+            ("PHYS1001B", 109, 108),  # canonical diagrams replace repeated part-images; retained noisy scan is context
             ("PHYS1002B", 35, 35),
             ("PHYS1004H", 10, 10),
             ("PHYS1004C", 40, 40),  # duplicate subpart images have one canonical figure,
@@ -420,7 +420,7 @@ class TestQuestionBank(unittest.TestCase):
             ("001101", 1, 1),
             ("210045", 27, 27),
             ("011146", 7, 7),
-            ("022148", 7, 6),  # verified restored source/solution illustrations; one historical alternative kept
+            ("022148", 9, 8),  # verified restored source/solution illustrations; one historical alternative kept
             ("MATH3003", 2, 2),
             ("017144", 5, 5),
             ("010214", 26, 23),
