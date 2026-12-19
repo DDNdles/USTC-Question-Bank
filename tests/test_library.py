@@ -58,7 +58,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_phys = self.bank.get("PHYS1001A-exam-2025f-f-03")
         self.assertEqual(q_phys.course_code, "PHYS1001A")
-        self.assertEqual(q_phys.answer_origin, "official")
+        self.assertEqual(q_phys.answer_origin, "ai")  # signed exam transcription has no official solution
         self.assertEqual(len(q_phys.stem_figures), 1)
 
         q_therm = self.bank.get("PHYS1002A-exam-2017-f-03")

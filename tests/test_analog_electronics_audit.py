@@ -116,3 +116,20 @@ class AnalogElectronicsAudit(unittest.TestCase):
         self.assertIn("原卷第2页", q["source"]["ref"])
         self.assertIn("T1 集电极", q["stem"]["figures"][0]["alt"])
         self.assertEqual(len(entries["210515-2020s.q3"]["solution"]["figures"]), 1)
+
+    def test_undated_honest_source_and_waveform(self):
+        records = [json.loads(line) for line in (COURSE / "questions.jsonl").read_text(encoding="utf-8").splitlines()]
+        self.assertEqual(len(records), 55)
+        self.assertEqual(len({q["id"] for q in records}), 55)
+        self.assertEqual(sum(len(q["stem"]["figures"]) for q in records), 32)
+        self.assertEqual(sum(len(q["solution"]["figures"]) for q in records), 4)
+        past = [q for q in records if q["id"].startswith("210515-past.")]
+        self.assertEqual(len(past), 14)
+        for q in past:
+            self.assertIsNone(q["source"]["year"])
+            self.assertIn("UkElecFinal1.pdf", q["quality"]["note"])
+        q = next(q for q in past if q["id"].endswith(".q8"))
+        self.assertIn("按原图不能", q["answer"]["md"])
+        self.assertIn("41.59", q["answer"]["md"])
+        self.assertIn("交换", q["stem"]["md"])
+        self.assertIn("wave", q["solution"]["figures"][0]["path"])

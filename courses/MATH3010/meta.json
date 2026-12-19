@@ -5,24 +5,24 @@
   "name_en": "Combinatorics",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《组合学》（课号 MATH3010）结构化题库，收录 2016–2026 年8 套期中/期末真题（共 66 题），覆盖全部 7 个二级知识点，其中 12 题附原卷参考解答（origin=official）、54 题由模型独立证明与计数求解。",
+  "description": "中国科学技术大学《组合学》题库。按八组期中、期末资料组织，题面来源包含卷面、回忆稿及往年合集。按原题号合并相依小问，个人解答和独立校解不当作教师标答。",
   "stats": {
-    "total": 66,
-    "quarantined": 1,
+    "total": 55,
+    "quarantined": 0,
     "taxonomy_nodes": 35,
     "by_origin": {
-      "official": 12,
-      "community": 0,
-      "ai": 54
+      "official": 0,
+      "community": 4,
+      "ai": 51
     },
     "by_type": {
-      "proof": 47,
-      "solve": 19
+      "proof": 38,
+      "solve": 17
     },
     "by_difficulty": {
       "1": 0,
-      "2": 17,
-      "3": 28,
+      "2": 9,
+      "3": 25,
       "4": 21,
       "5": 0
     },
@@ -38,21 +38,22 @@
   "batches": [
     {
       "id": "cmb_exams",
-      "count": 66,
+      "count": 55,
       "rights": "third_party_exam",
-      "description": "2016–2026 年组合学 8 套期中/期末真题（66 题）"
+      "description": "2016–2026 年八组考试资料，按原大题整理；包括回忆稿和合集。"
     }
   ],
   "known_notes": [
-    "2023 秋期末与 2025 秋期中共 12 题附原卷参考解答（origin=official）；其余无标答卷及小问共 54 题由模型独立求解与推导（origin=ai）。",
-    "已对照原卷修复 2024 秋期末第 3 题因子 $\\frac{2n}{3\\sqrt{d}}$、修正第 5 题偏序链划分准确阈值（$m\\geqslant 6$ 为真）并补全第 2/4 题与 2023 秋期中第 6 题、2024 秋期中第 4 题精确公式；仅 2020 秋期末第 1 题因手写回忆稿遗漏极值长度条件保持隔离（quarantined=1）。"
+    "旧 ID 的 2026s 组依试卷题头为 2026–2027 秋期中，保留稳定 ID，学期以来源字段为准。",
+    "2020秋期末第1题已对照手写卷与合集核实为 n 个不超过 n 的正整数、模 n+1，不再隔离。该卷第4题在现有资料中缺题，不补造。",
+    "2023秋期末部分公开合集命题含排印或逻辑问题；保留原说法并区分反例、条件及更正版本。2025秋期中回忆稿第1题仅一式可核、第2题缺失。"
   ],
   "files": {
     "questions": "courses/MATH3010/questions.jsonl",
     "taxonomy": "courses/MATH3010/taxonomy.json"
   },
   "sha256": {
-    "questions": "bfd2dffe2d7e5b4fca6b030a02c94ed3589a0a4e9189ace1bfc277bbcb5a64a8",
+    "questions": "c2b32ad25caab124396cbc5a98c17fb6603369cfff7e474280d432fc17233d31",
     "taxonomy": "f41dbb12369208d9f8579e0de2be1934c60fe9cac348934cf8ba3b093afeac02"
   }
 }
