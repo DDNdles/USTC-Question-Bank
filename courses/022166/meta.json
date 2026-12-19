@@ -5,21 +5,21 @@
   "name_en": "Introduction to Astronomy",
   "department": "物理学院",
   "category": "common",
-  "description": "中国科学技术大学《天文学导论》（课号 022166）结构化题库，收录 MOOC 章节测验与见面课（207 题）、课程作业 1–2（58 题）及习题课 1–3 讲义（32 题）共 297 题，其中 210 题附 MOOC 与讲义官方参考答案（origin=official）、87 题由模型独立求解与验算（0 隔离）。",
+  "description": "中国科学技术大学《天文学导论》（022166）收录教材改编作业、第二套作业、习题课和同学整理的MOOC测验。可练题与分问旧入口按质量字段区分。",
   "stats": {
     "total": 297,
-    "quarantined": 0,
+    "quarantined": 16,
     "taxonomy_nodes": 40,
     "by_origin": {
-      "official": 210,
+      "official": 0,
       "community": 0,
-      "ai": 87
+      "ai": 297
     },
     "by_type": {
-      "multi": 52,
+      "multi": 53,
       "proof": 3,
-      "single": 155,
-      "solve": 87
+      "single": 153,
+      "solve": 88
     },
     "by_difficulty": {
       "1": 66,
@@ -51,15 +51,16 @@
     }
   ],
   "known_notes": [
-    "MOOC 章节测验与部分习题课讲义共 210 题附参考答案（origin=official）；作业题与无答案见面课等 87 题由模型独立求解（origin=ai）。",
-    "已从习题课讲义补裁课本图 6.13（质光关系）与 SDSS M 81 图像（含 5′ 比例尺）2 幅 WebP 配图（`courses/022166/assets/`，覆盖 3 题次）；核对原 PDF 修正 MOOC 第 8 章吸积单选题（B）、9 道正误序反转判断题答案及 15 道作业一旧版参数解答，并去除 1 条“重题”占位及 20 道跨材料重复题（318→297 题）。"
+    "此次复核297个历史 ID。281道可独立练习，15个分问或重复入口，1个缺少讲座首尾对应材料的回顾条目隔离。MOOC发布者自述为同学整理；未将转载键认定为官方评分。",
+    "对照 Morison 教材章末母题、同课作业转录与可见资料说明。中文作业常另换参数；有完整题界且可独立计算的，按所给条件复算。不能从教材倒推出本班评分附件已阅。",
+    "两种独立图像：图6.13的恒星质光关系供两条题分别读取；M81图保留5角分标尺，区分可见盘亮度边缘与亮核。对于巡天来源未锁定的截图不混称DSS与SDSS。"
   ],
   "files": {
     "questions": "courses/022166/questions.jsonl",
     "taxonomy": "courses/022166/taxonomy.json"
   },
   "sha256": {
-    "questions": "a400bedf2837a981b695a87b233ca86dd2b781b788704cb55141425512601a62",
+    "questions": "9cea5c2944d8a1f348be66eb77abb3a7d331aec515fe2779a71b5899a0866e87",
     "taxonomy": "2b7a5ded6a7b09d2941aa2ba9da7a8ef312177f07733f035b2e2732e99598803"
   }
 }

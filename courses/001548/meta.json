@@ -8,12 +8,12 @@
   "description": "中国科学技术大学《复变函数B》（课号 001548）结构化题库，收录 2003–2026 年历年期末/期中真题、复习讲义例题、公开复习题库，以及严镇军《复变函数》（第 2 版）与《数学物理方法》书末习题。",
   "stats": {
     "total": 592,
-    "quarantined": 83,
+    "quarantined": 145,
     "taxonomy_nodes": 35,
     "by_origin": {
-      "official": 221,
-      "community": 26,
-      "ai": 345
+      "official": 206,
+      "community": 8,
+      "ai": 378
     },
     "by_type": {
       "blank": 41,
@@ -100,7 +100,7 @@
     "taxonomy": "courses/001548/taxonomy.json"
   },
   "sha256": {
-    "questions": "e2e4f46dacdc8e094d19609b3d0a75bc17a31efd8cec2032be2c02baa2881285",
+    "questions": "9d4e0a69e341b07e2314f35c2bc7ad8403ebdd243928e01b51e808f54e28a9d8",
     "taxonomy": "3ad9d35e865c3c994901b9c4a25ad066f68a968c7924cbbd456bcdb7f07e6fcf"
   }
 }

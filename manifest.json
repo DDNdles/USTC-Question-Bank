@@ -13,11 +13,11 @@
   "stats": {
     "courses": 155,
     "questions": 35335,
-    "quarantined": 3264,
+    "quarantined": 3344,
     "by_origin": {
-      "official": 11676,
-      "community": 3754,
-      "ai": 19905
+      "official": 11436,
+      "community": 3736,
+      "ai": 20163
     }
   },
   "courses": [
@@ -28,11 +28,11 @@
       "department": "数学科学学院",
       "category": "professional",
       "total": 592,
-      "quarantined": 83,
+      "quarantined": 145,
       "by_origin": {
-        "official": 221,
-        "community": 26,
-        "ai": 345
+        "official": 206,
+        "community": 8,
+        "ai": 378
       },
       "exam_years": [
         2003,
@@ -56,9 +56,9 @@
         "meta": "courses/001548/meta.json"
       },
       "sha256": {
-        "questions": "e2e4f46dacdc8e094d19609b3d0a75bc17a31efd8cec2032be2c02baa2881285",
+        "questions": "9d4e0a69e341b07e2314f35c2bc7ad8403ebdd243928e01b51e808f54e28a9d8",
         "taxonomy": "3ad9d35e865c3c994901b9c4a25ad066f68a968c7924cbbd456bcdb7f07e6fcf",
-        "meta": "9ab30408c31cf39190174cd384640df0dcfed9c0835f59db72d390d96d40dfac"
+        "meta": "0a8345edd78111f97fb241d51bbbf56150719a8c05a1489f493228d5cccf0d83"
       }
     },
     {
@@ -479,11 +479,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 407,
-      "quarantined": 25,
+      "quarantined": 27,
       "by_origin": {
-        "official": 141,
+        "official": 126,
         "community": 0,
-        "ai": 266
+        "ai": 281
       },
       "exam_years": [
         2014,
@@ -496,9 +496,9 @@
         "meta": "courses/023181/meta.json"
       },
       "sha256": {
-        "questions": "72ce7c6d9ae42dbaa5c8b7072ade96fec26009f5d5b3ede13f45346e7a330cab",
+        "questions": "fe79e31cfe3398c1b9f0b2fdd2eede84f895106a6e4ff61131d1d67a911993c2",
         "taxonomy": "13b82f2c1c3797fac4df33f21bb080ddc0b0e2a336ea7a512f4f0c1e291b689a",
-        "meta": "cfba11322f8a1d2d7b4f07acab5ea50fa52e0dbe40167f889fa71d8eb46d98ee"
+        "meta": "31551cb30dfd2abeba03727759a2f149a93f6b1a39e2f57ad755cb27f11e3280"
       }
     },
     {
@@ -3111,11 +3111,11 @@
       "department": "物理学院",
       "category": "common",
       "total": 297,
-      "quarantined": 0,
+      "quarantined": 16,
       "by_origin": {
-        "official": 210,
+        "official": 0,
         "community": 0,
-        "ai": 87
+        "ai": 297
       },
       "exam_years": [],
       "paths": {
@@ -3124,9 +3124,9 @@
         "questions": "courses/022166/questions.jsonl"
       },
       "sha256": {
-        "meta": "ff070d60c14339c218fb43f79daaff82c32aeaf915c1cc8e8259c87f7ff80f9d",
+        "meta": "68386f75715303b1ac71639c6566a28ed903a171e296a2c9421e83af395f3ecb",
         "taxonomy": "2b7a5ded6a7b09d2941aa2ba9da7a8ef312177f07733f035b2e2732e99598803",
-        "questions": "a400bedf2837a981b695a87b233ca86dd2b781b788704cb55141425512601a62"
+        "questions": "9cea5c2944d8a1f348be66eb77abb3a7d331aec515fe2779a71b5899a0866e87"
       }
     },
     {
@@ -4063,9 +4063,9 @@
         "meta": "courses/022172/meta.json"
       },
       "sha256": {
-        "questions": "40656f2f98937fc3db8c68a718f4e1988425e4f3e04b009203e76a07021ff531",
+        "questions": "7aa22c081e4e53cec38f77775d358a936ce9b28f4fb2f48b51c090131788d229",
         "taxonomy": "9977d5b461fe9d39dd9596e5dae295a9c3c44be0d82a42321ef54a22baeba5cf",
-        "meta": "5a75e2d703c2000507bbb8dce3e807ade6ae82634340b13202fe4adc8b4cc225"
+        "meta": "0efd0e721e09b18b981870b4f9cd11d413bf10496d1931848bdf1a3a8e5d0479"
       }
     },
     {

@@ -366,7 +366,9 @@ class TestQuestionBank(unittest.TestCase):
         ]
         expected_ids = {q["id"] for q in raw if q["source"]["kind"] == "exam_paper"
                         and q["answer"]["origin"] == "official" and not q["quality"]["quarantined"]}
-        self.assertGreaterEqual(len(expected_ids), 29)
+        self.assertIn("001548-exam-2020f-01", expected_ids)  # verified faculty answer
+        self.assertNotIn("001548-exam-2020f-06", expected_ids)  # corrected missing pole, independent solution
+        self.assertNotIn("001548-exam-2020f-09", expected_ids)  # subpart history, not a separate question
         self.assertEqual({q.id for q in clean_exams}, expected_ids)
         self.assertTrue(all(not q.quarantined for q in clean_exams))
         self.assertTrue(all(q.answer_origin == "official" for q in clean_exams))
@@ -378,7 +380,12 @@ class TestQuestionBank(unittest.TestCase):
 
     def test_figures_and_asset_resolution(self) -> None:
         c = self.bank["001548"]
-        self.assertEqual(len(c.query(has_figures=True)), 0)
+        illustrated = c.query(has_figures=True)
+        self.assertEqual({q.id for q in illustrated}, {"001548-exam-2022m-q01", "001548-exam-2023m-q01"})
+        for q in illustrated:
+            self.assertFalse(q.stem_figures)
+            self.assertEqual(len(q.solution_figures), 1)
+            self.assertTrue(pathlib.Path(c.resolve_asset(q.solution_figures[0].path)).is_file())
         local_resolved = c.resolve_asset("assets/demo.svg")
         self.assertTrue(local_resolved.endswith(str(pathlib.Path("courses") / "001548" / "assets" / "demo.svg")))
         c_cdn = type(c)(ROOT, "001548", asset_base_url="https://cdn.example.com/qbank")
@@ -404,7 +411,7 @@ class TestQuestionBank(unittest.TestCase):
             ("STAT2002", 1, 1),
             ("PHYS1003A", 23, 22),
             ("210050", 341, 341),
-            ("023181", 311, 305),  # canonical P5.4/P5.5 and 5.3.4 diagrams shared with legacy pointers
+            ("023181", 311, 304),  # alternate input version and linked tuning parts are not independent
             ("EE2003", 20, 20),
             ("PHYS1001B", 109, 108),  # canonical diagrams replace repeated part-images; retained noisy scan is context
             ("PHYS1002B", 35, 35),

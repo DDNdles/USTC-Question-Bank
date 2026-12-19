@@ -249,7 +249,8 @@ class TestQualityRegressions(unittest.TestCase):
         self.assertIn("字面公式没有非碰撞驻点", self.bank.get("022169-exam-undated-x-07").answer_md)
         self.assertIn("631", self.bank.get("022166-hw1-01").answer_md)
         self.assertEqual(len(self.bank.get("022166-hw1-28").stem_figures), 1)
-        self.assertEqual(self.bank.get("022166-mooc-153").answer_origin, "official")
+        # The accessible MOOC compilation is student-sourced, not a grading key.
+        self.assertEqual(self.bank.get("022166-mooc-153").answer_origin, "ai")
         self.assertEqual(self.bank.get("022166-mooc-153").answer_md, "B")
         self.assertEqual(self.bank.get("022166-mooc-188").answer_md, "B")
         self.assertEqual(self.bank.get("022166-mooc-199").answer_md, "A")
