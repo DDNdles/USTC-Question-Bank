@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 157,
-    "questions": 35373,
+    "questions": 35378,
     "quarantined": 3344,
     "by_origin": {
       "official": 11436,
       "community": 3736,
-      "ai": 20201
+      "ai": 20206
     }
   },
   "courses": [
@@ -2094,12 +2094,12 @@
       "name_en": "Numerical Methods",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 356,
+      "total": 361,
       "quarantined": 2,
       "by_origin": {
         "official": 43,
         "community": 14,
-        "ai": 299
+        "ai": 304
       },
       "exam_years": [
         2006,
@@ -2124,9 +2124,9 @@
         "meta": "courses/MATH2001/meta.json"
       },
       "sha256": {
-        "questions": "f80523b5c034293b7c90567213282fb08f7a3dcc89a5597f87eb2ea05d19961c",
+        "questions": "692faaee44ad008e61ad4c8df9812e98fd3d67a76cf383f3c878e4f15feaf451",
         "taxonomy": "58e8adb7c6e1d429f880ca73a0273cfba6d4538062abad4d517829b9281f46db",
-        "meta": "fd130f9a26af2ddb2348f1c3aaa1bfba27df6757f959e30ff6b1ea6cdd0179b9"
+        "meta": "11f5872f99c135add32d665933a56ac746653e2acea4ba9fc360ecc09a4893f1"
       }
     },
     {
