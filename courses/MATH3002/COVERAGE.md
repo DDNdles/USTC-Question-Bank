@@ -311,3 +311,57 @@
 | [Recitation2 p. 5–6](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=5) | 回顾 #6 | 残缺待核 | 仅见调和步长的递推和收敛证明段，原独立题干及假设未在这个公开版本保存，不反推成正式考题。 |
 | [Recitation2 p. 6–7](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation2.pdf#page=6) | 回顾编号间隙 | 未见编号 | 同一段现存 #7、#9，未见 #8 或 #1–4 的原卷页；不据空号构造题目。 |
 | [Recitation3 p. 1](http://staff.ustc.edu.cn/~wangzuoq/Courses/18S-RealAnalysis/Notes/Recitation3.pdf#page=1) | 页顶旧残句 | 残缺不计 | 在已能归入 PSet13-1 的正文之前，只剩不完整的英文起句，不作为一题。 |
+
+## 2026 春李皓昭班期中（5 月 13 日）
+
+8 道原题、12 个原列问组，细分 14 项作答要求。第 4、8 题新录，其余各题的要求逐项复用。
+
+## 2026 春实分析期中 · 李皓昭班 B 归档 · 原 #1–4
+
+- [也西 MATH3002 固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH3002.json)（`mp-uexam-math3002-2026-midterm-72f52d`）直列[归档试题](https://ustcmathexam.github.io/USTC/2026realmidB.pdf)，[实分析课程归档目录](https://ustcmathexam.github.io/APDE/) 在 2026 年期中栏列李皓昭班。[固定归档对象](https://github.com/ustcmathexam/ustcmathexam.github.io/blob/f4764712d77a76461a8ee3815c2fd1254973e63b/USTC/2026realmidB.pdf) Git blob 1eb2f491d9bca7b2b64ed9d6bf145320e192e6c0，44,801 B、1 个物理页、SHA-256 e92ec28bb03b22d6bdbfda37fd03684fef9a4f4cd3c1dbd7fe4907cf2c298d69。题首明确为 2026 春李皓昭班实分析期中、考试日期 5 月 13 日、卷面 110 分；课程号来自也西索引，B 来自归档文件名，不声称原页印 B 或课号。不与该学期 A 文件混录；无附解。
+- 真主 `b8a9f89c5be82b585e8e6f5d5bf3a6ef5eaf8b0d` 的该课正常题 307 条；该学期 8 条现有期中记录的 URL 均指 A 文件，其原题不是本版。前片 4 原号、7 个原列问组、8 项细输出（#1(3) 术语与反例分开计），7 项完整专用，#4 原条件据双读法合一新行。
+
+| 原位（物理 p.1） | 处理 | 完整适用与答案 |
+|---|---|---|
+| #1(1)，给出本课外测度定义 | 真同 `MATH3002-exam-2022-m-01` (a) | 对 $S\subset\mathbb R^d$，以一切可数开方体覆盖 $S$ 的总体积下确界为 $m^*(S)$。方体取坐标平行；若用闭方体覆盖，可逐块扩大为开方体且使总附加体积任意小，两约定给同一下确界。空集取值零。 |
+| #1(2)，从覆盖定义算闭方体 | 完整专用 `MATH3002-wang18s-pset2-1-q01` 的覆盖上下界和 `001672-legall06-p034-finite-box-cover` 的初等格切下界 | 闭方体 $Q$ 边长 $a$。用稍大开方体覆盖，边长降至 $a$ 给 $m^*(Q)\le a^d$；任一可数开方体盖由紧性取有限子盖。合并各坐标所有端点得有限开小格，每个在 $Q$ 中的小格在某个盖方体中；按唯一归属相加，$Q$ 的初等体积 $a^d$ 不超过有限子盖总体积，也不超过原可数覆盖成本。取下确界给反向，$a=0$ 同样成立。不预用已构造出的 Lebesgue 测度等于体积。 |
+| #1(3)，可数次可加性及不具可数可加性的例子 | 完整专用 `MATH3002-exam-2015-f-05` (a) 及 `MATH3002-exam-2015-m-01`、`MATH3002-exam-2025-m-03` 的 Vitali 平移性质 | 可数次可加指任意 $S_j$ 满足 $m^*(\bigcup_jS_j)\le\sum_jm^*(S_j)$，旧证分配覆盖误差再合并。取 $[0,1]$ 对有理差同类的代表集 $V$。旧证的 $V+q$（$q\in\mathbb Q\cap[-1,1]$）两两不交，其并盖住 $[0,1]$、含于 $[-1,2]$。这里 $m^*(V)>0$，否则平移不变及次可加性使其并外测度为零。故这些互斥集合的外测度和为无穷，而其并外测度至多 $3$，不能对任意互斥集合主张等号。 |
+| #1(4)，分置于互斥可测集内的任意子集 | 完整专用 `MATH3002-exam-2017-m-07` | 该旧证对任意测试集 $D$ 和互斥可测族 $A_j$，通过 Carathéodory 逐次切开并取有限和极限，得到 $m^*(D\cap\bigcup_j A_j)=\sum_jm^*(D\cap A_j)$。取 $D=\bigcup_jB_j$，因 $B_j\subset A_j$ 且 $A_j$ 互斥，左边即 $m^*(\bigcup_j B_j)$、右边各项为 $m^*(B_j)$。不要求 $B_j$ 可测。 |
+| #2，单位区间可数满测集的交 | 完整专用 `MATH3002-wang18s-pset8-1-q02` (2) 的次可加性 | $m(E_k)=m([0,1])=1$，故 $C_k=[0,1]\setminus E_k$ 可测且零测；次可加性给 $m(\bigcup_kC_k)=0$。其相对补集即 $\bigcap_k E_k$，可测且测度为 $1$。只用可数族。 |
+| #3，尾部上确界的依测度收敛与原列 a.e. 收敛等价 | 完整专用 `001702-23s-midterm-03` 的同尾部事件及 `MATH3002-wang18s-pset8-1-q02` (4)(6) 的测度从上连续 | 对有理 $\varepsilon>0$，$B_n(\varepsilon)=\{g_n>\varepsilon\}=\bigcup_{k\ge n}\{\lvert f_k\rvert>\varepsilon\}$ 为可测下降列，且 $m(B_1)\le m(E)<\infty$，故 $m(B_n)\to m(\bigcap_n B_n)$。如果 $f_k\to0$ a.e.，各交为零测，先有理再由集合包含得到任意实 $\varepsilon>0$，即 $g_n\to0$ 依测度。反向若 $g_n\to0$ 依测度，则各有理阈值的交为零；它们的可数并外，每个正有理阈值以上的项只出现有限次，所以 $f_k\to0$ a.e.。允许 $g_n$ 暂取扩展值。 |
+| #4，非负依测度极限、全域积分与每个子集积分 | 新 `MATH3002-exam-2026s-m-li-b-04`；有限情形完整专用 `MATH3002-exam-2026-m-10` 与 `MATH3002-exam-2023-m-08` | 依测度收敛给 $f\ge0$ a.e.。若共同极限有限，$\min(f_n,f)\to f$ 依测度且由 $f$ 支配，按 A 卷真依测度的支配收敛证明得积分趋 $\int f$，故 $\int\lvert f_n-f\rvert=\int f_n+\int f-2\int\min(f_n,f)\to0$；任意可测子集上的积分差被该范数控制。原题只明确 $f_n$ 非负可积，未另写共同值有限；若将等式理解在扩展实数中，令 $f=1/x$ 于 $(0,1/2)$、其余零，$f_n=\min(f,n)+n\mathbf1_{(1/2,1/2+1/n)}$（$n\ge2$）。它依测度趋 $f$ 且全域积分趋 $+\infty=\int f$，但 $(1/2,1)$ 上两积分恒为 $1,0$。故未把有限隐含改成原明示。真近旧 `MATH3002-wang18s-pset5-2-q02` 同样区分有限与无穷，已有移动尖峰反例，但它利用实线上扩大的 $[-n,n]$ 来使共同积分发散，收敛条件为 a.e.；本原位是有限的 $[0,1]$ 且只给依测度。所用尖峰思想复用，不把这个旧实线构造直接当本题答案。 |
+
+### 2026 春《实分析》李皓昭班期中 B 后片 #5–8
+
+四道原编号、五个明示标签（#5、#6(1)(2)、#7、#8）。若拆 #7 的“可积”与“积分相等”，共六项可验输出：新 #8 一项，旧数学证明的完整专用五项。无作图要求；不称公开存档链接提供教师答案。
+
+- [公开存档卷面](https://ustcmathexam.github.io/USTC/2026realmidB.pdf#page=1)，一物理页／印 1、44,801 B、SHA-256 `e92ec28bb03b22d6bdbfda37fd03684fef9a4f4cd3c1dbd7fe4907cf2c298d69`。卷面确印 2026 春李皓昭班及 5 月 13 日；B 据文件/索引，不混另一班。视觉核 #6(2) 指数为 $-x^n$。
+- [也西固定课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH3002.json)，条目 `mp-uexam-math3002-2026-midterm-72f52d`；索引不许可重发原件，仅独立重述数学条件与证明，不复制卷面、图或他人答案。
+- 重查真远端主线 `b8a9f89c5be82b585e8e6f5d5bf3a6ef5eaf8b0d`。本课正常 307 行（全 308 行），问题 blob `ff806033e5bce03f8ef1f334720fe16dfc406d10`。只据正常源做全课及跨课检索、逐条实读匹配证明。
+
+| 原位／分值 | 原标目标 | 覆盖 | 核验 |
+|---|---:|---|---|
+| p.1／印1 #5，10 分 | 1 | 真 `MATH1001-exam-2019f-f-05`(b) 的黎曼判据及 `MATH3002-exam-2019-f-07` 的 Lipschitz 零集像论证完整专用 | 不是声称旧题字面相同；$\sqrt{\cdot}$ 在零附近不能当全局 Lipschitz，见下分割。 |
+| p.1／印1 #6(1)(2)，合10 分 | 2 | `MATH3002-exam-2022-f-01`(b)／`MATH3002-exam-2024-f-04`(1)；`MATH1003-exam-2017f-f-05` 与 `MATH1003-exam-2019f-f-16` | 第一款只叙述；第二款两旧确同 $e^{-x^n}$ 且实际用控制收敛，不以另一份的 Gamma 计算代方法。 |
+| p.1／印1 #7，10 分 | 1（两结论） | 完整专用 `MATH3002-wang18s-pset7-1-q03`(2)，取 $a=1$ | $f$ 仅需 $L^1$，三角域先对绝对值用 Tonelli 后才换原积分。 |
+| p.1／印1 #8，10 分 | 1 | 新 `MATH3002-exam-2026s-m-li-b-08` | 任意实频率列趋 $+\infty$，可测性、局部化和平方项俱全；既有频域结果只提供引理。 |
+
+**#5：本范围的完整旧证专用。** 由真旧的黎曼可积判据，$f$ 有界且其相对 $[0,1]$ 的不连续点集 $D_f$ 零测。令 $g(x)=f(x^2)$；若 $x^2$ 是 $f$ 的连续点，则由平方映射连续，$g$ 在 $x$ 连续。于是 $D_g\subseteq\sqrt{D_f}$。对每个 $k\ge1$，$\sqrt{\cdot}$ 在 $[1/k,1]$ 上满足
+$$
+|\sqrt u-\sqrt v|=\frac{|u-v|}{\sqrt u+\sqrt v}\le\frac{\sqrt k}{2}|u-v|.
+$$
+按 `MATH3002-exam-2019-f-07` 的原证明，覆盖零测集 $D_f\cap[1/k,1]$ 的区间总长度任意小，经这个 Lipschitz 映射后用直径不超过 $\sqrt k/2$ 倍的区间覆盖；故像仍为零测。$\sqrt{D_f}$ 是这些像与至多一个点 $\{0\}$ 的可数并，仍零测，且 $g$ 有界。再用真旧判据的逆向即得 $g$ 黎曼可积。
+
+**#6(1)：按原只叙述定理。** 若可测函数列 $f_n$ 几乎处处收敛于 $f$，并且对所有 $n$ 有 $|f_n|\le H$ 几乎处处，$H$ 可积，则 $f\in L^1$、$\int |f_n-f|\to0$，因而 $\int f_n\to\int f$。以通常的 Lebesgue 测度说已经够用，在一般测度空间亦成立。
+
+**#6(2)：指定方法的完整旧证。** 被积函数在 $0\le x<1$ 趋 $1$，在 $x>1$ 趋 $0$，在 $x=1$ 始终为 $e^{-1}$。对 $n\ge1$，$[0,1]$ 上可由 $1$ 控制、$x>1$ 因 $x^n\ge x$ 由 $e^{-x}$ 控制；拼接后在 $[0,\infty)$ 可积，故定理给极限 $\int_0^1 1\,dx=1$。`MATH1007-exam-2023f-01`(3) 只是同数值的 Gamma 解，不作本题所需方法的证据。
+
+**#7：令旧定理的上端点为 $1$。** 对每个 $x>0$，$1/t\le1/x$ 于 $[x,1]$，所以 $g(x)=\int_x^1 f(t)/t\,dt$ 良定义。可测核 $\mathbf1_{\{0<x<t<1\}}f(t)/t$ 的绝对积分用 Tonelli 计算为
+$$
+\int_0^1\!\int_x^1 \frac{|f(t)|}{t}\,dt\,dx
+=\int_0^1 \frac{|f(t)|}{t}\int_0^t dx\,dt
+=\int_0^1 |f(t)|\,dt<\infty .
+$$
+可测性及 $g\in L^1(0,1)$ 随之成立。因核绝对可积，用 Fubini 对 $f$（带符号或复值）换序，同一长度 $t$ 抵去分母，得 $\int_0^1g(x)\,dx=\int_0^1 f(t)\,dt$。旧 `MATH3002-exam-2023-f-05` 没有本题的 $1/t$，不同于这条完整的 $a=1$ 专用。
+
+**#8 的新目标。** 真旧 `MATH3002-wang18s-pset7-2-q01` 已完整证明 $L^1$ 的 Riemann–Lebesgue 引理；`MATH3002-exam-2025-m-12` 是类似振荡积分问题。两者均不推出这里的收敛例外集结论而不做局部化、两个测试函数及平方恒等式的新论证。
