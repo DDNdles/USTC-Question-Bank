@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" width="560" height="230"><title>HW3 第6题 宇航员机动控制系统</title><defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker><style>text{font-family:Arial,"Microsoft YaHei",sans-serif;font-size:15px;fill:#111} .b{fill:#fff;stroke:#222;stroke-width:1.5} .l{stroke:#222;stroke-width:1.5;fill:none;marker-end:url(#a)} .t{stroke:#222;stroke-width:1.5;fill:none}</style></defs><rect width="100%" height="100%" fill="#fff"/>
+<line class="l" x1="40" y1="100" x2="97" y2="100"/><text x="50" y="90">r(t)</text>
+<circle class="b" cx="110" cy="100" r="13"/><text x="110" y="105" text-anchor="middle" font-size="16">+</text>
+<line class="l" x1="123" y1="100" x2="155" y2="100"/>
+<rect class="b" x="155" y="80" width="75" height="40" rx="3"/><text x="192.5" y="105" text-anchor="middle" font-size="14">K₁K₂</text>
+<line class="l" x1="230" y1="100" x2="265" y2="100"/>
+<rect class="b" x="265" y="80" width="55" height="40" rx="3"/><text x="292.5" y="105" text-anchor="middle" font-size="14">1/(Is)</text>
+<line class="l" x1="320" y1="100" x2="355" y2="100"/>
+<rect class="b" x="355" y="80" width="45" height="40" rx="3"/><text x="377.5" y="105" text-anchor="middle" font-size="14">1/s</text>
+<line class="l" x1="400" y1="100" x2="535" y2="100"/><text x="480" y="90">p(t)</text>
+<line class="t" x1="470" y1="100" x2="470" y2="170"/><line class="t" x1="470" y1="170" x2="110" y2="170"/>
+<line class="l" x1="110" y1="170" x2="110" y2="113"/><text x="170" y="163" font-size="13">-Position P(s)</text>
+<circle cx="337.5" cy="100" r="3" fill="#222"/>
+<line class="t" x1="337.5" y1="100" x2="337.5" y2="40"/><line class="t" x1="337.5" y1="40" x2="110" y2="40"/>
+<line class="l" x1="110" y1="40" x2="110" y2="87"/><text x="170" y="33" font-size="13">-K₃V(s)</text>
+</svg>

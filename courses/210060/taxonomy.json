@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210060",
+  "nodes": [
+    {
+      "id": "cn.overview",
+      "parent_id": null,
+      "level": 1,
+      "name": "计算机网络概述与体系结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.phys",
+      "parent_id": null,
+      "level": 1,
+      "name": "物理层",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.datalink",
+      "parent_id": null,
+      "level": 1,
+      "name": "数据链路层",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.lan",
+      "parent_id": null,
+      "level": 1,
+      "name": "局域网与介质访问控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.network",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络层",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.transport",
+      "parent_id": null,
+      "level": 1,
+      "name": "传输层",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.app",
+      "parent_id": null,
+      "level": 1,
+      "name": "应用层",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.security",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络安全",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.overview.osimodel",
+      "parent_id": "cn.overview",
+      "level": 2,
+      "name": "OSI 参考模型与 TCP/IP 体系结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.phys.nyquist",
+      "parent_id": "cn.phys",
+      "level": 2,
+      "name": "信道容量与奈奎斯特/香农定理",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.phys.switching",
+      "parent_id": "cn.phys",
+      "level": 2,
+      "name": "交换技术",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.datalink.frame",
+      "parent_id": "cn.datalink",
+      "level": 2,
+      "name": "成帧与链路层协议",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.datalink.crc",
+      "parent_id": "cn.datalink",
+      "level": 2,
+      "name": "差错检测与 CRC",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.datalink.window",
+      "parent_id": "cn.datalink",
+      "level": 2,
+      "name": "滑动窗口与可靠传输",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.lan.ethernet",
+      "parent_id": "cn.lan",
+      "level": 2,
+      "name": "以太网与 CSMA/CD",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.lan.wlan",
+      "parent_id": "cn.lan",
+      "level": 2,
+      "name": "无线局域网 802.11",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.network.ip",
+      "parent_id": "cn.network",
+      "level": 2,
+      "name": "IP 地址与 IP 数据报",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.network.arp",
+      "parent_id": "cn.network",
+      "level": 2,
+      "name": "ARP 地址解析协议",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.network.cidr",
+      "parent_id": "cn.network",
+      "level": 2,
+      "name": "CIDR 与子网划分",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.network.routing",
+      "parent_id": "cn.network",
+      "level": 2,
+      "name": "路由算法与路由协议",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.network.router",
+      "parent_id": "cn.network",
+      "level": 2,
+      "name": "路由器转发",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.network.icmp",
+      "parent_id": "cn.network",
+      "level": 2,
+      "name": "ICMP 与网络诊断",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.network.congestion",
+      "parent_id": "cn.network",
+      "level": 2,
+      "name": "网络拥塞控制与 QoS",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.transport.udp",
+      "parent_id": "cn.transport",
+      "level": 2,
+      "name": "UDP 协议",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.transport.tcp",
+      "parent_id": "cn.transport",
+      "level": 2,
+      "name": "TCP 协议",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.transport.congestion",
+      "parent_id": "cn.transport",
+      "level": 2,
+      "name": "TCP 拥塞控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.app.dns",
+      "parent_id": "cn.app",
+      "level": 2,
+      "name": "DNS 域名系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.app.http",
+      "parent_id": "cn.app",
+      "level": 2,
+      "name": "HTTP 与 Web",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.app.email",
+      "parent_id": "cn.app",
+      "level": 2,
+      "name": "电子邮件协议",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.app.socket",
+      "parent_id": "cn.app",
+      "level": 2,
+      "name": "Socket 编程",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.security.crypto",
+      "parent_id": "cn.security",
+      "level": 2,
+      "name": "密码学基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "cn.security.protocols",
+      "parent_id": "cn.security",
+      "level": 2,
+      "name": "安全协议、防火墙与入侵检测",
+      "chapter_ref": null
+    }
+  ]
+}

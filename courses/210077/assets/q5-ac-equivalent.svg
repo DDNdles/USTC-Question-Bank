@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="290" viewBox="0 0 420 290">
+  <rect width="420" height="290" fill="#ffffff"/>
+  <!-- ground rail -->
+  <line x1="130" y1="235" x2="340" y2="235" stroke="#000000" stroke-width="1.5"/>
+  <line x1="230" y1="235" x2="230" y2="251" stroke="#000000" stroke-width="1.5"/>
+  <line x1="216" y1="251" x2="244" y2="251" stroke="#000000" stroke-width="1.5"/>
+  <line x1="221" y1="257" x2="239" y2="257" stroke="#000000" stroke-width="1.5"/>
+  <line x1="226" y1="263" x2="234" y2="263" stroke="#000000" stroke-width="1.5"/>
+  <!-- transistor -->
+  <line x1="95" y1="108" x2="95" y2="152" stroke="#000000" stroke-width="2"/>
+  <line x1="95" y1="120" x2="130" y2="90" stroke="#000000" stroke-width="1.5"/>
+  <line x1="130" y1="90" x2="130" y2="55" stroke="#000000" stroke-width="1.5"/>
+  <line x1="95" y1="142" x2="132" y2="170" stroke="#000000" stroke-width="1.5"/>
+  <polygon points="132,170 121,166 126,158" fill="#000000"/>
+  <line x1="132" y1="170" x2="132" y2="235" stroke="#000000" stroke-width="1.5"/>
+  <text x="105" y="110" font-size="12">T</text>
+  <!-- base to tap -->
+  <line x1="95" y1="130" x2="55" y2="130" stroke="#000000" stroke-width="1.5"/>
+  <line x1="55" y1="130" x2="55" y2="270" stroke="#000000" stroke-width="1.5"/>
+  <line x1="55" y1="270" x2="370" y2="270" stroke="#000000" stroke-width="1.5"/>
+  <line x1="370" y1="270" x2="370" y2="175" stroke="#000000" stroke-width="1.5"/>
+  <line x1="370" y1="175" x2="330" y2="175" stroke="#000000" stroke-width="1.5"/>
+  <text x="58" y="120" font-size="11">b</text>
+  <!-- top rail -->
+  <line x1="130" y1="55" x2="350" y2="55" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="130" cy="55" r="2.5" fill="#000000"/>
+  <!-- branch C1 + L1 -->
+  <line x1="250" y1="55" x2="250" y2="78" stroke="#000000" stroke-width="1.5"/>
+  <line x1="232" y1="78" x2="268" y2="78" stroke="#000000" stroke-width="2"/>
+  <line x1="232" y1="90" x2="268" y2="90" stroke="#000000" stroke-width="2"/>
+  <line x1="250" y1="90" x2="250" y2="122" stroke="#000000" stroke-width="1.5"/>
+  <path d="M250,122 C263,122 263,134 250,134 C263,134 263,146 250,146 C263,146 263,158 250,158 C263,158 263,170 250,170 C263,170 263,182 250,182 C263,182 263,194 250,194 C263,194 263,206 250,206" fill="none" stroke="#000000" stroke-width="1.8"/>
+  <line x1="250" y1="206" x2="250" y2="235" stroke="#000000" stroke-width="1.5"/>
+  <text x="274" y="88" font-size="11">C_1</text>
+  <text x="266" y="160" font-size="11">L_1</text>
+  <!-- branch L2 + C2 tap -->
+  <line x1="330" y1="55" x2="330" y2="62" stroke="#000000" stroke-width="1.5"/>
+  <path d="M330,62 C343,62 343,72 330,72 C343,72 343,82 330,82 C343,82 343,92 330,92 C343,92 343,102 330,102 C343,102 343,112 330,112" fill="none" stroke="#000000" stroke-width="1.8"/>
+  <line x1="330" y1="112" x2="330" y2="175" stroke="#000000" stroke-width="1.5"/>
+  <line x1="330" y1="175" x2="330" y2="190" stroke="#000000" stroke-width="1.5"/>
+  <line x1="312" y1="190" x2="348" y2="190" stroke="#000000" stroke-width="2"/>
+  <line x1="312" y1="202" x2="348" y2="202" stroke="#000000" stroke-width="2"/>
+  <line x1="330" y1="202" x2="330" y2="235" stroke="#000000" stroke-width="1.5"/>
+  <text x="350" y="96" font-size="11">L_2</text>
+  <text x="350" y="200" font-size="11">C_2</text>
+  <circle cx="330" cy="175" r="3" fill="#000000"/>
+  <circle cx="250" cy="55" r="2.5" fill="#000000"/>
+  <circle cx="330" cy="55" r="2.5" fill="#000000"/>
+  <text x="150" y="45" font-size="11">c (u_o)</text>
+</svg>

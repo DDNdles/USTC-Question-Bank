@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "EE3502",
+  "name": "机器学习B",
+  "name_en": "Machine Learning B",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《机器学习B》（EE3502）结构化题库，收录 GitHub 公开仓库 Stardust-math/Machine_Learning_B 中的课程作业 Homework 1–4 以及《机器学习》期末考试复习样卷第 1–11 章的选择题、判断题、简答题、计算题与推导题，共 334 题，覆盖 11 个一级、34 个二级知识点；每题均给出完整分步解答，书面解答来源按 community 标注。",
+  "stats": {
+    "total": 334,
+    "quarantined": 0,
+    "taxonomy_nodes": 45,
+    "by_origin": {
+      "official": 0,
+      "community": 334,
+      "ai": 0
+    },
+    "by_type": {
+      "multi": 64,
+      "proof": 2,
+      "single": 170,
+      "solve": 98
+    },
+    "by_difficulty": {
+      "1": 94,
+      "2": 183,
+      "3": 56,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_projects",
+      "count": 334,
+      "rights": "third_party_notes",
+      "description": "GitHub 公开仓库 Stardust-math/Machine_Learning_B：Homework 1–4 与《机器学习》期末考试复习样卷第 1–11 章选择题、判断题、简答题及计算题/推导题（共 334 题）"
+    }
+  ],
+  "known_notes": [
+    "复习样卷第 1–11 章全部选择题、判断题、简答题与计算题均已录入；原 PDF 中需依赖示意图的题目已使用自绘 SVG 图资产或独立文字表述补足题面，未转载原图。"
+  ],
+  "files": {
+    "questions": "courses/EE3502/questions.jsonl",
+    "taxonomy": "courses/EE3502/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "e5ee648141e4b10e18fed61cfeb7ecb49d8cb0fa6d19ecc7ad341232711ab108",
+    "taxonomy": "476feda057dc9928deb8cdc661df424352c4b2d1427f3eb873080fffa4f8f4b7"
+  }
+}

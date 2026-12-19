@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="280" viewBox="0 0 560 280">
+  <rect width="560" height="280" fill="#ffffff"/>
+  <g fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- main loop: source -> R -> A -> diode -> ground/return -->
+    <path d="M80 220 L80 70 L150 70"/>
+    <path d="M150 70 L210 70"/>
+    <path d="M210 70 L270 70"/>
+    <path d="M270 70 L340 70"/>
+    <path d="M340 70 L470 70 L470 220 L80 220"/>
+    <!-- source leads -->
+    <path d="M80 178 L80 160 M80 130 L80 112"/>
+    <!-- resistor leads -->
+    <path d="M150 70 L150 70 M210 70 L210 70"/>
+    <!-- ammeter leads -->
+    <path d="M270 70 L270 70"/>
+  </g>
+  <!-- adjustable DC source -->
+  <circle cx="80" cy="145" r="17" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <text x="80" y="138" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#111827">+</text>
+  <text x="80" y="158" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#111827">−</text>
+  <path d="M118 130 L98 150 M118 150 L98 130" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="40" y="150" font-size="13" font-family="sans-serif" fill="#111827">可调</text>
+  <text x="40" y="166" font-size="13" font-family="sans-serif" fill="#111827">直流源</text>
+  <!-- resistor -->
+  <rect x="150" y="56" width="60" height="28" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <text x="180" y="76" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#111827">R</text>
+  <text x="180" y="42" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#111827">限流电阻</text>
+  <!-- ammeter -->
+  <circle cx="270" cy="70" r="17" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <text x="270" y="76" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#111827">mA</text>
+  <!-- diode -->
+  <path d="M340 54 L340 86 L372 70 Z" fill="#111827"/>
+  <path d="M372 54 L372 86" stroke="#111827" stroke-width="3"/>
+  <path d="M330 70 L340 70 M372 70 L380 70" stroke="#111827" stroke-width="2"/>
+  <text x="360" y="42" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#111827">D（正向偏置）</text>
+  <!-- voltmeter across diode -->
+  <path d="M340 70 L340 150 M372 70 L372 150" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="356" cy="150" r="17" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+  <text x="356" y="155" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#059669">V</text>
+  <path d="M340 150 L339 150 M372 150 L373 150" stroke="#059669" stroke-width="2"/>
+  <text x="356" y="184" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#059669">直流电压表</text>
+  <!-- node labels -->
+  <text x="80" y="242" font-size="12" font-family="sans-serif" fill="#111827">电源负极（回路参考地）</text>
+  <text x="450" y="250" font-size="12" font-family="sans-serif" fill="#111827">二极管阳极接电源正侧，阴极接回路负侧</text>
+</svg>

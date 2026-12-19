@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "course_code": "010209",
+  "nodes": [
+    {"id": "se.basic.concept", "parent_id": null, "level": 1, "name": "系统与系统工程基本概念", "chapter_ref": null},
+    {"id": "se.basic.structure", "parent_id": null, "level": 1, "name": "系统的结构与功能", "chapter_ref": null},
+    {"id": "se.methodology.system", "parent_id": null, "level": 1, "name": "系统工程方法论", "chapter_ref": null},
+    {"id": "se.theory.dissipative", "parent_id": null, "level": 1, "name": "耗散结构理论", "chapter_ref": null},
+    {"id": "se.theory.synergetics", "parent_id": null, "level": 1, "name": "协同理论", "chapter_ref": null},
+    {"id": "se.theory.catastrophe", "parent_id": null, "level": 1, "name": "突变论", "chapter_ref": null},
+    {"id": "se.theory.chaos", "parent_id": null, "level": 1, "name": "混沌理论", "chapter_ref": null},
+    {"id": "se.analysis.element", "parent_id": null, "level": 1, "name": "系统分析要素与步骤", "chapter_ref": null},
+    {"id": "se.analysis.decision", "parent_id": null, "level": 1, "name": "系统分析与决策", "chapter_ref": null},
+    {"id": "se.optimize.method", "parent_id": null, "level": 1, "name": "系统优化方法", "chapter_ref": null},
+    {"id": "se.puzzle.logic", "parent_id": null, "level": 1, "name": "逻辑推理与方案设计", "chapter_ref": null}
+  ]
+}

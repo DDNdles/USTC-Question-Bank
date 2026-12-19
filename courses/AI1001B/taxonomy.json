@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.0",
+  "course_code": "AI1001B",
+  "nodes": [
+    {
+      "id": "prob",
+      "parent_id": null,
+      "level": 1,
+      "name": "概率与统计基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "prob.bayes",
+      "parent_id": "prob",
+      "level": 2,
+      "name": "贝叶斯定理与条件概率",
+      "chapter_ref": null
+    },
+    {
+      "id": "ml",
+      "parent_id": null,
+      "level": 1,
+      "name": "机器学习基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "ml.logistic",
+      "parent_id": "ml",
+      "level": 2,
+      "name": "逻辑回归",
+      "chapter_ref": null
+    },
+    {
+      "id": "ml.regularization",
+      "parent_id": "ml",
+      "level": 2,
+      "name": "正则化",
+      "chapter_ref": null
+    },
+    {
+      "id": "ml.overfitting",
+      "parent_id": "ml",
+      "level": 2,
+      "name": "过拟合与欠拟合",
+      "chapter_ref": null
+    },
+    {
+      "id": "nn",
+      "parent_id": null,
+      "level": 1,
+      "name": "神经网络基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "nn.mlp",
+      "parent_id": "nn",
+      "level": 2,
+      "name": "前馈神经网络与万能近似",
+      "chapter_ref": null
+    },
+    {
+      "id": "nn.backprop",
+      "parent_id": "nn",
+      "level": 2,
+      "name": "反向传播与梯度计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "nn.activation",
+      "parent_id": "nn",
+      "level": 2,
+      "name": "激活函数与梯度消失/ReLU 死亡",
+      "chapter_ref": null
+    },
+    {
+      "id": "nn.complexity",
+      "parent_id": "nn",
+      "level": 2,
+      "name": "参数量与计算复杂度",
+      "chapter_ref": null
+    },
+    {
+      "id": "nn.cnn",
+      "parent_id": "nn",
+      "level": 2,
+      "name": "卷积神经网络与感受野",
+      "chapter_ref": null
+    },
+    {
+      "id": "nn.pooling",
+      "parent_id": "nn",
+      "level": 2,
+      "name": "池化层与反向传播",
+      "chapter_ref": null
+    },
+    {
+      "id": "nn.optim",
+      "parent_id": "nn",
+      "level": 2,
+      "name": "优化算法（Adam 等）",
+      "chapter_ref": null
+    },
+    {
+      "id": "nn.loss",
+      "parent_id": "nn",
+      "level": 2,
+      "name": "分类损失函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "gnn",
+      "parent_id": null,
+      "level": 1,
+      "name": "图神经网络",
+      "chapter_ref": null
+    },
+    {
+      "id": "gnn.message",
+      "parent_id": "gnn",
+      "level": 2,
+      "name": "消息传递与聚合",
+      "chapter_ref": null
+    },
+    {
+      "id": "gnn.embedding",
+      "parent_id": "gnn",
+      "level": 2,
+      "name": "图节点嵌入与随机游走",
+      "chapter_ref": null
+    },
+    {
+      "id": "gnn.expressiveness",
+      "parent_id": "gnn",
+      "level": 2,
+      "name": "聚合表达能力与多重集",
+      "chapter_ref": null
+    },
+    {
+      "id": "gnn.oversmoothing",
+      "parent_id": "gnn",
+      "level": 2,
+      "name": "过平滑",
+      "chapter_ref": null
+    },
+    {
+      "id": "gnn.labs",
+      "parent_id": "gnn",
+      "level": 2,
+      "name": "NCI1 图分类实验",
+      "chapter_ref": null
+    },
+    {
+      "id": "attn",
+      "parent_id": null,
+      "level": 1,
+      "name": "注意力机制与 Transformer",
+      "chapter_ref": null
+    },
+    {
+      "id": "attn.self",
+      "parent_id": "attn",
+      "level": 2,
+      "name": "自注意力与注意力归一化",
+      "chapter_ref": null
+    },
+    {
+      "id": "attn.multihead",
+      "parent_id": "attn",
+      "level": 2,
+      "name": "多头注意力",
+      "chapter_ref": null
+    },
+    {
+      "id": "attn.qkv",
+      "parent_id": "attn",
+      "level": 2,
+      "name": "编码器/解码器与交叉注意力",
+      "chapter_ref": null
+    },
+    {
+      "id": "attn.params",
+      "parent_id": "attn",
+      "level": 2,
+      "name": "注意力参数量计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "nlp",
+      "parent_id": null,
+      "level": 1,
+      "name": "自然语言处理与自监督学习",
+      "chapter_ref": null
+    },
+    {
+      "id": "nlp.repr",
+      "parent_id": "nlp",
+      "level": 2,
+      "name": "自监督表征学习",
+      "chapter_ref": null
+    },
+    {
+      "id": "nlp.word2vec",
+      "parent_id": "nlp",
+      "level": 2,
+      "name": "Word2Vec",
+      "chapter_ref": null
+    },
+    {
+      "id": "nlp.bert",
+      "parent_id": "nlp",
+      "level": 2,
+      "name": "BERT 与掩码语言模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "nlp.gpt",
+      "parent_id": "nlp",
+      "level": 2,
+      "name": "GPT 与自回归语言模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "rl",
+      "parent_id": null,
+      "level": 1,
+      "name": "强化学习",
+      "chapter_ref": null
+    },
+    {
+      "id": "rl.qlearning",
+      "parent_id": "rl",
+      "level": 2,
+      "name": "Q-learning 与 SARSA",
+      "chapter_ref": null
+    },
+    {
+      "id": "rl.dqn",
+      "parent_id": "rl",
+      "level": 2,
+      "name": "深度 Q 学习（DQN）",
+      "chapter_ref": null
+    },
+    {
+      "id": "wm",
+      "parent_id": null,
+      "level": 1,
+      "name": "深度学习数字水印与鲁棒性",
+      "chapter_ref": null
+    },
+    {
+      "id": "wm.zero_grad",
+      "parent_id": "wm",
+      "level": 2,
+      "name": "不可微操作与全零梯度",
+      "chapter_ref": null
+    },
+    {
+      "id": "wm.attention",
+      "parent_id": "wm",
+      "level": 2,
+      "name": "通道注意力与水印网络",
+      "chapter_ref": null
+    },
+    {
+      "id": "wm.robustness",
+      "parent_id": "wm",
+      "level": 2,
+      "name": "水印鲁棒性与裁剪攻击",
+      "chapter_ref": null
+    },
+    {
+      "id": "ds",
+      "parent_id": null,
+      "level": 1,
+      "name": "数据结构与决策树",
+      "chapter_ref": null
+    },
+    {
+      "id": "ds.bst",
+      "parent_id": "ds",
+      "level": 2,
+      "name": "二叉搜索树",
+      "chapter_ref": null
+    },
+    {
+      "id": "ds.entropy",
+      "parent_id": "ds",
+      "level": 2,
+      "name": "信息熵与信息增益",
+      "chapter_ref": null
+    },
+    {
+      "id": "ds.decision_tree",
+      "parent_id": "ds",
+      "level": 2,
+      "name": "决策树推理与未知分支",
+      "chapter_ref": null
+    },
+    {
+      "id": "lab",
+      "parent_id": null,
+      "level": 1,
+      "name": "实验设计与分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "lab.experiment",
+      "parent_id": "lab",
+      "level": 2,
+      "name": "实验现象与理论解释",
+      "chapter_ref": null
+    },
+    {
+      "id": "lab.design",
+      "parent_id": "lab",
+      "level": 2,
+      "name": "对照实验与因子设计",
+      "chapter_ref": null
+    }
+  ]
+}

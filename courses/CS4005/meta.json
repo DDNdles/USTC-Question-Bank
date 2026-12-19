@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "code": "CS4005",
+  "name": "形式化方法导引",
+  "name_en": "A Guide to Formal Methods",
+  "department": "计算机科学与技术系",
+  "category": "professional",
+  "description": "本批从黄文超老师《形式化方法导引：2026 春课件》的课件与讲义作业页中，录入完整可独立作答的题目共 11 题，覆盖命题逻辑真值表与自然演绎、一阶逻辑的谓词翻译与模型语义、CNF 与 Horn 公式、Simplex 线性规划、区间域扩展算子与谓词抽象，以及 Coq 基础证明。",
+  "stats": {
+    "total": 11,
+    "quarantined": 0,
+    "taxonomy_nodes": 11,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 11
+    },
+    "by_type": {
+      "proof": 3,
+      "solve": 8
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 4,
+      "3": 6,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_study",
+      "count": 11,
+      "rights": "third_party_notes",
+      "description": "黄文超《形式化方法导引：2026 春课件》（2025-2026 学年）课件与讲义 PDF 中可见的“作业”页：命题逻辑真值表与自然演绎、一阶逻辑翻译与模型满足性练习、CNF/Horn 公式、Simplex 线性规划、区间域与谓词抽象作业以及 Coq 证明练习"
+    }
+  ],
+  "known_notes": [],
+  "files": {
+    "questions": "courses/CS4005/questions.jsonl",
+    "taxonomy": "courses/CS4005/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "a2aa13aa9527aa7df7df895df6bfc4005f8e19431c23449a16f72f54fcaca635",
+    "taxonomy": "6b27c538d020398d2f60085276b3681c6fe6a3e481f29f590e8f11106916bdb7"
+  }
+}

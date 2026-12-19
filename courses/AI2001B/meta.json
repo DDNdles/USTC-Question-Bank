@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "code": "AI2001B",
+  "name": "人工智能导论B",
+  "name_en": "Introduction to Artificial Intelligence B",
+  "department": "自动化系",
+  "category": "professional",
+  "description": "中国科学技术大学《人工智能导论B》（课号 AI2001B）结构化题库。收录 2024 秋期末考试回忆版（8 题），以及 USTC-Course-Materials 课程存档中 2021～2022 学年第2学期官方 A 卷及答案（17 题）、2025 秋作业 1–3（13 题）和 2022 期末回忆版（5 题）中的完整可作答题目，共 43 题，覆盖搜索、逻辑与归结、概率决策、机器学习、神经网络与强化学习等知识点；其中官方试卷含答案 17 题（origin=official）、回忆版附带非官方解答 2 题（origin=community）、其余 24 题由模型独立求解（origin=ai）。",
+  "stats": {
+    "total": 43,
+    "quarantined": 0,
+    "taxonomy_nodes": 26,
+    "by_origin": {
+      "official": 17,
+      "community": 2,
+      "ai": 24
+    },
+    "by_type": {
+      "blank": 5,
+      "multi": 3,
+      "single": 4,
+      "solve": 31
+    },
+    "by_difficulty": {
+      "1": 3,
+      "2": 23,
+      "3": 16,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2022,
+      2024
+    ]
+  },
+  "batches": [
+    {
+      "id": "xh_exams",
+      "count": 8,
+      "rights": "third_party_exam",
+      "description": "2024 秋《人工智能导论》期末考试回忆版（guch8017/USTC_CS_EXAM，王子磊等授课），录入完整可作答 8 题"
+    },
+    {
+      "id": "xh_study",
+      "count": 35,
+      "rights": "third_party_notes",
+      "description": "duxiaoyang-creator/USTC-Course-Materials 课程存档：2021～2022 学年第2学期官方 A 卷及答案、2025 秋作业 1–3、2022 期末回忆版，共 35 题"
+    }
+  ],
+  "known_notes": [
+    "2024 秋回忆版第 7 题（A* 搜索图模糊/缺边权数据）与第 8 题（Alpha-Beta 缺搜索树叶值）、以及其余仅考点回忆的选择题未录入；2023-2024 回忆版仅有考点提纲未录题；期末试题汇总扫描汇编残缺未录题；课后答案与个人作业仅答案无题干未录题。",
+    "2025 秋第一次作业第 4 题（MCTS）原图根节点标注 33/8 与三个子节点总奖励 6+25+8=39 不一致，解答按原图 33/8 给出 41/9 并注明按子节点和修正为 47/9。",
+    "2025 秋第三次作业第 2 题（ROC）原题文字称 20 个样本但卷面表格仅列 10 个，题干已注明并按表中 10 个样本计算。",
+    "第一次/第三次作业的图、树与表格（有向图、Alpha-Beta 树、MCTS 树、ROC 表、贷款数据表）均由 PDF 页面图像核对后转写为题干数据；以上 PDF 为电子文档而非扫描件，未标记为扫描图直读。",
+    "第二次作业第 1、2 题分别与第一次作业第 5、6 题重复，已合并为同一条记录；资源 1 中的 2024 秋回忆版 PDF 与资源 0 字节完全相同，不重复录题。"
+  ],
+  "files": {
+    "questions": "courses/AI2001B/questions.jsonl",
+    "taxonomy": "courses/AI2001B/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "402b41e6b59397aab1293bcdee1b8bca06f1f5d15062b9ffae3d99826a83be33",
+    "taxonomy": "f8a2813fc88d7becfa1c3bb6b12cec386277acc7248d4dcd2d3ed73b275a4918"
+  }
+}

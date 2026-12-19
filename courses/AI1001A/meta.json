@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "AI1001A",
+  "name": "人工智能数学原理与算法A",
+  "name_en": "Mathematical Principles and Algorithms of Artificial Intelligence A",
+  "department": "人工智能与数据科学学院",
+  "category": "common",
+  "description": "中国科学技术大学《人工智能数学原理与算法A》（课号 AI1001A）结构化题库，本批从也西书架收录的 3 个课程笔记/课件/实验资源录入：USTC-AI-Notes 课程笔记仓库第一次作业 2 题（反向传播权重更新、Sigmoid 与 log-softmax 导数），2025 春课程站点课件作业习题/课后思考 14 题（全连接网络参数量、前向与反向计算量、卷积与池化误差反传、注意力与 Transformer、word2vec 与 BERT、Q-learning 与 DQN），以及课程站点反向传播实验思考题 1 题，共 17 题。答案来源：课程笔记第一次作业答案按 community 标注，其余课件与实验思考题未附参考答案，由模型独立推导作答并标注 ai。",
+  "stats": {
+    "total": 17,
+    "quarantined": 0,
+    "taxonomy_nodes": 17,
+    "by_origin": {
+      "official": 0,
+      "community": 2,
+      "ai": 15
+    },
+    "by_type": {
+      "solve": 17
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 14,
+      "3": 3,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "xh_study",
+      "count": 17,
+      "rights": "third_party_notes",
+      "description": "也西书架收录的 AI1001A 学习资料：LUNARKN1GHT/USTC-AI-Notes 课程笔记仓库（第一次作业习题与书面答案，CC BY 4.0，2 题）、ustc-ai-sgy/ustc-ai-sgy.github.io 课程站点 2025 春 source/slides 课件作业习题与课后思考（14 题）与 source/experiment 反向传播实验思考题（1 题），共 17 题。"
+    }
+  ],
+  "known_notes": [
+    "本批来源均为可提取文字层的课件 PDF/PPTX、文本讲义与清晰课程幻灯片截图，未使用扫描图直读；各题 quality.note 记录题干转录与答案核对方式。",
+    "资源 0（USTC-AI-Notes 课程笔记仓库，CC BY 4.0）：仅录 课程作业/第一次作业 的 2 道完整题目（含习题图与书面答案）；课程笔记各章为知识讲解、实验课目录为编程上机任务，均无完整独立书面题目，未录。",
+    "资源 1（2025 春课程站点课件，33 个文件）：录入 14 道题面完整、无需缺失图示即可作答的作业习题/课后思考；3.2 第 56 页作业习题(1)(2) 与资源 0 第一次作业两题相同，已在资源 0 录入不重复录；3.1 第 62 页作业习题(2) 依赖示意图且卷积通道/特征图尺寸描述不完整、3.3 第 69 页作业习题引用缺失公式与页码、5.3/6.1/6.3/6.4 课后思考为开放设计/依赖个人选书或 DeepSeek 实测，未录，详见 ledger pending_review。",
+    "资源 2（2025 春课程站点实验，24 个文件）：仅录反向传播实验 1.7 节思考题 1 题；其余为 Python 上机实验、代码骨架、实验报告与综合实验说明，非独立书面题目，未录。"
+  ],
+  "files": {
+    "questions": "courses/AI1001A/questions.jsonl",
+    "taxonomy": "courses/AI1001A/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "845dcc9093aa9c0a7eb40b631e084c3185e7a30f83f048f60d4727ce5c47f9d7",
+    "taxonomy": "a1390cc59b258fd77407cab403726e8adc8f15daeec6f6fd4e92339aadc6383d"
+  }
+}

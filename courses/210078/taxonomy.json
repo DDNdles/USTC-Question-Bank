@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210078",
+  "nodes": [
+    {
+      "id": "esd.ch1",
+      "parent_id": null,
+      "level": 1,
+      "name": "电子系统与 EDA 技术概述",
+      "chapter_ref": null
+    },
+    {
+      "id": "esd.ch2",
+      "parent_id": null,
+      "level": 1,
+      "name": "电子系统设计基础（建模、IC 与电路设计）",
+      "chapter_ref": null
+    },
+    {
+      "id": "esd.ch3",
+      "parent_id": null,
+      "level": 1,
+      "name": "可编程逻辑器件（FPGA/CPLD）",
+      "chapter_ref": null
+    },
+    {
+      "id": "esd.ch45",
+      "parent_id": null,
+      "level": 1,
+      "name": "Verilog HDL 与数字系统设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "esd.ch8",
+      "parent_id": null,
+      "level": 1,
+      "name": "智能电子系统与 FPGA 应用",
+      "chapter_ref": null
+    }
+  ]
+}

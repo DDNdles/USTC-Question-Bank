@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "code": "210008",
+  "name": "计算机安全",
+  "name_en": "Computer Security",
+  "department": "网络空间安全学院",
+  "category": "professional",
+  "description": "本批从 USTC 评课社区课程 6142 原帖的复习资料《复习内容.pdf》中收录 4 道完整可作答的例题与练习（扫描图直读），覆盖信息流模型中的强/弱信息流安全分析与 OLS 安全标签的读写判定。",
+  "stats": {
+    "total": 4,
+    "quarantined": 0,
+    "taxonomy_nodes": 4,
+    "by_origin": {
+      "official": 0,
+      "community": 3,
+      "ai": 1
+    },
+    "by_type": {
+      "solve": 4
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 2,
+      "3": 2,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_study",
+      "count": 4,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区课程 6142 复习资料《复习内容.pdf》第25、34、35页嵌入的 OLS 访问控制练习与信息流分析例题（扫描图，含原书/笔记解答）"
+    }
+  ],
+  "known_notes": [
+    "xh_study：4 道题取自 USTC 评课社区课程 6142 原帖附件《复习内容.pdf》第25、34、35页的扫描图（练习3、例7-4、例7-5、例7-6），扫描图直读，已自查，待人工复查；其中第25页练习3 原笔记答案漏列可写记录6，已按 OLS 判定规则独立校验订正并在题目解析中说明。",
+    "《复习内容.pdf》第24页 accounts 视图题目仅给出 SQL 视图答案而功能要求未完整列出，按不完整题干跳过；其余 5 个资源（2024-review、第1–6章复习笔记、review、2 份知识点 PDF、21 章复习笔记与2021 review）均为知识点梳理或复习提纲，无完整可独立作答题目，未录题。"
+  ],
+  "files": {
+    "questions": "courses/210008/questions.jsonl",
+    "taxonomy": "courses/210008/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "23da0e2bb1657c1f41a00cc86692f99042f5a4b4c760a3e788cd901360f62574",
+    "taxonomy": "91a6791e0cdbdef31e11652287f6973dc95845447b5e63ab6e0d113619400d97"
+  }
+}

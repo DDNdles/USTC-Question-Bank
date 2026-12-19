@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210004",
+  "nodes": [
+    {
+      "id": "crypt.basic",
+      "parent_id": null,
+      "level": 1,
+      "name": "密码学基础与安全模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.classical",
+      "parent_id": null,
+      "level": 1,
+      "name": "古典密码",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.symblock",
+      "parent_id": null,
+      "level": 1,
+      "name": "对称分组密码",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.stream",
+      "parent_id": null,
+      "level": 1,
+      "name": "序列密码与伪随机生成器",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.hash",
+      "parent_id": null,
+      "level": 1,
+      "name": "哈希函数与消息认证",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.pubkey",
+      "parent_id": null,
+      "level": 1,
+      "name": "公钥密码与数字签名",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.protocol",
+      "parent_id": null,
+      "level": 1,
+      "name": "密码协议",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.basic.goals",
+      "parent_id": "crypt.basic",
+      "level": 2,
+      "name": "密码学目标与安全服务",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.basic.model",
+      "parent_id": "crypt.basic",
+      "level": 2,
+      "name": "密码分析、概率模型与安全定义",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.basic.unicity",
+      "parent_id": "crypt.basic",
+      "level": 2,
+      "name": "唯一解距离、冗余与理论安全性",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.basic.auth",
+      "parent_id": "crypt.basic",
+      "level": 2,
+      "name": "认证、时间戳与对称密钥局限",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.classical.affine",
+      "parent_id": "crypt.classical",
+      "level": 2,
+      "name": "仿射密码",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.symblock.algo",
+      "parent_id": "crypt.symblock",
+      "level": 2,
+      "name": "分组密码算法与 Feistel 结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.symblock.modes",
+      "parent_id": "crypt.symblock",
+      "level": 2,
+      "name": "分组密码工作模式与错误传播",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.stream.lfsr",
+      "parent_id": "crypt.stream",
+      "level": 2,
+      "name": "LFSR、m 序列与线性复杂度",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.stream.attack",
+      "parent_id": "crypt.stream",
+      "level": 2,
+      "name": "非线性组合生成器与相关攻击",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.stream.prng",
+      "parent_id": "crypt.stream",
+      "level": 2,
+      "name": "伪随机性与线性同余生成器",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.hash.props",
+      "parent_id": "crypt.hash",
+      "level": 2,
+      "name": "哈希函数性质与碰撞攻击",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.hash.construct",
+      "parent_id": "crypt.hash",
+      "level": 2,
+      "name": "哈希构造与 MAC",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.hash.avalanche",
+      "parent_id": "crypt.hash",
+      "level": 2,
+      "name": "雪崩效应与统计攻击",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.pubkey.rsa",
+      "parent_id": "crypt.pubkey",
+      "level": 2,
+      "name": "RSA 与公钥密码基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.pubkey.elgamal",
+      "parent_id": "crypt.pubkey",
+      "level": 2,
+      "name": "ElGamal 与离散对数",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.pubkey.sign",
+      "parent_id": "crypt.pubkey",
+      "level": 2,
+      "name": "数字签名与加密签名顺序",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.pubkey.pki",
+      "parent_id": "crypt.pubkey",
+      "level": 2,
+      "name": "公钥体制安全服务与数学难题",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.protocol.share",
+      "parent_id": "crypt.protocol",
+      "level": 2,
+      "name": "秘密分享",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.protocol.kdc",
+      "parent_id": "crypt.protocol",
+      "level": 2,
+      "name": "密钥分配与 KDC 协议",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypt.protocol.ot",
+      "parent_id": "crypt.protocol",
+      "level": 2,
+      "name": "不经意传输与协议设计",
+      "chapter_ref": null
+    }
+  ]
+}

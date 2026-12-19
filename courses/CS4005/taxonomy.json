@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "course_code": "CS4005",
+  "nodes": [
+    {
+      "id": "prop.truth_table",
+      "parent_id": null,
+      "level": 1,
+      "name": "命题逻辑：真值表与重言式",
+      "chapter_ref": null
+    },
+    {
+      "id": "prop.natural_deduction",
+      "parent_id": null,
+      "level": 1,
+      "name": "命题逻辑：自然演绎与相继式证明",
+      "chapter_ref": null
+    },
+    {
+      "id": "fol.translation",
+      "parent_id": null,
+      "level": 1,
+      "name": "一阶逻辑：谓词与量词翻译",
+      "chapter_ref": null
+    },
+    {
+      "id": "fol.semantics",
+      "parent_id": null,
+      "level": 1,
+      "name": "一阶逻辑：模型、满足与语义蕴涵",
+      "chapter_ref": null
+    },
+    {
+      "id": "fol.natural_deduction",
+      "parent_id": null,
+      "level": 1,
+      "name": "一阶逻辑：自然演绎与量词规则",
+      "chapter_ref": null
+    },
+    {
+      "id": "sat.cnf",
+      "parent_id": null,
+      "level": 1,
+      "name": "SAT：合取范式（CNF）与真值表编码",
+      "chapter_ref": null
+    },
+    {
+      "id": "sat.horn",
+      "parent_id": null,
+      "level": 1,
+      "name": "SAT：Horn 公式与 HORN 算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "smt.lp",
+      "parent_id": null,
+      "level": 1,
+      "name": "SMT：Simplex 方法与线性规划",
+      "chapter_ref": null
+    },
+    {
+      "id": "absint.widening",
+      "parent_id": null,
+      "level": 1,
+      "name": "抽象释义：区间域与扩展算子",
+      "chapter_ref": null
+    },
+    {
+      "id": "absint.predicate",
+      "parent_id": null,
+      "level": 1,
+      "name": "抽象释义：谓词抽象与最强后置条件",
+      "chapter_ref": null
+    },
+    {
+      "id": "coq.basic",
+      "parent_id": null,
+      "level": 1,
+      "name": "Coq：基本证明策略与直觉主义逻辑",
+      "chapter_ref": null
+    }
+  ]
+}
