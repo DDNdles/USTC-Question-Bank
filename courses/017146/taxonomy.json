@@ -22,6 +22,20 @@
       "parent_id": null,
       "level": 1,
       "chapter_ref": null
+    },
+    {
+      "id": "rg141.correlation",
+      "name": "相关系数与检验",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
+    },
+    {
+      "id": "rg141.simulation",
+      "name": "随机化与蒙特卡洛诊断",
+      "parent_id": null,
+      "level": 1,
+      "chapter_ref": null
     }
   ]
 }

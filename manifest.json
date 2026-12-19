@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 155,
-    "questions": 35336,
+    "questions": 35342,
     "quarantined": 3344,
     "by_origin": {
       "official": 11436,
       "community": 3736,
-      "ai": 20164
+      "ai": 20170
     }
   },
   "courses": [
@@ -4440,12 +4440,12 @@
       "name_en": "Regression Analysis (School of Management)",
       "department": "管理学院",
       "category": "professional",
-      "total": 11,
+      "total": 17,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 11
+        "ai": 17
       },
       "exam_years": [
         2021,
@@ -4457,9 +4457,9 @@
         "meta": "courses/017146/meta.json"
       },
       "sha256": {
-        "questions": "1eb8a8bf11d7df0f586bca2578d4a58054d5111f5e40d164f55555930411f345",
-        "taxonomy": "78a967db81c84771d68066fe54c5b71bca1446fbab2b93fb853f722cdd73114c",
-        "meta": "4c7f4435bedd5769cb8448d93350db764ad9a98b80995a038c028cc420ba0144"
+        "questions": "4da8cf1532a26493386ed1cfe09d0ea5df8d370daeb4586def633e83bd8cadaf",
+        "taxonomy": "1f1e6e7a63395205dc26ce7bfb4a97629511e74ce0d1557df00c879c1013dd69",
+        "meta": "4c43e160547178c0584fd900ea40f034a7d399afc82a8799985535de06a20a17"
       }
     },
     {
