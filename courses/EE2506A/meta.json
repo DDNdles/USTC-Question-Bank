@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "code": "EE2506A",
+  "name": "模拟与数字电路A",
+  "name_en": "Analog and Digital Circuits A",
+  "department": "计算机科学与技术系",
+  "category": "professional",
+  "description": "中国科学技术大学《模拟与数字电路A》（课号 EE2506A）结构化题库，收录 USTC 评课社区课程 25969 点评 #review-100878 附件《模电往年.pdf》（《模拟与数字电路：往年期末考卷回忆录汇总》，5 页，2026-01-30 整理）中题面完整可独立作答的题目 1 题：回忆卷版本二第 1 题「使用 74160 芯片设计一个三十七进制计数器」。该资料其余条目多为缺电路图/缺关键数值的回忆提纲或仅考点描述，未录入；原资料无答案，答案与分步解析由模型独立求解并验算（answer.origin=ai）。",
+  "stats": {
+    "total": 1,
+    "quarantined": 0,
+    "taxonomy_nodes": 3,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 1
+    },
+    "by_type": {
+      "solve": 1
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_exams",
+      "count": 1,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区课程 25969 点评 #review-100878（作者 Torch123）附件《模电往年.pdf》——《模拟与数字电路：往年期末考卷回忆录汇总》（5 页）中的完整可作答题目，共 1 题"
+    }
+  ],
+  "known_notes": [
+    "xh_exams：资源为《模拟与数字电路：往年期末考卷回忆录汇总》（5 页，数字文本 PDF，非扫描件）。回忆卷版本一各题依赖的状态转换图、FSM Verilog 描述、状态转移图及 MOS/二极管/三极管/运放电路图均未在资料中给出；回忆卷版本二第 2~7 题缺电路图、输入波形或关键参数；回忆卷版本三为考点描述整理，仅有考点或答案提示而无完整题干。上述条目均未录入，仅版本二第 1 题「使用 74160 芯片设计一个三十七进制计数器」题干完整可独立作答，予以录入（1 题）。",
+    "录入题目原资料无答案，answer.origin=ai，由模型独立推导异步清零与同步置数两种实现方案并验算；quality.confidence=0.82。"
+  ],
+  "files": {
+    "questions": "courses/EE2506A/questions.jsonl",
+    "taxonomy": "courses/EE2506A/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "4ae637a002db188f1f482724e1b4aac51bd8268fcd71271ce91e479819bf4373",
+    "taxonomy": "5d606e99fb240050eac326a5eb62a6df618e4e72eddfa9da06647b0b51ffe7a1"
+  }
+}

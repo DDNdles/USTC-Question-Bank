@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "code": "007277",
+  "name": "大气探测学",
+  "name_en": "大气探测学",
+  "department": "地球和空间科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学地球和空间科学学院专业核心课《大气探测学》题库。收录也西书架索引的 USTC 评课社区课程资料《大气探测复习提纲》（卢蒲诚整理）中的 50 道复习题，涵盖大气探测概论与误差理论、云与天气现象、能见度、温度、湿度、气压、风、降水蒸发与辐射观测等内容。",
+  "stats": {
+    "total": 50,
+    "quarantined": 0,
+    "taxonomy_nodes": 9,
+    "by_origin": {
+      "official": 0,
+      "community": 50,
+      "ai": 0
+    },
+    "by_type": {
+      "solve": 50
+    },
+    "by_difficulty": {
+      "1": 18,
+      "2": 27,
+      "3": 5,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 50,
+      "rights": "third_party_notes",
+      "description": "《大气探测复习提纲》（卢蒲诚整理，USTC 评课社区课程 22681 点评附件）；版权归原作者，仅结构化录题并署名。"
+    }
+  ],
+  "known_notes": [
+    "xhs2-study：《大气探测复习提纲》（卢蒲诚，2024-01-08，15页）为学生整理课程复习提纲，共50道编号复习题并附参考答案要点；答案标注 answer.origin=community（依据提纲原答案整理并核验）。",
+    "第45题原PDF附进光筒示意图，已提取为 assets/007277-direct-solar-radiometer-tube.png；其余题目无配图。PDF含文字层，非扫描图直读。",
+    "资源1（《大气探测学》课程资料.7z）含4份PDF：《大气探测学》内容提要.pdf（50道复习题题目清单）与《大气探测学》课程内容提要整理.pdf（同50题的另一份整理答案）均与资源0复习提纲的50题重复，未重复录题；《大气探测学教程》林晔（496页扫描教材，各章末仅有参考文献、无习题）与大气探测学课件1028.pdf（第8讲温度/湿度测量课件，仅知识点）无完整可独立作答题目，按跳过登记。"
+  ],
+  "files": {
+    "questions": "courses/007277/questions.jsonl",
+    "taxonomy": "courses/007277/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "f6aeb087c0a6da298baf92ce693d4c7c7e88d78227f7eae331873061df962814",
+    "taxonomy": "ac47d5e4ef0f0b9aa2b98bc20adec48330edea70264a9ad419f7fffa883b1901"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "code": "003142",
+  "name": "物理化学基础实验(上)",
+  "name_en": "Experiment of Physical Chemistry (I)",
+  "department": "化学物理系",
+  "category": "professional",
+  "description": "中国科学技术大学化学物理系专业基础实验课《物理化学基础实验(上)》的预习思考题题库。收录 USTC 评课社区匿名点评附件《预习思考题及解答（共11份）》中实验2–12的预习思考题及学生整理答案，以及 Gitee 公开仓库中实验讲义所附实验1、7、10、12的思考题；实验报告、数据处理脚本与数据文件本身不作为题目收录。",
+  "stats": {
+    "total": 97,
+    "quarantined": 0,
+    "taxonomy_nodes": 13,
+    "by_origin": {
+      "official": 0,
+      "community": 79,
+      "ai": 18
+    },
+    "by_type": {
+      "blank": 97
+    },
+    "by_difficulty": {
+      "1": 16,
+      "2": 68,
+      "3": 13,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-homework",
+      "count": 74,
+      "rights": "third_party_community",
+      "description": "USTC 评课社区原帖 https://icourse.club/course/25994/#review-96993 附件《预习思考题.zip》（02–12.docx，共 11 份）中的预习思考题及学生整理答案；逐题登记缺图/不完整排除项。"
+    },
+    {
+      "id": "xhs2-projects",
+      "count": 23,
+      "rights": "third_party_notes",
+      "description": "Gitee 公开仓库 LinweiBi/experiment-of-physical-chemistry-i（木兰公共许可证第 2 版）Kecai_Xuan/exp1、exp7、exp10、exp12 实验讲义中的思考题；与资源 0 重复的题目记为 duplicate 不重录，讲义未给答案的题由模型独立作答。"
+    }
+  ],
+  "known_notes": [
+    "评课社区附件为学生匿名整理的预习思考题答案，非官方标准答案；原附件缺图或答案不完整的题项已排除并在 ledger.resources[0].rejected_items 登记。",
+    "Gitee 实验讲义中的思考题部分答案为空，对应题目由模型依据讲义原理独立作答并核验；同一题目与资源 0 重复时不重录。",
+    "本课程为实验课，实验报告、数据处理脚本、原始数据与模板文件不作为题目收录。"
+  ],
+  "files": {
+    "questions": "courses/003142/questions.jsonl",
+    "taxonomy": "courses/003142/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "a6c8b315dd4b3bd11c6a3be1398929611a43bcb58a8071b1bc36e91c84295e71",
+    "taxonomy": "a1133b38f566f8e983ca2a9daf94b99bfa8df0fa7ee0f0ef863f2eb0387082b8"
+  }
+}

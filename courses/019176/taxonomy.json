@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "course_code": "019176",
+  "nodes": [
+    {
+      "id": "c019176.intro-spectroscopy",
+      "parent_id": null,
+      "level": 1,
+      "name": "光谱分析法导论",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019176.aes",
+      "parent_id": null,
+      "level": 1,
+      "name": "原子发射光谱法（AES）",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019176.aas",
+      "parent_id": null,
+      "level": 1,
+      "name": "原子吸收光谱法（AAS）",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019176.uv-vis",
+      "parent_id": null,
+      "level": 1,
+      "name": "紫外-可见吸收光谱法",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019176.luminescence",
+      "parent_id": null,
+      "level": 1,
+      "name": "分子荧光与磷光光谱法",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019176.chemiluminescence",
+      "parent_id": null,
+      "level": 1,
+      "name": "化学发光分析法",
+      "chapter_ref": null
+    }
+  ]
+}

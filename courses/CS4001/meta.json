@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "code": "CS4001",
+  "name": "数字图像处理与分析",
+  "name_en": "Digital Image Processing and Analysis",
+  "department": "计算机科学与技术系",
+  "category": "professional",
+  "description": "中国科学技术大学《数字图像处理与分析》（课号 CS4001）结构化题库，收录 2026 春期末考试回忆版（万寿红班，8 页 PDF）全部 48 题：一、选择题 20 题、二、填空题 15 题（20 空）、三、简答题 5 题、四、证明题 2 题、五、应用题 6 题。覆盖图像基础、图像变换、图像增强、频域滤波、图像恢复、压缩编码、图像分割、数学形态学与骨架、目标表达与描述、彩色图像处理等知识点；回忆版未附官方答案，48 题均由模型独立求解并验算（answer.origin=ai）。同课书架另有 1 份仅列考点的 2026 试卷回忆提要（归属待核）与 1 份课程思维导图 ZIP（无题目），均按规则跳过。",
+  "stats": {
+    "total": 48,
+    "quarantined": 0,
+    "taxonomy_nodes": 17,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 48
+    },
+    "by_type": {
+      "blank": 15,
+      "proof": 2,
+      "single": 20,
+      "solve": 11
+    },
+    "by_difficulty": {
+      "1": 6,
+      "2": 30,
+      "3": 10,
+      "4": 2,
+      "5": 0
+    },
+    "exam_years": [
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "xh_exams",
+      "count": 48,
+      "rights": "third_party_exam",
+      "description": "guch8017/USTC_CS_EXAM 公开的《数字图像处理与分析 2026 春回忆版（万寿红班）》（DigitalImageProcessingAnalysis2026S.pdf）全部 48 题（选择题 20、填空题 15、简答题 5、证明题 2、应用题 6）；无官方答案，全部由模型独立求解。"
+    }
+  ],
+  "known_notes": [
+    "xh_exams：2026 春回忆版试卷为 PDF 文字层可提取的电子版回忆卷（非扫描件），原卷未附答案；全部题目答案与分步解析由模型独立推导并验算（answer.origin=ai）。",
+    "一、选择题第 1 题按原卷单位“秒”：多幅图像平均使噪声方差降为 $1/M$、功率信噪比提高为原来的 $M$ 倍，令 $M=60$ 需 60 幅，30 幅/秒×2 秒=60 幅，对应选项 B（2 秒）；原卷单位与选项一致，quality.confidence=0.8。",
+    "一、选择题第 10 题按课程常用透视模型（镜头中心 $(0,0,\\lambda)$、像平面 $z=0$，$x'=\\lambda x/(\\lambda-z),\\ y'=\\lambda y/(\\lambda-z)$）计算得 $(-0.2,-0.4)$，与选项 D 一致；题干未显式给出坐标系约定，quality.confidence=0.85。",
+    "同课书架资源《数字图像处理与分析 2026 试卷（README：数字图像分析，本科/硕士标注冲突）》（DigitalImageAnalysis2026F.md）仅列 10 条考点/题目提要，多条缺图缺数据且 README 标为硕士课程、归属待核，已按 only_topic 跳过；《数字图像处理与分析 课程思维导图(第1–10章)》ZIP 仅含 10 张章节思维导图 PNG、无任何题目，已按 no_question 跳过。"
+  ],
+  "files": {
+    "questions": "courses/CS4001/questions.jsonl",
+    "taxonomy": "courses/CS4001/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "17d2885469ce0893004f8c13450b534829e0c6bdbbef3edd6fa20d9047f82403",
+    "taxonomy": "a7faef2c395dbb03f51ea5d56b46b08a14fcac938e1be7724a896ac3b918fda8"
+  }
+}

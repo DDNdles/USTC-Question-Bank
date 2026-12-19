@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "001362",
+  "name": "小波分析",
+  "name_en": "Wavelet Analysis",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学数学科学学院专业选修课《小波分析》（001362，李新授课），内容涵盖傅里叶变换、窗函数与基小波、多分辨率分析与正交小波、Shannon 小波、小波包与最优基、Daubechies 紧支集小波以及提升小波。本题库收录 USTC 评课社区原帖附件《26春小波分析.pdf》中的 2026 春期末试卷全部 7 道大题（满分 100 分）；原卷未附解答，全部题目由模型独立求解并核对。",
+  "stats": {
+    "total": 7,
+    "quarantined": 0,
+    "taxonomy_nodes": 7,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 7
+    },
+    "by_type": {
+      "solve": 7
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 2,
+      "3": 3,
+      "4": 2,
+      "5": 0
+    },
+    "exam_years": [
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 7,
+      "rights": "third_party_exam",
+      "description": "2026 春《小波分析》期末试卷（USTC 评课社区原帖 https://icourse.club/course/2131/#review-105866 附件《26春小波分析.pdf》，单页、7 道大题、满分 100 分，原卷未附解答）。题面按原卷逐题转写，答案与分步解析由模型独立给出。"
+    }
+  ],
+  "known_notes": [
+    "试卷原件为单页 PDF（66359 字节，SHA-256 85c0eb8e175859f486a8cbdefa8a61f7c8d67ea712ea137643ab3b7d229d6cca），含文字层；已对照 150/300/500 dpi 渲染页逐题核对题面、公式、数值与分值。",
+    "第 3(b) 题题面所印 ψ(t)=(1/√π)(1−t)e^{−t²/2} 的均值为 √2≠0，按标准基小波容许条件并不满足基小波条件（疑为 (1−t²)e^{−t²/2} 的笔误）；解析如实计算题面函数并指出矛盾，同时给出 (1−t²)e^{−t²/2} 的对照验证。",
+    "第 5 题代价函数按题面字面 M(a)=Σ_k((a[k]>3)?1:0) 与正交归一 Haar 小波包变换（高通取 a[2k]−a[2k+1]）计算，最优叶节点为 000、001、01、1，最小代价 3；解析另附按 |a[k]|>3 理解的对照结果（叶节点 000、0010、0011、01、1，代价 7）。",
+    "第 1 题傅里叶变换采用 \\hat f(ω)=∫f(t)e^{−iωt}dt 约定（逆变换含 1/(2π)），解析中已注明与其他常用约定的换算。"
+  ],
+  "files": {
+    "questions": "courses/001362/questions.jsonl",
+    "taxonomy": "courses/001362/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "4936ac88b6229bf7cf4e255a22ec5b6b73e6beae2cf73f38204169df4084209a",
+    "taxonomy": "8e8f955e62325db406c4b6adcd352dc4c2189fed53fca982a60578255bf2c57c"
+  }
+}

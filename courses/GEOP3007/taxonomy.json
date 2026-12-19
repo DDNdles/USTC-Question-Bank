@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "course_code": "GEOP3007",
+  "nodes": [
+    {
+      "id": "cgeop3007.basic",
+      "parent_id": null,
+      "level": 1,
+      "name": "流体力学",
+      "chapter_ref": null
+    },
+    {
+      "id": "cgeop3007.kinematics",
+      "parent_id": "cgeop3007.basic",
+      "level": 2,
+      "name": "流体运动学与随体导数",
+      "chapter_ref": "第一题"
+    },
+    {
+      "id": "cgeop3007.viscous",
+      "parent_id": "cgeop3007.basic",
+      "level": 2,
+      "name": "粘性流体与能量耗散",
+      "chapter_ref": "第三题"
+    },
+    {
+      "id": "cgeop3007.measurement",
+      "parent_id": "cgeop3007.basic",
+      "level": 2,
+      "name": "流体黏度的测量",
+      "chapter_ref": "第四题"
+    },
+    {
+      "id": "cgeop3007.acoustics",
+      "parent_id": "cgeop3007.basic",
+      "level": 2,
+      "name": "可压缩流体与声速",
+      "chapter_ref": "第七题"
+    }
+  ]
+}

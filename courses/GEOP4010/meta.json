@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "code": "GEOP4010",
+  "name": "空间环境与航天工程",
+  "name_en": "Space Weather and Its Application on Aerospace",
+  "department": "地球和空间科学学院",
+  "category": "professional",
+  "description": "《空间环境与航天工程》（申成龙老师，2022 秋）课程题库，来源于 USTC 评课社区课程 22019 原帖 review-63420 的 2022 秋期末回忆版考题与共享课件（《2021秋空间天气学课件》《2022秋空间环境与航天工程课件》《空间环境与航天工程复习笔记-2022秋》）；题目均对照原帖/课件核对，无官方答案的题目由模型独立整理并复核；版权归原作者，见 NOTICE.md。",
+  "stats": {
+    "total": 10,
+    "quarantined": 0,
+    "taxonomy_nodes": 10,
+    "by_origin": {
+      "official": 0,
+      "community": 1,
+      "ai": 9
+    },
+    "by_type": {
+      "solve": 10
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 7,
+      "4": 3,
+      "5": 0
+    },
+    "exam_years": [
+      2022
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 10,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区课程 22019 原帖 review-63420（2022 秋）的 2022 秋季学期期末回忆版考题 7 题（第 1、4、5、6、7、8、9 题，answer.origin=ai）与共享课件中的思考题 3 题（CIR 周期性、SEP 经度分布、极光观测建议；极光题答案要点取自课件，answer.origin=community，其余 ai）；回忆版考题与课件版权归原作者/评课社区用户，见 NOTICE.md。"
+    }
+  ],
+  "known_notes": [
+    "资源 0 的书架标题为《空间环境与航天工程：学习资料（3 个附件）》，实际原帖 review-63420 正文还含 2022 秋季学期期末回忆版考题 9 题：录入题面完整可独立作答的 7 题（第 1、4、5、6、7、8、9 题，source.kind=exam_paper、source.batch=xhs2-study、source.rights=third_party_exam、year=2022、term=秋、exam_kind=final）；第 2、3 题分别依赖“太阳极紫外图像”和“观测特征图”而原帖未附原图，按 missing_figure 排除并登记于 ledger rejected_items。",
+    "课件思考题 3 题取自 2022 秋课件（同一题在 2021 秋《空间天气学》课件中重复出现，重复位置登记 duplicate）；SEP 经度分布题配图为 2022 秋课件 2-2.pdf 第 33 页 Figure 3.4 整图裁剪（assets/sep_longitude_fig.png，1615×992）；极光思考题答案要点取自 7.pdf 第 131–132 页，按非官方书面解答标 community，其余思考题无书面答案标 ai。",
+    "两套课件（2021 秋《空间天气学》7 份 PDF 共 904 页，另含 复习.pptx 2 页；2022 秋《空间环境与航天工程》13 份 PDF 共 976 页；复习笔记 docx 490 段/14 张示意图）内容大量重叠且以知识点为主；同题只录一次，其余位置在 ledger rejected_items 中逐条记 duplicate/topic_only。",
+    "2022 秋课件 2-2.pdf 第 54 页“概率问题”（摸红球演示）与 4.pdf 第 64–66 页 IDL/SSW 时间换算演示属课堂演示示例，按 topic_only 不单独录题；5-3.pdf 第 51 页“寻找一次空间天气事件完成小论文”为开放式课程论文任务（未限定具体事件与数据），按 incomplete_question 排除。",
+    "原帖作者 2025.2.17 补充说明：2023 秋季学期起本课程改由党童老师授课，教学大纲、考核方式与知识点已有较大调整；本批题目仅对应 2022 秋及此前申成龙老师授课内容。回忆版考题由评课社区用户转述，题面措辞保持原帖简洁形式。",
+    "题目无官方答案：除极光思考题在课件中有要点提示（community）外，其余答案与分步解析均为模型独立整理，并已对照课程课件知识点核验（ai）。"
+  ],
+  "files": {
+    "questions": "courses/GEOP4010/questions.jsonl",
+    "taxonomy": "courses/GEOP4010/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "8f191df9f03d6d1b0640af6e6d725a938d69528e0f8b3771a738783d94d68c39",
+    "taxonomy": "a0741cd2ec8765436155568127ac6c711dcad988e861a156726d1ab46a9f83f1"
+  }
+}

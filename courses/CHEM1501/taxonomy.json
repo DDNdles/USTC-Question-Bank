@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "course_code": "CHEM1501",
+  "nodes": [
+    {
+      "id": "cchem1501.sdc",
+      "parent_id": null,
+      "level": 1,
+      "name": "柠檬酸法制备固体燃料电池 SDC 粉体",
+      "chapter_ref": null
+    },
+    {
+      "id": "cchem1501.soap",
+      "parent_id": null,
+      "level": 1,
+      "name": "花朵色素提取与手工皂 DIY",
+      "chapter_ref": null
+    }
+  ]
+}

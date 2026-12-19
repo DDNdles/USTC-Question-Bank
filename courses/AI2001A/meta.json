@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "AI2001A",
+  "name": "人工智能导论A",
+  "name_en": "Introduction to Artificial Intelligence A",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《人工智能导论A》（课号 AI2001A）结构化题库。2024 秋期末考试回忆版与 USTC-Course-Materials 课程存档中的 43 道试卷/作业真题，因与既有已验证课程 AI2001B（课号不同、同一书架资源）逐题完全相同，已统一归入 AI2001B 而不在 AI2001A 重复收录；AI2001A 仅收录 AI2001B 未收录的 3 道复习课件照片题（BP 算法、神经网络泛化能力、强化学习，source.kind=notes、source.rights=third_party_notes，origin=community），共 3 题，覆盖神经网络训练、过拟合与强化学习基础等知识点。",
+  "stats": {
+    "total": 3,
+    "quarantined": 0,
+    "taxonomy_nodes": 6,
+    "by_origin": {
+      "official": 0,
+      "community": 3,
+      "ai": 0
+    },
+    "by_type": {
+      "solve": 3
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 3,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 3,
+      "rights": "third_party_notes",
+      "description": "duxiaoyang-creator/USTC-Course-Materials 课程存档复习课件照片 3 题（BP算法.jpg、神经网络泛化能力.jpg、强化学习.jpg，复习题 2.(1)–(3)），source.kind=notes、source.rights=third_party_notes；同存档中的试卷/作业题与既有 AI2001B 逐题重复，不在本课重复收录。"
+    }
+  ],
+  "known_notes": [
+    "repair 轮 3（author-AI2001A-3）：2024 秋回忆版 8 题（资源 0）与 USTC-Course-Materials 存档 35 题（资源 1 的 -01..-35）共 43 题与既有已验证课程 courses/AI2001B 逐题完全相同（stem/options/answer/solution 逐字一致、同源书架资源），按不重复录题原则从 AI2001A fragment 删除并逐条登记 duplicate；原 -04 题答案取值笔误随重复题删除不再存在（注：courses/AI2001B 同名题疑有同一笔误，需主对话另行核对）。AI2001A 保留 AI2001B 未收录的复习课件照片题 -36..-38 共 3 题，taxonomy 同步精简为对应 6 个节点。",
+    "扫描图直读，已自查，待人工复查：资源 1 的 BP算法.jpg、神经网络泛化能力.jpg、强化学习.jpg 三道复习课件照片题（ID 后缀 -36/-37/-38）为看图转写，quality.confidence 取 0.75。",
+    "资源 1 中 2024 秋回忆版 PDF 与资源 0 字节完全相同，不重复录题；同存档中的试卷/作业题已归入 AI2001B。",
+    "资源 2（评课社区 2 个附件）中 rgzn2022A——open(1).pdf 与资源 1 同名文件 SHA-256 相同（重复），alpha-bata剪枝复习.pdf 为纯讲解与伪代码，无新增题目。"
+  ],
+  "files": {
+    "questions": "courses/AI2001A/questions.jsonl",
+    "taxonomy": "courses/AI2001A/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "1d4b9fc6120ab6d809d6d3154434ebb43ffc671345be07a4266dba236edc3d8c",
+    "taxonomy": "cbe5ab3731d1f4c00ae4305ef20e4de20117ab449db7b51ccd96bbc27607caca"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "course_code": "EE2502",
+  "nodes": [
+    {
+      "id": "cee2502.number-codes",
+      "parent_id": null,
+      "level": 1,
+      "name": "数制与二进制代码",
+      "chapter_ref": null
+    },
+    {
+      "id": "cee2502.logic-algebra",
+      "parent_id": null,
+      "level": 1,
+      "name": "逻辑代数与逻辑函数化简",
+      "chapter_ref": null
+    },
+    {
+      "id": "cee2502.logic-gates",
+      "parent_id": null,
+      "level": 1,
+      "name": "逻辑门电路与接口特性",
+      "chapter_ref": null
+    },
+    {
+      "id": "cee2502.combinational",
+      "parent_id": null,
+      "level": 1,
+      "name": "组合逻辑电路分析与设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "cee2502.sequential",
+      "parent_id": null,
+      "level": 1,
+      "name": "触发器与时序逻辑电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "cee2502.counters",
+      "parent_id": null,
+      "level": 1,
+      "name": "计数器与集成时序器件",
+      "chapter_ref": null
+    },
+    {
+      "id": "cee2502.memory",
+      "parent_id": null,
+      "level": 1,
+      "name": "半导体存储器与可编程逻辑",
+      "chapter_ref": null
+    },
+    {
+      "id": "cee2502.pulse",
+      "parent_id": null,
+      "level": 1,
+      "name": "脉冲波形变换与产生",
+      "chapter_ref": null
+    },
+    {
+      "id": "cee2502.dac-adc",
+      "parent_id": null,
+      "level": 1,
+      "name": "数模与模数转换器",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "course_code": "011187",
+  "nodes": [
+    {
+      "id": "k1",
+      "parent_id": null,
+      "level": 1,
+      "name": "匿名化与隐私保护基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.1",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "k-匿名、泛化与抑制",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.2",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "l-多样性与递归 (c,l)-多样性",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.3",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "t-closeness 与 EMD",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.4",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "先验/后验概率与随机化",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.5",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "图匿名化",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2",
+      "parent_id": null,
+      "level": 1,
+      "name": "隐私模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.1",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "(alpha,beta)-privacy",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.2",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "个性化差分隐私 (PDP)",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3",
+      "parent_id": null,
+      "level": 1,
+      "name": "差分隐私",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.1",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "敏感度与Laplace/指数/高斯机制",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.2",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "组合定理与隐私预算",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.3",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "本地差分隐私与随机化回答",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.4",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "随机子采样与隐私放大",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.5",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "差分隐私精度与误差界",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4",
+      "parent_id": null,
+      "level": 1,
+      "name": "密码学与安全计算基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.1",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "完美保密、OTP与置换密码",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.2",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "RSA与由phi(N)分解",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.3",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "Paillier同态加密",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.4",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "秘密共享与安全多方计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.5",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "计算安全、PRG与可忽略函数",
+      "chapter_ref": null
+    }
+  ]
+}

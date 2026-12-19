@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "code": "019128",
+  "name": "化工原理",
+  "name_en": "Principles of Chemical Engineering",
+  "department": "应用化学系",
+  "category": "professional",
+  "description": "本批收录《化工原理》往年试卷填空题扫描件中的可作答题及复习资料中的传质/催化反应例题，共 10 题；覆盖流体流动与输送、传热、传质与相平衡、精馏及化学反应工程等知识点。其余附件为复习笔记或习题答案（无完整题面），未录题。",
+  "stats": {
+    "total": 10,
+    "quarantined": 0,
+    "taxonomy_nodes": 6,
+    "by_origin": {
+      "official": 0,
+      "community": 10,
+      "ai": 0
+    },
+    "by_type": {
+      "blank": 8,
+      "solve": 2
+    },
+    "by_difficulty": {
+      "1": 2,
+      "2": 5,
+      "3": 2,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2009
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 8,
+      "rights": "third_party_exam",
+      "description": "评课社区原帖附件《化工原理 往年试卷（商业试卷店扫描）》单页扫描（2008—2009 学年第 2 学期《化学工程基础》考试试卷填空题，含卷面已填答案，大部分为印刷体填入，第 8 题第 2 空与第 11 题为手写）"
+    },
+    {
+      "id": "xhs2-study",
+      "count": 2,
+      "rights": "third_party_notes",
+      "description": "评课社区原帖附件《化工原理 复习整理》第 76、77 页打印例题（外部/内部传质阻力对催化反应速率的影响）"
+    }
+  ],
+  "known_notes": [
+    "xhs2-exams：扫描图直读，已自查，待人工复查（《化工原理 往年试卷（商业试卷店扫描）》仅含 2008—2009 学年第 2 学期《化学工程基础》试卷第 1 页填空题 1—11，按扫描图像录入可完整作答的 8 题；第 5 题缺图、第 9 题缺物性数据、第 10 题公式残缺，均已登记为排除项；卷面答案多为印刷体填入，第 8 题第 2 空与第 11 题为手写）。",
+    "xhs2-study：扫描图直读，已自查，待人工复查（《化工原理 复习整理》为 80 页复习笔记，仅第 76、77 页含完整打印例题；其余为知识点总结与推导，无完整题目）。",
+    "《化工原理 试卷答案与订正》为教材习题答案与勘误，无完整题面，整份未录题；《化工原理 复习》《化工原理 笔记》《化工原理手写复习笔记》均为复习笔记，未录题。"
+  ],
+  "files": {
+    "questions": "courses/019128/questions.jsonl",
+    "taxonomy": "courses/019128/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "e20e5e7b3ccadf258dbed6ee9de7639ecf56b4c644c5805919642c096cfda5a9",
+    "taxonomy": "2e0ccc3466d62052f536bbe71967a6aaedb3ef454d34f3f7276062b57e66f9fe"
+  }
+}

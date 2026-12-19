@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "course_code": "STAT3003",
+  "nodes": [
+    {"id": "cstat3003.random-generation", "parent_id": null, "level": 1, "name": "随机数生成与接受拒绝算法", "chapter_ref": null},
+    {"id": "cstat3003.copula", "parent_id": null, "level": 1, "name": "Copula 与多元正态分布", "chapter_ref": null},
+    {"id": "cstat3003.importance-sampling", "parent_id": null, "level": 1, "name": "重要抽样与方差缩减", "chapter_ref": null},
+    {"id": "cstat3003.monte-carlo-inference", "parent_id": null, "level": 1, "name": "蒙特卡洛统计推断", "chapter_ref": null},
+    {"id": "cstat3003.mcmc", "parent_id": null, "level": 1, "name": "MCMC 与 Metropolis-Hastings 算法", "chapter_ref": null},
+    {"id": "cstat3003.optimization", "parent_id": null, "level": 1, "name": "凸优化与近端梯度/ADMM", "chapter_ref": null},
+    {"id": "cstat3003.lasso", "parent_id": null, "level": 1, "name": "LASSO 问题与求解", "chapter_ref": null},
+    {"id": "cstat3003.em-mm", "parent_id": null, "level": 1, "name": "EM 算法与 MM 算法", "chapter_ref": null},
+    {"id": "cstat3003.model-selection", "parent_id": null, "level": 1, "name": "模型选择与交叉验证", "chapter_ref": null}
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "FL1010",
+  "name": "英语读写进阶I",
+  "name_en": "English Reading & Writing Upper Intermediate I",
+  "department": "外语教学中心",
+  "category": "common",
+  "description": "中国科学技术大学通修课程《英语读写进阶I》（FL1010，外语教学中心，孙波等授课，1 学分），训练英语词汇、语法、阅读与写作。题库收录 USTC 评课社区原帖（https://icourse.club/course/19213/#review-75731）附件中的两份语法讲义扫描件 relative clause.pdf 与 infinitives.pdf（《英语语法新思维中级教程——通悟语法》第 2 章定语从句、第 4 章不定式）中“综合训练”一、选择最佳答案填空全部 104 道选择题；原扫描件未附该部分答案（答案在教材 P339/P352，不在扫描页内），答案由模型独立给出。其余 5 个附件为考试题型说明、阅读材料、写作规范、课文译文、论文，以及两份讲义的讲解与主观练习，未作为题目收录。",
+  "stats": {
+    "total": 104,
+    "quarantined": 0,
+    "taxonomy_nodes": 7,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 104
+    },
+    "by_type": {
+      "single": 104
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 64,
+      "3": 40,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 104,
+      "rights": "third_party_textbook",
+      "description": "USTC 评课社区原帖 https://icourse.club/course/19213/#review-75731 附件 relative clause.pdf 与 infinitives.pdf（扫描教材《英语语法新思维中级教程——通悟语法》Chapter 2 定语从句、Chapter 4 不定式）中的综合训练一、选择最佳答案填空，共 104 题；版权归原作者与出版方，仅结构化录题并署名。"
+    }
+  ],
+  "known_notes": [
+    "资源 0 为 USTC 评课社区原帖 https://icourse.club/course/19213/#review-75731 的 7 个附件（书架快照记为 6 个附件，实际页面课程资料共 7 项）；先通过已登录 Edge 会话后台打开原帖读取附件链接，再直接 HTTP 下载，SHA-256 见 ledger。",
+    "relative clause.pdf 为《英语语法新思维中级教程——通悟语法》Chapter 2 定语从句扫描件（63 页，PDF 第59–61页/书页79–81为综合训练选择题第1–50题）；infinitives.pdf 为 Chapter 4 不定式扫描件（65 页，PDF 第62–64页/书页218–220为综合训练选择题第1–54题）。两文件均为扫描图直读，已逐页对照图像录题并自查，待人工复查。",
+    "原扫描件未附综合训练答案（书内标注 Key P339/P352，不在扫描范围内），全部 104 道选择题答案与解析为模型独立作答（answer.origin=ai）；扫描图直读题目 quality.confidence=0.78，quality.note 统一为“扫描图直读，待复查”。",
+    "relative clause 综合训练二、辨别改错 51–72 与 infinitives 综合训练二、辨别改错 55–62、三、篇章不定式分析翻译，以及各节思维训练未作为题目收录（见 ledger rejected_items）。",
+    "资源 1 为 USTC 慕课页面（https://mooc.course.ustc.edu.cn/course/419670000002518.html，孙波），页面仅显示课程简介、编号、学分与课时，视频需登录，无可独立作答题目。"
+  ],
+  "files": {
+    "questions": "courses/FL1010/questions.jsonl",
+    "taxonomy": "courses/FL1010/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "8895a14cb26d2855286ef3e7298035c15452a37666fa8818196bc093fe806431",
+    "taxonomy": "0d9e8d1ccc7ca29a47204708cd50184f0cd00ca542406e5e442535ea3592684f"
+  }
+}

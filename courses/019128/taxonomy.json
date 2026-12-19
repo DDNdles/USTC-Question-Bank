@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "course_code": "019128",
+  "nodes": [
+    {
+      "id": "c019128.fluid-flow",
+      "parent_id": null,
+      "level": 1,
+      "name": "流体流动与输送机械",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019128.heat-transfer",
+      "parent_id": null,
+      "level": 1,
+      "name": "传热",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019128.mass-transfer",
+      "parent_id": null,
+      "level": 1,
+      "name": "传质过程与吸收",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019128.phase-equilibrium",
+      "parent_id": null,
+      "level": 1,
+      "name": "相平衡与相律",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019128.distillation",
+      "parent_id": null,
+      "level": 1,
+      "name": "精馏",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019128.reaction-engineering",
+      "parent_id": null,
+      "level": 1,
+      "name": "化学反应工程与反应器",
+      "chapter_ref": null
+    }
+  ]
+}

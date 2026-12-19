@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "code": "GEOP4013",
+  "name": "行星大气",
+  "name_en": "Planetary Atmospheres",
+  "department": "地球和空间科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学地球和空间科学学院专业选修课《行星大气》（GEOP4013，张全浩授课），内容涵盖太阳系天体、太阳辐射与行星大气、行星大气温度与温室效应、大气环流与天气系统、云的凝结与降水以及行星大气形成演化与宜居性。本题库收录 USTC 评课社区原帖（https://icourse.club/course/23637/）附件《2023秋季学期〈行星大气〉期末考试回忆版》中题面完整、可独立作答的 9 道题（原卷共 10 题，第2题与第7题(1)因回忆版未附卷首参数表无法独立估算而排除）；原卷未附解答，答案与解析由模型独立推导。",
+  "stats": {
+    "total": 9,
+    "quarantined": 0,
+    "taxonomy_nodes": 7,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 9
+    },
+    "by_type": {
+      "solve": 9
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 6,
+      "5": 0
+    },
+    "exam_years": [
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 9,
+      "rights": "third_party_exam",
+      "description": "2023 秋《行星大气》期末考试回忆版（USTC 评课社区原帖 https://icourse.club/course/23637/#review-79561 附件《2023秋季学期〈行星大气〉期末考试回忆版.pdf》，单页 10 题，原卷未附答案）。题面据回忆版逐题转写，答案与分步解析由模型独立给出。"
+    }
+  ],
+  "known_notes": [
+    "资源为单页文本层 PDF（121434 字节，SHA-256 9136edc21b771fd93e096bfb3a9cd8ca62b29751cc62e1e718ce743ede263dc9），题面据文字层转写，非扫描图直读。",
+    "资源为 2023 秋季学期《行星大气》期末考试回忆版，原卷未附答案，全部 9 题答案与解析由模型独立推导（answer.origin=ai）。",
+    "回忆版卷首仅说明原卷给出了八大行星与土卫六的半径、重力加速度、绝热温度递减率、表面大气压强、标高、表面温度、有效温度等数据，但未列出具体数值；因此依赖这些数据定量估算的第2题（估算土卫六大气总质量）与第7题(1)（估算金星对流层厚度）未录入，已登记于 ledger rejected_items（missing_value）。",
+    "第7题仅录入不依赖卷首参数的第(2)(3)小问，第(1)小问排除。",
+    "课程名片信息（课名、开课单位）对照 USTC 评课社区课程页（GEOP401301，开课单位：地球和空间科学学院）核对；官方课程目录 API 当前返回 401 未授权，未能进一步核对英文名与简介。"
+  ],
+  "files": {
+    "questions": "courses/GEOP4013/questions.jsonl",
+    "taxonomy": "courses/GEOP4013/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "d961deabef2f1561d2fef402460fd3409cde6ba0f386aa7d949bb32e2ff51efe",
+    "taxonomy": "7b2a217ce59e3247b51a693c44ee94a7f8d087a480ef481e5c67904848f1a01a"
+  }
+}

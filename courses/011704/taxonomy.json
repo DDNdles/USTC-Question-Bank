@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "course_code": "011704",
+  "nodes": [
+    {
+      "id": "ics",
+      "parent_id": null,
+      "level": 1,
+      "name": "计算机系统概论",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.abstraction",
+      "parent_id": "ics",
+      "level": 2,
+      "name": "计算系统的抽象层次",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.arith",
+      "parent_id": "ics",
+      "level": 2,
+      "name": "数据的表示与运算",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.arith.binary",
+      "parent_id": "ics.arith",
+      "level": 3,
+      "name": "二进制与补码表示",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.arith.float",
+      "parent_id": "ics.arith",
+      "level": 3,
+      "name": "IEEE 浮点数表示",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.arith.logic",
+      "parent_id": "ics.arith",
+      "level": 3,
+      "name": "逻辑运算与按位运算",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.ascii",
+      "parent_id": "ics",
+      "level": 2,
+      "name": "字符编码",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.fsm",
+      "parent_id": "ics",
+      "level": 2,
+      "name": "有限状态机",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.gates",
+      "parent_id": "ics",
+      "level": 2,
+      "name": "数字逻辑与门电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.gates.comb_logic",
+      "parent_id": "ics.gates",
+      "level": 3,
+      "name": "组合逻辑与电路实现",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.gates.completeness",
+      "parent_id": "ics.gates",
+      "level": 3,
+      "name": "逻辑完备性",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.gates.sequential",
+      "parent_id": "ics.gates",
+      "level": 3,
+      "name": "时序电路与触发器",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.gates.transistor",
+      "parent_id": "ics.gates",
+      "level": 3,
+      "name": "晶体管与 CMOS 电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.isa",
+      "parent_id": "ics",
+      "level": 2,
+      "name": "指令集体系结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.isa.encoding",
+      "parent_id": "ics.isa",
+      "level": 3,
+      "name": "指令编码与寻址",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.isa.instruction_cycle",
+      "parent_id": "ics.isa",
+      "level": 3,
+      "name": "指令周期与数据通路",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.isa.lc3_asm",
+      "parent_id": "ics.isa",
+      "level": 3,
+      "name": "LC-3 汇编语言",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.isa.lc3_program",
+      "parent_id": "ics.isa",
+      "level": 3,
+      "name": "LC-3 程序设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "ics.memory",
+      "parent_id": "ics",
+      "level": 2,
+      "name": "存储器组织",
+      "chapter_ref": null
+    }
+  ]
+}

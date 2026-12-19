@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "code": "011704",
+  "name": "计算机系统概论(H)",
+  "name_en": "Introduction to Computer Systems(H)",
+  "department": "计算机科学与技术系",
+  "category": "professional",
+  "description": "中国科学技术大学《计算机系统概论(H)》（课号 011704）结构化题库，收录 2023 期中试卷（11 题，扫描图直读）、Homework01（10 题）、公开作业仓库 Homework02–04 习题（30 题）、课程网站作业习题（22 题）及公开课程仓库《往年期中试题》试题（9 题），共 82 题，覆盖 IC 数字逻辑、数据表示、有限状态机、LC-3 指令集与程序设计、存储器组织等知识点；答案来源含参考解答（community）与模型独立推导（ai）。",
+  "stats": {
+    "total": 82,
+    "quarantined": 0,
+    "taxonomy_nodes": 19,
+    "by_origin": {
+      "official": 0,
+      "community": 38,
+      "ai": 44
+    },
+    "by_type": {
+      "proof": 3,
+      "solve": 79
+    },
+    "by_difficulty": {
+      "1": 15,
+      "2": 37,
+      "3": 29,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2020,
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "xh_exams",
+      "count": 11,
+      "rights": "third_party_exam",
+      "description": "2023 期中试卷（11 题，扫描图直读；source.url 指向 USTC 评课社区原帖）"
+    },
+    {
+      "id": "xh_homework",
+      "count": 40,
+      "rights": "third_party_notes",
+      "description": "guidongnan/ustc_ds_undergraduate_course 公开作业仓库：Homework01（10 题，含参考解答）及 Homework02–04 习题（30 题）"
+    },
+    {
+      "id": "xh_study",
+      "count": 22,
+      "rights": "third_party_notes",
+      "description": "计算机系统概论课程网站（acsa.ustc.edu.cn/ics）Homework 1–3 作业 PDF（22 题，模型独立求解）"
+    },
+    {
+      "id": "xh_projects",
+      "count": 9,
+      "rights": "third_party_notes",
+      "description": "Kobe972/ustc_course_plus 课程仓库《往年期中试题.docx》中 9 道可独立作答的试题（A2、A3、A5、A6、B1、B2(i)、B2(ii)、B3、B4），原卷无参考答案，模型独立推导"
+    }
+  ],
+  "known_notes": [
+    "批次 xh_exams（资源 0，计算机系统概论 2023 期中试卷）为扫描图直读，已自查，待人工复查；相关题目 quality.confidence=0.75，quality.note 标注“扫描图直读，待复查”，quarantined=false。其中 B4-2 题已附扫描电路图裁切件并据此核对为 4 位异步行波二进制计数器。",
+    "资源 6 中《往年期中试题.docx》未标注年份与学期，source.year、source.term、source.exam_kind 均保持 null；该文件 A1 操作数位宽不一致（x90A 与 x2018）、A4 题干缺失、A7 题干数值矛盾、A8 缺少寄存器清单、C1/C2 依赖讲义框图、D1 表格固定位与目标地址算出的偏移不一致、D2 依赖 D1，均未录入。",
+    "资源 4（期末复习课件）、资源 5（2020 秋授课 PPT）、资源 6 中实验任务说明、资源 7（作业提交/课后题答案/展示课件）与资源 8（2023 秋实验代码仓库）无完整可独立作答题目；资源 7 的 HW02 题干与已录入资源 2 重复，均未录题。"
+  ],
+  "files": {
+    "questions": "courses/011704/questions.jsonl",
+    "taxonomy": "courses/011704/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "9c176f465a239851627c8341d4fca1852822c6764749c2b5c0551b99af851a66",
+    "taxonomy": "3d043bbf474125b3bd9098999c397d3cc47f70fdaea38d4806b4e5097f42b9ec"
+  }
+}

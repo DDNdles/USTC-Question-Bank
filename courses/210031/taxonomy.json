@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210031",
+  "nodes": [
+    {
+      "id": "nsp",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络安全协议与密码学基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.crypto",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "密码学基础与分组密码工作模式",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.rsa",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "RSA 公钥密码体制",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.modpow",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "模幂运算与快速幂算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.auth",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "认证、数字签名与密钥协商",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.pki",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "PKI 与数字证书",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.attacks",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "网络安全威胁与攻击",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.ipsec",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "IPSec 与 AH/ESP",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.sa",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "安全关联（SA）与密钥管理",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.ssl",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "SSL/TLS 协议",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.pgp",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "PGP 电子邮件安全",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.set",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "SET 与双重数字签名",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.firewall",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "防火墙",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.nat",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "NAT、NAPT 与 NAT-PT",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.netfilter",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "Linux netfilter 与 iptables",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.dnssec",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "DNSSEC",
+      "chapter_ref": null
+    },
+    {
+      "id": "nsp.wlan",
+      "parent_id": "nsp",
+      "level": 2,
+      "name": "WLAN 安全",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "course_code": "MATH2501",
+  "nodes": [
+    {
+      "id": "cmath2501.complex",
+      "parent_id": null,
+      "level": 1,
+      "name": "复数运算与复平面",
+      "chapter_ref": null
+    },
+    {
+      "id": "cmath2501.elementary",
+      "parent_id": null,
+      "level": 1,
+      "name": "初等复函数与多值性",
+      "chapter_ref": null
+    },
+    {
+      "id": "cmath2501.analytic",
+      "parent_id": null,
+      "level": 1,
+      "name": "解析函数与柯西-黎曼方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "cmath2501.continuity",
+      "parent_id": null,
+      "level": 1,
+      "name": "连续函数与最大模原理",
+      "chapter_ref": null
+    },
+    {
+      "id": "cmath2501.series",
+      "parent_id": null,
+      "level": 1,
+      "name": "幂级数与泰勒展开",
+      "chapter_ref": null
+    },
+    {
+      "id": "cmath2501.laurent",
+      "parent_id": null,
+      "level": 1,
+      "name": "洛朗展开与孤立奇点",
+      "chapter_ref": null
+    },
+    {
+      "id": "cmath2501.residue",
+      "parent_id": null,
+      "level": 1,
+      "name": "留数定理与围道积分",
+      "chapter_ref": null
+    },
+    {
+      "id": "cmath2501.jordan",
+      "parent_id": null,
+      "level": 1,
+      "name": "Jordan 引理与实积分计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "cmath2501.weierstrass",
+      "parent_id": null,
+      "level": 1,
+      "name": "Weierstrass 分解与无穷乘积",
+      "chapter_ref": null
+    },
+    {
+      "id": "cmath2501.laplace",
+      "parent_id": null,
+      "level": 1,
+      "name": "Laplace 变换及其应用",
+      "chapter_ref": null
+    },
+    {
+      "id": "cmath2501.curve",
+      "parent_id": null,
+      "level": 1,
+      "name": "复平面上的曲线与路径积分",
+      "chapter_ref": null
+    }
+  ]
+}

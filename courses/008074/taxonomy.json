@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "course_code": "008074",
+  "nodes": [
+    {
+      "id": "c008074.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "绪论与遗传学基本概念",
+      "chapter_ref": "简报第1-3题"
+    },
+    {
+      "id": "c008074.cytology",
+      "parent_id": null,
+      "level": 1,
+      "name": "遗传的细胞学基础（染色体与细胞分裂）",
+      "chapter_ref": "简报第3-6题；提纲第二章"
+    },
+    {
+      "id": "c008074.mendel",
+      "parent_id": null,
+      "level": 1,
+      "name": "孟德尔遗传与基因互作",
+      "chapter_ref": "简报第7-9、11、16-17题；提纲第三章"
+    },
+    {
+      "id": "c008074.linkage",
+      "parent_id": null,
+      "level": 1,
+      "name": "连锁遗传与染色体作图",
+      "chapter_ref": "简报第10、12-14题；提纲第四章"
+    },
+    {
+      "id": "c008074.sex",
+      "parent_id": null,
+      "level": 1,
+      "name": "性别决定与伴性遗传",
+      "chapter_ref": "简报第15题"
+    },
+    {
+      "id": "c008074.quant",
+      "parent_id": null,
+      "level": 1,
+      "name": "数量性状与数量遗传",
+      "chapter_ref": "简报第18-21题"
+    },
+    {
+      "id": "c008074.aberr",
+      "parent_id": null,
+      "level": 1,
+      "name": "染色体结构变异与数目变异",
+      "chapter_ref": "简报第22-25题；提纲第七章"
+    },
+    {
+      "id": "c008074.mutation",
+      "parent_id": null,
+      "level": 1,
+      "name": "基因突变与转座",
+      "chapter_ref": "简报第26-34题"
+    },
+    {
+      "id": "c008074.regulation",
+      "parent_id": null,
+      "level": 1,
+      "name": "基因表达与调控",
+      "chapter_ref": "简报第35、40-41、43-45题"
+    },
+    {
+      "id": "c008074.geneng",
+      "parent_id": null,
+      "level": 1,
+      "name": "基因工程与基因组学",
+      "chapter_ref": "简报第36-39、42、48题"
+    },
+    {
+      "id": "c008074.popgen",
+      "parent_id": null,
+      "level": 1,
+      "name": "群体遗传与进化",
+      "chapter_ref": "简报第46-47、49-50题"
+    }
+  ]
+}

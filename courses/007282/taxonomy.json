@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "course_code": "007282",
+  "nodes": [
+    {
+      "id": "c007282.basic",
+      "parent_id": null,
+      "level": 1,
+      "name": "空间探测仪器原理与方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007282.interference",
+      "parent_id": "c007282.basic",
+      "level": 2,
+      "name": "多束干涉与光程差",
+      "chapter_ref": "第1题"
+    }
+  ]
+}

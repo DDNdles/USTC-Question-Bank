@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "course_code": "017164",
+  "nodes": [
+    {
+      "id": "c017164.basic",
+      "parent_id": null,
+      "level": 1,
+      "name": "时间序列基本概念与平稳性",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017164.smoothing",
+      "parent_id": null,
+      "level": 1,
+      "name": "移动平均与指数平滑",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017164.testing",
+      "parent_id": null,
+      "level": 1,
+      "name": "平稳性检验与模型识别",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017164.ar",
+      "parent_id": null,
+      "level": 1,
+      "name": "自回归模型 AR",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017164.ma-arma",
+      "parent_id": null,
+      "level": 1,
+      "name": "MA 与 ARMA 模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017164.arima",
+      "parent_id": null,
+      "level": 1,
+      "name": "ARIMA 与季节模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017164.prediction",
+      "parent_id": null,
+      "level": 1,
+      "name": "最佳线性预测与预测误差",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017164.spectral",
+      "parent_id": null,
+      "level": 1,
+      "name": "谱密度与谱分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "c017164.garch",
+      "parent_id": null,
+      "level": 1,
+      "name": "条件异方差与 GARCH 模型",
+      "chapter_ref": null
+    }
+  ]
+}

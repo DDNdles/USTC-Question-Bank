@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "course_code": "GEOP4013",
+  "nodes": [
+    {
+      "id": "cgeop4013.solar-system",
+      "parent_id": null,
+      "level": 1,
+      "name": "太阳系天体与行星分类",
+      "chapter_ref": "第一章 太阳系中的天体"
+    },
+    {
+      "id": "cgeop4013.radiation",
+      "parent_id": null,
+      "level": 1,
+      "name": "太阳辐射与行星大气",
+      "chapter_ref": "第二章 太阳辐射与行星大气"
+    },
+    {
+      "id": "cgeop4013.temperature",
+      "parent_id": null,
+      "level": 1,
+      "name": "行星大气温度、温室效应与分层",
+      "chapter_ref": "第三章 行星大气的温度"
+    },
+    {
+      "id": "cgeop4013.circulation",
+      "parent_id": null,
+      "level": 1,
+      "name": "大气环流、风系与天气系统",
+      "chapter_ref": "第四章 行星大气中的环流"
+    },
+    {
+      "id": "cgeop4013.clouds",
+      "parent_id": null,
+      "level": 1,
+      "name": "云的凝结与降水",
+      "chapter_ref": "第五章 行星大气的凝结与云"
+    },
+    {
+      "id": "cgeop4013.evolution",
+      "parent_id": null,
+      "level": 1,
+      "name": "行星大气的形成、演化与逃逸",
+      "chapter_ref": "第六章 行星大气的形成与演化"
+    },
+    {
+      "id": "cgeop4013.habitability",
+      "parent_id": null,
+      "level": 1,
+      "name": "宜居性与地外生命探索",
+      "chapter_ref": "课程综合（第六、四章延伸）"
+    }
+  ]
+}

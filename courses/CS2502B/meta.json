@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "CS2502B",
+  "name": "数据结构B",
+  "name_en": "Data Structure B",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "数据结构B（CS2502B）课程题库。题目来源于教师课程网站 http://staff.ustc.edu.cn/~ypb/ 公开的数据结构B作业习题 PDF（《数据结构》习题集 hw_ds_v2.pdf 与分章习题 n_hwchap2~9.pdf），为教材/作业习题，无官方答案，全部答案与分步解析为独立推导；依赖原图的题目已按原图重绘配图后入库，串操作语义未定义的题目未录入，与既有课程 210070 同题的习题不重复录入。",
+  "stats": {
+    "total": 68,
+    "quarantined": 0,
+    "taxonomy_nodes": 8,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 68
+    },
+    "by_type": {
+      "solve": 68
+    },
+    "by_difficulty": {
+      "1": 12,
+      "2": 39,
+      "3": 17,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 68,
+      "rights": "third_party_textbook",
+      "description": "教师课程网站 http://staff.ustc.edu.cn/~ypb/ 公开的《数据结构》习题集 hw_ds_v2.pdf 与数据结构B分章习题 n_hwchap2~9.pdf；页面未声明再分发许可，仅作结构化转录与独立解析。"
+    }
+  ],
+  "known_notes": [
+    "题目转录自教师课程网站公开作业 PDF，非考试真题；原始 PDF 无答案，所有题目答案均为独立推导并复核（answer.origin=ai）。",
+    "图 6.1、图 6.16、图 6.17、图 6.23、图 6-3、图题 7.2/7.3/7.5 等依赖原图的题目已配重绘 SVG 入库（assets/），配图按原 PDF 图题核对；引用未给出教材公式及串操作语义未定义的题目未录入。",
+    "与既有课程 210070 同题重复的习题（含 hw_ds_v2 与分章习题重复题）已核对并逐条登记为 duplicate，不重复录入。",
+    "书架另一资源 GitBook 资料簿条目（computing-guides-ustcguide-ds）仅为外部资料索引页，无题目，已跳过。"
+  ],
+  "files": {
+    "questions": "courses/CS2502B/questions.jsonl",
+    "taxonomy": "courses/CS2502B/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "d5fab91f5c407f97d179b568e867aa6d793e77aeaa0d91cef338beff5f634208",
+    "taxonomy": "5ee5d37059280ab1216a94dc89047d1622b2c1ccecf6261e09ccc0c6369d14ff"
+  }
+}

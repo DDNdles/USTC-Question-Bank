@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-label="倾角为 θ 的山坡、相对山坡仰角为 α 的大炮与落点 (x1, y1)">
+  <rect x="0" y="0" width="640" height="420" fill="#ffffff"/>
+  <g fill="none" stroke="#111111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- axes -->
+    <line x1="70" y1="350" x2="590" y2="350"/>
+    <polyline points="582,344 592,350 582,356"/>
+    <line x1="70" y1="350" x2="70" y2="34"/>
+    <polyline points="64,42 70,32 76,42"/>
+    <!-- incline -->
+    <line x1="70" y1="350" x2="560" y2="122"/>
+    <!-- angle theta arc: from x-axis to incline -->
+    <path d="M 125 350 A 55 55 0 0 0 119.8 326.8"/>
+    <!-- angle alpha arc: from incline to barrel -->
+    <path d="M 108.1 332.3 A 42 42 0 0 0 99.7 320.3"/>
+  </g>
+  <!-- cannon barrel -->
+  <line x1="70" y1="350" x2="125.2" y2="294.8" stroke="#111111" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="70" cy="350" r="6.5" fill="#ffffff" stroke="#111111" stroke-width="1.8"/>
+  <!-- trajectory -->
+  <path d="M 70 350 Q 270 150 470 163.5" fill="none" stroke="#1a4f9c" stroke-width="2.4"/>
+  <circle cx="470" cy="163.5" r="4.5" fill="#1a4f9c"/>
+  <g font-family="Cambria Math, Times New Roman, serif" font-size="18" fill="#111111">
+    <text x="57" y="376" font-style="italic">O</text>
+    <text x="598" y="356" font-style="italic">x</text>
+    <text x="60" y="26" font-style="italic">y</text>
+    <text x="130" y="342" font-style="italic">θ</text>
+    <text x="112" y="314" font-style="italic">α</text>
+    <text x="132" y="290" font-style="italic">v<tspan dy="4" font-size="13">0</tspan></text>
+    <text x="484" y="160" font-style="italic">(x<tspan dy="4" font-size="13">1</tspan><tspan dy="-4">, y</tspan><tspan dy="4" font-size="13">1</tspan><tspan dy="-4">)</tspan></text>
+  </g>
+</svg>

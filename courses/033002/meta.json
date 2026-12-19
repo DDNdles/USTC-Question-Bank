@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "code": "033002",
+  "name": "信息论B",
+  "name_en": "Elements of Information Theory B",
+  "department": "网络空间安全学院",
+  "category": "professional",
+  "description": "中国科学技术大学《信息论B》（033002，网络空间安全学院）结构化题库：收录高源编《信息论学习指导》（仓库文件名为 信息论B讲义.pdf，ly382965/USTC_learning_materials 公开）末章“自主测试试卷”全部题目（15 题，附原书书面解析）与《信息论复习宝典（第二版）》“模拟试卷”全部题目（14 题，无参考答案、由模型独立求解并验算），共 29 题；涵盖熵与互信息不等式、Kraft 不等式与 Huffman/Shannon 编码、离散与连续信道容量、马尔可夫链熵率、微分熵与联合高斯分布、率失真函数与反注水法等知识点。",
+  "stats": {
+    "total": 29,
+    "quarantined": 0,
+    "taxonomy_nodes": 20,
+    "by_origin": {
+      "official": 0,
+      "community": 15,
+      "ai": 14
+    },
+    "by_type": {
+      "blank": 8,
+      "multi": 3,
+      "proof": 7,
+      "solve": 11
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 8,
+      "3": 13,
+      "4": 8,
+      "5": 0
+    },
+    "exam_years": [
+      2006
+    ]
+  },
+  "batches": [
+    {
+      "id": "xh_study",
+      "count": 29,
+      "rights": "third_party_notes",
+      "description": "ly382965/USTC_learning_materials 仓库 3SP Information Theory A 目录公开的《信息论B讲义.pdf》（实为高源编《信息论学习指导》，2024 年）末章自主测试试卷 15 题（答案取自原书解析，标记 community）与《信息论复习宝典（第二版）》模拟试卷 14 题（原书未附答案，标记 ai 并由模型独立推导验算）；共 29 题。"
+    }
+  ],
+  "known_notes": [
+    "xh_study：本批资源 0（2025 春季学期信息论课程群答疑汇总）、3（信息论答问录 2026 春定稿）、4（信息论学习指导 课程助教编写）为 USTC 评课社区需登录附件，当前会话无法取得，已在 ledger 标记 blocked_auth 待补下载核查；本批仅录入资源 1 中公开可读的 29 题。",
+    "shelf 资源 2（li-qi-lin/USTC-Course-Materials-Sharing 6-信息论）的作业解答明确标注“中国科学技术大学《信息论A》006125.01 班助教组”，属 006125《信息论A》课程资料，与 033002《信息论B》不同课号，未混入本题库。",
+    "《信息论B讲义.pdf》实为高源编《信息论学习指导》（2024 年），“自主测试试卷”第3(d)题原书解析将 3100 log2(1+1000/3100) 误算为 413 比特/秒，题库按公式重算为约 1250.4 比特/秒并在题目解析中注明。",
+    "《信息论复习宝典（第二版）》模拟试卷无参考答案，收录的 14 题全部由模型独立推导并验算（answer.origin=ai）；其中第 7 题 Z 形信道图与《信息论学习指导》第 5 题马尔可夫链图均从原 PDF 嵌入图像提取为 assets 图片。"
+  ],
+  "files": {
+    "questions": "courses/033002/questions.jsonl",
+    "taxonomy": "courses/033002/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "0a8f0c0b2ca4bf603c3798823b81ff0f14f55c42d5ca868c69ed8c17cb4bf675",
+    "taxonomy": "25c6ee668ed8c8285f6b535503555ae39a917377e4f7ac29773c7845e3c1d313"
+  }
+}

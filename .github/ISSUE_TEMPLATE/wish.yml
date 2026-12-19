@@ -1,0 +1,18 @@
+name: 许愿补题
+description: 许愿新增一门课程题库（可从课程许愿清单选择）
+title: "[许愿] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: course
+    attributes:
+      label: 课号与课程名
+      description: 如 001362 小波分析；可先查看 docs/course-wishlist/README.md 中的书架候选课程。
+      placeholder: 001362 小波分析
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 补充说明（可选）
+      description: 你熟悉的年份、老师、来源或希望优先处理的材料。

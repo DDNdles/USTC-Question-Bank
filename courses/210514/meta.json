@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "code": "210514",
+  "name": "数据库基础",
+  "name_en": "Fundamentals of Database Systems",
+  "department": "网络空间安全学院",
+  "category": "professional",
+  "description": "中国科学技术大学《数据库基础》（课号 210514）结构化题库，收录袁平波《数据库基础：分章作业与 SQL 实验》中的第一至六章作业（31 题）和 SQL 实验二至实验四（9 题），共 40 题，覆盖数据库系统概述、关系数据库、SQL 语言、关系数据库设计理论、数据库保护、数据库设计 6 个一级知识点及 24 个二级知识点；其中 5 题参考答案核对自公开课程笔记（origin=community），35 题由模型独立求解（origin=ai）。",
+  "stats": {
+    "total": 40,
+    "quarantined": 0,
+    "taxonomy_nodes": 30,
+    "by_origin": {
+      "official": 0,
+      "community": 5,
+      "ai": 35
+    },
+    "by_type": {
+      "solve": 40
+    },
+    "by_difficulty": {
+      "1": 12,
+      "2": 14,
+      "3": 12,
+      "4": 2,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_homework",
+      "count": 40,
+      "rights": "third_party_notes",
+      "description": "袁平波《数据库基础：分章作业与 SQL 实验》：dbhomework.pdf 第一至六章作业 31 题，dbs2022.pdf 实验二至实验四（查询、建表、插入删除更新与存储过程）9 题，共 40 题"
+    }
+  ],
+  "known_notes": [
+    "资源 1 公开课程笔记站点第 4 章末尾 5 道习题与资源 0 第四章第 1-5 题重复，仅用于这 5 题的社区参考答案核对，不重复录题；资源 2 的 6 份分章课件与资源 3 的课程讲义/复习文档均无完整可独立作答题目，未录题。",
+    "实验二样例表按 pubs 标准结构（authors、titles、publishers、sales、stores、employee、titleauthor）作答；实验三、实验四以 T01/S01/ST01/IT01/VT01/PB01 为例，实际执行时 ** 应替换为学号。"
+  ],
+  "files": {
+    "questions": "courses/210514/questions.jsonl",
+    "taxonomy": "courses/210514/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "930da8d1ca2b4c683abf69c6b99eaedb4a5992091791c9b6239e0c1018603f81",
+    "taxonomy": "765f50e02ce8d7d277169463255d2a4a01e42cfb7f69fc71186d4da53c1b8e37"
+  }
+}

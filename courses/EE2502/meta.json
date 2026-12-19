@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "code": "EE2502",
+  "name": "数字电路",
+  "name_en": "数字电路",
+  "department": "近代物理系",
+  "category": "professional",
+  "description": "中国科学技术大学物理学院近代物理系本科专业基础课《数字电路》（EE2502，武杰/曹平授课）。本题库本轮切片处理书架 5 条资源：录入《数字电路 习题课重点题目与小测解答》中的 7 道课堂小测题，以及《电子技术基础 数字部分（第7版）学习辅导与习题解答》第 1 章数制与代码的 8 道习题，共 15 题；试卷合集资源因与既有课程 210050《数字逻辑电路》已收录期末试卷同卷同题重复而整资源跳过，另有缺图回忆版与课程纲要 2 条资源无题跳过。",
+  "stats": {
+    "total": 15,
+    "quarantined": 0,
+    "taxonomy_nodes": 9,
+    "by_origin": {
+      "official": 15,
+      "community": 0,
+      "ai": 0
+    },
+    "by_type": {
+      "solve": 15
+    },
+    "by_difficulty": {
+      "1": 5,
+      "2": 8,
+      "3": 2,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-homework",
+      "count": 7,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区原帖附件《习题课(重点题目及小测解答).pdf》：课程助教整理的重点习题讲解与 7 次课堂小测题目及解答，录入其中 7 道小测题；第 4 题电路图取自原 PDF 第 17 页。"
+    },
+    {
+      "id": "xhs2-study",
+      "count": 8,
+      "rights": "third_party_textbook",
+      "description": "USTC 评课社区原帖附件《电子技术基础学习辅导与习题解答 数字部分【罗杰、秦臻】高等教育出版社.pdf》（350 页）：节选第 1 章数制与代码的 8 道完整计算题，答案取自正式出版教材辅导书的书中习题解答（official）并独立验算。"
+    }
+  ],
+  "known_notes": [
+    "本轮 EE2502 书架资源 0（数字电路 2025 期末回忆版）仅有文字回忆且 TTL 题所引电路图缺失，按缺图/考点提示未录；资源 4（数字电路课程纲要）为 16 页知识纲要无题目，均登记 skipped。",
+    "资源 1《数字逻辑电路》历年考试试卷合集（16-17、17-18、19-20、20-21、20-21answer、21-22）与既有课程 210050《数字逻辑电路》dl1_exams 批次已收录的期末试卷同卷同题重复；初轮录入的 19 题已全部删除并在 ledger 逐题登记 duplicate，整资源置 skipped，避免跨课程双录。",
+    "资源 2《习题课重点题目及小测解答》为文字层 PDF 课件，录入 7 道课堂小测题；其中第 4 题（学生卡学号读出电路）题图取自原 PDF 第 17 页并裁切为 assets/ee2502-xhs2-fa79debebb4a4bfa-04-fig-1.png 供独立作答。",
+    "资源 3 的 350 页教材辅导书仅节选第 1 章 8 道题（1.2.2、1.2.3、1.2.6、1.3.1、1.3.4、1.4.1、1.4.2、1.4.3），避免整本教材原文搬运；正式出版辅导书的印行解答按 official 登记，source.rights 为 third_party_textbook。",
+    "官方课程目录 API 本次请求返回 401，课程名采用书架 name=数字电路，开课单位据评课社区课程页显示为近代物理系，category 依书架 kind=professional。"
+  ],
+  "files": {
+    "questions": "courses/EE2502/questions.jsonl",
+    "taxonomy": "courses/EE2502/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "b5c64841cbba3c50a133119e6df0a938b288d305b0d50db261a462364f3e67a3",
+    "taxonomy": "9245a27bbf397190d08807dfe1ffae10ae98283d16a83e41b5eeaac0686e67f3"
+  }
+}

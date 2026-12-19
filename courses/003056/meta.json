@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "code": "003056",
+  "name": "物理化学B",
+  "name_en": "Physical Chemistry B",
+  "department": "化学物理系",
+  "category": "professional",
+  "description": "物理化学B 课程题库，来源于 USTC 评课社区共享的课堂小测（扫描照片，含手写/标注答案）和学习资料（化学势、相图知识整理与表面化学胶体讲义，含笔记例题、教材习题与考试题解答），所有题目均经独立复核。",
+  "stats": {
+    "total": 64,
+    "quarantined": 0,
+    "taxonomy_nodes": 8,
+    "by_origin": {
+      "official": 0,
+      "community": 61,
+      "ai": 3
+    },
+    "by_type": {
+      "proof": 1,
+      "single": 34,
+      "solve": 29
+    },
+    "by_difficulty": {
+      "1": 2,
+      "2": 30,
+      "3": 25,
+      "4": 7,
+      "5": 0
+    },
+    "exam_years": [
+      2022
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-homework",
+      "count": 43,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区《物理化学B：作业与习题》4 个小测附件（扫描照片，含手写或红色标注答案）；版权归原课程教师/上传者，见 NOTICE.md。"
+    },
+    {
+      "id": "xhs2-study",
+      "count": 21,
+      "rights": "third_party_textbook",
+      "description": "USTC 评课社区《物理化学B：学习资料》3 个附件（化学势/相图知识整理笔记、表面化学与胶体讲义及教材习题解答）；以教材习题与例题附解答为主（source.rights=third_party_textbook），另含知识整理笔记例题（source.rights=third_party_notes）；版权归原作者，见 NOTICE.md。"
+    }
+  ],
+  "known_notes": [
+    "第一至第四次小测均为照片/扫描图直读录入，已由 AI 自查，待人工复查；对应题目 quality.confidence 设为 0.75，quality.note 标注“扫描图直读，待复查”。",
+    "表面化学与胶体讲义中的作业/教材习题与例题为嵌入截图直读，共 18 题（-04 至 -21，源文件第 11–20 页），已自查，待人工复查；对应题目 quality.confidence 设为 0.7–0.8，quality.note 统一标注“扫描图直读，待复查”。",
+    "第一次小测文档标题为“物化B第一次小测20220329”，据此记录年份 2022、学期春；其余小测年份未标注，记为 null。",
+    "小测照片存在裁切：第一次小测第1、4、9题及计算题3、第二次小测第10题及计算题2、第四次小测第7、9题未录入，逐条登记于 ledger 的 rejected_items。",
+    "部分计算题手写/讲义解答存在算术或取值瑕疵，已在各题 solution 与 answer.origin_detail 中说明并给出独立复核结果。",
+    "复核修复轮（author-003056-3）按原书第19–20页重录 14.13/14.15/14.16/14.19，订正 14.6 金密度为 1.93×10⁴ kg·m⁻³、13.14 题干温度与推导，并补全 14.18 设问与胶粒带电结论。",
+    "复核修复轮（author-003056-4）订正第二次小测计算题第1题第(3)问：改用拉乌尔基准活度计算混合吉布斯自由能，得 −1.17 kJ·mol⁻¹（更正原误用理想混合公式所得 −1.72 kJ·mol⁻¹）；重写第三次小测选择题第9题解析，明确 D 电池总反应为 AgCl(s)→Ag⁺+Cl⁻、E°cell=−0.577 V、K°=Ksp°≈1.8×10⁻¹⁰。"
+  ],
+  "files": {
+    "questions": "courses/003056/questions.jsonl",
+    "taxonomy": "courses/003056/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "efc7eef50089aae0be716e90d94c94462613047e046298501c936184d24cc501",
+    "taxonomy": "ace9cbd26970158e88b3f26e1998dfea659652bf973e802f304b4ce8ddcef546"
+  }
+}

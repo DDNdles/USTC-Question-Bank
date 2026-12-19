@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "course_code": "BIO3701",
+  "nodes": [
+    {
+      "id": "cbio3701.parallelism",
+      "parent_id": null,
+      "level": 1,
+      "name": "并列结构与平行表达（parallel form）",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio3701.word-choice",
+      "parent_id": null,
+      "level": 1,
+      "name": "词汇辨析与固定搭配",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio3701.sentence-style",
+      "parent_id": null,
+      "level": 1,
+      "name": "句子表达规范（视角、一致性与修饰语）",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio3701.sections-content",
+      "parent_id": null,
+      "level": 1,
+      "name": "论文各部分的功能与内容（Results/Discussion）",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio3701.abbreviations",
+      "parent_id": null,
+      "level": 1,
+      "name": "英文缩写使用规范",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio3701.results-data",
+      "parent_id": null,
+      "level": 1,
+      "name": "Results 与 Data 的区别与结果表述",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio3701.figure-design",
+      "parent_id": null,
+      "level": 1,
+      "name": "科研图表的规范设计与审查（图注、坐标轴、面板布局与可读性）",
+      "chapter_ref": null
+    }
+  ]
+}

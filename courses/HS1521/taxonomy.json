@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "course_code": "HS1521",
+  "nodes": [
+    {
+      "id": "chs1521.cosmology",
+      "parent_id": null,
+      "level": 1,
+      "name": "宇宙图景与人类地位",
+      "chapter_ref": null
+    },
+    {
+      "id": "chs1521.galileo",
+      "parent_id": null,
+      "level": 1,
+      "name": "伽利略观测与哥白尼学说",
+      "chapter_ref": null
+    },
+    {
+      "id": "chs1521.stellar",
+      "parent_id": null,
+      "level": 1,
+      "name": "恒星物理与光谱分类",
+      "chapter_ref": null
+    },
+    {
+      "id": "chs1521.planets",
+      "parent_id": null,
+      "level": 1,
+      "name": "行星研究与祝融星",
+      "chapter_ref": null
+    },
+    {
+      "id": "chs1521.calendar",
+      "parent_id": null,
+      "level": 1,
+      "name": "中国古代天文历法",
+      "chapter_ref": null
+    }
+  ]
+}

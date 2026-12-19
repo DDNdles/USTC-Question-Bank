@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "course_code": "011703",
+  "nodes": [
+    {
+      "id": "grammar.ll1",
+      "parent_id": null,
+      "level": 1,
+      "name": "文法设计与 LL(1)/LR(1) 分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "sdt.scheme",
+      "parent_id": null,
+      "level": 1,
+      "name": "语法制导翻译方案与属性文法",
+      "chapter_ref": null
+    },
+    {
+      "id": "types.expr",
+      "parent_id": null,
+      "level": 1,
+      "name": "类型表达式与声明类型",
+      "chapter_ref": null
+    },
+    {
+      "id": "types.check",
+      "parent_id": null,
+      "level": 1,
+      "name": "类型检查与函数指针兼容性",
+      "chapter_ref": null
+    },
+    {
+      "id": "types.unify",
+      "parent_id": null,
+      "level": 1,
+      "name": "类型合一与最一般合一代换",
+      "chapter_ref": null
+    },
+    {
+      "id": "types.poly",
+      "parent_id": null,
+      "level": 1,
+      "name": "多态类型推导",
+      "chapter_ref": null
+    },
+    {
+      "id": "codegen.eval",
+      "parent_id": null,
+      "level": 1,
+      "name": "代码生成与表达式求值顺序",
+      "chapter_ref": null
+    },
+    {
+      "id": "dataflow.dom",
+      "parent_id": null,
+      "level": 1,
+      "name": "支配关系与控制流图分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "opt.loop",
+      "parent_id": null,
+      "level": 1,
+      "name": "循环优化与数据流分析",
+      "chapter_ref": null
+    }
+  ]
+}

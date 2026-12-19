@@ -1,0 +1,13 @@
+{
+ "seed": 20261220,
+ "frame": "all question items from 80 verified courses of this batch (predicted positives)",
+ "frame_courses": 80,
+ "frame_items": 2773,
+ "sample_size": 183,
+ "sampling": "uniform without replacement via Python random.Random(20261220).sample then shuffled",
+ "truth": {
+  "predicted_label": "positive",
+  "predicted_standard_source": "independent verifier pass + ledger verified"
+ },
+ "model_id_policy": "three blind voters must use three mutually distinct models, all distinct from author/verifier models"
+}

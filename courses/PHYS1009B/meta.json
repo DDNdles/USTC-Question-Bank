@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "code": "PHYS1009B",
+  "name": "大学物理-综合实验B",
+  "name_en": "College Physics – Comprehensive Experimentation B",
+  "department": "物理实验教学中心",
+  "category": "common",
+  "description": "本批收录《大学物理-综合实验B》来自 USTC 评课社区附件《二级大雾互助文档（v1.0）》中完整可独立作答的预习测试/出门测试题目，共 227 题，覆盖力学、电磁学与电路、光学及近代综合实验的原理、操作与数据处理。",
+  "stats": {
+    "total": 227,
+    "quarantined": 0,
+    "taxonomy_nodes": 24,
+    "by_origin": {
+      "official": 0,
+      "community": 217,
+      "ai": 10
+    },
+    "by_type": {
+      "single": 69,
+      "solve": 158
+    },
+    "by_difficulty": {
+      "1": 104,
+      "2": 120,
+      "3": 3,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_study",
+      "count": 227,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区课程 21901 点评附件《二级大雾互助文档（v1.0）》（学生整理的预习测试/出门测试题目与答案汇编，非官方）中的完整可独立作答题目"
+    }
+  ],
+  "known_notes": [
+    "xh_study：资源 0《二级大雾互助文档（v1.0）》（16 页，PDF 文字层抽取）为学生整理的预习/出门测试题目与答案汇编，非官方；已跳过依赖缺失配图、选项不全、重复或答案存疑的条目（含“标准答案暂缺”的双光栅出门测试及个别表述存疑题）。",
+    "资源 1–3 为课程简介、绪论课件、大雾实验不完全指北与实验参考报告，均为学习资料/实验报告，无完整可独立作答题目，未录题。"
+  ],
+  "files": {
+    "questions": "courses/PHYS1009B/questions.jsonl",
+    "taxonomy": "courses/PHYS1009B/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "2d7bcc1fd492d648e9f55655bec6112cfdc4b373f0732e976ba612b57c3b15cc",
+    "taxonomy": "d0e2bab744dc74ee0aa90eef01a7583d20a2eee535a101c06502b489bd61dd11"
+  }
+}

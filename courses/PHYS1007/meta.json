@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "PHYS1007",
+  "name": "大学物理II",
+  "name_en": "College Physics II",
+  "department": "物理学院",
+  "category": "common",
+  "description": "中国科学技术大学公共基础课《大学物理II》（PHYS1007，涂涛授课班课程评课社区记录）。本题库收录 USTC 评课社区原帖附件《物理笔记.pdf》（12 页扫描手写复习笔记，覆盖狭义相对论与量子物理基础）中题面完整、可独立作答的 4 道例题：相对论速度变换、由德布罗意关系推导玻尔角动量量子化条件、一维无限深势阱波函数归一化、一维盒子中叠加态的含时演化与测量概率。",
+  "stats": {
+    "total": 4,
+    "quarantined": 0,
+    "taxonomy_nodes": 7,
+    "by_origin": {
+      "official": 0,
+      "community": 3,
+      "ai": 1
+    },
+    "by_type": {
+      "proof": 1,
+      "solve": 3
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 3,
+      "3": 0,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 4,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区《大学物理II（涂涛）》课程页面 https://icourse.club/course/21417/#review-105265 附件《物理笔记.pdf》（https://icourse.club/uploads/files/6ee7a8de4581fbf06bed91942181641dd5a74067.pdf，12 页扫描手写笔记）。本批选录其中题面完整的 4 道例题；其余残题与纯知识点页在 ledger 中逐条登记排除。"
+    }
+  ],
+  "known_notes": [
+    "本批次为扫描图直读，已自查，待人工复查：附件《物理笔记.pdf》为 12 页手写扫描件（无文字层），已逐页渲染并放大核对题干与公式；对应题目质量置信度取 0.75，注明“扫描图直读，待复查”。",
+    "第9页一维盒子例题的原手写笔记第(3)问只写“1/2”，未计两本征态叠加的交叉干涉项；本题解析按完整含时叠加重新推导，给出 P_右(t)=1/2-(16/(15π))cos(3π²ℏt/(2ma²))，answer.origin 标为 ai。",
+    "第6页“10W 灯泡，1s 发射的光子数”例缺发射光波长，第6页“电子经电压加速射向Ni单晶”例关键数值（加速电压/衍射角）字迹模糊且与所列答案 0.91 Å 不自洽，第1页例2 题干文字不全，均未录入。"
+  ],
+  "files": {
+    "questions": "courses/PHYS1007/questions.jsonl",
+    "taxonomy": "courses/PHYS1007/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "e086ad39403d61c42b885b7cdc0b262218d66c58d2deeef4cbff4b7185eabe26",
+    "taxonomy": "c3ed7e9b098217c194b9697172f4b30b83cf4b4c29ad577bda0417f91bf69613"
+  }
+}

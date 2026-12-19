@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "course_code": "CS2003",
+  "nodes": [
+    {
+      "id": "cs2003.basic",
+      "parent_id": null,
+      "level": 1,
+      "name": "C 语言程序设计基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "cs2003.strings",
+      "parent_id": "cs2003.basic",
+      "level": 2,
+      "name": "字符串与字符指针",
+      "chapter_ref": null
+    },
+    {
+      "id": "cs2003.pointers",
+      "parent_id": "cs2003.basic",
+      "level": 2,
+      "name": "指针与二级指针",
+      "chapter_ref": null
+    },
+    {
+      "id": "cs2003.structs",
+      "parent_id": "cs2003.basic",
+      "level": 2,
+      "name": "结构体与自定义类型",
+      "chapter_ref": null
+    },
+    {
+      "id": "cs2003.memory",
+      "parent_id": null,
+      "level": 1,
+      "name": "动态内存管理",
+      "chapter_ref": null
+    },
+    {
+      "id": "cs2003.dynamic_memory",
+      "parent_id": "cs2003.memory",
+      "level": 2,
+      "name": "动态数组与内存释放",
+      "chapter_ref": null
+    },
+    {
+      "id": "cs2003.io",
+      "parent_id": null,
+      "level": 1,
+      "name": "文件操作与数据持久化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cs2003.files",
+      "parent_id": "cs2003.io",
+      "level": 2,
+      "name": "格式化文件读写",
+      "chapter_ref": null
+    },
+    {
+      "id": "cs2003.ds",
+      "parent_id": null,
+      "level": 1,
+      "name": "链表与缓存结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "cs2003.linked_list",
+      "parent_id": "cs2003.ds",
+      "level": 2,
+      "name": "链表操作",
+      "chapter_ref": null
+    },
+    {
+      "id": "cs2003.lru",
+      "parent_id": "cs2003.ds",
+      "level": 2,
+      "name": "LRU 缓存设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "cs2003.perf",
+      "parent_id": null,
+      "level": 1,
+      "name": "程序性能优化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cs2003.optimization",
+      "parent_id": "cs2003.perf",
+      "level": 2,
+      "name": "位运算与循环优化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cs2003.cache",
+      "parent_id": "cs2003.perf",
+      "level": 2,
+      "name": "缓存局部性与卷积优化",
+      "chapter_ref": null
+    }
+  ]
+}

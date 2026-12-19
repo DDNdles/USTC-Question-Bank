@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "008137",
+  "name": "药物化学",
+  "name_en": "Medicinal Chemistry",
+  "department": "生命科学学院",
+  "category": "professional",
+  "description": "药物化学（Medicinal Chemistry）课程，内容涵盖药物发现中的片段筛选与类药性、先导化合物优化与构效关系、BRAF 激酶抑制剂的靶点结合模式与药效团、I 相代谢与前药/软药设计以及药物结构核磁解析。题目取自授课教师阮科（Ke Ruan）公开课程页的 Problem set 5，包含威罗菲尼（vemurafenib）相关的 12 道综合题；官方答案未随题提供，答案与解析由独立推导完成。",
+  "stats": {
+    "total": 12,
+    "quarantined": 0,
+    "taxonomy_nodes": 5,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 12
+    },
+    "by_type": {
+      "solve": 12
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 1,
+      "3": 5,
+      "4": 4,
+      "5": 2
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 12,
+      "rights": "third_party_notes",
+      "description": "来源为阮科（Ke Ruan）教师课程页 http://bionmr.ustc.edu.cn/courses/ 的 Problem set 5（problemset5.doc）；页面未声明再分发许可，按仓库结构化题库规范独立转写题目与解答，页图仅作题目配图本地化，不收录原始课件/文档文件。"
+    }
+  ],
+  "known_notes": [
+    "题目来自教师公开课程页 Problem set 5（problemset5.doc），原文档内嵌的化合物结构/结合模式图已渲染为题目配图；文档页脚含“2016--2017学年第 1 学期”字样，但课程页当前标注 2026 Fall 截止日期，年份按未知（null）处理。",
+    "Problem set 5 的 12 道小题全部录入；教师页其余分章 PPT、Problem set 1–4（文献调研/软件操作/开放研究作业，非固定题面题目）及 Further reading PDF 未录题，已在 ledger rejected_items 中逐项登记。",
+    "答案均无官方标准答案，由 AI 依据药物化学与结构生物学知识独立推导；第 5/10/11/12 题为预估或开放设计题，已在 quality.note 中标注，供后续人工复核。",
+    "官方课程目录 API 返回 401，未能核对；课程中文名/英文名取自书架课程 JSON 与教师页标题，开课学院参考本校 008 开头生命科学学院课程元数据填写。",
+    "复核修复（verifier-008137-1 第1轮）：第3题答案/解析/步骤限定为第3题图实际标注残基（Cys532、Gln530、Phe583、Thr529、Ile527、Leu505、Leu514、Ala481、Trp531），并注明 Lys483/Gly596/Ile463 仅见第9题威罗菲尼结合模式图/文献结构；第4题 HBA 按 Lipinski 定义改为 N+O 总数 6（仍 ≤10），给药方案改为标准 960 mg 每日两次（240 mg 为片剂规格）；第10题示例设计结构化学名修正为 N-{3-[2-氟-5-(4-氟苯基)-1H-吡咯并[2,3-b]吡啶-3-羰基]-2,4-二氟苯基}-3-羟基丙烷-1-磺酰胺。",
+    "复核修复（verifier-008137-2 第2轮，author-008137-5）：第9题威罗菲尼结合模式图未标注 Leu505，删除第9题答案/解析/步骤中的 Leu505，丙基疏水口袋改为图内标注的 Leu514/Thr529/Ile527；同类扫描同步修正第10、12题中沿用 Leu505 的表述为 Leu514/Thr529/Ile527（第3题 PLX4720 图确标注 Leu505，保持不变）。"
+  ],
+  "files": {
+    "questions": "courses/008137/questions.jsonl",
+    "taxonomy": "courses/008137/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "ae595337bb3992422f41866bd91defebaef650708964935643c969503318041d",
+    "taxonomy": "09ec2dfb8b89b3dcf9f2cd814f959a35dfa1b4a3182b66878199d94fc119cfd3"
+  }
+}

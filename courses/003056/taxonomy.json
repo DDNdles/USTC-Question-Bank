@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "003056",
+  "nodes": [
+    {
+      "id": "c003056.thermo1",
+      "parent_id": null,
+      "level": 1,
+      "name": "热力学第一定律与热化学",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003056.thermo2",
+      "parent_id": null,
+      "level": 1,
+      "name": "热力学第二定律与热力学函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003056.multicomponent",
+      "parent_id": null,
+      "level": 1,
+      "name": "多组分系统热力学与化学势",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003056.phase",
+      "parent_id": null,
+      "level": 1,
+      "name": "相平衡与相图",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003056.electrochem",
+      "parent_id": null,
+      "level": 1,
+      "name": "电化学",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003056.kinetics",
+      "parent_id": null,
+      "level": 1,
+      "name": "化学动力学",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003056.surface",
+      "parent_id": null,
+      "level": 1,
+      "name": "表面化学",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003056.colloid",
+      "parent_id": null,
+      "level": 1,
+      "name": "胶体化学",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "course_code": "219001",
+  "nodes": [
+    {
+      "id": "qp.basics",
+      "parent_id": null,
+      "level": 1,
+      "name": "量子力学基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.basics.postulates",
+      "parent_id": "qp.basics",
+      "level": 2,
+      "name": "量子态、叠加原理与测量",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.basics.operators",
+      "parent_id": "qp.basics",
+      "level": 2,
+      "name": "算符、对易关系与不确定度",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.basics.evolution",
+      "parent_id": "qp.basics",
+      "level": 2,
+      "name": "薛定谔方程与时间演化",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.basics.relcorr",
+      "parent_id": "qp.basics",
+      "level": 2,
+      "name": "相对论修正",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.wave1d",
+      "parent_id": null,
+      "level": 1,
+      "name": "一维势场与散射",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.wave1d.well",
+      "parent_id": "qp.wave1d",
+      "level": 2,
+      "name": "一维无限深势阱",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.wave1d.oscillator",
+      "parent_id": "qp.wave1d",
+      "level": 2,
+      "name": "谐振子与升降算符",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.wave1d.scatter",
+      "parent_id": "qp.wave1d",
+      "level": 2,
+      "name": "势垒、势阱与隧穿",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.angular",
+      "parent_id": null,
+      "level": 1,
+      "name": "自旋与原子结构",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.angular.spin",
+      "parent_id": "qp.angular",
+      "level": 2,
+      "name": "自旋与 Pauli 矩阵",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.angular.atom",
+      "parent_id": "qp.angular",
+      "level": 2,
+      "name": "氢原子与轨道角动量",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.perturb",
+      "parent_id": null,
+      "level": 1,
+      "name": "微扰论",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.perturb.static",
+      "parent_id": "qp.perturb",
+      "level": 2,
+      "name": "定态与简并微扰",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.perturb.time",
+      "parent_id": "qp.perturb",
+      "level": 2,
+      "name": "含时微扰与突变近似",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.many",
+      "parent_id": null,
+      "level": 1,
+      "name": "多粒子体系与密度矩阵",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.many.identical",
+      "parent_id": "qp.many",
+      "level": 2,
+      "name": "全同粒子与多体波函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.many.density",
+      "parent_id": "qp.many",
+      "level": 2,
+      "name": "密度算符",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.solid",
+      "parent_id": null,
+      "level": 1,
+      "name": "固体物理基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.solid.lattice",
+      "parent_id": "qp.solid",
+      "level": 2,
+      "name": "晶格、倒格子与布里渊区",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.solid.band",
+      "parent_id": "qp.solid",
+      "level": 2,
+      "name": "能带、Bloch 定理与导电性",
+      "chapter_ref": null
+    },
+    {
+      "id": "qp.solid.dos",
+      "parent_id": "qp.solid",
+      "level": 2,
+      "name": "态密度与色散关系",
+      "chapter_ref": null
+    }
+  ]
+}

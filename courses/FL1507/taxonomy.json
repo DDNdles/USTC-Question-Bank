@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "course_code": "FL1507",
+  "nodes": [
+    {
+      "id": "cfl1507.verb-forms",
+      "parent_id": null,
+      "level": 1,
+      "name": "不规则动词变位（过去时与第二分词）",
+      "chapter_ref": "德语练习 1 动词不规则变化表"
+    },
+    {
+      "id": "cfl1507.clauses",
+      "parent_id": null,
+      "level": 1,
+      "name": "从句连词与句法填空",
+      "chapter_ref": "德语练习 2 从句连词填空"
+    },
+    {
+      "id": "cfl1507.translation",
+      "parent_id": null,
+      "level": 1,
+      "name": "德汉互译（句型翻译）",
+      "chapter_ref": "德语练习 3 翻译练习"
+    }
+  ]
+}

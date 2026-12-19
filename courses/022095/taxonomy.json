@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "022095",
+  "nodes": [
+    {
+      "id": "c022095.foundations",
+      "parent_id": null,
+      "level": 1,
+      "name": "量子力学基本假设与数学形式",
+      "chapter_ref": null
+    },
+    {
+      "id": "c022095.1d",
+      "parent_id": null,
+      "level": 1,
+      "name": "一维势场、散射与波包演化",
+      "chapter_ref": null
+    },
+    {
+      "id": "c022095.oscillator",
+      "parent_id": null,
+      "level": 1,
+      "name": "谐振子与代数方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "c022095.angular",
+      "parent_id": null,
+      "level": 1,
+      "name": "角动量、自旋与磁场",
+      "chapter_ref": null
+    },
+    {
+      "id": "c022095.identical",
+      "parent_id": null,
+      "level": 1,
+      "name": "全同粒子与多体交换对称性",
+      "chapter_ref": null
+    },
+    {
+      "id": "c022095.approx",
+      "parent_id": null,
+      "level": 1,
+      "name": "微扰论与近似方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "c022095.hydrogen",
+      "parent_id": null,
+      "level": 1,
+      "name": "中心力场与氢原子",
+      "chapter_ref": null
+    },
+    {
+      "id": "c022095.twolevel",
+      "parent_id": null,
+      "level": 1,
+      "name": "二能级系统与表象变换",
+      "chapter_ref": null
+    }
+  ]
+}

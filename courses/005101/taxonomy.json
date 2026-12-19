@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "course_code": "005101",
+  "nodes": [
+    {
+      "id": "c005101.fem",
+      "parent_id": null,
+      "level": 1,
+      "name": "二维有限元自编程求解",
+      "chapter_ref": null
+    },
+    {
+      "id": "c005101.comsol",
+      "parent_id": null,
+      "level": 1,
+      "name": "COMSOL 软件建模与仿真",
+      "chapter_ref": null
+    },
+    {
+      "id": "c005101.thermoelastic",
+      "parent_id": null,
+      "level": 1,
+      "name": "热传导与热应力分析",
+      "chapter_ref": null
+    }
+  ]
+}

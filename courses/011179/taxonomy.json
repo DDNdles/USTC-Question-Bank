@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0",
+  "course_code": "011179",
+  "nodes": [
+    {
+      "id": "webinfo.crawler",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络爬虫与数据获取",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.crawler.distributed",
+      "parent_id": "webinfo.crawler",
+      "level": 2,
+      "name": "分布式爬虫与负载均衡",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.text",
+      "parent_id": null,
+      "level": 1,
+      "name": "网页文字处理",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.text.fmm-bmm",
+      "parent_id": "webinfo.text",
+      "level": 2,
+      "name": "最大匹配分词（FMM/BMM/BM）",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.text.prob-segmentation",
+      "parent_id": "webinfo.text",
+      "level": 2,
+      "name": "基于统计的分词与词概率",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.text.ambiguity",
+      "parent_id": "webinfo.text",
+      "level": 2,
+      "name": "分词歧义",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.text.shortest-path",
+      "parent_id": "webinfo.text",
+      "level": 2,
+      "name": "最短路径与 N-最短路径分词",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.index",
+      "parent_id": null,
+      "level": 1,
+      "name": "网页索引",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.index.boolean-opt",
+      "parent_id": "webinfo.index",
+      "level": 2,
+      "name": "布尔查询处理顺序优化",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.index.skip-list",
+      "parent_id": "webinfo.index",
+      "level": 2,
+      "name": "跳表指针",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.index.vbyte",
+      "parent_id": "webinfo.index",
+      "level": 2,
+      "name": "可变字节编码",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.index.position-stopwords",
+      "parent_id": "webinfo.index",
+      "level": 2,
+      "name": "位置索引与停用词",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.index.trie",
+      "parent_id": "webinfo.index",
+      "level": 2,
+      "name": "词典存储与 Trie",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.index.matrix-inverted",
+      "parent_id": "webinfo.index",
+      "level": 2,
+      "name": "关联矩阵与倒排表构建",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.query",
+      "parent_id": null,
+      "level": 1,
+      "name": "查询与相关性反馈",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.query.rocchio",
+      "parent_id": "webinfo.query",
+      "level": 2,
+      "name": "Rocchio 相关性反馈",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.query.expansion",
+      "parent_id": "webinfo.query",
+      "level": 2,
+      "name": "查询扩展",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.query.feedback",
+      "parent_id": "webinfo.query",
+      "level": 2,
+      "name": "相关性反馈",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.rank",
+      "parent_id": null,
+      "level": 1,
+      "name": "网页排序与推荐",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.rank.tfidf-cosine",
+      "parent_id": "webinfo.rank",
+      "level": 2,
+      "name": "tf-idf 与余弦相似度",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.rank.pagerank-hits",
+      "parent_id": "webinfo.rank",
+      "level": 2,
+      "name": "PageRank 与 HITS",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.rank.diversity",
+      "parent_id": "webinfo.rank",
+      "level": 2,
+      "name": "排序多样化",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.eval",
+      "parent_id": null,
+      "level": 1,
+      "name": "检索与推荐评估",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.eval.metrics",
+      "parent_id": "webinfo.eval",
+      "level": 2,
+      "name": "P/R/F、AP 等评价指标",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.eval.ndcg",
+      "parent_id": "webinfo.eval",
+      "level": 2,
+      "name": "NDCG 评价",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.ml",
+      "parent_id": null,
+      "level": 1,
+      "name": "机器学习与数据挖掘",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.ml.hmm",
+      "parent_id": "webinfo.ml",
+      "level": 2,
+      "name": "隐马尔可夫模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.ml.pca",
+      "parent_id": "webinfo.ml",
+      "level": 2,
+      "name": "主成分分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.ml.context",
+      "parent_id": "webinfo.ml",
+      "level": 2,
+      "name": "情境感知",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.ml.nlp-review",
+      "parent_id": "webinfo.ml",
+      "level": 2,
+      "name": "评论倾向性分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.ml.markov",
+      "parent_id": "webinfo.ml",
+      "level": 2,
+      "name": "马尔可夫链建模",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.ml.k-selection",
+      "parent_id": "webinfo.ml",
+      "level": 2,
+      "name": "K 值选择",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.ml.kmedoids",
+      "parent_id": "webinfo.ml",
+      "level": 2,
+      "name": "K-medoids 聚类",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.ml.knn",
+      "parent_id": "webinfo.ml",
+      "level": 2,
+      "name": "K 近邻分类",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.ml.logistic",
+      "parent_id": "webinfo.ml",
+      "level": 2,
+      "name": "逻辑回归",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.ml.clustering-eval",
+      "parent_id": "webinfo.ml",
+      "level": 2,
+      "name": "聚类评价",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.ml.cf-prediction",
+      "parent_id": "webinfo.ml",
+      "level": 2,
+      "name": "协同过滤评分预测",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.kg",
+      "parent_id": null,
+      "level": 1,
+      "name": "知识图谱与知识抽取",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.kg.dipre",
+      "parent_id": "webinfo.kg",
+      "level": 2,
+      "name": "DIPRE 关系抽取",
+      "chapter_ref": null
+    },
+    {
+      "id": "webinfo.kg.graphlet",
+      "parent_id": "webinfo.kg",
+      "level": 2,
+      "name": "Graphlet 与 GDV",
+      "chapter_ref": null
+    }
+  ]
+}

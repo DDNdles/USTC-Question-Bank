@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "course_code": "008508",
+  "nodes": [
+    {
+      "id": "c008508.dna",
+      "parent_id": null,
+      "level": 1,
+      "name": "DNA结构与性质",
+      "chapter_ref": "Lec1-2 / Note1"
+    },
+    {
+      "id": "c008508.chromatin",
+      "parent_id": null,
+      "level": 1,
+      "name": "染色质、核小体与表观遗传",
+      "chapter_ref": "Lec3 / Note1"
+    },
+    {
+      "id": "c008508.replication",
+      "parent_id": null,
+      "level": 1,
+      "name": "DNA复制与端粒",
+      "chapter_ref": "Lec4 / Note1"
+    },
+    {
+      "id": "c008508.mutation-repair",
+      "parent_id": null,
+      "level": 1,
+      "name": "DNA突变、损伤与修复",
+      "chapter_ref": "Lec4-5 / Note1"
+    },
+    {
+      "id": "c008508.recombination-transposon",
+      "parent_id": null,
+      "level": 1,
+      "name": "同源重组与转座子",
+      "chapter_ref": "Lec5-6 / Note1"
+    },
+    {
+      "id": "c008508.transcription",
+      "parent_id": null,
+      "level": 1,
+      "name": "转录（原核与真核）",
+      "chapter_ref": "Lec7-8 / Note2"
+    },
+    {
+      "id": "c008508.rna-processing",
+      "parent_id": null,
+      "level": 1,
+      "name": "RNA加工",
+      "chapter_ref": "Lec9 / Note2、Note3-2"
+    },
+    {
+      "id": "c008508.translation",
+      "parent_id": null,
+      "level": 1,
+      "name": "翻译与蛋白质加工",
+      "chapter_ref": "Lec10-12 / Note2"
+    },
+    {
+      "id": "c008508.gene-regulation-euk",
+      "parent_id": null,
+      "level": 1,
+      "name": "真核生物基因表达调控",
+      "chapter_ref": "Note3-2"
+    }
+  ]
+}

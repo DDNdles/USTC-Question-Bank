@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "code": "008074",
+  "name": "遗传学",
+  "name_en": "Genetics",
+  "department": "生命科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学生命科学学院专业基础课《遗传学》题库。收录 USTC 评课社区课程 23435（张欢、何立、谭树堂）点评与课程资料附件中的学生复习资料：《遗传学复习简报》二、简答题 50 道与《遗传学提纲》中与简报不重复的 8 道章节问答，涵盖遗传学绪论、染色体与细胞分裂、孟德尔遗传与基因互作、连锁遗传与基因定位、性别决定、数量性状、染色体畸变、基因突变、基因表达调控、基因工程与群体遗传等章节。",
+  "stats": {
+    "total": 58,
+    "quarantined": 0,
+    "taxonomy_nodes": 11,
+    "by_origin": {
+      "official": 0,
+      "community": 58,
+      "ai": 0
+    },
+    "by_type": {
+      "solve": 58
+    },
+    "by_difficulty": {
+      "1": 12,
+      "2": 38,
+      "3": 8,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 58,
+      "rights": "third_party_notes",
+      "description": "《遗传学复习简报》（教材复习问答 50 题）与《遗传学提纲》（章节问答 8 题），均为 USTC 评课社区课程 23435 用户上传的复习资料；版权归原作者，仅结构化录题并署名。"
+    }
+  ],
+  "known_notes": [
+    "xhs2-study：资源 0《遗传学复习简报》为 21 页文字层 PDF，录入二、简答题第 1–50 题；第 19、44、49 题的答案在 PDF 中以表格/图片形式排版，已由页图核对转录。资源 1《遗传学提纲》（19 页文字层 PDF）录入与简报不重复的 8 道问答：第二章第 7 题、第三章第 6–9 题、第四章第 9 题、第七章第 2–3 题；其余问答与简报重复或仅有考点/公式要点，逐条登记于 ledger 的 rejected_items。",
+    "同批其余附件（《2022版遗传学复习指南》、遗传学复习简报/提纲为文字层，其中遗传学(1)(2)(3)与期末速通为思维导图/考点脑图）未含可独立设问的完整题项，均登记为 topic_only；本批题目答案均取自复习资料原文（origin=community），非正式考试原题，年份未知。"
+  ],
+  "files": {
+    "questions": "courses/008074/questions.jsonl",
+    "taxonomy": "courses/008074/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "bf791de3e29e7f87bca03831b6d8d1f3556ebb577947c9c760bfb9ed542d640a",
+    "taxonomy": "0ead28dec185d6fab21d8c52d57525f55e3b93cf839998a163e425bc58a508a3"
+  }
+}

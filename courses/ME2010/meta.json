@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "code": "ME2010",
+  "name": "材料力学A",
+  "name_en": "Mechanics of Materials A",
+  "department": "近代力学系",
+  "category": "professional",
+  "description": "中国科学技术大学《材料力学A》课程往年试题与参考解答，题目来自 USTC 评课社区课程点评所附 2017、2019 年材料力学试题 PDF。",
+  "stats": {
+    "total": 16,
+    "quarantined": 0,
+    "taxonomy_nodes": 14,
+    "by_origin": {
+      "official": 16,
+      "community": 0,
+      "ai": 0
+    },
+    "by_type": {
+      "solve": 16
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 1,
+      "3": 6,
+      "4": 8,
+      "5": 1
+    },
+    "exam_years": [
+      2017,
+      2019
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 16,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区《材料力学A》课程点评附件：2017、2019 年材料力学试题及参考答案（第三方往年试题，仅结构化录入题目与解答）。"
+    }
+  ],
+  "known_notes": [
+    "2017 年第 7 题原题只给出 T 形截面符号 h1、h2，未在题干或图中标注 h2 与 h1 的比例；参考答案按 h2=0.1h1 作数值化简，本题同时给出通用符号式和该化简结果。",
+    "2019 年第 4 题按参考答案的应力圆作图口径记录主方向角与两截面夹角。",
+    "题目与参考答案均为 PDF 文字层/矢量图读取，图形另存为 PNG 资产。",
+    "2017 年第 5 题原参考答案称危险点在 C 点处，按悬臂梁最大弯矩应位于固定端截面 A；本题按最大弯矩截面计算，公式与官方一致。"
+  ],
+  "files": {
+    "questions": "courses/ME2010/questions.jsonl",
+    "taxonomy": "courses/ME2010/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "da3b1a682281ce61e4dfe37c0783381cc7dc81a53246f4abd8b802895f8bf041",
+    "taxonomy": "f295211b9371147881b0b225ff9bd7fdfc49b2edb7eb5f270cffde22ebc8c32e"
+  }
+}

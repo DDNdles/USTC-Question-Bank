@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "007286",
+  "nodes": [
+    {
+      "id": "c007286.vorticity_pv",
+      "parent_id": null,
+      "level": 1,
+      "name": "涡度、位涡与位势倾向",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007286.synoptic_systems",
+      "parent_id": null,
+      "level": 1,
+      "name": "温带气旋与东亚气旋",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007286.circulation",
+      "parent_id": null,
+      "level": 1,
+      "name": "大气环流与海平面气压场",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007286.tibetan_plateau",
+      "parent_id": null,
+      "level": 1,
+      "name": "青藏高原与西风带波动",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007286.low_latitude",
+      "parent_id": null,
+      "level": 1,
+      "name": "低纬环流与西太平洋副热带高压",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007286.tropical_cyclone",
+      "parent_id": null,
+      "level": 1,
+      "name": "热带气旋",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007286.monsoon",
+      "parent_id": null,
+      "level": 1,
+      "name": "季风与寒潮",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007286.precipitation",
+      "parent_id": null,
+      "level": 1,
+      "name": "暴雨与天气预报",
+      "chapter_ref": null
+    }
+  ]
+}

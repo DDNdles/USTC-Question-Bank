@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "HS1504",
+  "name": "科技考古概论",
+  "name_en": "Introduction to Science and Technology Archaeology",
+  "department": "科技史与科技考古系",
+  "category": "common",
+  "description": "中国科学技术大学核心通识课程《科技考古概论》（课号 HS1504）结构化题库。本批收录 USTC 评课社区课程 20896（HS1504）2024 秋匿名点评所附学生整理文档《科技考古0.docx》（《科技考古概论 复习提纲与试题整理》）中“附：题”部分的完整试题：名词解释 7 条、简答 5 题、论述 3 题，共 15 道；原附件仅有提纲与回忆版试题，未附答案，答案与解析由模型独立撰写并核对。",
+  "stats": {
+    "total": 15,
+    "quarantined": 0,
+    "taxonomy_nodes": 9,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 15
+    },
+    "by_type": {
+      "solve": 15
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 7,
+      "3": 5,
+      "4": 3,
+      "5": 0
+    },
+    "exam_years": [
+      2024
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 15,
+      "rights": "third_party_community",
+      "description": "USTC 评课社区课程 20896（HS1504 科技考古概论）2024 秋点评所附学生整理附件《科技考古0.docx》的“附：题”部分（2024 秋期末回忆版试题：名词解释 8 选 5、简答 5 选 3、论述 3 选 1），收录其中题面完整的 15 道题目；原附件未附答案，答案为模型独立撰写。"
+    }
+  ],
+  "known_notes": [
+    "资源 0（评课社区 2024 秋点评附件《科技考古0.docx》，2025-01-08 发布）复习提纲部分共 25 条考点（原文编号至 31），未作为题目录入，已在 ledger 的 rejected_items 逐条登记为 topic_only；“地理机会主义”一条术语含义不明、无法独立作答，登记为 incomplete_question 未录。",
+    "“附：题”为 2024 秋期末考试回忆版（名词解释 8 选 5、简答 5 选 3、论述 3 选 1），题面按附件原文转录，原附件未附答案，answer.origin 均为 ai；论述题为开放性要点，答案供参考。",
+    "资源 1（评课社区 2024 春点评附件《科技考古学期末.docx》）为教师期末复习大纲，仅列考点与一条开放式论述提示，无完整固定试题，整份资源标记 skipped 并逐条登记为 topic_only/incomplete_question。",
+    "课程名片经中科大官方课程目录 API 核对：HS1504 科技考古概论 / Introduction to Science and Technology Archaeology / 科技史与科技考古系，核心通识（category=common）。"
+  ],
+  "files": {
+    "questions": "courses/HS1504/questions.jsonl",
+    "taxonomy": "courses/HS1504/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "aa70d6ee008c384e271365fdd3547747f7dd57eab70ba6f4b632b5bcc10f6970",
+    "taxonomy": "5477c9c3bc148910c91c8148fbf06f447686ba95d3e9e49042d94a50f7a91ea2"
+  }
+}

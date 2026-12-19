@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "course_code": "EE2004",
+  "nodes": [
+    {
+      "id": "k1",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络体系结构与分层模型（OSI/TCP/IP、协议与服务、协议栈）",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2",
+      "parent_id": null,
+      "level": 1,
+      "name": "物理层与数据链路层基础（编码、成帧、CRC/差错控制）",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3",
+      "parent_id": null,
+      "level": 1,
+      "name": "链路层多路访问与局域网（CSMA/CD、CSMA/CA、以太网、802.11、交换机、冲突域）",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络层与 IP 协议（IPv4/IPv6、分片、子网与 CIDR、NAT、ICMP、ARP、路由转发基础）",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5",
+      "parent_id": null,
+      "level": 1,
+      "name": "路由与转发协议（最长前缀匹配、距离矢量、链路状态、RIP/OSPF/BGP、路由表与汇聚）",
+      "chapter_ref": null
+    },
+    {
+      "id": "k6",
+      "parent_id": null,
+      "level": 1,
+      "name": "传输层与 TCP/UDP（连接管理、可靠传输、滑动窗口、累计确认、流量控制、TCP 定时器）",
+      "chapter_ref": null
+    },
+    {
+      "id": "k7",
+      "parent_id": null,
+      "level": 1,
+      "name": "TCP 拥塞控制（慢启动、拥塞避免、快重传/快恢复、ssthresh、cwnd）",
+      "chapter_ref": null
+    },
+    {
+      "id": "k8",
+      "parent_id": null,
+      "level": 1,
+      "name": "应用层（DNS、HTTP、电子邮件、FTP、URL）",
+      "chapter_ref": null
+    },
+    {
+      "id": "k9",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络安全与密码学（对称/非对称加密、RSA、哈希、数字签名、IPSec、防火墙、攻击类型）",
+      "chapter_ref": null
+    },
+    {
+      "id": "k10",
+      "parent_id": null,
+      "level": 1,
+      "name": "交换、性能与信道计算（电路/分组/虚电路、时延、信道利用率、香农公式）",
+      "chapter_ref": null
+    },
+    {
+      "id": "k11",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络编程与实验工具（socket 编程、Packet Tracer、Wireshark、tcpdump、Traceroute）",
+      "chapter_ref": null
+    },
+    {
+      "id": "k12",
+      "parent_id": null,
+      "level": 1,
+      "name": "可靠数据传输与滑动窗口协议（停等、GBN、SR、选择重传、序号位数）",
+      "chapter_ref": null
+    }
+  ]
+}

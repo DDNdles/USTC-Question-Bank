@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "course_code": "015039",
+  "nodes": [
+    {
+      "id": "c015039.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "市场营销与营销观念",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.intro.concept",
+      "parent_id": "c015039.intro",
+      "level": 2,
+      "name": "市场营销与顾客价值",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.intro.orientations",
+      "parent_id": "c015039.intro",
+      "level": 2,
+      "name": "营销观念",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.environment",
+      "parent_id": null,
+      "level": 1,
+      "name": "市场营销环境",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.environment.cultural",
+      "parent_id": "c015039.environment",
+      "level": 2,
+      "name": "社会文化环境",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.environment.case",
+      "parent_id": "c015039.environment",
+      "level": 2,
+      "name": "营销环境案例分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.consumer",
+      "parent_id": null,
+      "level": 1,
+      "name": "消费者市场与购买行为",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.consumer.blackbox",
+      "parent_id": "c015039.consumer",
+      "level": 2,
+      "name": "购买者黑箱与购后行为",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.consumer.perception",
+      "parent_id": "c015039.consumer",
+      "level": 2,
+      "name": "消费者知觉",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.stp",
+      "parent_id": null,
+      "level": 1,
+      "name": "目标市场营销（STP）",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.stp.segmentation",
+      "parent_id": "c015039.stp",
+      "level": 2,
+      "name": "市场细分",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.stp.positioning",
+      "parent_id": "c015039.stp",
+      "level": 2,
+      "name": "市场定位",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.product",
+      "parent_id": null,
+      "level": 1,
+      "name": "产品策略",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.product.portfolio",
+      "parent_id": "c015039.product",
+      "level": 2,
+      "name": "产品组合与产品线",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.product.plc",
+      "parent_id": "c015039.product",
+      "level": 2,
+      "name": "产品生命周期",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.product.newprod",
+      "parent_id": "c015039.product",
+      "level": 2,
+      "name": "新产品开发",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.product.brand",
+      "parent_id": "c015039.product",
+      "level": 2,
+      "name": "品牌与包装",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.price",
+      "parent_id": null,
+      "level": 1,
+      "name": "价格策略",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.price.factors",
+      "parent_id": "c015039.price",
+      "level": 2,
+      "name": "定价因素与定价目标",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.price.methods",
+      "parent_id": "c015039.price",
+      "level": 2,
+      "name": "定价方法与价格调整",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.price.elasticity",
+      "parent_id": "c015039.price",
+      "level": 2,
+      "name": "需求价格弹性与计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.channel",
+      "parent_id": null,
+      "level": 1,
+      "name": "分销策略",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.channel.functions",
+      "parent_id": "c015039.channel",
+      "level": 2,
+      "name": "分销渠道类型与功能",
+      "chapter_ref": null
+    },
+    {
+      "id": "c015039.channel.management",
+      "parent_id": "c015039.channel",
+      "level": 2,
+      "name": "渠道冲突、激励与案例",
+      "chapter_ref": null
+    }
+  ]
+}

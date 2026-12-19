@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "course_code": "PLNT3006",
+  "nodes": [
+    {
+      "id": "cplnt3006.habitability",
+      "parent_id": null,
+      "level": 1,
+      "name": "宜居性条件与行星环境",
+      "chapter_ref": null
+    },
+    {
+      "id": "cplnt3006.life-definition",
+      "parent_id": "cplnt3006.habitability",
+      "level": 2,
+      "name": "生命的定义与极端环境微生物",
+      "chapter_ref": null
+    },
+    {
+      "id": "cplnt3006.early-earth",
+      "parent_id": "cplnt3006.habitability",
+      "level": 2,
+      "name": "早期地球与生命起源环境",
+      "chapter_ref": null
+    },
+    {
+      "id": "cplnt3006.terrestrial-mass",
+      "parent_id": "cplnt3006.habitability",
+      "level": 2,
+      "name": "类地行星质量与宜居性",
+      "chapter_ref": null
+    },
+    {
+      "id": "cplnt3006.biosphere-evolution",
+      "parent_id": "cplnt3006.habitability",
+      "level": 2,
+      "name": "地质历史中的生物圈演化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cplnt3006.mass-extinction",
+      "parent_id": "cplnt3006.habitability",
+      "level": 2,
+      "name": "生物大灭绝与演化进程",
+      "chapter_ref": null
+    },
+    {
+      "id": "cplnt3006.panspermia",
+      "parent_id": "cplnt3006.habitability",
+      "level": 2,
+      "name": "陨石撞击与生命星际传播",
+      "chapter_ref": null
+    },
+    {
+      "id": "cplnt3006.mars",
+      "parent_id": "cplnt3006.habitability",
+      "level": 2,
+      "name": "火星宜居性演化与生命搜寻",
+      "chapter_ref": null
+    },
+    {
+      "id": "cplnt3006.ocean-worlds",
+      "parent_id": "cplnt3006.habitability",
+      "level": 2,
+      "name": "冰卫星与地下海洋",
+      "chapter_ref": null
+    },
+    {
+      "id": "cplnt3006.exoplanets",
+      "parent_id": "cplnt3006.habitability",
+      "level": 2,
+      "name": "系外行星探测与生命信号",
+      "chapter_ref": null
+    }
+  ]
+}

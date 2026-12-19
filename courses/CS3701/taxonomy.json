@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "course_code": "CS3701",
+  "nodes": [
+    {
+      "id": "k1",
+      "parent_id": null,
+      "level": 1,
+      "name": "回溯与分支限界",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.1",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "工作分配问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.2",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "最佳调度问题",
+      "chapter_ref": null
+    }
+  ]
+}

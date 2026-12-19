@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "course_code": "003158",
+  "nodes": [
+    {
+      "id": "c003158.basic",
+      "parent_id": null,
+      "level": 1,
+      "name": "量子力学基础与算符",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003158.atom",
+      "parent_id": null,
+      "level": 1,
+      "name": "原子结构与原子谱项",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003158.molecule",
+      "parent_id": null,
+      "level": 1,
+      "name": "分子轨道与化学键",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003158.approx",
+      "parent_id": null,
+      "level": 1,
+      "name": "微扰法与变分法",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003158.spin",
+      "parent_id": null,
+      "level": 1,
+      "name": "自旋与全同粒子",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003158.box",
+      "parent_id": null,
+      "level": 1,
+      "name": "势场模型与含时微扰",
+      "chapter_ref": null
+    }
+  ]
+}

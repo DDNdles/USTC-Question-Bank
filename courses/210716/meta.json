@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "code": "210716",
+  "name": "深度学习实践",
+  "name_en": "Deep Learning Practice",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "本批收录也西书架 210716 唯一资源 ly382965/USTC_learning_materials 仓库「3SP Deep Learning Practice」目录中的完整可作答题：第一次作业 2 题、Lab1 课堂作业 2 题、Lab2 实验作业 10 题，共 14 题，覆盖 Python 基础编程、网络请求与数据库、NumPy 数值计算、Matplotlib 可视化与 OpenCV 图像处理。",
+  "stats": {
+    "total": 14,
+    "quarantined": 0,
+    "taxonomy_nodes": 14,
+    "by_origin": {
+      "official": 0,
+      "community": 12,
+      "ai": 2
+    },
+    "by_type": {
+      "solve": 14
+    },
+    "by_difficulty": {
+      "1": 7,
+      "2": 7,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_study",
+      "count": 14,
+      "rights": "third_party_notes",
+      "description": "ly382965/USTC_learning_materials 仓库 3SP Deep Learning Practice 目录中的 深度学习第一次作业.docx（第 1–2 题）、实验/Lab1/Test1.py 课堂作业（第 2–3 题）与 实验/Lab2/Test2.py 本次实验课程作业（10 题）；其余课件、实验报告、开放式大作业与第二次/第三次作业未录题"
+    }
+  ],
+  "known_notes": [],
+  "files": {
+    "questions": "courses/210716/questions.jsonl",
+    "taxonomy": "courses/210716/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "081d3593c37360e0e39aac7de7b24a4c4fc9c45f159adbeffd129abc4c1b9b91",
+    "taxonomy": "913ae21f55fbbe1bff82a5a09ae034b7fdded82c2d2db810e232b753cf135c5e"
+  }
+}

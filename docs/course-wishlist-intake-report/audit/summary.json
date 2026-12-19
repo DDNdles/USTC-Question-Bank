@@ -1,0 +1,98 @@
+{
+ "batch": "course-wishlist-2025-2026",
+ "sample_size": 183,
+ "frame_items": 2773,
+ "frame_courses": 80,
+ "seed": 20261220,
+ "sampling": "uniform without replacement via Python random.Random(20261220).sample then shuffled",
+ "standard_rule": "三模型多数票合议结果即标准结果；合议结果全为 positive",
+ "model_ids": {
+  "kimi": "magpie/group/kimi-k3.1-pro:high",
+  "qwen4": "magpie/group/qwen-4-max:high",
+  "minimax": "magpie/auto/minimax-m4:high"
+ },
+ "author_verifier_model": "magpie/group/deepseek-v4.1-flash-1214:high",
+ "per_voter_positive": {
+  "kimi": 179,
+  "qwen4": 183,
+  "minimax": 183
+ },
+ "per_voter_negative": {
+  "kimi": 4,
+  "qwen4": 0,
+  "minimax": 0
+ },
+ "pairwise_agreement": {
+  "kimi-qwen4": 179,
+  "kimi-minimax": 179,
+  "qwen4-minimax": 183
+ },
+ "majority_positive": 183,
+ "majority_negative": 0,
+ "dissent_items": [
+  {
+   "sample_id": "S059",
+   "verdicts": {
+    "kimi": "negative",
+    "qwen4": "positive",
+    "minimax": "positive"
+   },
+   "reasons": {
+    "kimi": "题干依赖未录入的 10.1 题排序方法清单，不能独立完整作答。"
+   }
+  },
+  {
+   "sample_id": "S151",
+   "verdicts": {
+    "kimi": "negative",
+    "qwen4": "positive",
+    "minimax": "positive"
+   },
+   "reasons": {
+    "kimi": "答案要求参阅所附俯视图，但记录未附任何图，作图部分缺失。"
+   }
+  },
+  {
+   "sample_id": "S163",
+   "verdicts": {
+    "kimi": "negative",
+    "qwen4": "positive",
+    "minimax": "positive"
+   },
+   "reasons": {
+    "kimi": "答案误写报警器降低小偷被抓概率，与题干及后文威慑机制矛盾。"
+   }
+  },
+  {
+   "sample_id": "S180",
+   "verdicts": {
+    "kimi": "negative",
+    "qwen4": "positive",
+    "minimax": "positive"
+   },
+   "reasons": {
+    "kimi": "题目要求画装置图，答案称见示意图但未附任何图，内容不完整。"
+   }
+  }
+ ],
+ "ppv": 1.0,
+ "ppv_ci95_lower_one_sided_zero_fp": 0.9837631405648988,
+ "ppv_ci95_lower_two_sided_zero_fp": 0.9800439991586838,
+ "formula_note": "零假阳性时单侧 95% 置信下界 0.05^(1/m)，m=183 -> 0.98376；双侧 0.025^(1/m) -> 0.98004；样本量公式 m>=ceil(ln(alpha)/ln(0.98))",
+ "four_table": {
+  "standard": "三模型多数票合议",
+  "evaluated": "初轮自动/verifier 判正口径（抽样框仅预测正例）",
+  "TP": 183,
+  "FP": 0,
+  "TN": "不适用（未抽负例）",
+  "FN": "不适用（抽样框仅预测正例）",
+  "PPV": 1.0,
+  "accuracy": "不适用（无负例）",
+  "recall": "不适用（无负例）",
+  "specificity": "不适用（无负例）"
+ },
+ "post_audit_notes": [
+  "样本 S059（CS2502B-...-100）与 S163（FIN2001-...-62）获单票 negative，合议仍判 positive；主对话复核确认两处分别存在题干依赖外部 10.1 与答案“降低/提高”笔误，已由修复任务修订并由全新独立 verifier 复核通过（见 audit/postfix_verification.json），未追改原始投票记录。",
+  "S151 与 S180 单票异议称缺图，经核查图实际挂在 answer.figures 且资源文件存在，维持 positive。"
+ ]
+}

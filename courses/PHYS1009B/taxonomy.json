@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "course_code": "PHYS1009B",
+  "nodes": [
+    {
+      "id": "k1",
+      "parent_id": null,
+      "level": 1,
+      "name": "力学实验",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.1",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "杨氏模量与泊松比",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.2",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "凯特摆",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.3",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "刚体转动惯量",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.4",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "空气阻尼与风阻",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2",
+      "parent_id": null,
+      "level": 1,
+      "name": "电磁学与电路实验",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.1",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "霍尔效应与磁阻效应",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.2",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "双臂电桥与非平衡电桥",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.3",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "电子小制作与数字电表",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.4",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "交流谐振电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.5",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "介电常数测量",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.6",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "传感器与光纤传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.7",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "导热系数测量",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.8",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "医学物理实验",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3",
+      "parent_id": null,
+      "level": 1,
+      "name": "光学实验",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.1",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "迈克尔逊干涉仪",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.2",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "双光栅与衍射",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.3",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "偏振光",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.4",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "对切透镜干涉",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.5",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "摄谱与单色仪",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4",
+      "parent_id": null,
+      "level": 1,
+      "name": "近代与综合实验",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.1",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "弗兰克-赫兹实验",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.2",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "接触角仪",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.3",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "超声系列实验",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "course_code": "004139",
+  "nodes": [
+    {
+      "id": "c004139.fundamentals",
+      "parent_id": null,
+      "level": 1,
+      "name": "等离子体基本概念与参数",
+      "chapter_ref": null
+    },
+    {
+      "id": "c004139.particle",
+      "parent_id": null,
+      "level": 1,
+      "name": "带电粒子在电磁场中的运动",
+      "chapter_ref": null
+    },
+    {
+      "id": "c004139.fluid",
+      "parent_id": null,
+      "level": 1,
+      "name": "双流体与磁流体力学",
+      "chapter_ref": null
+    },
+    {
+      "id": "c004139.waves",
+      "parent_id": null,
+      "level": 1,
+      "name": "非磁化等离子体中的线性波",
+      "chapter_ref": null
+    },
+    {
+      "id": "c004139.magnetized-waves",
+      "parent_id": null,
+      "level": 1,
+      "name": "磁化等离子体波与不稳定性",
+      "chapter_ref": null
+    },
+    {
+      "id": "c004139.transport",
+      "parent_id": null,
+      "level": 1,
+      "name": "碰撞、扩散与输运",
+      "chapter_ref": null
+    },
+    {
+      "id": "c004139.nonlinear",
+      "parent_id": null,
+      "level": 1,
+      "name": "非线性波与鞘层",
+      "chapter_ref": null
+    }
+  ]
+}
