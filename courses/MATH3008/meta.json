@@ -7,23 +7,23 @@
   "category": "professional",
   "description": "中国科学技术大学《复分析》（MATH3008）结构化题库，共 314 条。既有期中与期末记录保留，含 2021 春期末、2026 春宋百林班期中 A 卷及 2026 春宋班期末手写节录的可确认题面；各来源的覆盖范围见账。",
   "stats": {
-    "total": 314,
+    "total": 240,
     "quarantined": 2,
     "taxonomy_nodes": 33,
     "by_origin": {
-      "official": 13,
+      "official": 6,
       "community": 0,
-      "ai": 301
+      "ai": 234
     },
     "by_type": {
-      "proof": 124,
-      "solve": 190
+      "proof": 103,
+      "solve": 137
     },
     "by_difficulty": {
-      "1": 4,
-      "2": 51,
-      "3": 144,
-      "4": 96,
+      "1": 1,
+      "2": 29,
+      "3": 108,
+      "4": 83,
       "5": 19
     },
     "exam_years": [
@@ -44,7 +44,7 @@
   "batches": [
     {
       "id": "cplx_exams",
-      "count": 305,
+      "count": 231,
       "rights": "third_party_exam",
       "description": "2011–2026 年复分析 23 套期中/期末真题（305 题）"
     },
@@ -79,7 +79,7 @@
     "taxonomy": "courses/MATH3008/taxonomy.json"
   },
   "sha256": {
-    "questions": "2f3b6e723fe9d2baea6b0904461c96b294a84b3aab1ab9eeb1aff68ad2886ffc",
+    "questions": "0f286fc98560e241b3574ea9b5ede4b2f8f43b30bf4271f8b44eb9179f486bca",
     "taxonomy": "e03e318d384a7d49316a0e4cc76149bcdf8607e4ecde593f01312b1f42ae3cf8"
   }
 }

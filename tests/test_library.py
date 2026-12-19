@@ -378,7 +378,9 @@ class TestQuestionBank(unittest.TestCase):
 
         phys = self.bank["PHYS1001A"]
         with_figs = phys.query(has_figures=True, exclude_quarantined=False)
-        self.assertEqual(len(with_figs), 86)
+        self.assertEqual(len(with_figs), 88)
+        for key in ("PHYS1001A-exam-2020-m-03", "PHYS1001A-exam-2014f-m-06"):
+            self.assertEqual(len(self.bank.get(key).solution_figures), 1)
         self.assertEqual(len(phys.query(has_figures=True)), sum(1 for q in with_figs if not q.quarantined))
         for q in with_figs:
             for fg in (*q.stem_figures, *q.solution_figures):
