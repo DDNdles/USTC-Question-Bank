@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 153,
-    "questions": 35624,
+    "questions": 35625,
     "quarantined": 1779,
     "by_origin": {
       "official": 14156,
       "community": 3827,
-      "ai": 17641
+      "ai": 17642
     }
   },
   "courses": [
@@ -2243,12 +2243,12 @@
       "name_en": "Functional Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 236,
+      "total": 237,
       "quarantined": 1,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 236
+        "ai": 237
       },
       "exam_years": [
         2016,
@@ -2269,9 +2269,9 @@
         "meta": "courses/MATH3004/meta.json"
       },
       "sha256": {
-        "questions": "af009ce6de92841d276a158bda12025e4fb5521f2f4ec6b11c404c1b0f691c35",
+        "questions": "40f3ad151f78ace478b1c9f9d7f626b44f64e549694ab8bd7a941dba5e9870e1",
         "taxonomy": "4a8db535ade8a181d40d629df514bd4b5c59774800ad486a8bad54cf0437686f",
-        "meta": "bfe2b33154e929434ab248435b52c1d158e5cba40e4c4f6d2c19b2a63f647620"
+        "meta": "4b875f7e954baf38713b0892bc9e65728a40710a817079efae7cdb767bbc983e"
       }
     },
     {
