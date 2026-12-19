@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 156,
-    "questions": 35368,
+    "courses": 157,
+    "questions": 35370,
     "quarantined": 3344,
     "by_origin": {
       "official": 11436,
       "community": 3736,
-      "ai": 20196
+      "ai": 20198
     }
   },
   "courses": [
@@ -4811,6 +4811,33 @@
         "questions": "8f29f47cbc90b97f6df9e4f9ba54b962c0d40f550a377030874d54e9eea1976f",
         "taxonomy": "4c69be1eecfb70426a943013906d2e4731dfb6b4c9100e44c1947ec45a02a1d8",
         "meta": "e2da76c51571e5d77a7e13cfdf75f9f4acfa2ac6eb2f4977897a60787fda4786"
+      }
+    },
+    {
+      "code": "001010",
+      "name": "近世代数",
+      "name_en": "Modern Algebra",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 2,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 2
+      },
+      "exam_years": [
+        2020
+      ],
+      "paths": {
+        "questions": "courses/001010/questions.jsonl",
+        "taxonomy": "courses/001010/taxonomy.json",
+        "meta": "courses/001010/meta.json"
+      },
+      "sha256": {
+        "questions": "c11961992cfcea4758bbe1c0df73337a8aedb222042898cf0861e5678a63b048",
+        "taxonomy": "bb68a366cacff130c73c2fc3b32bd53ea92c934ae2b561443be90ef5c60e58a5",
+        "meta": "340ef7264b98e29afdc5110b82a7c107f9e3b1c9c9291e0962158d2533175405"
       }
     }
   ]

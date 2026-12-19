@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001010",
+  "nodes": [
+    {
+      "id": "alghist.groups",
+      "parent_id": null,
+      "level": 1,
+      "name": "群论",
+      "chapter_ref": null
+    },
+    {
+      "id": "alghist.groups.permutations",
+      "parent_id": "alghist.groups",
+      "level": 2,
+      "name": "置换分解与共轭",
+      "chapter_ref": null
+    },
+    {
+      "id": "alghist.rings",
+      "parent_id": null,
+      "level": 1,
+      "name": "环论",
+      "chapter_ref": null
+    },
+    {
+      "id": "alghist.rings.ideals",
+      "parent_id": "alghist.rings",
+      "level": 2,
+      "name": "理想、有限生成与升链",
+      "chapter_ref": null
+    }
+  ]
+}
