@@ -57,3 +57,24 @@ class MultistageAmplifierAuditTests(unittest.TestCase):
         self.assertEqual(q["answer"]["md"], "B")
         self.assertEqual(q["answer"]["origin"], "ai")
         self.assertIn("4/9", q["solution"]["md"].replace(" ", ""))
+
+    def test_frequency_response_prompt_assets_and_triple_pole(self):
+        p43 = self.q("hw-4.3")
+        p44 = self.q("hw-4.4")
+        self.assertIn("印刷P4.3", p43["stem"]["figures"][0]["alt"])
+        self.assertIn("印刷P4.4", p44["stem"]["figures"][0]["alt"])
+        self.assertIn("5.10", p44["answer"]["md"])
+        f = 10000 * (2**(1/3)-1)**.5
+        self.assertAlmostEqual((1 + (f/10000)**2)**(-1.5), 2**-.5)
+        computed = self.q("hw-4.6")
+        self.assertIn("66.02", computed["answer"]["md"])
+        self.assertIn("audit-bode.svg", computed["solution"]["figures"][0]["path"])
+
+    def test_conditional_capacitance_and_pole_vs_cutoff(self):
+        q = self.q("ex-4.3.4")
+        self.assertIn("若 $C=1", q["answer"]["md"])
+        self.assertIn("没有数值", q["solution"]["md"])
+        pair = self.q("hw-4.8")
+        self.assertIn("9.892", pair["answer"]["md"])
+        check = 1 / (2*3.141592653589793*.025) / ((2**.5-1)**.5)
+        self.assertAlmostEqual(check, 9.892, places=3)

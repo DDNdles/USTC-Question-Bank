@@ -5,15 +5,15 @@
   "name_en": "Atomic Physics (A)",
   "department": "物理学院",
   "category": "common",
-  "description": "中国科学技术大学《原子物理A》（课号 PHYS1005A）结构化题库，收录 2016–2026 年期中/期末/章节小测共 8 卷（125 题）及原子物理讲义/笔记/两次习题课例题（40 题）共 165 题，覆盖 17 个二级知识点，其中 145 题附原卷/讲义参考答案（origin=official）、20 题由模型独立求解。",
+  "description": "中国科学技术大学《原子物理A》考试、章测与教学练习。核对可得卷面后恢复遗漏的题目与分问，其他资料依转录独立验算。题面出处与解答出处分别说明。",
   "stats": {
     "total": 210,
-    "quarantined": 16,
+    "quarantined": 21,
     "taxonomy_nodes": 26,
     "by_origin": {
-      "official": 74,
+      "official": 34,
       "community": 0,
-      "ai": 136
+      "ai": 176
     },
     "by_type": {
       "blank": 48,
@@ -41,31 +41,33 @@
       "id": "apa_solved",
       "count": 136,
       "rights": "third_party_exam",
-      "description": "2016–2025 原子物理(A)期末/综合卷及第二、四章小测含答案版（95 题）"
+      "description": "公开原卷、回忆及章测；逐条注明独立校正与可核评分答案。"
     },
     {
       "id": "apa_paper",
       "count": 34,
       "rights": "third_party_exam",
-      "description": "2026 原子物理(A)期末卷与第二章小测无答案扫描件（30 题）"
+      "description": "2026期末无答案卷及现有章测转录，独立推算。"
     },
     {
       "id": "apa_drill",
       "count": 40,
       "rights": "third_party_notes",
-      "description": "原子物理讲义、笔记与第一、二次习题课例题（40 题）"
+      "description": "讲义、笔记和两次习题课；原稿不可取得时不称卷附评分答案。"
     }
   ],
   "known_notes": [
-    "2016/2018/2022/2025 期末/综合卷、第二/四章小测含答案版、讲义与两次习题课合计 145 题标记为 origin=official；2026 期末（扫描）与第二章小测无答案卷 20 题由模型独立求解（origin=ai）。",
-    "全库零低置信度隔离题（quarantined=0），原文本转义控制符与小测题干杂符均已复核修正。"
+    "165个启动题号已核；另恢复45个资料位置，其中41道独立题、4个重复位置入口。当前210条中189可练、21个旧索引均直接指向可练题。",
+    "2016/2018为公开附解试卷；2022为学生回忆、自述有题忘记；2025秋合集包含标记与批注；2026期末A卷公开题面但没有评分答案。未将年代相同但题面不同的章测归到同一张卷。",
+    "未取得完整原件的独立章测、讲义、笔记与习题课按可得转录复算；卷附解与量纲、归一化、选择定则或截面积分不符的，保留异文，不冒称官方答案。",
+    "三道题含四幅图，包括一张原题谱线、卷附解或独立绘制的能级与跃迁图。"
   ],
   "files": {
     "questions": "courses/PHYS1005A/questions.jsonl",
     "taxonomy": "courses/PHYS1005A/taxonomy.json"
   },
   "sha256": {
-    "questions": "dadd40eb57d64faeac2e29fa4139779f694334f2afb894772f598d1af6213cf4",
+    "questions": "d5a02cdc44e9dca53a255b93b9cb3b6b1ae19c1c7cc24627bcb5317fdca63ba4",
     "taxonomy": "d449d7de820c21bec4624905a76a405d7cde14630fcba68c5d77ba63d60fbdd9"
   }
 }

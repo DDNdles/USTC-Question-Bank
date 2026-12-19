@@ -5,22 +5,21 @@
   "name_en": "Optics A",
   "department": "物理学院",
   "category": "common",
-  "description": "中国科学技术大学《光学A》（课号 PHYS1003A）结构化题库，收录 2020–2026 学年共 6 套期末与模拟试卷、配套《光学复习指导》107 题与《光学A习题集》23 题（共 228 题），覆盖 38 个二级知识点，其中 121 题附原卷/讲义参考解答（origin=official）、16 题来自 2023 秋卷面手写批注答案（origin=community）、91 题由模型独立推导并配分步解析。",
+  "description": "《光学A》收录2021–2025秋五套试卷（含回忆版），以及跨课光学复习练习与社区自编习题。曾被标作2020秋A期末的一组题，实为化院复习指导附录的模拟卷；保留旧编号，练习回指光学B同源题。",
   "stats": {
     "total": 228,
-    "quarantined": 19,
+    "quarantined": 60,
     "taxonomy_nodes": 51,
     "by_origin": {
-      "official": 95,
-      "community": 11,
-      "ai": 122
+      "official": 29,
+      "community": 25,
+      "ai": 174
     },
     "by_type": {
       "blank": 38,
-      "multi": 2,
-      "proof": 6,
+      "proof": 4,
       "single": 31,
-      "solve": 151
+      "solve": 155
     },
     "by_difficulty": {
       "1": 7,
@@ -41,34 +40,41 @@
   "batches": [
     {
       "id": "opt1_exams",
-      "count": 98,
+      "count": 81,
       "rights": "third_party_exam",
-      "description": "2020–2026 学年 6 套光学A期末与模拟试卷（含回忆版与手写批注答案版）"
+      "description": "2021–2025秋五套光学A试卷，原题/公开整理本与2025回忆版分别说明。"
     },
     {
       "id": "opt1_drills",
       "count": 107,
-      "rights": "third_party_textbook",
-      "description": "《光学复习指导》（第 1–7 章例题与作业题，107 题）"
+      "rights": "third_party_notes",
+      "description": "Yixuan CHE 2020秋《光学复习指导》：化院2学分课程资料，非光学A统考试卷；同源题回指B课完整记录。"
     },
     {
       "id": "opt1_sets",
       "count": 23,
-      "rights": "third_party_textbook",
-      "description": "《光学A习题集》（典型例题与选择题，23 题）"
+      "rights": "third_party_community",
+      "description": "社区作者自编《光学A习题集》，含部分往年题，按库内转录独立核解；未认作官方答案。"
+    },
+    {
+      "id": "opt1_crossmock",
+      "count": 17,
+      "rights": "third_party_notes",
+      "description": "2020秋化院复习模拟卷，17个旧ID均回指光学B已核题，不作为A考试出题。"
     }
   ],
   "known_notes": [
-    "全库已对照原书与讲义解决 2 题（新笛卡尔符号约定与半波损失修正），仅余 1 题（《光学复习指导》1-11 原书缺图缺参）标记为 quality.quarantined=true。",
-    "2023 秋 光学(A) 期末试卷除第三-13 题外均附有卷面手写批注答案，公开版将其归类为 origin=community。",
-    "全部 17 幅历年真题配图及 3 幅《光学复习指导》例题配图经裁剪去边与灰度/光照归一化后以紧凑 WebP 格式随题导出（2022–2023 卷照片底图已做背景均衡增强）。"
+    "2021秋为可核查的《参考答案与评分标准》，红笔订正与原印答案分开；2022秋公开扫描卷仅含题面，2023秋另有社区手写批注版，2024秋分享者另列选择题答案；2025秋明示回忆版。不得混称官方评分。",
+    "跨课重复的完整材料不重复出题。缺原教材系统图、光楔方向等重要条件的条目按题标记，不凭题号重画未知结构；有足够信息时保留独立条件解。",
+    "题面和解答图区分。新绘透镜、玻璃棒与共轭射线示意图用于说明近轴关系，不冒充原图。",
+    "光源谱宽与亮环计数等信息通常不足以提供唯一严格阈值；注明谱形、视场边界、角度及成像符号约定。"
   ],
   "files": {
     "questions": "courses/PHYS1003A/questions.jsonl",
     "taxonomy": "courses/PHYS1003A/taxonomy.json"
   },
   "sha256": {
-    "questions": "1d6d695468e3d590d3dd98a151cb3f980fd3c5001db861f98d4da105a8c96136",
+    "questions": "177ab327b06940ac46a8340b10057f0623f0d960fcc53fcf6b323df90e1d17c1",
     "taxonomy": "8b371542d876f31cff3a824d8ceab0e5d2d1a855bf4e337d6eaf37771e5bebc6"
   }
 }
