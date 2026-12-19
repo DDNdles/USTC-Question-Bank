@@ -8,19 +8,19 @@
   "description": "中国科学技术大学《热学B》（课号 PHYS1002B）结构化题库，收录 2004–2025 学年 24 套期中/期末真题及热学历年真题合集（含 136 道与热学A同源按 B 树重标知识点复用题）与 2025 春习题课讲稿共 276 题，覆盖 32 个二级知识点，并附 32 张（28 幅去重）灰度 WebP 与矢量重绘 SVG 配图。",
   "stats": {
     "total": 276,
-    "quarantined": 5,
+    "quarantined": 68,
     "taxonomy_nodes": 45,
     "by_origin": {
-      "official": 176,
+      "official": 54,
       "community": 0,
-      "ai": 100
+      "ai": 222
     },
     "by_type": {
       "blank": 2,
       "multi": 2,
       "proof": 28,
-      "single": 36,
-      "solve": 208
+      "single": 35,
+      "solve": 209
     },
     "by_difficulty": {
       "1": 8,
@@ -82,7 +82,7 @@
     "taxonomy": "courses/PHYS1002B/taxonomy.json"
   },
   "sha256": {
-    "questions": "c13996bce06d360b7d5ad55b4464224efbb8a9213f99c228257b923329539ae9",
+    "questions": "6e312ac4558e714a3dbf39cc3e19bc0a5ec43ca8aa8b8bc6cfed91352455ab6d",
     "taxonomy": "30625b0fff90371308944f1a4d84f81f4c81de5911ca0ef389f333f86a25e4ca"
   }
 }

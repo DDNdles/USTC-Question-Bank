@@ -138,11 +138,12 @@ class TestQuestionBank(unittest.TestCase):
         self.assertEqual(q_mb.answer_origin, "community")
         self.assertEqual(len(q_mb.stem_figures), 1)
 
-        q_tb = self.bank.get("PHYS1002B-exam-2022s-f-06")
+        q_tb = self.bank.get("PHYS1002B-exam-2022s-f-05")
         self.assertEqual(q_tb.course_code, "PHYS1002B")
-        self.assertEqual(q_tb.answer_origin, "official")
+        self.assertEqual(q_tb.answer_origin, "ai")  # complete question independently checked against available transcription
         self.assertEqual(len(q_tb.stem_figures), 1)
         self.assertEqual(len(q_tb.solution_figures), 1)
+        self.assertTrue(self.bank.get("PHYS1002B-exam-2022s-f-06").quarantined)  # old second part
 
         q_laa1 = self.bank.get("MATH1004-exam-2018s-m-01")
         self.assertEqual(q_laa1.course_code, "MATH1004")
@@ -393,10 +394,10 @@ class TestQuestionBank(unittest.TestCase):
             ("STAT2002", 1, 1),
             ("PHYS1003A", 21, 21),
             ("210050", 341, 341),
-            ("023181", 319, 319),
+            ("023181", 320, 319),
             ("EE2003", 20, 20),
             ("PHYS1001B", 145, 145),
-            ("PHYS1002B", 30, 30),
+            ("PHYS1002B", 32, 32),
             ("PHYS1004H", 10, 10),
             ("PHYS1004C", 40, 40),  # duplicate subpart images have one canonical figure,
             ("PHYS1004B", 46, 44),  # grouped originals; two historical pointers retain distinct figures,

@@ -45,3 +45,33 @@ class LinearElectronicsSampleATest(unittest.TestCase):
             self.assertAlmostEqual(mag(f)/peak, 1/math.sqrt(2))
             self.assertIn(f"{f:.2f}", self.sample[11]["answer"]["md"])
         self.assertEqual(len(self.sample[11]["solution"]["figures"]), 1)
+
+
+class LinearElectronicsScoringAndSampleBTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        records = [json.loads(s) for s in (COURSE / "questions.jsonl").read_text(encoding="utf8").splitlines()]
+        cls.q = {k["id"]: k for k in records}
+
+    def test_corrected_stability_in_scoring_copy(self):
+        q = self.q["023181-exam-undated-f2-13"]
+        p, b, c = 0.5, 10, 100
+        left = (p + b + c) * (p*b + p*c + b*c)
+        self.assertLess(left, p*b*c * (1 + 10**4 * 0.1))
+        self.assertIn("不稳定", q["answer"]["md"])
+        self.assertIn("466.3", q["answer"]["md"])
+        self.assertEqual(q["answer"]["origin"], "ai")
+        broken = self.q["023181-exam-undated-f2-11"]
+        self.assertTrue(broken["quality"]["quarantined"])
+        self.assertIn("正电源", broken["quality"]["quarantine_reason"])
+
+    def test_differential_sign_loaded_bias_and_diagrams(self):
+        sample = [self.q[f"023181-exam-undated-f3-{i:02}"] for i in range(1, 12)]
+        self.assertTrue(all(q["answer"]["origin"] == "ai" for q in sample))
+        self.assertEqual([i for i, q in enumerate(sample, 1) if q["solution"]["figures"]], [7, 8, 9])
+        self.assertIn("2.758", sample[6]["answer"]["md"])
+        self.assertIn("51", sample[8]["solution"]["md"])
+        self.assertIn("+g_mR_D", sample[9]["answer"]["md"])
+        for q in sample:
+            for f in [*q["stem"]["figures"], *q["solution"]["figures"]]:
+                self.assertEqual(hashlib.sha256((COURSE/f["path"]).read_bytes()).hexdigest(), f["sha256"])

@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 154,
-    "questions": 35368,
-    "quarantined": 1945,
+    "questions": 35293,
+    "quarantined": 2011,
     "by_origin": {
-      "official": 13892,
-      "community": 3783,
-      "ai": 17693
+      "official": 13694,
+      "community": 3785,
+      "ai": 17814
     }
   },
   "courses": [
@@ -474,11 +474,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 407,
-      "quarantined": 0,
+      "quarantined": 1,
       "by_origin": {
-        "official": 358,
+        "official": 354,
         "community": 0,
-        "ai": 49
+        "ai": 53
       },
       "exam_years": [
         2014,
@@ -491,9 +491,9 @@
         "meta": "courses/023181/meta.json"
       },
       "sha256": {
-        "questions": "5cea80ee3271cf3d6ab355ce9584dcb30738567a650f3f6cae67c56c0438376b",
+        "questions": "8a4865439e69f884d6e4ce7ac13780f796681ec208bb94ed85eb5bcbc5d62163",
         "taxonomy": "13b82f2c1c3797fac4df33f21bb080ddc0b0e2a336ea7a512f4f0c1e291b689a",
-        "meta": "b4a2a792efd404481865cf7e864fe7cd0b9f3d84a41ae10eb8202ad263f162ab"
+        "meta": "8feb2279e75a969ea0782fa72f6836c1549ec23048de7e53a10d59397546e2a2"
       }
     },
     {
@@ -644,11 +644,11 @@
       "department": "物理学院",
       "category": "common",
       "total": 276,
-      "quarantined": 5,
+      "quarantined": 68,
       "by_origin": {
-        "official": 176,
+        "official": 54,
         "community": 0,
-        "ai": 100
+        "ai": 222
       },
       "exam_years": [
         2004,
@@ -671,9 +671,9 @@
         "meta": "courses/PHYS1002B/meta.json"
       },
       "sha256": {
-        "questions": "c13996bce06d360b7d5ad55b4464224efbb8a9213f99c228257b923329539ae9",
+        "questions": "6e312ac4558e714a3dbf39cc3e19bc0a5ec43ca8aa8b8bc6cfed91352455ab6d",
         "taxonomy": "30625b0fff90371308944f1a4d84f81f4c81de5911ca0ef389f333f86a25e4ca",
-        "meta": "cd1c1fee1a31bd082ee59b405d43a8e7383678f5a1be16a9a1ff05fc9a896f96"
+        "meta": "b6cccedd6fe1a820f0d51db368f736c96125e66367671451c5f1b373021c5eee"
       }
     },
     {
@@ -2090,12 +2090,12 @@
       "name_en": "Numerical Methods",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 451,
-      "quarantined": 0,
+      "total": 376,
+      "quarantined": 2,
       "by_origin": {
-        "official": 279,
-        "community": 12,
-        "ai": 160
+        "official": 207,
+        "community": 14,
+        "ai": 155
       },
       "exam_years": [
         2006,
@@ -2120,9 +2120,9 @@
         "meta": "courses/MATH2001/meta.json"
       },
       "sha256": {
-        "questions": "094519d5c866fe9592c5e28d30df84737e52a1dc406337766d641cb5cfc14279",
+        "questions": "a0838130371a5c05943270f6716785b3c039133458325e8a5c1269f3eb6e3754",
         "taxonomy": "58e8adb7c6e1d429f880ca73a0273cfba6d4538062abad4d517829b9281f46db",
-        "meta": "47419cccd8e82b747a512d295cb4cae21df6fe86b10053b520dc78afe68d23cb"
+        "meta": "ba2b5f880923a1f696ed8c972f10fee6acb41d0da37fa7d065fb20c2e397dc03"
       }
     },
     {
