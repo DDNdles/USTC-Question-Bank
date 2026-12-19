@@ -39,3 +39,42 @@ $$
 置 $dT(s)=I_1\,ds/(\sigma\sqrt{D(s)})$。时间差为 $\int_{\theta_0}^{\theta}dT$，$\phi-\phi_0=\int_{\theta_0}^{\theta}(c_\phi-c_\psi\cos s)/(I_1\sin^2s)\,dT$，$\psi-\psi_0=\int_{\theta_0}^{\theta}[c_\psi/I_3-\cos s(c_\phi-c_\psi\cos s)/(I_1\sin^2s)]\,dT$。转折点按相应支拼接；若 $\theta$ 恒定，则用正则方程在该角度直接积分其余两角；极点另用非奇异坐标。
 
 **计数。** 五个大组，十四个有编号小问。II(2) 的两个明确括号共用一条新增；其余十三小问在本账覆盖（III(2)–(3) 只在明确标准修复后复用，不称字面成立）。
+
+## 2025 秋《理论力学A》朱界杰班公开档案
+
+[学生运营档案目录](https://ustcphyexam.github.io/SeniorPhy/)以 2025 秋期末朱界杰班列出[本 PDF](https://ustcphyexam.github.io/USTC/25FaTMAFinalZJJ.pdf)，也西固定 [022392 索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/022392.json)项 `mp-uexam-022392-2025-final-9aa0ea`，索引 blob `fc440d791aa4c88869240dd0793293f22620598c`。[固定档案](https://raw.githubusercontent.com/ustcphyexam/ustcphyexam.github.io/030019d0127dde40bbcd20215cc107313f092877/USTC/25FaTMAFinalZJJ.pdf)为 145,881 字节、7 个物理页，SHA-256 `81d93032834730d0b7b3ba91d61d4f4a9c76bc2f0021126b9eeb744bcefcc63a`，Git blob `f9fb994e9097ca9572e347b70aaf03ac77544d82`。归档首页印 2026 年 1 月 17 日，与索引的 2025 秋教学学期分开记录；首页为参考公式，不算考试题。课程班次有[同期 02239208 课程社区记录](https://icourse.club/course/4523/)支持；不把这份公开排版文件当作已认证官方原卷，也不据此确认具体命题人。以下以实际主线 `ed07208fcf487e0a3385aad2eb548c2a19ccd5ca` 的正常记录逐项核对，题解独立写作，不转载原版题文、图或排版。
+
+| 位置 | 覆盖结论 |
+| --- | --- |
+| p.2 I(1)–(2) | `022392-exam-2025f-f-zhu-01`。明确采用题给二次耦合角度势；一个杆长未完整列印，以参数给出全解，两个长度分支都只是有明示假设的解释。 |
+| p.3 II(1)–(3) | `022392-exam-2025f-f-zhu-02`。已知随时间移动的悬点、实验室坐标与二阶近似是同一新模型的三个连续输出。 |
+| p.4 III(1) | 正常 `022392-exam-2020-f2-03`(1) 的球坐标角块勒让德变换；加入独立径向块及本题势能得完整式，见下。 |
+| p.4 III(2)–(3) | `022392-exam-2025f-f-zhu-03`。核算角动量平方的守恒，给出它生成的相空间准对称及边界变化；旧题 `022392-exam-2020-f2-01`(2) 只有通用生成元公式与另一模型。 |
+| p.5 IV(1) | 正常 `022392-exam-2025-f-07`(1)，基础正则括号照字面即成立。 |
+| p.5 IV(2)–(3) | 正常 `022392-exam-2025-f-07`(2)–(3) 的公共题数学内容，及 `022392-exam-2019-f-01` 中机械角动量的实际证明。公开文件的径向矢量印法有问题；按下述标准修复时才称覆盖。 |
+| p.6 V(1)–(3) | 正常 `022392-exam-2025-f-13`，同一对称重陀螺。明确本纸第 (3) 问指定从主函数 $S$ 导出求积。 |
+| p.7 VI(1)–(3) | 正常 `022392-exam-2025-f-10`，也见正常 `022392-exam-2021f-f-01`。该页下方非数学附语不计。 |
+
+I 的刚度来自明确给出的弹簧能，不能以按连点微位移重新假设的弹性势替换。正常 `022392-exam-2021f-m-09` 是滑块与串联双摆，`022392-exam-2026-f-01` 为同质量带电双摆，均没有本题的惯性和恢复矩阵。图中弹簧连接左杆中点与右杆末端；图不是刻度尺，若额外采用竖直平衡、同高悬点、弹簧处于自然长度的解释才得到右杆长 $\ell$。II 对照的正常 `022392-exam-2020-f2-03`(1) 悬点固定；移动支座环境中的 $x-x_s(t)$ 不能直接删除。该两页的求解条件可用文字完整给出，无需重放原图。
+
+**III(1) 的完整适配。** 球坐标角动能在固定 $r$ 的每一速度纤维正是旧题把杆长 $l$ 换成 $r$ 的二次型，即 $mr^2(\dot\theta^2+\sin^2\theta\,\dot\phi^2)/2$。因此 $p_\theta=mr^2\dot\theta,\ p_\phi=mr^2\sin^2\theta\,\dot\phi$；径向速度是独立的一块，$p_r=m\dot r$。对三项作勒让德变换，原振子势能取正号，得
+$$
+H=\frac{p_r^2}{2m}+\frac{p_\theta^2+p_\phi^2/\sin^2\theta}{2mr^2}+\frac{kr^2}{2}.
+$$
+这里只在球坐标非奇异区作逐纤维变换，不假定 $r$ 随时间固定。
+
+**IV 的字面限度及公共题。** 正则量总有 $\{x_i,p_j\}=\delta_{ij},\ \{p_i,p_j\}=0$。本页动能已写成模平方，不同于冯班回忆稿的漏平方；但场式仍排成 $g\mathbf r/r^2$（粗箭头位置矢量，下一式又专门定义了带帽单位矢量）。按字面，常量 $g\ne0$ 时 $r>0$ 处的散度为 $g/r^2$，不能是向量势的旋度。只有按公共题正常旧解的 $\mathbf B=g\hat{\mathbf r}/r^2$ 才验证后两项。记 $\boldsymbol\pi=\mathbf p-e\mathbf A/c,\ \kappa=eg/c,\ \mathbf L=\mathbf r\times\boldsymbol\pi$；有 $\{\pi_i,\pi_j\}=\kappa\epsilon_{ijk}x_k/r^3$。计算 $\{L_i,\pi_j\}$ 得 $\epsilon_{ijk}\pi_k+\kappa(\delta_{ij}/r-x_ix_j/r^3)$；后半段正为 $\kappa\{\hat r_i,\pi_j\}$。所以 $J_i=L_i-\kappa\hat r_i$ 满足 $\{J_i,\pi_j\}=\epsilon_{ijk}\pi_k$、$\{J_i,x_j\}=\epsilon_{ijk}x_k$。前式对 $H=|\boldsymbol\pi|^2/(2m)$ 给守恒，两式再以 Leibniz 法则作用到 $\mathbf L$ 和 $\hat{\mathbf r}$，得 $\{J_i,J_j\}=\epsilon_{ijk}J_k$。这是离原点的局部规范计算，不声称字面场的后两项成立。
+
+**V(3) 的主函数路径。** 取 $\theta$ 自竖直向上，$A=p_\phi,\ B=p_\psi$。旧哈密顿量为 $H=p_\theta^2/(2I_1)+U_{\rm eff}(\theta;A,B)$，其中
+$$
+U_{\rm eff}(s;A,B)=\frac{(A-B\cos s)^2}{2I_1\sin^2s}+\frac{B^2}{2I_3}+mgl\cos s.
+$$
+在 $0<\theta<\pi$、$E>U_{\rm eff}$ 的一支上，令 $P(s)=\sigma\sqrt{2I_1(E-U_{\rm eff}(s;A,B))}$，主函数
+$$
+S=A\phi+B\psi-Et+\int_{\theta_0}^{\theta}P(s)\,ds.
+$$
+对 $E,A,B$ 微分并把各偏导设为常数，于是 $t-t_0=\int I_1/P\,ds$，$\phi-\phi_0=\int(\partial_A U_{\rm eff}) I_1/P\,ds$，$\psi-\psi_0=\int(\partial_B U_{\rm eff}) I_1/P\,ds$，每个积分上下限均为 $\theta_0,\theta$，不求实际积分值。转折处换支，恒定倾角或极点分别用相应正则方程或非奇异坐标。
+
+**VI 的三个输出。** 按题给 $\omega>0$ 的谐振约定，非奇异支上 $p=\omega q\cot(2\pi Q)$、$P=\pi\omega q^2/\sin^2(2\pi Q)$，且 $K=\omega P/(2\pi)$。因此 $P=P_0,\ Q=Q_0+\omega(t-t_0)/(2\pi)$，再令 $q=\pm\sqrt{P_0/(\pi\omega)}\sin(2\pi Q)$、$p=\pm\sqrt{\omega P_0/\pi}\cos(2\pi Q)$（同一符号）；图的极点外使用连续的原变量解，$P_0=0$ 给平衡点。
+
+总计六大题、十七个印有编号的小问；七个由三条新记录承担，十个归入本覆盖账，其中 IV(2)–(3) 明示只涵盖修复后的定式，I 的杆长保持条件而非冒认唯一原始数据。

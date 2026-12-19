@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 157,
-    "questions": 35397,
+    "questions": 35400,
     "quarantined": 3344,
     "by_origin": {
       "official": 11436,
       "community": 3736,
-      "ai": 20225
+      "ai": 20228
     }
   },
   "courses": [
@@ -1543,12 +1543,12 @@
       "name_en": "Theoretical Mechanics (A)",
       "department": "物理学院",
       "category": "professional",
-      "total": 298,
+      "total": 301,
       "quarantined": 156,
       "by_origin": {
         "official": 2,
         "community": 0,
-        "ai": 296
+        "ai": 299
       },
       "exam_years": [
         2016,
@@ -1568,9 +1568,9 @@
         "meta": "courses/022392/meta.json"
       },
       "sha256": {
-        "questions": "3ddd1c3444579026c597b52fd54517b8d86c29b95344597611258baa4ce983ef",
+        "questions": "6e5daacf2396725ca591bd28f69aa106557a93096744a0342a3424990dbb0226",
         "taxonomy": "1a835ed4247da7ee3e20d229d4a8435023bfd362c8a48633bac83705fbdccf10",
-        "meta": "1d50381e0d356705883070f2b53d352830b3e3cd4d12e603abe2d4e283d0f959"
+        "meta": "d53f0a9c5069d846ba6002c9c95ee81af56a10fe562a48a8153e03f27e47767c"
       }
     },
     {
