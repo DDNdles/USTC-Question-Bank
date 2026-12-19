@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 264,
-    "questions": 39816,
+    "courses": 267,
+    "questions": 39941,
     "quarantined": 2859,
     "by_origin": {
       "official": 12227,
       "community": 6405,
-      "ai": 21184
+      "ai": 21309
     }
   },
   "courses": [
@@ -7670,6 +7670,85 @@
         "questions": "4b3220c343e4c43b46f0ede6157e6b714aea10b1957bfabef3c566f30143bae5",
         "taxonomy": "891616fe0c5dbc867799ccb8c5842874f87b139a3b0bff6977c356ae1eb3dd27",
         "meta": "0764f2a8e0a1db18c921d9ff937ef572e358f8facd4b9f807627399032c521dd"
+      }
+    },
+    {
+      "code": "FL1010",
+      "name": "英语读写进阶I",
+      "name_en": "English Reading & Writing Upper Intermediate I",
+      "department": "外语教学中心",
+      "category": "common",
+      "total": 104,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 104
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/FL1010/questions.jsonl",
+        "taxonomy": "courses/FL1010/taxonomy.json",
+        "meta": "courses/FL1010/meta.json"
+      },
+      "sha256": {
+        "questions": "ef99156f93d805130ba943f71151ec2534c3549b2a4ea1f1e2fb6015b10b39ed",
+        "taxonomy": "cab67e46e42fcbac54ed67cacddc5a2f16d466246b05db5f48e30db3e0b6813d",
+        "meta": "1cb72da6fc562e3b01a61f3a559f2c7e21db58d09b2c420b33d3d93f3a795bca"
+      }
+    },
+    {
+      "code": "GEOP3008",
+      "name": "磁流体力学",
+      "name_en": "Magnetohydrodynamics",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 6,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 6
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/GEOP3008/questions.jsonl",
+        "taxonomy": "courses/GEOP3008/taxonomy.json",
+        "meta": "courses/GEOP3008/meta.json"
+      },
+      "sha256": {
+        "questions": "58da563bd91e50ea20d80b110d3d3b23a7600885ebd39f346522d71748910b61",
+        "taxonomy": "e7445ab877c247eccff871e34ceecf4e66773ab5b46ef380983eccc258d83344",
+        "meta": "ade06e0916ef8d8115b3ff434e65e8869ab11377e25b406b2b25f7c3be6d2c10"
+      }
+    },
+    {
+      "code": "HS1504",
+      "name": "科技考古概论",
+      "name_en": "Introduction to Science and Technology Archaeology",
+      "department": "科技史与科技考古系",
+      "category": "common",
+      "total": 15,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 15
+      },
+      "exam_years": [
+        2024
+      ],
+      "paths": {
+        "questions": "courses/HS1504/questions.jsonl",
+        "taxonomy": "courses/HS1504/taxonomy.json",
+        "meta": "courses/HS1504/meta.json"
+      },
+      "sha256": {
+        "questions": "aa70d6ee008c384e271365fdd3547747f7dd57eab70ba6f4b632b5bcc10f6970",
+        "taxonomy": "5477c9c3bc148910c91c8148fbf06f447686ba95d3e9e49042d94a50f7a91ea2",
+        "meta": "e19f5270a51903143e4079d4f41ccd42d9599e5b4b13db93d28a569c647e3e7b"
       }
     }
   ]

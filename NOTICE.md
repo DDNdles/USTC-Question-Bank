@@ -898,6 +898,9 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 | `019174` 无机与分析化学实验 | `xhs2-study` | third_party_notes | 《无机与分析化学实验讲义》（中国科学技术大学化学与材料科学学院化学实验教学中心编，USTC 课程资料簿 https://ustcguide.gitbook.io/coursedata/ke-cheng-zi-liao/hua-xue/wu-ji-yu-fen-xi-hua-xue-shi-yan.md 所列“教材”条目，经 https://easylink.cc/mqlhqk 获取扫描版 PDF 59 页）中各实验的思考题与预习问答；讲义版权归原作者，本题库仅作结构化整理与独立解答，未收录原件。 |
 | `FL1003` 英语交流I | `xhs2-study` | third_party_notes | USTC 评课社区原帖 https://icourse.club/course/19192/#review-26294 的附件 questions for discussion.doc（Topics for Discussion，6 道英语课堂讨论题及参考链接，文档 HTTP Last-Modified 2021-01-18，SHA-256 f134f96a670d6e3ce41b734e49dc551bb3aae11f7baa1c133b3f3c707516dd4f）；原资料无答案，参考回答为独立撰写。 |
 | `FL1008` 英语交流进阶II | `xhs2-study` | third_party_notes | USTC 评课社区原帖 https://icourse.club/course/21302/#review-50078（2022春点评）附件《Final of Communication Class.pdf》（1 页，SHA-256 628aa9c49c10a5a03efee6a7a0622d7b23e029c1e80c6935cd290c64df73b839），含 1 道期末口语考试话题与备考提纲；原资料无答案，参考回答为 AI 独立撰写。 |
+| `FL1010` 英语读写进阶I | `xhs2-study` | third_party_textbook | USTC 评课社区原帖 https://icourse.club/course/19213/#review-75731 附件 relative clause.pdf 与 infinitives.pdf（扫描教材《英语语法新思维中级教程——通悟语法》Chapter 2 定语从句、Chapter 4 不定式）中的综合训练一、选择最佳答案填空，共 104 题；版权归原作者与出版方，仅结构化录题并署名。 |
+| `GEOP3008` 磁流体力学 | `xhs2-study` | third_party_notes | 评课社区 GEOP3008 原帖附件《磁流体力学英文讲义（MHD 2023S）》（汪毓明，2023 春，222 页）中 6 道完整可独立作答的行内思考题；版权归原作者，见 NOTICE.md。 |
+| `HS1504` 科技考古概论 | `xhs2-study` | third_party_community | USTC 评课社区课程 20896（HS1504 科技考古概论）2024 秋点评所附学生整理附件《科技考古0.docx》的“附：题”部分（2024 秋期末回忆版试题：名词解释 8 选 5、简答 5 选 3、论述 3 选 1），收录其中题面完整的 15 道题目；原附件未附答案，答案为模型独立撰写。 |
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

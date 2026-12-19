@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "GEOP3008",
+  "name": "磁流体力学",
+  "name_en": "Magnetohydrodynamics",
+  "department": "地球和空间科学学院",
+  "category": "professional",
+  "description": "本批从评课社区《磁流体力学》（GEOP3008）课程原帖附件《磁流体力学英文讲义（MHD 2023S）》（汪毓明，2023 年春，222 页）中摘录 6 道题面完整、可独立作答的行内思考题，覆盖热传导、不可压条件、磁通量管拉伸、分层大气标高及 MHD 波动模式；答案由补题代理独立推导。其余两份资料（期末复习考点提纲 PPTX、讲义公式含义表 DOCX）及讲义中上下文依赖的设问已登记为跳过项。",
+  "stats": {
+    "total": 6,
+    "quarantined": 0,
+    "taxonomy_nodes": 4,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 6
+    },
+    "by_type": {
+      "solve": 6
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 2,
+      "3": 4,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 6,
+      "rights": "third_party_notes",
+      "description": "评课社区 GEOP3008 原帖附件《磁流体力学英文讲义（MHD 2023S）》（汪毓明，2023 春，222 页）中 6 道完整可独立作答的行内思考题；版权归原作者，见 NOTICE.md。"
+    }
+  ],
+  "known_notes": [
+    "《磁流体力学英文讲义（MHD 2023S）》为汪毓明老师自编英文讲义（2023 年春，评课社区原帖附件《一套纯英文讲义》），正文中的行内 Question 多为依赖上下文或图式的课堂设问；本批仅录入 6 道题面完整、可独立作答的思考题，其余逐条登记 rejected_items（incomplete_question）。",
+    "《磁流体力学 期末复习考点提纲(PPTX)》仅 5 页 Review 章节目录与考点关键词；《磁流体力学讲义公式含义表》为公式号/物理意义速查表，均无完整题目。",
+    "评课社区附件需登录访问，本次通过已登录 Edge 后台会话下载原件并核对哈希；原件不进入仓库。",
+    "6 题均为讲义行内 Question 摘录且无官方标准答案，答案由补题代理独立推导并做量纲/极限核验，answer.origin=ai，建议人工复查。"
+  ],
+  "files": {
+    "questions": "courses/GEOP3008/questions.jsonl",
+    "taxonomy": "courses/GEOP3008/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "58da563bd91e50ea20d80b110d3d3b23a7600885ebd39f346522d71748910b61",
+    "taxonomy": "e7445ab877c247eccff871e34ceecf4e66773ab5b46ef380983eccc258d83344"
+  }
+}

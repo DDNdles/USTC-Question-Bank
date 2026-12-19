@@ -4,6 +4,24 @@
 
 | 课号 | 课程名 | 状态 | 新增题数 | 编写/录入贡献者 | 独立复核贡献者 | 来源批次 | 备注 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| FL1010 | 英语读写进阶I | verified | 104 | author-FL1010-1, author-FL1010-2, author-FL1010-3 | verifier-FL1010-1, verifier-FL1010-2, verifier-FL1010-3, verifier-FL1010-4, verifier-FL1010-5, verifier-FL1010-6 | xhs2-study | verified |
+| GEOP3008 | 磁流体力学 | verified | 6 | author-GEOP3008-1 | verifier-GEOP3008-1 | xhs2-study | verified |
+| HS1504 | 科技考古概论 | verified | 15 | author-HS1504-1 | verifier-HS1504-1 | xhs2-study | verified |
+| HS1509M | 经济与社会：如何用决策思维洞察生活 | skipped | 0 | author-HS1509M-1 | — | — | 资源0为2022-04-21直播课大纲docx（25,802字节），仅知识点与讨论话题，无完整题目；课程无题，未建 fragment/courses。 |
+| HS1519 | 中国文化史 | skipped | 0 | author-HS1519-1 | — | — | 资源0（icourse.club 评课社区登录附件 第九讲 佛教文化.ppt）已通过已登录 Edge 后台会话下载并抽取全部文本；内容为佛教文化知识点课件，无可录题目，整份资源按 topic_only 跳过。 |
+| HS1536 | 大学生健康教育 | skipped | 0 | author-HS1536-1 | — | — | 资源0（intake-login-HS1536-66753755bc0690cc，大学生健康教育 复习背诵提纲，icourse-club 登录附件）已通过已登录 Edge 会话后台下载，SHA-256 77495778e54ed55eb987307f0025efa70629c506b88cf6cfda5aab530eee5e19（与快照一致，67646 字节）。抽取全文401段、10张药物总结表，内容为课程知识点背诵提纲与用药总结表，无独立题干/可作答题目，按 topic_only 跳过。课程仅此1条资源，无题，status=skipped。 |
+| HS1560 | 电影音乐艺术 | skipped | 0 | author-HS1560-1 | — | — | author-HS1560-1 切片 [0,1) 完成（2026-12-20）：唯一资源为公开 GitHub 仓库 LuckytoeUSTC/the-last-emperor-film-music（书籍课程《电影音乐艺术》展示材料与课程讲义）。官方目录 API 核对：HS1560 电影音乐艺术 / Film Music Art / 艺术教学中心。离线核读 4 份 PDF 文字层（531 页）及 22 份 md/json/文本；raw 共 26 文件、39,382,398 字节，逐文件 SHA-256 清单见 extracted/HS1560/r0_download_manifest.json（本资源 sha256 字段即该清单哈希）。全部材料为讲义知识点、开放式课外思考/观看作业、学生展示成品、评分规则、影片研究资料与教师评审配置，无可独立作答题目；课程置 skipped，未建 fragment/courses。 |
+| HS1577M | 欧洲文明的现代历程 | skipped | 0 | author-HS1577M-1 | — | — | 切片[0,1)完成：唯一资源为icourse.club登录附件学生小论文（SHA-256与书架快照一致），non-question，整课无题，置skipped。 |
+| HS1581 | 中国传统医学思想与文化 | skipped | 0 | author-HS1581-1 | — | — | 切片 [0,2) 两资源均无可录题：r0 USTC 慕课页仅课程简介且提示课程未开课（no_question）；r1 评课社区 course/20899 review-93210 附件为 7 页学生课程论文《西方表观遗传与传统运气禀赋的比较与融合》（topic_only），经已登录 Edge 会话确认附件 URL 后 HTTP 下载并核对 SHA-256=c1f04738…351d、1738321 字节。未创建 fragment。 |
+| HS1584 | 当代科技艺术 | skipped | 0 | author-HS1584-1 | — | — | 资源0（个人调研与作品）已读完全部10个文件：无试卷/作业/习题，仅学生调研与作品PPT、作品制作截图、AI工具链接、教材第1章节选、参考展册/海报及空白PPT模板，按 skipped 登记，无题目。 |
+| HS1589 | 元宇宙导论 | skipped | 0 | author-HS1589-1 | — | — | 唯一资源为 GitHub 仓库 hehaha68/USTC_2022Spring_An-introduction-to-Metaverse（学生大作业作品与报告），经 API 文件树核验与 PDF 文字层抽取，无任何可录题目，整课 skipped。原始报告 PDF、简表与 README 已存入 raw/HS1589/。 |
+| HS1590 | 中国纸墨笔砚 | skipped | 0 | author-HS1590-1 | — | — | 唯一资源为评课社区附件《中国纸墨笔砚课程笔记.pdf》（王建平，2022春，15页），文字层抽取通读后确认全篇为理论课知识点笔记，无题目/习题，按topic_only跳过，未建 fragment。 |
+| HS1593 | 西方文明史 | skipped | 0 | author-HS1593-1 | — | — | author-HS1593-1 完成切片 [0,3)：3 条资源均为 USTC 评课社区课程 21813 原帖附件（review-102738/91948/102761，公开 PDF 直链已核对哈希），内容为学生课程大作业示例论文与课堂课件节选，无独立可作答题目，按 AGENTS 不录题、整课记 skipped，不建 fragment/courses；逐条 rejected_items 与排除原因已登记。 |
+| HS1606 | 化学与艺术-手工印染 | skipped | 0 | author-HS1606-1 | — | — | 切片[0,2)已处理：2条login资源均从icourse.club原帖附件直链下载（化学印染.pdf、化学扎染展示-赵恩冲.pptx），逐页抽取文字确认均为学生结课作品展示/大作业汇报，无题目，整课skipped。 |
+| HS1634 | 宋代美学 | skipped | 0 | author-HS1634-1 | — | — | author-HS1634-1: 唯一资源为2023秋课堂笔记docx（SHA-256 与书架快照一致，834215字节，7张图片均非题目），通读全文无习题/考试题，按 no_question 跳过。 |
+| HS1651 | 西方音乐通史 | skipped | 0 | author-HS1651-1 | — | — | 3条资源均为icourse-club课程24787 2025春点评附件：课程笔记Notes.pdf、拉二pre展示PDF、拉德茨基进行曲项目zip+pptx。逐份核读后均为讲义/展示/乐谱/教材资料，无题面完整可独立作答的题目，按skipped登记。 |
+| HS1653 | 音乐来信——走进交响世界 | skipped | 0 | author-HS1653-1 | — | — | 资源 0 已通过已登录 Edge 后台会话从评课社区原帖 review-93041 下载附件（SHA-256 与书架快照一致，26240192 字节），解包 4 个成员均为门德尔松 Op.12 乐谱/简谱/鉴赏分析材料，无题目，整课无可录题，标记 skipped。 |
+| HS2001 | 科学、技术与工程导论 | skipped | 0 | author-HS2001-1 | — | — | 唯一资源为2页手写开卷资料（科学/技术/工程概念、数学与信息学专业方向、教师名录等知识点整理），无题目，课程无题可录。 |
 | 019174 | 无机与分析化学实验 | verified | 54 | author-019174-1, author-019174-2, author-019174-3, author-019174-4 | verifier-019174-1, verifier-019174-2, verifier-019174-3, verifier-019174-4 | xhs2-study | verified |
 | FL1003 | 英语交流I | verified | 6 | author-FL1003-1 | verifier-FL1003-1 | xhs2-study | verified |
 | FL1005 | 英语读写I | skipped | 0 | author-FL1005-1 | — | — | 全部 3 条资源均为课程总结图示、词汇复习词表与阅读策略课件/群聊截图，均无完整可独立作答题目，无题可录。资源 1 虽标记 login，经已登录浏览器会话确认附件 URL 后直接下载成功。 |

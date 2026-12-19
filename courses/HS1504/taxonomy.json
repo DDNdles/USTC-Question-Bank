@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "course_code": "HS1504",
+  "nodes": [
+    {
+      "id": "cHS1504.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "科技考古学基本概念与比较形态学",
+      "chapter_ref": null
+    },
+    {
+      "id": "cHS1504.hominin",
+      "parent_id": null,
+      "level": 1,
+      "name": "古人类演化与人类起源",
+      "chapter_ref": null
+    },
+    {
+      "id": "cHS1504.agriculture",
+      "parent_id": null,
+      "level": 1,
+      "name": "农业起源与植物考古",
+      "chapter_ref": null
+    },
+    {
+      "id": "cHS1504.provenance",
+      "parent_id": null,
+      "level": 1,
+      "name": "文物溯源与产地分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "cHS1504.jade",
+      "parent_id": null,
+      "level": 1,
+      "name": "玉料来源与玉器考古",
+      "chapter_ref": null
+    },
+    {
+      "id": "cHS1504.isotope",
+      "parent_id": null,
+      "level": 1,
+      "name": "同位素与地球化学考古",
+      "chapter_ref": null
+    },
+    {
+      "id": "cHS1504.bronze",
+      "parent_id": null,
+      "level": 1,
+      "name": "青铜器矿料来源与产地分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "cHS1504.ceramics",
+      "parent_id": null,
+      "level": 1,
+      "name": "陶瓷考古与烧成温度",
+      "chapter_ref": null
+    },
+    {
+      "id": "cHS1504.civilization",
+      "parent_id": null,
+      "level": 1,
+      "name": "中华文明史与大数据考古应用",
+      "chapter_ref": null
+    }
+  ]
+}

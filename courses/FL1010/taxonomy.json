@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "course_code": "FL1010",
+  "nodes": [
+    {
+      "id": "cfl1010.relative-clause",
+      "parent_id": null,
+      "level": 1,
+      "name": "定语从句",
+      "chapter_ref": null
+    },
+    {
+      "id": "cfl1010.relative-clause-prep",
+      "parent_id": "cfl1010.relative-clause",
+      "level": 2,
+      "name": "介词+关系代词",
+      "chapter_ref": null
+    },
+    {
+      "id": "cfl1010.infinitive",
+      "parent_id": null,
+      "level": 1,
+      "name": "动词不定式",
+      "chapter_ref": null
+    },
+    {
+      "id": "cfl1010.infinitive.as-adverbial",
+      "parent_id": "cfl1010.infinitive",
+      "level": 2,
+      "name": "不定式作状语与定语",
+      "chapter_ref": null
+    },
+    {
+      "id": "cfl1010.infinitive.as-object",
+      "parent_id": "cfl1010.infinitive",
+      "level": 2,
+      "name": "不定式作宾语与宾语补足语",
+      "chapter_ref": null
+    },
+    {
+      "id": "cfl1010.infinitive.tense-voice",
+      "parent_id": "cfl1010.infinitive",
+      "level": 2,
+      "name": "不定式的时态与语态",
+      "chapter_ref": null
+    },
+    {
+      "id": "cfl1010.bare-infinitive",
+      "parent_id": "cfl1010.infinitive",
+      "level": 2,
+      "name": "省略 to 的不定式",
+      "chapter_ref": null
+    }
+  ]
+}
