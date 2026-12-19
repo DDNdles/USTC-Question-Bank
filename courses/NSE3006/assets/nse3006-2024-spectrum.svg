@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="340" viewBox="0 0 620 340" font-family="Arial, 'Microsoft YaHei', sans-serif">
+  <line x1="70" y1="290" x2="580" y2="290" stroke="#333" stroke-width="2"/>
+  <line x1="70" y1="290" x2="70" y2="30" stroke="#333" stroke-width="2"/>
+  <text x="325" y="328" text-anchor="middle" font-size="15">中子能量 E（对数坐标）</text>
+  <text x="22" y="160" text-anchor="middle" font-size="15" transform="rotate(-90 22 160)">φ(E) 中子通量密度</text>
+  <path d="M80,280 C105,270 120,235 140,175 C155,130 175,115 190,120 C205,125 215,160 230,190 C250,230 270,250 300,258 C340,266 400,262 425,256 C431,248 435,220 440,206 C444,197 448,199 453,212 C466,236 480,260 495,274 C510,285 535,287 560,287" fill="none" stroke="#1f5fa8" stroke-width="3"/>
+  <line x1="235" y1="290" x2="235" y2="40" stroke="#999" stroke-dasharray="4 4"/>
+  <line x1="440" y1="290" x2="440" y2="40" stroke="#999" stroke-dasharray="4 4"/>
+  <text x="150" y="270" font-size="13" text-anchor="middle">热中子 Maxwell 谱</text>
+  <text x="328" y="220" font-size="13" text-anchor="middle">1/E 减速区（超热中子）</text>
+  <text x="500" y="250" font-size="13" text-anchor="middle">裂变中子谱</text>
+  <text x="505" y="225" font-size="12" text-anchor="middle">平均 ~2 MeV</text>
+  <text x="190" y="45" font-size="13" text-anchor="middle">~0.025 eV</text>
+  <text x="440" y="45" font-size="13" text-anchor="middle">~0.7–1 MeV（裂变谱峰）</text>
+  <text x="235" y="310" font-size="13" text-anchor="middle">约 1 eV</text>
+</svg>

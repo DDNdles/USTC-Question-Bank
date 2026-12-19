@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "NSE3006",
+  "nodes": [
+    {
+      "id": "cnse3006.neutron_physics",
+      "parent_id": null,
+      "level": 1,
+      "name": "核反应堆核物理基础与中子截面",
+      "chapter_ref": null
+    },
+    {
+      "id": "cnse3006.moderation",
+      "parent_id": null,
+      "level": 1,
+      "name": "中子慢化与共振吸收",
+      "chapter_ref": null
+    },
+    {
+      "id": "cnse3006.diffusion",
+      "parent_id": null,
+      "level": 1,
+      "name": "中子扩散理论",
+      "chapter_ref": null
+    },
+    {
+      "id": "cnse3006.critical",
+      "parent_id": null,
+      "level": 1,
+      "name": "均匀反应堆临界理论",
+      "chapter_ref": null
+    },
+    {
+      "id": "cnse3006.multigroup",
+      "parent_id": null,
+      "level": 1,
+      "name": "分群扩散理论与均匀化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cnse3006.reactivity",
+      "parent_id": null,
+      "level": 1,
+      "name": "反应性随时间变化与氙毒燃耗",
+      "chapter_ref": null
+    },
+    {
+      "id": "cnse3006.temperature",
+      "parent_id": null,
+      "level": 1,
+      "name": "温度效应与反应性控制",
+      "chapter_ref": null
+    },
+    {
+      "id": "cnse3006.kinetics",
+      "parent_id": null,
+      "level": 1,
+      "name": "反应堆动力学与点堆模型",
+      "chapter_ref": null
+    }
+  ]
+}

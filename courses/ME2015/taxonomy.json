@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "course_code": "ME2015",
+  "nodes": [
+    {
+      "id": "cme2015.mechanical",
+      "parent_id": null,
+      "level": 1,
+      "name": "材料力学性能与硬度指标",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2015.structure",
+      "parent_id": null,
+      "level": 1,
+      "name": "金属晶体结构与缺陷",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2015.phase",
+      "parent_id": null,
+      "level": 1,
+      "name": "铁碳相图与组织组成",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2015.heat_treatment",
+      "parent_id": null,
+      "level": 1,
+      "name": "钢的热处理原理与工艺",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2015.steel",
+      "parent_id": null,
+      "level": 1,
+      "name": "碳钢与合金钢",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2015.nonferrous",
+      "parent_id": null,
+      "level": 1,
+      "name": "有色金属及其合金",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2015.processability",
+      "parent_id": null,
+      "level": 1,
+      "name": "材料工艺性能与成形性",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2015.plastic",
+      "parent_id": null,
+      "level": 1,
+      "name": "塑性成形与可锻性",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2015.casting",
+      "parent_id": null,
+      "level": 1,
+      "name": "铸造成形与铸造应力",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2015.welding",
+      "parent_id": null,
+      "level": 1,
+      "name": "焊接成形与焊接应力变形",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2015.selection",
+      "parent_id": null,
+      "level": 1,
+      "name": "工程材料选用与热处理方案",
+      "chapter_ref": null
+    }
+  ]
+}

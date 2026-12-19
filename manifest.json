@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 230,
-    "questions": 38662,
+    "courses": 237,
+    "questions": 38891,
     "quarantined": 2859,
     "by_origin": {
-      "official": 12191,
-      "community": 5573,
-      "ai": 20898
+      "official": 12207,
+      "community": 5656,
+      "ai": 21028
     }
   },
   "courses": [
@@ -6778,6 +6778,202 @@
         "questions": "37457ed8e2479cdc8cb3d7978ad550fe703f37a5b5fed1c24e1ed18f528687f1",
         "taxonomy": "cd497d219a021d297da8e736c4a65b4d86a96b5bcbfb89f329266f4bd35d2303",
         "meta": "320e83b7fe54ecca6004abe25ade122bfc8edab9c399f2ac1716120db17aeccb"
+      }
+    },
+    {
+      "code": "GEOP3009",
+      "name": "空间物理学导论",
+      "name_en": "空间物理学导论",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 31,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 31
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/GEOP3009/questions.jsonl",
+        "taxonomy": "courses/GEOP3009/taxonomy.json",
+        "meta": "courses/GEOP3009/meta.json"
+      },
+      "sha256": {
+        "questions": "0d689d746d036ca0087374f2f3c1c26ceef1922444b1353570a5a31d32794fcc",
+        "taxonomy": "d49f015c5fbe6abb184102834abd80214a1dede426b080fde5691061d22b8fdb",
+        "meta": "f3089dd66cf848ea6cd2895f9f47726abc73e955731e89ded837fc4254fd39f0"
+      }
+    },
+    {
+      "code": "MATH2501",
+      "name": "复变函数(化学)",
+      "name_en": "Complex Analysis (Chemistry)",
+      "department": "化学物理系",
+      "category": "professional",
+      "total": 21,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 21
+      },
+      "exam_years": [
+        2024
+      ],
+      "paths": {
+        "questions": "courses/MATH2501/questions.jsonl",
+        "taxonomy": "courses/MATH2501/taxonomy.json",
+        "meta": "courses/MATH2501/meta.json"
+      },
+      "sha256": {
+        "questions": "c427bab37f3b30caf93de043bd6226528e251cd9b843b1c843bbf388cd37ab82",
+        "taxonomy": "cfb7b6272aecf39d547a066e970e1703720d2b54374006c1a0330a0f75015395",
+        "meta": "bebc43287647c301e3061ad1a32d9a8e7bc4c53c59a3b11c79acc52f2fe1f1ba"
+      }
+    },
+    {
+      "code": "ME2010",
+      "name": "材料力学A",
+      "name_en": "Mechanics of Materials A",
+      "department": "近代力学系",
+      "category": "professional",
+      "total": 16,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 16,
+        "community": 0,
+        "ai": 0
+      },
+      "exam_years": [
+        2017,
+        2019
+      ],
+      "paths": {
+        "questions": "courses/ME2010/questions.jsonl",
+        "taxonomy": "courses/ME2010/taxonomy.json",
+        "meta": "courses/ME2010/meta.json"
+      },
+      "sha256": {
+        "questions": "da3b1a682281ce61e4dfe37c0783381cc7dc81a53246f4abd8b802895f8bf041",
+        "taxonomy": "694638f2483358f286a539012f5ffcaf81d9c4d4e8b7b9ac5ce39f7b403aab2d",
+        "meta": "07bf8bc4892a90e050664883d4dbad664b0f7101cea8dd0816f5d8a279561bda"
+      }
+    },
+    {
+      "code": "ME2015",
+      "name": "工程材料及成型技术基础",
+      "name_en": "Fundamentals of Engineering Materials and Forming Technology",
+      "department": "精密机械与精密仪器系",
+      "category": "professional",
+      "total": 24,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 24
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/ME2015/questions.jsonl",
+        "taxonomy": "courses/ME2015/taxonomy.json",
+        "meta": "courses/ME2015/meta.json"
+      },
+      "sha256": {
+        "questions": "d3744b39314dce6bce96a36a553504a8885a9dd99c0293e73eb6f3102231b2b3",
+        "taxonomy": "65e4867dd1c50c032af5204449d69b9fef41b8dd2868b625083717f007b0caee",
+        "meta": "db97114eeffd458090f68ffac2c86ef7aa7c72be74e4ed6af0c6ec1a63e86015"
+      }
+    },
+    {
+      "code": "NSE3006",
+      "name": "反应堆物理",
+      "name_en": "Reactor Physics",
+      "department": "核科学技术学院",
+      "category": "professional",
+      "total": 97,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 77,
+        "ai": 20
+      },
+      "exam_years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2024
+      ],
+      "paths": {
+        "questions": "courses/NSE3006/questions.jsonl",
+        "taxonomy": "courses/NSE3006/taxonomy.json",
+        "meta": "courses/NSE3006/meta.json"
+      },
+      "sha256": {
+        "questions": "5e91feda775c16289923b02b010147086fd5a96f4ff89a458c404e385cb906ca",
+        "taxonomy": "6b508ff37bfae6e1cbc6e47dce69134834881e64694ad29735ff912dd39eef70",
+        "meta": "f544992148dbfcf1433c35b9654068b019c6aa33f2dd751cd2b2f2fb416b223d"
+      }
+    },
+    {
+      "code": "PLNT3006",
+      "name": "天体生物学",
+      "name_en": "天体生物学",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 12,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 12
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/PLNT3006/questions.jsonl",
+        "taxonomy": "courses/PLNT3006/taxonomy.json",
+        "meta": "courses/PLNT3006/meta.json"
+      },
+      "sha256": {
+        "questions": "ca1b268d6908ff4842e95af1fb9823bdb8e3d49679e6c5da78f227def0f7e2ef",
+        "taxonomy": "b11245ab1cdd96363f2e367c1eaabb98df4d054c4b0744a252f06708638ae368",
+        "meta": "abf9a1bc3c37e7dedd16977061a160218a5f3e4d29431f0b3796582345917ed6"
+      }
+    },
+    {
+      "code": "STAT3001",
+      "name": "机器学习方法",
+      "name_en": "Machine Learning Methods",
+      "department": "统计与金融系",
+      "category": "professional",
+      "total": 28,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 6,
+        "ai": 22
+      },
+      "exam_years": [
+        2017,
+        2018,
+        2019,
+        2025
+      ],
+      "paths": {
+        "questions": "courses/STAT3001/questions.jsonl",
+        "taxonomy": "courses/STAT3001/taxonomy.json",
+        "meta": "courses/STAT3001/meta.json"
+      },
+      "sha256": {
+        "questions": "110bb35be0411f92684e33f3cf76f1eaf053fa99c3eb8ed370f65f3efe9e43bc",
+        "taxonomy": "462c2f2414cbd46108cee4af108b9b6e0863fb819514f4202df9b97ad08a2a2b",
+        "meta": "eb636194229251d283ad248016dd9a808b2574eab415ed887e9705cbb0fe9d24"
       }
     }
   ]

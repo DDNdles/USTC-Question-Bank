@@ -862,6 +862,14 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 | `GEOP4011` 遥感技术 | `xhs2-exams` | third_party_exam | USTC 评课社区《遥感技术》课程原帖（https://icourse.club/course/22000/#review-61918）中用户上传的附件《2022秋季学期《遥感技术》期末试卷回忆版.pdf》（2020 级空间物理专业 徐小航 整理），为无标答的回忆版期末试卷。 |
 | `GEOP4013` 行星大气 | `xhs2-exams` | third_party_exam | 2023 秋《行星大气》期末考试回忆版（USTC 评课社区原帖 https://icourse.club/course/23637/#review-79561 附件《2023秋季学期〈行星大气〉期末考试回忆版.pdf》，单页 10 题，原卷未附答案）。题面据回忆版逐题转写，答案与分步解析由模型独立给出。 |
 | `HS1521` 天文学史 | `xhs2-exams` | third_party_exam | USTC 评课社区《天文学史（钮卫星, 靳志佳）》课程原帖（https://icourse.club/course/24780/#review-88593）匿名用户上传的附件《天文学史.pdf》，2024 秋期末试题回忆版（A/B 卷回忆）；无官方答案，版权归原作者。 |
+| `GEOP3009` 空间物理学导论 | `xhs2-homework` | third_party_community | 评课社区原帖附件《电离层思考题》（review-96555）中的课程思考题，系学生上传整理资料，参考笔记并附独立推导答案。 |
+| `GEOP3009` 空间物理学导论 | `xhs2-study` | third_party_community | 评课社区原帖附件《空间物理学导论：太阳物理复习笔记》（review-96555，太阳物理.pdf）中的 5 道自检问答题，以及《空间物理学导论 复习课课件》（review-66646，复习课PPT.pdf 第7页）中的 3 道日冕问答题，均为学生上传的复习资料。 |
+| `MATH2501` 复变函数(化学) | `xhs2-exams` | third_party_exam | USTC 评课社区《复变函数（化学）》课程页 2024 年 12 月 27 日期末试题（整理版，回忆整理版）原帖匿名附件；原卷无官方答案，解析由 AI 独立推导。 |
+| `ME2010` 材料力学A | `xhs2-exams` | third_party_exam | USTC 评课社区《材料力学A》课程点评附件：2017、2019 年材料力学试题及参考答案（第三方往年试题，仅结构化录入题目与解答）。 |
+| `ME2015` 工程材料及成型技术基础 | `xhs2-exams` | third_party_exam | USTC 评课社区《工程材料试卷》2025–2026 学年秋季学期期末回忆版（原帖 https://icourse.club/course/25801/#review-101081 ），原卷无官方答案，答案解析均为模型独立推导补解。 |
+| `NSE3006` 反应堆物理 | `xhs2-exams` | third_party_exam | USTC 评课社区课程 18700（反应堆物理，郭赟）2024-05-25 点评（https://icourse.club/course/18700/#review-83993）所附两个 PDF 附件：2011–2015 年考研真题及社区参考解答（吴玄、赵意扬，v5）与 2024 春期末试题（回忆版）。试卷版权归原出题单位/上传者，参考解答版权归吴玄、赵意扬，见 NOTICE.md。 |
+| `PLNT3006` 天体生物学 | `xhs2-homework` | third_party_community | USTC 评课社区《天体生物学》课程 2023 秋点评附件《2023 秋季学期的平时作业题目辑录》（DOCX，共 15 道作业题），原帖 https://icourse.club/course/23638/#review-84565，版权归原作者。 |
+| `STAT3001` 机器学习方法 | `xhs2-exams` | third_party_exam | USTC 评课社区课程 22067 帖子（review-99219）附件：2017/2018/2019/2025 机器学习方法期末试卷（2025 为回忆版）及前任助教手写简答《试卷讲解》；版权归原作者，仅结构化录入题面与独立解析，原帖链接保留在 source.url。 |
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:
