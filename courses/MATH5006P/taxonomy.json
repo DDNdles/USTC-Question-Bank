@@ -99,6 +99,34 @@
       "level": 2,
       "name": "关联计数与交集界",
       "chapter_ref": null
+    },
+    {
+      "id": "gt.tree.prufer",
+      "parent_id": "gt.tree",
+      "level": 2,
+      "name": "Prüfer 编码",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.paths",
+      "parent_id": null,
+      "level": 1,
+      "name": "路径、圈与连通性",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.paths.conn",
+      "parent_id": "gt.paths",
+      "level": 2,
+      "name": "点连通性",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.paths.cycle",
+      "parent_id": "gt.paths",
+      "level": 2,
+      "name": "圈与哈密顿圈",
+      "chapter_ref": null
     }
   ]
 }
