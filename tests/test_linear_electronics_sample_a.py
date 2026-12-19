@@ -75,3 +75,30 @@ class LinearElectronicsScoringAndSampleBTest(unittest.TestCase):
         for q in sample:
             for f in [*q["stem"]["figures"], *q["solution"]["figures"]]:
                 self.assertEqual(hashlib.sha256((COURSE/f["path"]).read_bytes()).hexdigest(), f["sha256"])
+
+
+class SemiconductorChapterTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        records = [json.loads(s) for s in (COURSE / "questions.jsonl").read_text(encoding="utf8").splitlines()]
+        cls.q = {k["id"]: k for k in records}
+
+    def test_no_waveform_in_clipper_prompt_and_require_no_guesses(self):
+        clipper = self.q["023181-tb-ex-1.3.4"]
+        self.assertIn("限幅", clipper["stem"]["figures"][0]["alt"])
+        self.assertNotIn("波形", clipper["stem"]["figures"][0]["alt"])
+        self.assertEqual(len(clipper["solution"]["figures"]), 1)
+        self.assertEqual(self.q["023181-tb-hw-1.3"]["quality"]["overlap_hint"], clipper["id"])
+        for k in ("1.9", "1.14"):
+            missing = self.q["023181-tb-hw-"+k]["quality"]
+            self.assertTrue(missing["quarantined"])
+            self.assertIn("缺", missing["quarantine_reason"])
+
+    def test_zener_load_and_distinct_n_channel_ordering(self):
+        zener = self.q["023181-tb-st-1.4"]
+        self.assertIn("20 mA", zener["answer"]["md"])
+        self.assertIn("160", zener["answer"]["md"])
+        mos = self.q["023181-tb-hw-1.13"]
+        self.assertIn("(4,12,8)", mos["answer"]["md"])
+        gate, drain, source, threshold = 12, 8, 4, 6
+        self.assertTrue(0 < gate-source-threshold <= drain-source)

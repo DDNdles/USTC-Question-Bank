@@ -63,7 +63,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_therm = self.bank.get("PHYS1002A-exam-2017-f-03")
         self.assertEqual(q_therm.course_code, "PHYS1002A")
-        self.assertEqual(q_therm.answer_origin, "official")
+        self.assertEqual(q_therm.answer_origin, "ai")  # independent verification, no source key obtained
         self.assertEqual(len(q_therm.stem_figures), 1)
 
         q_em = self.bank.get("PHYS1004A-exam-2017s-f-01")
@@ -99,7 +99,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_le = self.bank.get("023181-tb-ex-1.3.5")
         self.assertEqual(q_le.course_code, "023181")
-        self.assertEqual(q_le.answer_origin, "official")
+        self.assertEqual(q_le.answer_origin, "ai")  # independent verification of existing diode text and figures
         self.assertEqual(len(q_le.stem_figures), 1)
         self.assertEqual(len(q_le.solution_figures), 1)
 
@@ -388,16 +388,16 @@ class TestQuestionBank(unittest.TestCase):
                 self.assertTrue(pathlib.Path(phys.resolve_asset(fg.path)).is_file())
 
         for code_check, exp_all, exp_clean in [
-            ("PHYS1002A", 48, 48),
+            ("PHYS1002A", 54, 54),
             ("PHYS1004A", 58, 56),
             ("210070", 17, 17),
             ("STAT2002", 1, 1),
             ("PHYS1003A", 21, 21),
             ("210050", 341, 341),
-            ("023181", 320, 319),
+            ("023181", 319, 316),
             ("EE2003", 20, 20),
             ("PHYS1001B", 145, 145),
-            ("PHYS1002B", 32, 32),
+            ("PHYS1002B", 35, 35),
             ("PHYS1004H", 10, 10),
             ("PHYS1004C", 40, 40),  # duplicate subpart images have one canonical figure,
             ("PHYS1004B", 46, 44),  # grouped originals; two historical pointers retain distinct figures,

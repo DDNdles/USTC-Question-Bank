@@ -26,7 +26,7 @@ class TestBatch6Audit(unittest.TestCase):
 
         old_missing = rows["PHYS1002B-quiz-undated-f-02"]
         self.assertTrue(old_missing["quality"]["quarantined"])
-        self.assertEqual(old_missing["quality"]["quarantine_reason"], "missing_required_figure")
+        self.assertIn("无所指A、B、C管图", old_missing["quality"]["quarantine_reason"])
 
         # A separate source inspection restored enough data to make this exercise self-contained.
         restored = rows["PHYS1002B-quiz-2004-f-04"]
@@ -41,11 +41,11 @@ class TestBatch6Audit(unittest.TestCase):
         self.assertTrue(part["quality"]["quarantined"])
         self.assertEqual(part["quality"]["overlap_hint"], whole["id"])
 
-        duplicate = rows["PHYS1002B-quiz-undated-m2-04"]
-        self.assertTrue(duplicate["quality"]["quarantined"])
-        self.assertEqual(duplicate["quality"]["quarantine_reason"], "duplicate_source_question")
-        self.assertEqual(duplicate["quality"]["overlap_hint"], "PHYS1002B-exam-2016f-f-04")
-        self.assertFalse(rows[duplicate["quality"]["overlap_hint"]]["quality"]["quarantined"])
+        for qid in ("PHYS1002B-quiz-undated-m2-04", "PHYS1002B-exam-2016f-f-04"):
+            duplicate = rows[qid]
+            self.assertTrue(duplicate["quality"]["quarantined"])
+            self.assertEqual(duplicate["quality"]["overlap_hint"], "PHYS1002B-quiz-2004-m-08")
+            self.assertFalse(rows[duplicate["quality"]["overlap_hint"]]["quality"]["quarantined"])
 
     def test_cs2002_incomplete_and_duplicates(self):
         rows = load_course("CS2002")

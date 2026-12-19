@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 154,
-    "questions": 35293,
-    "quarantined": 2011,
+    "questions": 35281,
+    "quarantined": 2069,
     "by_origin": {
-      "official": 13694,
+      "official": 13366,
       "community": 3785,
-      "ai": 17814
+      "ai": 18130
     }
   },
   "courses": [
@@ -257,12 +257,12 @@
       "name_en": "Thermal Physics (A)",
       "department": "物理学院",
       "category": "common",
-      "total": 351,
-      "quarantined": 3,
+      "total": 355,
+      "quarantined": 32,
       "by_origin": {
-        "official": 219,
+        "official": 133,
         "community": 13,
-        "ai": 119
+        "ai": 209
       },
       "exam_years": [
         2004,
@@ -283,9 +283,9 @@
         "meta": "courses/PHYS1002A/meta.json"
       },
       "sha256": {
-        "questions": "69b3d7cdb454c3927666fd879407d778c8d5c566a51b95edbee0050b893d3049",
+        "questions": "e5d0e1950ce54156be98184584bb5f0a10057d495c09dcec2e5b1834c72664e5",
         "taxonomy": "ca7a25046ae104c333b10a82b6d4e55e409ce1330f0cbcd318dfc7d6d282fbbe",
-        "meta": "de31b7cbaa2a8b6c6b4f472adf2609bba89b07a9f553f0fc96d4603a9cf622fe"
+        "meta": "86e8ebe4ffcc323c1fdf072a4088991cc122b6384564516032c3e27d6b26ced9"
       }
     },
     {
@@ -474,11 +474,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 407,
-      "quarantined": 1,
+      "quarantined": 4,
       "by_origin": {
-        "official": 354,
+        "official": 321,
         "community": 0,
-        "ai": 53
+        "ai": 86
       },
       "exam_years": [
         2014,
@@ -491,9 +491,9 @@
         "meta": "courses/023181/meta.json"
       },
       "sha256": {
-        "questions": "8a4865439e69f884d6e4ce7ac13780f796681ec208bb94ed85eb5bcbc5d62163",
+        "questions": "fbcabc91bf7c54204f482eeaf4b4508e0e079767a9cb7eadd6f6b33b9074f5f5",
         "taxonomy": "13b82f2c1c3797fac4df33f21bb080ddc0b0e2a336ea7a512f4f0c1e291b689a",
-        "meta": "8feb2279e75a969ea0782fa72f6836c1549ec23048de7e53a10d59397546e2a2"
+        "meta": "39a5eedf8134ce3951085ff9ce2546d66e94d5cfc365356a2e5619811fce2460"
       }
     },
     {
@@ -643,12 +643,12 @@
       "name_en": "Thermal Physics (B)",
       "department": "物理学院",
       "category": "common",
-      "total": 276,
-      "quarantined": 68,
+      "total": 280,
+      "quarantined": 94,
       "by_origin": {
-        "official": 54,
+        "official": 9,
         "community": 0,
-        "ai": 222
+        "ai": 271
       },
       "exam_years": [
         2004,
@@ -671,9 +671,9 @@
         "meta": "courses/PHYS1002B/meta.json"
       },
       "sha256": {
-        "questions": "6e312ac4558e714a3dbf39cc3e19bc0a5ec43ca8aa8b8bc6cfed91352455ab6d",
+        "questions": "cd419fa7c3138ae5c35430bbd32e8b98e07bd0af8bc54ebf02e4f37481bedecc",
         "taxonomy": "30625b0fff90371308944f1a4d84f81f4c81de5911ca0ef389f333f86a25e4ca",
-        "meta": "b6cccedd6fe1a820f0d51db368f736c96125e66367671451c5f1b373021c5eee"
+        "meta": "a4533214fcf0bd83200797c843695c2333e6c950a823c834d7596b0c0f011314"
       }
     },
     {
@@ -2090,12 +2090,12 @@
       "name_en": "Numerical Methods",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 376,
+      "total": 356,
       "quarantined": 2,
       "by_origin": {
-        "official": 207,
+        "official": 43,
         "community": 14,
-        "ai": 155
+        "ai": 299
       },
       "exam_years": [
         2006,
@@ -2120,9 +2120,9 @@
         "meta": "courses/MATH2001/meta.json"
       },
       "sha256": {
-        "questions": "a0838130371a5c05943270f6716785b3c039133458325e8a5c1269f3eb6e3754",
+        "questions": "f80523b5c034293b7c90567213282fb08f7a3dcc89a5597f87eb2ea05d19961c",
         "taxonomy": "58e8adb7c6e1d429f880ca73a0273cfba6d4538062abad4d517829b9281f46db",
-        "meta": "ba2b5f880923a1f696ed8c972f10fee6acb41d0da37fa7d065fb20c2e397dc03"
+        "meta": "fd130f9a26af2ddb2348f1c3aaa1bfba27df6757f959e30ff6b1ea6cdd0179b9"
       }
     },
     {

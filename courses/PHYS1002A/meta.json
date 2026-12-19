@@ -7,26 +7,26 @@
   "category": "common",
   "description": "中国科学技术大学《热学A》（课号 PHYS1002A）结构化题库，收录 2004–2026 年期中/期末/预考/免修考与三次小测真题、热学历年真题合订本及清华大学《大学物理》热学选择题库，并附 48 张灰度 WebP 与矢量化重绘 SVG 配图。",
   "stats": {
-    "total": 351,
-    "quarantined": 3,
+    "total": 355,
+    "quarantined": 32,
     "taxonomy_nodes": 45,
     "by_origin": {
-      "official": 219,
+      "official": 133,
       "community": 13,
-      "ai": 119
+      "ai": 209
     },
     "by_type": {
       "blank": 45,
       "multi": 9,
       "proof": 22,
-      "single": 84,
-      "solve": 191
+      "single": 83,
+      "solve": 196
     },
     "by_difficulty": {
       "1": 13,
-      "2": 101,
+      "2": 104,
       "3": 127,
-      "4": 102,
+      "4": 103,
       "5": 8
     },
     "exam_years": [
@@ -52,7 +52,7 @@
     },
     {
       "id": "therm1_quiz",
-      "count": 232,
+      "count": 236,
       "rights": "third_party_textbook_and_community",
       "description": "热学历年真题合订本（10 卷）+ 2021 三次小测 + 清华大学《大学物理》热学选择题库"
     },
@@ -74,7 +74,7 @@
     "taxonomy": "courses/PHYS1002A/taxonomy.json"
   },
   "sha256": {
-    "questions": "69b3d7cdb454c3927666fd879407d778c8d5c566a51b95edbee0050b893d3049",
+    "questions": "e5d0e1950ce54156be98184584bb5f0a10057d495c09dcec2e5b1834c72664e5",
     "taxonomy": "ca7a25046ae104c333b10a82b6d4e55e409ce1330f0cbcd318dfc7d6d282fbbe"
   }
 }
