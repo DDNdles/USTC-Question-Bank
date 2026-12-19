@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "PLNT3006",
+  "name": "天体生物学",
+  "name_en": "天体生物学",
+  "department": "地球和空间科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学《天体生物学》（PLNT3006，郝记华等讲授，地球和空间科学学院）课程，内容涵盖生命定义与极端环境微生物、早期地球与生命起源、类地行星质量与宜居性、火星宜居性演化、冰卫星地下海洋以及系外行星探测与生命信号。本题库收录 USTC 评课社区 2023 秋平时作业题目辑录（原帖附件 DOCX，共 15 道作业题）中题面完整、可独立作答的 12 道简答/论述题；原资料未附答案，全部答案与解析由模型独立推导。",
+  "stats": {
+    "total": 12,
+    "quarantined": 0,
+    "taxonomy_nodes": 10,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 12
+    },
+    "by_type": {
+      "solve": 12
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 9,
+      "4": 3,
+      "5": 0
+    },
+    "exam_years": [
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-homework",
+      "count": 12,
+      "rights": "third_party_community",
+      "description": "USTC 评课社区《天体生物学》课程 2023 秋点评附件《2023 秋季学期的平时作业题目辑录》（DOCX，共 15 道作业题），原帖 https://icourse.club/course/23638/#review-84565，版权归原作者。"
+    }
+  ],
+  "known_notes": [
+    "2023 秋平时作业题目辑录为课程作业思考题/论述题汇编，原资料未附参考答案，录入题目的答案与解析均为模型独立推导（origin=ai）。",
+    "原资料共 15 道作业题（HW1–HW15），其中 HW1（开放式科普作品选题）、HW6（依赖未提供的早期地球环境图/清单）、HW14（依赖外部文献 Francis Nimmo et al. 2023 及其 Fig.3）未录入，详见 ledger rejected_items。"
+  ],
+  "files": {
+    "questions": "courses/PLNT3006/questions.jsonl",
+    "taxonomy": "courses/PLNT3006/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "ca1b268d6908ff4842e95af1fb9823bdb8e3d49679e6c5da78f227def0f7e2ef",
+    "taxonomy": "b11245ab1cdd96363f2e367c1eaabb98df4d054c4b0744a252f06708638ae368"
+  }
+}

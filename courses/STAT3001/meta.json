@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "code": "STAT3001",
+  "name": "机器学习方法",
+  "name_en": "Machine Learning Methods",
+  "department": "统计与金融系",
+  "category": "professional",
+  "description": "课程内容主要基于 ESL（The Elements of Statistical Learning），涵盖线性回归、分类、非参数回归、模型评估、集成学习与贝叶斯方法等。题目来源为 USTC 评课社区课程帖子附件中的 2017、2018、2019、2025 年机器学习方法期末考试试卷（2025 年为回忆版）及前任助教手写简答《试卷讲解》。",
+  "stats": {
+    "total": 28,
+    "quarantined": 0,
+    "taxonomy_nodes": 8,
+    "by_origin": {
+      "official": 0,
+      "community": 6,
+      "ai": 22
+    },
+    "by_type": {
+      "proof": 1,
+      "solve": 27
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 8,
+      "3": 19,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2017,
+      2018,
+      2019,
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 28,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区课程 22067 帖子（review-99219）附件：2017/2018/2019/2025 机器学习方法期末试卷（2025 为回忆版）及前任助教手写简答《试卷讲解》；版权归原作者，仅结构化录入题面与独立解析，原帖链接保留在 source.url。"
+    }
+  ],
+  "known_notes": [
+    "题目来源为 USTC 评课社区课程 22067 帖子 review-99219 的五个附件：《17机器学习方法期末.pdf》《18机器学习方法期末.pdf》《19机器学习方法期末.pdf》《25机器学习方法期末.pdf》与《试卷讲解.pdf》；2025 年试卷为回忆版。",
+    "2025 卷第三题(1) 原卷选项缺失（印作“选项：暂无”），未录入并登记为 incomplete_question；2025 卷第四题(1)(2) 与 2017 卷第四题 Bootstrap/Bagging 重复，未重复录入并登记 duplicate。",
+    "部分题目标注 answer.origin=community，参考了附件《试卷讲解.pdf》中前任助教的手写简答；该手写稿为扫描图直读，已自查，待人工复查。其余题目为独立推导（answer.origin=ai）。",
+    "2025 卷第六题原卷漏印表示定理核展开系数 α_i（印作“有形式 ∑_{i=1}^n K(x_i,·)”），题面已按表示定理补正为 ∑_{i=1}^n α_i K(x_i,·) 并在题面与 source.ref 注明原卷漏印。"
+  ],
+  "files": {
+    "questions": "courses/STAT3001/questions.jsonl",
+    "taxonomy": "courses/STAT3001/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "110bb35be0411f92684e33f3cf76f1eaf053fa99c3eb8ed370f65f3efe9e43bc",
+    "taxonomy": "462c2f2414cbd46108cee4af108b9b6e0863fb819514f4202df9b97ad08a2a2b"
+  }
+}

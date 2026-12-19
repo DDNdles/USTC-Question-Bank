@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "code": "007286",
+  "name": "天气学",
+  "name_en": "天气学",
+  "department": "地球和空间科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学大气科学专业核心课程“天气学”的复习资料题库。本题库依据 USTC 评课社区课程原帖附件《天气学 复习重点》（复习重点.docx，复习提纲式问答题）整理录入，涵盖涡度与位涡、温带气旋、大气环流、青藏高原影响、西太副高、热带气旋、季风、寒潮、暴雨与天气预报等专题。",
+  "stats": {
+    "total": 13,
+    "quarantined": 0,
+    "taxonomy_nodes": 8,
+    "by_origin": {
+      "official": 0,
+      "community": 13,
+      "ai": 0
+    },
+    "by_type": {
+      "solve": 13
+    },
+    "by_difficulty": {
+      "1": 1,
+      "2": 5,
+      "3": 7,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 13,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区《天气学》课程原帖附件《天气学 复习重点》（复习重点.docx），学生整理的复习问答题资料，版权归原作者；题目按原资料问答条目整理录入。"
+    }
+  ],
+  "known_notes": [
+    "本批题目来源于 USTC 评课社区课程资料《天气学 复习重点》（复习重点.docx），为课程复习提问与参考解答，非正式考试卷；原资料年份、学期与考试类型未标注，相关字段均记为 null。",
+    "原资料为文字型 docx（含 3 处内嵌公式/示意图图片），已按文字层提取并将公式转写为 LaTeX；原资料末尾“温带气旋生命史”“引导气流法”两行仅有答案要点、无对应题干，按 answer_only 排除。",
+    "answer.origin 标记为 community（非官方书面复习笔记），部分方程各项物理含义由标准动力气象结论补充说明。"
+  ],
+  "files": {
+    "questions": "courses/007286/questions.jsonl",
+    "taxonomy": "courses/007286/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "6d7a241f750aa4c337b906d39e67b05e55b378c3c9b6692ce503ebfe0141095b",
+    "taxonomy": "cf947e29a675b5ce6263bea37fcf430d8d60652de17a1721a93afce7b8d49355"
+  }
+}

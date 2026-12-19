@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 237,
-    "questions": 38891,
+    "courses": 243,
+    "questions": 39230,
     "quarantined": 2859,
     "by_origin": {
       "official": 12207,
-      "community": 5656,
-      "ai": 21028
+      "community": 5982,
+      "ai": 21041
     }
   },
   "courses": [
@@ -6974,6 +6974,160 @@
         "questions": "110bb35be0411f92684e33f3cf76f1eaf053fa99c3eb8ed370f65f3efe9e43bc",
         "taxonomy": "462c2f2414cbd46108cee4af108b9b6e0863fb819514f4202df9b97ad08a2a2b",
         "meta": "eb636194229251d283ad248016dd9a808b2574eab415ed887e9705cbb0fe9d24"
+      }
+    },
+    {
+      "code": "003024",
+      "name": "统计力学",
+      "name_en": "Statistical Mechanics",
+      "department": "化学物理系",
+      "category": "professional",
+      "total": 9,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 7,
+        "ai": 2
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/003024/questions.jsonl",
+        "taxonomy": "courses/003024/taxonomy.json",
+        "meta": "courses/003024/meta.json"
+      },
+      "sha256": {
+        "questions": "685e19595c81c93c7f760d6e194b5211ff91f3fbc61d554922f6fe1abaeaa74c",
+        "taxonomy": "31fd1c5ac9a13c304c70bde9ebc124a42ebdbc5efe54d7cff8504cd3007c2961",
+        "meta": "9965cf73b9a6596022c71ed0906269135bcd3d74175c00e42afd70147e383345"
+      }
+    },
+    {
+      "code": "005151",
+      "name": "实验力学",
+      "name_en": "Experimental Mechanics",
+      "department": "近代力学系",
+      "category": "professional",
+      "total": 203,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 202,
+        "ai": 1
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/005151/questions.jsonl",
+        "taxonomy": "courses/005151/taxonomy.json",
+        "meta": "courses/005151/meta.json"
+      },
+      "sha256": {
+        "questions": "eb92495b5990200c9be76e38357f18e3d112630faadd07cbf3f4b801325a4891",
+        "taxonomy": "abb7daa9cf29f73a731701300dcdcce53645d6a87101279d7419890f4083b9a6",
+        "meta": "e4308652165b73b875d0bef12e56c3603319f132cde225baa0ca5fd9c8550e4f"
+      }
+    },
+    {
+      "code": "007277",
+      "name": "大气探测学",
+      "name_en": "大气探测学",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 50,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 50,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/007277/questions.jsonl",
+        "taxonomy": "courses/007277/taxonomy.json",
+        "meta": "courses/007277/meta.json"
+      },
+      "sha256": {
+        "questions": "f6aeb087c0a6da298baf92ce693d4c7c7e88d78227f7eae331873061df962814",
+        "taxonomy": "dc5db85ca850b7c93ebbf2845aab59f8bd8003f6be9ee7d02c4e03e05593a183",
+        "meta": "15f24c3937d66f44ef383551b864e941fac28ea85302ea090d72fd3554c38ef4"
+      }
+    },
+    {
+      "code": "007286",
+      "name": "天气学",
+      "name_en": "天气学",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 13,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 13,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/007286/questions.jsonl",
+        "taxonomy": "courses/007286/taxonomy.json",
+        "meta": "courses/007286/meta.json"
+      },
+      "sha256": {
+        "questions": "6d7a241f750aa4c337b906d39e67b05e55b378c3c9b6692ce503ebfe0141095b",
+        "taxonomy": "cf947e29a675b5ce6263bea37fcf430d8d60652de17a1721a93afce7b8d49355",
+        "meta": "b44fc99c2d5714eba5f51b808a42f560ed78f7e612133fd669e88f1c4a07a1d8"
+      }
+    },
+    {
+      "code": "ME2006",
+      "name": "理论力学B",
+      "name_en": "Theoretical Mechanics B",
+      "department": "近代力学系",
+      "category": "professional",
+      "total": 55,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 54,
+        "ai": 1
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/ME2006/questions.jsonl",
+        "taxonomy": "courses/ME2006/taxonomy.json",
+        "meta": "courses/ME2006/meta.json"
+      },
+      "sha256": {
+        "questions": "ec997f14670fdab8308b2845bb6839228f152c4ca73d8674bf259eec0bae2720",
+        "taxonomy": "b9b68f9a0c65bf20e9c061d096653785f18f37fc9193132c0ea9e60cbcf7af18",
+        "meta": "ad9c454679c4defefccad6aa17f885a4f320ee087c63ce2af863589cea14fabc"
+      }
+    },
+    {
+      "code": "STAT3003",
+      "name": "统计算法基础",
+      "name_en": "Fundamentals of Statistical Algorithm",
+      "department": "统计与金融系",
+      "category": "professional",
+      "total": 9,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 9
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/STAT3003/questions.jsonl",
+        "taxonomy": "courses/STAT3003/taxonomy.json",
+        "meta": "courses/STAT3003/meta.json"
+      },
+      "sha256": {
+        "questions": "090dd7afdf3e5dddc766f9288902c481009704fa6e45f29842750445be6e38a6",
+        "taxonomy": "f5ac53d7c31db8b7dfdf9b45ad7f1d00ccf0880d0e38cdbda0bacddda8fae88c",
+        "meta": "2832e7929b1e6a2f984601e513c8bde7cb51b23679a688f422f2b3ff5fe128e3"
       }
     }
   ]

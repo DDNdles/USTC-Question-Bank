@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "code": "FIN2001",
+  "name": "经济学基础",
+  "name_en": "经济学基础",
+  "department": "统计与金融系",
+  "category": "professional",
+  "description": "经济学基础（FIN2001，郭新帅老师）课程题库。题目来源于 USTC 评课社区课程原帖附件：2025 春期末回忆版试卷（1 份，无官方答案，由独立推导作答）以及 2024、2025 年课程作业题目与参考答案合集（含选择题、名词解释、简答题与计算题）；另含手写笔记/课程思维导图等无题资料，已按规范登记跳过。",
+  "stats": {
+    "total": 104,
+    "quarantined": 0,
+    "taxonomy_nodes": 11,
+    "by_origin": {
+      "official": 0,
+      "community": 92,
+      "ai": 12
+    },
+    "by_type": {
+      "blank": 1,
+      "single": 36,
+      "solve": 67
+    },
+    "by_difficulty": {
+      "1": 27,
+      "2": 57,
+      "3": 16,
+      "4": 4,
+      "5": 0
+    },
+    "exam_years": [
+      2024,
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 10,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区公开的原帖附件《经济学基础 25春期末（回忆版）》PDF（1 页，10 题），为2025年春季学期期末考试回忆版；原卷未附答案，answer.origin=ai；版权归原上传者，见 NOTICE.md。"
+    },
+    {
+      "id": "xhs2-homework",
+      "count": 94,
+      "rights": "third_party_textbook_and_community",
+      "description": "USTC 评课社区原帖附件《经济学基础往年作业答案.zip》中的 2024、2025 年作业题目与课程参考答案（DOCX/PDF）；题目来自课程作业（多基于教材习题），参考答案为课程助教/上传者整理的非官方书面解答（community），版权归原课程教师与上传者，见 NOTICE.md。"
+    }
+  ],
+  "known_notes": [
+    "2025春期末（回忆版）为 1 页 PDF 文字层直读录入，原卷无答案与分值，第4题“寻价”、第7题产权/外部性、第9题“坏政策”与第10题开放题均为简答/论述，answer.origin 统一为 ai（独立推导）；第10题答案为主线示例，非唯一标准答案。",
+    "作业题目来自 2024 与 2025 两年《经济学基础往年作业答案.zip》，两年重复题目只录入一次（以 2025 年题面为准），重复项与缺图/缺数据的题逐条登记于 ledger 的 rejected_items。",
+    "作业参考答案为课程助教/上传者整理的非官方书面解答，标 answer.origin=community；少量题目原参考答案以图片/表格给出或缺失，已转录文字并独立核验，缺少参考答案的 2024 独立题标 ai。",
+    "部分题面在原 DOCX 中以 WMF 公式或截图呈现（如反需求函数、表格、图5-1），已放大读取并转写为文本/表格；未复制原截图，题目可直接独立作答。",
+    "本课程另有手写笔记6页、课程思维导图16张PNG、26页《经济学的思维方式》课程笔记，经查看均为知识点/复习笔记，无完整题目，未录入题目（ledger 记为 skipped/topic_only）。"
+  ],
+  "files": {
+    "questions": "courses/FIN2001/questions.jsonl",
+    "taxonomy": "courses/FIN2001/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "fc9704181ec6add789574617923846deb8fff619a6f7fb1efa7387b9a3745a1c",
+    "taxonomy": "63dd93001fecd6c3ccba1fbc1f96bb8e8a9c3201c9c0153dd1d946ccdc54a42a"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "code": "GEOP3009",
+  "name": "空间物理学导论",
+  "name_en": "空间物理学导论",
+  "department": "地球和空间科学学院",
+  "category": "professional",
+  "description": "本批收录《空间物理学导论》（GEOP3009）课程评课社区附件中的电离层思考题（23 题，覆盖高层大气结构、运动与潮汐、电离层光化学、扩散、电导率与电场）、太阳物理复习笔记中的 5 道自检问答题（太阳多波段观测、太阳磁场、p 模共振腔、Hα 吸收线、白光/发射日冕），以及复习课课件第7页的 3 道日冕问答题（散射日冕与 K/F 冕分离、发射日冕、散射/发射日冕性质对比），共 31 题。",
+  "stats": {
+    "total": 31,
+    "quarantined": 0,
+    "taxonomy_nodes": 5,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 31
+    },
+    "by_type": {
+      "proof": 3,
+      "solve": 28
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 1,
+      "3": 15,
+      "4": 15,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-homework",
+      "count": 23,
+      "rights": "third_party_community",
+      "description": "评课社区原帖附件《电离层思考题》（review-96555）中的课程思考题，系学生上传整理资料，参考笔记并附独立推导答案。"
+    },
+    {
+      "id": "xhs2-study",
+      "count": 8,
+      "rights": "third_party_community",
+      "description": "评课社区原帖附件《空间物理学导论：太阳物理复习笔记》（review-96555，太阳物理.pdf）中的 5 道自检问答题，以及《空间物理学导论 复习课课件》（review-66646，复习课PPT.pdf 第7页）中的 3 道日冕问答题，均为学生上传的复习资料。"
+    }
+  ],
+  "known_notes": [
+    "《电离层思考题》与《太阳物理复习笔记》均为评课社区学生上传的整理资料；题目答案由补题代理独立推导并做量纲/极限核验，标注 answer.origin=ai，非官方标准答案，建议人工复查。",
+    "评课社区附件需登录访问，本次通过已登录 Edge 会话定位直链后下载原件并核对哈希；原件不进入仓库。",
+    "官方课程目录 catalog.ustc.edu.cn 需统一身份认证（API 返回 401），name_en 暂按指南回退为书架课程名；department 与 category 参考评课社区课程页及书架 kind=professional。",
+    "《复习课课件》第3页「变化的太阳：不同波长辐射观测的太阳形态可以很不一样，为什么？」与《太阳物理复习笔记》第1–2页第1题重复，未重复录入；第7页 3 个日冕问句已补录为题目。",
+    "原件第9页表格 E 层电子密度一格排作 $10^{4\\sim5}\\ \\mathrm{cm^{-3}}$（上标漏字），第11题 answer/solution 统一按常用口径记为 $10^4$–$10^5\\ \\mathrm{cm^{-3}}$。"
+  ],
+  "files": {
+    "questions": "courses/GEOP3009/questions.jsonl",
+    "taxonomy": "courses/GEOP3009/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "0d689d746d036ca0087374f2f3c1c26ceef1922444b1353570a5a31d32794fcc",
+    "taxonomy": "d49f015c5fbe6abb184102834abd80214a1dede426b080fde5691061d22b8fdb"
+  }
+}

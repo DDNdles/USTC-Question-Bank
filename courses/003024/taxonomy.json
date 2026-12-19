@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "003024",
+  "nodes": [
+    {
+      "id": "c003024.ensemble",
+      "parent_id": null,
+      "level": 1,
+      "name": "系综理论",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003024.canonical",
+      "parent_id": "c003024.ensemble",
+      "level": 2,
+      "name": "正则系综与自旋系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003024.grand-canonical",
+      "parent_id": "c003024.ensemble",
+      "level": 2,
+      "name": "巨正则系综与涨落",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003024.quantum-gases",
+      "parent_id": null,
+      "level": 1,
+      "name": "量子气体与辐射",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003024.phase-transition",
+      "parent_id": null,
+      "level": 1,
+      "name": "相变与 Ising 模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003024.classical-fluid",
+      "parent_id": null,
+      "level": 1,
+      "name": "经典流体与分布函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003024.classical-gas",
+      "parent_id": null,
+      "level": 1,
+      "name": "经典理想气体与化学平衡",
+      "chapter_ref": null
+    },
+    {
+      "id": "c003024.non-equilibrium",
+      "parent_id": null,
+      "level": 1,
+      "name": "非平衡统计力学",
+      "chapter_ref": null
+    }
+  ]
+}

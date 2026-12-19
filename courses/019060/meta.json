@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "code": "019060",
+  "name": "物理有机化学",
+  "name_en": "Physical Organic Chemistry",
+  "department": "化学系",
+  "category": "professional",
+  "description": "中国科学技术大学化学系专业课《物理有机化学》补题批次：题目取自 USTC 评课社区课程原帖（review-99682）附件中的2020~2021学年、2024-2025学年试题、小测与课件出题部分，以及教材书后习题摘编与关键题目背诵整理，独立解答并按结构化题库规范录入。",
+  "stats": {
+    "total": 32,
+    "quarantined": 0,
+    "taxonomy_nodes": 6,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 32
+    },
+    "by_type": {
+      "blank": 9,
+      "solve": 23
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 12,
+      "3": 13,
+      "4": 7,
+      "5": 0
+    },
+    "exam_years": [
+      2021,
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 26,
+      "rights": "third_party_exam",
+      "description": "USTC评课社区原帖 review-99682 附件《2021试题.pdf》《2425试题.pdf》《小测题目&PPT出题部分合并.pdf》；结构化重述题干并独立解答，版权归原作者。"
+    },
+    {
+      "id": "xhs2-homework",
+      "count": 2,
+      "rights": "third_party_textbook",
+      "description": "USTC评课社区原帖附件《p大简明物理有机教程书后习题摘出整理.pdf》中的教材书后习题摘编；仅录入题面并独立解答。"
+    },
+    {
+      "id": "xhs2-study",
+      "count": 4,
+      "rights": "third_party_notes",
+      "description": "USTC评课社区原帖附件《关键题目背诵整理.pdf》《物理有机化学课堂要点与题目整理(含手写笔记与AI解答).pdf》中的重点题与课堂思考题；独立整理答案。"
+    }
+  ],
+  "known_notes": [
+    "扫描图直读，已自查，待人工复查：本批 xhs2-exams 中来自《小测题目&PPT出题部分合并.pdf》的小测题、xhs2-homework 全部题目及 xhs2-study 全部题目均由渲染页图直接识别录入。",
+    "2020~2021学年与2024-2025学年试题无官方标准答案，本批答案与解析均为独立推导并逐题核验（answer.origin=ai）；如有手写笔记与AI导出答案仅作对照，不作为官方答案。",
+    "2021试题原卷第1题(a)–(h)、第7、9、10、12题因依赖结构式/反应图式或数据表未转写，未录入；2425试题一、9–11、二(a)–(e)及七因依赖图形/数据表未录入，三与2021试题第11题重复；以上未录题项均已在 ledger 的 rejected_items 中逐条登记。",
+    "《物理有机教程书后习题摘编》除已录习题2-4、2-6外，其余习题及正文/例题均按缺图/缺数据/重复逐项登记排除；《物理有机化学：学习资料》中前线轨道中文教材（7章正文无习题节）、Fleming 与 Isaacs 教材各章习题及 POCppt.zip 课件习题/例题经逐题核查后逐项登记排除，未单独录题。"
+  ],
+  "files": {
+    "questions": "courses/019060/questions.jsonl",
+    "taxonomy": "courses/019060/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "446df06a6baf29a3012b32f0fd0c1f9e2d5e73e2bb99b8b7bc7c0eb55fd5c762",
+    "taxonomy": "25ebb861c6deb9b26f4fc3da83e4c59e7799d316b6011c01bbe48b341cfde9d4"
+  }
+}
