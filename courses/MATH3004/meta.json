@@ -5,27 +5,27 @@
   "name_en": "Functional Analysis",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《泛函分析》（MATH3004）结构化题库，共 233 条。现有历年考试、课程讲义及习题保留；2025 秋刘聪文班期中新录 2 条，卷中其余问位在覆盖账对应旧题。",
+  "description": "中国科学技术大学《泛函分析》（MATH3004）题库，共 236 条。2025 秋刘聪文班和廖羽晨班两套期中卷分别核对，新增与复用范围见覆盖账。",
   "stats": {
-    "total": 233,
+    "total": 236,
     "quarantined": 1,
     "taxonomy_nodes": 32,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 233
+      "ai": 236
     },
     "by_type": {
       "blank": 20,
-      "proof": 159,
+      "proof": 162,
       "single": 16,
       "solve": 38
     },
     "by_difficulty": {
       "1": 4,
       "2": 58,
-      "3": 97,
-      "4": 71,
+      "3": 99,
+      "4": 72,
       "5": 3
     },
     "exam_years": [
@@ -60,20 +60,27 @@
       "count": 2,
       "rights": "third_party_exam",
       "description": "2025 秋泛函分析刘聪文班期中：6 道原题、14 个原列小问，新增 2 条（第 3、5 题），4 道原题复用。"
+    },
+    {
+      "id": "fa_2025f_mid_liao",
+      "count": 3,
+      "rights": "third_party_exam",
+      "description": "2025 秋廖羽晨班期中：6 道原题、15 个原列小问，新增 3 条，其余逐位复用。"
     }
   ],
   "known_notes": [
     "2024 秋期中、习题集及习题课讲义/作业部分共 125 题附原卷或课程参考解答（origin=official）；其余 18 套无标答真题及部分习题共 168 题由模型独立证明与推导（origin=ai）。",
     "2022 秋期末与 2022 秋期末（uexam 版，实为泛函分析(H) 001706.01 考试卷）为两套完全独立真题，无跨卷重复。",
     "原 2022 秋期末（uexam 版）第五.2 题已对照原卷补全 $\\epsilon\\in(0,1/2]$ 条件并采用 Hahn–Banach 保范延拓给出精确 $2\\varepsilon$ 证明，2024 秋期末第 III.1.1 题已标注原卷 $\\mathrm{d}x$ 印刷笔误，全库已清零隔离（quarantined=0）。",
-    "2025 秋刘聪文班泛函分析期中（班次和秋学期据课程索引）有 6 道原题、14 个原列小问。新录第 3、5 题；其余 4 道原题完整复用并逐项给出处，其中第 4(b) 保留题设仅为内积空间时的反例，并给出补足 Hilbert 条件的版本。"
+    "2025 秋刘聪文班泛函分析期中（班次和秋学期据课程索引）有 6 道原题、14 个原列小问。新录第 3、5 题；其余 4 道原题完整复用并逐项给出处，其中第 4(b) 保留题设仅为内积空间时的反例，并给出补足 Hilbert 条件的版本。",
+    "2025 秋廖羽晨班期中为独立印刷题卷，覆盖 6 道原题、15 个原列小问（17 个细分作答目标）；新录第 4(a)、5、6 题，第 1–3 题和第 4(b) 逐位复用。Haar 题保留半开区间约定并说明右端点的影响。"
   ],
   "files": {
     "questions": "courses/MATH3004/questions.jsonl",
     "taxonomy": "courses/MATH3004/taxonomy.json"
   },
   "sha256": {
-    "questions": "c84e81195cf8987f8cd3a7166fb8bdb35c09c2cced79e5d184c30f23b8e4b794",
+    "questions": "af009ce6de92841d276a158bda12025e4fb5521f2f4ec6b11c404c1b0f691c35",
     "taxonomy": "4a8db535ade8a181d40d629df514bd4b5c59774800ad486a8bad54cf0437686f"
   }
 }
