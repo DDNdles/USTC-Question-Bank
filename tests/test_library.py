@@ -238,7 +238,8 @@ class TestQuestionBank(unittest.TestCase):
 
         q_apa = self.bank.get("PHYS1005A-exam-2016-f-01")
         self.assertEqual(q_apa.course_code, "PHYS1005A")
-        self.assertEqual(q_apa.answer_origin, "official")
+        self.assertEqual(q_apa.answer_origin, "ai")  # original printed answer A is contradicted by the independently checked key B
+        self.assertEqual(q_apa.answer_md, "B")
         self.assertEqual(q_apa.source_year, 2016)
 
         q_apb = self.bank.get("PHYS1005B-exam-2016s-f-19")
@@ -392,9 +393,9 @@ class TestQuestionBank(unittest.TestCase):
             ("PHYS1004A", 58, 56),
             ("210070", 17, 17),
             ("STAT2002", 1, 1),
-            ("PHYS1003A", 21, 21),
+            ("PHYS1003A", 21, 20),
             ("210050", 341, 341),
-            ("023181", 317, 314),
+            ("023181", 315, 309),
             ("EE2003", 20, 20),
             ("PHYS1001B", 145, 145),
             ("PHYS1002B", 35, 35),

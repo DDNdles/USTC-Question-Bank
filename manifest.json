@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 154,
-    "questions": 35235,
-    "quarantined": 2168,
+    "questions": 35280,
+    "quarantined": 2206,
     "by_origin": {
-      "official": 13145,
-      "community": 3772,
-      "ai": 18318
+      "official": 13008,
+      "community": 3768,
+      "ai": 18504
     }
   },
   "courses": [
@@ -414,11 +414,11 @@
       "department": "物理学院",
       "category": "common",
       "total": 228,
-      "quarantined": 2,
+      "quarantined": 19,
       "by_origin": {
-        "official": 120,
-        "community": 15,
-        "ai": 93
+        "official": 95,
+        "community": 11,
+        "ai": 122
       },
       "exam_years": [
         2020,
@@ -434,9 +434,9 @@
         "meta": "courses/PHYS1003A/meta.json"
       },
       "sha256": {
-        "questions": "65ae6582a2141833654f548bd750990b77febd7ec0932429ed77f5fd483c9f0d",
+        "questions": "1d6d695468e3d590d3dd98a151cb3f980fd3c5001db861f98d4da105a8c96136",
         "taxonomy": "8b371542d876f31cff3a824d8ceab0e5d2d1a855bf4e337d6eaf37771e5bebc6",
-        "meta": "98ea1ff7e02de1286a4df301dfcfc7dbe05bc28ea5f38413dce73afc11a869d4"
+        "meta": "e5b89857ec397e1249c1db39cdb3cd9a2d169a5223c7b4d76194293c25c67b4e"
       }
     },
     {
@@ -479,11 +479,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 407,
-      "quarantined": 6,
+      "quarantined": 11,
       "by_origin": {
-        "official": 284,
+        "official": 243,
         "community": 0,
-        "ai": 123
+        "ai": 164
       },
       "exam_years": [
         2014,
@@ -496,9 +496,9 @@
         "meta": "courses/023181/meta.json"
       },
       "sha256": {
-        "questions": "dde1aa288fd1964dffde48eff40d1e77a8cf719ff2b91970e5655a6184617d1c",
+        "questions": "648ca08860fc9f64794f8641d5b322e20aaa6dc5a9547dcf3518a908b56dbba7",
         "taxonomy": "13b82f2c1c3797fac4df33f21bb080ddc0b0e2a336ea7a512f4f0c1e291b689a",
-        "meta": "bd4a9129d8459bd0ce3d3ffe72b051bb4bed405b07c8f7b75f32594ecbafc84a"
+        "meta": "405ba1dfdea7972462eef4ecfd908cd719338db9e3bd334d5891040a571d7437"
       }
     },
     {
@@ -1202,12 +1202,12 @@
       "name_en": "Atomic Physics (A)",
       "department": "物理学院",
       "category": "common",
-      "total": 165,
-      "quarantined": 0,
+      "total": 210,
+      "quarantined": 16,
       "by_origin": {
-        "official": 145,
+        "official": 74,
         "community": 0,
-        "ai": 20
+        "ai": 136
       },
       "exam_years": [
         2016,
@@ -1222,9 +1222,9 @@
         "meta": "courses/PHYS1005A/meta.json"
       },
       "sha256": {
-        "questions": "f51b1e4ddf93c3470cfc61ec87ad97ea53bbcb0bb6d8444e05de92e37f2160ad",
+        "questions": "dadd40eb57d64faeac2e29fa4139779f694334f2afb894772f598d1af6213cf4",
         "taxonomy": "d449d7de820c21bec4624905a76a405d7cde14630fcba68c5d77ba63d60fbdd9",
-        "meta": "e7f7bf875c304e6ea0a72f5444396736051b9efa48ff29b90119fba714e55f3a"
+        "meta": "7bb5f48d856bc5eff45bcd3c31a9af0bee49599122f04c526c30279f45d872ca"
       }
     },
     {

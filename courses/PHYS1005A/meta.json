@@ -7,26 +7,26 @@
   "category": "common",
   "description": "中国科学技术大学《原子物理A》（课号 PHYS1005A）结构化题库，收录 2016–2026 年期中/期末/章节小测共 8 卷（125 题）及原子物理讲义/笔记/两次习题课例题（40 题）共 165 题，覆盖 17 个二级知识点，其中 145 题附原卷/讲义参考答案（origin=official）、20 题由模型独立求解。",
   "stats": {
-    "total": 165,
-    "quarantined": 0,
+    "total": 210,
+    "quarantined": 16,
     "taxonomy_nodes": 26,
     "by_origin": {
-      "official": 145,
+      "official": 74,
       "community": 0,
-      "ai": 20
+      "ai": 136
     },
     "by_type": {
-      "blank": 49,
+      "blank": 48,
       "proof": 6,
-      "single": 61,
-      "solve": 49
+      "single": 56,
+      "solve": 100
     },
     "by_difficulty": {
-      "1": 2,
-      "2": 37,
-      "3": 60,
-      "4": 55,
-      "5": 11
+      "1": 8,
+      "2": 52,
+      "3": 72,
+      "4": 65,
+      "5": 13
     },
     "exam_years": [
       2016,
@@ -39,13 +39,13 @@
   "batches": [
     {
       "id": "apa_solved",
-      "count": 95,
+      "count": 136,
       "rights": "third_party_exam",
       "description": "2016–2025 原子物理(A)期末/综合卷及第二、四章小测含答案版（95 题）"
     },
     {
       "id": "apa_paper",
-      "count": 30,
+      "count": 34,
       "rights": "third_party_exam",
       "description": "2026 原子物理(A)期末卷与第二章小测无答案扫描件（30 题）"
     },
@@ -65,7 +65,7 @@
     "taxonomy": "courses/PHYS1005A/taxonomy.json"
   },
   "sha256": {
-    "questions": "f51b1e4ddf93c3470cfc61ec87ad97ea53bbcb0bb6d8444e05de92e37f2160ad",
+    "questions": "dadd40eb57d64faeac2e29fa4139779f694334f2afb894772f598d1af6213cf4",
     "taxonomy": "d449d7de820c21bec4624905a76a405d7cde14630fcba68c5d77ba63d60fbdd9"
   }
 }

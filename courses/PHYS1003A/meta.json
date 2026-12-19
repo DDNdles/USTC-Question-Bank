@@ -8,19 +8,19 @@
   "description": "中国科学技术大学《光学A》（课号 PHYS1003A）结构化题库，收录 2020–2026 学年共 6 套期末与模拟试卷、配套《光学复习指导》107 题与《光学A习题集》23 题（共 228 题），覆盖 38 个二级知识点，其中 121 题附原卷/讲义参考解答（origin=official）、16 题来自 2023 秋卷面手写批注答案（origin=community）、91 题由模型独立推导并配分步解析。",
   "stats": {
     "total": 228,
-    "quarantined": 2,
+    "quarantined": 19,
     "taxonomy_nodes": 51,
     "by_origin": {
-      "official": 120,
-      "community": 15,
-      "ai": 93
+      "official": 95,
+      "community": 11,
+      "ai": 122
     },
     "by_type": {
-      "blank": 41,
+      "blank": 38,
       "multi": 2,
       "proof": 6,
-      "single": 41,
-      "solve": 138
+      "single": 31,
+      "solve": 151
     },
     "by_difficulty": {
       "1": 7,
@@ -68,7 +68,7 @@
     "taxonomy": "courses/PHYS1003A/taxonomy.json"
   },
   "sha256": {
-    "questions": "65ae6582a2141833654f548bd750990b77febd7ec0932429ed77f5fd483c9f0d",
+    "questions": "1d6d695468e3d590d3dd98a151cb3f980fd3c5001db861f98d4da105a8c96136",
     "taxonomy": "8b371542d876f31cff3a824d8ceab0e5d2d1a855bf4e337d6eaf37771e5bebc6"
   }
 }
