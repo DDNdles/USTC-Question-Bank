@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 155,
-    "questions": 35334,
+    "questions": 35335,
     "quarantined": 3264,
     "by_origin": {
       "official": 11676,
       "community": 3754,
-      "ai": 19904
+      "ai": 19905
     }
   },
   "courses": [
@@ -2064,12 +2064,12 @@
       "name_en": "Foundations of Geometry",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 96,
+      "total": 97,
       "quarantined": 1,
       "by_origin": {
         "official": 5,
         "community": 52,
-        "ai": 39
+        "ai": 40
       },
       "exam_years": [
         2021,
@@ -2083,9 +2083,9 @@
         "meta": "courses/MATH2003/meta.json"
       },
       "sha256": {
-        "questions": "e80fbe1185f8a1f5abd8a2ebf9c8f41950eefe0a219e84c9134f5f7b7b0befe7",
+        "questions": "22b2bae1f5cac3d8eb957ecbd328099f863df00a9d0fba39dfe96ac24a088b70",
         "taxonomy": "2baf7fbfaf312baa59492e486830b16baf74af8e5e80bcc275592a6f665118d5",
-        "meta": "514e89675e51db3543086888573ed5346fccf5aba9ccf2cfb56b1a90efa9b83d"
+        "meta": "2fb959bf8f94bfdbce0c92889e0b09108260abdb548b2b34e27a0d16b0e0d59d"
       }
     },
     {
