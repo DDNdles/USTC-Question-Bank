@@ -147,6 +147,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `011103` 代数结构 | `algstruct_exams` | `third_party_exam` | 中国科学技术大学《代数结构》（011103）2017–2026 年期中/期末及小测真题（源自 [USTC_Study_Materials_Navigation](https://github.com/TwinJades/USTC_Study_Materials_Navigation)、[feixu 镜像](https://share.feixu.site/)、`guch8017/USTC_CS_EXAM` 与公开课程归档） |
 | `210045` 电路基本理论 | `circuit_exams` | `third_party_exam` | 中国科学技术大学《电路基本理论》（210045）2015–2025 学年期中/期末真题及公开参考答案（源自 [USTC_Study_Materials_Navigation](https://github.com/TwinJades/USTC_Study_Materials_Navigation)、[`duxiaoyang/USTC-Course-Materials`](https://github.com/duxiaoyang/USTC-Course-Materials)、[feixu 镜像](https://share.feixu.site/) 与 [评课社区](https://icourse.club/)） |
 | `MATH2003` 几何学基础 | `geom_exams`, `geom_recital` | `third_party_exam` / `third_party_notes` | 中国科学技术大学《几何学基础》（MATH2003）2021–2025 年期中/期末真题及参考解答与习题课讲义习题（源自 [USTC_Study_Materials_Navigation](https://github.com/TwinJades/USTC_Study_Materials_Navigation)、[ustcmathexam](https://ustcmathexam.github.io/) 与 [feixu 镜像](https://share.feixu.site/)） |
+| `MATH2003` 几何学基础 | `geom_2022f_pset08_13_wang` | `third_party_notes` | [2022 秋教师课程页](http://staff.ustc.edu.cn/~wangzuoq/Courses/22F-Geometry/index.html)所列 8-2、13-1；[逐题覆盖与来源](courses/MATH2003/COVERAGE.md)。 |
 | `MATH2001` 计算方法 | `num_exams`, `num_hw` | `third_party_exam` / `third_party_notes` | 中国科学技术大学《计算方法》（MATH2001）2005–2025 学年期中/期末与模拟真题、2023/2025 春课程作业（含补充题）与计算方法练习题（源自 [USTC_Study_Materials_Navigation](https://github.com/TwinJades/USTC_Study_Materials_Navigation)、[feixu 镜像](https://share.feixu.site/) 与 [评课社区](https://icourse.club/)） |
 | `MATH3011` 运筹学 | `or_2021f_recall`, `or_2025f_final`, `or_2023f_quiz`, `or_ch1_homework`, `or_hw4_constrained`, `or_recital2_net_dp`, `or_recital3_ucp` | `third_party_exam` / `third_party_notes` | 中国科学技术大学《运筹学》（MATH3011）2025 秋期末完整卷、2023 秋期中小测（源自 [评课社区](https://icourse.club/course/23685/#review-99460)）、[`guidongnan`](https://github.com/guidongnan/ustc_ds_undergraduate_course) 2021 秋期末回忆稿与第 1/4 章作业及习题课讲义 |
 | `MATH3011` 运筹学 | `or_2021f_final_recall_pdf` | `third_party_exam` | 2021 秋期末回忆 PDF，同场补缺；[逐题覆盖与来源](courses/MATH3011/COVERAGE.md)。 |
@@ -733,6 +734,17 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 [也西固定索引 MATH3015](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH3015.json)（文件 Git blob 204bb903389ceaa6d34c79ed2daae78dc8e00da5）的 intake-MATH3015-d68797468cdba1e2 直接链接上述教师旧课页，仅作发现入口。[中国科大研究生培养方案](https://cybersec.ustc.edu.cn/2018/1030/c23828a468181/page.htm)列极值与概率图论 MA05447、4 学分，[历史班次记录](https://icourse.club/course/12655/)列 2020 春 MA0544701；[教师校方教学页](https://faculty.ustc.edu.cn/majie/zh_CN/skxx/86514/content/1380.htm)旁证同一学期及链接。三件是 MA05447 的公开打字讲义，不是 MATH3015 课卷；日次标识不作考试年或考试日期。
 
 本批仅含上述七个明确留证或作业指向，1 条独立新记录、6 个位置完整专用已有证明。不收开放问题、已展开的论证、手写板书、视频或其他日次讲义；也不重复入库已归档的 HW1–5。公开阅读不构成原件再分发许可，只保留出处、题位，以及独立重述与证明，不转载讲义文本、版式或 PDF。
+
+### MATH2003 几何学基础：王作勤 2022 秋作业 8-2 与 13-1（geom_2022f_pset08_13_wang）
+
+[中国科大数学科学学院教师公开课页](http://staff.ustc.edu.cn/~wangzuoq/Courses/22F-Geometry/index.html)标题和课程信息注明 2022 秋《几何学基础》、王作勤；[同学期的班次记录](https://www.icourse.club/course/21922/?sort_by=score&term=20221)作 MATH200301 的旁证。来源线索为[也西固定 MATH2003 目录](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH2003.json)条目 intake-MATH2003-e5f5d2eebde2a761，固定索引文件 Git blob 8bf100e2b05ea9372165a73a7f4fee0a0d4df5dc。两件题页由教师课程表直接链接，不是课卷，也不声称作业 PDF 上另印了课程代码。
+
+| 文件 | 物理页数／大小 | SHA-256 | 文件印出的截止 |
+| --- | --- | --- | --- |
+| [PSet08-2.pdf](http://staff.ustc.edu.cn/~wangzuoq/Courses/22F-Geometry/PSets/PSet08-2.pdf) | 1 页／46,290 B | `557261f535ff4448ac034e7200b533b7b0bc05296abd8eaed9021824077439fd` | 2022-11-08 课前 |
+| [PSet13-1.pdf](http://staff.ustc.edu.cn/~wangzuoq/Courses/22F-Geometry/PSets/PSet13-1.pdf) | 1 页／39,578 B | `3c3b7da443debdf134001c272d3b01fae5c1dce047b3fd84176bd399871ec584` | 2022-12-15 课前 |
+
+本批只解释这两件固定题页的可独立确认任务，原号保存在课程覆盖账；已覆盖者链接正常旧题。仅指向特定讲义页或书内编号的要求继续列作待核，不声称已恢复那些题面；8-2 关于本页具名曲线的选做与另一条书内编号的选做分开。仅为历史教学资料，不把截止日当作考试日期。不涉及教师页其余作业，也不从其他版讲义补出原页未印的内容。索引和公开页面不授予试题或作业文本、版式、图像的再分发许可；这里只登记出处并收入独立重述、求解和校勘。
 
 ## 3. Downstream Usage Responsibility
 
