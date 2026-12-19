@@ -5,15 +5,15 @@
   "name_en": "Equations of Mathematical Physics (A)",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《数理方程A》（课号 001506）结构化题库，收录 2001–2025 学年历年真题汇编及 2025 春真题参考答案（共 16 套真题与补充题，合计 182 题），覆盖 33 个二级知识点，其中 75 题附原卷参考解答（origin=official）、107 题由模型独立求解并配分步解析。",
+  "description": "数理方程A试卷、排印汇编与卷后补充习题。相同卷子的不同抄本保留为兼容入口，同一大题的分问按原编号合并；题干来源、订正和条件解逐条说明。",
   "stats": {
     "total": 182,
-    "quarantined": 25,
+    "quarantined": 69,
     "taxonomy_nodes": 41,
     "by_origin": {
-      "official": 50,
+      "official": 0,
       "community": 0,
-      "ai": 132
+      "ai": 182
     },
     "by_type": {
       "blank": 5,
@@ -39,7 +39,6 @@
       2009,
       2015,
       2016,
-      2019,
       2020,
       2025
     ]
@@ -49,19 +48,20 @@
       "id": "mpea_exams",
       "count": 182,
       "rights": "third_party_exam",
-      "description": "2001–2025 学年数理方程A历年真题汇编及 2025 春真题参考答案（182 题）"
+      "description": "2001年以来数理方程A原卷、公开排印与卷后增补；题库旧ID保留用于追溯，题号与独立大题数不同。"
     }
   ],
   "known_notes": [
-    "《数理方程历年真题1》（2001–2015 年 10 套真题及补充题）与《数理方程A历年真题》（2014–2020 年 5 套真题）已按分卷学期拆分为独立年度题目编号；2025 春参考答案与汇编含解部分共 75 题标记为 origin=official，无答案卷 107 题由模型推导（origin=ai）。",
-    "原 4 道隔离题已对照原卷恢复 3 题（含修正分离变量双曲符号与球谐括号），仅余 2001–2002 第一学期第 12 题因排版原件缺项保持 quality.quarantined=true。"
+    "已比对公开排印/扫描稿；2015同一卷有两份转录，另有两份原学校卷首均标2019–2020学年第二学期但题目不同。卷五无可证年份，补充题并非一整套真卷。",
+    "助教汇编、学生自拟参考答案不自动标为教师答案。独立核解记ai，部分排印题文与参考答案不相容或漏字，按记录区别隔离与条件性解释。",
+    "优先抽取未隔离的完整大题；不要将旧入口重复计入试卷总题量。"
   ],
   "files": {
     "questions": "courses/001506/questions.jsonl",
     "taxonomy": "courses/001506/taxonomy.json"
   },
   "sha256": {
-    "questions": "149c377e5fcd7a198184c7e279d331bbcc4dc7825c7028bb6af4cbbc53c6d4e4",
+    "questions": "e14aee146488281b5e26b9efb735adb41b351b3c69c19ee0342d309b7288ec4b",
     "taxonomy": "a6b52d6bbdf3cac787577bbd447050d3bc3d591ebe49746394a9a9e4fb2b2035"
   }
 }

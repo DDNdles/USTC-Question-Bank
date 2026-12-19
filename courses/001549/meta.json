@@ -8,12 +8,12 @@
   "description": "中国科学技术大学《数理方程B》（课号 001549）结构化题库，收录 2003–2021 学年历年真题 10 套（97 题）、2020 春 08 班考前模拟卷（7 题）及第 1–5 章课后习题全量助教解析（48 题），合计 152 题，覆盖 30 个二级知识点；其中 22 题附原卷官方评分参考答案（origin=official），118 题附社区/助教解答（origin=community），12 题由模型独立求解与验算补全（origin=ai）。",
   "stats": {
     "total": 152,
-    "quarantined": 0,
+    "quarantined": 30,
     "taxonomy_nodes": 39,
     "by_origin": {
-      "official": 22,
-      "community": 118,
-      "ai": 12
+      "official": 19,
+      "community": 105,
+      "ai": 28
     },
     "by_type": {
       "blank": 5,
@@ -70,7 +70,7 @@
     "taxonomy": "courses/001549/taxonomy.json"
   },
   "sha256": {
-    "questions": "448552818f82d3d3648f44f6e3a2272119375e7e7fcb78698994b129c2ad3c60",
+    "questions": "cdf53609e62ecbc2170e06fa115f17943a74e57227890724a4cd6bb502dc0fb7",
     "taxonomy": "b6571c3516a95d395fd86caa7045c53db8a948dc3410ea674625a6a31424e47b"
   }
 }

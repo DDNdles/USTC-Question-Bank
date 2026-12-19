@@ -7,24 +7,24 @@
   "category": "common",
   "description": "中国科学技术大学《量子物理》（课号 PHYS1010）结构化题库，收录 2023–2026 年期中/期末/样卷与回忆版试卷（295 题）、第 1–7 章与第 1–6 次作业及周世勋《量子力学教程》配套习题解答（207 题）、量子物理讲义与教程例题（214 题）共 716 题，覆盖 40 个二级知识点，其中 414 题附原卷/讲义/习题集参考解答（origin=official）、302 题由模型独立求解。",
   "stats": {
-    "total": 716,
-    "quarantined": 5,
+    "total": 717,
+    "quarantined": 73,
     "taxonomy_nodes": 48,
     "by_origin": {
-      "official": 414,
+      "official": 322,
       "community": 0,
-      "ai": 302
+      "ai": 395
     },
     "by_type": {
-      "blank": 36,
+      "blank": 29,
       "multi": 1,
-      "proof": 87,
+      "proof": 82,
       "single": 23,
-      "solve": 569
+      "solve": 582
     },
     "by_difficulty": {
       "1": 56,
-      "2": 192,
+      "2": 193,
       "3": 259,
       "4": 175,
       "5": 34
@@ -39,7 +39,7 @@
   "batches": [
     {
       "id": "qp_paper",
-      "count": 266,
+      "count": 267,
       "rights": "third_party_exam",
       "description": "2023–2026 年量子物理期末卷、期中/期末样卷与回忆版及《量子力学习题集》（266 题）"
     },
@@ -71,7 +71,7 @@
     "taxonomy": "courses/PHYS1010/taxonomy.json"
   },
   "sha256": {
-    "questions": "20008afce945c1dfffce190aeab0b6c127fbf37b1f78fa2fa0020c3a4e5995fd",
+    "questions": "572d05505c38114aed10c59bcd9a49c417440fb5ac6cfe65d9b7c3dfacb6bc2c",
     "taxonomy": "30f60a2283695bd8fbd0406b53127fdd6a4c8d4f8f67c7a84ffc012df924fc27"
   }
 }
