@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001356",
+  "nodes": [
+    {
+      "id": "algfund.integer",
+      "parent_id": null,
+      "level": 1,
+      "name": "整数整除与同余",
+      "chapter_ref": null
+    },
+    {
+      "id": "algfund.integer.divisibility",
+      "parent_id": "algfund.integer",
+      "level": 2,
+      "name": "整除、欧几里得算法与公因倍数",
+      "chapter_ref": null
+    },
+    {
+      "id": "algfund.integer.congruence",
+      "parent_id": "algfund.integer",
+      "level": 2,
+      "name": "整数同余与周期计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "algfund.integer.crt",
+      "parent_id": "algfund.integer",
+      "level": 2,
+      "name": "线性同余方程组与中国剩余定理",
+      "chapter_ref": null
+    },
+    {
+      "id": "algfund.group",
+      "parent_id": null,
+      "level": 1,
+      "name": "群与同态",
+      "chapter_ref": null
+    },
+    {
+      "id": "algfund.group.structure",
+      "parent_id": "algfund.group",
+      "level": 2,
+      "name": "群同构与不变量",
+      "chapter_ref": null
+    },
+    {
+      "id": "algfund.group.hom",
+      "parent_id": "algfund.group",
+      "level": 2,
+      "name": "群同态与核",
+      "chapter_ref": null
+    },
+    {
+      "id": "algfund.group.inverse_limit",
+      "parent_id": "algfund.group",
+      "level": 2,
+      "name": "群的逆极限",
+      "chapter_ref": null
+    },
+    {
+      "id": "algfund.ring",
+      "parent_id": null,
+      "level": 1,
+      "name": "环与自同态",
+      "chapter_ref": null
+    },
+    {
+      "id": "algfund.ring.cancellation",
+      "parent_id": "algfund.ring",
+      "level": 2,
+      "name": "零因子与单侧消去",
+      "chapter_ref": null
+    },
+    {
+      "id": "algfund.ring.endomorphisms",
+      "parent_id": "algfund.ring",
+      "level": 2,
+      "name": "同态的逐点加法与自同态环",
+      "chapter_ref": null
+    }
+  ]
+}

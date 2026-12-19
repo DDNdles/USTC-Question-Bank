@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 153,
-    "questions": 35627,
+    "courses": 154,
+    "questions": 35631,
     "quarantined": 1779,
     "by_origin": {
       "official": 14156,
       "community": 3827,
-      "ai": 17644
+      "ai": 17648
     }
   },
   "courses": [
@@ -4717,6 +4717,33 @@
         "questions": "c42777baded88036abd44b23693268f1b125c031ef4b8ce9e57c47f7553cfce4",
         "taxonomy": "eae1c033b2c24a93a0f17a6f3a425c083325937ae71a2a52f9ecb264fb8f4083",
         "meta": "b2863bf004c546b2fb1d1aba332db743ffc96ba153bbaca19262764e092d1413"
+      }
+    },
+    {
+      "code": "001356",
+      "name": "代数学基础",
+      "name_en": "Fundamentals of Algebra",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 4
+      },
+      "exam_years": [
+        2024
+      ],
+      "paths": {
+        "questions": "courses/001356/questions.jsonl",
+        "taxonomy": "courses/001356/taxonomy.json",
+        "meta": "courses/001356/meta.json"
+      },
+      "sha256": {
+        "questions": "feb80fde5b4a3c1ad74332648de03b37cc5b3ac01fd0337e60230f0e71e7b081",
+        "taxonomy": "72f1f5586e4288afa5f52bbe00299229695641844042ceaa53a91485c8709830",
+        "meta": "4e99aedf6e60023657577ebad5ba79fcaad3f5a348fe483761e2c97eec042167"
       }
     }
   ]
