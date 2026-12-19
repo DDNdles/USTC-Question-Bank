@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "CHEM3002",
+  "name": "分子光谱学基础",
+  "name_en": "分子光谱学基础",
+  "department": "化学物理系",
+  "category": "professional",
+  "description": "中国科学技术大学化学物理系专业核心课《分子光谱学基础》（CHEM3002，李全新、唐国强授课）的题库。本题库仅收录 USTC 评课社区 2026 春课程原帖附件《回忆版试卷.docx》中题面仍完整、可独立作答的 10 道题（原卷为 10 道选择题与 10 道大题，回忆版未保留选择题选项、部分计算题原始数据与画图要求，此类题项已逐条登记为排除项）；原卷未附解答，答案与分步解析由模型独立求解并核验。其余资源（课程笔记两份、作业解答 PDF 一份）因无完整题面未录入题目，详见负责账本。",
+  "stats": {
+    "total": 10,
+    "quarantined": 0,
+    "taxonomy_nodes": 8,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 10
+    },
+    "by_type": {
+      "blank": 5,
+      "solve": 5
+    },
+    "by_difficulty": {
+      "1": 1,
+      "2": 4,
+      "3": 3,
+      "4": 2,
+      "5": 0
+    },
+    "exam_years": [
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 10,
+      "rights": "third_party_exam",
+      "description": "2026 春《分子光谱学基础》期末回忆版试卷（USTC 评课社区原帖 https://icourse.club/course/26643/#review-101843 附件《回忆版试卷.docx》，作者“通识就应该二分制”）。原卷为 10 道选择题与 10 道大题，回忆版仅保留题目要点，无选项、无原始数据；本库仅录入其中 10 道题面完整、可独立作答的题目，题面按原回忆文字最小整理，答案与分步解析由模型独立给出。"
+    }
+  ],
+  "known_notes": [
+    "本批次为回忆版试卷（2026 春），原选择题选项、部分计算题数据与画图要求未保留；仅录入 10 道完整可作答题目，其余题项以 incomplete_question/missing_value/topic_only 记入 ledger 排除项。",
+    "原卷未附答案，全部答案与解析由模型独立推导；confidence 统一设为 0.8 以反映回忆版题干的整理不确定性。",
+    "资源《分子光谱学 笔记与作业》（NOTES.pdf 53 页 + homework.pdf 9 页，仅答案无题干）及《分子光谱学基础 课程笔记》（45 页复习提纲）无完整可独立作答题目，未录题。"
+  ],
+  "files": {
+    "questions": "courses/CHEM3002/questions.jsonl",
+    "taxonomy": "courses/CHEM3002/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "a824b2781bd74f4af9e6d63d97422944beefb7ebfdf10d773903fda481a8a247",
+    "taxonomy": "1dbdce914d26729e6bc8271e41455b08caa0b02c1f77643c87cd678caf7404f9"
+  }
+}

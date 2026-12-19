@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "course_code": "FL1105A",
+  "nodes": [
+    {
+      "id": "cfl1105a.vocab",
+      "parent_id": null,
+      "level": 1,
+      "name": "外刊阅读与学术/新闻词汇",
+      "chapter_ref": null
+    }
+  ]
+}

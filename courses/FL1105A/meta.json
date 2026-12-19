@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "FL1105A",
+  "name": "学术英语读写",
+  "name_en": "学术英语读写",
+  "department": "外语教学中心",
+  "category": "common",
+  "description": "《学术英语读写》（L4 Reading & Writing，Thomas Yifang Xiao）课程题库。本批从评课社区原帖中的第 5 组翻转课堂展示《Welcome to Britaly》幻灯片（presentation_group5.pdf）第 4-5 页 Vocabulary Quiz 录入 4 道有明确答案的英文词汇填空题；展示中的文章讨论题因依赖未随幻灯片附带的《Welcome to Britaly》原文段落而按规范不录。",
+  "stats": {
+    "total": 4,
+    "quarantined": 0,
+    "taxonomy_nodes": 1,
+    "by_origin": {
+      "official": 0,
+      "community": 4,
+      "ai": 0
+    },
+    "by_type": {
+      "blank": 4
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 4,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2022
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-projects",
+      "count": 4,
+      "rights": "third_party_community",
+      "description": "USTC 评课社区《学术英语读写》原帖附件《学术英语读写(L4 Reading & Writing)第 5 组翻转课堂展示(Welcome to Britaly)》（presentation_group5.pdf）第 4-5 页 Vocabulary Quiz 第 1-4 题及第 5 页答案；每页第 4 页题干与第 5 页答案按 PDF 文字层读取。"
+    }
+  ],
+  "known_notes": [
+    "附件 presentation_group5.pdf 共 19 页；第 1-8 页含封面、议程、4 道词汇测验题与答案及 2022 秋季英国政治背景介绍，所用文章为 The Economist 2022-10-22 文章《Welcome to Britaly》（同帖另附 Welcome to Britaly.pdf 作背景核对）。",
+    "展示第 9-17 页的 6 道 Article Discussion 题（Q1-Q6）均要求对照《Welcome to Britaly》原文具体段落作答，幻灯片本身未附原文，题面不完整、不能独立作答，按规范以 incomplete_question 登记在 ledger 的 rejected_items 中，未录入题库。",
+    "幻灯片第 4 页第 4 题原含提示“this word is so easy to find that you can neglect the dizzyingly tiny words of the passage”，题面仅保留释义部分使其可独立作答；课程官方目录 API 查询需登录（HTTP 401），课程名、开课单位取自评课社区页面与也西书架，英文名暂以中文课名占位。"
+  ],
+  "files": {
+    "questions": "courses/FL1105A/questions.jsonl",
+    "taxonomy": "courses/FL1105A/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "97b16ff8f62578de53c4026cd299b99e6a664d5c4638bfac54fba39399750c14",
+    "taxonomy": "3b8b48b422581bb792164b6a0bfa27c6ee2f24598550cd2a0df05f19addd7237"
+  }
+}

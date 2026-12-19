@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "code": "FL1507",
+  "name": "德国语言与文化(中级)",
+  "name_en": "德国语言与文化(中级)",
+  "department": "外语教学中心",
+  "category": "common",
+  "description": "《德国语言与文化(中级)》（FL1507，课程号 FL150701，徐筱春，开课单位外语教学中心）课程题库。本批自评课社区原帖（课程 2542）附件《德语练习.pdf》（作者 Fawkesrj，2024-06-10）录入 193 题：第 1 节不规则动词变化表填空 63 题（答案见同文件第 1.2 节）、第 2 节从句连词填空 74 题（答案据同课程笔记《德语2024春笔记.pdf》第 4 节完整句型核对）、第 3 节中译德句子翻译 56 题（参考译文由 AI 生成）。同名笔记中的词汇表、语法概览、课文及与第 2 节重复的连词练习不含独立题目，未另录。",
+  "stats": {
+    "total": 193,
+    "quarantined": 0,
+    "taxonomy_nodes": 3,
+    "by_origin": {
+      "official": 0,
+      "community": 137,
+      "ai": 56
+    },
+    "by_type": {
+      "blank": 137,
+      "solve": 56
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 137,
+      "3": 56,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2024
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-homework",
+      "count": 193,
+      "rights": "third_party_textbook_and_community",
+      "description": "USTC 评课社区《德国语言与文化(中级)》原帖（https://icourse.club/course/2542/#review-85252）附件《德语练习.pdf》（7 页，作者 Fawkesrj，2024-06-10）第 1-3 节：动词不规则变化表填空（答案见同文件第 1.2 节）、从句连词填空（答案据同课程笔记《德语2024春笔记.pdf》第 4 节核对）、中译德句子翻译（参考译文由 AI 生成）；教材句型与社区练习/笔记混合来源。"
+    }
+  ],
+  "known_notes": [
+    "《德语练习.pdf》与《德语2024春笔记.pdf》均为评课社区原帖附件（作者 Fawkesrj，2024-06-10，2024 春课程），PDF 含文字层，按文字层读取，无需扫描识别。",
+    "《德语练习.pdf》第 1.2 节答案表中 entstehen 的第二分词原文误作 einstanden，已按标准德语更正为 ist entstanden 并在解析注明。",
+    "《德语练习.pdf》第 2 节从句连词填空无答案，答案据同课程笔记《德语2024春笔记.pdf》第 4 节「有中文翻译的句型」对应完整句型核对。",
+    "《德语练习.pdf》第 3 节原标题为「德译汉」，但所列 56 句均为中文句子，按中译德练习录入；原讲义未附译文，参考译文由 AI 独立翻译。",
+    "《德语练习.pdf》第 2.5 节及第 2.8 节含 4 个无空格的完整例句，未作为题目录入，已在 ledger 的 rejected_items 登记。",
+    "《德语2024春笔记.pdf》以词汇表、语法概览、课文与句型汇总为主，其第 6 节从句连词练习与《德语练习.pdf》第 2 节重复，未重复录题。",
+    "《德语练习.pdf》第 2.6 节 Lektion 19 有两处原文笔误：第 3 句「Er kommt nicht, weil er noch etwas zu tun haben.」按语法与笔记第 4 节第 32 页应为「zu tun hat」；第 10 句「Sie antwortet, ohne nicht lange zu überlegen.」多出「nicht」，规范形式为「ohne lange zu überlegen」。题面保留原卷文字，解析中已注明笔误与正确形式。"
+  ],
+  "files": {
+    "questions": "courses/FL1507/questions.jsonl",
+    "taxonomy": "courses/FL1507/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "977435461ab0e11a4aa988891b799183167b138d64097112c5dfb883fcf29bca",
+    "taxonomy": "d514363b594b141a459fc1159e1d1987ee49ab4f8cf65ce1e41584d3a563df45"
+  }
+}

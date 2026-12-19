@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "course_code": "AI2001A",
+  "nodes": [
+    {
+      "id": "cai2001a.ml",
+      "parent_id": null,
+      "level": 1,
+      "name": "机器学习基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "cai2001a.ml.overfitting",
+      "parent_id": "cai2001a.ml",
+      "level": 2,
+      "name": "过拟合、正则化与模型评估",
+      "chapter_ref": null
+    },
+    {
+      "id": "cai2001a.nn",
+      "parent_id": null,
+      "level": 1,
+      "name": "神经网络与深度学习",
+      "chapter_ref": null
+    },
+    {
+      "id": "cai2001a.nn.training",
+      "parent_id": "cai2001a.nn",
+      "level": 2,
+      "name": "神经网络训练与正则化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cai2001a.rl",
+      "parent_id": null,
+      "level": 1,
+      "name": "强化学习",
+      "chapter_ref": null
+    },
+    {
+      "id": "cai2001a.rl.basics",
+      "parent_id": "cai2001a.rl",
+      "level": 2,
+      "name": "强化学习基本概念",
+      "chapter_ref": null
+    }
+  ]
+}

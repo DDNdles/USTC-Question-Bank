@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "code": "FL1004",
+  "name": "英语交流II",
+  "name_en": "英语交流II",
+  "department": "外语教学中心",
+  "category": "common",
+  "description": "中国科学技术大学通修课程《英语交流II》，由外语教学中心开设，训练英语听说与口语交流能力。本题库收录 USTC 评课社区原帖（https://icourse.club/course/21299/#review-68990）附件《英语交流II口语考试(课内).pdf》（用户 Yibooo 整理，标注 Made by Yibooo、2023-06-30，17 页文字层 PDF，内容为 B2U5–B3U7 课内口语考试题目及教师 PPT 参考答案要点）中的 60 道课内口语讨论题及其参考回答；另有 1 道因题干依赖教材未给出的“三座城市”列表而按 incomplete_question 排除。",
+  "stats": {
+    "total": 60,
+    "quarantined": 0,
+    "taxonomy_nodes": 11,
+    "by_origin": {
+      "official": 0,
+      "community": 60,
+      "ai": 0
+    },
+    "by_type": {
+      "solve": 60
+    },
+    "by_difficulty": {
+      "1": 10,
+      "2": 37,
+      "3": 13,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 60,
+      "rights": "third_party_community",
+      "description": "USTC 评课社区原帖 https://icourse.club/course/21299/#review-68990 附件《英语交流II口语考试(课内).pdf》（用户 Yibooo 整理，2023-06-30，17 页），共转录 60 道课内口语讨论题及参考回答；文档由学生整理并注明答案来自教师 PPT，非官方考试标答。"
+    }
+  ],
+  "known_notes": [
+    "资源来自 USTC 评课社区帖 https://icourse.club/course/21299/#review-68990 的附件《英语交流II口语考试(课内).pdf》（发帖用户 Yibooo，文档标注 Made by Yibooo、2023-06-30，17 页文字层 PDF，SHA-256 bfce07030e503afbc2af9afa6c74abc603fb2db2e91f9b3f251c2b1c2acb0a92）。",
+    "该文档是学生对课内口语考试题目及答案的整理，答案注明来自教师 PPT，非官方考试标答；原资料共列出 61 道口语讨论题，其中 60 道录入、1 道排除（第 2 页 B2U5 第 3 组第 1 题“Which of the three cities do you like most? Why?”依赖教材未给出的三座城市列表，记为 incomplete_question）。",
+    "原资料个别拼写/排版小误已规范为常见英语拼写（如 pleasent→pleasant、recieve→receive、spects→aspects、do’t→don’t），并合并 PDF 断行与连字符断词；不改变原意。",
+    "第 41 题（原资料第 11 页 B3U3：“Which of these websites…”）与第 45 题（原资料第 12 页 B3U4 第 1 题，原题用 they 指代“world’s worst inventions”）的原题干依赖教材上下文，录入时按各自答案中列举的对象补全列表，使题面可独立作答；已在对应题目 quality.note 标注。",
+    "全部题目为开放式口语讨论题（solve 类型），无配图；PDF 含文字层，非扫描图直读。",
+    "第 42 题（原资料第 11 页 B3U3 在线社区与真实社区的异同）原资料 differences 部分仅写至 “For Example, ...”，未给出具体差异；录入时在答案 For example 之后独立补写差异示例，并在该题 solution、answer.origin_detail 与 quality.note 中标注。"
+  ],
+  "files": {
+    "questions": "courses/FL1004/questions.jsonl",
+    "taxonomy": "courses/FL1004/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "8ca8fccb24040871e99206f3b2b5f43bd390cf611cf57e973e14bd10a0246ac5",
+    "taxonomy": "06d3b39e2d540b62c94ea8e742dbb56003903d7ed6279bac20af6e7fac6f3fd5"
+  }
+}

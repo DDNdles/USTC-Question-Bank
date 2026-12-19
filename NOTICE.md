@@ -840,6 +840,28 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 | `019128` 化工原理 | `xhs2-study` | third_party_notes | 评课社区原帖附件《化工原理 复习整理》第 76、77 页打印例题（外部/内部传质阻力对催化反应速率的影响） |
 | `019167` 合成化学 | `xhs2-exams` | third_party_exam | USTC 评课社区课程 1299 匿名点评附件《合成化学 2016 秋期末考试试卷(回忆整理版)》（2 页 PDF，无机/有机/高分子三部分）；版权归原上传者/原作者，仅结构化重述题面并独立给出解析。 |
 | `019175` 分析化学I | `xhs2-exams` | third_party_exam | 来源：USTC 评课社区（icourse.club）课程 909 点评附件《分析化学真题.pdf》（学生整理，含 20-21、24-25 两套分析化学I 期末及一份年份未知期末回忆卷）；题目版权归原命题者与回忆整理者，24-25 卷所附学生解答为非官方社区解答。 |
+| `019060` 物理有机化学 | `xhs2-exams` | third_party_exam | USTC评课社区原帖 review-99682 附件《2021试题.pdf》《2425试题.pdf》《小测题目&PPT出题部分合并.pdf》；结构化重述题干并独立解答，版权归原作者。 |
+| `019060` 物理有机化学 | `xhs2-homework` | third_party_textbook | USTC评课社区原帖附件《p大简明物理有机教程书后习题摘出整理.pdf》中的教材书后习题摘编；仅录入题面并独立解答。 |
+| `019060` 物理有机化学 | `xhs2-study` | third_party_notes | USTC评课社区原帖附件《关键题目背诵整理.pdf》《物理有机化学课堂要点与题目整理(含手写笔记与AI解答).pdf》中的重点题与课堂思考题；独立整理答案。 |
+| `022095` 量子力学C | `xhs2-exams` | third_party_exam | 评课社区课程 12615 的历年试卷与考题合集（含 2025、2016、2019、2020、2021、2022 年试卷/样题及压缩包内考题合集）；部分题干为扫描/手绘照片直读，答案含课程资料书面解答与独立推导。 |
+| `022095` 量子力学C | `xhs2-study` | third_party_notes | 评课社区课程 12615 的《量子力学C 期末复习》（PDF/DOCX）资料，含解答题与复习要点，PDF 文字层抽取并已复核。 |
+| `210503` 数据结构与数据库 | `xhs2-exams` | third_party_exam | 也西书架收录的 li-qi-lin/USTC-Course-Materials-Sharing 仓库《数据结构与数据库 数据结构/数据库部分试卷》（test.pdf，无年份与期中/期末标识，原卷无答案）；解答与解析为独立推导。 |
+| `AI2001A` 人工智能导论A | `xhs2-study` | third_party_notes | duxiaoyang-creator/USTC-Course-Materials 课程存档复习课件照片 3 题（BP算法.jpg、神经网络泛化能力.jpg、强化学习.jpg，复习题 2.(1)–(3)），source.kind=notes、source.rights=third_party_notes；同存档中的试卷/作业题与既有 AI2001B 逐题重复，不在本课重复收录。 |
+| `ASTRON1501` 天体物理概观 | `xhs2-exams` | third_party_exam | USTC 评课社区《天体物理概观》（课程页 https://icourse.club/course/22490/）2024 春期末试卷（评帖 review-85289 附件《天体物理概观2024春期末.pdf》，4 页扫描件）20 道选择题 + 5 道简答题，以及 2023 春期末试卷（评帖 review-69392 附件《天体物理概观23年春期末.docx》）20 道选择题 + 5 道简答题（其中第 6、18 题选项 C 原文残缺未录入，实际录入 18 道选择题 + 5 道简答题）。题面按原卷转写；选择题由模型独立求解（origin=ai），简答题（含其中的计算题）参考同一课程学习资料附件《天体物理概观 简答题.pptx》的社区整理答案并独立复核（origin=community）。 |
+| `ASTRON1501` 天体物理概观 | `xhs2-study` | third_party_community | USTC 评课社区《天体物理概观》2026 春课程页（https://icourse.club/course/26307/#review-103149）学习资料附件《模拟.pptx》中的《天体物理概观考试试题-2025》模拟卷：20 道选择题 + 5 道简答题（题干为 Word 页面照片，答案页由上传者给出选择题答案与简答题 1–3 要点）。选择题与简答题 1–3 答案取自上传者答案页并经独立复核（origin=community），未附解答的简答题 4–5 由模型独立推导（origin=ai）。 |
+| `BIO1506G` 脑科学与认知科学导论 | `xhs2-exams` | third_party_exam | 来源：飞旭资料分享站（feixu-alist）《往年卷.pdf》，为 2023 年秋季学期《脑与认知科学导论》期末试卷（回忆版，整理者陈镜舟等，基于评课社区回忆并修正）；无官方答案，社区参考解答见同站《期末复习.pdf》附录（王劲博整理，基于课程 PPT 与 o1-preview）。资料仅供学习、不得商用，权利人异议时按 NOTICE 流程处理。 |
+| `CHEM3002` 分子光谱学基础 | `xhs2-exams` | third_party_exam | 2026 春《分子光谱学基础》期末回忆版试卷（USTC 评课社区原帖 https://icourse.club/course/26643/#review-101843 附件《回忆版试卷.docx》，作者“通识就应该二分制”）。原卷为 10 道选择题与 10 道大题，回忆版仅保留题目要点，无选项、无原始数据；本库仅录入其中 10 道题面完整、可独立作答的题目，题面按原回忆文字最小整理，答案与分步解析由模型独立给出。 |
+| `EE2502` 数字电路 | `xhs2-homework` | third_party_notes | USTC 评课社区原帖附件《习题课(重点题目及小测解答).pdf》：课程助教整理的重点习题讲解与 7 次课堂小测题目及解答，录入其中 7 道小测题；第 4 题电路图取自原 PDF 第 17 页。 |
+| `EE2502` 数字电路 | `xhs2-study` | third_party_textbook | USTC 评课社区原帖附件《电子技术基础学习辅导与习题解答 数字部分【罗杰、秦臻】高等教育出版社.pdf》（350 页）：节选第 1 章数制与代码的 8 道完整计算题，答案取自正式出版教材辅导书的书中习题解答（official）并独立验算。 |
+| `FIN2001` 经济学基础 | `xhs2-exams` | third_party_exam | USTC 评课社区公开的原帖附件《经济学基础 25春期末（回忆版）》PDF（1 页，10 题），为2025年春季学期期末考试回忆版；原卷未附答案，answer.origin=ai；版权归原上传者，见 NOTICE.md。 |
+| `FIN2001` 经济学基础 | `xhs2-homework` | third_party_textbook_and_community | USTC 评课社区原帖附件《经济学基础往年作业答案.zip》中的 2024、2025 年作业题目与课程参考答案（DOCX/PDF）；题目来自课程作业（多基于教材习题），参考答案为课程助教/上传者整理的非官方书面解答（community），版权归原课程教师与上传者，见 NOTICE.md。 |
+| `FL1004` 英语交流II | `xhs2-exams` | third_party_community | USTC 评课社区原帖 https://icourse.club/course/21299/#review-68990 附件《英语交流II口语考试(课内).pdf》（用户 Yibooo 整理，2023-06-30，17 页），共转录 60 道课内口语讨论题及参考回答；文档由学生整理并注明答案来自教师 PPT，非官方考试标答。 |
+| `FL1105A` 学术英语读写 | `xhs2-projects` | third_party_community | USTC 评课社区《学术英语读写》原帖附件《学术英语读写(L4 Reading & Writing)第 5 组翻转课堂展示(Welcome to Britaly)》（presentation_group5.pdf）第 4-5 页 Vocabulary Quiz 第 1-4 题及第 5 页答案；每页第 4 页题干与第 5 页答案按 PDF 文字层读取。 |
+| `FL1507` 德国语言与文化(中级) | `xhs2-homework` | third_party_textbook_and_community | USTC 评课社区《德国语言与文化(中级)》原帖（https://icourse.club/course/2542/#review-85252）附件《德语练习.pdf》（7 页，作者 Fawkesrj，2024-06-10）第 1-3 节：动词不规则变化表填空（答案见同文件第 1.2 节）、从句连词填空（答案据同课程笔记《德语2024春笔记.pdf》第 4 节核对）、中译德句子翻译（参考译文由 AI 生成）；教材句型与社区练习/笔记混合来源。 |
+| `GEOP3007` 流体力学 | `xhs2-exams` | third_party_community | USTC 评课社区课程 GEOP3007 原帖 https://icourse.club/course/12858/#review-58482 点评附件《流体力学A卷20221212回忆版.pdf》（整理人吴叩天 Koutian Wu，copyright 2023，回忆版）中的第一、三、四、七题。 |
+| `GEOP4011` 遥感技术 | `xhs2-exams` | third_party_exam | USTC 评课社区《遥感技术》课程原帖（https://icourse.club/course/22000/#review-61918）中用户上传的附件《2022秋季学期《遥感技术》期末试卷回忆版.pdf》（2020 级空间物理专业 徐小航 整理），为无标答的回忆版期末试卷。 |
+| `GEOP4013` 行星大气 | `xhs2-exams` | third_party_exam | 2023 秋《行星大气》期末考试回忆版（USTC 评课社区原帖 https://icourse.club/course/23637/#review-79561 附件《2023秋季学期〈行星大气〉期末考试回忆版.pdf》，单页 10 题，原卷未附答案）。题面据回忆版逐题转写，答案与分步解析由模型独立给出。 |
+| `HS1521` 天文学史 | `xhs2-exams` | third_party_exam | USTC 评课社区《天文学史（钮卫星, 靳志佳）》课程原帖（https://icourse.club/course/24780/#review-88593）匿名用户上传的附件《天文学史.pdf》，2024 秋期末试题回忆版（A/B 卷回忆）；无官方答案，版权归原作者。 |
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:
