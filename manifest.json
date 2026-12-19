@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 156,
-    "questions": 35361,
+    "questions": 35364,
     "quarantined": 3344,
     "by_origin": {
       "official": 11436,
       "community": 3736,
-      "ai": 20189
+      "ai": 20192
     }
   },
   "courses": [
@@ -4790,14 +4790,15 @@
       "name_en": "Introduction to Differential Equations",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 5,
+      "total": 8,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 5
+        "ai": 8
       },
       "exam_years": [
+        2022,
         2023,
         2024
       ],
@@ -4807,9 +4808,9 @@
         "meta": "courses/MATH3012/meta.json"
       },
       "sha256": {
-        "questions": "47b0d5440a3db5252afa86840163b2c3b386cf53115f7891d0a20ef9cb5b4582",
-        "taxonomy": "9b5ef8eb0281c284c991cb1c042cf2a39ef3ac75b58705569178073b4d485ef1",
-        "meta": "28f702cd82392b587ca4a28ecb7c06cda859cac8751c37c9a1681c27e71c6a1b"
+        "questions": "8f29f47cbc90b97f6df9e4f9ba54b962c0d40f550a377030874d54e9eea1976f",
+        "taxonomy": "4c69be1eecfb70426a943013906d2e4731dfb6b4c9100e44c1947ec45a02a1d8",
+        "meta": "e2da76c51571e5d77a7e13cfdf75f9f4acfa2ac6eb2f4977897a60787fda4786"
       }
     }
   ]

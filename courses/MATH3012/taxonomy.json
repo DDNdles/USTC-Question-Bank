@@ -43,6 +43,27 @@
       "level": 2,
       "name": "调和函数与弱解正则性",
       "chapter_ref": null
+    },
+    {
+      "id": "dei.linear_pde.wave_modes",
+      "parent_id": "dei.linear_pde",
+      "level": 2,
+      "name": "非齐次波方程与模态展开",
+      "chapter_ref": null
+    },
+    {
+      "id": "dei.elliptic_maximum",
+      "parent_id": null,
+      "level": 1,
+      "name": "椭圆方程最大值原理",
+      "chapter_ref": null
+    },
+    {
+      "id": "dei.linear_pde.green",
+      "parent_id": "dei.linear_pde",
+      "level": 2,
+      "name": "Green 函数与镜像点源",
+      "chapter_ref": null
     }
   ]
 }
