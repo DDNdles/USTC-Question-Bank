@@ -417,6 +417,7 @@
 | author-IS3003-1 | AI 补题代理（author-IS3003-1） | 题目编写与录入 | IS3003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-MATH1012-1 | AI 补题代理（author-MATH1012-1） | 题目编写与录入 | MATH1012 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-MATH1012-2 | AI 补题代理（author-MATH1012-2） | 题目编写与录入 | MATH1012 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-MATH1012-3 | AI 补题代理（author-MATH1012-3） | 题目编写与录入 | MATH1012 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-MATH2501-1 | AI 补题代理（author-MATH2501-1） | 题目编写与录入 | MATH2501 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-MATH2501-2 | AI 补题代理（author-MATH2501-2） | 题目编写与录入 | MATH2501 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-MATH2502-1 | AI 补题代理（author-MATH2502-1） | 题目编写与录入 | MATH2502 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
@@ -453,9 +454,12 @@
 | author-MED2003-1 | AI 补题代理（author-MED2003-1） | 题目编写与录入 | MED2003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-MED2003-2 | AI 补题代理（author-MED2003-2） | 题目编写与录入 | MED2003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-MED2003-3 | AI 补题代理（author-MED2003-3） | 题目编写与录入 | MED2003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-MED2003-4 | AI 补题代理（author-MED2003-4） | 题目编写与录入 | MED2003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-MIL1001-1 | AI 补题代理（author-MIL1001-1） | 题目编写与录入 | MIL1001 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-MNSC3008-1 | AI 补题代理（author-MNSC3008-1） | 题目编写与录入 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-MNSC3008-2 | AI 补题代理（author-MNSC3008-2） | 题目编写与录入 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-MNSC3008-3 | AI 补题代理（author-MNSC3008-3） | 题目编写与录入 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-MNSC3008-4 | AI 补题代理（author-MNSC3008-4） | 题目编写与录入 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-NNM1501-1 | AI 补题代理（author-NNM1501-1） | 题目编写与录入 | NNM1501 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-NSE3006-1 | AI 补题代理（author-NSE3006-1） | 题目编写与录入 | NSE3006 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-NSE3006-2 | AI 补题代理（author-NSE3006-2） | 题目编写与录入 | NSE3006 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
@@ -466,10 +470,12 @@
 | author-PHYS1007-1 | AI 补题代理（author-PHYS1007-1） | 题目编写与录入 | PHYS1007 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-PHYS1007-2 | AI 补题代理（author-PHYS1007-2） | 题目编写与录入 | PHYS1007 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-PHYS1008A-1 | AI 补题代理（author-PHYS1008A-1） | 题目编写与录入 | PHYS1008A | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-PHYS1008A-2 | AI 补题代理（author-PHYS1008A-2） | 题目编写与录入 | PHYS1008A | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-PHYS1008B-1 | AI 补题代理（author-PHYS1008B-1） | 题目编写与录入 | PHYS1008B | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-PHYS1008B-2 | AI 补题代理（author-PHYS1008B-2） | 题目编写与录入 | PHYS1008B | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-PHYS1009B-1 | AI 补题代理（author-PHYS1009B-1） | 题目编写与录入 | PHYS1009B | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-PHYS3001-1 | AI 补题代理（author-PHYS3001-1） | 题目编写与录入 | PHYS3001 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-PHYS3001-2 | AI 补题代理（author-PHYS3001-2） | 题目编写与录入 | PHYS3001 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-PHYS3003-1 | AI 补题代理（author-PHYS3003-1） | 题目编写与录入 | PHYS3003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-PHYS3005-1 | AI 补题代理（author-PHYS3005-1） | 题目编写与录入 | PHYS3005 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-PHYS3005-2 | AI 补题代理（author-PHYS3005-2） | 题目编写与录入 | PHYS3005 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
@@ -477,6 +483,7 @@
 | author-PHYS3005-4 | AI 补题代理（author-PHYS3005-4） | 题目编写与录入 | PHYS3005 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-PHYS3005-5 | AI 补题代理（author-PHYS3005-5） | 题目编写与录入 | PHYS3005 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-PHYS3005-6 | AI 补题代理（author-PHYS3005-6） | 题目编写与录入 | PHYS3005 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-PHYS4002-1 | AI 补题代理（author-PHYS4002-1） | 题目编写与录入 | PHYS4002 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-PLNT3006-1 | AI 补题代理（author-PLNT3006-1） | 题目编写与录入 | PLNT3006 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-PLNT3006-2 | AI 补题代理（author-PLNT3006-2） | 题目编写与录入 | PLNT3006 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-STAT3001-1 | AI 补题代理（author-STAT3001-1） | 题目编写与录入 | STAT3001 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
@@ -811,6 +818,12 @@
 | verifier-MATH1012-1 | AI 补题代理（verifier-MATH1012-1） | 独立复核 | MATH1012 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MATH1012-2 | AI 补题代理（verifier-MATH1012-2） | 独立复核 | MATH1012 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MATH1012-3 | AI 补题代理（verifier-MATH1012-3） | 独立复核 | MATH1012 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MATH1012-4 | AI 补题代理（verifier-MATH1012-4） | 独立复核 | MATH1012 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MATH1012-5 | AI 补题代理（verifier-MATH1012-5） | 独立复核 | MATH1012 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MATH1012-6 | AI 补题代理（verifier-MATH1012-6） | 独立复核 | MATH1012 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MATH1012-7 | AI 补题代理（verifier-MATH1012-7） | 独立复核 | MATH1012 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MATH1012-8 | AI 补题代理（verifier-MATH1012-8） | 独立复核 | MATH1012 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MATH1012-9 | AI 补题代理（verifier-MATH1012-9） | 独立复核 | MATH1012 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MATH2501-1 | AI 补题代理（verifier-MATH2501-1） | 独立复核 | MATH2501 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MATH2501-2 | AI 补题代理（verifier-MATH2501-2） | 独立复核 | MATH2501 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MATH2502-1 | AI 补题代理（verifier-MATH2502-1） | 独立复核 | MATH2502 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
@@ -820,6 +833,7 @@
 | verifier-MATH2502-5 | AI 补题代理（verifier-MATH2502-5） | 独立复核 | MATH2502 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MATH2502-6 | AI 补题代理（verifier-MATH2502-6） | 独立复核 | MATH2502 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MATH3015-1 | AI 补题代理（verifier-MATH3015-1） | 独立复核 | MATH3015 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MATH3015-2 | AI 补题代理（verifier-MATH3015-2） | 独立复核 | MATH3015 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MATH4004-1 | AI 补题代理（verifier-MATH4004-1） | 独立复核 | MATH4004 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MATH4004-2 | AI 补题代理（verifier-MATH4004-2） | 独立复核 | MATH4004 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-ME2006-1 | AI 补题代理（verifier-ME2006-1） | 独立复核 | ME2006 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
@@ -832,6 +846,7 @@
 | verifier-ME2015-2 | AI 补题代理（verifier-ME2015-2） | 独立复核 | ME2015 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-ME2015-3 | AI 补题代理（verifier-ME2015-3） | 独立复核 | ME2015 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-ME2501-1 | AI 补题代理（verifier-ME2501-1） | 独立复核 | ME2501 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-ME2501-2 | AI 补题代理（verifier-ME2501-2） | 独立复核 | ME2501 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-ME3008-1 | AI 补题代理（verifier-ME3008-1） | 独立复核 | ME3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-ME4011-1 | AI 补题代理（verifier-ME4011-1） | 独立复核 | ME4011 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-ME4011-2 | AI 补题代理（verifier-ME4011-2） | 独立复核 | ME4011 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
@@ -841,10 +856,22 @@
 | verifier-MED2003-2 | AI 补题代理（verifier-MED2003-2） | 独立复核 | MED2003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MED2003-3 | AI 补题代理（verifier-MED2003-3） | 独立复核 | MED2003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MED2003-4 | AI 补题代理（verifier-MED2003-4） | 独立复核 | MED2003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MED2003-5 | AI 补题代理（verifier-MED2003-5） | 独立复核 | MED2003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MED2003-6 | AI 补题代理（verifier-MED2003-6） | 独立复核 | MED2003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MED2003-7 | AI 补题代理（verifier-MED2003-7） | 独立复核 | MED2003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MED2003-8 | AI 补题代理（verifier-MED2003-8） | 独立复核 | MED2003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MIL1001-1 | AI 核查代理（verifier-MIL1001-1） | 独立复核 | MIL1001 | 独立核查 subagent |
 | verifier-MNSC3008-1 | AI 补题代理（verifier-MNSC3008-1） | 独立复核 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MNSC3008-10 | AI 补题代理（verifier-MNSC3008-10） | 独立复核 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MNSC3008-11 | AI 补题代理（verifier-MNSC3008-11） | 独立复核 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MNSC3008-2 | AI 补题代理（verifier-MNSC3008-2） | 独立复核 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MNSC3008-3 | AI 补题代理（verifier-MNSC3008-3） | 独立复核 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MNSC3008-4 | AI 补题代理（verifier-MNSC3008-4） | 独立复核 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MNSC3008-5 | AI 补题代理（verifier-MNSC3008-5） | 独立复核 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MNSC3008-6 | AI 补题代理（verifier-MNSC3008-6） | 独立复核 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MNSC3008-7 | AI 补题代理（verifier-MNSC3008-7） | 独立复核 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MNSC3008-8 | AI 补题代理（verifier-MNSC3008-8） | 独立复核 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MNSC3008-9 | AI 补题代理（verifier-MNSC3008-9） | 独立复核 | MNSC3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-NSE3006-1 | AI 补题代理（verifier-NSE3006-1） | 独立复核 | NSE3006 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-NSE3006-2 | AI 补题代理（verifier-NSE3006-2） | 独立复核 | NSE3006 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-NSE3006-3 | AI 补题代理（verifier-NSE3006-3） | 独立复核 | NSE3006 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
@@ -855,10 +882,14 @@
 | verifier-PHYS1006-2 | AI 补题代理（verifier-PHYS1006-2） | 独立复核 | PHYS1006 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-PHYS1007-1 | AI 补题代理（verifier-PHYS1007-1） | 独立复核 | PHYS1007 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-PHYS1007-2 | AI 补题代理（verifier-PHYS1007-2） | 独立复核 | PHYS1007 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-PHYS1008A-1 | AI 补题代理（verifier-PHYS1008A-1） | 独立复核 | PHYS1008A | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-PHYS1008A-2 | AI 补题代理（verifier-PHYS1008A-2） | 独立复核 | PHYS1008A | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-PHYS1008B-1 | AI 核查代理（verifier-PHYS1008B-1） | 独立复核 | PHYS1008B | 独立核查 subagent |
 | verifier-PHYS1009B-1 | AI 核查代理（verifier-PHYS1009B-1） | 独立复核 | PHYS1009B | 独立核查 subagent |
 | verifier-PHYS1009B-2 | AI 核查代理（verifier-PHYS1009B-2） | 独立复核 | PHYS1009B | 独立核查 subagent |
 | verifier-PHYS1009B-3 | AI 核查代理（verifier-PHYS1009B-3） | 独立复核 | PHYS1009B | 独立核查 subagent |
+| verifier-PHYS3001-1 | AI 补题代理（verifier-PHYS3001-1） | 独立复核 | PHYS3001 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-PHYS3001-2 | AI 补题代理（verifier-PHYS3001-2） | 独立复核 | PHYS3001 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-PHYS3005-1 | AI 补题代理（verifier-PHYS3005-1） | 独立复核 | PHYS3005 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-PHYS3005-2 | AI 补题代理（verifier-PHYS3005-2） | 独立复核 | PHYS3005 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-PHYS3005-3 | AI 补题代理（verifier-PHYS3005-3） | 独立复核 | PHYS3005 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |

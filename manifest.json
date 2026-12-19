@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 273,
-    "questions": 40052,
+    "courses": 274,
+    "questions": 40057,
     "quarantined": 2859,
     "by_origin": {
       "official": 12227,
       "community": 6418,
-      "ai": 21407
+      "ai": 21412
     }
   },
   "courses": [
@@ -7905,6 +7905,31 @@
         "questions": "0498dd060144b3039d88fc4843f0ae0a9e350a0377c1b6b199528a39cb51743a",
         "taxonomy": "de665ec10ad38cc4879f62d03f723b392792a282442562e66b8139c0369b242b",
         "meta": "4d4218f7a7e768620fc7bb6e517b7566a1b50cd67ee6dcd2d2d30c1a6d44b5cd"
+      }
+    },
+    {
+      "code": "PHYS1008A",
+      "name": "大学物理-基础实验A",
+      "name_en": "College Physics – Base Experimentation A",
+      "department": "物理实验教学中心",
+      "category": "common",
+      "total": 5,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 5
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/PHYS1008A/questions.jsonl",
+        "taxonomy": "courses/PHYS1008A/taxonomy.json",
+        "meta": "courses/PHYS1008A/meta.json"
+      },
+      "sha256": {
+        "questions": "29a1c9e523394b392b01aa5a36ed3e716c56c2cc6b45efc568791eae9e4a00b2",
+        "taxonomy": "2bbce7c63ae767989c125bbe44d8b6eadee90b4ce962c1a5aa0dbf2f80c22507",
+        "meta": "889aa0b57242f45c0f07cd4022de25059ab433dbaaf4256ae6abbb73fdd329b3"
       }
     }
   ]

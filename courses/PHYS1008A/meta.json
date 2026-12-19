@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "PHYS1008A",
+  "name": "大学物理-基础实验A",
+  "name_en": "College Physics – Base Experimentation A",
+  "department": "物理实验教学中心",
+  "category": "common",
+  "description": "中国科学技术大学物理实验教学中心《大学物理-基础实验A》实验讲义思考题题库。题目取自 feixu 学习资料分享站公开压缩包《大学物理·基础实验讲义与指导.zip》中 2022/2023 实验讲义（1.重力加速度的测量至 24.密立根油滴等实验）的思考题及实验设问；经与既有课程 PHYS1008B 查重后仅保留本课独有的 5 题（单摆法思考题 1 题、示波器实验设问 2 题、干涉法配图题 1 题、LED 衍射配图题 1 题），原讲义未附参考答案，5 题均由模型依据讲义原理独立推导并核验；同源同题的其余 53 题已由 PHYS1008B 收录，本课不重复录入并逐条登记为 duplicate。同包绪论、实验指导、不确定度讲义及无思考题/依赖个人实验数据的条目逐条登记为排除项。同一课程的其他 4 条资源（LaTeX 实验报告模板、一级实验报告合集、孙旭磊数据与报告、评课社区 7 个附件）均为模板/报告/数据，无新增独立题目。",
+  "stats": {
+    "total": 5,
+    "quarantined": 0,
+    "taxonomy_nodes": 6,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 5
+    },
+    "by_type": {
+      "blank": 5
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 2,
+      "3": 3,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 5,
+      "rights": "third_party_notes",
+      "description": "feixu 学习资料分享站公开分享目录 https://share.feixu.site/ 下《大学物理·基础实验讲义与指导.zip》中课程实验讲义（1、12、19、22 号实验）的思考题/实验设问共 5 题；原讲义未附答案，5 题均独立作答。同源同题的另外 53 题已由 PHYS1008B 收录，本课去重不录并在 ledger rejected_items 逐条登记 duplicate。"
+    }
+  ],
+  "known_notes": [
+    "本题库保留 5 题，均为《大学物理·基础实验讲义与指导.zip》中课程实验讲义的思考题/实验设问（非考试试卷题）：1.重力加速度的测量 第6页单摆法思考题1题、12.示波器的使用 实验内容设问2题、19.干涉法测微小量 思考题第1题（配图）、22.衍射实验 思考题第3题（配图）；各讲义未附参考答案，5 题答案均由模型依据讲义原理独立推导并核对（全部 answer.origin=ai）。",
+    "跨课查重说明：本课首轮录入的 58 题中有 53 题与既有课程 PHYS1008B（PHYS1008B-xhshelf-mp-feixu-phys1008a-study-d5f53e87-01..57，来源同一 zip URL、同一资源 id）同源同题重复，已按查重规则删除并在 ledger 资源 0 的 rejected_items 逐条登记为 duplicate；半导体温度计思考题 1–4 亦已由 PHYS1008B（-28..31）收录，本课不再重复收录。保留的 5 题在 PHYS1008B 中无对应题（已逐题比对 stem 与 source.ref）。",
+    "配图 2 张：assets/r0_19_q1_fig.png（实验讲义19 第6页图7.2.1-6 相干光的程差，对应保留题 -42）、assets/r0_22_q3_fig.png（实验讲义22 第7页思考题3 附 LED 照手机屏幕衍射照片，对应保留题 -50），均从原 PDF 内嵌图提取；其余保留题无配图。",
+    "排除项：53 题跨课重复记 duplicate；实验讲义7.固体比热第5页思考题询问个人实验措施与结果，记 incomplete_question；实验讲义12.示波器实验内容一第2–5条及实验内容二第1–2条等操作任务、各讲义实验步骤设问、4/21/23/25号讲义全文、绪论/不确定度/实验指导等按 topic_only 或 no_question 登记于 ledger。",
+    "课程另有 4 条资源：大物实验报告 LaTeX 模板（r1）、大物实验报告·一级（r2）、大学物理-基础实验数据与报告（孙旭磊，r3）、评课社区原帖 7 个附件（r4，已登录会话核对并直链下载）；均仅有模板、报告或数据，报告内思考题与本题库重复，未新增题目，资源状态记 skipped 并逐条登记 rejected_items。",
+    "课程名片已对照 USTC 官方课程目录 API（catalog.ustc.edu.cn，课程号 PHYS1008A）核对：名称 大学物理-基础实验A、英文名 College Physics – Base Experimentation A、开课单位 物理实验教学中心；category=common（书架 kind=common）。"
+  ],
+  "files": {
+    "questions": "courses/PHYS1008A/questions.jsonl",
+    "taxonomy": "courses/PHYS1008A/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "29a1c9e523394b392b01aa5a36ed3e716c56c2cc6b45efc568791eae9e4a00b2",
+    "taxonomy": "2bbce7c63ae767989c125bbe44d8b6eadee90b4ce962c1a5aa0dbf2f80c22507"
+  }
+}
