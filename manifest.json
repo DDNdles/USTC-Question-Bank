@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 152,
-    "questions": 35586,
+    "questions": 35589,
     "quarantined": 1779,
     "by_origin": {
       "official": 14156,
       "community": 3827,
-      "ai": 17603
+      "ai": 17606
     }
   },
   "courses": [
@@ -1797,12 +1797,12 @@
       "name_en": "Abstract Algebra",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 145,
+      "total": 148,
       "quarantined": 6,
       "by_origin": {
         "official": 16,
         "community": 0,
-        "ai": 129
+        "ai": 132
       },
       "exam_years": [
         2019,
@@ -1819,9 +1819,9 @@
         "meta": "courses/MATH3001/meta.json"
       },
       "sha256": {
-        "questions": "28108c6ab396193f12621dc9e32218f1226df8d1efbe14a4f7f5d359404bfd48",
+        "questions": "8e9280c0768abcf7cdfbd946345210ab1401b0d2d8e66cfcfcfe225032becbf5",
         "taxonomy": "bff0d9fa5de6f2b54080ed7bcfc128301a52b41b9dbcd222821b8457341cb7c3",
-        "meta": "0a4f07afd98d7d9922b4cb86b170df9ec4841492645089a430308a2a59432fb9"
+        "meta": "95152b92826f3c2bed4e1ec141f72e5f42c1f8134482d1c43174edc716eafbab"
       }
     },
     {
