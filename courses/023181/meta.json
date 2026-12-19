@@ -8,12 +8,12 @@
   "description": "中国科学技术大学《线性电子线路》（课号 023181）机读题库。包含 342 道教材例题、自测与课后习题，以及 65 个期末原卷、回忆或样卷题位。原稿、随卷参考解和独立复算分别标注。",
   "stats": {
     "total": 407,
-    "quarantined": 22,
+    "quarantined": 25,
     "taxonomy_nodes": 71,
     "by_origin": {
-      "official": 159,
+      "official": 141,
       "community": 0,
-      "ai": 248
+      "ai": 266
     },
     "by_type": {
       "blank": 79,
@@ -57,7 +57,7 @@
     "taxonomy": "courses/023181/taxonomy.json"
   },
   "sha256": {
-    "questions": "7483ecbb412048c282e76a203642608a7a12039dd6c6ce7fa7a34264ff705e2e",
+    "questions": "72ce7c6d9ae42dbaa5c8b7072ade96fec26009f5d5b3ede13f45346e7a330cab",
     "taxonomy": "13b82f2c1c3797fac4df33f21bb080ddc0b0e2a336ea7a512f4f0c1e291b689a"
   }
 }

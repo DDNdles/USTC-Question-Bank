@@ -5,22 +5,22 @@
   "name_en": "Quantum Physics",
   "department": "物理学院",
   "category": "common",
-  "description": "中国科学技术大学《量子物理》（课号 PHYS1010）结构化题库，收录 2023–2026 年期中/期末/样卷与回忆版试卷（295 题）、第 1–7 章与第 1–6 次作业及周世勋《量子力学教程》配套习题解答（207 题）、量子物理讲义与教程例题（214 题）共 716 题，覆盖 40 个二级知识点，其中 414 题附原卷/讲义/习题集参考解答（origin=official）、302 题由模型独立求解。",
+  "description": "中国科学技术大学《量子物理》（PHYS1010）题库，包括期中期末、样卷、回忆整理、教材与作业。历史分问或重复转录保留原 ID，指向整题。",
   "stats": {
     "total": 717,
-    "quarantined": 73,
+    "quarantined": 359,
     "taxonomy_nodes": 48,
     "by_origin": {
-      "official": 322,
+      "official": 0,
       "community": 0,
-      "ai": 395
+      "ai": 717
     },
     "by_type": {
-      "blank": 29,
+      "blank": 24,
       "multi": 1,
-      "proof": 82,
-      "single": 23,
-      "solve": 582
+      "proof": 33,
+      "single": 20,
+      "solve": 639
     },
     "by_difficulty": {
       "1": 56,
@@ -63,15 +63,16 @@
     }
   ],
   "known_notes": [
-    "42 份来源材料中，期中/期末样卷与参考评分标准、作业解答（1–6 次）、分章习题答案、周世勋教程解答与复习教程例题共 414 题标记为 origin=official；2023–2026 无答案期末卷、回忆版与讲义/课程资料共 302 题由模型独立推导（origin=ai）。",
-    "原 5 道低置信度题已对照 `ic_2024量子物理期末卷.pdf`、`ic_量子物理期中样卷.pdf`（补裁鲍威尔棱镜光路图）及回忆版手写扫描件全部修复重算，全库已清零隔离（quarantined=0）。"
+    "此次复核716个历史ID，另由2023年期中回忆材料恢复一个缺少原数值的符号题。终检时358道可独立练习，355个旧入口，4条仅检查题界与来源并隔离。",
+    "2024公开卷照与2025公开题解图版可核相应题面；样卷、回忆整理与其他班型不能混作正式评分。能取得正文的分章解、作业与讲义逐项注明，只有公开目录的条目明示正文未核。现载解答为独立解读或复算，不笼统标作官方答案。",
+    "鲍威尔棱镜附图保留于题干；电路、能级等可用文本图的条目直接给出图示。"
   ],
   "files": {
     "questions": "courses/PHYS1010/questions.jsonl",
     "taxonomy": "courses/PHYS1010/taxonomy.json"
   },
   "sha256": {
-    "questions": "572d05505c38114aed10c59bcd9a49c417440fb5ac6cfe65d9b7c3dfacb6bc2c",
+    "questions": "f8c433bcf575de1e9a541fda0df3eb09fd698320d87a8355d10f5c418933fa3e",
     "taxonomy": "30f60a2283695bd8fbd0406b53127fdd6a4c8d4f8f67c7a84ffc012df924fc27"
   }
 }

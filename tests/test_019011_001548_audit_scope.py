@@ -97,9 +97,16 @@ class TestOrganicAndComplexBatch2Audit(unittest.TestCase):
 
         # Distinct exam problems differing in sign must stay active
         for qid in (
-            "001548-exam-2016f-12",
+            "001548-exam-2016f-07",
             "001548-exam-2016fb-03",
             "001548-exam-2018f-13",
             "001548-exam-2020f-09",
         ):
             self.assertFalse(rows[qid]["quality"]["quarantined"], msg=qid)
+
+        # The two durations/signs belong to different papers even though one is a subpart.
+        subpart = rows["001548-exam-2016f-12"]
+        self.assertTrue(subpart["quality"]["quarantined"])
+        self.assertEqual(subpart["quality"]["overlap_hint"], "001548-exam-2016f-07")
+        self.assertIn(r"8-2\cos", rows["001548-exam-2016f-07"]["stem"]["md"])
+        self.assertIn(r"8+2\cos", rows["001548-exam-2016fb-03"]["stem"]["md"])

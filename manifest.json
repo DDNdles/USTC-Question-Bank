@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 155,
-    "questions": 35327,
-    "quarantined": 2859,
+    "questions": 35333,
+    "quarantined": 3264,
     "by_origin": {
-      "official": 12024,
-      "community": 3755,
-      "ai": 19548
+      "official": 11676,
+      "community": 3754,
+      "ai": 19903
     }
   },
   "courses": [
@@ -27,12 +27,12 @@
       "name_en": "Complex Analysis (B)",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 586,
-      "quarantined": 7,
+      "total": 592,
+      "quarantined": 83,
       "by_origin": {
-        "official": 240,
+        "official": 221,
         "community": 26,
-        "ai": 320
+        "ai": 345
       },
       "exam_years": [
         2003,
@@ -56,9 +56,9 @@
         "meta": "courses/001548/meta.json"
       },
       "sha256": {
-        "questions": "fdc34b99dc6d36db2af2a8d92945b0c947d2ff2e1b78b515d96354b42121207b",
+        "questions": "e2e4f46dacdc8e094d19609b3d0a75bc17a31efd8cec2032be2c02baa2881285",
         "taxonomy": "3ad9d35e865c3c994901b9c4a25ad066f68a968c7924cbbd456bcdb7f07e6fcf",
-        "meta": "ea1022bcbe68db2a96b84909a98652ae37c2e0955f2bc11dcdcf39dc7e697117"
+        "meta": "9ab30408c31cf39190174cd384640df0dcfed9c0835f59db72d390d96d40dfac"
       }
     },
     {
@@ -479,11 +479,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 407,
-      "quarantined": 22,
+      "quarantined": 25,
       "by_origin": {
-        "official": 159,
+        "official": 141,
         "community": 0,
-        "ai": 248
+        "ai": 266
       },
       "exam_years": [
         2014,
@@ -496,9 +496,9 @@
         "meta": "courses/023181/meta.json"
       },
       "sha256": {
-        "questions": "7483ecbb412048c282e76a203642608a7a12039dd6c6ce7fa7a34264ff705e2e",
+        "questions": "72ce7c6d9ae42dbaa5c8b7072ade96fec26009f5d5b3ede13f45346e7a330cab",
         "taxonomy": "13b82f2c1c3797fac4df33f21bb080ddc0b0e2a336ea7a512f4f0c1e291b689a",
-        "meta": "f017d0e92838467f37abc038a6b1e9a0a15bfdb69ce5edaf5872742660ab094b"
+        "meta": "cfba11322f8a1d2d7b4f07acab5ea50fa52e0dbe40167f889fa71d8eb46d98ee"
       }
     },
     {
@@ -1419,11 +1419,11 @@
       "department": "物理学院",
       "category": "common",
       "total": 717,
-      "quarantined": 73,
+      "quarantined": 359,
       "by_origin": {
-        "official": 322,
+        "official": 0,
         "community": 0,
-        "ai": 395
+        "ai": 717
       },
       "exam_years": [
         2023,
@@ -1437,9 +1437,9 @@
         "meta": "courses/PHYS1010/meta.json"
       },
       "sha256": {
-        "questions": "572d05505c38114aed10c59bcd9a49c417440fb5ac6cfe65d9b7c3dfacb6bc2c",
+        "questions": "f8c433bcf575de1e9a541fda0df3eb09fd698320d87a8355d10f5c418933fa3e",
         "taxonomy": "30f60a2283695bd8fbd0406b53127fdd6a4c8d4f8f67c7a84ffc012df924fc27",
-        "meta": "8d4231d0b4059326f4646be9e04fec13487c34de5d48aaba8e229a1b791a6025"
+        "meta": "6ed92c738f9bc742b7200bb8b9589e1461d867870de8df0731ba6c10653d6be7"
       }
     },
     {
@@ -1934,11 +1934,11 @@
       "department": "数学科学学院",
       "category": "professional",
       "total": 178,
-      "quarantined": 0,
+      "quarantined": 40,
       "by_origin": {
-        "official": 59,
+        "official": 70,
         "community": 0,
-        "ai": 119
+        "ai": 108
       },
       "exam_years": [
         2020,
@@ -1952,9 +1952,9 @@
         "meta": "courses/001122/meta.json"
       },
       "sha256": {
-        "questions": "fbc7a68e2bbcde252d68f3c9163f54b9431cec2f5437f1d1382a85ad0afaecb5",
+        "questions": "f462bbc79dfa3a4872c4140e5c9bca8b9e6c5b9a84c37fb64861172199a5df09",
         "taxonomy": "b3f455ac6780171f60a18b5023c1e28c2ecc89e9af0a93d2b3c6a0f375df02eb",
-        "meta": "03aa7b1b01fc6875556f0d5a5537a6c1544535cd1997f4ae1014414c82aaaef0"
+        "meta": "a5073fd4bb1cf9561346823cc6ec879d41eac17500b9d3626eb6ad58af0cecbc"
       }
     },
     {
@@ -3221,8 +3221,8 @@
       "quarantined": 30,
       "by_origin": {
         "official": 19,
-        "community": 105,
-        "ai": 28
+        "community": 104,
+        "ai": 29
       },
       "exam_years": [
         2003,
@@ -3241,9 +3241,9 @@
         "meta": "courses/001549/meta.json"
       },
       "sha256": {
-        "questions": "cdf53609e62ecbc2170e06fa115f17943a74e57227890724a4cd6bb502dc0fb7",
+        "questions": "c38952f93d32a3ee19a3169e25159c3ecd3de21d91e1516b9d0bd41d0e2518b4",
         "taxonomy": "b6571c3516a95d395fd86caa7045c53db8a948dc3410ea674625a6a31424e47b",
-        "meta": "2f5eb283aa062b56c47cc41a265b2135be72b251f06fdca8afe035cef4b029e4"
+        "meta": "eb4fa39332a758e61b43660847474e84767246e710d7f055c736ddd14994b872"
       }
     },
     {

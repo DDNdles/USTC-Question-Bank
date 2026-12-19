@@ -28,9 +28,9 @@ class TestBatch5Audit(unittest.TestCase):
         dup_map = {
             "PHYS1010-sol-set41-09": "PHYS1010-hw2-sol-04",
             "PHYS1010-drill-lec-01": "PHYS1010-hw2-sol-04",
-            "PHYS1010-sol-ex4-02": "PHYS1010-sol-set41-24",
-            "PHYS1010-sol-chp3-01": "PHYS1010-sol-ex2-04",
-            "PHYS1010-drill-lec-09": "PHYS1010-sol-ex3-01",
+            "PHYS1010-sol-ex4-02": "PHYS1010-bank-set-13",
+            "PHYS1010-sol-chp3-01": "PHYS1010-hw2-sol-07",
+            "PHYS1010-drill-lec-09": "PHYS1010-hw3-sol-04",
         }
         for dup, canon in dup_map.items():
             self.assertTrue(rows[dup]["quality"]["quarantined"], msg=dup)

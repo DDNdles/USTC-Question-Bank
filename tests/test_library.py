@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import pathlib
 import sqlite3
 import sys
@@ -358,7 +359,15 @@ class TestQuestionBank(unittest.TestCase):
             origins=["official"],
             exclude_quarantined=True,
         )
-        self.assertGreater(len(clean_exams), 40)
+        # Compare the API filter to the canonical records, not the obsolete number of
+        # undifferentiated answer-only subparts. Edited solutions are independently sourced.
+        raw = [
+            json.loads(line) for line in (ROOT / "courses/001548/questions.jsonl").read_text(encoding="utf8").splitlines()
+        ]
+        expected_ids = {q["id"] for q in raw if q["source"]["kind"] == "exam_paper"
+                        and q["answer"]["origin"] == "official" and not q["quality"]["quarantined"]}
+        self.assertGreaterEqual(len(expected_ids), 29)
+        self.assertEqual({q.id for q in clean_exams}, expected_ids)
         self.assertTrue(all(not q.quarantined for q in clean_exams))
         self.assertTrue(all(q.answer_origin == "official" for q in clean_exams))
 
