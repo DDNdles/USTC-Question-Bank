@@ -141,6 +141,7 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `MATH2001` 计算方法 | `num_exams`, `num_hw` | `third_party_exam` / `third_party_notes` | 中国科学技术大学《计算方法》（MATH2001）2005–2025 学年期中/期末与模拟真题、2023/2025 春课程作业（含补充题）与计算方法练习题（源自 [USTC_Study_Materials_Navigation](https://github.com/TwinJades/USTC_Study_Materials_Navigation)、[feixu 镜像](https://share.feixu.site/) 与 [评课社区](https://icourse.club/)） |
 | `MATH3011` 运筹学 | `or_2021f_recall`, `or_2025f_final`, `or_2023f_quiz`, `or_ch1_homework`, `or_hw4_constrained`, `or_recital2_net_dp`, `or_recital3_ucp` | `third_party_exam` / `third_party_notes` | 中国科学技术大学《运筹学》（MATH3011）2025 秋期末完整卷、2023 秋期中小测（源自 [评课社区](https://icourse.club/course/23685/#review-99460)）、[`guidongnan`](https://github.com/guidongnan/ustc_ds_undergraduate_course) 2021 秋期末回忆稿与第 1/4 章作业及习题课讲义 |
 | `001046` 数值分析 | `numanal_exams`, `numanal_notes` | `third_party_exam` / `third_party_notes` | 中国科学技术大学《数值分析》（001046）2023–2026 春期中/期末真题及回忆版（源自 [USTC Math Exam](https://ustcmathexam.github.io/)）与 2026 课件思考题（源自 [评课社区](https://icourse.club/course/25072/#review-102390)）；2025 春期中含学生手写作答与打印版非官方解答，均按 `community` 标注 |
+| `MATH3014` 数值分析进阶 | `numadv_2026s_final` | `third_party_exam` | 2026 春公开排版期末回忆卷；见[课程来源对账](courses/MATH3014/COVERAGE.md)及下方独立来源说明。不转载归档题面。 |
 | `001125` 数值代数 | `numalg_exams` | `third_party_exam` | 中国科学技术大学《数值代数》（001125）2022 秋与 2023 秋期末试卷（源自 [评课社区](https://icourse.club/course/13476/) `#review-54841` 与 `#review-73906`） |
 | `001549` 数理方程B | `mpeb_exams`, `mpeb_mock`, `mpeb_hw` | `third_party_exam` / `third_party_notes` / `third_party_textbook_and_community` | 中国科学技术大学《数理方程B》（001549）2003–2021 学年 10 套期末真题、2020 春考前模拟与第 1–5 章课后习题助教解析（源自 [USTC_Study_Materials_Navigation](https://github.com/TwinJades/USTC_Study_Materials_Navigation)、[feixu 镜像](https://share.feixu.site/)、[`USTC-Resource/USTC-Course`](https://github.com/USTC-Resource/USTC-Course)、高源助教主页与 [评课社区](https://icourse.club/)） |
 | `017165` 时间序列分析B | `tsb_exams`, `tsb_quizzes_hw` | `third_party_exam` / `third_party_notes` | 中国科学技术大学《时间序列分析B》（017165）2018–2020 学年小测与期末试卷及 2026 年课堂小测与作业整理（源自 [评课社区](https://icourse.club/course/25613/#review-103240)） |
@@ -575,6 +576,12 @@ Barilari（2018-03-06）讲义覆盖延伸到第 2–3 章：p.29 矩阵方程�
 
 
 Jean-François Le Gall，*Intégration, Probabilités et Processus Aléatoires*（2006 年 9 月）[教师页托管版本](https://igor-kortchemski.perso.math.cnrs.fr/USTC/LeGall.pdf) Part II p.141、p.154 各一处留题，仅独立数学重述和推导。讲义公开可读，不等于有再分发许可；原文件、原题面、图及排版未纳入，不以本仓库代码的 MIT 许可覆盖讲义。
+
+### MATH3014 数值分析进阶：2026 年期末公开排版回忆
+
+- 仅依 [公开归档题页](https://ustcmathexam.github.io/USTC/2026NumAnalHfinal.pdf) 的一物理页，44,220 B，SHA-256 `6071aee656d744bab568e45b2f51d4d5c321fa47343024facd197e8d2a8d54ee`；[固定归档](https://github.com/ustcmathexam/ustcmathexam.github.io/blob/f4764712d77a76461a8ee3815c2fd1254973e63b/USTC/2026NumAnalHfinal.pdf) Git blob `0a4bff946924a64573719b62743e66af57f14b31`，五个原编号全部在这一页。题页自题 2026 年数值分析进阶考试；[往年试卷目录](https://ustcmathexam.github.io/AMCM/) 把该件列作 2026 “进阶期末”；[对应班次公开信息](https://www.icourse.club/course/26409/) 佐证 2026 春开课，不由共同索引行推断命题人、签发人或准确考试日。
+- [也西固定目录条目](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001046.json) `mp-uexam-001046-2026-final-c4450f` 明确标排版资料为 recollection；该附件虽挂在普通课目录下，按 [USTC 科大教师教学目录](https://faculty.ustc.edu.cn/yxu/en/zdylm/987557/list/index.htm) 和 [学校公开培养方案](https://zsb.ustc.edu.cn/_t4927/2025/0428/c35547a682294/page.htm)，进阶 MATH3014 与普通 001046 是荣誉认定组合中的两门独立课程，非同一课的试卷变体。此内容不认证为原卷或官方答案。
+- 公开可读与索引开源不意味着试卷或回忆附件获准重新分发。仅纳归档题目中可核验的数学条件、独立中文重述与独立推导，不转载来源 PDF、上游题文、原图或参考解。
 
 ## 3. Downstream Usage Responsibility
 

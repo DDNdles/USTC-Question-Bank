@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "course_code": "MATH3014",
+  "nodes": [
+    {
+      "id": "na.fd",
+      "parent_id": null,
+      "level": 1,
+      "name": "边值问题数值离散",
+      "chapter_ref": null
+    },
+    {
+      "id": "na.fd.mixed",
+      "parent_id": "na.fd",
+      "level": 2,
+      "name": "混合边界与差分能量",
+      "chapter_ref": null
+    },
+    {
+      "id": "na.mg",
+      "parent_id": null,
+      "level": 1,
+      "name": "多重网格方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "na.mg.smoothing",
+      "parent_id": "na.mg",
+      "level": 2,
+      "name": "加权 Jacobi 与高频光滑",
+      "chapter_ref": null
+    },
+    {
+      "id": "na.mg.transfer",
+      "parent_id": "na.mg",
+      "level": 2,
+      "name": "网格传递与 Galerkin 粗化",
+      "chapter_ref": null
+    },
+    {
+      "id": "na.mg.cycle",
+      "parent_id": "na.mg",
+      "level": 2,
+      "name": "V-cycle 与粗网格误差校正",
+      "chapter_ref": null
+    },
+    {
+      "id": "na.mg.complexity",
+      "parent_id": "na.mg",
+      "level": 2,
+      "name": "收敛率与计算复杂度",
+      "chapter_ref": null
+    },
+    {
+      "id": "na.mg.fmg",
+      "parent_id": "na.mg",
+      "level": 2,
+      "name": "完全多重网格与嵌套迭代",
+      "chapter_ref": null
+    },
+    {
+      "id": "na.mg.robust",
+      "parent_id": "na.mg",
+      "level": 2,
+      "name": "多重网格失效机制与修正",
+      "chapter_ref": null
+    }
+  ]
+}

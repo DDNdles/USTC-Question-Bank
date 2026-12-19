@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "MATH3014",
+  "name": "数值分析进阶",
+  "name_en": "Advanced Numerical Analysis",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学数学科学学院《数值分析进阶》（MATH3014）。本批覆盖 2026 春期末公开排版回忆档，经核原号，独立重述和解答，包含混合边界差分、加权 Jacobi、V-cycle、完全多重网格和多重网格失效示例。不与普通数值分析 001046 混编。",
+  "stats": {
+    "total": 5,
+    "quarantined": 0,
+    "taxonomy_nodes": 9,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 5
+    },
+    "by_type": {
+      "proof": 2,
+      "solve": 3
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 0,
+      "5": 3
+    },
+    "exam_years": [
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "numadv_2026s_final",
+      "count": 5,
+      "rights": "third_party_exam",
+      "description": "2026 春数值分析进阶期末回忆排版档，1 页、5 原号；按矩阵、各传递、算法、复杂度和两种失效实例的现象/原因/处理分别计算，共 16 项细输出。五条独立题解，不认证为原卷或官方答案。"
+    }
+  ],
+  "known_notes": [
+    "也西入口将该档挂在普通 001046 条目；学校、教师课程目录区分数值分析与数值分析进阶。按标题和 2026 春开课数据归入 MATH3014，不把开课教师当作已证命题人，也不声称具体考试日期。",
+    "源明确按回忆归档处理，未见再分发许可。题库仅保存独立数学表达、独立证明与来源链接。"
+  ],
+  "files": {
+    "questions": "courses/MATH3014/questions.jsonl",
+    "taxonomy": "courses/MATH3014/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "8d8078519c688740e73092f46f5cd51e03aafc0f33454944324713c1d2f9fc10",
+    "taxonomy": "959f4f9409882ce12185434797d4c5d1777b937f240a9a0b7c33b097834cbc9a"
+  }
+}
