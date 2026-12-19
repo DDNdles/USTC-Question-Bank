@@ -877,6 +877,14 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 | `005151` 实验力学 | `xhs2-study` | third_party_notes | USTC 评课社区 2026 春《实验力学》课程原帖（https://icourse.club/course/26254/#review-104071）点评附件《实验力学汇总 (3).pdf》（62 页，2026-06-13）中的期末复习资料汇编，含填空、简答、计算三类试题及所附答案；按原资料逐题转写，题面与答案版权归原作者，本题库仅作结构化整理与独立核验。 |
 | `007277` 大气探测学 | `xhs2-study` | third_party_notes | 《大气探测复习提纲》（卢蒲诚整理，USTC 评课社区课程 22681 点评附件）；版权归原作者，仅结构化录题并署名。 |
 | `007286` 天气学 | `xhs2-study` | third_party_notes | USTC 评课社区《天气学》课程原帖附件《天气学 复习重点》（复习重点.docx），学生整理的复习问答题资料，版权归原作者；题目按原资料问答条目整理录入。 |
+| `005101` 计算力学基础 | `xhs2-projects` | third_party_exam | zhengxiuyuanustc-cmd/FEMcode2016 仓库 往年题/25/2025_计算力学上机考试-答案.docx（2025 计算力学基础上机测试题及学生整理答案）；公开 GitHub 页面未声明再分发许可，仅作结构化转录与解析。 |
+| `007281` 遥感气象学 | `xhs2-study` | third_party_community | USTC 评课社区《遥感气象学》课程原帖（https://icourse.club/course/6569/#review-50117）中 2022 春点评作者上传的附件《大气黑魔法进阶-从入门到入土.pdf》（书架题名《大气物理进阶复习资料》，7 页），为该生复习时整理的雷达气象思考题与参考答案。 |
+| `008074` 遗传学 | `xhs2-study` | third_party_notes | 《遗传学复习简报》（教材复习问答 50 题）与《遗传学提纲》（章节问答 8 题），均为 USTC 评课社区课程 23435 用户上传的复习资料；版权归原作者，仅结构化录题并署名。 |
+| `008137` 药物化学 | `xhs2-study` | third_party_notes | 来源为阮科（Ke Ruan）教师课程页 http://bionmr.ustc.edu.cn/courses/ 的 Problem set 5（problemset5.doc）；页面未声明再分发许可，按仓库结构化题库规范独立转写题目与解答，页图仅作题目配图本地化，不收录原始课件/文档文件。 |
+| `008144` 普通生物学 | `xhs2-study` | third_party_notes | 来源：USTC 评课社区课程 20216 帖（review-85697）登录后可下载的学习资料附件《botany简答题 (已自动恢复).pdf》（植物学问答题汇总，含第一章至第三章共 67 道问答题及学生书面整理答案）；权利归原作者，题面与答案由本仓库结构化重排，未收录原件。 |
+| `008193` 免疫生物学II | `xhs2-study` | third_party_community | USTC 评课社区《免疫生物学II》课程原帖附件《免疫生物学II 考试复习整理（考前版）》（学生整理复习资料，含参考作答） |
+| `008508` 分子生物学 | `xhs2-study` | third_party_notes | USTC 评课社区课程 18306 点评附件《分子生物学归纳.rar》内 4 份学生课程笔记 PDF（Note1.pdf、Note2-转录与翻译.pdf、Note3-1-原核生物基因表达调控.pdf、Note3-2-真核生物基因表达调控.pdf）中的 HW、复习思考题与本章总结；版权归原作者，仅结构化录题并署名。 |
+| `015039` 市场营销学 | `xhs2-study` | third_party_notes | GitHub 15172658790/Blog branch_1 经管类/市场营销 目录下 8 份《市场营销学讲课幻灯片》（PPT，共 511 页；含第五讲重复版本）中题面完整的课堂思考题、章末作业题与案例分析题；课件版权归原作者/授课教师，仓库声明无特别声明资料 CC BY-NC-SA 4.0，仅收录整理后的题目与解析，不提交原件。 |
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

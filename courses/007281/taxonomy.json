@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "007281",
+  "nodes": [
+    {
+      "id": "c007281.radar-system",
+      "parent_id": null,
+      "level": 1,
+      "name": "天气雷达系统组成与探测原理",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007281.antenna",
+      "parent_id": null,
+      "level": 1,
+      "name": "天线与波束特性",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007281.scattering",
+      "parent_id": null,
+      "level": 1,
+      "name": "大气粒子散射与极化",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007281.attenuation",
+      "parent_id": null,
+      "level": 1,
+      "name": "电磁波衰减",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007281.refraction",
+      "parent_id": null,
+      "level": 1,
+      "name": "大气折射与波导传播",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007281.doppler",
+      "parent_id": null,
+      "level": 1,
+      "name": "多普勒雷达与风场探测",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007281.echo",
+      "parent_id": null,
+      "level": 1,
+      "name": "雷达回波识别",
+      "chapter_ref": null
+    },
+    {
+      "id": "c007281.radar-equation",
+      "parent_id": null,
+      "level": 1,
+      "name": "气象雷达方程与回波强度",
+      "chapter_ref": null
+    }
+  ]
+}

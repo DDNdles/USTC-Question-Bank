@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "005101",
+  "name": "计算力学基础",
+  "name_en": "计算力学基础",
+  "department": "工程科学学院",
+  "category": "professional",
+  "description": "计算力学基础（005101）课程题库。题目来源于也西书架收录的公开 GitHub 仓库 zhengxiuyuanustc-cmd/FEMcode2016 中的 2025 年计算力学基础上机测试题及答案文档，涵盖二维有限元自编程、COMSOL 建模应用和厚壁圆筒稳态热传导/热应力分析。",
+  "stats": {
+    "total": 3,
+    "quarantined": 0,
+    "taxonomy_nodes": 3,
+    "by_origin": {
+      "official": 0,
+      "community": 2,
+      "ai": 1
+    },
+    "by_type": {
+      "solve": 3
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 2,
+      "5": 0
+    },
+    "exam_years": [
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-projects",
+      "count": 3,
+      "rights": "third_party_exam",
+      "description": "zhengxiuyuanustc-cmd/FEMcode2016 仓库 往年题/25/2025_计算力学上机考试-答案.docx（2025 计算力学基础上机测试题及学生整理答案）；公开 GitHub 页面未声明再分发许可，仅作结构化转录与解析。"
+    }
+  ],
+  "known_notes": [
+    "2025 年计算力学基础上机考试题目转录自 GitHub 仓库 zhengxiuyuanustc-cmd/FEMcode2016 的答案文档；题目一、二数值答案为社区整理答案，题目三解析解为独立推导并与来源 COMSOL 截图核对。",
+    "仓库内 2024 年、2026 年上机试卷无参考答案，且需在课程 FEM/COMSOL 环境中求解，未录入题目。"
+  ],
+  "files": {
+    "questions": "courses/005101/questions.jsonl",
+    "taxonomy": "courses/005101/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "a0ca6578a99fd89ce07ffa9cbaa8f3ed2abd5d8f62a7491a731ae04758fb82d3",
+    "taxonomy": "30f99ff4e5386302d70e7158268d69c4627ced900b9963007cd234fd282bb791"
+  }
+}

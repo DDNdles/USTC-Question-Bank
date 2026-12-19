@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 243,
-    "questions": 39230,
+    "courses": 251,
+    "questions": 39554,
     "quarantined": 2859,
     "by_origin": {
       "official": 12207,
-      "community": 5982,
-      "ai": 21041
+      "community": 6239,
+      "ai": 21108
     }
   },
   "courses": [
@@ -7128,6 +7128,211 @@
         "questions": "090dd7afdf3e5dddc766f9288902c481009704fa6e45f29842750445be6e38a6",
         "taxonomy": "f5ac53d7c31db8b7dfdf9b45ad7f1d00ccf0880d0e38cdbda0bacddda8fae88c",
         "meta": "2832e7929b1e6a2f984601e513c8bde7cb51b23679a688f422f2b3ff5fe128e3"
+      }
+    },
+    {
+      "code": "005101",
+      "name": "计算力学基础",
+      "name_en": "计算力学基础",
+      "department": "工程科学学院",
+      "category": "professional",
+      "total": 3,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 2,
+        "ai": 1
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/005101/questions.jsonl",
+        "taxonomy": "courses/005101/taxonomy.json",
+        "meta": "courses/005101/meta.json"
+      },
+      "sha256": {
+        "questions": "a0ca6578a99fd89ce07ffa9cbaa8f3ed2abd5d8f62a7491a731ae04758fb82d3",
+        "taxonomy": "30f99ff4e5386302d70e7158268d69c4627ced900b9963007cd234fd282bb791",
+        "meta": "16ed8f621755ea2c41fceaa3c7ba89b14fcc66542cfee31b02ebcc818f27ae9f"
+      }
+    },
+    {
+      "code": "007281",
+      "name": "遥感气象学",
+      "name_en": "遥感气象学",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 31,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 31,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/007281/questions.jsonl",
+        "taxonomy": "courses/007281/taxonomy.json",
+        "meta": "courses/007281/meta.json"
+      },
+      "sha256": {
+        "questions": "24a9355e90f59352a479cbc46b41949230bae21da882145196553ab1d035e861",
+        "taxonomy": "81695d78536e151d7a973f9a6121947d97418b9eb87a4f20c71374756373240d",
+        "meta": "fe217ab82ecdcde5ca55ac69be6c3c7a810945518a897a903a22ed0d7543a75a"
+      }
+    },
+    {
+      "code": "008074",
+      "name": "遗传学",
+      "name_en": "Genetics",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 58,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 58,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/008074/questions.jsonl",
+        "taxonomy": "courses/008074/taxonomy.json",
+        "meta": "courses/008074/meta.json"
+      },
+      "sha256": {
+        "questions": "7eb16da50d0169e96efbea1c8b3f761a2682ebdfe6d133226e891a560b3119d6",
+        "taxonomy": "977f052d4baf8f55bfc2da17ca6bf8be9121a2f5856cf73a86372b7197619a6f",
+        "meta": "f1093b5ce25989bcb31a5d8f62fbeb74d6c966eb4c6e20e0507bcf216684dfed"
+      }
+    },
+    {
+      "code": "008137",
+      "name": "药物化学",
+      "name_en": "Medicinal Chemistry",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 12,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 12
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/008137/questions.jsonl",
+        "taxonomy": "courses/008137/taxonomy.json",
+        "meta": "courses/008137/meta.json"
+      },
+      "sha256": {
+        "questions": "ae595337bb3992422f41866bd91defebaef650708964935643c969503318041d",
+        "taxonomy": "09ec2dfb8b89b3dcf9f2cd814f959a35dfa1b4a3182b66878199d94fc119cfd3",
+        "meta": "18cd599f905b2008fcc02f86ffb9cfd737347390c0d84c590199fba9dac4d325"
+      }
+    },
+    {
+      "code": "008144",
+      "name": "普通生物学",
+      "name_en": "General Biology",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 67,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 61,
+        "ai": 6
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/008144/questions.jsonl",
+        "taxonomy": "courses/008144/taxonomy.json",
+        "meta": "courses/008144/meta.json"
+      },
+      "sha256": {
+        "questions": "6fbdcf1f24435b8f3bd502d00293759e0cd2fcd903c7bf4e67331c63b571bcdd",
+        "taxonomy": "a15ee166126a983ee8e480b9406570716cf2fa82d342ebba599ee22d62037733",
+        "meta": "2ab06548ec5e72094e937133257260b1db8e77403005f91d9ca70d92205de0af"
+      }
+    },
+    {
+      "code": "008193",
+      "name": "免疫生物学II",
+      "name_en": "Immunobiology II",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 65,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 63,
+        "ai": 2
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/008193/questions.jsonl",
+        "taxonomy": "courses/008193/taxonomy.json",
+        "meta": "courses/008193/meta.json"
+      },
+      "sha256": {
+        "questions": "925a8326911d73c7697b8a9c5529af9570946b1a3c897118aa2805a7239a573f",
+        "taxonomy": "b282e4b23254c076ef5ddadcfb02d58fa0432b7c04e6096cfc0bd956bdc47e20",
+        "meta": "008dd631125dba49174189407930c066b3f918aa011d995fef0eb7627beededd"
+      }
+    },
+    {
+      "code": "008508",
+      "name": "分子生物学",
+      "name_en": "Molecular Biology",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 45,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 41,
+        "ai": 4
+      },
+      "exam_years": [
+        2022,
+        2023
+      ],
+      "paths": {
+        "questions": "courses/008508/questions.jsonl",
+        "taxonomy": "courses/008508/taxonomy.json",
+        "meta": "courses/008508/meta.json"
+      },
+      "sha256": {
+        "questions": "0aa83b7a0b916420231b84d5c13597f21fa56ae60d21f185fe5ac648aef6c624",
+        "taxonomy": "d4f1f7af75c98f8b61bae78e0aeeeedb6f20ffdd748553c44cfaff01cfa6af7f",
+        "meta": "18932d9141e158550cfe60d799e2714f90bf4bda2fcaa35a5e17c25f3709fe7c"
+      }
+    },
+    {
+      "code": "015039",
+      "name": "市场营销学",
+      "name_en": "Marketing",
+      "department": "工商管理系",
+      "category": "professional",
+      "total": 43,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 1,
+        "ai": 42
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/015039/questions.jsonl",
+        "taxonomy": "courses/015039/taxonomy.json",
+        "meta": "courses/015039/meta.json"
+      },
+      "sha256": {
+        "questions": "2205a395978717dd37c9031b593440b8bb3f933812f66746b30c1178c0e2f418",
+        "taxonomy": "38609df064fe3eab0bc9967485e484eed6885f08f575804a24da3803bab7fcd4",
+        "meta": "e1b5b319c025ff7722a90410313f6c36c930170cd7080db6c395c2bb6fa2fdea"
       }
     }
   ]
