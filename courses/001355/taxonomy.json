@@ -85,6 +85,27 @@
       "level": 2,
       "name": "一阶标量常微分方程",
       "chapter_ref": null
+    },
+    {
+      "id": "de1.second_order",
+      "parent_id": null,
+      "level": 1,
+      "name": "二阶常微分方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "de1.second_order.series",
+      "parent_id": "de1.second_order",
+      "level": 2,
+      "name": "正则奇点与 Frobenius 级数",
+      "chapter_ref": null
+    },
+    {
+      "id": "de1.phase",
+      "parent_id": null,
+      "level": 1,
+      "name": "相图与平衡点",
+      "chapter_ref": null
     }
   ]
 }

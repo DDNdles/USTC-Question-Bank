@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 155,
-    "questions": 35354,
+    "questions": 35356,
     "quarantined": 3344,
     "by_origin": {
       "official": 11436,
       "community": 3736,
-      "ai": 20182
+      "ai": 20184
     }
   },
   "courses": [
@@ -4682,16 +4682,17 @@
       "name_en": "Differential Equations I",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 7,
+      "total": 9,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 7
+        "ai": 9
       },
       "exam_years": [
         2016,
-        2019
+        2019,
+        2020
       ],
       "paths": {
         "questions": "courses/001355/questions.jsonl",
@@ -4699,9 +4700,9 @@
         "meta": "courses/001355/meta.json"
       },
       "sha256": {
-        "questions": "43252b03a6f4cd6f0bed7be12f480c92b09229e17ef10d2f50270908d0ed840d",
-        "taxonomy": "82b3bda9449d81dccb27c7f46f2c1aad3823453f16f2d9f3c059d08c9c4aa65f",
-        "meta": "dc654cad47032197048e61a5290d2e384667f0decc5e98e7eefdf3060742f404"
+        "questions": "46315e94bb48d7526264545a061ec7d5b297d7fca318ade41daca883912c545e",
+        "taxonomy": "4300b703873bd127686588c1e6a700790763a30dd966599a793539f7aa840e43",
+        "meta": "b421d4549fe9c3c714be2745c35dec5b8ae9f9f59c7f26a968230b4b32568281"
       }
     },
     {
