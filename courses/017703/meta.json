@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "code": "017703",
+  "name": "金融衍生品",
+  "name_en": "金融衍生品",
+  "department": "统计与金融系",
+  "category": "professional",
+  "description": "金融衍生品课程（吴遵）课程作业第二章远期例题与 2023 版课程讲义中的绪论、远期、期货、期权、互换练习与例题。",
+  "stats": {
+    "total": 66,
+    "quarantined": 0,
+    "taxonomy_nodes": 11,
+    "by_origin": {
+      "official": 0,
+      "community": 60,
+      "ai": 6
+    },
+    "by_type": {
+      "solve": 66
+    },
+    "by_difficulty": {
+      "1": 4,
+      "2": 31,
+      "3": 24,
+      "4": 7,
+      "5": 0
+    },
+    "exam_years": [
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-homework",
+      "count": 11,
+      "rights": "third_party_textbook_and_community",
+      "description": "USTC 评课社区 017703 原帖附件《第二章习题答案.docx》中的远期合约与外汇远期例题及书面解答；第一章答案文档仅含答案未录题。"
+    },
+    {
+      "id": "xhs2-study",
+      "count": 55,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区 017703 原帖附件 2023 版课程讲义（绪论、远期、期货、期权、互换、复习）中的例题与课后习题，答案取自讲义括号内书面答案并复算。"
+    }
+  ],
+  "known_notes": [
+    "题目来源为 USTC 评课社区原帖附件：第二章习题答案.docx 与 2023 版 6 份课程讲义 PDF；第一章习题答案.docx 仅有答案无题干，未录题。",
+    "讲义例题与习题括号内答案作为书面参考，完整解析由 AI 独立推导并复算；个别讲义答案存在舍入差异或笔误（如绪论债券定价例1 6% 的 83.76 应为 83.96、无套利例6 括号中的借贷值），已在对应题目解析中注明。",
+    "绪论、远期、期货、期权、互换各章中依赖图片表格或仅有定性描述、无独立设问的示例与概念正文未录入，逐条原因见 ledger 的 rejected_items。",
+    "修复轮补充录入绪论债券定价/久期/无套利例题与习题、远期利率例2、期货套期保值/基差/跨市套利示例及互换现金流量例3，并修正远期例2 K=950 的多头价值为 8.08 元。",
+    "第三轮修复：更正期权看跌下限例题（xhs2-study -13）解析中误写的贴现指数 0.10 为 0.05；补录远期-2023.pdf P7 习题2 第 (3)(4) 小问为独立题目（-54、-55，xhs2-study 53→55，总题数 64→66），补齐讲义远期习题全部小问。"
+  ],
+  "files": {
+    "questions": "courses/017703/questions.jsonl",
+    "taxonomy": "courses/017703/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "e34a38c16559e1fa2b570c1f4459955a2d60d287107b37f7f40c41e1c24dcea8",
+    "taxonomy": "0efcb7b938c8d14766823249672148439611253bf3796db5c5094dc22e304092"
+  }
+}
