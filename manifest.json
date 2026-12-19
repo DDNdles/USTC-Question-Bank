@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 261,
-    "questions": 39755,
+    "courses": 264,
+    "questions": 39816,
     "quarantined": 2859,
     "by_origin": {
       "official": 12227,
       "community": 6405,
-      "ai": 21123
+      "ai": 21184
     }
   },
   "courses": [
@@ -7591,6 +7591,85 @@
         "questions": "afc27dae2b0de7493e25c6a57933a10c0f6465b44e3a676481d5d06136f5f372",
         "taxonomy": "41334ae4b8f8f9e3849bb48e020f055534a3b7a2e6abcd829c42a9535febd3c6",
         "meta": "f35c2529d185fde4538b280d9390df8f25a99541f92dbb5b287b8977b28a88f5"
+      }
+    },
+    {
+      "code": "019174",
+      "name": "无机与分析化学实验",
+      "name_en": "Inorganic and Analytical Chemistry Experiment",
+      "department": "化学系",
+      "category": "professional",
+      "total": 54,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 54
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/019174/questions.jsonl",
+        "taxonomy": "courses/019174/taxonomy.json",
+        "meta": "courses/019174/meta.json"
+      },
+      "sha256": {
+        "questions": "48307eb16fab51023eee0200e7cd63558297592bbe7e8ac9842ceab2c3c54b80",
+        "taxonomy": "12cf3813dfa0697abc8f2be4f280761c0298f2c1a81c0c2454e9a56779269a02",
+        "meta": "cd5efa58509824aa983741e2afe9b9062aea511ba5c2cd912ab5edffb165e66a"
+      }
+    },
+    {
+      "code": "FL1003",
+      "name": "英语交流I",
+      "name_en": "English Communication I",
+      "department": "外语教学中心",
+      "category": "common",
+      "total": 6,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 6
+      },
+      "exam_years": [
+        2021
+      ],
+      "paths": {
+        "questions": "courses/FL1003/questions.jsonl",
+        "taxonomy": "courses/FL1003/taxonomy.json",
+        "meta": "courses/FL1003/meta.json"
+      },
+      "sha256": {
+        "questions": "1e4838198e91d05dab4c50c88dc1bed0f5709ea3aa4698df4e91cb030d14c8b0",
+        "taxonomy": "55d499b1bbc91dd126db340513586589e95325881b419501ad25c0916bc99c56",
+        "meta": "6fd156260c2bc74fd048dfb24163dcdaec0b2fe4b485e694d3d894ada5931f0a"
+      }
+    },
+    {
+      "code": "FL1008",
+      "name": "英语交流进阶II",
+      "name_en": "English Communication Intermediate II",
+      "department": "外语教学中心",
+      "category": "common",
+      "total": 1,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 1
+      },
+      "exam_years": [
+        2022
+      ],
+      "paths": {
+        "questions": "courses/FL1008/questions.jsonl",
+        "taxonomy": "courses/FL1008/taxonomy.json",
+        "meta": "courses/FL1008/meta.json"
+      },
+      "sha256": {
+        "questions": "4b3220c343e4c43b46f0ede6157e6b714aea10b1957bfabef3c566f30143bae5",
+        "taxonomy": "891616fe0c5dbc867799ccb8c5842874f87b139a3b0bff6977c356ae1eb3dd27",
+        "meta": "0764f2a8e0a1db18c921d9ff937ef572e358f8facd4b9f807627399032c521dd"
       }
     }
   ]

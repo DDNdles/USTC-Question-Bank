@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "019174",
+  "name": "无机与分析化学实验",
+  "name_en": "Inorganic and Analytical Chemistry Experiment",
+  "department": "化学系",
+  "category": "professional",
+  "description": "中国科学技术大学化学系专业基础实验课《无机与分析化学实验》（019174，课程名片据中科大官方课程目录 API 核对）的讲义习题题库。收录《无机与分析化学实验讲义》（化学与材料科学学院化学实验教学中心编，USTC 课程资料簿“无机与分析化学实验”页 easylink.cc/mqlhqk 公开分享，扫描版 PDF 共 59 页）中实验一至实验十五及邻二氮菲分光光度法测 Fe 的思考题/预习问答共 54 题；原讲义未附思考题答案，全部答案由模型独立推导并核验，题面按扫描页逐题转写核对。",
+  "stats": {
+    "total": 54,
+    "quarantined": 0,
+    "taxonomy_nodes": 15,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 54
+    },
+    "by_type": {
+      "solve": 54
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 22,
+      "3": 20,
+      "4": 11,
+      "5": 1
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 54,
+      "rights": "third_party_notes",
+      "description": "《无机与分析化学实验讲义》（中国科学技术大学化学与材料科学学院化学实验教学中心编，USTC 课程资料簿 https://ustcguide.gitbook.io/coursedata/ke-cheng-zi-liao/hua-xue/wu-ji-yu-fen-xi-hua-xue-shi-yan.md 所列“教材”条目，经 https://easylink.cc/mqlhqk 获取扫描版 PDF 59 页）中各实验的思考题与预习问答；讲义版权归原作者，本题库仅作结构化整理与独立解答，未收录原件。"
+    }
+  ],
+  "known_notes": [
+    "资源《无机与分析化学实验讲义》为扫描版 PDF（共 59 页；PDF 第 1–11 页为封面、目录与安全知识，封面印有“中国科学技术大学化学与材料科学学院 化学实验教学中心 2019 年 3 月”；PDF 第 12–45 页（印刷页 1–34）包含实验一至实验十五及 1,10-邻二氮菲分光光度法测 Fe；PDF 第 46–59 页（印刷页 35–48）为附录仪器使用说明与指示剂附表，无题目）。全部题目为扫描图直读（OCR 辅助定位 + 页图核对），已自查，待人工复查。",
+    "讲义封面标有 2019 年 3 月编印时间；思考题/预习问答属于讲义习题（非正式考试卷），source.kind=notes、rights=third_party_notes，year/term/exam_kind 均保留 null（不将编印年份当作考试年份）。",
+    "录入 54 题：实验一 4、实验二 5、实验三 2、实验四 5、实验五 2、实验六 4、实验七 3、实验八 2、实验九 4、实验十 3、实验十二 3、实验十三 9（预习问答 6 + 思考题 3）、实验十四 3、实验十五 2、邻二氮菲分光光度法 3；实验十一（定性分析）无思考题。",
+    "原讲义思考题均未附答案，全部 answer.origin=ai；仅实验十三预习问答第2题在不改变题意前提下补充了同讲义第26页实验步骤1的原文条件，已在对应 source.ref 注明；其余题目题干均按原件转写（实验二思考题第2、3题即讲义原文，未作补充），计算所需的取样量/浓度符号在解答中说明。",
+    "逐条排除 3 题并登记于 ledger 资源 rejected_items：实验六思考第3题（要求用本人实验数据计算结晶水，缺关键数据）、实验十思考第4题（缺 Mg 标准溶液浓度等必要数据）、实验十三思考第1题（要求根据表1数据作图，题面未含数据表且属绘图任务）。",
+    "讲义为扫描图直读，各题 quality.confidence=0.78、quality.note=扫描图直读，待复查；保持 quarantined=false。"
+  ],
+  "files": {
+    "questions": "courses/019174/questions.jsonl",
+    "taxonomy": "courses/019174/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "48307eb16fab51023eee0200e7cd63558297592bbe7e8ac9842ceab2c3c54b80",
+    "taxonomy": "12cf3813dfa0697abc8f2be4f280761c0298f2c1a81c0c2454e9a56779269a02"
+  }
+}

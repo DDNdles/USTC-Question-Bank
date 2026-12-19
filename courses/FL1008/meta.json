@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "FL1008",
+  "name": "英语交流进阶II",
+  "name_en": "English Communication Intermediate II",
+  "department": "外语教学中心",
+  "category": "common",
+  "description": "中国科学技术大学通修课程《英语交流进阶II》（官方课程目录：英语交流进阶II / English Communication Intermediate II，dept=外语教学中心），训练英语口语交流能力。本题库收录 USTC 评课社区原帖（https://icourse.club/course/21302/#review-50078）附件《Final of Communication Class.pdf》（1 页，SHA-256 628aa9c49c10a5a03efee6a7a0622d7b23e029c1e80c6935cd290c64df73b839）中的 1 道期末口语考试话题及备考提纲，参考回答独立撰写；同课程另一附件《Unit 5.pptx》课堂课件仅含课堂活动指引与教材页码依赖，无可独立作答题目，未录入。",
+  "stats": {
+    "total": 1,
+    "quarantined": 0,
+    "taxonomy_nodes": 1,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 1
+    },
+    "by_type": {
+      "solve": 1
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2022
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区原帖 https://icourse.club/course/21302/#review-50078（2022春点评）附件《Final of Communication Class.pdf》（1 页，SHA-256 628aa9c49c10a5a03efee6a7a0622d7b23e029c1e80c6935cd290c64df73b839），含 1 道期末口语考试话题与备考提纲；原资料无答案，参考回答为 AI 独立撰写。"
+    }
+  ],
+  "known_notes": [
+    "资源来自 USTC 评课社区帖 https://icourse.club/course/21302/#review-50078（David Garcia 班，点评标注 2022春）附件《Final of Communication Class.pdf》（23537 字节，SHA-256 628aa9c49c10a5a03efee6a7a0622d7b23e029c1e80c6935cd290c64df73b839）；PDF 含文字层，非扫描图直读。",
+    "原资料共 1 页：1 道期末口语话题（exam vs. continuous assessment）及发言提纲、连接词与语言提示；无参考答案，参考回答为 AI 独立撰写（answer.origin=ai），y/term 依据点评页标注的 2022春，具体考试日期原资料未写。",
+    "课程时期与教师以外教 David Garcia 班点评为来源；同课程资源《英语交流进阶II Book 2 Unit 5 课堂课件》（Unit 5.pptx，9 页，SHA-256 eaa5cdee7fb7f8e2f88765026ec16ff7af60347d23d639d1011ba858127c5a82）为课堂课件，含课程安排/评分比例、结对与小组口语活动、依赖教材第 78-95 页的练习与作业布置，无完整可独立作答题目，已按规范记 skipped 并在 ledger rejected_items 逐条登记。"
+  ],
+  "files": {
+    "questions": "courses/FL1008/questions.jsonl",
+    "taxonomy": "courses/FL1008/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "4b3220c343e4c43b46f0ede6157e6b714aea10b1957bfabef3c566f30143bae5",
+    "taxonomy": "891616fe0c5dbc867799ccb8c5842874f87b139a3b0bff6977c356ae1eb3dd27"
+  }
+}
