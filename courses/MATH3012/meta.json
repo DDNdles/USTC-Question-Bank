@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "MATH3012",
+  "name": "微分方程引论",
+  "name_en": "Introduction to Differential Equations",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学数学科学学院课程《微分方程引论》（MATH3012，4 学分）。本批仅覆盖 2023 秋公开期中题页，不代表整门课程材料；与历史 001101、001355 分开著录。",
+  "stats": {
+    "total": 1,
+    "quarantined": 0,
+    "taxonomy_nodes": 1,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 1
+    },
+    "by_type": {
+      "solve": 1
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "deintro_2023f_mid_zhao",
+      "count": 1,
+      "rights": "third_party_exam",
+      "description": "2023 秋微分方程引论公开期中题页：八道原题、十一个原标位置，拆分第 3 题两幅相图后共十二项；一条新记录补两幅独立相图，十项完整复用。"
+    }
+  ],
+  "known_notes": [
+    "归档页与同学期公开班次、学校培养计划用于确认课程归类；扫描没有印具体考试日期、出题人或课号，不据此确认独立班卷。",
+    "既有历史 001101 解答通过逐原位对照复用，不迁移或改写旧题。"
+  ],
+  "files": {
+    "questions": "courses/MATH3012/questions.jsonl",
+    "taxonomy": "courses/MATH3012/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "ae4bafb4ce942f369bcdc15f9d525aaf5046847d0d5d5330541919f0cfb547f7",
+    "taxonomy": "8a3d06cfdf5bf60dbb250913524161b8f7cab8807637f3b22fc78f6bc7aa519c"
+  }
+}

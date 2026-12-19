@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "course_code": "MATH3012",
+  "nodes": [
+    {
+      "id": "dei.phase",
+      "parent_id": null,
+      "level": 1,
+      "name": "相平面、平衡点与局部相图",
+      "chapter_ref": null
+    }
+  ]
+}

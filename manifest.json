@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 155,
-    "questions": 35356,
+    "courses": 156,
+    "questions": 35357,
     "quarantined": 3344,
     "by_origin": {
       "official": 11436,
       "community": 3736,
-      "ai": 20184
+      "ai": 20185
     }
   },
   "courses": [
@@ -4782,6 +4782,33 @@
         "questions": "c2d537a1af3082693bd748e0064a8a6e44505a19674cb278a6557f20c4c51fca",
         "taxonomy": "3a6d05152863b3d0e375cbd1c9bab41a26f256751e48882f8a7a2b19ccdac042",
         "meta": "cfcf0ffc27801aec37bc81cc588aaad1419f03af85bb9a5735c04e99a9ce4b00"
+      }
+    },
+    {
+      "code": "MATH3012",
+      "name": "微分方程引论",
+      "name_en": "Introduction to Differential Equations",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 1,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 1
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/MATH3012/questions.jsonl",
+        "taxonomy": "courses/MATH3012/taxonomy.json",
+        "meta": "courses/MATH3012/meta.json"
+      },
+      "sha256": {
+        "questions": "ae4bafb4ce942f369bcdc15f9d525aaf5046847d0d5d5330541919f0cfb547f7",
+        "taxonomy": "8a3d06cfdf5bf60dbb250913524161b8f7cab8807637f3b22fc78f6bc7aa519c",
+        "meta": "1c88f1d58e3c738684cfe453c85b1cdc675c3e999d5267c9bbf15635daafbdcf"
       }
     }
   ]
