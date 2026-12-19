@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "code": "019175",
+  "name": "分析化学I",
+  "name_en": "Analytical Chemistry I",
+  "department": "化学与材料科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学《分析化学I》（课号 019175）结构化题库：收录 USTC 评课社区课程 909 点评附件《分析化学真题》中的 20-21 分析化学I 期末、24-25 分析化学I 期末及一份年份未知的分析化学I 期末回忆版试卷，覆盖误差与数理统计、酸碱平衡与滴定、配位滴定、氧化还原滴定、沉淀滴定与重量分析、分离与富集。",
+  "stats": {
+    "total": 73,
+    "quarantined": 0,
+    "taxonomy_nodes": 18,
+    "by_origin": {
+      "official": 0,
+      "community": 21,
+      "ai": 52
+    },
+    "by_type": {
+      "blank": 20,
+      "single": 36,
+      "solve": 17
+    },
+    "by_difficulty": {
+      "1": 17,
+      "2": 26,
+      "3": 16,
+      "4": 8,
+      "5": 6
+    },
+    "exam_years": [
+      2021,
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 73,
+      "rights": "third_party_exam",
+      "description": "来源：USTC 评课社区（icourse.club）课程 909 点评附件《分析化学真题.pdf》（学生整理，含 20-21、24-25 两套分析化学I 期末及一份年份未知期末回忆卷）；题目版权归原命题者与回忆整理者，24-25 卷所附学生解答为非官方社区解答。"
+    }
+  ],
+  "known_notes": [
+    "xhs2-exams 来源为 USTC 评课社区课程 909 点评附件《分析化学真题.pdf》（2025年1月由学生整理，感谢助教与同学回忆题目）；20-21 卷与年份未知卷未附答案，24-25 卷附学生整理的参考解答（community，非官方标准答案）。",
+    "20-21、24-25 及年份未知卷均为回忆版试卷，可能存在回忆遗漏或个别数值/题面笔误；24-25 卷选择题第8题题干仅记“忘了”，已按 incomplete_question 排除。",
+    "年份未知卷选择题第1题与 20-21 卷选择题第1题相同、第6题与 20-21 卷选择题第6题相同，只录入 20-21 卷题号，年份未知卷重复项在 ledger 中记为 duplicate。",
+    "20-21 卷计算题第5题未给 Ksp 且 c(MgNH4PO4)=0.2 mol/L 与求溶解度矛盾、第6题缺少 Na2S2O3 滴定体积与所求量，均按 missing_value 排除，未录入。",
+    "24-25 卷计算题第3题原卷学生解答按 [NH3]ep=0.20 mol/L 计算，与题干 0.01 mol/L 不符，本题已按题干重算（Et≈+0.014%）；简答题第4题所给 0.018 V 与原卷解答 K>10^6 不严格自洽，解答中注明疑为 0.18 V（n=2）笔误。",
+    "资源 chembio-019175-hw-2025（作业代码/报告仓库）、chembio-019175-notes（公式汇总）与 intake-login-019175-d9ac812d6d12d31a（NaHA 符号计算讲义）均无可独立作答的完整题目，已在 ledger 登记 skipped；本课程仅 xhs2-exams 一个题目批次。"
+  ],
+  "files": {
+    "questions": "courses/019175/questions.jsonl",
+    "taxonomy": "courses/019175/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "f1e0bccee9042e677fe5db21b79c3d2a2e75c2f41e077ecf089724312d1bd98b",
+    "taxonomy": "823a7530c0ad61c1c91fde3773b29e9ebeb70e408c046e12f134b9e4a44b1e41"
+  }
+}
