@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "001355",
+  "name": "微分方程I",
+  "name_en": "Differential Equations I",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学数学科学学院历史课程《微分方程I》（001355，4 学分、80 学时）。现覆盖张永兵班 2019 秋期末的偏微分方程题页，仅代表此一卷，不代表常微分内容或该课程的全部考核；不并入现有 001101 或 001122。",
+  "stats": {
+    "total": 4,
+    "quarantined": 0,
+    "taxonomy_nodes": 9,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 4
+    },
+    "by_type": {
+      "proof": 1,
+      "solve": 3
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 2,
+      "5": 0
+    },
+    "exam_years": [
+      2019
+    ]
+  },
+  "batches": [
+    {
+      "id": "de1_2019f_final_zhang",
+      "count": 4,
+      "rights": "third_party_exam",
+      "description": "张永兵 2019 秋微分方程 I 期末偏微分方程题页（2020-01-14，14:30–16:30）。2 页、5 大题、15 原标叶任务、18 细输出；4 条新独立题解覆盖 8 细输出，其他 10 细输出完整对账。"
+    }
+  ],
+  "known_notes": [
+    "扫描印课程名称、学期、任课教师和试期标记，但无印刷课号。课程编号依 2019 年教务处 C9 课程对应表和当年班级记录（00135503）；同班助教课程网站确认试期。也西 001101 是原发现位置，非本卷真实编号。",
+    "公开扫描不等于取得再分发许可。仅据数学事实独立重述和解答，保留出处与复用关系，不收扫描、原版措辞或参考解答。"
+  ],
+  "files": {
+    "questions": "courses/001355/questions.jsonl",
+    "taxonomy": "courses/001355/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "cccc87dc604a31b2125ad98e0e53cdec0cec8d1e5e767f2503ef52de84eb10d3",
+    "taxonomy": "643fa1f65b2701ac27fa2b158adb66006545af5507f20dd514ccb6a16ccd73d7"
+  }
+}

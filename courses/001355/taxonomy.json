@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001355",
+  "nodes": [
+    {
+      "id": "de1.elliptic",
+      "parent_id": null,
+      "level": 1,
+      "name": "调和与 Poisson 方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "de1.elliptic.green",
+      "parent_id": "de1.elliptic",
+      "level": 2,
+      "name": "基本解、Green 函数与位势",
+      "chapter_ref": null
+    },
+    {
+      "id": "de1.elliptic.harmonic",
+      "parent_id": "de1.elliptic",
+      "level": 2,
+      "name": "调和函数与 Dirichlet 问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "de1.elliptic.sphere",
+      "parent_id": "de1.elliptic",
+      "level": 2,
+      "name": "球内分离变量与 Legendre 本征问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "de1.elliptic.maximum",
+      "parent_id": "de1.elliptic",
+      "level": 2,
+      "name": "最大值原理与一致估计",
+      "chapter_ref": null
+    },
+    {
+      "id": "de1.heat",
+      "parent_id": null,
+      "level": 1,
+      "name": "热方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "de1.heat.kernel",
+      "parent_id": "de1.heat",
+      "level": 2,
+      "name": "高斯热核",
+      "chapter_ref": null
+    },
+    {
+      "id": "de1.wave",
+      "parent_id": null,
+      "level": 1,
+      "name": "波方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "de1.wave.dirichlet",
+      "parent_id": "de1.wave",
+      "level": 2,
+      "name": "固定端弦与谱解",
+      "chapter_ref": null
+    }
+  ]
+}

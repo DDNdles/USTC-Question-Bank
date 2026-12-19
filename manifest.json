@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 151,
-    "questions": 35582,
+    "courses": 152,
+    "questions": 35586,
     "quarantined": 1779,
     "by_origin": {
       "official": 14156,
       "community": 3827,
-      "ai": 17599
+      "ai": 17603
     }
   },
   "courses": [
@@ -4660,6 +4660,33 @@
         "questions": "8d8078519c688740e73092f46f5cd51e03aafc0f33454944324713c1d2f9fc10",
         "taxonomy": "959f4f9409882ce12185434797d4c5d1777b937f240a9a0b7c33b097834cbc9a",
         "meta": "e03837f0943c7fb41d9f5ec5dc5e9ba2ae76af7c9e32de27d56a7fb70742afd3"
+      }
+    },
+    {
+      "code": "001355",
+      "name": "微分方程I",
+      "name_en": "Differential Equations I",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 4
+      },
+      "exam_years": [
+        2019
+      ],
+      "paths": {
+        "questions": "courses/001355/questions.jsonl",
+        "taxonomy": "courses/001355/taxonomy.json",
+        "meta": "courses/001355/meta.json"
+      },
+      "sha256": {
+        "questions": "cccc87dc604a31b2125ad98e0e53cdec0cec8d1e5e767f2503ef52de84eb10d3",
+        "taxonomy": "643fa1f65b2701ac27fa2b158adb66006545af5507f20dd514ccb6a16ccd73d7",
+        "meta": "ccf281abe6c8421ef9e3e408ae5273cd7f23c670f22a9c2fde1bbfed8244b4be"
       }
     }
   ]
