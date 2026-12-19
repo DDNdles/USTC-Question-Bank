@@ -332,3 +332,14 @@ $$S_{j,n}=\sum_{0\le m<n}\mathbf1_{\{T_j\le m<T_{j+1}\}} f(X_m)$$
 **Cours 10，p.6，完整复用。** 笔记先在共同存在区间内用唯一性证明两个解一致，再明确留题验证拼接仍为解。`001672-barilari18-ch01-p16-gluing` 已给完整拼接证明：交叠上相等使并上的函数定义良好；每个时刻有一个完全落在其某段开区间内的邻域，故逐点可微，图仍在方程定义域中且满足同一方程。拼接步骤本身不再使用局部 Lipschitz 条件。共同初值推出交叠一致、后随最大解构造均为写出的上下文，不新增题。
 
 本片仅结以上 **5 个明确留题位置，1 条独立题解、4 个完整旧证专用**。不把其余物理页、其余 Cours、课堂录像、已写例题或期末解答列作本片已覆盖。旧总账中“16 份手写教师讲义”一行原为待核状态；此小片只更新上述明确位置。
+
+## Kortchemski 2025–2026 手写讲义：Cours 3 两处明确练习
+
+[教师课程页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)的 [Cours 3 PDF](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/cours3.pdf) 实际 15,638,851 字节、8 个物理页，SHA-256 `d210ee5fe122108e9c899ccaeeaabede6ac0878d3fdc34853446d74e8317448f`；按 Git blob 格式计算内容指纹 `0cd72a9acd91b2d4c953a6a1beeb5cdbeb837720`（不是上游 Git 提交或永久链接）。与 [也西固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001672.json) 条目 `cfmath-001672-kortchemski-notes` 中此文件的固定核验值一致。原页题头署 Igor Kortchemski、USTC Analyse IV、Cours 3，归 2025–2026 教学材料，不称考试或用元数据推断具体教学日。本段只核该 PDF 共八页；不重发手写原页、文字或图。
+
+| 原物理页及标记 | 处理 |
+| --- | --- |
+| p.1，第1节下方括注 `exo` | 构造可数行的二进制位，再对每行作可测求和时，原文把联盟原则从有限推广到无限的独立性留作练习。新增 `001672-kortchemski26-c03-p01-independent-blocks`：有限行任意柱事件先分解，再逐行用 $\pi$–$\lambda$ 定理推广。p.2 已给各行和的均匀边缘律，不另计。 |
+| p.4，第2节零一律证明之后备注的 `exo` | 关于概率平凡 $\sigma$-代数可测的实值变量，其分布函数各点只能取 $0$ 或 $1$。完整复用 `001672-legall06-p113-self-independent`：若 $X$ 对该 $\sigma$-代数可测，则事件 $\{X\le t\}$ 在其中，对每个 $t$ 已有概率为 $0$ 或 $1$；同一事实使 $\sigma(X)$ 与自身独立，旧证随即由 $F(t)=F(t)^2$ 得此结论，并用有理阈值与两端极限证明分布是点质量。此处只把分布函数的判断计为原练习。 |
+
+已核实际主线 `b6cb9dae46bc2a2722515c5811e8de1d32eb2491`。较近的 `001672-2023s-review-01` 给独立子 $\sigma$-代数的定义，`001672-2022s-final-ex3` 对有限坐标的乘积圆柱应用独立，`001672-kortchemski26-c02-p07-tail-sigma` 则证明固定起点的有限段生成完整 $\sigma$-代数的集合等式；这些均不证明独立性从每个簇的有限信息同时推广到多个完整独立簇。p.3–4 已写出的 Kolmogorov 零一律、p.4–5 的随机游走应用、p.5–6 的和与卷积、p.7–8 已写的大数律不另算留题。合计两处明确练习：1 新、1 完整复用。

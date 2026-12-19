@@ -102,30 +102,37 @@
       "count": 1,
       "rights": "third_party_notes",
       "description": "Igor Kortchemski 科大中法班 2025–2026 Analyse IV 教师手写讲义；新增 Cours 2 物理 p.7 一处无编号明确留题，不计相邻已写证明。"
+    },
+    {
+      "id": "analyse4_kortchemski_2026_cours3",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "Igor Kortchemski 2025–2026手写讲义 Cours 3 两处明确留题；p.1 无限分组独立性新入库，p.4 平凡 σ-代数的分布函数精确复用，不是考试。"
     }
   ],
   "known_notes": [
     "不是数学分析 A3/B3 的别名，按也西书架的中法班课号 001672 归档。",
     "也西六份考试、三份考前清单、集合论复习独立题和 Nonnenmacher 2024版讲义独立练习已逐号对账；其余课堂材料的状态另见 COVERAGE.md。",
-    "仅独立数学重述、推导与自画相图；不转载原始 PDF、发行方题面或教师答案文本。"
+    "仅独立数学重述、推导与自画相图；不转载原始 PDF、发行方题面或教师答案文本。",
+    "Kortchemski Cours 3 教师页定本8物理页，两处明确练习独立核对；未把已写出的边缘分布、零一律或其他例题另计。"
   ],
   "stats": {
-    "total": 70,
+    "total": 71,
     "quarantined": 0,
     "taxonomy_nodes": 3,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 70
+      "ai": 71
     },
     "by_type": {
-      "proof": 1,
+      "proof": 2,
       "solve": 69
     },
     "by_difficulty": {
       "1": 0,
       "2": 16,
-      "3": 31,
+      "3": 32,
       "4": 12,
       "5": 11
     },
@@ -142,7 +149,7 @@
     "taxonomy": "courses/001672/taxonomy.json"
   },
   "sha256": {
-    "questions": "94eca20941000f286946bcd110c19669b15a8472808e4b02b870b95057dc18f5",
+    "questions": "e1dc5f30fc833ec379dd5b0bf4ee2a9f8b2e439351a503ab26ee3b017beae5bd",
     "taxonomy": "9e4f7c18df7f42d91c8ea8bd63d59d09ea3e735c05eb12d8c4617e0fcca6e740"
   }
 }
