@@ -5,24 +5,24 @@
   "name_en": "Solid State Physics B",
   "department": "物理学院",
   "category": "professional",
-  "description": "固体物理 B 期中、期末学生回忆和 A/B 共享讲义中的数学练习，分别归档。",
+  "description": "2026 春 B 班学生回忆卷与 A/B 共享课堂习题分列；回忆稿已核原文，独立解答不作官方答案。依赖缺失硅色散图的条目隔离。",
   "stats": {
-    "total": 45,
-    "quarantined": 0,
+    "total": 64,
+    "quarantined": 1,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 45
+      "ai": 64
     },
     "by_type": {
       "proof": 1,
-      "solve": 44
+      "solve": 63
     },
     "by_difficulty": {
       "1": 3,
       "2": 9,
-      "3": 30,
+      "3": 49,
       "4": 3,
       "5": 0
     },
@@ -42,7 +42,7 @@
       "id": "solid_b_shared_course_math",
       "rights": "third_party_notes",
       "description": "也西老师目录直属习题及少量显式思考题的独立数学补解；不是 B 独占作业或考试。共同解见覆盖表。不转载题文、图、讲义及教材。",
-      "count": 15
+      "count": 34
     },
     {
       "id": "ssb2024s_mid_recall",
@@ -67,7 +67,7 @@
     "taxonomy": "courses/022118/taxonomy.json"
   },
   "sha256": {
-    "questions": "9726b4bd59cdfd7644dfa74ccca713db27a81cb39bbc7cc47f30f1e550f851e2",
+    "questions": "c88c713df8a010fe24df6eee38aa32e72e4dd2dff2c4e9b75d28f07265418342",
     "taxonomy": "e031f379f360e616941c409044debe30b4377e5d4690368b658a0fca949b34ea"
   }
 }

@@ -5,15 +5,15 @@
   "name_en": "Solid State Physics A",
   "department": "物理学院",
   "category": "professional",
-  "description": "中国科学技术大学《固体物理A》（课号 002001）结构化题库，收录 2019–2026 年 4 套期末真题（81 题）、作业 1–6（58 题）及期中/期末整理与总复习知识点速记（109 题）共 248 题，其中 22 题附整理稿参考解答（origin=official）、226 题由模型独立求解与验证；2 道 2026 期末回忆缺参题标记为隔离。",
+  "description": "固体物理A分卷与主题练习。2019春题卷原标A，2021、2022春题卷只标“固体物理”；2026春赵瑾班资料为学生回忆（后四大题不确定），不作原卷或评分稿。作业与复习题按现有题面独立校核，合并共用条件的分问，保留旧索引并区分缺参原题。",
   "stats": {
     "total": 248,
-    "quarantined": 2,
+    "quarantined": 67,
     "taxonomy_nodes": 36,
     "by_origin": {
-      "official": 22,
+      "official": 0,
       "community": 0,
-      "ai": 226
+      "ai": 248
     },
     "by_type": {
       "blank": 1,
@@ -63,7 +63,7 @@
     "taxonomy": "courses/002001/taxonomy.json"
   },
   "sha256": {
-    "questions": "b63fe4b8e70afcb882b7b06443240495865d1d1becca0e120ddfc7775bc842c1",
+    "questions": "f87176d383b9036439e9b7752702ed2c78ed5427bb880fc7aaa48156f82ac4a6",
     "taxonomy": "6d271276d0af345d4afc5adc0d5bfd31aef67a7c8b858d8b479135724cbd42ee"
   }
 }

@@ -5,15 +5,15 @@
   "name_en": "Computational Physics A",
   "department": "物理学院",
   "category": "professional",
-  "description": "中国科学技术大学《计算物理A》（课号 022012）结构化题库，收录课程作业题 1–18 与新作业 Kobayashi 相场模型（33 题）及公开作业解答与实验报告（24 题）共 57 题，其中 29 题附课程讲义/报告参考解答（origin=official）、28 题由模型独立求解与数值核验；4 道未指定具体参量的开放数值作业标记为隔离。",
+  "description": "中国科学技术大学《计算物理A》（022012）。依公开留存的课程作业卷、学生报告、原实验谱表与模型文献复核；保留不同版本的实质差别，报告段落及误拆子问以旧编号导航，独立数值实验不冒充教师标准答案。",
   "stats": {
     "total": 57,
-    "quarantined": 4,
+    "quarantined": 28,
     "taxonomy_nodes": 27,
     "by_origin": {
-      "official": 29,
+      "official": 0,
       "community": 0,
-      "ai": 28
+      "ai": 57
     },
     "by_type": {
       "blank": 4,
@@ -34,25 +34,26 @@
       "id": "cpa_hw",
       "count": 33,
       "rights": "third_party_notes",
-      "description": "计算物理A 作业题 1–18 与 Kobayashi 相场模型新作业（33 题）"
+      "description": "公开留存的两组课程作业、相场大作业及原有兼容编号。"
     },
     {
       "id": "cpa_drill",
       "count": 24,
       "rights": "third_party_notes",
-      "description": "计算物理A 公开作业解答与实验报告（24 题）"
+      "description": "公开作业汇编、学生示例和订正后的独立解答，含同源题目／报告旧编号。"
     }
   ],
   "known_notes": [
-    "Kobayashi 相场模型新作业及实验报告等 29 题附参考解答（origin=official）；作业题 1–18 与开源作业解答补充部分共 28 题由模型独立推导与数值验算（origin=ai）。",
-    "已通过二维数值积分精确核验作业第 15 题双势阱 Metropolis 期望并修正全局极小点分析后解除隔离；其余 4 道未给定具体模型参数的开放数值作业题保留为隔离。"
+    "两版作业汇编、2022秋报告、2024秋学生作业及Kobayashi学生程序分别标明；报告和论文的内容不自动成为正式作业题。",
+    "实测谱111个能道，原始题面数据图与抽样对比图分开；热库、尺度因子、统计平均和模拟参数依题面或标明为自选。",
+    "第16题正弦映射两问归入一个题目；原第18题是开放相场实验，20个报告衍生编号以及16807报告的6个编号保留导航。"
   ],
   "files": {
     "questions": "courses/022012/questions.jsonl",
     "taxonomy": "courses/022012/taxonomy.json"
   },
   "sha256": {
-    "questions": "0304ace5f4f47bf3922d22bd5c2612d3c83ead3fb56dbcc79ab5d0bfb0e0d607",
+    "questions": "76306435bca1836c27c7217f0e2573836ef32c5020d6ce4230bc5331f27d1702",
     "taxonomy": "43710c4766ff3e88d1acb01e3bf09dea13795b9681652a1a149eaef261f44702"
   }
 }

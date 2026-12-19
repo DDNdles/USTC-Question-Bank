@@ -78,3 +78,17 @@ class MultistageAmplifierAuditTests(unittest.TestCase):
         self.assertIn("9.892", pair["answer"]["md"])
         check = 1 / (2*3.141592653589793*.025) / ((2**.5-1)**.5)
         self.assertAlmostEqual(check, 9.892, places=3)
+
+    def test_feedback_critical_gain_uses_actual_phase_not_bode_corner(self):
+        a,b=10_000,100_000
+        crit=Fraction((a+2*b)*(b*b+2*a*b)-a*b*b, 10_000*a*b*b)
+        self.assertEqual(crit, Fraction(121, 50000))
+        self.assertIn("0.00242", self.q("hw-5.12")["answer"]["md"])
+        self.assertIn("0.0242", self.q("ex-5.3.13")["answer"]["md"])
+
+    def test_fault_polarity_and_wrong_figure_do_not_train_answer(self):
+        self.assertIn("1/+14", self.q("hw-5.17")["answer"]["md"])
+        for key in ("hw-5.18", "hw-5.19"):
+            q=self.q(key)
+            self.assertTrue(q["quality"]["quarantined"])
+            self.assertFalse(q["stem"]["figures"])

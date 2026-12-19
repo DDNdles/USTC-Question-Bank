@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 154,
-    "questions": 35288,
-    "quarantined": 2259,
+    "questions": 35307,
+    "quarantined": 2385,
     "by_origin": {
-      "official": 12826,
-      "community": 3782,
-      "ai": 18680
+      "official": 12757,
+      "community": 3780,
+      "ai": 18770
     }
   },
   "courses": [
@@ -479,11 +479,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 407,
-      "quarantined": 12,
+      "quarantined": 14,
       "by_origin": {
-        "official": 220,
+        "official": 207,
         "community": 0,
-        "ai": 187
+        "ai": 200
       },
       "exam_years": [
         2014,
@@ -496,9 +496,9 @@
         "meta": "courses/023181/meta.json"
       },
       "sha256": {
-        "questions": "d58bdcf2a56020e4e661ba830ea63f152bafa7c042f23876532e31dca79b2591",
+        "questions": "15cc20ca40d23e999cd51793e87772258148171aecd0b40323ae68ad18dc46fd",
         "taxonomy": "13b82f2c1c3797fac4df33f21bb080ddc0b0e2a336ea7a512f4f0c1e291b689a",
-        "meta": "352e7db82e591c54950f737a3dbaecc6f22d64386828724d2c4d4d703fdbbf90"
+        "meta": "2d4fcc0dd294cc4aac3ac2739c64f0c694bf2f03ea3cc6f1cf926616fe140e1e"
       }
     },
     {
@@ -2885,11 +2885,11 @@
       "department": "物理学院",
       "category": "professional",
       "total": 248,
-      "quarantined": 2,
+      "quarantined": 67,
       "by_origin": {
-        "official": 22,
+        "official": 0,
         "community": 0,
-        "ai": 226
+        "ai": 248
       },
       "exam_years": [
         2019,
@@ -2903,9 +2903,9 @@
         "meta": "courses/002001/meta.json"
       },
       "sha256": {
-        "questions": "b63fe4b8e70afcb882b7b06443240495865d1d1becca0e120ddfc7775bc842c1",
+        "questions": "f87176d383b9036439e9b7752702ed2c78ed5427bb880fc7aaa48156f82ac4a6",
         "taxonomy": "6d271276d0af345d4afc5adc0d5bfd31aef67a7c8b858d8b479135724cbd42ee",
-        "meta": "1fd0e7cd89352cf9a1428e868bdf896ee963d56495c702a1cabef968d262dcdf"
+        "meta": "18dd1444bdbf6e075d0adee257adc6c8007c2b75374562e9bf6ef35b91555a6c"
       }
     },
     {
@@ -2915,11 +2915,11 @@
       "department": "物理学院",
       "category": "professional",
       "total": 57,
-      "quarantined": 4,
+      "quarantined": 28,
       "by_origin": {
-        "official": 29,
+        "official": 0,
         "community": 0,
-        "ai": 28
+        "ai": 57
       },
       "exam_years": [],
       "paths": {
@@ -2928,9 +2928,9 @@
         "meta": "courses/022012/meta.json"
       },
       "sha256": {
-        "questions": "0304ace5f4f47bf3922d22bd5c2612d3c83ead3fb56dbcc79ab5d0bfb0e0d607",
+        "questions": "76306435bca1836c27c7217f0e2573836ef32c5020d6ce4230bc5331f27d1702",
         "taxonomy": "43710c4766ff3e88d1acb01e3bf09dea13795b9681652a1a149eaef261f44702",
-        "meta": "5b95a0ca1981d441f4fbbd8099ea27fccb18b33c3081bdf5fb244a836c3215ec"
+        "meta": "737168dd97dd33215ffd2c23f8a04d33b1cb37233a7cb52e47485d3dc49e5971"
       }
     },
     {
@@ -3000,22 +3000,28 @@
       "department": "物理学院",
       "category": "professional",
       "total": 58,
-      "quarantined": 0,
+      "quarantined": 33,
       "by_origin": {
-        "official": 10,
+        "official": 5,
         "community": 0,
-        "ai": 48
+        "ai": 53
       },
-      "exam_years": [],
+      "exam_years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
       "paths": {
         "meta": "courses/022171/meta.json",
         "taxonomy": "courses/022171/taxonomy.json",
         "questions": "courses/022171/questions.jsonl"
       },
       "sha256": {
-        "meta": "af7fce30cf7e6dc8b3b185172942eb962718b8ea78adb2f35f63972172f8b555",
+        "meta": "c79fec3b055b7062f727a29aeb9c8f9957bfe730445d20fd80b2e55bf39ba079",
         "taxonomy": "b31a3049d30b882de879f5603c8884fd66e955242db0477d51c79fe758eddd88",
-        "questions": "1e619faa9ce09a1ecc27d27b6cbae87438bc3321be028df360e7314644f154f0"
+        "questions": "1f1cd5185b8c6d574db82c27b1b739d009a5b8b95255fb42bcde31e6239f3dac"
       }
     },
     {
@@ -3134,8 +3140,8 @@
       "quarantined": 0,
       "by_origin": {
         "official": 0,
-        "community": 7,
-        "ai": 28
+        "community": 6,
+        "ai": 29
       },
       "exam_years": [
         2023,
@@ -3148,9 +3154,9 @@
         "meta": "courses/001046/meta.json"
       },
       "sha256": {
-        "questions": "edac14d04d589de70530b6c9114a48795cc6d74e92aa1779889ae55ebbfa04ff",
+        "questions": "098e33a11414fabbc2acbf1ce25866ae0799a7a8997a303f8841cce8b9fdebf6",
         "taxonomy": "54e5eeb91e1d9521c0127d4b37daae8eb0320a12c2e0a7fbf663748b68e3c530",
-        "meta": "8468dca2c4c7419ab4cdf0ada595b10d5ce737d1073852b55798add41e8388b7"
+        "meta": "b65aa6bde01f899791032996eeeeb3dae35a728aecfe3220798f9a16017a3f4d"
       }
     },
     {
@@ -3489,11 +3495,11 @@
       "department": "人工智能与数据科学学院",
       "category": "professional",
       "total": 26,
-      "quarantined": 0,
+      "quarantined": 1,
       "by_origin": {
         "official": 0,
-        "community": 1,
-        "ai": 25
+        "community": 0,
+        "ai": 26
       },
       "exam_years": [
         2024,
@@ -3506,9 +3512,9 @@
         "meta": "courses/DS3001/meta.json"
       },
       "sha256": {
-        "questions": "4fb3c6906af987e960438f251b0c8a148e9ca73c88928bb1af631ea77c6cdcb3",
+        "questions": "c62e4541ef22c08a1205489bfc06daafa2de71cf4fea6449d52619403e7f6934",
         "taxonomy": "f6167188a5343ed1798b1d0f2417ac74cd45a1760258f97429611e752e9d0b18",
-        "meta": "c4e68277b79999dadd8ed898c4ae3adadd365087cb5a24e9a0b05501fc936e43"
+        "meta": "8e670165eef5de36a28b62f58de3fc4dd6960f0f0d120c08ea7ba1f9ae53f034"
       }
     },
     {
@@ -4069,12 +4075,12 @@
       "name_en": "Solid State Physics B",
       "department": "物理学院",
       "category": "professional",
-      "total": 45,
-      "quarantined": 0,
+      "total": 64,
+      "quarantined": 1,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 45
+        "ai": 64
       },
       "exam_years": [
         2024,
@@ -4086,9 +4092,9 @@
         "meta": "courses/022118/meta.json"
       },
       "sha256": {
-        "questions": "9726b4bd59cdfd7644dfa74ccca713db27a81cb39bbc7cc47f30f1e550f851e2",
+        "questions": "c88c713df8a010fe24df6eee38aa32e72e4dd2dff2c4e9b75d28f07265418342",
         "taxonomy": "e031f379f360e616941c409044debe30b4377e5d4690368b658a0fca949b34ea",
-        "meta": "1f71114aaee61f25cc0a4e8f79bdd998258f5d0692369f436875108f36c47a23"
+        "meta": "528c787805d1d8f223e85004df3324c8d56db0fee7119faa791409824e0e5e4d"
       }
     },
     {
