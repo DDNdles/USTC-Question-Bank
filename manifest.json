@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 154,
-    "questions": 35284,
+    "questions": 35288,
     "quarantined": 2259,
     "by_origin": {
       "official": 12826,
       "community": 3782,
-      "ai": 18676
+      "ai": 18680
     }
   },
   "courses": [
@@ -3633,12 +3633,12 @@
       "name_en": "Operations Research",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 41,
+      "total": 45,
       "quarantined": 5,
       "by_origin": {
         "official": 0,
         "community": 13,
-        "ai": 28
+        "ai": 32
       },
       "exam_years": [
         2018,
@@ -3652,9 +3652,9 @@
         "meta": "courses/MATH3011/meta.json"
       },
       "sha256": {
-        "questions": "5053bb6e8aa3ee7f9b85fe725c1447f47b66c1ac8f137af8c04141491a9cf051",
+        "questions": "9387f24e68106d14e18a7c9dc44cfd44fa98ffb442fcbaea5ee97b0c9dc9b381",
         "taxonomy": "6d6c10f0b5e186252c29b97ea53c4a6326f52195c52f439a1ed8c1558d8ddfdb",
-        "meta": "31d062dbea3c264235a82bb9955fe60deba823da391889c931b7b97bae72dec7"
+        "meta": "5544f09ec0793c6154c3b1f8fe905e73959b8e187e00de2dcb142435df352daf"
       }
     },
     {

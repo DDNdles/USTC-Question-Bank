@@ -48,32 +48,39 @@
       "rights": "third_party_notes",
       "description": "第三次习题课讲义（线搜索、牛顿/拟牛顿、共轭梯度与折线法，guidongnan 仓库）。",
       "count": 7
+    },
+    {
+      "id": "or_2021f_final_recall_pdf",
+      "count": 4,
+      "rights": "third_party_exam",
+      "description": "2021 秋期末学生回忆 PDF（与旧 Markdown 同一场）：六道原题分十二项核对，四条新记录处理五项，六项复用，第一题的原始数值遗失而数值解待核。"
     }
   ],
   "known_notes": [
     "2021 回忆稿第 1 题明确缺原始数值；第 2、3 题原表述缺必要条件，不据回忆补造原卷；第 4、6 题明确写出标准光滑与正则性条件。",
     "非索引出版教材 opt_for_data.pdf（Wright & Recht）、纯收敛性定理讲义 recital_v1.pdf 及无独立封闭题面的 3 份课程实验报告未录入题库。",
     "ch1_sol.pdf 第 2 题原件手写解答误将约束 x1+x2<=8 写为 x1+2x2+x3=8，题库按原题面重新求解并标注 origin=ai。",
-    "第一章第2题附按正确约束独立绘制的可行域解答图。第一章第5题的第二条约束缺关系符和右端，不能由公布的简答唯一反推。"
+    "第一章第2题附按正确约束独立绘制的可行域解答图。第一章第5题的第二条约束缺关系符和右端，不能由公布的简答唯一反推。",
+    "2021 秋期末学生回忆 PDF（与旧 Markdown 同一场）：六道原题分十二项核对，四条新记录处理五项，六项复用，第一题的原始数值遗失而数值解待核。"
   ],
   "stats": {
-    "total": 41,
+    "total": 45,
     "quarantined": 5,
     "taxonomy_nodes": 20,
     "by_origin": {
       "official": 0,
       "community": 13,
-      "ai": 28
+      "ai": 32
     },
     "by_type": {
-      "proof": 21,
-      "solve": 20
+      "proof": 24,
+      "solve": 21
     },
     "by_difficulty": {
       "1": 2,
-      "2": 9,
-      "3": 14,
-      "4": 14,
+      "2": 10,
+      "3": 16,
+      "4": 15,
       "5": 2
     },
     "exam_years": [
@@ -88,7 +95,7 @@
     "taxonomy": "courses/MATH3011/taxonomy.json"
   },
   "sha256": {
-    "questions": "5053bb6e8aa3ee7f9b85fe725c1447f47b66c1ac8f137af8c04141491a9cf051",
+    "questions": "9387f24e68106d14e18a7c9dc44cfd44fa98ffb442fcbaea5ee97b0c9dc9b381",
     "taxonomy": "6d6c10f0b5e186252c29b97ea53c4a6326f52195c52f439a1ed8c1558d8ddfdb"
   }
 }
