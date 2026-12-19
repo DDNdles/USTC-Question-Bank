@@ -186,7 +186,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_mh = self.bank.get("PHYS1001H-exam-2023f-f-10")
         self.assertEqual(q_mh.course_code, "PHYS1001H")
-        self.assertEqual(q_mh.answer_origin, "official")
+        self.assertEqual(q_mh.answer_origin, "ai")
         self.assertEqual(len(q_mh.stem_figures), 1)
 
         q_cpa = self.bank.get("019161-exam-2024f-f-32")
