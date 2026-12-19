@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 157,
-    "questions": 35382,
+    "questions": 35384,
     "quarantined": 3344,
     "by_origin": {
       "official": 11436,
       "community": 3736,
-      "ai": 20210
+      "ai": 20212
     }
   },
   "courses": [
@@ -1726,12 +1726,12 @@
       "name_en": "Real Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 317,
+      "total": 319,
       "quarantined": 1,
       "by_origin": {
         "official": 0,
         "community": 39,
-        "ai": 278
+        "ai": 280
       },
       "exam_years": [
         2015,
@@ -1752,9 +1752,9 @@
         "meta": "courses/MATH3002/meta.json"
       },
       "sha256": {
-        "questions": "9c17df3871f314c03e2213e4ebbbac809d1b238470a795bc446d2994c374b3ce",
+        "questions": "518da345ca3fd43df0314696def44d7f6e213f2d5ef0de074db7ae5d98a573a5",
         "taxonomy": "120415dfe064a8f3537b169c2711c49e489c9c1b994b16f068a6cd4874cc07f7",
-        "meta": "9cc657db75031aa7028c27ed3b54f89cfb29ca302ea408cd7bb4bc049ac5366b"
+        "meta": "3db2ead5568e14b207beed31f9c7015c58a3c3ab6ddfb47b0eea06c885863e0c"
       }
     },
     {
