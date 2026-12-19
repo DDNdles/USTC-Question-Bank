@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 153,
-    "questions": 35625,
+    "questions": 35627,
     "quarantined": 1779,
     "by_origin": {
       "official": 14156,
       "community": 3827,
-      "ai": 17642
+      "ai": 17644
     }
   },
   "courses": [
@@ -1759,12 +1759,12 @@
       "name_en": "Probability Theory",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 232,
+      "total": 234,
       "quarantined": 84,
       "by_origin": {
         "official": 17,
         "community": 0,
-        "ai": 215
+        "ai": 217
       },
       "exam_years": [
         2013,
@@ -1786,9 +1786,9 @@
         "meta": "courses/MATH3007/meta.json"
       },
       "sha256": {
-        "questions": "2bea347e1827b2060e642347d33aa1acdc1dc88f626209f730e75ebc601f2ac5",
+        "questions": "836c0409331ae9265d2a391b45983e746d57966d234ab1d11b99a8f6ef7ce173",
         "taxonomy": "8bcbb167e8a45a6cbdb0de108504d8967f876c57452ed4e03339bd136536a8c5",
-        "meta": "32fb196b284010a86d0ab5070e18e7ca4c2c01686b8d6150cc64afb1640cd953"
+        "meta": "89db4e3571d43c6866efdb2bf35c25070eac48c89d703eb758a0d2c77afc2ba3"
       }
     },
     {
