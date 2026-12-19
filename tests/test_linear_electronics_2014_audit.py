@@ -31,3 +31,23 @@ class LinearElectronics2014Audit(unittest.TestCase):
         self.assertEqual((1+xx/r**2)*(1+xx)**2, Fraction(441,10)**2)
         self.assertIn("14.83", self.q[6]["answer"]["md"])
         self.assertEqual(len(self.q[6]["solution"]["figures"]),1)
+
+    def test_2016_ripple_and_feedback_figures(self):
+        pref = "023181-exam-2016f-f-"
+        subset = {
+            d["id"]: d
+            for d in (json.loads(l) for l in (self.course / "questions.jsonl").read_text(encoding="utf-8").splitlines())
+            if d["id"].startswith(pref)
+        }
+        self.assertEqual(len(subset), 10)
+        rectifier = subset[pref + "07"]
+        self.assertIn("cos", rectifier["answer"]["md"])
+        self.assertIn("A点为约9", rectifier["answer"]["md"])
+        self.assertIn("D2严格6", rectifier["answer"]["md"])
+        source = self.course / rectifier["stem"]["figures"][0]["path"]
+        svg = source.read_text(encoding="utf-8")
+        self.assertNotIn("M137 185v66", svg)
+        for n in ("07", "08", "09", "10"):
+            for part in ("stem", "solution"):
+                for img in subset[pref+n][part]["figures"]:
+                    self.assertEqual(sha256((self.course / img["path"]).read_bytes()).hexdigest(), img["sha256"])

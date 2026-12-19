@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="295" viewBox="0 0 610 295"><title>原卷反馈关键节点的拓扑图</title><rect width="610" height="295" fill="white"/><g stroke="#253949" fill="none" stroke-width="2.2">
+<path d="M34 132H58m38 0h34m0 0v90h98m33 0H402V118 M156 132H198 M252 111H308 M366 111H425 M447 126v35h29m7 0h45 M447 161v49m0 24v24 M528 161v43m0 24v30 M447 96v-31m0-24V25 M130 132h25 M156 159v22h44"/>
+<path d="M402 118q-12 -7 0 -14V96H447" stroke="#fff" stroke-width="5"/><path d="M402 118q-12 -7 0 -14V96H447"/><rect x="58" y="126" width="38" height="12"/><rect x="228" y="216" width="33" height="12"/><rect x="441" y="41" width="12" height="24"/><rect x="441" y="210" width="12" height="24"/><rect x="522" y="204" width="12" height="24"/>
+<rect x="156" y="83" width="96" height="76"/><rect x="308" y="91" width="58" height="39"/>
+<path d="M425 101v24 M425 108l22-12 M425 118l22 8 M438 120l9 6-9 0 M476 150v22 M483 150v22 M447 258v9m-11 0h22 M528 258v9m-11 0h22"/>
+<circle cx="34" cy="132" r="4"/><circle cx="447" cy="25" r="4"/><circle cx="551" cy="161" r="4"/><path d="M528 161h23"/>
+</g><g fill="#263748" font-family="sans-serif" font-size="15">
+<circle cx="130" cy="132" r="4"/><circle cx="447" cy="96" r="4"/><circle cx="447" cy="161" r="4"/><circle cx="528" cy="161" r="4"/>
+<text x="20" y="113">Vₛ</text><text x="55" y="120">1 kΩ</text><text x="171" y="106">T₁–T₂</text><text x="163" y="146">差分输入</text><text x="199" y="185">T₃ 尾源</text><text x="327" y="116">T₄</text><text x="404" y="143">T₅</text><text x="460" y="31">+Vᴄᴄ</text><text x="459" y="59">4 kΩ</text><text x="459" y="230">6 kΩ</text><text x="536" y="224">6 kΩ</text><text x="475" y="147">C₂</text><text x="558" y="166">Vₒ</text><text x="233" y="247">Rғ=3 kΩ</text></g></svg>

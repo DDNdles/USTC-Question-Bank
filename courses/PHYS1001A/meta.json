@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《力学A》（课号 PHYS1001A / A(L)）结构化题库，收录 2005–2026 学年期中/期末真题（含 A(L) 班卷与力学历年考题合集）及刚体笔记例题，并附 91 张经灰度优化压缩的 WebP 配图。",
   "stats": {
     "total": 253,
-    "quarantined": 7,
+    "quarantined": 9,
     "taxonomy_nodes": 46,
     "by_origin": {
       "official": 4,
@@ -17,8 +17,8 @@
     },
     "by_type": {
       "blank": 15,
-      "multi": 6,
-      "single": 8,
+      "multi": 5,
+      "single": 9,
       "solve": 224
     },
     "by_difficulty": {
@@ -79,7 +79,7 @@
     "taxonomy": "courses/PHYS1001A/taxonomy.json"
   },
   "sha256": {
-    "questions": "add1058c98893177bd7212033a81a4803f627efe83c7d0e9c952a210706ff93d",
+    "questions": "1d8ae70336655d24ae155b2638477c2b266f4e3cbe5bbc65a0b66e85b2e3f3f8",
     "taxonomy": "c4bb47a4850489d389a9e2873c2b30fd6d6d9081af258ff0b7e09f0684cfe8df"
   }
 }

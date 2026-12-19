@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 154,
-    "questions": 35546,
-    "quarantined": 1918,
+    "questions": 35495,
+    "quarantined": 1920,
     "by_origin": {
       "official": 13985,
       "community": 3783,
-      "ai": 17778
+      "ai": 17727
     }
   },
   "courses": [
@@ -216,7 +216,7 @@
       "department": "物理学院",
       "category": "common",
       "total": 253,
-      "quarantined": 7,
+      "quarantined": 9,
       "by_origin": {
         "official": 4,
         "community": 3,
@@ -246,9 +246,9 @@
         "meta": "courses/PHYS1001A/meta.json"
       },
       "sha256": {
-        "questions": "add1058c98893177bd7212033a81a4803f627efe83c7d0e9c952a210706ff93d",
+        "questions": "1d8ae70336655d24ae155b2638477c2b266f4e3cbe5bbc65a0b66e85b2e3f3f8",
         "taxonomy": "c4bb47a4850489d389a9e2873c2b30fd6d6d9081af258ff0b7e09f0684cfe8df",
-        "meta": "140ffb2e232aac6f32148a4d56c59d3d52a2bde9143919fb2d7e15940c47cac1"
+        "meta": "3ef4200c361cb3c517a229797cd5ccc69a0254a7621ecc71cba4f24abdba7268"
       }
     },
     {
@@ -491,9 +491,9 @@
         "meta": "courses/023181/meta.json"
       },
       "sha256": {
-        "questions": "bf0e746cc46e4737010535747c9498e9a79f35bebf09fe493ac48e760303714d",
+        "questions": "4b1cb3f936cf1c7907518ba333b31302cc281a2d2e2d323b2d551367570dd93a",
         "taxonomy": "13b82f2c1c3797fac4df33f21bb080ddc0b0e2a336ea7a512f4f0c1e291b689a",
-        "meta": "414a729ea970d5ff5e88fe8db3aff2d30b68689c563db861ae44427ca829187b"
+        "meta": "3d0541033ac4b722c13664f88cc7f73020fb94a5ef7ba0c6fcba8fde50baae3b"
       }
     },
     {
@@ -1684,12 +1684,12 @@
       "name_en": "Complex Analysis",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 240,
+      "total": 189,
       "quarantined": 2,
       "by_origin": {
         "official": 6,
         "community": 0,
-        "ai": 234
+        "ai": 183
       },
       "exam_years": [
         2011,
@@ -1711,9 +1711,9 @@
         "meta": "courses/MATH3008/meta.json"
       },
       "sha256": {
-        "questions": "0f286fc98560e241b3574ea9b5ede4b2f8f43b30bf4271f8b44eb9179f486bca",
+        "questions": "df0a6bd478697cd20c5e5798ad3af909ea66cd3b4df9544948fb6d6aeb1d784f",
         "taxonomy": "e03e318d384a7d49316a0e4cc76149bcdf8607e4ecde593f01312b1f42ae3cf8",
-        "meta": "a2a6b20aff79c93dffd6d2a9ba64024db15203455fcb7831b39cd78d6143cb4f"
+        "meta": "cb8067ebf378be426ababb6c7325bff5f5f2eec3db6b02ea9655eba6d39cb4e4"
       }
     },
     {

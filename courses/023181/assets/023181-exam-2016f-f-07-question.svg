@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290"><title>按原图次级同名端重绘</title><rect width="600" height="290" fill="white"/><g stroke="#2a4055" fill="none" stroke-width="2.1">
+<path d="M137 49H229m24 0h88m31 0h181 M137 131H229m24 0h37v70m0 23v27 M137 217H229m24 0h18v-86 M319 49v65m0 12v125 M451 49v65m0 12v125 M520 49v65m0 28v109 M115 251H540"/>
+<path d="M229 38v22l24-11z M253 38v22 M253 120v22l-24-11z M229 120v22 M253 206v22l-24-11z M229 206v22 M306 114h26 m-26 12h26 M439 125h24l-12-15z M439 108l5-4h14l5-4 M325 251v12m-12 0h24"/>
+<rect x="341" y="43" width="31" height="12"/><rect x="514" y="114" width="12" height="28"/><rect x="284" y="200" width="12" height="24"/>
+<circle cx="137" cy="49" r="4"/><circle cx="137" cy="131" r="4"/><circle cx="137" cy="217" r="4"/><circle cx="553" cy="49" r="4"/>
+</g><g fill="#263c51" font-family="sans-serif" font-size="15"><circle cx="319" cy="49" r="3.4"/><circle cx="451" cy="49" r="3.4"/><circle cx="520" cy="49" r="3.4"/><circle cx="270" cy="131" r="3.4"/><circle cx="115" cy="251" r="3.4"/>
+<text x="27" y="53">+9 cos ωt</text><text x="27" y="135">+3 cos ωt</text><text x="27" y="221">−3 cos ωt</text><text x="16" y="253">次级中心抽头</text><text x="226" y="74">D₁</text><text x="228" y="156">D₂</text><text x="229" y="239">D₃</text>
+<text x="311" y="36">A</text><text x="269" y="116">B</text><text x="563" y="54">C</text><text x="339" y="74">500 Ω</text><text x="333" y="117">+</text><text x="333" y="144">470 μF</text><text x="464" y="136">VZ</text><text x="536" y="131">2 kΩ</text><text x="275" y="241">1 kΩ</text>
+</g></svg>
