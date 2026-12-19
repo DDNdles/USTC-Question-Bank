@@ -96,6 +96,12 @@
       "count": 3,
       "rights": "third_party_notes",
       "description": "Le Gall 2006《Intégration, Probabilités et Processus Aléatoires》第二部分：物理页 97、102、113、141、154 逐位对账；3 道独立重述与证明、2 道完整复用；非考题。"
+    },
+    {
+      "id": "analyse4_kortchemski_2026_notes_slice_a",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "Igor Kortchemski 科大中法班 2025–2026 Analyse IV 教师手写讲义；新增 Cours 2 物理 p.7 一处无编号明确留题，不计相邻已写证明。"
     }
   ],
   "known_notes": [
@@ -104,20 +110,21 @@
     "仅独立数学重述、推导与自画相图；不转载原始 PDF、发行方题面或教师答案文本。"
   ],
   "stats": {
-    "total": 69,
+    "total": 70,
     "quarantined": 0,
     "taxonomy_nodes": 3,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 69
+      "ai": 70
     },
     "by_type": {
+      "proof": 1,
       "solve": 69
     },
     "by_difficulty": {
       "1": 0,
-      "2": 15,
+      "2": 16,
       "3": 31,
       "4": 12,
       "5": 11
@@ -135,7 +142,7 @@
     "taxonomy": "courses/001672/taxonomy.json"
   },
   "sha256": {
-    "questions": "810aeb3ffc17642fc79cad6c427ff8959621ad85a45b21015c1e84f992b6ac74",
+    "questions": "94eca20941000f286946bcd110c19669b15a8472808e4b02b870b95057dc18f5",
     "taxonomy": "9e4f7c18df7f42d91c8ea8bd63d59d09ea3e735c05eb12d8c4617e0fcca6e740"
   }
 }

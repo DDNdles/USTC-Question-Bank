@@ -308,3 +308,27 @@ $$S_{j,n}=\sum_{0\le m<n}\mathbf1_{\{T_j\le m<T_{j+1}\}} f(X_m)$$
 ## Le Gall（2006）全书明确练习覆盖汇总
 
 固定 248 页 PDF，教师页和作者发布的同一 SHA-256 只计一份。共 17 处明确待答位置（第一部分 8、第二部分 5、第三部分 4）：4 个新条目、11 处完整复用既有证明、2 处自足随文验证（p.212、242；不新造题行）。这些位置通常没有正式题号，按物理页追溯，未把已完成例题计入。第三部分 p.211 的两个分支是同一位置。
+
+## 2025–2026 Analyse IV 讲义中的五处明确练习（第 2、4、10 讲）
+
+## Kortchemski《分析 IV》教师手写讲义：三份讲义的五处明确留题
+
+[也西固定 001672 索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001672.json)的条目 `cfmath-001672-kortchemski-notes`（索引 Git blob `277e8bf493b41b8292c2e29746d5f2ca4db4d00c`）逐份直链到 [Igor Kortchemski 作者课程页](https://igor-kortchemski.perso.math.cnrs.fr/USTC/)。作者页标为科大中法班 Analyse IV，2025–2026；此处使用的只是三份已结束课程的手写教学讲义，不是试卷。页码均指 PDF 物理页；材料链接可变，下列哈希标识本次核对的实际字节，不作原始文件转载。
+
+| 本片来源 | 实测字节／物理页／SHA-256 | 仅收据此定位的明确任务 |
+| --- | --- | --- |
+| [Cours 2](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/cours2.pdf#page=7) | 15,924,558 B／11 页／`316805b8e3517d2f378b91dc89dab8f2365c4d09c1f820060cacdc48318ed9ba` | 物理 p.7，Borel–Cantelli 小节之前一处无编号留题。 |
+| [Cours 4](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/cours4.pdf#page=1) | 18,671,886 B／9 页／`a562a865944d0a69377f6321e41c1d06829bcec1f9289dc580f2fdc4a1d76158` | 物理 p.1 两处，及 [p.4 强大数律之后一处](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/cours4.pdf#page=4)。 |
+| [Cours 10](https://igor-kortchemski.perso.math.cnrs.fr/USTC/docs/cours10.pdf#page=6) | 20,119,709 B／10 页／`cd16ec649dd3ff084327ef78d024a73b2841080c3b0466513e28c2e7dad72702` | 物理 p.6，常微分方程两个解的拼接，一处无编号留题。 |
+
+**Cours 2，p.7，独立新解。** 在一列随机元素中固定 $p$，有限段从 $p+1$ 开始并在 $k\ge p+1$ 截断。令 $\mathcal C_2$ 为各有限段生成的 $\sigma$-代数的并，令 $\mathcal B_2=\sigma(X_j:j\ge p+1)$。原笔记先给 $\mathcal C_2\subseteq\mathcal B_2$，紧接着明确留练习验证 $\sigma(\mathcal C_2)\supseteq\mathcal B_2$；等号是合并两个包含关系的结论。每个 $X_j$ 的可测逆像在终点为 $j$ 的有限段内，于是 $\sigma(\mathcal C_2)$ 包含 $\mathcal B_2$ 的所有生成元；回向则由 $\mathcal B_2$ 本身是 $\sigma$-代数。这个结论不要求独立性，也不是对不同起点取交的 Kolmogorov 尾 $\sigma$-代数。真主 `be9cf046ac74ea06d5b8b4170fe8bd78f08ab893` 的正常旧 `001672-2022s-final-ex3` 只在给定的乘积概率空间用有限柱事件验证独立性，不证明一般有限段的生成等式；`001672-2023s-review-01` 给独立性定义，也不替代此问。归 `001672-kortchemski26-c02-p07-tail-sigma`。不新增前后已写的独立性结论。
+
+**Cours 4，p.1 第一处，完整复用。** 数列收敛则算术平均同极限。`MATH1008-exam-2020f-m-01` 已证明总权重发散的正权加权情形：固定分界前的误差和除以总权重趋零，后段归一误差至多给定 $\varepsilon$。令所有权重为 $1$ 即是原笔记的 Cesàro 引理。
+
+**Cours 4，p.1 第二处，完整复用。** 取极限为零的情形。原注要求反向：若 $X_n\to0$ 几乎必然，则对任一 $\varepsilon>0$，几乎必然存在（依样本点而变的）$N$ 使 $n\ge N$ 时 $\lvert X_n\rvert\le\varepsilon$。`001702-23s-midterm-03` 的正常旧证已从几乎处处收敛推出每个固定误差的“无限次越界”集合为零测。应用到全概率空间，固定 $k$，令 $B_{k,N}=\bigcup_{n\ge N}\{\lvert X_n\rvert>1/k\}$，则 $\mathbb P(\bigcap_N B_{k,N})=0$。取 $1/k<\varepsilon$，位于这零测集之外的点最终不越过 $1/k$，因此得到所求。没有把依样本点的 $N$ 换成所有样本共用的确定性 $N$。
+
+**Cours 4，p.4，完整复用。** 在所在强大数律的 IID 语境下，若 $X_i$ 非负且 $\mathbb E X_1=+\infty$，原注请用截断证明样本平均几乎必然趋于 $+\infty$。`MATH3007-exam-2019f-f-07` (2) 在具体倒数变量上已经完成完全相同的证明，证出均值无穷以后不再用特定分布。对每个整数 $M\ge1$，截断 $X_i\wedge M$ 仍 IID 且可积；同时在所有整数 $M$ 的概率一事件上，原均值的下极限不小于 $\mathbb E(X_1\wedge M)$。再令 $M$ 递增，单调收敛给下极限为 $+\infty$。不把源中随后另行提及的 $L^1$ 课堂结论计作此题。
+
+**Cours 10，p.6，完整复用。** 笔记先在共同存在区间内用唯一性证明两个解一致，再明确留题验证拼接仍为解。`001672-barilari18-ch01-p16-gluing` 已给完整拼接证明：交叠上相等使并上的函数定义良好；每个时刻有一个完全落在其某段开区间内的邻域，故逐点可微，图仍在方程定义域中且满足同一方程。拼接步骤本身不再使用局部 Lipschitz 条件。共同初值推出交叠一致、后随最大解构造均为写出的上下文，不新增题。
+
+本片仅结以上 **5 个明确留题位置，1 条独立题解、4 个完整旧证专用**。不把其余物理页、其余 Cours、课堂录像、已写例题或期末解答列作本片已覆盖。旧总账中“16 份手写教师讲义”一行原为待核状态；此小片只更新上述明确位置。
