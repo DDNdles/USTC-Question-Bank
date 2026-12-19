@@ -5,27 +5,27 @@
   "name_en": "Mathematical Analysis (B3)",
   "department": "数学科学学院",
   "category": "common",
-  "description": "中国科学技术大学《数学分析(B3)》（课号 MATH1008）结构化题库，收录 2016–2025 年12 套 B3 期中/期末真题（171 题）、2026 小测（4 题）及《数学分析(B)历年真题汇编》13 套试卷（95 题）共 270 题，覆盖 14 个二级知识点，其中 102 题附原卷参考答案（origin=official）、168 题由模型独立求解。",
+  "description": "中国科学技术大学数学分析(B3)试题，按原卷保留期中、期末A/B和第15章小测的独立大题。历史汇编的重复条及原属数学分析(B2)/(II)条目仅保留导航。",
   "stats": {
-    "total": 270,
-    "quarantined": 3,
+    "total": 191,
+    "quarantined": 95,
     "taxonomy_nodes": 24,
     "by_origin": {
-      "official": 102,
+      "official": 51,
       "community": 0,
-      "ai": 168
+      "ai": 140
     },
     "by_type": {
-      "blank": 34,
-      "proof": 145,
-      "solve": 91
+      "blank": 4,
+      "proof": 72,
+      "solve": 115
     },
     "by_difficulty": {
-      "1": 9,
-      "2": 28,
-      "3": 98,
-      "4": 98,
-      "5": 37
+      "1": 2,
+      "2": 6,
+      "3": 72,
+      "4": 78,
+      "5": 33
     },
     "exam_years": [
       2007,
@@ -47,33 +47,34 @@
   "batches": [
     {
       "id": "mb3_paper",
-      "count": 171,
+      "count": 93,
       "rights": "third_party_exam",
-      "description": "2016–2025 年数学分析(B3) 12 套期中/期末真题（171 题）"
+      "description": "数学分析(B3)期中、期末各卷；保留原大题边界、区分A/B和回忆稿。"
     },
     {
       "id": "mb3_solved",
       "count": 95,
       "rights": "third_party_exam",
-      "description": "《数学分析(B)历年真题汇编》13 套试卷及 XeLaTeX 重建解析（95 题）"
+      "description": "《数学分析(B)历年考试真题》早期导入的历史编号，仅指向对应学期、正确课程的可练正本。"
     },
     {
       "id": "mb3_drill",
-      "count": 4,
+      "count": 3,
       "rights": "third_party_exam",
-      "description": "2026 数学分析(B3)第 15 章课堂小测（4 题）"
+      "description": "第15章课堂小测验卷，三道大题，无随卷解答。"
     }
   ],
   "known_notes": [
-    "《数学分析(B)历年真题汇编》（mb3_solved，95 题）收录了 2018B3 期末、2020B3 期中及课程分段改革前的 2007–2020 学年第二学期真题（覆盖多元微积分、重积分、曲线曲面积分与 Fourier 级数等 B3 核心章节），全量 95 道题干已对照原 XeLaTeX PDF 页图逐题重建为标准 LaTeX 并重新核验解答。",
-    "2016 期末 B.4 题已对照 B 卷原扫描件修正为标准 Dirichlet 核形式，2020 期末第 6(2) 题已补齐证明并校验，全库已清零隔离（quarantined=0）。"
+    "初始270个ID逐项核对：171个考试拆条恢复93道大题，4个章节小测拆条恢复3道题，95个汇编旧ID转为导航。2016、2018两年的期末A卷与B卷均独立保留；2016A第7题为二选一，不是两道必答题。",
+    "不同来源的答案按题区分：以同卷所附参考答案或评分标准核对，略解、纯题面、整理稿缺项则独立补解或说明。2020期末为回忆稿，其第一、二大题只有题型，不作为题目；第六题仅按所印距离下界不能推出可微或满射。2024期末第六题第二问未给足一般维数下的光滑性条件，保留原命题与纠错辨析。",
+    "吴天等编《数学分析(B)历年考试真题》2024版的学期、课程与题号逐项比对：B2/II试题在正确课程MATH1007抽练，B3同卷归原卷主记录。2012–13与2015–16第二学期期末确系不同卷，汇编刊有同题仍按两次考试保留。"
   ],
   "files": {
     "questions": "courses/MATH1008/questions.jsonl",
     "taxonomy": "courses/MATH1008/taxonomy.json"
   },
   "sha256": {
-    "questions": "f87989be38afdd084107b011b1f91933b4424f07035c116eac7a173e5116464b",
+    "questions": "2fedc209c954e74e0ff9b51496dfdba400d54fb623b78c1e91f7b9bbdb99e70a",
     "taxonomy": "424f36e7a67e502a3290d925259e6047ab7758b124c7c0b5f3d1c30ef41a6130"
   }
 }

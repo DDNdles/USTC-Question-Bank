@@ -86,11 +86,7 @@ class TestBatch6Audit(unittest.TestCase):
                 "CS1003L-quiz-2024-s4-18": "CS1003L-drill-l1222-09",
                 "CS1003L-quiz-2024-s4-28": "CS1003L-drill-l1222-10",
             },
-            "MATH1008": {
-                "MATH1008-col-2020-b3-m-05": "MATH1008-exam-2020f-m-08",
-                "MATH1008-col-2020-b3-m-06": "MATH1008-exam-2020f-m-09",
-                "MATH1008-col-2015-f-01": "MATH1008-col-2012-f-01",
-            },
+
         }
         for cid, dup_map in checks.items():
             rows = load_course(cid)
@@ -104,6 +100,21 @@ class TestBatch6Audit(unittest.TestCase):
         cs1003l = load_course("CS1003L")
         self.assertFalse(cs1003l["CS1003L-quiz-2024-s3-28"]["quality"]["quarantined"])
         self.assertFalse(cs1003l["CS1003L-quiz-2024-s4-30"]["quality"]["quarantined"])
+
+    def test_analysis_archival_links_follow_the_source_exam(self):
+        b3 = load_course("MATH1008")
+        b2 = load_course("MATH1007")
+        for source, target, home in (
+            ("MATH1008-col-2020-b3-m-05", "MATH1008-exam-2020f-m-08", b3),
+            ("MATH1008-col-2020-b3-m-06", "MATH1008-exam-2020f-m-09", b3),
+            ("MATH1008-col-2012-f-01", "MATH1007-comp-2013s-f-01", b2),
+            ("MATH1008-col-2015-f-01", "MATH1007-comp-2016s-f-01", b2),
+        ):
+            self.assertTrue(b3[source]["quality"]["quarantined"])
+            self.assertEqual(b3[source]["quality"]["overlap_hint"], target)
+            self.assertFalse(home[target]["quality"]["quarantined"])
+        self.assertNotEqual(b2["MATH1007-comp-2013s-f-01"]["source"]["term"],
+                            b2["MATH1007-comp-2016s-f-01"]["source"]["term"])
 
     def test_text_solvable_missing_fig_mentions_stay_active(self):
         for cid, qids in {

@@ -102,3 +102,24 @@ class SemiconductorChapterTest(unittest.TestCase):
         self.assertIn("(4,12,8)", mos["answer"]["md"])
         gate, drain, source, threshold = 12, 8, 4, 6
         self.assertTrue(0 < gate-source-threshold <= drain-source)
+
+
+class BasicAmplifierChapterTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        records = [json.loads(s) for s in (COURSE / "questions.jsonl").read_text(encoding="utf8").splitlines()]
+        cls.q = {k["id"]: k for k in records}
+
+    def test_p_channel_follower_and_actual_q_points(self):
+        self.assertIn("P沟道增强MOS共漏", self.q["023181-tb-ex-2.3.3"]["answer"]["md"])
+        self.assertGreaterEqual(9-1, 9-0-2)
+        self.assertIn("4.584", self.q["023181-tb-ex-2.3.6"]["answer"]["md"])
+        self.assertIn("75 kΩ", self.q["023181-tb-hw-2.20"]["answer"]["md"])
+        self.assertEqual(15*75/(150+75), 5)
+
+    def test_wrong_circuit_not_used_as_prompt(self):
+        for i in (2,3):
+            q = self.q[f"023181-tb-hw-2.{i}"]
+            self.assertFalse(q["stem"]["figures"])
+            self.assertTrue(q["quality"]["quarantined"])
+            self.assertIn("P2.2", q["quality"]["quarantine_reason"])

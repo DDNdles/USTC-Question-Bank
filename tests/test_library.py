@@ -388,13 +388,13 @@ class TestQuestionBank(unittest.TestCase):
                 self.assertTrue(pathlib.Path(phys.resolve_asset(fg.path)).is_file())
 
         for code_check, exp_all, exp_clean in [
-            ("PHYS1002A", 54, 54),
+            ("PHYS1002A", 60, 60),
             ("PHYS1004A", 58, 56),
             ("210070", 17, 17),
             ("STAT2002", 1, 1),
             ("PHYS1003A", 21, 21),
             ("210050", 341, 341),
-            ("023181", 319, 316),
+            ("023181", 317, 314),
             ("EE2003", 20, 20),
             ("PHYS1001B", 145, 145),
             ("PHYS1002B", 35, 35),

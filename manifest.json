@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 154,
-    "questions": 35281,
-    "quarantined": 2069,
+    "questions": 35235,
+    "quarantined": 2168,
     "by_origin": {
-      "official": 13366,
-      "community": 3785,
-      "ai": 18130
+      "official": 13145,
+      "community": 3772,
+      "ai": 18318
     }
   },
   "courses": [
@@ -109,14 +109,19 @@
       "name_en": "Mathematical Analysis (B2)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 569,
+      "total": 602,
       "quarantined": 0,
       "by_origin": {
         "official": 129,
         "community": 421,
-        "ai": 19
+        "ai": 52
       },
       "exam_years": [
+        2008,
+        2013,
+        2014,
+        2016,
+        2017,
         2018,
         2019,
         2020,
@@ -133,9 +138,9 @@
         "meta": "courses/MATH1007/meta.json"
       },
       "sha256": {
-        "questions": "93a7ae745473a35526209c1dd72384c9d93284e35f128d16acf40f131c23dc54",
+        "questions": "5a93c1acc92a1c12af016a8ed21e330531813fffa824536049bea7e4bff31b94",
         "taxonomy": "17e6e0b970f3788c9ebc20d68df92f245bbf49ab9581805e270a4e137cfadb32",
-        "meta": "a2d93e317deb6d12fa4ad5bd967418e269ae0a12f313393f267cb104e5eb91b8"
+        "meta": "137470aa862570d776124543f11dc4f1e84ff15b9f46f29cb1b1102c53893f02"
       }
     },
     {
@@ -258,11 +263,11 @@
       "department": "物理学院",
       "category": "common",
       "total": 355,
-      "quarantined": 32,
+      "quarantined": 37,
       "by_origin": {
-        "official": 133,
-        "community": 13,
-        "ai": 209
+        "official": 0,
+        "community": 0,
+        "ai": 355
       },
       "exam_years": [
         2004,
@@ -283,9 +288,9 @@
         "meta": "courses/PHYS1002A/meta.json"
       },
       "sha256": {
-        "questions": "e5d0e1950ce54156be98184584bb5f0a10057d495c09dcec2e5b1834c72664e5",
+        "questions": "647ec9e20c226288c3acffaf3722cf486142f1e8723d77f548bc4d7e7445a50b",
         "taxonomy": "ca7a25046ae104c333b10a82b6d4e55e409ce1330f0cbcd318dfc7d6d282fbbe",
-        "meta": "86e8ebe4ffcc323c1fdf072a4088991cc122b6384564516032c3e27d6b26ced9"
+        "meta": "2aed9490eff8cdbd2c6309b0d38143f13064c34082ddcfe365187cf5f558a951"
       }
     },
     {
@@ -474,11 +479,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 407,
-      "quarantined": 4,
+      "quarantined": 6,
       "by_origin": {
-        "official": 321,
+        "official": 284,
         "community": 0,
-        "ai": 86
+        "ai": 123
       },
       "exam_years": [
         2014,
@@ -491,9 +496,9 @@
         "meta": "courses/023181/meta.json"
       },
       "sha256": {
-        "questions": "fbcabc91bf7c54204f482eeaf4b4508e0e079767a9cb7eadd6f6b33b9074f5f5",
+        "questions": "dde1aa288fd1964dffde48eff40d1e77a8cf719ff2b91970e5655a6184617d1c",
         "taxonomy": "13b82f2c1c3797fac4df33f21bb080ddc0b0e2a336ea7a512f4f0c1e291b689a",
-        "meta": "39a5eedf8134ce3951085ff9ce2546d66e94d5cfc365356a2e5619811fce2460"
+        "meta": "bd4a9129d8459bd0ce3d3ffe72b051bb4bed405b07c8f7b75f32594ecbafc84a"
       }
     },
     {
@@ -1157,12 +1162,12 @@
       "name_en": "Mathematical Analysis (B3)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 270,
-      "quarantined": 3,
+      "total": 191,
+      "quarantined": 95,
       "by_origin": {
-        "official": 102,
+        "official": 51,
         "community": 0,
-        "ai": 168
+        "ai": 140
       },
       "exam_years": [
         2007,
@@ -1186,9 +1191,9 @@
         "meta": "courses/MATH1008/meta.json"
       },
       "sha256": {
-        "questions": "f87989be38afdd084107b011b1f91933b4424f07035c116eac7a173e5116464b",
+        "questions": "2fedc209c954e74e0ff9b51496dfdba400d54fb623b78c1e91f7b9bbdb99e70a",
         "taxonomy": "424f36e7a67e502a3290d925259e6047ab7758b124c7c0b5f3d1c30ef41a6130",
-        "meta": "89a4a3c2246ecb6a349651318bca1ff4c63df3b397922108377599c0f833ae4b"
+        "meta": "84a3eb67cf49565b44f0bef2e065b4599e5153707ffdf036f08d1da13c763e6e"
       }
     },
     {
