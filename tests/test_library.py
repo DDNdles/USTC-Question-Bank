@@ -179,7 +179,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_emb = self.bank.get("PHYS1004B-exam-2021s-m-01")
         self.assertEqual(q_emb.course_code, "PHYS1004B")
-        self.assertEqual(q_emb.answer_origin, "official")
+        self.assertEqual(q_emb.answer_origin, "ai")  # asymmetric media require an extra far-field condition
         self.assertEqual(len(q_emb.stem_figures), 1)
         self.assertEqual(len(q_emb.solution_figures), 1)
 
@@ -396,7 +396,7 @@ class TestQuestionBank(unittest.TestCase):
             ("PHYS1002B", 30, 30),
             ("PHYS1004H", 10, 10),
             ("PHYS1004C", 80, 80),
-            ("PHYS1004B", 61, 61),
+            ("PHYS1004B", 46, 44),  # grouped originals; two historical pointers retain distinct figures,
             ("PHYS1001H", 14, 14),
             ("019161", 4, 4),
             ("019165", 5, 5),

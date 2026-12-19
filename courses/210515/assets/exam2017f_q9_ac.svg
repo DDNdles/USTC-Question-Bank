@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="250" viewBox="0 0 450 250">
+<title>第九题交流小信号等效电路</title><desc>栅节点 G 和漏节点 D 之间为 C1。R1 和晶体从 G 分别接交流地；L、C2 与受控电流源从 D 分别接交流地。源极在旁路近似下为交流地，受控电流由漏到源。</desc>
+<rect width="450" height="250" fill="white"/>
+<g stroke="#192c39" stroke-width="2.4" fill="none" stroke-linejoin="round">
+<path d="M70 70H214 M236 70H389 M214 56V84 M236 56V84 M70 70V116 M70 149V213 M137 70V119m0 32v62 M306 70v43m0 33v67 M347 70v47m0 28v68 M389 70v48m0 36v59 M54 213H408 M210 213v12m-13 0h26m-18 6h16m-12 6h8"/>
+<path d="M132 119v32m10-32v32 M149 126v18h-24v-18z M306 113c15-2 15 13 0 12c15-1 15 12 0 11c15 0 15 10 0 10 M333 117h28m-28 28h28 M389 118l18 18l-18 18l-18-18z M389 125v20m-5-6 5 6 5-6"/>
+<rect x="62" y="116" width="16" height="33"/>
+</g>
+<g fill="#192c39"><circle cx="70" cy="70" r="4"/><circle cx="137" cy="70" r="4"/><circle cx="306" cy="70" r="4"/><circle cx="347" cy="70" r="4"/><circle cx="389" cy="70" r="4"/><circle cx="70" cy="213" r="3.5"/><circle cx="137" cy="213" r="3.5"/><circle cx="306" cy="213" r="3.5"/><circle cx="347" cy="213" r="3.5"/><circle cx="389" cy="213" r="3.5"/></g>
+<g fill="#192c39" font-family="sans-serif" font-size="16"><text x="62" y="53">G</text><text x="380" y="53">D</text><text x="216" y="46">C₁</text><text x="34" y="138">R₁</text><text x="158" y="141">Zq</text><text x="278" y="136">L</text><text x="330" y="172">C₂</text><text x="400" y="181">gₘvgs</text><text x="224" y="229">S</text></g>
+</svg>

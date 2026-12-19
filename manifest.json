@@ -13,11 +13,11 @@
   "stats": {
     "courses": 154,
     "questions": 35631,
-    "quarantined": 1779,
+    "quarantined": 1848,
     "by_origin": {
-      "official": 14156,
+      "official": 14066,
       "community": 3827,
-      "ai": 17648
+      "ai": 17738
     }
   },
   "courses": [
@@ -112,9 +112,9 @@
       "total": 569,
       "quarantined": 0,
       "by_origin": {
-        "official": 131,
+        "official": 129,
         "community": 438,
-        "ai": 0
+        "ai": 2
       },
       "exam_years": [
         2018,
@@ -133,9 +133,9 @@
         "meta": "courses/MATH1007/meta.json"
       },
       "sha256": {
-        "questions": "81799adb01324382c79681da3985cc7e58ab75e2ac97bad9bb4e8cb1351d3e5f",
+        "questions": "438a0efde162788c2e8283a2051ec1253d0109e137c71ba41b7b917f6f4584c7",
         "taxonomy": "17e6e0b970f3788c9ebc20d68df92f245bbf49ab9581805e270a4e137cfadb32",
-        "meta": "72dbb32980861085f4b8579c907ff40ec8afe48dd8d8d081ba4747c232354807"
+        "meta": "07763ac1dcfd4b0f7917e5ea2d352f4bd063c39ea4894da29ff17cdf2f98b62c"
       }
     },
     {
@@ -843,11 +843,11 @@
       "department": "物理学院",
       "category": "common",
       "total": 147,
-      "quarantined": 0,
+      "quarantined": 69,
       "by_origin": {
-        "official": 92,
+        "official": 4,
         "community": 0,
-        "ai": 55
+        "ai": 143
       },
       "exam_years": [
         2020,
@@ -859,9 +859,9 @@
         "meta": "courses/PHYS1004B/meta.json"
       },
       "sha256": {
-        "questions": "9d6dc65ab22fbe4ba8e5dd6359bfc26a56b1a4439181f064dea0a3b6a23593a1",
+        "questions": "ee2390a715f5435980afe8c75fdfceeb854d7e4144ee18373d5369c561508b19",
         "taxonomy": "3128dce431cbb28e9aadf20665a863b662aaab9d9056a133ea3269e1aed50621",
-        "meta": "acfb4116e8c67f60949e20118b2c5c80961521a9b731f404f24b0680ff0fa597"
+        "meta": "c03a36a20f6ca8b872f4d73b3e04bee098fd7077f7613f0fa784215499c512c7"
       }
     },
     {
@@ -3370,9 +3370,9 @@
         "meta": "courses/210515/meta.json"
       },
       "sha256": {
-        "questions": "07fa338837052e988bf5bc80f5fad0ccb843034786b3bc694153c4f2cf8c2285",
+        "questions": "cebed953d73f70f63c30d2bd7732e05056ae5907515ccadfa3f81c5025656742",
         "taxonomy": "e2c03660a83afc3065bfe1b2efc80bfb461ec947c5e36da02520995399b7c8bf",
-        "meta": "3a7fb003de0d40d7a3280a48e1fbf99b2984c512f8c44a86a83755cd7fb51fd2"
+        "meta": "4026840765d6671b9dfb77fa2a14d8a08b7afc35ee072e82860f3ab77455540c"
       }
     },
     {
