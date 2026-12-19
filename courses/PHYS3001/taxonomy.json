@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "PHYS3001",
+  "nodes": [
+    {
+      "id": "cphys3001.laser-basics",
+      "parent_id": null,
+      "level": 1,
+      "name": "激光基本概念与产生条件",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys3001.gain-broadening",
+      "parent_id": null,
+      "level": 1,
+      "name": "增益介质与谱线加宽",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys3001.gain-measurement",
+      "parent_id": null,
+      "level": 1,
+      "name": "小信号增益与反转粒子数测量",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys3001.cavity-modes",
+      "parent_id": null,
+      "level": 1,
+      "name": "光学谐振腔模式与光束参数",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys3001.ray-optics",
+      "parent_id": null,
+      "level": 1,
+      "name": "光学传输矩阵与高斯光束",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys3001.q-switching",
+      "parent_id": null,
+      "level": 1,
+      "name": "调 Q 与脉冲激光技术",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys3001.mode-locking",
+      "parent_id": null,
+      "level": 1,
+      "name": "锁模与超短脉冲技术",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys3001.laser-amplifier",
+      "parent_id": null,
+      "level": 1,
+      "name": "激光放大器与光束整形",
+      "chapter_ref": null
+    }
+  ]
+}

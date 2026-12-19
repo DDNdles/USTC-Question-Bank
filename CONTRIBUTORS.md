@@ -844,6 +844,7 @@
 | verifier-MATH2502-6 | AI 补题代理（verifier-MATH2502-6） | 独立复核 | MATH2502 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MATH3015-1 | AI 补题代理（verifier-MATH3015-1） | 独立复核 | MATH3015 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MATH3015-2 | AI 补题代理（verifier-MATH3015-2） | 独立复核 | MATH3015 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-MATH3015-3 | AI 补题代理（verifier-MATH3015-3） | 独立复核 | MATH3015 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MATH4004-1 | AI 补题代理（verifier-MATH4004-1） | 独立复核 | MATH4004 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-MATH4004-2 | AI 补题代理（verifier-MATH4004-2） | 独立复核 | MATH4004 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-ME2006-1 | AI 补题代理（verifier-ME2006-1） | 独立复核 | ME2006 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
@@ -857,6 +858,7 @@
 | verifier-ME2015-3 | AI 补题代理（verifier-ME2015-3） | 独立复核 | ME2015 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-ME2501-1 | AI 补题代理（verifier-ME2501-1） | 独立复核 | ME2501 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-ME2501-2 | AI 补题代理（verifier-ME2501-2） | 独立复核 | ME2501 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-ME2501-3 | AI 补题代理（verifier-ME2501-3） | 独立复核 | ME2501 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-ME3008-1 | AI 补题代理（verifier-ME3008-1） | 独立复核 | ME3008 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-ME4011-1 | AI 补题代理（verifier-ME4011-1） | 独立复核 | ME4011 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-ME4011-2 | AI 补题代理（verifier-ME4011-2） | 独立复核 | ME4011 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |

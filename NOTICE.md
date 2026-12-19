@@ -908,6 +908,7 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 | `PHYS1006` 大学物理I | `xhs2-study` | third_party_exam | USTC 评课社区原帖附件 PHYS1006.zip 中的 2024 秋季课堂小测（含助教参考解答，4 题，rights=third_party_exam）与第一次课堂作业及助教作业解答（3 题，rights=third_party_community）；版权归原作者，见 NOTICE.md。 |
 | `PHYS1007` 大学物理II | `xhs2-study` | third_party_notes | USTC 评课社区《大学物理II（涂涛）》课程页面 https://icourse.club/course/21417/#review-105265 附件《物理笔记.pdf》（https://icourse.club/uploads/files/6ee7a8de4581fbf06bed91942181641dd5a74067.pdf，12 页扫描手写笔记）。本批选录其中题面完整的 4 道例题；其余残题与纯知识点页在 ledger 中逐条登记排除。 |
 | `PHYS1008A` 大学物理-基础实验A | `xhs2-study` | third_party_notes | feixu 学习资料分享站公开分享目录 https://share.feixu.site/ 下《大学物理·基础实验讲义与指导.zip》中课程实验讲义（1、12、19、22 号实验）的思考题/实验设问共 5 题；原讲义未附答案，5 题均独立作答。同源同题的另外 53 题已由 PHYS1008B 收录，本课去重不录并在 ledger rejected_items 逐条登记 duplicate。 |
+| `PHYS3001` 激光原理与技术 | `xhs2-study` | third_party_community | USTC 评课社区原帖 https://icourse.club/course/21025/#review-39139 附件 Laser.pdf（42 页课程笔记与题目整理，2021-12-15 题目集 Set Zero）；录入题目集第 1–5、7–13、15–21 题及其学生整理解答（含第 7、18 题解答配图），第 6、14、22 项为知识点提纲、第 23–42 项为无解答页的 S1/S2 索引条目，均未录入。 |
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

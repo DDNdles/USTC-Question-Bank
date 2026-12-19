@@ -11,12 +11,12 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 274,
-    "questions": 40057,
+    "courses": 275,
+    "questions": 40076,
     "quarantined": 2859,
     "by_origin": {
       "official": 12227,
-      "community": 6418,
+      "community": 6437,
       "ai": 21412
     }
   },
@@ -7930,6 +7930,33 @@
         "questions": "29a1c9e523394b392b01aa5a36ed3e716c56c2cc6b45efc568791eae9e4a00b2",
         "taxonomy": "2bbce7c63ae767989c125bbe44d8b6eadee90b4ce962c1a5aa0dbf2f80c22507",
         "meta": "889aa0b57242f45c0f07cd4022de25059ab433dbaaf4256ae6abbb73fdd329b3"
+      }
+    },
+    {
+      "code": "PHYS3001",
+      "name": "激光原理与技术",
+      "name_en": "Laser Principle and Technology",
+      "department": "光学与光学工程系",
+      "category": "professional",
+      "total": 19,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 19,
+        "ai": 0
+      },
+      "exam_years": [
+        2021
+      ],
+      "paths": {
+        "questions": "courses/PHYS3001/questions.jsonl",
+        "taxonomy": "courses/PHYS3001/taxonomy.json",
+        "meta": "courses/PHYS3001/meta.json"
+      },
+      "sha256": {
+        "questions": "43c848a408197fe7c73dacb8f3a0bfbd057684bbeb0ec5d89f415c1904f5c569",
+        "taxonomy": "84982f6216b41c91901308ddd3775a8cf2fb55d60ba93d702d7640688eecc0a2",
+        "meta": "4160c078af5450c2585ed5c104812bf6cc39205c379761fb85572a149e1da5be"
       }
     }
   ]
