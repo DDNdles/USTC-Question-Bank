@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 157,
-    "questions": 35370,
+    "questions": 35372,
     "quarantined": 3344,
     "by_origin": {
       "official": 11436,
       "community": 3736,
-      "ai": 20198
+      "ai": 20200
     }
   },
   "courses": [
@@ -4738,14 +4738,15 @@
       "name_en": "Fundamentals of Algebra",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 4,
+      "total": 6,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 4
+        "ai": 6
       },
       "exam_years": [
+        2023,
         2024
       ],
       "paths": {
@@ -4754,9 +4755,9 @@
         "meta": "courses/001356/meta.json"
       },
       "sha256": {
-        "questions": "feb80fde5b4a3c1ad74332648de03b37cc5b3ac01fd0337e60230f0e71e7b081",
+        "questions": "968e0ec8a15a457b9232280bdcd1e09d7697a2bbbf5fa046de9fe80bd76d07c3",
         "taxonomy": "72f1f5586e4288afa5f52bbe00299229695641844042ceaa53a91485c8709830",
-        "meta": "4e99aedf6e60023657577ebad5ba79fcaad3f5a348fe483761e2c97eec042167"
+        "meta": "db7bc1150fa177d0335f171d83c60b18b1cd735b0f83bb8c86b74c58cc18c64a"
       }
     },
     {
