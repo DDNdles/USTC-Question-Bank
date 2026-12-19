@@ -1,1 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "210503",
+  "name": "数据结构与数据库",
+  "name_en": "Data Structures and Database",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "本批收录《数据结构与数据库》课程书架资源中的数据结构部分（选择填空、表达式树、堆调整、二叉排序树、图搜索与最小生成树、算法设计）与数据库部分（数据库系统基础、关系代数、SQL、函数依赖与 3NF 分解）完整可作答题目，共 29 题。原卷未附答案，解答由独立推导与核验得到。",
+  "stats": {
+    "total": 29,
+    "quarantined": 0,
+    "taxonomy_nodes": 12,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 29
+    },
+    "by_type": {
+      "blank": 4,
       "single": 18,
+      "solve": 7
+    },
+    "by_difficulty": {
+      "1": 18,
+      "2": 5,
+      "3": 6,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 29,
+      "rights": "third_party_exam",
+      "description": "也西书架收录的 li-qi-lin/USTC-Course-Materials-Sharing 仓库《数据结构与数据库 数据结构/数据库部分试卷》（test.pdf，无年份与期中/期末标识，原卷无答案）；解答与解析为独立推导。"
+    }
+  ],
+  "known_notes": [
+    "xhs2-exams：卷面无年份与期中/期末标识，学号/课程等信息按原卷录入；原卷未附答案，answer.origin 均为 ai（独立推导并核验）。",
+    "xhs2-exams 第4题二叉排序树骨架图与第5题无向带权网图按原卷矢量图重绘为 SVG 配图（assets/bst_skeleton.svg、assets/graph_aow.svg），图形结构与权值已对照原卷逐项核对。",
+    "xhs2-exams 第14题堆筛选与第15题二叉排序树按中序填入的结果已用独立计算复核。",
+    "资源1 课程网站压缩包内试卷、作业、课件等经复核均无新增可录题（《数据结构》复习模拟试卷（一）与 courses/210070 同题已按 duplicate 登记；其余扫描试卷/答案页/作业/课件已在 ledger rejected_items 中按题项逐条登记），未将原件入库。"
+  ],
+  "files": {
+    "questions": "courses/210503/questions.jsonl",
+    "taxonomy": "courses/210503/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "0c813c2d237823fa3abdc903b61710ccd85de89a5b1b75dd4b9f29f7c6b1187d",
+    "taxonomy": "82ce8a15ec92aadcc564cc2e7dad2150c5f60f3399bfe4a5f7967250b557922e"
+  }
+}

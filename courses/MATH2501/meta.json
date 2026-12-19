@@ -1,1 +1,58 @@
+{
+  "schema_version": "1.0",
+  "code": "MATH2501",
+  "name": "复变函数(化学)",
+  "name_en": "Complex Analysis (Chemistry)",
+  "department": "化学物理系",
+  "category": "professional",
+  "description": "本批收录《复变函数（化学）》2024 年 12 月 27 日期末试题（整理版，USTC 评课社区原帖匿名附件）中 21 道完整可作答题目，覆盖复数与初等复函数、解析函数与柯西-黎曼方程、最大模原理、泰勒/洛朗展开、留数围道积分、Jordan 引理、Weierstrass 分解及 Laplace 变换等内容；原卷无官方答案，全部解析由 AI 独立推导。",
+  "stats": {
+    "total": 21,
+    "quarantined": 0,
+    "taxonomy_nodes": 11,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 21
+    },
+    "by_type": {
+      "proof": 1,
       "single": 13,
+      "solve": 7
+    },
+    "by_difficulty": {
+      "1": 6,
+      "2": 8,
+      "3": 3,
+      "4": 3,
+      "5": 1
+    },
+    "exam_years": [
+      2024
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 21,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区《复变函数（化学）》课程页 2024 年 12 月 27 日期末试题（整理版，回忆整理版）原帖匿名附件；原卷无官方答案，解析由 AI 独立推导。"
+    }
+  ],
+  "known_notes": [
+    "资源 r0《复变函数（化学）2024 年试题（整理版）》为 4 页 PDF，含文字层；题目取自文字层并逐页对照渲染图核对公式。",
+    "原卷为回忆整理版（页首页注「泠*」「12月27日, 2024年」），无官方答案与解析，全部 21 题答案均为 AI 独立推导（answer.origin=ai）。",
+    "原卷一、判断题第 1 题原文「复数在点或无穷远处等价于模等于0或者无穷」疑漏关键点，题面不完整，未录入（rejected_items: incomplete_question）。",
+    "二、Jordan 引理证明题原陈述缺少 f(z)→0 条件且未限制 λ 符号，已在题面与解析中说明原陈述不成立并给出修正条件下的证明。",
+    "部分判断题存在表述歧义（第 10 题未写明解析、第 13 题「单值曲线」术语、第 8 题实值/复值），解析中按字面作答并说明补充解析等条件后的结论。",
+    "六、Laplace 变换一题的特征方程 P(s) 为四次方程，最终解以 P(s)=0 的根表示；若出现重根需按高阶极点留数处理。"
+  ],
+  "files": {
+    "questions": "courses/MATH2501/questions.jsonl",
+    "taxonomy": "courses/MATH2501/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "c427bab37f3b30caf93de043bd6226528e251cd9b843b1c843bbf388cd37ab82",
+    "taxonomy": "cfb7b6272aecf39d547a066e970e1703720d2b54374006c1a0330a0f75015395"
+  }
+}
