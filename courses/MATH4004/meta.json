@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "MATH4004",
+  "name": "现代概率方法导论",
+  "name_en": "An Introduction to Modern Probabilistic Methods",
+  "department": "概率统计系",
+  "category": "professional",
+  "description": "本课程围绕 Stein 方法、高斯测度空间上的不等式与测度集中不等式展开，主要内容包括 Stein 方程与解的估计、Berry–Esseen 估计、Feller–Lévy 条件、高斯测度上的对数 Sobolev 不等式、Poincaré 与 Beckner 不等式、Ornstein–Uhlenbeck 半群的超压缩性、矩与矩母函数方法、亚高斯分布及其性质、方差分解与 Efron–Stein 不等式、熵与 Han 不等式、熵的次可加性、Herbst 方法与高斯测度的集中性。本题库仅收录评课社区原帖附件 Concentration_inequalities-1.pdf（实际为 Boucheron、Lugosi、Massart 著《Concentration Inequalities: A Nonasymptotic Theory of Independence》，牛津大学出版社 2013，无开放许可）中独立重述并独立求解的部分教材习题：第 2 章 14 题、第 3 章 6 题，共 20 题；未提交原始 PDF 或整页复制。",
+  "stats": {
+    "total": 20,
+    "quarantined": 0,
+    "taxonomy_nodes": 6,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 20
+    },
+    "by_type": {
+      "proof": 19,
+      "solve": 1
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 8,
+      "3": 11,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 20,
+      "rights": "third_party_textbook",
+      "description": "评课社区原帖附件中的教材习题，版权归原作者与出版社所有；按仓库规范仅独立重述题意并给出独立推导解答。"
+    }
+  ],
+  "known_notes": [
+    "课程名片据中科大官方课程目录 API：MATH4004 现代概率方法导论（An Introduction to Modern Probabilistic Methods），概率统计系，本科计划内课程（API 的 courseCategory 仅返回“本科计划内课程”，courseClassify 为空），2026 年春季学期。",
+    "资源标题为“集中不等式讲义（第 1 部分）”，但实际附件 Concentration_inequalities-1.pdf 是 492 页教材《Concentration Inequalities: A Nonasymptotic Theory of Independence》（Boucheron, Lugosi, Massart, Oxford University Press 2013）全文，版权页声明 All rights reserved；按仓库规范不提交原始 PDF，仅以中文独立重述题意并独立推导解答。",
+    "收录范围为第 2 章习题 2.1–2.4、2.6–2.12、2.14、2.16、2.22 与第 3 章习题 3.1、3.2、3.5、3.11、3.19、3.24，共 20 题；其余习题与全书正文因体量大未逐题转写，已在 ledger rejected_items 逐条登记。",
+    "第 2 章习题 2.5 原文断言 min_q E[Y^q]t^{-q} <= inf_{λ>0} E e^{λ(Y-t)} 不成立（例如确定性 Y=2,t=1 时左端为 2、右端为 1），故未录入，登记为 incomplete_question。",
+    "题面依据 PDF 文字层提取并对照渲染页图核对；答案为独立推导（answer.origin=ai），高斯 Poincaré 不等式作为标准工具引用。"
+  ],
+  "files": {
+    "questions": "courses/MATH4004/questions.jsonl",
+    "taxonomy": "courses/MATH4004/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "aeacdb917d91d4c74ee0f8448c0fad880b8eff47e0a7c1fee7ba8eb3dee8c3d7",
+    "taxonomy": "ff819cfa57faef421d9292329004a819dcd9493fbbb6874c4cd0eee902b21f91"
+  }
+}

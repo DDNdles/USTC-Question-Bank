@@ -904,6 +904,7 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 | `CS2502B` 数据结构B | `xhs2-study` | third_party_textbook | 教师课程网站 http://staff.ustc.edu.cn/~ypb/ 公开的《数据结构》习题集 hw_ds_v2.pdf 与数据结构B分章习题 n_hwchap2~9.pdf；页面未声明再分发许可，仅作结构化转录与独立解析。 |
 | `GEOP4010` 空间环境与航天工程 | `xhs2-study` | third_party_exam | USTC 评课社区课程 22019 原帖 review-63420（2022 秋）的 2022 秋季学期期末回忆版考题 7 题（第 1、4、5、6、7、8、9 题，answer.origin=ai）与共享课件中的思考题 3 题（CIR 周期性、SEP 经度分布、极光观测建议；极光题答案要点取自课件，answer.origin=community，其余 ai）；回忆版考题与课件版权归原作者/评课社区用户，见 NOTICE.md。 |
 | `ME3008` 机械设计基础II | `xhs2-study` | third_party_notes | USTC 评课社区课程页 https://icourse.club/course/23694/#review-85066 原帖附件《精密机械设计1笔记.pdf》（68 页手写课堂笔记，2023 秋，非出版教材），取第 49 页「证明」第 1、2 题；题面与手写解答对照页面渲染图转写，解答由模型独立整理核验。 |
+| `MATH4004` 现代概率方法导论 | `xhs2-study` | third_party_textbook | 评课社区原帖附件中的教材习题，版权归原作者与出版社所有；按仓库规范仅独立重述题意并给出独立推导解答。 |
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

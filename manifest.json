@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 270,
-    "questions": 40021,
+    "courses": 271,
+    "questions": 40041,
     "quarantined": 2859,
     "by_origin": {
       "official": 12227,
       "community": 6408,
-      "ai": 21386
+      "ai": 21406
     }
   },
   "courses": [
@@ -7828,6 +7828,31 @@
         "questions": "df786177f68d7ad879bb083c6e9783a1d5f6037f1ab3ab6c30b505aa94f731f2",
         "taxonomy": "231abb461fe073daad442db672c61d684b973ac83368fcbca9658884818f92c5",
         "meta": "c7a057850757f5928318e5a4f6f3f53d5194fa90f4741d6050c755b006f52a3e"
+      }
+    },
+    {
+      "code": "MATH4004",
+      "name": "现代概率方法导论",
+      "name_en": "An Introduction to Modern Probabilistic Methods",
+      "department": "概率统计系",
+      "category": "professional",
+      "total": 20,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 20
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/MATH4004/questions.jsonl",
+        "taxonomy": "courses/MATH4004/taxonomy.json",
+        "meta": "courses/MATH4004/meta.json"
+      },
+      "sha256": {
+        "questions": "aeacdb917d91d4c74ee0f8448c0fad880b8eff47e0a7c1fee7ba8eb3dee8c3d7",
+        "taxonomy": "ff819cfa57faef421d9292329004a819dcd9493fbbb6874c4cd0eee902b21f91",
+        "meta": "28c0983687d5b45e541219fd71acac7e780a4007fcc1028caf29c230b3b42557"
       }
     }
   ]
