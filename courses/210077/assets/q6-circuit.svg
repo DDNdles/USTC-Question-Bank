@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="330" viewBox="0 0 560 330">
+  <rect width="560" height="330" fill="#ffffff"/>
+  <!-- ground rail -->
+  <line x1="40" y1="250" x2="405" y2="250" stroke="#000000" stroke-width="1.5"/>
+  <line x1="200" y1="250" x2="200" y2="266" stroke="#000000" stroke-width="1.5"/>
+  <line x1="186" y1="266" x2="214" y2="266" stroke="#000000" stroke-width="1.5"/>
+  <line x1="191" y1="272" x2="209" y2="272" stroke="#000000" stroke-width="1.5"/>
+  <line x1="196" y1="278" x2="204" y2="278" stroke="#000000" stroke-width="1.5"/>
+  <!-- input current source i_RF -->
+  <circle cx="55" cy="145" r="16" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <line x1="55" y1="155" x2="55" y2="135" stroke="#000000" stroke-width="1.5"/>
+  <polygon points="55,128 50,138 60,138" fill="#000000"/>
+  <line x1="55" y1="85" x2="55" y2="129" stroke="#000000" stroke-width="1.5"/>
+  <line x1="55" y1="161" x2="55" y2="250" stroke="#000000" stroke-width="1.5"/>
+  <text x="6" y="150" font-size="12">i_RF(t)</text>
+  <!-- 10k resistor -->
+  <line x1="55" y1="85" x2="190" y2="85" stroke="#000000" stroke-width="1.5"/>
+  <line x1="100" y1="85" x2="100" y2="140" stroke="#000000" stroke-width="1.5"/>
+  <rect x="92" y="140" width="16" height="40" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <line x1="100" y1="180" x2="100" y2="250" stroke="#000000" stroke-width="1.5"/>
+  <text x="112" y="164" font-size="11">10k&#937;</text>
+  <!-- C1 -->
+  <line x1="140" y1="85" x2="140" y2="155" stroke="#000000" stroke-width="1.5"/>
+  <line x1="124" y1="155" x2="156" y2="155" stroke="#000000" stroke-width="2"/>
+  <line x1="124" y1="167" x2="156" y2="167" stroke="#000000" stroke-width="2"/>
+  <line x1="140" y1="167" x2="140" y2="250" stroke="#000000" stroke-width="1.5"/>
+  <text x="112" y="146" font-size="11">C_1</text>
+  <!-- transformer primary L1, core, secondary L2 -->
+  <line x1="190" y1="85" x2="190" y2="105" stroke="#000000" stroke-width="1.5"/>
+  <path d="M190,105 C204,105 204,118 190,118 C204,118 204,131 190,131 C204,131 204,144 190,144 C204,144 204,157 190,157 C204,157 204,170 190,170 C204,170 204,183 190,183 C204,183 204,196 190,196" fill="none" stroke="#000000" stroke-width="1.8"/>
+  <line x1="190" y1="196" x2="190" y2="250" stroke="#000000" stroke-width="1.5"/>
+  <line x1="210" y1="100" x2="210" y2="230" stroke="#000000" stroke-width="1.5"/>
+  <line x1="216" y1="100" x2="216" y2="230" stroke="#000000" stroke-width="1.5"/>
+  <path d="M232,105 C246,105 246,118 232,118 C246,118 246,131 232,131 C246,131 246,144 232,144 C246,144 246,157 232,157 C246,157 246,170 232,170 C246,170 246,183 232,183 C246,183 246,196 232,196" fill="none" stroke="#000000" stroke-width="1.8"/>
+  <line x1="232" y1="85" x2="232" y2="105" stroke="#000000" stroke-width="1.5"/>
+  <line x1="232" y1="196" x2="232" y2="225" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="197" cy="92" r="3" fill="#000000"/>
+  <circle cx="239" cy="92" r="3" fill="#000000"/>
+  <text x="196" y="76" font-size="11">2:1</text>
+  <text x="176" y="220" font-size="11">L_1</text>
+  <text x="246" y="220" font-size="11">L_2</text>
+  <!-- secondary bottom to u_L0 source -->
+  <line x1="232" y1="225" x2="232" y2="244" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="232" cy="258" r="14" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <line x1="232" y1="246" x2="232" y2="251" stroke="#000000" stroke-width="1.5"/>
+  <line x1="232" y1="265" x2="232" y2="270" stroke="#000000" stroke-width="1.5"/>
+  <line x1="219" y1="270" x2="245" y2="270" stroke="#000000" stroke-width="1.5"/>
+  <text x="198" y="262" font-size="11">u_L0</text>
+  <!-- C_G coupling to gate -->
+  <line x1="232" y1="85" x2="232" y2="62" stroke="#000000" stroke-width="1.5"/>
+  <line x1="232" y1="62" x2="275" y2="62" stroke="#000000" stroke-width="1.5"/>
+  <line x1="275" y1="46" x2="275" y2="78" stroke="#000000" stroke-width="2"/>
+  <line x1="287" y1="46" x2="287" y2="78" stroke="#000000" stroke-width="2"/>
+  <line x1="287" y1="62" x2="335" y2="62" stroke="#000000" stroke-width="1.5"/>
+  <line x1="335" y1="62" x2="335" y2="105" stroke="#000000" stroke-width="1.5"/>
+  <text x="272" y="40" font-size="11">C_G</text>
+  <!-- gate resistor 1M -->
+  <line x1="335" y1="105" x2="335" y2="145" stroke="#000000" stroke-width="1.5"/>
+  <rect x="327" y="145" width="16" height="38" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <line x1="335" y1="183" x2="335" y2="250" stroke="#000000" stroke-width="1.5"/>
+  <text x="348" y="168" font-size="11">1M&#937;</text>
+  <line x1="335" y1="105" x2="360" y2="105" stroke="#000000" stroke-width="1.5"/>
+  <!-- JFET: source independently grounded, drain routed to output tank -->
+  <line x1="360" y1="95" x2="360" y2="155" stroke="#000000" stroke-width="2"/>
+  <line x1="370" y1="82" x2="370" y2="168" stroke="#000000" stroke-width="2"/>
+  <line x1="370" y1="95" x2="415" y2="95" stroke="#000000" stroke-width="1.5"/>
+  <line x1="415" y1="95" x2="415" y2="185" stroke="#000000" stroke-width="1.5"/>
+  <line x1="370" y1="155" x2="400" y2="155" stroke="#000000" stroke-width="1.5"/>
+  <line x1="400" y1="155" x2="400" y2="250" stroke="#000000" stroke-width="1.5"/>
+  <polygon points="392,155 402,148 402,162" fill="#000000"/>
+  <!-- load parallel C, R_L, L between VDD rail and drain/output -->
+  <line x1="415" y1="185" x2="520" y2="185" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="470" cy="35" r="6" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="480" y="40" font-size="11">+V_DD</text>
+  <line x1="470" y1="41" x2="470" y2="60" stroke="#000000" stroke-width="1.5"/>
+  <line x1="430" y1="60" x2="510" y2="60" stroke="#000000" stroke-width="1.5"/>
+  <!-- branch C -->
+  <line x1="430" y1="60" x2="430" y2="110" stroke="#000000" stroke-width="1.5"/>
+  <line x1="414" y1="110" x2="446" y2="110" stroke="#000000" stroke-width="2"/>
+  <line x1="414" y1="122" x2="446" y2="122" stroke="#000000" stroke-width="2"/>
+  <line x1="430" y1="122" x2="430" y2="185" stroke="#000000" stroke-width="1.5"/>
+  <text x="444" y="140" font-size="11">C</text>
+  <!-- branch R_L -->
+  <line x1="470" y1="60" x2="470" y2="105" stroke="#000000" stroke-width="1.5"/>
+  <rect x="462" y="105" width="16" height="36" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <line x1="470" y1="141" x2="470" y2="185" stroke="#000000" stroke-width="1.5"/>
+  <text x="482" y="128" font-size="11">R_L</text>
+  <!-- branch L -->
+  <line x1="510" y1="60" x2="510" y2="78" stroke="#000000" stroke-width="1.5"/>
+  <path d="M510,78 C523,78 523,90 510,90 C523,90 523,102 510,102 C523,102 523,114 510,114 C523,114 523,126 510,126 C523,126 523,138 510,138" fill="none" stroke="#000000" stroke-width="1.8"/>
+  <line x1="510" y1="138" x2="510" y2="185" stroke="#000000" stroke-width="1.5"/>
+  <text x="522" y="146" font-size="11">L</text>
+  <circle cx="430" cy="60" r="2.5" fill="#000000"/>
+  <circle cx="470" cy="60" r="2.5" fill="#000000"/>
+  <circle cx="510" cy="60" r="2.5" fill="#000000"/>
+  <line x1="520" y1="185" x2="545" y2="185" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="548" cy="185" r="3" fill="#000000"/>
+  <text x="520" y="205" font-size="12">u_o(t)</text>
+  <text x="6" y="315" font-size="10">I_DSS=16mA, U_P=-4V, C=500pF, R_L=10k&#937;, V_DD=12V, &#969;_L0=9&#215;10^6 rad/s</text>
+</svg>

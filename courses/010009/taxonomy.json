@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "course_code": "010009",
+  "nodes": [
+    {
+      "id": "k1",
+      "parent_id": null,
+      "level": 1,
+      "name": "几何分类法与线性判别",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.1",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "感知器算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.2",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "Fisher 线性判别",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.3",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "最小平方误差与 Ho-Kashyap 算法",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.4",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "广义线性判别与势函数法",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.5",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "分类器设计步骤",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2",
+      "parent_id": null,
+      "level": 1,
+      "name": "概率分类法与统计决策",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.1",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "最小错误率贝叶斯决策",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.2",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "正态分布类条件密度的决策面",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.3",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "最小风险贝叶斯决策与拒判",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.4",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "最小最大准则与 Neyman-Pearson 准则",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.5",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "参数估计与非参数估计",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "code": "022056",
+  "name": "理论力学B",
+  "name_en": "Theoretical Mechanics B",
+  "department": "物理学院",
+  "category": "professional",
+  "description": "本批收录也西书架 022056 的 2 项资源中的完整可作答题：USTC 评课社区《理论力学B》原帖 11 个学习资料附件中的 2025 年理论力学B A 卷（Mech25A.pdf，6 题），以及 qc-1/Course-Materials《理论力学》目录下的 2024 年期中试题带答案（6 题）、2023 期中复习题（10 题）和 2023 年理论力学 A 卷（Mech23A.pdf，6 题），共 28 题，覆盖静力学、运动学、动力学与分析力学。",
+  "stats": {
+    "total": 28,
+    "quarantined": 0,
+    "taxonomy_nodes": 12,
+    "by_origin": {
+      "official": 0,
+      "community": 15,
+      "ai": 13
+    },
+    "by_type": {
+      "proof": 1,
+      "solve": 27
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 6,
+      "3": 16,
+      "4": 6,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_study",
+      "count": 6,
+      "rights": "third_party_notes",
+      "description": "评课社区原帖附件《理论力学B：学习资料（11 个附件）》中的 Mech25A.pdf（2025 年 6 月理论力学B A 卷）；其余 10 份为纯讲义，未录题"
+    },
+    {
+      "id": "xh_projects",
+      "count": 22,
+      "rights": "third_party_notes",
+      "description": "qc-1/Course-Materials 仓库理论力学目录公开资料中的《期中试题带答案.pdf》（2024 年 4 月期中）、《2023期中题目.pdf》（含手写/拍照解答）与《Mech23A.pdf》（2023 年 6 月理论力学 A 卷）"
+    }
+  ],
+  "known_notes": [
+    "xh_projects：批次 xh_projects 的《2023期中题目.pdf》为照片/手写解答图片版，相关 10 题扫描图直读，已自查，待人工复查（quality.note 标注“扫描图直读，待复查”，confidence 0.75）。"
+  ],
+  "files": {
+    "questions": "courses/022056/questions.jsonl",
+    "taxonomy": "courses/022056/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "a4d7670367809c5e50baa617cd582b03a6cfb91a62eca863ec8fa2379a4cadde",
+    "taxonomy": "547b8cca3afed6b8d8ed4db8e1397a4b0138609e88fd35bff5c1dd3d7f64d9ca"
+  }
+}

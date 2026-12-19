@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "course_code": "023317",
+  "nodes": [
+    {
+      "id": "k1",
+      "parent_id": null,
+      "level": 1,
+      "name": "矢量分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.1",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "梯度、散度与旋度",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.2",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "矢量恒等式与拉普拉斯算子",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2",
+      "parent_id": null,
+      "level": 1,
+      "name": "静电场",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.1",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "电荷分布的电场与电位叠加",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.2",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "导体与镜像法",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.3",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "高斯定理与电通量",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3",
+      "parent_id": null,
+      "level": 1,
+      "name": "静电场边值问题",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.1",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "分离变量法",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4",
+      "parent_id": null,
+      "level": 1,
+      "name": "恒定电流场",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.1",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "漏电介质与电阻",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5",
+      "parent_id": null,
+      "level": 1,
+      "name": "恒定磁场",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5.1",
+      "parent_id": "k5",
+      "level": 2,
+      "name": "比奥-萨伐尔定律与载流线圈",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5.2",
+      "parent_id": "k5",
+      "level": 2,
+      "name": "磁化电流与磁荷",
+      "chapter_ref": null
+    }
+  ]
+}

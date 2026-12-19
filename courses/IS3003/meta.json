@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "code": "IS3003",
+  "name": "密码工程原理与实践",
+  "name_en": "Cryptographic Engineering Principle and Practice",
+  "department": "网络空间安全学院",
+  "category": "professional",
+  "description": "中国科学技术大学《密码工程原理与实践》（课号 IS3003）结构化题库，收录 2026 春期末（林璟锵、王伟班）试卷回忆版中的 9 道简答与分析题，覆盖分组密码模式与 IV、DRBG nonce、哈希安全强度、RSA/ECC/AES 密钥长度、ECDSA/EdDSA、算法安全寿命与密码周期、TLS 中 RSA 填充、商用密码检测认证体系以及密码设备与软件实现的比较。",
+  "stats": {
+    "total": 9,
+    "quarantined": 0,
+    "taxonomy_nodes": 14,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 9
+    },
+    "by_type": {
+      "solve": 9
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 6,
+      "3": 3,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "xh_exams",
+      "count": 9,
+      "rights": "third_party_exam",
+      "description": "2026 春期末（林璟锵、王伟班）试卷回忆版，来源 guch8017/USTC_CS_EXAM（GitHub）；原帖注明不保证完全正确且未附答案，答案由模型独立推导。"
+    }
+  ],
+  "known_notes": [],
+  "files": {
+    "questions": "courses/IS3003/questions.jsonl",
+    "taxonomy": "courses/IS3003/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "bf049c106db4650f2a89dc17ef9544ae7626f01b663b75556791cba506d085ec",
+    "taxonomy": "8f83fe18181752ae693f146913fa2554da934340be5b1b7af8731f39fc82f159"
+  }
+}

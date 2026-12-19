@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "course_code": "006502",
+  "nodes": [
+    {
+      "id": "sig.basic.periodic",
+      "parent_id": null,
+      "level": 1,
+      "name": "信号分类与周期信号",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.basic.system",
+      "parent_id": null,
+      "level": 1,
+      "name": "系统性质、因果性与稳定性",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.basic.conv",
+      "parent_id": null,
+      "level": 1,
+      "name": "卷积与互相关",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.fourier.ctft",
+      "parent_id": null,
+      "level": 1,
+      "name": "连续时间傅里叶变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.fourier.dtft",
+      "parent_id": null,
+      "level": 1,
+      "name": "离散时间傅里叶变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.fourier.sample",
+      "parent_id": null,
+      "level": 1,
+      "name": "采样定理与滤波",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.fourier.power",
+      "parent_id": null,
+      "level": 1,
+      "name": "周期信号傅里叶级数与功率",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.laplace.transform",
+      "parent_id": null,
+      "level": 1,
+      "name": "拉普拉斯变换与反变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.laplace.system",
+      "parent_id": null,
+      "level": 1,
+      "name": "拉普拉斯域系统函数与零极点",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.laplace.theorem",
+      "parent_id": null,
+      "level": 1,
+      "name": "拉普拉斯初值定理与终值定理",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.z.transform",
+      "parent_id": null,
+      "level": 1,
+      "name": "Z 变换与反变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.z.system",
+      "parent_id": null,
+      "level": 1,
+      "name": "Z 域系统函数与差分方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.z.structure",
+      "parent_id": null,
+      "level": 1,
+      "name": "离散系统结构实现",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.z.freq",
+      "parent_id": null,
+      "level": 1,
+      "name": "离散系统频率响应",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.dft.def",
+      "parent_id": null,
+      "level": 1,
+      "name": "DFT 定义与计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "sig.dft.periodic",
+      "parent_id": null,
+      "level": 1,
+      "name": "周期序列与 DFT/傅里叶级数关系",
+      "chapter_ref": null
+    }
+  ]
+}

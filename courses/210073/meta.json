@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "code": "210073",
+  "name": "电子技术实验I",
+  "name_en": "Electronic Technology Experiment I",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《电子技术实验I》（课号 210073）结构化题库，收录实验讲义与历年学生实验报告中的思考题共 28 题（解答题 27 题、证明题 1 题），内容覆盖常用电子仪器与测量方法、电路基本定律与网络定理、一阶 RC 电路与波形变换、晶体管单管放大器、差动放大器、集成运算放大器及负反馈放大器。其中 23 题的答案依据学生实验报告书面解答并独立核对，5 题（函数信号源内阻测量、二极管伏安特性电路、戴维南—诺顿等效、频率/振幅/相位测量方法、李沙育相位公式证明）由模型独立推导；来源分别归入 xh_study（ly382965/USTC_learning_materials 与 share.feixu.site 实验讲义）和 xh_projects（share.feixu.site 2024 实验报告、li-qi-lin/USTC-Course-Materials-Sharing、USTC 评课社区 210073 附件）。",
+  "stats": {
+    "total": 28,
+    "quarantined": 0,
+    "taxonomy_nodes": 26,
+    "by_origin": {
+      "official": 0,
+      "community": 23,
+      "ai": 5
+    },
+    "by_type": {
+      "proof": 1,
+      "solve": 27
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 8,
+      "3": 15,
+      "4": 5,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_study",
+      "count": 20,
+      "rights": "third_party_notes",
+      "description": "ly382965/USTC_learning_materials 仓库 2FA Electronic Technology Experiment I 中的 2023 年实验报告与《电子技术实验I讲义（扫描版）》（15 题），以及 share.feixu.site《101实验讲义》《112实验讲义》扫描页中的实验一至三思考题（5 题）。"
+    },
+    {
+      "id": "xh_projects",
+      "count": 8,
+      "rights": "third_party_notes",
+      "description": "share.feixu.site 2024 秋实验报告《RC电路频率特性的研究》（1 题）、li-qi-lin/USTC-Course-Materials-Sharing 电子技术实验1 实验报告（3 题），以及 USTC 评课社区 210073 原帖附件《实验报告合集.pdf》（4 题）。"
+    }
+  ],
+  "known_notes": [
+    "批次 xh_study 的资源 2（share.feixu.site《101实验讲义》《112实验讲义》）为扫描图直读，已自查，待人工复查；对应 5 道题的 quality.confidence=0.75，quality.note 统一标注“扫描图直读，待复查”。",
+    "资源 1（USTC 评课社区 210073 原帖附件《电子技术实验 I 实验讲义(2023 年 10 月,实验一至七)》快照 SHA-256 bdc13350…）与资源 0 所附《电子技术实验I讲义（扫描版）.pdf》字节数和 SHA-256 完全一致，未重复录入。",
+    "部分实验思考题在不同年份学生实验报告中重复出现（如 2020、2022、2023、2024 年报告），已按同一题目去重，只保留一次并注明来源。",
+    "资源 0 的扫描讲义与资源 2 的扫描页仅用于题干核对；题干与解答主体取自可提取文字层的实验报告或由模型独立推导。"
+  ],
+  "files": {
+    "questions": "courses/210073/questions.jsonl",
+    "taxonomy": "courses/210073/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "03752a65fbe89e4d6d7103a26c8613b9d185ec2898819d12b685b8dc36604976",
+    "taxonomy": "a5b88c683388d5fade01365f6fee8e8d3384c4d63aa8c9dd7f34cafeb1d7fd3b"
+  }
+}

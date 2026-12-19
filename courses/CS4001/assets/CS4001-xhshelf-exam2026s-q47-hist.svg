@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" role="img" aria-labelledby="title desc">
+  <title id="title">均衡化后灰度直方图</title>
+  <desc id="desc">灰度级 0 到 7 的像素频数依次为 0、1740、1740、1480、1200、0、0、3840。</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <line x1="35" y1="250" x2="500" y2="250" stroke="#333" stroke-width="1.5"/>
+  <line x1="35" y1="40" x2="35" y2="250" stroke="#333" stroke-width="1.5"/>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#333" text-anchor="middle">
+    <rect x="40" y="250" width="40" height="0" fill="#4a78c2"/>
+    <rect x="95" y="168.4" width="40" height="81.6" fill="#4a78c2"/>
+    <rect x="150" y="168.4" width="40" height="81.6" fill="#4a78c2"/>
+    <rect x="205" y="180.6" width="40" height="69.4" fill="#4a78c2"/>
+    <rect x="260" y="193.8" width="40" height="56.2" fill="#4a78c2"/>
+    <rect x="315" y="250" width="40" height="0" fill="#4a78c2"/>
+    <rect x="370" y="250" width="40" height="0" fill="#4a78c2"/>
+    <rect x="425" y="70" width="40" height="180" fill="#4a78c2"/>
+    <text x="60" y="266">0</text>
+    <text x="115" y="266">1</text>
+    <text x="170" y="266">2</text>
+    <text x="225" y="266">3</text>
+    <text x="280" y="266">4</text>
+    <text x="335" y="266">5</text>
+    <text x="390" y="266">6</text>
+    <text x="445" y="266">7</text>
+    <text x="115" y="160">1740</text>
+    <text x="170" y="160">1740</text>
+    <text x="225" y="172">1480</text>
+    <text x="280" y="185">1200</text>
+    <text x="445" y="62">3840</text>
+    <text x="260" y="290" font-size="13">均衡化后灰度级</text>
+  </g>
+</svg>

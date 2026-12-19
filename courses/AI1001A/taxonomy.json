@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "course_code": "AI1001A",
+  "nodes": [
+    {
+      "id": "nn",
+      "parent_id": null,
+      "level": 1,
+      "name": "神经网络基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "nn.backprop",
+      "parent_id": "nn",
+      "level": 2,
+      "name": "反向传播与梯度计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "nn.activation",
+      "parent_id": "nn",
+      "level": 2,
+      "name": "激活函数及其导数",
+      "chapter_ref": null
+    },
+    {
+      "id": "nn.complexity",
+      "parent_id": "nn",
+      "level": 2,
+      "name": "参数量与计算复杂度",
+      "chapter_ref": null
+    },
+    {
+      "id": "nn.cnn",
+      "parent_id": "nn",
+      "level": 2,
+      "name": "卷积神经网络与误差反传",
+      "chapter_ref": null
+    },
+    {
+      "id": "nn.pooling",
+      "parent_id": "nn",
+      "level": 2,
+      "name": "池化层与反向传播",
+      "chapter_ref": null
+    },
+    {
+      "id": "attn",
+      "parent_id": null,
+      "level": 1,
+      "name": "注意力机制与 Transformer",
+      "chapter_ref": null
+    },
+    {
+      "id": "attn.self",
+      "parent_id": "attn",
+      "level": 2,
+      "name": "注意力机制与 Softmax 归一化",
+      "chapter_ref": null
+    },
+    {
+      "id": "attn.qkv",
+      "parent_id": "attn",
+      "level": 2,
+      "name": "Transformer 编解码器与交叉注意力",
+      "chapter_ref": null
+    },
+    {
+      "id": "nlp",
+      "parent_id": null,
+      "level": 1,
+      "name": "自监督学习与语言模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "nlp.word2vec",
+      "parent_id": "nlp",
+      "level": 2,
+      "name": "word2vec 词向量",
+      "chapter_ref": null
+    },
+    {
+      "id": "nlp.bert",
+      "parent_id": "nlp",
+      "level": 2,
+      "name": "BERT 与掩码语言模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "rl",
+      "parent_id": null,
+      "level": 1,
+      "name": "强化学习",
+      "chapter_ref": null
+    },
+    {
+      "id": "rl.qlearning",
+      "parent_id": "rl",
+      "level": 2,
+      "name": "Q-learning 与探索策略",
+      "chapter_ref": null
+    },
+    {
+      "id": "rl.dqn",
+      "parent_id": "rl",
+      "level": 2,
+      "name": "深度 Q 学习（经验回放与目标网络）",
+      "chapter_ref": null
+    },
+    {
+      "id": "lab",
+      "parent_id": null,
+      "level": 1,
+      "name": "实验设计与分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "lab.experiment",
+      "parent_id": "lab",
+      "level": 2,
+      "name": "实验现象与理论解释",
+      "chapter_ref": null
+    }
+  ]
+}

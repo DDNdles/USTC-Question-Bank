@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210708",
+  "nodes": [
+    {
+      "id": "dip.fundamentals",
+      "parent_id": null,
+      "level": 1,
+      "name": "数字图像基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.fundamentals.sampling",
+      "parent_id": "dip.fundamentals",
+      "level": 2,
+      "name": "采样与量化",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.fundamentals.storage",
+      "parent_id": "dip.fundamentals",
+      "level": 2,
+      "name": "图像数据量与存储",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.enhancement",
+      "parent_id": null,
+      "level": 1,
+      "name": "空间域图像增强",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.enhancement.interpolation",
+      "parent_id": "dip.enhancement",
+      "level": 2,
+      "name": "图像插值",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.enhancement.histogram",
+      "parent_id": "dip.enhancement",
+      "level": 2,
+      "name": "直方图与直方图均衡",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.enhancement.smoothing",
+      "parent_id": "dip.enhancement",
+      "level": 2,
+      "name": "平滑与统计排序滤波",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.enhancement.sharpening",
+      "parent_id": "dip.enhancement",
+      "level": 2,
+      "name": "微分算子与图像锐化",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.frequency",
+      "parent_id": null,
+      "level": 1,
+      "name": "频域图像处理",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.frequency.dft",
+      "parent_id": "dip.frequency",
+      "level": 2,
+      "name": "离散傅里叶变换及其性质",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.frequency.filtering",
+      "parent_id": "dip.frequency",
+      "level": 2,
+      "name": "频域滤波与振铃效应",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.pyramid",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像金字塔",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.pyramid.gaussian",
+      "parent_id": "dip.pyramid",
+      "level": 2,
+      "name": "近似/预测金字塔",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.pyramid.laplacian",
+      "parent_id": "dip.pyramid",
+      "level": 2,
+      "name": "残差金字塔",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.compression",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像压缩与编码",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.compression.redundancy",
+      "parent_id": "dip.compression",
+      "level": 2,
+      "name": "图像冗余与压缩原理",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.compression.huffman",
+      "parent_id": "dip.compression",
+      "level": 2,
+      "name": "霍夫曼编码",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.color",
+      "parent_id": null,
+      "level": 1,
+      "name": "彩色图像处理",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.color.models",
+      "parent_id": "dip.color",
+      "level": 2,
+      "name": "彩色模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.color.pseudocolor",
+      "parent_id": "dip.color",
+      "level": 2,
+      "name": "伪彩色处理",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.transform",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.transform.radon",
+      "parent_id": "dip.transform",
+      "level": 2,
+      "name": "雷登变换与反投影",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.transform.hough",
+      "parent_id": "dip.transform",
+      "level": 2,
+      "name": "霍夫变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.morphology",
+      "parent_id": null,
+      "level": 1,
+      "name": "数学形态学",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.morphology.binary",
+      "parent_id": "dip.morphology",
+      "level": 2,
+      "name": "二值形态学",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.morphology.grayscale",
+      "parent_id": "dip.morphology",
+      "level": 2,
+      "name": "灰度形态学",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.features",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像表示与纹理特征",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.features.chaincode",
+      "parent_id": "dip.features",
+      "level": 2,
+      "name": "链码与形状数",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.features.cooccurrence",
+      "parent_id": "dip.features",
+      "level": 2,
+      "name": "灰度共生矩阵",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.segmentation",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像分割",
+      "chapter_ref": null
+    },
+    {
+      "id": "dip.segmentation.framework",
+      "parent_id": "dip.segmentation",
+      "level": 2,
+      "name": "分割方案与问题处理",
+      "chapter_ref": null
+    }
+  ]
+}
