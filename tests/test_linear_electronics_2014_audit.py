@@ -51,3 +51,20 @@ class LinearElectronics2014Audit(unittest.TestCase):
             for part in ("stem", "solution"):
                 for img in subset[pref+n][part]["figures"]:
                     self.assertEqual(sha256((self.course / img["path"]).read_bytes()).hexdigest(), img["sha256"])
+
+    def test_2019_actual_lowpass_and_stability_limits(self):
+        import math
+        records = {
+            q['id']:q
+            for q in (json.loads(l) for l in (self.course / 'questions.jsonl').read_text(encoding='utf-8').splitlines())
+            if q['id'].startswith('023181-exam-2019s-f-')
+        }
+        self.assertEqual(len(records),13)
+        w=3.215132915828514
+        self.assertAlmostEqual(1/((1+(w/5)**2)*math.sqrt(1+(w/100)**2)),1/math.sqrt(2))
+        self.assertIn("没有正的下截止",records['023181-exam-2019s-f-02']['answer']['md'])
+        x=math.sqrt(1.02)
+        f=math.sqrt(1+10000*x*x)*(1+x*x)/10000
+        self.assertAlmostEqual(f,0.020402)
+        self.assertIn("0.020402",records['023181-exam-2019s-f-13']['answer']['md'])
+        self.assertIn("PNP", records['023181-exam-2019s-f-11']['stem']['md'])

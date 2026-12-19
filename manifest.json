@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 154,
-    "questions": 35495,
-    "quarantined": 1920,
+    "questions": 35441,
+    "quarantined": 1922,
     "by_origin": {
-      "official": 13985,
-      "community": 3783,
-      "ai": 17727
+      "official": 13960,
+      "community": 3782,
+      "ai": 17699
     }
   },
   "courses": [
@@ -216,11 +216,11 @@
       "department": "物理学院",
       "category": "common",
       "total": 253,
-      "quarantined": 9,
+      "quarantined": 11,
       "by_origin": {
         "official": 4,
-        "community": 3,
-        "ai": 246
+        "community": 2,
+        "ai": 247
       },
       "exam_years": [
         2006,
@@ -246,9 +246,9 @@
         "meta": "courses/PHYS1001A/meta.json"
       },
       "sha256": {
-        "questions": "1d8ae70336655d24ae155b2638477c2b266f4e3cbe5bbc65a0b66e85b2e3f3f8",
+        "questions": "d52ba0b32a24f89c54e804ecebf30eea5d2224f6c8f2914b23e706ff36976ee1",
         "taxonomy": "c4bb47a4850489d389a9e2873c2b30fd6d6d9081af258ff0b7e09f0684cfe8df",
-        "meta": "3ef4200c361cb3c517a229797cd5ccc69a0254a7621ecc71cba4f24abdba7268"
+        "meta": "fd48a1b7cce3eb77c4aa3527583d800c2e0cda83e3dfd0123fe09d304b5ceee4"
       }
     },
     {
@@ -491,9 +491,9 @@
         "meta": "courses/023181/meta.json"
       },
       "sha256": {
-        "questions": "4b1cb3f936cf1c7907518ba333b31302cc281a2d2e2d323b2d551367570dd93a",
+        "questions": "245f08334c16d978124fb6d7d83989c5851aa98d0d64162b7f4fabeb746e4b78",
         "taxonomy": "13b82f2c1c3797fac4df33f21bb080ddc0b0e2a336ea7a512f4f0c1e291b689a",
-        "meta": "3d0541033ac4b722c13664f88cc7f73020fb94a5ef7ba0c6fcba8fde50baae3b"
+        "meta": "3de16e222132bdbf135280e135a8ead9aa4b46caf1dbfc12447f7c2dc20b6e4b"
       }
     },
     {
@@ -2090,12 +2090,12 @@
       "name_en": "Numerical Methods",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 578,
+      "total": 524,
       "quarantined": 0,
       "by_origin": {
-        "official": 319,
+        "official": 294,
         "community": 12,
-        "ai": 247
+        "ai": 218
       },
       "exam_years": [
         2006,
@@ -2120,9 +2120,9 @@
         "meta": "courses/MATH2001/meta.json"
       },
       "sha256": {
-        "questions": "cffc05710a0887388c5bafed07b4857c99b4153b1cd76b818d001bc2cf5e36a7",
+        "questions": "6852a049df2a58be4bf6fe130d55fc53dc0119ce3608635ca2f2639bb2ad38d8",
         "taxonomy": "58e8adb7c6e1d429f880ca73a0273cfba6d4538062abad4d517829b9281f46db",
-        "meta": "8d8f13bec47c57528ecd685ee24925bda46be553bcbcdc408185d96414b95495"
+        "meta": "0889e913213d3bc0aeba496e98eb5acc0d0ac79834b1cef679dbcf65b892c7fd"
       }
     },
     {
