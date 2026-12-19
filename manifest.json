@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 271,
-    "questions": 40041,
+    "courses": 273,
+    "questions": 40052,
     "quarantined": 2859,
     "by_origin": {
       "official": 12227,
-      "community": 6408,
-      "ai": 21406
+      "community": 6418,
+      "ai": 21407
     }
   },
   "courses": [
@@ -7853,6 +7853,58 @@
         "questions": "aeacdb917d91d4c74ee0f8448c0fad880b8eff47e0a7c1fee7ba8eb3dee8c3d7",
         "taxonomy": "ff819cfa57faef421d9292329004a819dcd9493fbbb6874c4cd0eee902b21f91",
         "meta": "28c0983687d5b45e541219fd71acac7e780a4007fcc1028caf29c230b3b42557"
+      }
+    },
+    {
+      "code": "PHYS1006",
+      "name": "大学物理I",
+      "name_en": "College Physics I",
+      "department": "物理学院",
+      "category": "common",
+      "total": 7,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 7,
+        "ai": 0
+      },
+      "exam_years": [
+        2024
+      ],
+      "paths": {
+        "questions": "courses/PHYS1006/questions.jsonl",
+        "taxonomy": "courses/PHYS1006/taxonomy.json",
+        "meta": "courses/PHYS1006/meta.json"
+      },
+      "sha256": {
+        "questions": "226872588225286d20030914c23d750c914d754240df1e628fd22a3a77fbe5b2",
+        "taxonomy": "abd04fce10ce01b296d97373a3df84223080b4071a317a89ade5743fe1c21462",
+        "meta": "6e124d0a4b06c4d5475e8a226a54221bdb6185d3cec08a1972a7c3b5a26034c2"
+      }
+    },
+    {
+      "code": "PHYS1007",
+      "name": "大学物理II",
+      "name_en": "College Physics II",
+      "department": "物理学院",
+      "category": "common",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 3,
+        "ai": 1
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/PHYS1007/questions.jsonl",
+        "taxonomy": "courses/PHYS1007/taxonomy.json",
+        "meta": "courses/PHYS1007/meta.json"
+      },
+      "sha256": {
+        "questions": "0498dd060144b3039d88fc4843f0ae0a9e350a0377c1b6b199528a39cb51743a",
+        "taxonomy": "de665ec10ad38cc4879f62d03f723b392792a282442562e66b8139c0369b242b",
+        "meta": "4d4218f7a7e768620fc7bb6e517b7566a1b50cd67ee6dcd2d2d30c1a6d44b5cd"
       }
     }
   ]

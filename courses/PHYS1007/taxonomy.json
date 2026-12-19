@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "course_code": "PHYS1007",
+  "nodes": [
+    {
+      "id": "cphys1007.relativity",
+      "parent_id": null,
+      "level": 1,
+      "name": "狭义相对论基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1007.relativity-velocity",
+      "parent_id": "cphys1007.relativity",
+      "level": 2,
+      "name": "相对论速度变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1007.quantum",
+      "parent_id": null,
+      "level": 1,
+      "name": "量子物理基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1007.debroglie",
+      "parent_id": "cphys1007.quantum",
+      "level": 2,
+      "name": "德布罗意波与波粒二象性",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1007.bohr",
+      "parent_id": "cphys1007.quantum",
+      "level": 2,
+      "name": "玻尔原子模型与角动量量子化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1007.infinite-well",
+      "parent_id": "cphys1007.quantum",
+      "level": 2,
+      "name": "一维无限深势阱",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1007.superposition",
+      "parent_id": "cphys1007.quantum",
+      "level": 2,
+      "name": "态叠加原理与含时演化",
+      "chapter_ref": null
+    }
+  ]
+}
