@@ -12,6 +12,9 @@ license = { text = "MIT" }
 authors = [{ name = "DDNdles" }]
 keywords = ["ustc", "question-bank", "mathematics", "dataset", "latex"]
 
+[project.optional-dependencies]
+test = ["Pillow>=11.3", "jsonschema>=4.18"]
+
 [project.urls]
 Homepage = "https://github.com/DDNdles/USTC-Question-Bank"
 Repository = "https://github.com/DDNdles/USTC-Question-Bank"

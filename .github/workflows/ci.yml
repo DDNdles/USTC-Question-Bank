@@ -20,6 +20,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install test dependencies
+        run: python -m pip install ".[test]"
+
       - name: Run dataset validation, sync check, unit tests, and SQLite smoke build
         id: checks
         env:

@@ -30,3 +30,10 @@
 ## 提交前本地校验
 
 修改题库后，按 [AGENTS.md 的提交前检查](AGENTS.md#提交前检查)同步统计、运行验证和单测。检查通过后再提交 PR。
+
+运行完整的题库回归前，先在虚拟环境中安装测试依赖：
+
+```bash
+python -m pip install ".[test]"
+python -m unittest discover -s tests -v
+```

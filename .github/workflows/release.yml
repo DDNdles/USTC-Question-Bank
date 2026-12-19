@@ -51,7 +51,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install release build dependencies
-        run: python -m pip install --quiet fonttools build
+        run: python -m pip install --quiet fonttools build ".[test]"
 
       - name: Cache open-source hero fonts
         if: ${{ github.event_name == 'workflow_dispatch' }}
