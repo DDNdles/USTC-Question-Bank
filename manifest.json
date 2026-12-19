@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 150,
-    "questions": 35574,
+    "questions": 35577,
     "quarantined": 1779,
     "by_origin": {
       "official": 14156,
       "community": 3827,
-      "ai": 17591
+      "ai": 17594
     }
   },
   "courses": [
@@ -4613,14 +4613,15 @@
       "name_en": "Graph Theory",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 7,
+      "total": 10,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 7
+        "ai": 10
       },
       "exam_years": [
+        2020,
         2023
       ],
       "paths": {
@@ -4629,9 +4630,9 @@
         "meta": "courses/MATH5006P/meta.json"
       },
       "sha256": {
-        "questions": "e8605f4d7f1e35a8ee6cec0971c6f8c315ea39de49b84eeead7f2a07d2ac9903",
-        "taxonomy": "605f987e92ea13f2d2481fb42dd3d9209a059dbed3fb776469b7b79c152c9038",
-        "meta": "84e6f30daaa58defade7fb34f3aadc286e95627f0597bb8f1b0c4723d2d7fdd7"
+        "questions": "239e2310d27869ab89b4d09b9a1e50a76d7950747dafb42205561155b7cb8ada",
+        "taxonomy": "2a514ee10b74ab707942b07f71373ebad18bb00d9a9bb9a92cbd2a0f33c767b5",
+        "meta": "69b7df5d42b4f0940f228fabb0ae0f656ecc5cd7c6882dff3362376ddb1fef9c"
       }
     }
   ]

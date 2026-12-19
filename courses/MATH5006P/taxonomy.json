@@ -127,6 +127,13 @@
       "level": 2,
       "name": "圈与哈密顿圈",
       "chapter_ref": null
+    },
+    {
+      "id": "gt.coloring.poly",
+      "parent_id": "gt.coloring",
+      "level": 2,
+      "name": "色多项式与删缩",
+      "chapter_ref": null
     }
   ]
 }

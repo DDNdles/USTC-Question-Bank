@@ -5,28 +5,29 @@
   "name_en": "Graph Theory",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "数学科学学院研究生课程《图论》（MATH5006P）。按陈峻（Tuan Tran）2023 秋公开归档的期中题面和期末排版回忆卷逐题核对，独立重述并解答、对已有证明作跨课专用；不与计院 011040 图论合并。",
+  "description": "数学科学学院研究生课程《图论》（MATH5006P）。逐题核对侯新民班 2020 秋期末整理题册、陈峻（Tuan Tran）2023 秋期中归档题面与期末排版回忆卷，独立重述与解答并复用已有证明；不与计院 011040 合并。",
   "stats": {
-    "total": 7,
+    "total": 10,
     "quarantined": 0,
-    "taxonomy_nodes": 18,
+    "taxonomy_nodes": 19,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 7
+      "ai": 10
     },
     "by_type": {
-      "proof": 6,
+      "proof": 9,
       "solve": 1
     },
     "by_difficulty": {
       "1": 0,
-      "2": 1,
+      "2": 2,
       "3": 3,
-      "4": 3,
+      "4": 5,
       "5": 0
     },
     "exam_years": [
+      2020,
       2023
     ]
   },
@@ -42,19 +43,26 @@
       "count": 3,
       "rights": "third_party_exam",
       "description": "图论 2023 秋期中（Tuan Tran，教师页记 2023-11-10）：5 道原题，细分 7 项作答要求；新增 3 条覆盖 5 项，其余 2 项完整复用。"
+    },
+    {
+      "id": "graph_2020f_final_hou",
+      "count": 3,
+      "rights": "third_party_exam",
+      "description": "图论 2020 秋期末（侯新民班，后期整理）：9 道原题，细分 12 项作答要求；新增 3 条覆盖 4 项，其余 8 项完整复用。"
     }
   ],
   "known_notes": [
     "也西原条目放在 011040 下；教师同班信息与研究生院培养方案确认使用 MATH5006P，和计院 011040 是不同课程。",
     "源为学生排版回忆卷，不认证为学校原卷；考试日期与材料编排日期不同。旧解链接保留 011040 或其他原课号，不重复加入新课。",
-    "图论 2023 秋期中（Tuan Tran，教师页记 2023-11-10）：5 道原题，细分 7 项作答要求；新增 3 条覆盖 5 项，其余 2 项完整复用。"
+    "图论 2023 秋期中（Tuan Tran，教师页记 2023-11-10）：5 道原题，细分 7 项作答要求；新增 3 条覆盖 5 项，其余 2 项完整复用。",
+    "图论 2020 秋期末（侯新民班，后期整理）：9 道原题，细分 12 项作答要求；新增 3 条覆盖 4 项，其余 8 项完整复用。"
   ],
   "files": {
     "questions": "courses/MATH5006P/questions.jsonl",
     "taxonomy": "courses/MATH5006P/taxonomy.json"
   },
   "sha256": {
-    "questions": "e8605f4d7f1e35a8ee6cec0971c6f8c315ea39de49b84eeead7f2a07d2ac9903",
-    "taxonomy": "605f987e92ea13f2d2481fb42dd3d9209a059dbed3fb776469b7b79c152c9038"
+    "questions": "239e2310d27869ab89b4d09b9a1e50a76d7950747dafb42205561155b7cb8ada",
+    "taxonomy": "2a514ee10b74ab707942b07f71373ebad18bb00d9a9bb9a92cbd2a0f33c767b5"
   }
 }
