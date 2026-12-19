@@ -344,6 +344,13 @@
       "level": 2,
       "name": "无约束优化（最速下降/共轭梯度/拟牛顿）",
       "chapter_ref": null
+    },
+    {
+      "id": "num.fourier",
+      "parent_id": null,
+      "level": 1,
+      "name": "离散 Fourier 变换与频域截断",
+      "chapter_ref": null
     }
   ]
 }
