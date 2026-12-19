@@ -64,6 +64,27 @@
       "level": 2,
       "name": "固定端弦与谱解",
       "chapter_ref": null
+    },
+    {
+      "id": "de1.first_order",
+      "parent_id": null,
+      "level": 1,
+      "name": "一阶微分方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "de1.first_order.characteristics",
+      "parent_id": "de1.first_order",
+      "level": 2,
+      "name": "一阶偏微分方程的特征线",
+      "chapter_ref": null
+    },
+    {
+      "id": "de1.first_order.scalar_ode",
+      "parent_id": "de1.first_order",
+      "level": 2,
+      "name": "一阶标量常微分方程",
+      "chapter_ref": null
     }
   ]
 }
