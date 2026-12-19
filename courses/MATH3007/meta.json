@@ -5,26 +5,26 @@
   "name_en": "Probability Theory",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "数学科学学院《概率论》考试题、独立推导及可追溯的历史入口。原卷本来的一道多问题共用一条主记录；同卷重收和错课材料不计作本课可练习真题。",
+  "description": "中国科学技术大学《概率论》（MATH3007）题库，230 条。新增 2025 秋刘党政班期中试题三条，其余原题各问逐位登记。",
   "stats": {
-    "total": 227,
+    "total": 230,
     "quarantined": 84,
     "taxonomy_nodes": 37,
     "by_origin": {
       "official": 17,
       "community": 0,
-      "ai": 210
+      "ai": 213
     },
     "by_type": {
-      "proof": 69,
-      "solve": 158
+      "proof": 71,
+      "solve": 159
     },
     "by_difficulty": {
       "1": 2,
-      "2": 24,
-      "3": 74,
+      "2": 25,
+      "3": 75,
       "4": 70,
-      "5": 57
+      "5": 58
     },
     "exam_years": [
       2013,
@@ -47,19 +47,26 @@
       "count": 227,
       "rights": "third_party_exam",
       "description": "公开试卷及其历史转写ID。查看source确定具体学期、原题号及是否仅为学生回忆。"
+    },
+    {
+      "id": "prob_2025f_mid_liu",
+      "count": 3,
+      "rights": "third_party_exam",
+      "description": "2025 秋刘党政班概率论期中，五道原题逐问查重，新增三条。"
     }
   ],
   "known_notes": [
     "审查覆盖启动快照241个原始ID；题干与数个小问或整卷重复时，原始ID数不等于独立题数。2021年7月11日期末两批收录经对同一原卷核实为重复。",
     "原标2024期末的9个旧ID来自2024春《概率论进阶》学生回忆，并非本课程2024秋期末；已隔离这组旧ID。2024年12月25日数学学院《概率论》原卷中的7道完整大题单独恢复，以MATH3007-exam-2024f-final开头，不与错课ID混用。",
-    "有原卷不等于有官方标答；出处、独立解答及附卷评分依据分别标识。碰到原卷印错或缺假设（如指数样本的独立性、随机向量的归一化）时，记录保留勘误、反例和在明确条件下成立的结论。"
+    "有原卷不等于有官方标答；出处、独立解答及附卷评分依据分别标识。碰到原卷印错或缺假设（如指数样本的独立性、随机向量的归一化）时，记录保留勘误、反例和在明确条件下成立的结论。",
+    "2025-11-07 刘党政班概率论期中：5 原题，8 原问组，14 个作答目标。新增三个记录，9 个目标完整复用。"
   ],
   "files": {
     "questions": "courses/MATH3007/questions.jsonl",
     "taxonomy": "courses/MATH3007/taxonomy.json"
   },
   "sha256": {
-    "questions": "6d5f9b71147e3bd21aade70d81eabad016e41a329982bd91fbe019768d1e6fe7",
+    "questions": "3666ac704ad2218c54f98fdf460c40f27c95fe57b31e23a1175a2ec5a0028de7",
     "taxonomy": "8bcbb167e8a45a6cbdb0de108504d8967f876c57452ed4e03339bd136536a8c5"
   }
 }
