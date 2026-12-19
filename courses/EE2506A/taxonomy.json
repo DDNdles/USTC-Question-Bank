@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "course_code": "EE2506A",
+  "nodes": [
+    {
+      "id": "ee.digital",
+      "parent_id": null,
+      "level": 1,
+      "name": "数字电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "ee.digital.counter",
+      "parent_id": "ee.digital",
+      "level": 2,
+      "name": "计数器与任意进制计数器设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "ee.digital.counter74160",
+      "parent_id": "ee.digital.counter",
+      "level": 3,
+      "name": "74160 同步十进制计数器及其级联应用",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -1,0 +1,922 @@
+{
+ "voter_id": "qwen4",
+ "model_id": "magpie/group/qwen-4-max:high",
+ "sample_size": 183,
+ "votes": [
+  {
+   "sample_id": "S001",
+   "verdict": "positive",
+   "reason": "know how to use 疑问词+不定式作宾语，C正确，题面完整"
+  },
+  {
+   "sample_id": "S002",
+   "verdict": "positive",
+   "reason": "a=9、F(y)=(y^3+18)/27、P(X≤Y)=8/27 均经独立积分核验正确"
+  },
+  {
+   "sample_id": "S003",
+   "verdict": "positive",
+   "reason": "Obwohl…so…doch 让步从句搭配正确，与笔记句型一致"
+  },
+  {
+   "sample_id": "S004",
+   "verdict": "positive",
+   "reason": "w_t=w-Δ(pv)，理想气体定温pv常数故相等，实际气体不等，推导正确"
+  },
+  {
+   "sample_id": "S005",
+   "verdict": "positive",
+   "reason": "da作时间副词引起倒装(da reiste…)，与句式吻合"
+  },
+  {
+   "sample_id": "S006",
+   "verdict": "positive",
+   "reason": "4期移动平均(5+5.4+5.8+6.2)/4=5.6，计算正确"
+  },
+  {
+   "sample_id": "S007",
+   "verdict": "positive",
+   "reason": "三相点/临界点概念比较准确，含T_c以上不能加压液化"
+  },
+  {
+   "sample_id": "S008",
+   "verdict": "positive",
+   "reason": "计数排序算法正确：c[i]为0起算名次，b[c[i]+1]放置，O(n^2)"
+  },
+  {
+   "sample_id": "S009",
+   "verdict": "positive",
+   "reason": "课程口径最敏感1000–4000Hz，题干到5000Hz判错合理，有据可查"
+  },
+  {
+   "sample_id": "S010",
+   "verdict": "positive",
+   "reason": "鼻周期与不同吸收率气味分子感知属嗅觉特异化，判对正确"
+  },
+  {
+   "sample_id": "S011",
+   "verdict": "positive",
+   "reason": "Wenn…doch…wäre 非真实愿望句，动词尾语序要求wenn，正确"
+  },
+  {
+   "sample_id": "S012",
+   "verdict": "positive",
+   "reason": "indem引导方式从句（通过按键开机），正确"
+  },
+  {
+   "sample_id": "S013",
+   "verdict": "positive",
+   "reason": "毛细管易被杂质阻塞需过滤洁净，答案与实验原理一致"
+  },
+  {
+   "sample_id": "S014",
+   "verdict": "positive",
+   "reason": "F_Y(y)=∫_{g(x)≤y}f dx及单调情形代换均正确"
+  },
+  {
+   "sample_id": "S015",
+   "verdict": "positive",
+   "reason": "Solange du Fieber hast, musst du im Bett bleiben 语法语义正确"
+  },
+  {
+   "sample_id": "S016",
+   "verdict": "positive",
+   "reason": "稳态近似k1k2/(k-1+2k2)与平衡假设k1k2/k-1及条件k-1≫2k2全部核验正确"
+  },
+  {
+   "sample_id": "S017",
+   "verdict": "positive",
+   "reason": "d∝√L，√(4.5/0.5)=3，B更远为A的3倍，计算正确"
+  },
+  {
+   "sample_id": "S018",
+   "verdict": "positive",
+   "reason": "Mark-Houwink经验式需绝对法标定K、a，属相对方法，正确"
+  },
+  {
+   "sample_id": "S019",
+   "verdict": "positive",
+   "reason": "D=9.8e-11、d=4.45e-9、M=27.8kg/mol 数值复核一致"
+  },
+  {
+   "sample_id": "S020",
+   "verdict": "positive",
+   "reason": "乙醇介电常数低溶剂化弱、取代基效应屏蔽小致ρ增大，解释合理"
+  },
+  {
+   "sample_id": "S021",
+   "verdict": "positive",
+   "reason": "私有产权定义与激励/交换作用表述准确，与课程参考答案一致"
+  },
+  {
+   "sample_id": "S022",
+   "verdict": "positive",
+   "reason": "短期调控/长期调控两分类与课程笔记原文一致，解释合理"
+  },
+  {
+   "sample_id": "S023",
+   "verdict": "positive",
+   "reason": "胞间层/初生壁/次生壁结构成分与功能描述准确"
+  },
+  {
+   "sample_id": "S024",
+   "verdict": "positive",
+   "reason": "膨胀-收缩-再膨胀与源资料术语及填空答案一致，已核对原文"
+  },
+  {
+   "sample_id": "S025",
+   "verdict": "positive",
+   "reason": "精装/平装书与机票差别定价例子恰当，弹性分析正确"
+  },
+  {
+   "sample_id": "S026",
+   "verdict": "positive",
+   "reason": "相对速度为零变质量摆方程φ̈+β/(ml)φ̇+g/l sinφ=0推导核验正确"
+  },
+  {
+   "sample_id": "S027",
+   "verdict": "positive",
+   "reason": "F=6.5×1.04/1.03≈6.56及套利0.065元/美元复算正确"
+  },
+  {
+   "sample_id": "S028",
+   "verdict": "positive",
+   "reason": "已核对源PDF答案λ固定≈2.28；下标修正与源答案部分一致，正激波物理估算吻合"
+  },
+  {
+   "sample_id": "S029",
+   "verdict": "positive",
+   "reason": "基因组庞大原因与垃圾DNA功能讨论符合分子生物学共识，表述平衡"
+  },
+  {
+   "sample_id": "S030",
+   "verdict": "positive",
+   "reason": "bevor时间从句与erst sehen语境吻合，动词尾语序正确"
+  },
+  {
+   "sample_id": "S031",
+   "verdict": "positive",
+   "reason": "三玻色子对称化1/√6Σ置换，正交归一轨道下归一化正确"
+  },
+  {
+   "sample_id": "S032",
+   "verdict": "positive",
+   "reason": "分段总需求15-2.5P/5-0.5P及P=4得5件、P=10得0件均正确"
+  },
+  {
+   "sample_id": "S033",
+   "verdict": "positive",
+   "reason": "表面活性剂显著降表面张力+正吸附表述正确，题干虽简但可答"
+  },
+  {
+   "sample_id": "S034",
+   "verdict": "positive",
+   "reason": "压高公式p0=ph·10^(h/18400(1+tm/273))形式正确，换算理由成立"
+  },
+  {
+   "sample_id": "S035",
+   "verdict": "positive",
+   "reason": "11750/11250/4500/9500保证金数值全部复算正确"
+  },
+  {
+   "sample_id": "S036",
+   "verdict": "positive",
+   "reason": "气相内禀效应大、水相溶剂化屏蔽与熵主导的解释符合物理有机化学"
+  },
+  {
+   "sample_id": "S037",
+   "verdict": "positive",
+   "reason": "1葡萄糖~1I2~2硫代硫酸钠返滴定计算式与粗配原因均正确，文本完整"
+  },
+  {
+   "sample_id": "S038",
+   "verdict": "positive",
+   "reason": "临界阻尼2√(NJ)、阻尼比与时间/距离常数公式与复习提纲原文一致"
+  },
+  {
+   "sample_id": "S039",
+   "verdict": "positive",
+   "reason": "独立用卡氏定理积分复算：弯曲(5π/4+13/6)、扭转(13π/4-6)系数与官方答案完全一致"
+  },
+  {
+   "sample_id": "S040",
+   "verdict": "positive",
+   "reason": "中子寿命=慢化时间+扩散时间，故寿命最大，C正确"
+  },
+  {
+   "sample_id": "S041",
+   "verdict": "positive",
+   "reason": "惯量矩阵[[20,0,2],[0,20,4],[2,4,20]]特征值20±2√5、20及主轴矢量逐项复算正确"
+  },
+  {
+   "sample_id": "S042",
+   "verdict": "positive",
+   "reason": "早材/晚材与年轮线形成机理正确，个别字误（夏末春初等）不影响实质内容"
+  },
+  {
+   "sample_id": "S043",
+   "verdict": "positive",
+   "reason": "密码子三联体/简并/摆动/通用/连续/方向/偏爱等特性齐全正确"
+  },
+  {
+   "sample_id": "S044",
+   "verdict": "positive",
+   "reason": "增强子六条性质与课程笔记原文一致，符合标准教材表述"
+  },
+  {
+   "sample_id": "S045",
+   "verdict": "positive",
+   "reason": "已核对原卷扫描图确为(1-t)e^{-t²/2}；录入忠实，答案正确指出原卷笔误并给出Mexican-hat对照验证，计算无误"
+  },
+  {
+   "sample_id": "S046",
+   "verdict": "positive",
+   "reason": "孩子兄弟链表BFS按层输出边算法正确，每边恰输出一次，O(n)"
+  },
+  {
+   "sample_id": "S047",
+   "verdict": "positive",
+   "reason": "弧弹性方程解得d=10/33、P2=23/33≈0.697，回代检验正确"
+  },
+  {
+   "sample_id": "S048",
+   "verdict": "positive",
+   "reason": "热线King公式、超声时差法、皮托管压差原理与复习提纲一致"
+  },
+  {
+   "sample_id": "S049",
+   "verdict": "positive",
+   "reason": "TTL导通功耗13.09mW>截止4.2mW，各电阻功耗复算正确，结论符合TTL特性"
+  },
+  {
+   "sample_id": "S050",
+   "verdict": "positive",
+   "reason": "叶绿体外被/类囊体基粒/基质结构与光合功能描述准确"
+  },
+  {
+   "sample_id": "S051",
+   "verdict": "positive",
+   "reason": "M_T=πD³τ_s/32与第三强度理论σ≤√3τ_s推导核验正确"
+  },
+  {
+   "sample_id": "S052",
+   "verdict": "positive",
+   "reason": "饱和状态气液动态平衡、饱和温压一一对应表述正确"
+  },
+  {
+   "sample_id": "S053",
+   "verdict": "positive",
+   "reason": "压缩功→内能、温升及可能散热的能量分析正确，与试卷提示一致"
+  },
+  {
+   "sample_id": "S054",
+   "verdict": "positive",
+   "reason": "配方(p+λ)²/2m-λ²/2m，E_n=E_n⁰-λ²/2m及规范变换本征函数验证正确"
+  },
+  {
+   "sample_id": "S055",
+   "verdict": "positive",
+   "reason": "光滑样条df=tr(Sλ)、λ→∞线性/λ=0插值、GCV与LOOCV公式均正确"
+  },
+  {
+   "sample_id": "S056",
+   "verdict": "positive",
+   "reason": "涡街产生条件与涡激共振危害正确，塔科马实为颤振的澄清准确，与源资料一致"
+  },
+  {
+   "sample_id": "S057",
+   "verdict": "positive",
+   "reason": "雷诺1883管流实验层流/湍流两种流态，答案正确"
+  },
+  {
+   "sample_id": "S058",
+   "verdict": "positive",
+   "reason": "缺失/易位定位、ClB法、玉米保持系、家蚕限性遗传应用与遗传学简报一致"
+  },
+  {
+   "sample_id": "S059",
+   "verdict": "positive",
+   "reason": "稳定/不稳定分类正确，快排希尔堆排序不稳定实例逐一推演成立"
+  },
+  {
+   "sample_id": "S060",
+   "verdict": "positive",
+   "reason": "ω常矢量证明与ω×H_O得力偶矩公式推导正确，与题给表达式一致"
+  },
+  {
+   "sample_id": "S061",
+   "verdict": "positive",
+   "reason": "比邻星为独立恒星不属太阳系，C正确，其余均为太阳系矮行星"
+  },
+  {
+   "sample_id": "S062",
+   "verdict": "positive",
+   "reason": "火箭a=2100/(100-t)-9.8与v=-9.8t+2100ln(100/(100-t))三时刻数值复算一致"
+  },
+  {
+   "sample_id": "S063",
+   "verdict": "positive",
+   "reason": "D语法规范正确；A搭配/B less可数/C data复数错误分析均成立"
+  },
+  {
+   "sample_id": "S064",
+   "verdict": "positive",
+   "reason": "口语讨论题给出Yes/No参考回答，转录自教师PPT要点，完整可答"
+  },
+  {
+   "sample_id": "S065",
+   "verdict": "positive",
+   "reason": "孩子兄弟链表叶子计数递归正确，firstchild为空即叶子，O(n)"
+  },
+  {
+   "sample_id": "S066",
+   "verdict": "positive",
+   "reason": "HR/NHEJ两修复途径与Cas9敲除/敲入联系表述准确"
+  },
+  {
+   "sample_id": "S067",
+   "verdict": "positive",
+   "reason": "建堆筛选过程逐步复核无误，[87,61,39,40,20,17,31,15]及删堆顶后数组正确"
+  },
+  {
+   "sample_id": "S068",
+   "verdict": "positive",
+   "reason": "bis时间从句（唱到孩子睡着）语义语法正确，与笔记句型一致"
+  },
+  {
+   "sample_id": "S069",
+   "verdict": "positive",
+   "reason": "烧成温度定义、陶/瓷温度范围与测定方法符合科技考古共识"
+  },
+  {
+   "sample_id": "S070",
+   "verdict": "positive",
+   "reason": "AAS单色器狭缝/反射镜/光栅组成与分离共振线作用正确"
+  },
+  {
+   "sample_id": "S071",
+   "verdict": "positive",
+   "reason": "长旋光管增大读数降低相对误差，α=[α]lc分析正确"
+  },
+  {
+   "sample_id": "S072",
+   "verdict": "positive",
+   "reason": "低速风洞Ma/Re/湍流度/稳定性均匀性参数与源资料一致"
+  },
+  {
+   "sample_id": "S073",
+   "verdict": "positive",
+   "reason": "水中爆炸超压大、正压时间短、波速近声速及介质原因与源资料和物理一致"
+  },
+  {
+   "sample_id": "S074",
+   "verdict": "positive",
+   "reason": "dessen第二格关系从句译文语法语义正确"
+  },
+  {
+   "sample_id": "S075",
+   "verdict": "positive",
+   "reason": "sum-r-largest共轭为{0≤y≤1,Σy=r}示性函数，各情形推导正确；PSD上rank拟凹故-rank拟凸成立"
+  },
+  {
+   "sample_id": "S076",
+   "verdict": "positive",
+   "reason": "a price (that) the average person could afford，省略关系代词D正确"
+  },
+  {
+   "sample_id": "S077",
+   "verdict": "positive",
+   "reason": "自身免疫与过敏三异三同（靶标/机制/遗传环境；耐受失败/遗传环境/淋巴细胞炎症）准确"
+  },
+  {
+   "sample_id": "S078",
+   "verdict": "positive",
+   "reason": "已核对原卷扫描图确为+aX_{t-2}，φ2=-a平稳域-0.9<a<1推导正确，官方答案符号笔误已如实注明"
+  },
+  {
+   "sample_id": "S079",
+   "verdict": "positive",
+   "reason": "堆插入上浮算法正确，O(log n)，与提示叶子向根调整一致"
+  },
+  {
+   "sample_id": "S080",
+   "verdict": "positive",
+   "reason": "ω=(0,√2,-1)、v_P2=√2 i、瞬轴x=0,y=√2ζ,z=-ζ叉积复算正确，原解k笔误已更正"
+  },
+  {
+   "sample_id": "S081",
+   "verdict": "positive",
+   "reason": "三期二叉树p=0.5633、call=15.73/put=12.21逐节点复算正确，且满足put-call parity"
+  },
+  {
+   "sample_id": "S082",
+   "verdict": "positive",
+   "reason": "量热计非严格绝热、雷诺图解法定量校正热交换，答案正确"
+  },
+  {
+   "sample_id": "S083",
+   "verdict": "positive",
+   "reason": "能量角动量守恒得u²-4u+3=0、r_max=3R，半长轴a=2R独立复核一致"
+  },
+  {
+   "sample_id": "S084",
+   "verdict": "positive",
+   "reason": "强化学习定义与三范式对比表（依据/数据/决策/目标）与课件一致且正确"
+  },
+  {
+   "sample_id": "S085",
+   "verdict": "positive",
+   "reason": "MC=3Q²-12Q+30、Q=6、利润176及二阶条件均复算正确"
+  },
+  {
+   "sample_id": "S086",
+   "verdict": "positive",
+   "reason": "白光等差线消光顺序与补色顺序符合光弹性规律，与源资料一致"
+  },
+  {
+   "sample_id": "S087",
+   "verdict": "positive",
+   "reason": "鲸高浓度尿/四肢退化/肋骨无胸骨附着正确，无鳔排除B，ACD成立"
+  },
+  {
+   "sample_id": "S088",
+   "verdict": "positive",
+   "reason": "依数性/光散射/超速离心/GPC/MALDI-TOF等方法列举正确，端基归类略宽不影响实质"
+  },
+  {
+   "sample_id": "S089",
+   "verdict": "positive",
+   "reason": "朗肯循环h-s图各过程文字描述完整准确，提效措施齐全"
+  },
+  {
+   "sample_id": "S090",
+   "verdict": "positive",
+   "reason": "43/127/254.25/2.718的8421BCD逐位转换全部正确"
+  },
+  {
+   "sample_id": "S091",
+   "verdict": "positive",
+   "reason": "PPF截距100/250直线、100页社会学机会成本40页经济学正确"
+  },
+  {
+   "sample_id": "S092",
+   "verdict": "positive",
+   "reason": "CO2减半对流层变薄、注水先增厚后失控温室蒸干变薄的定性推理合理，(2)(3)问自包含"
+  },
+  {
+   "sample_id": "S093",
+   "verdict": "positive",
+   "reason": "恒沸点定义（气液同组成、T-x极值）与拉乌尔定律大偏差成因正确"
+  },
+  {
+   "sample_id": "S094",
+   "verdict": "positive",
+   "reason": "程序复核Haar小波包全树系数与DP：字面代价最优{000,001,01,1}=3、|·|口径{000,0010,0011,01,1}=7均正确"
+  },
+  {
+   "sample_id": "S095",
+   "verdict": "positive",
+   "reason": "主瓣/旁瓣/尾瓣定义与天线方向图描述正确"
+  },
+  {
+   "sample_id": "S096",
+   "verdict": "positive",
+   "reason": "理性无知/集中收益分散成本/选举周期/寻租等公共选择分析合理"
+  },
+  {
+   "sample_id": "S097",
+   "verdict": "positive",
+   "reason": "表皮保护组织/叶肉同化组织/叶脉维管机械组织及功能描述准确"
+  },
+  {
+   "sample_id": "S098",
+   "verdict": "positive",
+   "reason": "要素回报/技能偏向技术贸易/城乡区域/再分配不足/垄断租金因素归纳合理"
+  },
+  {
+   "sample_id": "S099",
+   "verdict": "positive",
+   "reason": "H2O C2v四操作、正四棱锥C4v八操作列举正确"
+  },
+  {
+   "sample_id": "S100",
+   "verdict": "positive",
+   "reason": "零点系统误差需校正、蒸馏水无旋光性可校零，正确"
+  },
+  {
+   "sample_id": "S101",
+   "verdict": "positive",
+   "reason": "H/S矩阵、E_A=(α+2β)/(1+2s)与二重简并E_E=(α-β)/(1-s)、H3的²E态Jahn-Teller畸变推理均正确"
+  },
+  {
+   "sample_id": "S102",
+   "verdict": "positive",
+   "reason": "批发商/零售商定义与中间商匹配供需降低交易成本等作用表述准确"
+  },
+  {
+   "sample_id": "S103",
+   "verdict": "positive",
+   "reason": "实体/参照/用户定义完整性三类正确"
+  },
+  {
+   "sample_id": "S104",
+   "verdict": "positive",
+   "reason": "涡度平流/温度平流与槽脊配置、涡度热力因子发展移动规律符合天气学标准结论"
+  },
+  {
+   "sample_id": "S105",
+   "verdict": "positive",
+   "reason": "PBE [H+]=[SO4²⁻]+[OH⁻]正确，h²+Kah-Kac=0解得h=0.0270、pH=1.57复核一致"
+  },
+  {
+   "sample_id": "S106",
+   "verdict": "positive",
+   "reason": "变浓度测E外推m→0得E⊖再回代Nernst求γ±方法正确"
+  },
+  {
+   "sample_id": "S107",
+   "verdict": "positive",
+   "reason": "体积全息再现服从布拉格定律，正确"
+  },
+  {
+   "sample_id": "S108",
+   "verdict": "positive",
+   "reason": "杂质降熔点宽熔距为熔点测纯度依据，判断正确"
+  },
+  {
+   "sample_id": "S109",
+   "verdict": "positive",
+   "reason": "磁流体平衡p+B²/2μ0守恒、p0max=B0²/2μ0、B=B0sin、j_θ及抗磁场积分全部独立核验正确"
+  },
+  {
+   "sample_id": "S110",
+   "verdict": "positive",
+   "reason": "各光谱法进样方式与介质要求（水紫外透明/红外活性KBr压片）与讲义一致且正确"
+  },
+  {
+   "sample_id": "S111",
+   "verdict": "positive",
+   "reason": "金属导热随温升减小、气体增大、水0-100℃增大，机理核验正确"
+  },
+  {
+   "sample_id": "S112",
+   "verdict": "positive",
+   "reason": "种类/形式/品牌三层次生命周期差异与钟表举例符合营销学原理"
+  },
+  {
+   "sample_id": "S113",
+   "verdict": "positive",
+   "reason": "单光子自身波函数通过双缝自干涉，C正确"
+  },
+  {
+   "sample_id": "S114",
+   "verdict": "positive",
+   "reason": "Alfvén模不可压ρ1=0故重力项ρ1g消失，色散关系不含g，推导正确"
+  },
+  {
+   "sample_id": "S115",
+   "verdict": "positive",
+   "reason": "通胀定义/CPI等衡量/货币数量论关系/利弊分析均准确"
+  },
+  {
+   "sample_id": "S116",
+   "verdict": "positive",
+   "reason": "冗余/非必需基因/条件表型/二倍体掩盖与合成致死SGA、PARP-BRCA应用正确"
+  },
+  {
+   "sample_id": "S117",
+   "verdict": "positive",
+   "reason": "全息干涉记录振幅位相、衍射再现±1级虚像共轭像描述正确"
+  },
+  {
+   "sample_id": "S118",
+   "verdict": "positive",
+   "reason": "Ag⁺用Ni(CN)4²⁻置换滴定释放Ni²⁺再EDTA滴定，C正确"
+  },
+  {
+   "sample_id": "S119",
+   "verdict": "positive",
+   "reason": "200在CPython小整数缓存内a is b为True，A正确（缓存上界表述小疵不影响结论）"
+  },
+  {
+   "sample_id": "S120",
+   "verdict": "positive",
+   "reason": "临界堆稳态单群扩散本征解对应真实通量分布，B正确"
+  },
+  {
+   "sample_id": "S121",
+   "verdict": "positive",
+   "reason": "直接/间接化学发光分类与能量传递机制表述正确"
+  },
+  {
+   "sample_id": "S122",
+   "verdict": "positive",
+   "reason": "κ≈1.4、νcr=0.528、两工况速度822/1335与流量0.044/0.054逐步复算一致"
+  },
+  {
+   "sample_id": "S123",
+   "verdict": "positive",
+   "reason": "偏好/替代品价格/生产者转行三情形供求移动与价格方向正确，无需原图即可作答"
+  },
+  {
+   "sample_id": "S124",
+   "verdict": "positive",
+   "reason": "von+第三格复数关系代词denen正确"
+  },
+  {
+   "sample_id": "S125",
+   "verdict": "positive",
+   "reason": "AAS原子化器作用/要求/火焰非火焰类型与讲义一致"
+  },
+  {
+   "sample_id": "S126",
+   "verdict": "positive",
+   "reason": "无套利区间[549×1.055,550×1.06]=[579.20,583.00]及两侧套利策略正确"
+  },
+  {
+   "sample_id": "S127",
+   "verdict": "positive",
+   "reason": "ASA水解耗3OH⁻、酚酞终点回滴净耗2NaOH，计算式与物料电荷衡算一致"
+  },
+  {
+   "sample_id": "S128",
+   "verdict": "positive",
+   "reason": "酸效应/辅助配位/羟基配位降稳定性，'所有副反应'笼统断言错误，选A正确"
+  },
+  {
+   "sample_id": "S129",
+   "verdict": "positive",
+   "reason": "量子产率与荧光寿命1/e定义及指数衰减式正确"
+  },
+  {
+   "sample_id": "S130",
+   "verdict": "positive",
+   "reason": "宽平稳定义（常均值、二阶矩有限、自协方差仅依赖时差）与官方答案一致"
+  },
+  {
+   "sample_id": "S131",
+   "verdict": "positive",
+   "reason": "cosθ=0.954→17.4°、Kelvin得2.17kPa、助沸附加压56.2kPa→过热12.4K全部独立复核正确"
+  },
+  {
+   "sample_id": "S132",
+   "verdict": "positive",
+   "reason": "自发（复制错误/自发损伤/转座/不等交换）与诱发（射线/化学）分子基础与简报一致"
+  },
+  {
+   "sample_id": "S133",
+   "verdict": "positive",
+   "reason": "大batch下激活值/梯度内存线性增长先耗尽，B正确"
+  },
+  {
+   "sample_id": "S134",
+   "verdict": "positive",
+   "reason": "闭区间连续函数最值定理成立，A正确"
+  },
+  {
+   "sample_id": "S135",
+   "verdict": "positive",
+   "reason": "1mg沉淀损失对应Al 0.529mg/0.0587mg换算正确"
+  },
+  {
+   "sample_id": "S136",
+   "verdict": "positive",
+   "reason": "HF/HF2⁻体系CBE与MBE联立数值求h方案正确，弱酸近似初值合理"
+  },
+  {
+   "sample_id": "S137",
+   "verdict": "positive",
+   "reason": "化学/物理/核爆炸三分类与源资料'按形态'原文及答案一致"
+  },
+  {
+   "sample_id": "S138",
+   "verdict": "positive",
+   "reason": "PPF上点有效率、内部无效率、外部不可达表述正确"
+  },
+  {
+   "sample_id": "S139",
+   "verdict": "positive",
+   "reason": "bevor时间从句（离开前再来电）正确"
+  },
+  {
+   "sample_id": "S140",
+   "verdict": "positive",
+   "reason": "je…umso…比例从句搭配正确"
+  },
+  {
+   "sample_id": "S141",
+   "verdict": "positive",
+   "reason": "胼胝体后部切断阻感觉信息传递、前部涉语义，与课程笔记一致"
+  },
+  {
+   "sample_id": "S142",
+   "verdict": "positive",
+   "reason": "解析函数无穷阶可导且沿路径积分存在，命题真，A正确"
+  },
+  {
+   "sample_id": "S143",
+   "verdict": "positive",
+   "reason": "红外光热效应主引起温度变化，D与源答案一致"
+  },
+  {
+   "sample_id": "S144",
+   "verdict": "positive",
+   "reason": "孟德尔七条基本假设与遗传学简报原文一致"
+  },
+  {
+   "sample_id": "S145",
+   "verdict": "positive",
+   "reason": "冈崎片段主体为DNA带RNA引物，题干'RNA片段'错误，B正确"
+  },
+  {
+   "sample_id": "S146",
+   "verdict": "positive",
+   "reason": "超声速风洞启动产生启动激波，与源资料答案一致"
+  },
+  {
+   "sample_id": "S147",
+   "verdict": "positive",
+   "reason": "双面坡口对称分层交替焊、清根及变形裂纹分析符合焊接工艺原则，配图在录"
+  },
+  {
+   "sample_id": "S148",
+   "verdict": "positive",
+   "reason": "现金转存款全准备时货币供给不变、部分贷出创造存款增加，C正确"
+  },
+  {
+   "sample_id": "S149",
+   "verdict": "positive",
+   "reason": "索氏提取器虹吸原理、茶叶咖啡因95%乙醇提取正确"
+  },
+  {
+   "sample_id": "S150",
+   "verdict": "positive",
+   "reason": "新产品构想评价含需求/竞争/匹配/可行性与概念测试建议，分析合理"
+  },
+  {
+   "sample_id": "S151",
+   "verdict": "positive",
+   "reason": "Cbc21≡Cmc21、Abc2≡Abm2等价推导正确，Pnma八等效位置群闭包核验成立，俯视图在录"
+  },
+  {
+   "sample_id": "S152",
+   "verdict": "positive",
+   "reason": "相关峰拟合/N-R/梯度法等亚像素算法与源资料一致且原理正确"
+  },
+  {
+   "sample_id": "S153",
+   "verdict": "positive",
+   "reason": "je…desto…比例从句语序正确"
+  },
+  {
+   "sample_id": "S154",
+   "verdict": "positive",
+   "reason": "联合正态线性变换Cov(U,V)=σ²-σ²=0故独立，推导正确"
+  },
+  {
+   "sample_id": "S155",
+   "verdict": "positive",
+   "reason": "渠道扁平化趋势与经销商职能不可替代的辩证评价合理"
+  },
+  {
+   "sample_id": "S156",
+   "verdict": "positive",
+   "reason": "和田/岫岩/独山/绿松石等产地及红山良渚玉料溯源表述准确"
+  },
+  {
+   "sample_id": "S157",
+   "verdict": "positive",
+   "reason": "季节MA模型γk逐项展开核验，ρ11=ρ13=θ1θ12/((1+θ1²)(1+θ12²))、ρ12=-θ12/(1+θ12²)正确"
+  },
+  {
+   "sample_id": "S158",
+   "verdict": "positive",
+   "reason": "标定HCl用无水Na2CO3，其余基准物质用途辨析正确，A正确"
+  },
+  {
+   "sample_id": "S159",
+   "verdict": "positive",
+   "reason": "领先/跟随/补缺/合作/引进/延伸等新产品开发策略归纳正确"
+  },
+  {
+   "sample_id": "S160",
+   "verdict": "positive",
+   "reason": "with whose help引导非限定定语从句正确，B正确"
+  },
+  {
+   "sample_id": "S161",
+   "verdict": "positive",
+   "reason": "天气雷达接收自身发射脉冲的后向散射回波，表述正确"
+  },
+  {
+   "sample_id": "S162",
+   "verdict": "positive",
+   "reason": "tun→tat/getan（haben）正确"
+  },
+  {
+   "sample_id": "S163",
+   "verdict": "positive",
+   "reason": "防盗杆转移风险负外部性、报警器威慑正外部性分析正确"
+  },
+  {
+   "sample_id": "S164",
+   "verdict": "positive",
+   "reason": "können→konnte/gekonnt及情态动词完成时说明正确"
+  },
+  {
+   "sample_id": "S165",
+   "verdict": "positive",
+   "reason": "记忆编码/存储/提取三过程正确，A正确"
+  },
+  {
+   "sample_id": "S166",
+   "verdict": "positive",
+   "reason": "表观遗传定义与DNA甲基化/组蛋白修饰/ncRNA机制举例准确"
+  },
+  {
+   "sample_id": "S167",
+   "verdict": "positive",
+   "reason": "蒸干致杂质包夹与结晶水丢失，应浓缩冷却结晶，解释正确"
+  },
+  {
+   "sample_id": "S168",
+   "verdict": "positive",
+   "reason": "联苯0°/90°/中间扭角对应D2h/D2d/D2点群正确"
+  },
+  {
+   "sample_id": "S169",
+   "verdict": "positive",
+   "reason": "同温汽化潜热与凝结潜热相等r=h''-h'，正确"
+  },
+  {
+   "sample_id": "S170",
+   "verdict": "positive",
+   "reason": "暴雨地区阈值、水汽上升时间地形条件与天气尺度系统与复习重点一致"
+  },
+  {
+   "sample_id": "S171",
+   "verdict": "positive",
+   "reason": "一级反应ln(αt-α∞)-t斜率法，计时平移不改斜率不影响k，正确"
+  },
+  {
+   "sample_id": "S172",
+   "verdict": "positive",
+   "reason": "脊髓反射/脑干/皮质计划/小脑基底节辅助的分布式层级控制描述正确"
+  },
+  {
+   "sample_id": "S173",
+   "verdict": "positive",
+   "reason": "红超巨星参宿四温度低B-V大，B正确"
+  },
+  {
+   "sample_id": "S174",
+   "verdict": "positive",
+   "reason": "平价p=1.26及p=2/p=1两侧套利0.76/0.27复算正确"
+  },
+  {
+   "sample_id": "S175",
+   "verdict": "positive",
+   "reason": "碘坑致剩余反应性负、强迫停堆时间及停堆前降功率缓解方法正确"
+  },
+  {
+   "sample_id": "S176",
+   "verdict": "positive",
+   "reason": "由μ_J积分v/T=-a/3T³+f(p)并用理想气体极限定f，pv=R_gT-ap/3T²推导正确"
+  },
+  {
+   "sample_id": "S177",
+   "verdict": "positive",
+   "reason": "高空风定义与示踪/平台直接测量/多普勒遥感三类方法与提纲一致"
+  },
+  {
+   "sample_id": "S178",
+   "verdict": "positive",
+   "reason": "cKa≥10⁻⁸与Ka1/Ka2≥10⁶分步滴定判据与课程参考解答一致且合理"
+  },
+  {
+   "sample_id": "S179",
+   "verdict": "positive",
+   "reason": "云/雾/晴空/降水四类气象回波与源资料一致"
+  },
+  {
+   "sample_id": "S180",
+   "verdict": "positive",
+   "reason": "LIF装置90°收集PMT门积分、激发谱/色散荧光谱原理与适用范围正确，示意图在录"
+  },
+  {
+   "sample_id": "S181",
+   "verdict": "positive",
+   "reason": "T2≈548.8/T3≈1055.6/T4≈459.7、η=52.6%、Wnet=3.27kJ、ηC=72.7%全部独立复算一致"
+  },
+  {
+   "sample_id": "S182",
+   "verdict": "positive",
+   "reason": "零至三级渠道利弊及密集/选择/独家与垂直水平系统分类正确"
+  },
+  {
+   "sample_id": "S183",
+   "verdict": "positive",
+   "reason": "steigen→stieg/ist gestiegen（sein助动词）正确"
+  }
+ ]
+}

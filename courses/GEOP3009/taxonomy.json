@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "course_code": "GEOP3009",
+  "nodes": [
+    {
+      "id": "cgeop3009.atmos-structure",
+      "parent_id": null,
+      "level": 1,
+      "name": "高层大气结构与光化学",
+      "chapter_ref": "第一章"
+    },
+    {
+      "id": "cgeop3009.atmos-dynamics",
+      "parent_id": null,
+      "level": 1,
+      "name": "高层大气运动与波动",
+      "chapter_ref": "第二章"
+    },
+    {
+      "id": "cgeop3009.ionosphere-photochem",
+      "parent_id": null,
+      "level": 1,
+      "name": "电离层结构与光化学",
+      "chapter_ref": "第三章"
+    },
+    {
+      "id": "cgeop3009.ionosphere-dynamics",
+      "parent_id": null,
+      "level": 1,
+      "name": "电离层动力学、扩散与电场",
+      "chapter_ref": "第四、五章"
+    },
+    {
+      "id": "cgeop3009.solar-physics",
+      "parent_id": null,
+      "level": 1,
+      "name": "太阳物理基础",
+      "chapter_ref": "太阳部分"
+    }
+  ]
+}

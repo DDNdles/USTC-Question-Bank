@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "course_code": "019175",
+  "nodes": [
+    {
+      "id": "c019175.error-stats",
+      "parent_id": null,
+      "level": 1,
+      "name": "误差与数理统计",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.error-types",
+      "parent_id": "c019175.error-stats",
+      "level": 2,
+      "name": "误差类型、精密度与有效数字",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.stat-tests",
+      "parent_id": "c019175.error-stats",
+      "level": 2,
+      "name": "显著性检验与统计推断",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.acid-base",
+      "parent_id": null,
+      "level": 1,
+      "name": "酸碱平衡与酸碱滴定",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.acid-base-equilibrium",
+      "parent_id": "c019175.acid-base",
+      "level": 2,
+      "name": "酸碱平衡、分布分数与质子条件",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.buffer",
+      "parent_id": "c019175.acid-base",
+      "level": 2,
+      "name": "缓冲溶液与缓冲容量",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.acid-base-titration",
+      "parent_id": "c019175.acid-base",
+      "level": 2,
+      "name": "酸碱滴定、指示剂与终点误差",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.complex",
+      "parent_id": null,
+      "level": 1,
+      "name": "配位滴定",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.edta-condition",
+      "parent_id": "c019175.complex",
+      "level": 2,
+      "name": "副反应系数与条件稳定常数",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.complex-titration",
+      "parent_id": "c019175.complex",
+      "level": 2,
+      "name": "配位滴定方式、指示剂与滴定误差",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.redox",
+      "parent_id": null,
+      "level": 1,
+      "name": "氧化还原滴定",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.nernst",
+      "parent_id": "c019175.redox",
+      "level": 2,
+      "name": "Nernst 方程与条件电势",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.redox-methods",
+      "parent_id": "c019175.redox",
+      "level": 2,
+      "name": "氧化还原滴定曲线、终点误差与滴定方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.precip",
+      "parent_id": null,
+      "level": 1,
+      "name": "沉淀滴定与重量分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.precip-titration",
+      "parent_id": "c019175.precip",
+      "level": 2,
+      "name": "沉淀滴定法（莫尔法、福尔哈德法、法扬斯法）",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.gravimetric",
+      "parent_id": "c019175.precip",
+      "level": 2,
+      "name": "沉淀溶解度、共沉淀与重量分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.separation",
+      "parent_id": null,
+      "level": 1,
+      "name": "分离与富集方法",
+      "chapter_ref": null
+    },
+    {
+      "id": "c019175.extraction",
+      "parent_id": "c019175.separation",
+      "level": 2,
+      "name": "溶剂萃取、分配定律与干扰消除",
+      "chapter_ref": null
+    }
+  ]
+}

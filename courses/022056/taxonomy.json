@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "course_code": "022056",
+  "nodes": [
+    {
+      "id": "k1",
+      "parent_id": null,
+      "level": 1,
+      "name": "静力学",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.1",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "力系简化与平衡",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.2",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "虚位移原理与虚功原理",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2",
+      "parent_id": null,
+      "level": 1,
+      "name": "运动学",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.1",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "点的运动与刚体平面运动",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.2",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "刚体空间运动与相对运动",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3",
+      "parent_id": null,
+      "level": 1,
+      "name": "动力学",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.1",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "转动惯量与动量矩定理",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.2",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "动能定理与达朗贝尔原理",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.3",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "拉格朗日与哈密顿力学",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4",
+      "parent_id": null,
+      "level": 1,
+      "name": "刚体动力学与定点运动",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.1",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "对称刚体定点运动与陀螺",
+      "chapter_ref": null
+    }
+  ]
+}

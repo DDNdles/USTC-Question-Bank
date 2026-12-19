@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "code": "210074",
+  "name": "电子技术实验II",
+  "name_en": "Electronic Technology Experiment II",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "本批收录《电子技术实验II》也西书架讲义资源中可独立作答、且与 210073 已录题目去重后的思考题，共 23 题，覆盖电子测量仪器使用、一阶 RC 电路部分思考题、集成运放基本应用、门电路与组合逻辑、编码/译码/数据选择器、移位寄存器、555 定时器以及抢答器、数字钟等综合数字系统。",
+  "stats": {
+    "total": 23,
+    "quarantined": 0,
+    "taxonomy_nodes": 9,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 23
+    },
+    "by_type": {
+      "solve": 23
+    },
+    "by_difficulty": {
+      "1": 1,
+      "2": 11,
+      "3": 5,
+      "4": 6,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_study",
+      "count": 23,
+      "rights": "third_party_notes",
+      "description": "也西书架电子技术实验II讲义资源（101/112 实验室实验讲义及电子技术实验II讲义扫描版）中的思考题与设计题"
+    }
+  ],
+  "known_notes": [
+    "xh_study：扫描图直读，已自查，待人工复查（本批题源为扫描版实验讲义 PDF，题干与公式由扫描页逐页直读并对照自查，quality.note 标注“扫描图直读，待复查”；3 道题配有从讲义扫描页裁剪的电路图 fig_2-7a/fig_2-8/fig_3-2，另数字钟题配有按讲义文字整理绘制的逻辑连接示意图 fig_digital_clock_logic.svg）。",
+    "与共享书架资源重叠的 14 道跨课程重复题已归并至 210073 题库并从本课移除；101/112 讲义思考题第25题两小问中的第(2)问属 210073 已录题目，本课仅保留第(1)问 Uo=2Ui1+Ui2-3Ui3。"
+  ],
+  "files": {
+    "questions": "courses/210074/questions.jsonl",
+    "taxonomy": "courses/210074/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "234cd0026788ebef9663b4e4057fd8469c04a9e5e9146b402f8a044b87cddd13",
+    "taxonomy": "ad6a0bfc4eb9bee9e4f8f11ce49f4f2b476de69772de14551e88af324417d94d"
+  }
+}

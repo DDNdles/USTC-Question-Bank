@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "CHEM3002",
+  "nodes": [
+    {
+      "id": "cchem3002.basics",
+      "parent_id": null,
+      "level": 1,
+      "name": "光谱测量基础与辐射跃迁理论",
+      "chapter_ref": null
+    },
+    {
+      "id": "cchem3002.rotation",
+      "parent_id": null,
+      "level": 1,
+      "name": "双原子分子转动光谱",
+      "chapter_ref": null
+    },
+    {
+      "id": "cchem3002.vibration-rotation",
+      "parent_id": null,
+      "level": 1,
+      "name": "双原子分子振动与振动-转动光谱",
+      "chapter_ref": null
+    },
+    {
+      "id": "cchem3002.broadening",
+      "parent_id": null,
+      "level": 1,
+      "name": "谱线线形与增宽机制",
+      "chapter_ref": null
+    },
+    {
+      "id": "cchem3002.electronic",
+      "parent_id": null,
+      "level": 1,
+      "name": "双原子分子电子态与电子谱项",
+      "chapter_ref": null
+    },
+    {
+      "id": "cchem3002.nuclear-spin",
+      "parent_id": null,
+      "level": 1,
+      "name": "核自旋统计与转动能级简并度",
+      "chapter_ref": null
+    },
+    {
+      "id": "cchem3002.vibronic",
+      "parent_id": null,
+      "level": 1,
+      "name": "电子-振动光谱与 Franck–Condon 原理",
+      "chapter_ref": null
+    },
+    {
+      "id": "cchem3002.experiment",
+      "parent_id": null,
+      "level": 1,
+      "name": "分子光谱实验技术与应用",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "course_code": "008144",
+  "nodes": [
+    {
+      "id": "c008144.cell_organ",
+      "parent_id": null,
+      "level": 1,
+      "name": "植物细胞与组织",
+      "chapter_ref": "第一章 植物细胞与组织"
+    },
+    {
+      "id": "c008144.cell_structure",
+      "parent_id": "c008144.cell_organ",
+      "level": 2,
+      "name": "细胞结构与细胞壁",
+      "chapter_ref": "第一章 第5、9–10、12、15题"
+    },
+    {
+      "id": "c008144.plastid",
+      "parent_id": "c008144.cell_organ",
+      "level": 2,
+      "name": "质体与细胞器",
+      "chapter_ref": "第一章 第1–2、13题"
+    },
+    {
+      "id": "c008144.tissue",
+      "parent_id": "c008144.cell_organ",
+      "level": 2,
+      "name": "植物组织",
+      "chapter_ref": "第一章 第3–4、6、11、14、16题"
+    },
+    {
+      "id": "c008144.meristem",
+      "parent_id": "c008144.cell_organ",
+      "level": 2,
+      "name": "分生组织与成熟组织",
+      "chapter_ref": "第一章 第7–8、17题"
+    },
+    {
+      "id": "c008144.vegetative",
+      "parent_id": null,
+      "level": 1,
+      "name": "种子植物的营养器官",
+      "chapter_ref": "第二章 种子植物的营养器官"
+    },
+    {
+      "id": "c008144.root",
+      "parent_id": "c008144.vegetative",
+      "level": 2,
+      "name": "根",
+      "chapter_ref": "第二章 第1–7、18–20、29题"
+    },
+    {
+      "id": "c008144.stem",
+      "parent_id": "c008144.vegetative",
+      "level": 2,
+      "name": "茎",
+      "chapter_ref": "第二章 第16–17、21–27题"
+    },
+    {
+      "id": "c008144.leaf",
+      "parent_id": "c008144.vegetative",
+      "level": 2,
+      "name": "叶",
+      "chapter_ref": "第二章 第8–15题"
+    },
+    {
+      "id": "c008144.reproductive",
+      "parent_id": null,
+      "level": 1,
+      "name": "种子植物的生殖器官",
+      "chapter_ref": "第三章 种子植物的生殖器官"
+    },
+    {
+      "id": "c008144.flower",
+      "parent_id": "c008144.reproductive",
+      "level": 2,
+      "name": "花与花器官",
+      "chapter_ref": "第三章 第3、5、8、18题"
+    },
+    {
+      "id": "c008144.pollen",
+      "parent_id": "c008144.reproductive",
+      "level": 2,
+      "name": "花粉与雄配子体",
+      "chapter_ref": "第三章 第6–7、9、16题"
+    },
+    {
+      "id": "c008144.embryo",
+      "parent_id": "c008144.reproductive",
+      "level": 2,
+      "name": "胚珠、胚囊与受精",
+      "chapter_ref": "第三章 第10、12、14、17、19–21题"
+    },
+    {
+      "id": "c008144.seed_fruit",
+      "parent_id": "c008144.reproductive",
+      "level": 2,
+      "name": "种子与果实",
+      "chapter_ref": "第三章 第4、11、13题"
+    },
+    {
+      "id": "c008144.reproduction",
+      "parent_id": "c008144.reproductive",
+      "level": 2,
+      "name": "植物繁殖方式与生活史",
+      "chapter_ref": "第二章 第28题、第三章 第1–2、15题"
+    }
+  ]
+}

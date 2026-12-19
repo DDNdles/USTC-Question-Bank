@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "course_code": "AI2001B",
+  "nodes": [
+    {
+      "id": "ai.search",
+      "parent_id": null,
+      "level": 1,
+      "name": "搜索与问题求解",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.search.uninformed",
+      "parent_id": "ai.search",
+      "level": 2,
+      "name": "无信息搜索（BFS/DFS）",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.search.informed",
+      "parent_id": "ai.search",
+      "level": 2,
+      "name": "启发式搜索与 A*",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.search.adversarial",
+      "parent_id": "ai.search",
+      "level": 2,
+      "name": "对抗搜索与 Alpha-Beta 剪枝",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.search.mcts",
+      "parent_id": "ai.search",
+      "level": 2,
+      "name": "蒙特卡洛树搜索",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.logic",
+      "parent_id": null,
+      "level": 1,
+      "name": "知识表示与逻辑推理",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.logic.prop",
+      "parent_id": "ai.logic",
+      "level": 2,
+      "name": "命题逻辑与范式",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.logic.fol",
+      "parent_id": "ai.logic",
+      "level": 2,
+      "name": "一阶谓词逻辑",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.logic.resolution",
+      "parent_id": "ai.logic",
+      "level": 2,
+      "name": "归结原理与合一",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.prob",
+      "parent_id": null,
+      "level": 1,
+      "name": "不确定性推理与决策",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.prob.bayes",
+      "parent_id": "ai.prob",
+      "level": 2,
+      "name": "贝叶斯概率与条件概率",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.prob.decision",
+      "parent_id": "ai.prob",
+      "level": 2,
+      "name": "决策分析与信息价值",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.ml",
+      "parent_id": null,
+      "level": 1,
+      "name": "机器学习基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.ml.classification",
+      "parent_id": "ai.ml",
+      "level": 2,
+      "name": "分类模型与损失函数",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.ml.metrics",
+      "parent_id": "ai.ml",
+      "level": 2,
+      "name": "分类评估指标与 ROC",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.ml.logistic",
+      "parent_id": "ai.ml",
+      "level": 2,
+      "name": "逻辑回归与 Sigmoid",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.ml.overfitting",
+      "parent_id": "ai.ml",
+      "level": 2,
+      "name": "过拟合、正则化与模型评估",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.ml.svm",
+      "parent_id": "ai.ml",
+      "level": 2,
+      "name": "支持向量机",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.ml.ensemble",
+      "parent_id": "ai.ml",
+      "level": 2,
+      "name": "集成学习与 Bootstrap",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.ml.decision_tree",
+      "parent_id": "ai.ml",
+      "level": 2,
+      "name": "决策树（ID3/C4.5/CART）",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.nn",
+      "parent_id": null,
+      "level": 1,
+      "name": "神经网络与深度学习",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.nn.perceptron",
+      "parent_id": "ai.nn",
+      "level": 2,
+      "name": "感知机与神经网络基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.nn.cnn",
+      "parent_id": "ai.nn",
+      "level": 2,
+      "name": "卷积神经网络",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.nn.training",
+      "parent_id": "ai.nn",
+      "level": 2,
+      "name": "神经网络训练与正则化",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.rl",
+      "parent_id": null,
+      "level": 1,
+      "name": "强化学习",
+      "chapter_ref": null
+    },
+    {
+      "id": "ai.rl.policy_eval",
+      "parent_id": "ai.rl",
+      "level": 2,
+      "name": "强化学习策略评估",
+      "chapter_ref": null
+    }
+  ]
+}

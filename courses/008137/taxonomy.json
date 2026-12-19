@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "course_code": "008137",
+  "nodes": [
+    {
+      "id": "c008137.drug-discovery",
+      "parent_id": null,
+      "level": 1,
+      "name": "药物发现与类药性（片段筛选、Lipinski五规则、个性化药物与化疗/靶向治疗比较）",
+      "chapter_ref": null
+    },
+    {
+      "id": "c008137.target-binding",
+      "parent_id": null,
+      "level": 1,
+      "name": "靶点结合模式、氢键网络与药效团（BRAF 激酶铰链区）",
+      "chapter_ref": null
+    },
+    {
+      "id": "c008137.sar",
+      "parent_id": null,
+      "level": 1,
+      "name": "先导化合物优化与构效关系（生物电子等排、结构设计）",
+      "chapter_ref": null
+    },
+    {
+      "id": "c008137.dmpk",
+      "parent_id": null,
+      "level": 1,
+      "name": "药物代谢与药代动力学（I相代谢、前药与软药、代谢稳定性）",
+      "chapter_ref": null
+    },
+    {
+      "id": "c008137.nmr-analysis",
+      "parent_id": null,
+      "level": 1,
+      "name": "药物结构核磁解析（1H NMR 位移/裂分预测与 2D NMR 确证）",
+      "chapter_ref": null
+    }
+  ]
+}

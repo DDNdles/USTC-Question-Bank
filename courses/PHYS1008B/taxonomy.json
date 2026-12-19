@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0",
+  "course_code": "PHYS1008B",
+  "nodes": [
+    {
+      "id": "k1",
+      "parent_id": null,
+      "level": 1,
+      "name": "实验基础与数据处理",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.1",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "误差与不确定度分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.2",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "有效数字与线性拟合",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2",
+      "parent_id": null,
+      "level": 1,
+      "name": "力学实验",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.1",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "重力加速度与单摆",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.2",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "杨氏模量与光杠杆",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.3",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "切变模量与扭摆",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.4",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "黏滞系数与落球法",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.5",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "表面张力与焦利氏秤",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.6",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "气垫导轨与碰撞",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.7",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "声速测量",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.9",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "磁力摆与地磁场",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3",
+      "parent_id": null,
+      "level": 1,
+      "name": "电磁学与传感器",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.1",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "整流滤波与直流电源",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.2",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "非平衡电桥与数字体温计",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.3",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "半导体温度计设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4",
+      "parent_id": null,
+      "level": 1,
+      "name": "光学实验",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.1",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "透镜参数测量",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.2",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "分光计调节与使用",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.3",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "干涉法测微小量",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.4",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "衍射实验",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.5",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "硅光电池与RGB配色",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5",
+      "parent_id": null,
+      "level": 1,
+      "name": "近代物理实验",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5.1",
+      "parent_id": "k5",
+      "level": 2,
+      "name": "密立根油滴实验",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5.2",
+      "parent_id": "k5",
+      "level": 2,
+      "name": "光电效应",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.8",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "质量密度与转动惯量",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.4",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "示波器的使用",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.6",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "显微镜使用",
+      "chapter_ref": null
+    },
+    {
+      "id": "k6",
+      "parent_id": null,
+      "level": 1,
+      "name": "热学与综合实验",
+      "chapter_ref": null
+    },
+    {
+      "id": "k6.1",
+      "parent_id": "k6",
+      "level": 2,
+      "name": "固体比热",
+      "chapter_ref": null
+    },
+    {
+      "id": "k6.2",
+      "parent_id": "k6",
+      "level": 2,
+      "name": "生活中的物理实验",
+      "chapter_ref": null
+    }
+  ]
+}

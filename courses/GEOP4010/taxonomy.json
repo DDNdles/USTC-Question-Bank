@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "course_code": "GEOP4010",
+  "nodes": [
+    {
+      "id": "cgeop4010.intro-space-weather",
+      "parent_id": null,
+      "level": 1,
+      "name": "空间环境与空间天气概论",
+      "chapter_ref": "第一章 引言"
+    },
+    {
+      "id": "cgeop4010.solar-activity",
+      "parent_id": null,
+      "level": 1,
+      "name": "太阳活动、耀斑与CME",
+      "chapter_ref": "第二章 太阳和太阳活动"
+    },
+    {
+      "id": "cgeop4010.interplanetary-cme",
+      "parent_id": null,
+      "level": 1,
+      "name": "行星际CME、激波与太阳高能粒子",
+      "chapter_ref": "第二章、第四章"
+    },
+    {
+      "id": "cgeop4010.magnetosphere-ionosphere",
+      "parent_id": null,
+      "level": 1,
+      "name": "地球磁层、电离层与热层",
+      "chapter_ref": "第三章 地球空间系统"
+    },
+    {
+      "id": "cgeop4010.geomagnetic-storm",
+      "parent_id": null,
+      "level": 1,
+      "name": "地磁暴与空间天气因果链",
+      "chapter_ref": "第三章、第四章"
+    },
+    {
+      "id": "cgeop4010.aurora",
+      "parent_id": null,
+      "level": 1,
+      "name": "极光与高纬空间天气",
+      "chapter_ref": "第三章、第七章"
+    },
+    {
+      "id": "cgeop4010.spacecraft-environment",
+      "parent_id": null,
+      "level": 1,
+      "name": "空间环境对航天器的影响与防护",
+      "chapter_ref": "第五章"
+    },
+    {
+      "id": "cgeop4010.communication-power-effects",
+      "parent_id": null,
+      "level": 1,
+      "name": "空间天气对通信与输电的影响",
+      "chapter_ref": "第六章"
+    },
+    {
+      "id": "cgeop4010.space-weather-forecast",
+      "parent_id": null,
+      "level": 1,
+      "name": "空间天气预报与卫星观测",
+      "chapter_ref": "第七章"
+    },
+    {
+      "id": "cgeop4010.impact-response",
+      "parent_id": null,
+      "level": 1,
+      "name": "空间天气影响与人类社会应对",
+      "chapter_ref": "第六章、第七章"
+    }
+  ]
+}

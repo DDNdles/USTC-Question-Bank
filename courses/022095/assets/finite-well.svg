@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="190" viewBox="0 0 380 190" font-family="sans-serif" font-size="14">
+  <line x1="30" y1="70" x2="355" y2="70" stroke="#222" stroke-width="1.5"/>
+  <polygon points="355,70 345,66 345,74" fill="#222"/>
+  <text x="358" y="86" font-style="italic">x</text>
+  <line x1="30" y1="160" x2="30" y2="25" stroke="#222" stroke-width="1.5"/>
+  <polygon points="30,25 26,35 34,35" fill="#222"/>
+  <text x="10" y="30">V</text>
+  <polyline points="45,70 140,70 140,140 230,140 230,70 345,70" fill="none" stroke="#1f5fbf" stroke-width="3"/>
+  <text x="65" y="60" font-size="12">V=0</text>
+  <text x="165" y="132" font-size="12">V=−V<tspan dy="4" font-size="10">0</tspan></text>
+  <line x1="140" y1="70" x2="140" y2="150" stroke="#666" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="230" y1="70" x2="230" y2="150" stroke="#666" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="132" y="167">0</text>
+  <text x="224" y="167">a</text>
+  <text x="275" y="60" font-size="12">V=0</text>
+</svg>

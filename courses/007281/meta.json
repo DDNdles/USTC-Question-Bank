@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "code": "007281",
+  "name": "遥感气象学",
+  "name_en": "遥感气象学",
+  "department": "地球和空间科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学地球和空间科学学院专业选修课《遥感气象学》（007281，傅云飞、祝宝友授课，4 学分，课程号 00728101），课程分雷达气象与卫星遥感两部分；本题库收录 USTC 评课社区课程原帖（2022 春点评 review-50117）附件《大气物理进阶复习资料》（原文件名《大气黑魔法进阶-从入门到入土.pdf》，7 页）中整理的 31 道雷达气象复习思考题及其参考答案，全部为简答/问答题，答案来自评课社区同学整理的书面参考答案（未核验官方标准答案）。",
+  "stats": {
+    "total": 31,
+    "quarantined": 0,
+    "taxonomy_nodes": 8,
+    "by_origin": {
+      "official": 0,
+      "community": 31,
+      "ai": 0
+    },
+    "by_type": {
+      "solve": 31
+    },
+    "by_difficulty": {
+      "1": 8,
+      "2": 16,
+      "3": 6,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 31,
+      "rights": "third_party_community",
+      "description": "USTC 评课社区《遥感气象学》课程原帖（https://icourse.club/course/6569/#review-50117）中 2022 春点评作者上传的附件《大气黑魔法进阶-从入门到入土.pdf》（书架题名《大气物理进阶复习资料》，7 页），为该生复习时整理的雷达气象思考题与参考答案。"
+    }
+  ],
+  "known_notes": [
+    "xhs2-study：资料为 2022 春评课社区用户自行整理的复习思考题参考答案（原文件标题为《大气黑魔法进阶-从入门到入土.pdf》），非官方标准答案，答案来源标记为 community；PDF 有文字层，题面与公式已对照页面渲染图核对。原 PDF 配图仅作原注说明、未作为题目依赖图录入，实际位置为：第 1 页第 1 题（雷达系统框图）、第 2 页第 5–6 题注（图 1.8 天线方向图）、第 4 页第 18 题注（图 2.31 折射路径图）、第 5 页第 26–27 题（多普勒速度图）、第 6 页第 27 题注（风向随高度变化的 4 幅速度图）、第 6 页第 30 题（气象雷达方程公式图）；第 7 页第 31 题无配图，PDF 中无三体散射示意图。",
+    "题目本身不依赖配图即可作答。"
+  ],
+  "files": {
+    "questions": "courses/007281/questions.jsonl",
+    "taxonomy": "courses/007281/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "3a3313d1c17e0a17da4f8d4dfd2e40f8ffd4b3dc1e43e3ab762f9f6a5a8dd336",
+    "taxonomy": "0f7220c9334bb47e9aca46a7bdb8fa80ab0ac90e0caf36427afa92a1b0203e80"
+  }
+}

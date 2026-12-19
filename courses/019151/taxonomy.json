@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "course_code": "019151",
+  "nodes": [
+    {
+      "id": "c019151.purification",
+      "parent_id": null,
+      "level": 1,
+      "name": "重结晶纯化与熔点测定",
+      "chapter_ref": "第二章第六节"
+    },
+    {
+      "id": "c019151.reflux-distillation",
+      "parent_id": null,
+      "level": 1,
+      "name": "回流、蒸馏与水蒸气蒸馏",
+      "chapter_ref": "第二章第一、二、四、五节"
+    },
+    {
+      "id": "c019151.extraction",
+      "parent_id": null,
+      "level": 1,
+      "name": "萃取、分液与索氏提取",
+      "chapter_ref": "第二章第七、八节"
+    },
+    {
+      "id": "c019151.drying",
+      "parent_id": null,
+      "level": 1,
+      "name": "干燥与干燥剂",
+      "chapter_ref": "第二章第九节"
+    },
+    {
+      "id": "c019151.chromatography",
+      "parent_id": null,
+      "level": 1,
+      "name": "色谱技术（TLC/柱色谱/GC/HPLC）",
+      "chapter_ref": "第四章"
+    },
+    {
+      "id": "c019151.safety",
+      "parent_id": null,
+      "level": 1,
+      "name": "实验室安全操作",
+      "chapter_ref": "第一章第二节"
+    },
+    {
+      "id": "c019151.exp-bromobutane",
+      "parent_id": null,
+      "level": 1,
+      "name": "正溴丁烷的制备（亲核取代）",
+      "chapter_ref": "实验二十一"
+    },
+    {
+      "id": "c019151.exp-caffeine",
+      "parent_id": null,
+      "level": 1,
+      "name": "茶叶中咖啡因的提取",
+      "chapter_ref": "实验十二"
+    },
+    {
+      "id": "c019151.exp-ethyl-benzoate",
+      "parent_id": null,
+      "level": 1,
+      "name": "苯甲酸乙酯的制备（酯化反应）",
+      "chapter_ref": "实验三十"
+    },
+    {
+      "id": "c019151.exp-triphenylmethanol",
+      "parent_id": null,
+      "level": 1,
+      "name": "Grignard 反应制备三苯甲醇",
+      "chapter_ref": "实验三十五"
+    },
+    {
+      "id": "c019151.exp-acetylferrocene",
+      "parent_id": null,
+      "level": 1,
+      "name": "乙酰二茂铁的合成与色谱分离",
+      "chapter_ref": "实验三十一"
+    }
+  ]
+}

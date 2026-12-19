@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "course_code": "007290",
+  "nodes": [
+    {"id": "c007290.basic_concepts", "parent_id": null, "level": 1, "name": "矿床学基本概念（矿床、矿体、矿石、围岩、母岩）", "chapter_ref": null},
+    {"id": "c007290.genesis_types", "parent_id": null, "level": 1, "name": "矿床成因与产状关系（同生、后生、叠生矿床）", "chapter_ref": null},
+    {"id": "c007290.ore_texture_structure", "parent_id": null, "level": 1, "name": "矿石结构与矿石构造", "chapter_ref": null},
+    {"id": "c007290.pegmatite", "parent_id": null, "level": 1, "name": "伟晶岩矿床", "chapter_ref": null},
+    {"id": "c007290.metamorphic_facies", "parent_id": null, "level": 1, "name": "区域变质作用与变质相", "chapter_ref": null},
+    {"id": "c007290.sedimentary_manganese", "parent_id": null, "level": 1, "name": "海相沉积锰矿床", "chapter_ref": null},
+    {"id": "c007290.lunar_resources", "parent_id": null, "level": 1, "name": "月球矿产资源", "chapter_ref": null}
+  ]
+}

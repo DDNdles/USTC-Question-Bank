@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "code": "038011",
+  "name": "量子信息导论",
+  "name_en": "Introduction to Quantum Information",
+  "department": "光学与光学工程系",
+  "category": "professional",
+  "description": "本课程题目来源于也西书架收录的 USTC 评课社区《量子信息导论 复习资料》（made by cxy）复习资料（扫描版 PDF，32 页）。该资料主体为知识点梳理与课件页，仅收录其中题面完整、可独立作答的 CSS 码作业题 1 道；其余内容与回忆版考试题纲逐条登记为 rejected_items。",
+  "stats": {
+    "total": 1,
+    "quarantined": 0,
+    "taxonomy_nodes": 6,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 1
+    },
+    "by_type": {
+      "solve": 1
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "也西书架 study 类资源《量子信息导论 复习资料》（made by cxy，USTC 评课社区附件）p.31 CSS 码课件中的 1 道作业题；资源为扫描版 PDF，答案由独立推导给出。"
+    }
+  ],
+  "known_notes": [
+    "本批资源为扫描版 PDF（量子信息导论 复习资料 made by cxy.pdf，32 页），由 AI 扫描图直读录入，已自查，待人工复查。",
+    "资源主体为手写复习提纲与课件页；仅 p.31 CSS 码课件中的作业题题面完整并录入，其余内容及 p.32 回忆版考试题纲已逐条登记为 rejected_items。"
+  ],
+  "files": {
+    "questions": "courses/038011/questions.jsonl",
+    "taxonomy": "courses/038011/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "41b42a7173d1c9de5690999db4ebbe9912efe7dfda2cfa4360891cc2a595a84c",
+    "taxonomy": "a33fe8da390d6ba61b112bba36c243cb48467a0f78f2db01cf787dfacca1b968"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "course_code": "013149",
+  "nodes": [
+    {
+      "id": "c013149.basic",
+      "parent_id": null,
+      "level": 1,
+      "name": "基本概念与热力系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "c013149.eos",
+      "parent_id": null,
+      "level": 1,
+      "name": "实际气体与状态方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "c013149.rel",
+      "parent_id": null,
+      "level": 1,
+      "name": "热力学函数关系与麦克斯韦关系",
+      "chapter_ref": null
+    },
+    {
+      "id": "c013149.firstlaw",
+      "parent_id": null,
+      "level": 1,
+      "name": "热力学第一定律与能量方程",
+      "chapter_ref": null
+    },
+    {
+      "id": "c013149.ideal_gas",
+      "parent_id": null,
+      "level": 1,
+      "name": "理想气体性质与热力过程",
+      "chapter_ref": null
+    },
+    {
+      "id": "c013149.secondlaw",
+      "parent_id": null,
+      "level": 1,
+      "name": "热力学第二定律与熵",
+      "chapter_ref": null
+    },
+    {
+      "id": "c013149.exergy",
+      "parent_id": null,
+      "level": 1,
+      "name": "㶲与可用能",
+      "chapter_ref": null
+    },
+    {
+      "id": "c013149.properties",
+      "parent_id": null,
+      "level": 1,
+      "name": "水蒸气与湿空气性质",
+      "chapter_ref": null
+    },
+    {
+      "id": "c013149.flow",
+      "parent_id": null,
+      "level": 1,
+      "name": "喷管与扩压管流动",
+      "chapter_ref": null
+    },
+    {
+      "id": "c013149.compressor",
+      "parent_id": null,
+      "level": 1,
+      "name": "压气机与多级压缩",
+      "chapter_ref": null
+    },
+    {
+      "id": "c013149.gas_cycle",
+      "parent_id": null,
+      "level": 1,
+      "name": "气体动力循环",
+      "chapter_ref": null
+    },
+    {
+      "id": "c013149.vapor_cycle",
+      "parent_id": null,
+      "level": 1,
+      "name": "蒸汽动力循环与朗肯循环",
+      "chapter_ref": null
+    },
+    {
+      "id": "c013149.refrig",
+      "parent_id": null,
+      "level": 1,
+      "name": "制冷与热泵循环",
+      "chapter_ref": null
+    }
+  ]
+}

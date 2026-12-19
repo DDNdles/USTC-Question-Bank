@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 157,
-    "questions": 35400,
+    "courses": 277,
+    "questions": 40151,
     "quarantined": 3344,
     "by_origin": {
-      "official": 11436,
-      "community": 3736,
-      "ai": 20228
+      "official": 11639,
+      "community": 6418,
+      "ai": 22094
     }
   },
   "courses": [
@@ -4786,32 +4786,3180 @@
       }
     },
     {
-      "code": "MATH3012",
-      "name": "微分方程引论",
-      "name_en": "Introduction to Differential Equations",
-      "department": "数学科学学院",
+      "code": "006502",
+      "name": "信号与系统B",
+      "name_en": "Signals and Systems B",
+      "department": "信息科学技术学院",
       "category": "professional",
-      "total": 8,
+      "total": 29,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 14,
+        "ai": 15
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/006502/questions.jsonl",
+        "taxonomy": "courses/006502/taxonomy.json",
+        "meta": "courses/006502/meta.json"
+      },
+      "sha256": {
+        "questions": "e11d504a7fded0c95cc592d135ea29af1459a9e68fd0f8cd77ddccc78c1916fa",
+        "taxonomy": "617289523d0c9edff27dcb4c2db63a007a1c4fece24e6516800b392c4757bcdd",
+        "meta": "3f0d30f4505620955debbfea7f370e0f7344700f5ef6979ec3244428844e33f5"
+      }
+    },
+    {
+      "code": "010009",
+      "name": "模式识别导论",
+      "name_en": "Introduction to Pattern Recognition",
+      "department": "自动化系",
+      "category": "professional",
+      "total": 9,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 9,
+        "community": 0,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/010009/questions.jsonl",
+        "taxonomy": "courses/010009/taxonomy.json",
+        "meta": "courses/010009/meta.json"
+      },
+      "sha256": {
+        "questions": "f951fe283556bd9adaf06bf6e0680160d57ea85a8bb8c2062493ff26d6180459",
+        "taxonomy": "2aad5028256e603ed6380a78734deec53110737a050141d3c44369ae4d1ea520",
+        "meta": "f20daca048a732f6b910e34fcde6775cadfe09bdaf6eac6c9ab6470e36d6964a"
+      }
+    },
+    {
+      "code": "010209",
+      "name": "系统工程概论",
+      "name_en": "System Engineering",
+      "department": "自动化系",
+      "category": "professional",
+      "total": 6,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 8
+        "ai": 6
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/010209/questions.jsonl",
+        "taxonomy": "courses/010209/taxonomy.json",
+        "meta": "courses/010209/meta.json"
+      },
+      "sha256": {
+        "questions": "81212d11a3953110303ee41220a17bdb012a4dee65fdcd7ff453c6892350353c",
+        "taxonomy": "33e14fd7845371a6c49941116215c8bfdec5d04db91eed0369b70fd4f052297f",
+        "meta": "ab87b00ddaf18f92826c0f236ce74cdfec39bd44487f626f0a32a58b99222add"
+      }
+    },
+    {
+      "code": "011179",
+      "name": "Web信息处理与应用",
+      "name_en": "Web Information Processing and Application",
+      "department": "计算机科学与技术系",
+      "category": "professional",
+      "total": 40,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 5,
+        "community": 31,
+        "ai": 4
+      },
+      "exam_years": [
+        2017
+      ],
+      "paths": {
+        "questions": "courses/011179/questions.jsonl",
+        "taxonomy": "courses/011179/taxonomy.json",
+        "meta": "courses/011179/meta.json"
+      },
+      "sha256": {
+        "questions": "0a8173950dbcf0234ac6beea409c701462fa7a9a2cae175031de193ab46f815d",
+        "taxonomy": "9f60fe034beee5cee1740ab8a19f9d6dac089d5d75e11f50c135f4a8519a893d",
+        "meta": "9794c399e96ca947396c5d26b28ec75aa7ad02265f690083bf34091340808b68"
+      }
+    },
+    {
+      "code": "011187",
+      "name": "数据隐私的方法伦理和实践",
+      "name_en": "Methodology, Ethics and Practice of Data privacy",
+      "department": "计算机科学与技术系",
+      "category": "professional",
+      "total": 29,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 26,
+        "ai": 3
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/011187/questions.jsonl",
+        "taxonomy": "courses/011187/taxonomy.json",
+        "meta": "courses/011187/meta.json"
+      },
+      "sha256": {
+        "questions": "75edefb1f2946562001992aa7a420194cba459c6d3ec46c725e12a42982e5304",
+        "taxonomy": "0669b5b62fdbdecd00addb9843dc60b7c7bea47f40a1aca4e35e08d08579ac2a",
+        "meta": "b6beead17a6e56f5603493d04085cdc3e5cb67a6f0e7c80e732cde1b67220e98"
+      }
+    },
+    {
+      "code": "011703",
+      "name": "编译原理和技术(H)",
+      "name_en": "Principles and Techniques of Compiler(H)",
+      "department": "计算机科学与技术系",
+      "category": "professional",
+      "total": 9,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 9,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/011703/questions.jsonl",
+        "taxonomy": "courses/011703/taxonomy.json",
+        "meta": "courses/011703/meta.json"
+      },
+      "sha256": {
+        "questions": "b75b164e2962649cf1781851f3b621b9c6ad55040a9e524fc4ae702296d47406",
+        "taxonomy": "1884efdf0633ad3e8169cc47dfbd9019ff849d95995891417a1806147794f710",
+        "meta": "d79992805eabe6ef428a9b9aca3a7edc76db293e17f22163c67434444e3da2c7"
+      }
+    },
+    {
+      "code": "011704",
+      "name": "计算机系统概论(H)",
+      "name_en": "Introduction to Computer Systems(H)",
+      "department": "计算机科学与技术系",
+      "category": "professional",
+      "total": 82,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 38,
+        "ai": 44
+      },
+      "exam_years": [
+        2020,
+        2023
+      ],
+      "paths": {
+        "questions": "courses/011704/questions.jsonl",
+        "taxonomy": "courses/011704/taxonomy.json",
+        "meta": "courses/011704/meta.json"
+      },
+      "sha256": {
+        "questions": "9c176f465a239851627c8341d4fca1852822c6764749c2b5c0551b99af851a66",
+        "taxonomy": "3d043bbf474125b3bd9098999c397d3cc47f70fdaea38d4806b4e5097f42b9ec",
+        "meta": "0db95188a17b54b20dde62b73c66180880858ae48d0eeec2a01d851fa246224d"
+      }
+    },
+    {
+      "code": "022056",
+      "name": "理论力学B",
+      "name_en": "Theoretical Mechanics B",
+      "department": "物理学院",
+      "category": "professional",
+      "total": 28,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 15,
+        "ai": 13
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/022056/questions.jsonl",
+        "taxonomy": "courses/022056/taxonomy.json",
+        "meta": "courses/022056/meta.json"
+      },
+      "sha256": {
+        "questions": "a4d7670367809c5e50baa617cd582b03a6cfb91a62eca863ec8fa2379a4cadde",
+        "taxonomy": "547b8cca3afed6b8d8ed4db8e1397a4b0138609e88fd35bff5c1dd3d7f64d9ca",
+        "meta": "6dc9b6f44a6a84b612145174b0c1be69985253cca6c9337bfd8b600faa2b0f57"
+      }
+    },
+    {
+      "code": "023317",
+      "name": "电磁场与波",
+      "name_en": "Electromagnetic Field and Wave",
+      "department": "集成电路学院（国家示范性微电子学院）",
+      "category": "professional",
+      "total": 19,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 19,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/023317/questions.jsonl",
+        "taxonomy": "courses/023317/taxonomy.json",
+        "meta": "courses/023317/meta.json"
+      },
+      "sha256": {
+        "questions": "545ffbba8afb4b24dd7c554c59c44ccda8c510e24210d6c682d5c6cf2a3e0b46",
+        "taxonomy": "9b1199f314b01f2ac16c86d1200c4a9c744f52925f2c4c12ea0cdd991c5dc9c6",
+        "meta": "e80b74e94b440208c2a238ed829b03fdffe982b0f6298151cc42744558bef928"
+      }
+    },
+    {
+      "code": "033002",
+      "name": "信息论B",
+      "name_en": "Elements of Information Theory B",
+      "department": "网络空间安全学院",
+      "category": "professional",
+      "total": 29,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 15,
+        "ai": 14
+      },
+      "exam_years": [
+        2006
+      ],
+      "paths": {
+        "questions": "courses/033002/questions.jsonl",
+        "taxonomy": "courses/033002/taxonomy.json",
+        "meta": "courses/033002/meta.json"
+      },
+      "sha256": {
+        "questions": "0a8f0c0b2ca4bf603c3798823b81ff0f14f55c42d5ca868c69ed8c17cb4bf675",
+        "taxonomy": "25c6ee668ed8c8285f6b535503555ae39a917377e4f7ac29773c7845e3c1d313",
+        "meta": "31cb45ae97be383d441eb51f746ce61f25619914453de9daa7a65d9c002ca518"
+      }
+    },
+    {
+      "code": "210004",
+      "name": "密码学导论",
+      "name_en": "Introduction to Cryptography",
+      "department": "网络空间安全学院",
+      "category": "professional",
+      "total": 46,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 46
+      },
+      "exam_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "paths": {
+        "questions": "courses/210004/questions.jsonl",
+        "taxonomy": "courses/210004/taxonomy.json",
+        "meta": "courses/210004/meta.json"
+      },
+      "sha256": {
+        "questions": "c4ee5ccd5607460418514a924fbf848c4fab0abae00a9da5e74be23e7206533e",
+        "taxonomy": "f4f51bd23c0de37080d546809be02eb1ec9c9e4321d8e847a23c96c2490a8baa",
+        "meta": "1f7b60ac198bce40f989112cea90ae6bbcd286c2d2eb632995ea1658cced94bc"
+      }
+    },
+    {
+      "code": "210008",
+      "name": "计算机安全",
+      "name_en": "Computer Security",
+      "department": "网络空间安全学院",
+      "category": "professional",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 3,
+        "ai": 1
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/210008/questions.jsonl",
+        "taxonomy": "courses/210008/taxonomy.json",
+        "meta": "courses/210008/meta.json"
+      },
+      "sha256": {
+        "questions": "23da0e2bb1657c1f41a00cc86692f99042f5a4b4c760a3e788cd901360f62574",
+        "taxonomy": "91a6791e0cdbdef31e11652287f6973dc95845447b5e63ab6e0d113619400d97",
+        "meta": "aef0705d523a5fb326947eae856e20a11a7d6d27a026784596ecb0cf057221d0"
+      }
+    },
+    {
+      "code": "210031",
+      "name": "网络安全协议",
+      "name_en": "Network Security Protocols",
+      "department": "网络空间安全学院",
+      "category": "professional",
+      "total": 35,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 26,
+        "ai": 9
+      },
+      "exam_years": [
+        2024,
+        2026
+      ],
+      "paths": {
+        "questions": "courses/210031/questions.jsonl",
+        "taxonomy": "courses/210031/taxonomy.json",
+        "meta": "courses/210031/meta.json"
+      },
+      "sha256": {
+        "questions": "576f2d1d04dc59e543d7297d099420fecc53e61cbe000ffd0b2fb7b38f4bf2a9",
+        "taxonomy": "a2232195c5a3e507ee8b227f4d8414730270179366c827944f525ecafbd96105",
+        "meta": "fc72cf07881456e1a5f3ff69354eafa64a739f49d44f98b151720fc2c5beaff5"
+      }
+    },
+    {
+      "code": "210060",
+      "name": "计算机网络",
+      "name_en": "Computer Network",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 53,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 6,
+        "ai": 47
+      },
+      "exam_years": [
+        2020
+      ],
+      "paths": {
+        "questions": "courses/210060/questions.jsonl",
+        "taxonomy": "courses/210060/taxonomy.json",
+        "meta": "courses/210060/meta.json"
+      },
+      "sha256": {
+        "questions": "cea27609d3a089c8738f431b3b448878d66adc3c3471eb11f30200f8e7d8f66d",
+        "taxonomy": "5875e5ec3e42a8dd1c8c9d0be32f877712a267e29047ef71b7d9c2af584c6f2e",
+        "meta": "f6bd4e5ec86fb2e75e5fbf9952b57ccc8798b059a44e491475f8da39bff0d2c4"
+      }
+    },
+    {
+      "code": "210073",
+      "name": "电子技术实验I",
+      "name_en": "Electronic Technology Experiment I",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 28,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 23,
+        "ai": 5
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/210073/questions.jsonl",
+        "taxonomy": "courses/210073/taxonomy.json",
+        "meta": "courses/210073/meta.json"
+      },
+      "sha256": {
+        "questions": "03752a65fbe89e4d6d7103a26c8613b9d185ec2898819d12b685b8dc36604976",
+        "taxonomy": "a5b88c683388d5fade01365f6fee8e8d3384c4d63aa8c9dd7f34cafeb1d7fd3b",
+        "meta": "8f65ee49ff1a01a1f5eb52e3398efb2ae43aeec2d84277128cd020f99301bf0d"
+      }
+    },
+    {
+      "code": "210074",
+      "name": "电子技术实验II",
+      "name_en": "Electronic Technology Experiment II",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 23,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 23
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/210074/questions.jsonl",
+        "taxonomy": "courses/210074/taxonomy.json",
+        "meta": "courses/210074/meta.json"
+      },
+      "sha256": {
+        "questions": "234cd0026788ebef9663b4e4057fd8469c04a9e5e9146b402f8a044b87cddd13",
+        "taxonomy": "ad6a0bfc4eb9bee9e4f8f11ce49f4f2b476de69772de14551e88af324417d94d",
+        "meta": "b5243d173fc457733887dbd010ca2dc5f54a45dcf84948be60f35575e066b857"
+      }
+    },
+    {
+      "code": "210075",
+      "name": "电子技术实验III",
+      "name_en": "Electronic Technology Experiment III",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 15,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 15,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/210075/questions.jsonl",
+        "taxonomy": "courses/210075/taxonomy.json",
+        "meta": "courses/210075/meta.json"
+      },
+      "sha256": {
+        "questions": "25d97a0e499baf0cc59960204048b2aff88cca6bf7ea3df09ca465de5abe7296",
+        "taxonomy": "87b6ccd562ed287d297f06906078ad843369eecdd573b0b9fe091f8d24c6329b",
+        "meta": "2cca616e6a2372afa5a6685feff664cdf5a4c997e1fa92c92b2db6caf6f1bf0c"
+      }
+    },
+    {
+      "code": "210077",
+      "name": "非线性电子线路",
+      "name_en": "Nonlinear Electronic Circuits",
+      "department": "集成电路学院（国家示范性微电子学院）",
+      "category": "professional",
+      "total": 13,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 13
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/210077/questions.jsonl",
+        "taxonomy": "courses/210077/taxonomy.json",
+        "meta": "courses/210077/meta.json"
+      },
+      "sha256": {
+        "questions": "9182cfd650e29348429663d6364640ffb71c684f0fe0de28d5750cc111ff3e64",
+        "taxonomy": "c6935c21b85c9a1db5587347fdeb0aa2aa4f16fb080871a347a3d7e21b298e49",
+        "meta": "9293fb0768d08f241abe1a388d43d75ea0bf6d3dc33f4399a38f158a6f3a7077"
+      }
+    },
+    {
+      "code": "210078",
+      "name": "电子系统设计",
+      "name_en": "Electronic System Design",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 80,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 53,
+        "ai": 27
+      },
+      "exam_years": [
+        2020
+      ],
+      "paths": {
+        "questions": "courses/210078/questions.jsonl",
+        "taxonomy": "courses/210078/taxonomy.json",
+        "meta": "courses/210078/meta.json"
+      },
+      "sha256": {
+        "questions": "7377f72fe4082a9a070320984368423099f406b03e5650e1c46d48b32e49896d",
+        "taxonomy": "37b22658b7da18eca55da148b0af4e12c991a2c46c7e3a41485cd730fad38c2a",
+        "meta": "365825f4646d9a1fe179b8c2073bb92ffcd1aff0e98a1405737eb5fd40a5dc36"
+      }
+    },
+    {
+      "code": "210514",
+      "name": "数据库基础",
+      "name_en": "Fundamentals of Database Systems",
+      "department": "网络空间安全学院",
+      "category": "professional",
+      "total": 40,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 5,
+        "ai": 35
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/210514/questions.jsonl",
+        "taxonomy": "courses/210514/taxonomy.json",
+        "meta": "courses/210514/meta.json"
+      },
+      "sha256": {
+        "questions": "930da8d1ca2b4c683abf69c6b99eaedb4a5992091791c9b6239e0c1018603f81",
+        "taxonomy": "765f50e02ce8d7d277169463255d2a4a01e42cfb7f69fc71186d4da53c1b8e37",
+        "meta": "6127ecc61e52b6bb7313701d57128ece0ca98b822f8e30af2605bf5490022467"
+      }
+    },
+    {
+      "code": "210708",
+      "name": "数字图像处理B",
+      "name_en": "Digital Image Processing B",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 21,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 21
+      },
+      "exam_years": [
+        2021
+      ],
+      "paths": {
+        "questions": "courses/210708/questions.jsonl",
+        "taxonomy": "courses/210708/taxonomy.json",
+        "meta": "courses/210708/meta.json"
+      },
+      "sha256": {
+        "questions": "8c6e6521bd289b977db60247ed4bca2428377db80de129b37bdd8c5383790d07",
+        "taxonomy": "2ec4d232ef57565246d1cb5040de31de1556b14a5bc7588fccf5f52090d37ab1",
+        "meta": "d83b69d592f20b7c43fbe0fb7783663cc49673af55a1a82e44c50483f2cff8b3"
+      }
+    },
+    {
+      "code": "210716",
+      "name": "深度学习实践",
+      "name_en": "Deep Learning Practice",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 14,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 12,
+        "ai": 2
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/210716/questions.jsonl",
+        "taxonomy": "courses/210716/taxonomy.json",
+        "meta": "courses/210716/meta.json"
+      },
+      "sha256": {
+        "questions": "081d3593c37360e0e39aac7de7b24a4c4fc9c45f159adbeffd129abc4c1b9b91",
+        "taxonomy": "913ae21f55fbbe1bff82a5a09ae034b7fdded82c2d2db810e232b753cf135c5e",
+        "meta": "da8fea2a0f885a2896dcddbe8dd866ecd8b4985aa9048ebe0b61ca3235760f43"
+      }
+    },
+    {
+      "code": "219001",
+      "name": "量子物理B",
+      "name_en": "Quantum Physics B",
+      "department": "集成电路学院（国家示范性微电子学院）",
+      "category": "professional",
+      "total": 65,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 31,
+        "community": 0,
+        "ai": 34
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/219001/questions.jsonl",
+        "taxonomy": "courses/219001/taxonomy.json",
+        "meta": "courses/219001/meta.json"
+      },
+      "sha256": {
+        "questions": "3f466c6fa8005f108f6ebb2687d39a3efbff03e0f7c84a4749016f518872cf06",
+        "taxonomy": "e51db7a21d5b674ed83d20cca5d3b0af4a12d54f1ec32fcedb28effef261f95b",
+        "meta": "426ddea46fcfafaaab2b3e6e11c6565c2b5ba93641cffcd8d58060200b5aa774"
+      }
+    },
+    {
+      "code": "221001",
+      "name": "网络空间安全导论",
+      "name_en": "Introduction to Cyberspace Security",
+      "department": "网络空间安全学院",
+      "category": "professional",
+      "total": 31,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 30,
+        "ai": 1
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/221001/questions.jsonl",
+        "taxonomy": "courses/221001/taxonomy.json",
+        "meta": "courses/221001/meta.json"
+      },
+      "sha256": {
+        "questions": "4b48cdb84d0a7b1edc35ae3e2492818d4f34147f406d8f5472461de600c889f4",
+        "taxonomy": "0dc5cec5bef32d507d3d27ed46fd8281c500619f93209f4096d979179511f7f6",
+        "meta": "36c749532e5b32e46f7f91055f5ff41abe7ad199f86dc3c4b763b2627da17ccf"
+      }
+    },
+    {
+      "code": "AI1001A",
+      "name": "人工智能数学原理与算法A",
+      "name_en": "Mathematical Principles and Algorithms of Artificial Intelligence A",
+      "department": "人工智能与数据科学学院",
+      "category": "common",
+      "total": 17,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 2,
+        "ai": 15
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/AI1001A/questions.jsonl",
+        "taxonomy": "courses/AI1001A/taxonomy.json",
+        "meta": "courses/AI1001A/meta.json"
+      },
+      "sha256": {
+        "questions": "845dcc9093aa9c0a7eb40b631e084c3185e7a30f83f048f60d4727ce5c47f9d7",
+        "taxonomy": "a1390cc59b258fd77407cab403726e8adc8f15daeec6f6fd4e92339aadc6383d",
+        "meta": "d97114927b42f1d641473f3b9d2ab96eaef672a0c6ac8d154ea5c96cd9b5abe9"
+      }
+    },
+    {
+      "code": "AI1001B",
+      "name": "人工智能数学原理与算法B",
+      "name_en": "Mathematical Principles and Algorithms of Artificial Intelligence B",
+      "department": "人工智能与数据科学学院",
+      "category": "common",
+      "total": 46,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 4,
+        "community": 12,
+        "ai": 30
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/AI1001B/questions.jsonl",
+        "taxonomy": "courses/AI1001B/taxonomy.json",
+        "meta": "courses/AI1001B/meta.json"
+      },
+      "sha256": {
+        "questions": "a255f158e2ef1d7fa8e1aee514b1b86b846b1d88afc173a2f707ec337b0f5fb8",
+        "taxonomy": "3ca30493b7ebd90dafe661f9b0900870d1e8ef30bbbd14d56d9ce3ce03cbb590",
+        "meta": "4add3894f50b34759748faba9f17d5b6fa3bdbb883bdb3c24159f9820508443d"
+      }
+    },
+    {
+      "code": "AI2001B",
+      "name": "人工智能导论B",
+      "name_en": "Introduction to Artificial Intelligence B",
+      "department": "自动化系",
+      "category": "professional",
+      "total": 43,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 17,
+        "community": 2,
+        "ai": 24
       },
       "exam_years": [
         2022,
-        2023,
         2024
       ],
       "paths": {
-        "questions": "courses/MATH3012/questions.jsonl",
-        "taxonomy": "courses/MATH3012/taxonomy.json",
-        "meta": "courses/MATH3012/meta.json"
+        "questions": "courses/AI2001B/questions.jsonl",
+        "taxonomy": "courses/AI2001B/taxonomy.json",
+        "meta": "courses/AI2001B/meta.json"
       },
       "sha256": {
-        "questions": "8f29f47cbc90b97f6df9e4f9ba54b962c0d40f550a377030874d54e9eea1976f",
-        "taxonomy": "4c69be1eecfb70426a943013906d2e4731dfb6b4c9100e44c1947ec45a02a1d8",
-        "meta": "e2da76c51571e5d77a7e13cfdf75f9f4acfa2ac6eb2f4977897a60787fda4786"
+        "questions": "402b41e6b59397aab1293bcdee1b8bca06f1f5d15062b9ffae3d99826a83be33",
+        "taxonomy": "f8a2813fc88d7becfa1c3bb6b12cec386277acc7248d4dcd2d3ed73b275a4918",
+        "meta": "0a94fd277879b6f85bd13430d4a576974a65ef93297eec74f7536b1d6d1f700a"
+      }
+    },
+    {
+      "code": "CS2003",
+      "name": "系统程序设计基础",
+      "name_en": "Fundamentals of Systems Programming",
+      "department": "计算机科学与技术系",
+      "category": "professional",
+      "total": 9,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 9
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/CS2003/questions.jsonl",
+        "taxonomy": "courses/CS2003/taxonomy.json",
+        "meta": "courses/CS2003/meta.json"
+      },
+      "sha256": {
+        "questions": "135b8ebd55aa5bbb009904bb8927bf2156e7eff03dc4e7c49a6bbeaff28515a0",
+        "taxonomy": "42d69a7a14e2bd81c97ac998184ca7d365c55262f755a02bb6aaa7e13bdfd987",
+        "meta": "2d43e5852e643069b68aa7749a8f229827de1466c1cc175005aca73ff7134b81"
+      }
+    },
+    {
+      "code": "CS3001H",
+      "name": "计算机组成原理(H)",
+      "name_en": "Computer Organization and Design(H)",
+      "department": "计算机科学与技术系",
+      "category": "professional",
+      "total": 19,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 10,
+        "ai": 9
+      },
+      "exam_years": [
+        2023,
+        2025
+      ],
+      "paths": {
+        "questions": "courses/CS3001H/questions.jsonl",
+        "taxonomy": "courses/CS3001H/taxonomy.json",
+        "meta": "courses/CS3001H/meta.json"
+      },
+      "sha256": {
+        "questions": "b4924178985c9b7573373013176bd7a763beb822ce354bc7f223bb6a636af008",
+        "taxonomy": "682d8f851777fd4b9e385311933ce4b51e3c408ef3bb76884a974b7392deb771",
+        "meta": "b1026b902b56fae5812aadd24cf1e5560db3fa6cfd17eb40a176cc1698691e8e"
+      }
+    },
+    {
+      "code": "CS3701",
+      "name": "算法基础(H)",
+      "name_en": "Foundations of Algorithms(H)",
+      "department": "计算机科学与技术系",
+      "category": "professional",
+      "total": 2,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 2
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/CS3701/questions.jsonl",
+        "taxonomy": "courses/CS3701/taxonomy.json",
+        "meta": "courses/CS3701/meta.json"
+      },
+      "sha256": {
+        "questions": "f818cf726bfe41304cf0b3f2c9dd936d9d1394eaf544b0de427aab18e32546bb",
+        "taxonomy": "18d73c4a1e47ed2fa8f8afcea88e8ba6e153e6e79d2e501c873629aceeedd371",
+        "meta": "9d1b93b34dd9cc5588ce4b4eb65473311eac763083d48fc8051bdf179075d6f9"
+      }
+    },
+    {
+      "code": "CS4001",
+      "name": "数字图像处理与分析",
+      "name_en": "Digital Image Processing and Analysis",
+      "department": "计算机科学与技术系",
+      "category": "professional",
+      "total": 48,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 48
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/CS4001/questions.jsonl",
+        "taxonomy": "courses/CS4001/taxonomy.json",
+        "meta": "courses/CS4001/meta.json"
+      },
+      "sha256": {
+        "questions": "17d2885469ce0893004f8c13450b534829e0c6bdbbef3edd6fa20d9047f82403",
+        "taxonomy": "a7faef2c395dbb03f51ea5d56b46b08a14fcac938e1be7724a896ac3b918fda8",
+        "meta": "18673ec62ed99f232d90a348d62e300f2f526559b23740dac3a50248877b3ff3"
+      }
+    },
+    {
+      "code": "CS4005",
+      "name": "形式化方法导引",
+      "name_en": "A Guide to Formal Methods",
+      "department": "计算机科学与技术系",
+      "category": "professional",
+      "total": 11,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 11
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/CS4005/questions.jsonl",
+        "taxonomy": "courses/CS4005/taxonomy.json",
+        "meta": "courses/CS4005/meta.json"
+      },
+      "sha256": {
+        "questions": "a2aa13aa9527aa7df7df895df6bfc4005f8e19431c23449a16f72f54fcaca635",
+        "taxonomy": "6b27c538d020398d2f60085276b3681c6fe6a3e481f29f590e8f11106916bdb7",
+        "meta": "3d271757d22fa87ec9f79680d6ebf5913851dccc661158f6a4db210c1314ee64"
+      }
+    },
+    {
+      "code": "EE2004",
+      "name": "计算机网络B",
+      "name_en": "Computer Networks B",
+      "department": "自动化系",
+      "category": "professional",
+      "total": 197,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 53,
+        "ai": 144
+      },
+      "exam_years": [
+        2018
+      ],
+      "paths": {
+        "questions": "courses/EE2004/questions.jsonl",
+        "taxonomy": "courses/EE2004/taxonomy.json",
+        "meta": "courses/EE2004/meta.json"
+      },
+      "sha256": {
+        "questions": "a3b09f82fa33dd693dd030b3d365a5f5e2687e7c7f9d22583fe8e10857aeadda",
+        "taxonomy": "2b2e616f903577e8f4f03b48086b02b1c30e2b4627fad12cb581cb291c4fa7f9",
+        "meta": "cf6c4c18d2e130d46da678380ec098a990d95ef2bacf1985c94edba813959abc"
+      }
+    },
+    {
+      "code": "EE2506A",
+      "name": "模拟与数字电路A",
+      "name_en": "Analog and Digital Circuits A",
+      "department": "计算机科学与技术系",
+      "category": "professional",
+      "total": 1,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 1
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/EE2506A/questions.jsonl",
+        "taxonomy": "courses/EE2506A/taxonomy.json",
+        "meta": "courses/EE2506A/meta.json"
+      },
+      "sha256": {
+        "questions": "4ae637a002db188f1f482724e1b4aac51bd8268fcd71271ce91e479819bf4373",
+        "taxonomy": "5d606e99fb240050eac326a5eb62a6df618e4e72eddfa9da06647b0b51ffe7a1",
+        "meta": "1604e0fd2e62afe253639665745409c2cbf7aa702b14ab7c7f910955089ce5f7"
+      }
+    },
+    {
+      "code": "EE3006",
+      "name": "计算机控制基础",
+      "name_en": "Fundamentals of Computer Control",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 71,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 26,
+        "ai": 45
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/EE3006/questions.jsonl",
+        "taxonomy": "courses/EE3006/taxonomy.json",
+        "meta": "courses/EE3006/meta.json"
+      },
+      "sha256": {
+        "questions": "679d3697f8e859d7cdd9764d85e93cf9cabf7d4917fb8fc2fd51323f7570d1ae",
+        "taxonomy": "e718bfa587af325bf92df3c3d1162106f3bb256c6caece785a36b3160c45672a",
+        "meta": "10498f9f4243a05be71d43c0a3addbb00494574b8eae992d0fbde5b77dbe1992"
+      }
+    },
+    {
+      "code": "EE3502",
+      "name": "机器学习B",
+      "name_en": "Machine Learning B",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 334,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 334,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/EE3502/questions.jsonl",
+        "taxonomy": "courses/EE3502/taxonomy.json",
+        "meta": "courses/EE3502/meta.json"
+      },
+      "sha256": {
+        "questions": "e5ee648141e4b10e18fed61cfeb7ecb49d8cb0fa6d19ecc7ad341232711ab108",
+        "taxonomy": "476feda057dc9928deb8cdc661df424352c4b2d1427f3eb873080fffa4f8f4b7",
+        "meta": "2566a3da94e71026245fd61a1c18381234d78bbe93026b4ee6ff08d844321ec2"
+      }
+    },
+    {
+      "code": "IS3003",
+      "name": "密码工程原理与实践",
+      "name_en": "Cryptographic Engineering Principle and Practice",
+      "department": "网络空间安全学院",
+      "category": "professional",
+      "total": 9,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 9
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/IS3003/questions.jsonl",
+        "taxonomy": "courses/IS3003/taxonomy.json",
+        "meta": "courses/IS3003/meta.json"
+      },
+      "sha256": {
+        "questions": "bf049c106db4650f2a89dc17ef9544ae7626f01b663b75556791cba506d085ec",
+        "taxonomy": "8f83fe18181752ae693f146913fa2554da934340be5b1b7af8731f39fc82f159",
+        "meta": "631b36a4d9db752f4f0277b5bf43d7ae14ab697f011d251165868fb147d13af8"
+      }
+    },
+    {
+      "code": "MIL1001",
+      "name": "军事理论",
+      "name_en": "Military Theory",
+      "department": "党委人民武装部",
+      "category": "common",
+      "total": 50,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 49,
+        "community": 0,
+        "ai": 1
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/MIL1001/questions.jsonl",
+        "taxonomy": "courses/MIL1001/taxonomy.json",
+        "meta": "courses/MIL1001/meta.json"
+      },
+      "sha256": {
+        "questions": "6002321cdaf026ed293cd641f368154193595d6284877bb11c7186ab18b35e03",
+        "taxonomy": "02000b9c221e9711a300d6edb25462918e5a4102e991ebcca93cd09d27f26194",
+        "meta": "ee7c8062cc46f5acd6b51946ac197c51cf60aa098d8cfe5bb348ecfe91063eb6"
+      }
+    },
+    {
+      "code": "PHYS1008B",
+      "name": "大学物理-基础实验B",
+      "name_en": "College Physics – Base Experimentation B",
+      "department": "物理实验教学中心",
+      "category": "common",
+      "total": 146,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 89,
+        "ai": 57
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/PHYS1008B/questions.jsonl",
+        "taxonomy": "courses/PHYS1008B/taxonomy.json",
+        "meta": "courses/PHYS1008B/meta.json"
+      },
+      "sha256": {
+        "questions": "32290b5bf36e30b0e57ecbb842831ee0a5a114cc525fa6fdf6a8709c075189cf",
+        "taxonomy": "91ce29cc555d61f5ab0236f116a07184fe0b711e16d561f5d03f5e395e7d2e69",
+        "meta": "c3e9d3b261f3e558177cd4ed2f7f1fbda7a1bb3b301a85cc303ca45e7188eabf"
+      }
+    },
+    {
+      "code": "PHYS1009B",
+      "name": "大学物理-综合实验B",
+      "name_en": "College Physics – Comprehensive Experimentation B",
+      "department": "物理实验教学中心",
+      "category": "common",
+      "total": 227,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 217,
+        "ai": 10
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/PHYS1009B/questions.jsonl",
+        "taxonomy": "courses/PHYS1009B/taxonomy.json",
+        "meta": "courses/PHYS1009B/meta.json"
+      },
+      "sha256": {
+        "questions": "2d7bcc1fd492d648e9f55655bec6112cfdc4b373f0732e976ba612b57c3b15cc",
+        "taxonomy": "d0e2bab744dc74ee0aa90eef01a7583d20a2eee535a101c06502b489bd61dd11",
+        "meta": "3389c67145be3046e48e5ca014ebac8b3b56ab6200f68199696cfc35f8b23ef1"
+      }
+    },
+    {
+      "code": "001362",
+      "name": "小波分析",
+      "name_en": "Wavelet Analysis",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 7,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 7
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/001362/questions.jsonl",
+        "taxonomy": "courses/001362/taxonomy.json",
+        "meta": "courses/001362/meta.json"
+      },
+      "sha256": {
+        "questions": "4936ac88b6229bf7cf4e255a22ec5b6b73e6beae2cf73f38204169df4084209a",
+        "taxonomy": "8e8f955e62325db406c4b6adcd352dc4c2189fed53fca982a60578255bf2c57c",
+        "meta": "920751ed1234bbcfcaf35ca243d73c3b617cb2b28d0b06b3c911d288858424a7"
+      }
+    },
+    {
+      "code": "003142",
+      "name": "物理化学基础实验(上)",
+      "name_en": "Experiment of Physical Chemistry (I)",
+      "department": "化学物理系",
+      "category": "professional",
+      "total": 97,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 79,
+        "ai": 18
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/003142/questions.jsonl",
+        "taxonomy": "courses/003142/taxonomy.json",
+        "meta": "courses/003142/meta.json"
+      },
+      "sha256": {
+        "questions": "a6c8b315dd4b3bd11c6a3be1398929611a43bcb58a8071b1bc36e91c84295e71",
+        "taxonomy": "a1133b38f566f8e983ca2a9daf94b99bfa8df0fa7ee0f0ef863f2eb0387082b8",
+        "meta": "f1da7ad8b92261bc2ff43b58f7b359ab0a2a2e68355a6957c4bef36ba197f24c"
+      }
+    },
+    {
+      "code": "003158",
+      "name": "量子物理",
+      "name_en": "Quantum Physics",
+      "department": "化学物理系",
+      "category": "professional",
+      "total": 12,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 12
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/003158/questions.jsonl",
+        "taxonomy": "courses/003158/taxonomy.json",
+        "meta": "courses/003158/meta.json"
+      },
+      "sha256": {
+        "questions": "935ad2881e2a7f00cc42f0ad3e16165eb2ef2c97c25dda959ba32b52d8cdc9c2",
+        "taxonomy": "5aacb0c17cb7b3d51e809a6a363609017adb939f91f0691b959ad3d6a26da238",
+        "meta": "e85f542fc97ae85dfc87b7de129aeb62d3c20046e9e7a9103c420fa395f82da6"
+      }
+    },
+    {
+      "code": "007001",
+      "name": "流体力学",
+      "name_en": "Fluid Mechanics",
+      "department": "工程科学学院",
+      "category": "professional",
+      "total": 10,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 10,
+        "community": 0,
+        "ai": 0
+      },
+      "exam_years": [
+        2022
+      ],
+      "paths": {
+        "questions": "courses/007001/questions.jsonl",
+        "taxonomy": "courses/007001/taxonomy.json",
+        "meta": "courses/007001/meta.json"
+      },
+      "sha256": {
+        "questions": "2b09d66fa664f645e2729a771816f4442c7aaff94f0742d1d39665dd35ea2e4a",
+        "taxonomy": "47f6d3c02481c26a0af6c4d84ff3e90ebe2e2bfdad69127f67c664f92ed7d416",
+        "meta": "852221e945ce5834fe1d7110b4b78f55ad5d961dd9e6d68dc8ad7e6f08afc6fa"
+      }
+    },
+    {
+      "code": "003056",
+      "name": "物理化学B",
+      "name_en": "Physical Chemistry B",
+      "department": "化学物理系",
+      "category": "professional",
+      "total": 64,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 61,
+        "ai": 3
+      },
+      "exam_years": [
+        2022
+      ],
+      "paths": {
+        "questions": "courses/003056/questions.jsonl",
+        "taxonomy": "courses/003056/taxonomy.json",
+        "meta": "courses/003056/meta.json"
+      },
+      "sha256": {
+        "questions": "efc7eef50089aae0be716e90d94c94462613047e046298501c936184d24cc501",
+        "taxonomy": "ace9cbd26970158e88b3f26e1998dfea659652bf973e802f304b4ce8ddcef546",
+        "meta": "112cea49ac43df75ea8f396967c866eeb49bde762af7432d0180343e8604df96"
+      }
+    },
+    {
+      "code": "007282",
+      "name": "空间探测仪器原理与方法",
+      "name_en": "空间探测仪器原理与方法",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 1,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 1,
+        "ai": 0
+      },
+      "exam_years": [
+        2022
+      ],
+      "paths": {
+        "questions": "courses/007282/questions.jsonl",
+        "taxonomy": "courses/007282/taxonomy.json",
+        "meta": "courses/007282/meta.json"
+      },
+      "sha256": {
+        "questions": "c9483d32179ad42cf3d2a424b64613ae47f6fc3508f9142136529273d6258216",
+        "taxonomy": "69575421a024be73212c494be42cb8c84145b8663d921e888fc77f045a25ad4b",
+        "meta": "8f4f904a8fee68523ecb99556c1d5757a6eb9038c8d4e902913a17a52dd63e0c"
+      }
+    },
+    {
+      "code": "007290",
+      "name": "矿床学与矿相学",
+      "name_en": "矿床学与矿相学",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 5,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 5
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/007290/questions.jsonl",
+        "taxonomy": "courses/007290/taxonomy.json",
+        "meta": "courses/007290/meta.json"
+      },
+      "sha256": {
+        "questions": "a92824f791cdfa579c8111d6afbc25157aab3e05d8a04119f2f8c1e8bf645486",
+        "taxonomy": "1bb77869b7441cd0233748d0ad42306d3f54b8d3f9fac2e8b27503f32ee75f8e",
+        "meta": "57806735a10cffd6ead867652b4b322b1b5e2ed373160eb24751c8ec022372b4"
+      }
+    },
+    {
+      "code": "008198",
+      "name": "基础生态学",
+      "name_en": "Fundamentals of Ecology",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 14,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 9,
+        "ai": 5
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/008198/questions.jsonl",
+        "taxonomy": "courses/008198/taxonomy.json",
+        "meta": "courses/008198/meta.json"
+      },
+      "sha256": {
+        "questions": "3b0f1bfc73efd9f5fd32768139806be5d2fa97171c7ebe8915f05b1ddcd1a074",
+        "taxonomy": "faa956a68edd14f02fc4f5effb9894292020e0ea3dd44ecf2c49f0010a5e4ac7",
+        "meta": "70620f46745b5a46c12566661e01654ba949d4d426662524c940f5087a6a00bc"
+      }
+    },
+    {
+      "code": "004139",
+      "name": "等离子体物理导论",
+      "name_en": "Introduction to Plasma Physics",
+      "department": "核科学技术学院",
+      "category": "professional",
+      "total": 50,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 50
+      },
+      "exam_years": [
+        2022,
+        2026
+      ],
+      "paths": {
+        "questions": "courses/004139/questions.jsonl",
+        "taxonomy": "courses/004139/taxonomy.json",
+        "meta": "courses/004139/meta.json"
+      },
+      "sha256": {
+        "questions": "6d96d5444a5c6257c02b88a4aa0e794b9dbd794c422cd001c837b4353dacadab",
+        "taxonomy": "8704dbddb640b0e9c2fc20261c34cfe24b31613189b4f7b8b7436b8e781f2c53",
+        "meta": "6bbafb127b5c006edd294f63606274c08a27a72951b739e95068e9adb6157df2"
+      }
+    },
+    {
+      "code": "008185",
+      "name": "分子生物学I",
+      "name_en": "Molecular Biology I",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 90,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 27,
+        "ai": 63
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/008185/questions.jsonl",
+        "taxonomy": "courses/008185/taxonomy.json",
+        "meta": "courses/008185/meta.json"
+      },
+      "sha256": {
+        "questions": "0224b1c76be66792f671d63aa26f34d2aa07911c26cdb8b1a9ba75f6dabc4ce4",
+        "taxonomy": "e7a35e41f74763aadc7a80ce072c832676ae433ddce85cafc539319a7e9f37ea",
+        "meta": "99e8277e5a7040fb5abd6eb2d2c2de9a94f5b4dc4c0b129fc5918bb088b04020"
+      }
+    },
+    {
+      "code": "013149",
+      "name": "工程热力学B",
+      "name_en": "Engineering Thermodynamics B",
+      "department": "热科学和能源工程系",
+      "category": "professional",
+      "total": 51,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 42,
+        "ai": 9
+      },
+      "exam_years": [
+        2014,
+        2015,
+        2016,
+        2023
+      ],
+      "paths": {
+        "questions": "courses/013149/questions.jsonl",
+        "taxonomy": "courses/013149/taxonomy.json",
+        "meta": "courses/013149/meta.json"
+      },
+      "sha256": {
+        "questions": "75fe049bf9b3f3b83069a4bbc0afdf46289bd0d46939bf907d39b07eef74e187",
+        "taxonomy": "5ab8b4129d356d740a68421ad01726ad60ba36991333636ae9ae546844a0b0fc",
+        "meta": "30671a6579ffae8b7e088a205273f43c6e0913dcceaae0c2fa98d36b52c86a19"
+      }
+    },
+    {
+      "code": "017048",
+      "name": "概率论",
+      "name_en": "Probability Theory",
+      "department": "管理学院",
+      "category": "professional",
+      "total": 57,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 31,
+        "ai": 26
+      },
+      "exam_years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "paths": {
+        "questions": "courses/017048/questions.jsonl",
+        "taxonomy": "courses/017048/taxonomy.json",
+        "meta": "courses/017048/meta.json"
+      },
+      "sha256": {
+        "questions": "ac24b21ca599e8cd2155f94b0556bf54a1d800c24711d7ce825831ec7684a09b",
+        "taxonomy": "630d1d7060880641b50c6d058685e90dd341b97f708823d1214bf6e59be0ab9e",
+        "meta": "827e7f870e96caf2e9f803e102d337145de17cf09fe8186c9b633aaccb17e2bb"
+      }
+    },
+    {
+      "code": "017162",
+      "name": "多元统计分析A",
+      "name_en": "多元统计分析A",
+      "department": "统计与金融系",
+      "category": "professional",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 4
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/017162/questions.jsonl",
+        "taxonomy": "courses/017162/taxonomy.json",
+        "meta": "courses/017162/meta.json"
+      },
+      "sha256": {
+        "questions": "9f34c6251149b516e664deced6b1bdf57c58d6808c29ba5ae567fc23101ade74",
+        "taxonomy": "f9ec60c0294c647067d349f264c484b15c26bbab8ca3eb484e50a00bb818f8e9",
+        "meta": "183fa61dd5136f38f16ec21ceb96306da71de2633916cd1a2cfe431abc3b8b99"
+      }
+    },
+    {
+      "code": "017166",
+      "name": "凸优化",
+      "name_en": "Convex Optimization",
+      "department": "统计与金融系",
+      "category": "professional",
+      "total": 7,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 7
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/017166/questions.jsonl",
+        "taxonomy": "courses/017166/taxonomy.json",
+        "meta": "courses/017166/meta.json"
+      },
+      "sha256": {
+        "questions": "698a54d4f7a8245008992c6d9375602c1074f88af240fc79efc3dc81dd2bebac",
+        "taxonomy": "4fa95147f5a07643b4f668d368479eb65a8c09cbfe290a826206fc329a06d56a",
+        "meta": "20b4a59afdee0765422bb4474affb03bc1b30a492c4cb0dfde631f7a8b5a4857"
+      }
+    },
+    {
+      "code": "017164",
+      "name": "时间序列分析A",
+      "name_en": "Time Series Analysis A",
+      "department": "统计与金融系",
+      "category": "professional",
+      "total": 70,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 27,
+        "community": 0,
+        "ai": 43
+      },
+      "exam_years": [
+        2016,
+        2018,
+        2019,
+        2026
+      ],
+      "paths": {
+        "questions": "courses/017164/questions.jsonl",
+        "taxonomy": "courses/017164/taxonomy.json",
+        "meta": "courses/017164/meta.json"
+      },
+      "sha256": {
+        "questions": "c51921c410dc663f738bf1b7693e000ec949531d2e6d6b21bc5bf4b9b303a82f",
+        "taxonomy": "e12a8a9665d13a265854ffbd499f10f24bbac023b67adc55f20f751f89523adc",
+        "meta": "4c97b6f77b77c637381558fbfe043bab1845280a4ac17c87b54167788607d9d9"
+      }
+    },
+    {
+      "code": "017703",
+      "name": "金融衍生品",
+      "name_en": "金融衍生品",
+      "department": "统计与金融系",
+      "category": "professional",
+      "total": 66,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 60,
+        "ai": 6
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/017703/questions.jsonl",
+        "taxonomy": "courses/017703/taxonomy.json",
+        "meta": "courses/017703/meta.json"
+      },
+      "sha256": {
+        "questions": "e34a38c16559e1fa2b570c1f4459955a2d60d287107b37f7f40c41e1c24dcea8",
+        "taxonomy": "0efcb7b938c8d14766823249672148439611253bf3796db5c5094dc22e304092",
+        "meta": "dfc5bb17a4bc54d278d19dfc5c05e220191aa3d5f561a508b33d811093882c3f"
+      }
+    },
+    {
+      "code": "019128",
+      "name": "化工原理",
+      "name_en": "Principles of Chemical Engineering",
+      "department": "应用化学系",
+      "category": "professional",
+      "total": 10,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 10,
+        "ai": 0
+      },
+      "exam_years": [
+        2009
+      ],
+      "paths": {
+        "questions": "courses/019128/questions.jsonl",
+        "taxonomy": "courses/019128/taxonomy.json",
+        "meta": "courses/019128/meta.json"
+      },
+      "sha256": {
+        "questions": "e20e5e7b3ccadf258dbed6ee9de7639ecf56b4c644c5805919642c096cfda5a9",
+        "taxonomy": "2e0ccc3466d62052f536bbe71967a6aaedb3ef454d34f3f7276062b57e66f9fe",
+        "meta": "788e41e84fc411aa0c57b1db4d484a939f4fb6f193e1a506d4eac3bf80ef6d1d"
+      }
+    },
+    {
+      "code": "019167",
+      "name": "合成化学",
+      "name_en": "Synthetic Chemistry",
+      "department": "化学系",
+      "category": "professional",
+      "total": 15,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 15
+      },
+      "exam_years": [
+        2016
+      ],
+      "paths": {
+        "questions": "courses/019167/questions.jsonl",
+        "taxonomy": "courses/019167/taxonomy.json",
+        "meta": "courses/019167/meta.json"
+      },
+      "sha256": {
+        "questions": "3343e2abff27a7f1f8a9fb3d223fe01f662ff116d3e789964f37100dbdca5c05",
+        "taxonomy": "e6f2f5e18ccb319a0b1f2f4205fee6ad45810a98944e2c43eae31968329bc7e8",
+        "meta": "e86911c56976f29b5953c83f12b1f781c2eb525669de6ac4b7244cd094c61f83"
+      }
+    },
+    {
+      "code": "019175",
+      "name": "分析化学I",
+      "name_en": "Analytical Chemistry I",
+      "department": "化学与材料科学学院",
+      "category": "professional",
+      "total": 73,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 21,
+        "ai": 52
+      },
+      "exam_years": [
+        2021,
+        2025
+      ],
+      "paths": {
+        "questions": "courses/019175/questions.jsonl",
+        "taxonomy": "courses/019175/taxonomy.json",
+        "meta": "courses/019175/meta.json"
+      },
+      "sha256": {
+        "questions": "f1e0bccee9042e677fe5db21b79c3d2a2e75c2f41e077ecf089724312d1bd98b",
+        "taxonomy": "003436dfbb00c246b794420f4657c9437003bb992c7caa3fef4b25eddefb1a05",
+        "meta": "7c357e6316cfdf1cb68875f572dfbc0117edfb067458f72c78da8167ada2651d"
+      }
+    },
+    {
+      "code": "019060",
+      "name": "物理有机化学",
+      "name_en": "Physical Organic Chemistry",
+      "department": "化学系",
+      "category": "professional",
+      "total": 32,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 32
+      },
+      "exam_years": [
+        2021,
+        2025
+      ],
+      "paths": {
+        "questions": "courses/019060/questions.jsonl",
+        "taxonomy": "courses/019060/taxonomy.json",
+        "meta": "courses/019060/meta.json"
+      },
+      "sha256": {
+        "questions": "d17df9da17df767be36d3988abcda20bd32fe4dd46be53dc4be34e7a7c7c46a1",
+        "taxonomy": "f4f424d4400bbf83d6b0005a2181641f6e304fe786f1a983d106e80e5a527f8e",
+        "meta": "b4ac37f32538c345f162eee3847e511402c83f65c799a5ae5e7ef20b9b4c5847"
+      }
+    },
+    {
+      "code": "022095",
+      "name": "量子力学C",
+      "name_en": "Quantum Mechanics C",
+      "department": "物理学院",
+      "category": "professional",
+      "total": 61,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 16,
+        "ai": 45
+      },
+      "exam_years": [
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2024
+      ],
+      "paths": {
+        "questions": "courses/022095/questions.jsonl",
+        "taxonomy": "courses/022095/taxonomy.json",
+        "meta": "courses/022095/meta.json"
+      },
+      "sha256": {
+        "questions": "710a96d51fa6e4f666e12859ecb2dd480ed22e572bef9b3d5e43893f9576d31f",
+        "taxonomy": "e61091bfed7251792e0537e21eae3bed1c838fcd00b8c496c4397ccb13e3a053",
+        "meta": "b7b079fd6da492b0bc65f67bbe080a1e572b4b40c055a804dcc6cb8c5c050290"
+      }
+    },
+    {
+      "code": "210503",
+      "name": "数据结构与数据库",
+      "name_en": "Data Structures and Database",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 29,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 29
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/210503/questions.jsonl",
+        "taxonomy": "courses/210503/taxonomy.json",
+        "meta": "courses/210503/meta.json"
+      },
+      "sha256": {
+        "questions": "0c813c2d237823fa3abdc903b61710ccd85de89a5b1b75dd4b9f29f7c6b1187d",
+        "taxonomy": "761b58a848dfd4f531a4cbab4eed9761f41c0525a51d07fdd74849d9c90244fc",
+        "meta": "876c52e4b098fb2c9a440e9dfa9560043540159fdff26eac0bba71e3750785f7"
+      }
+    },
+    {
+      "code": "AI2001A",
+      "name": "人工智能导论A",
+      "name_en": "Introduction to Artificial Intelligence A",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 3,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 3,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/AI2001A/questions.jsonl",
+        "taxonomy": "courses/AI2001A/taxonomy.json",
+        "meta": "courses/AI2001A/meta.json"
+      },
+      "sha256": {
+        "questions": "1d4b9fc6120ab6d809d6d3154434ebb43ffc671345be07a4266dba236edc3d8c",
+        "taxonomy": "cbe5ab3731d1f4c00ae4305ef20e4de20117ab449db7b51ccd96bbc27607caca",
+        "meta": "6e3c004135b96427cb4976fb1b04ad48d717c58aeb82b1c42451787d6722e4c1"
+      }
+    },
+    {
+      "code": "ASTRON1501",
+      "name": "天体物理概观",
+      "name_en": "Overview of Astrophysics",
+      "department": "天文学系",
+      "category": "common",
+      "total": 73,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 33,
+        "ai": 40
+      },
+      "exam_years": [
+        2023,
+        2024,
+        2025
+      ],
+      "paths": {
+        "questions": "courses/ASTRON1501/questions.jsonl",
+        "taxonomy": "courses/ASTRON1501/taxonomy.json",
+        "meta": "courses/ASTRON1501/meta.json"
+      },
+      "sha256": {
+        "questions": "9200c2d69ae89d41c5e8f4404e60746f4c8732319c6d23cf4522fb38e7c9ae26",
+        "taxonomy": "9abbdfde05db41fc6a462a9ec3e19516055e2430b2e71ee98d089143eaa753b3",
+        "meta": "54f52541d99e7a94148c049ad427e57ede6544acef1d7c195098452ae9a40fc9"
+      }
+    },
+    {
+      "code": "BIO1506G",
+      "name": "脑科学与认知科学导论",
+      "name_en": "Introduction to Brain and Cognition Science",
+      "department": "生命科学学院",
+      "category": "common",
+      "total": 46,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 46,
+        "ai": 0
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/BIO1506G/questions.jsonl",
+        "taxonomy": "courses/BIO1506G/taxonomy.json",
+        "meta": "courses/BIO1506G/meta.json"
+      },
+      "sha256": {
+        "questions": "4c9a7be46542b7cf15b0bec5eac579c4caae21931623aa4144ed41dc229f3e1c",
+        "taxonomy": "2a148569b74933187b12c241b679205c9759984e2f37b624e699984e10bc2a10",
+        "meta": "9c6e28082079f6eb853bf9c3710f716a1d2868361a5f8af366ae3ed317056c22"
+      }
+    },
+    {
+      "code": "CHEM3002",
+      "name": "分子光谱学基础",
+      "name_en": "分子光谱学基础",
+      "department": "化学物理系",
+      "category": "professional",
+      "total": 10,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 10
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/CHEM3002/questions.jsonl",
+        "taxonomy": "courses/CHEM3002/taxonomy.json",
+        "meta": "courses/CHEM3002/meta.json"
+      },
+      "sha256": {
+        "questions": "a824b2781bd74f4af9e6d63d97422944beefb7ebfdf10d773903fda481a8a247",
+        "taxonomy": "8de6d87e1b20438df96eeef422d1bf996317e47876d0dcec2f90a5993f9557df",
+        "meta": "589dee39790a0addd2c728f8496d8251d89b76d87428f3794b20647635eb633d"
+      }
+    },
+    {
+      "code": "EE2502",
+      "name": "数字电路",
+      "name_en": "数字电路",
+      "department": "近代物理系",
+      "category": "professional",
+      "total": 15,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 15,
+        "community": 0,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/EE2502/questions.jsonl",
+        "taxonomy": "courses/EE2502/taxonomy.json",
+        "meta": "courses/EE2502/meta.json"
+      },
+      "sha256": {
+        "questions": "b5c64841cbba3c50a133119e6df0a938b288d305b0d50db261a462364f3e67a3",
+        "taxonomy": "9245a27bbf397190d08807dfe1ffae10ae98283d16a83e41b5eeaac0686e67f3",
+        "meta": "da63a49b68e5cb89d93184312d5f6c99fcedfc01210ed083c38e8bfe2f5841c9"
+      }
+    },
+    {
+      "code": "FIN2001",
+      "name": "经济学基础",
+      "name_en": "经济学基础",
+      "department": "统计与金融系",
+      "category": "professional",
+      "total": 104,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 92,
+        "ai": 12
+      },
+      "exam_years": [
+        2024,
+        2025
+      ],
+      "paths": {
+        "questions": "courses/FIN2001/questions.jsonl",
+        "taxonomy": "courses/FIN2001/taxonomy.json",
+        "meta": "courses/FIN2001/meta.json"
+      },
+      "sha256": {
+        "questions": "14bbf5a0601bc345af8ec6822da3ce78bdc00b9cef4f3ed7c1fe1aa84793e5f1",
+        "taxonomy": "ac8b107004cfd4ef88e0c6fb569c11b2a58bde72a69e2720f209bbac3e19eeaa",
+        "meta": "6102a6396e3ba080c1792a2a2eb319213d836d21cfb4d9fdb4047d943c8a50d5"
+      }
+    },
+    {
+      "code": "FL1004",
+      "name": "英语交流II",
+      "name_en": "英语交流II",
+      "department": "外语教学中心",
+      "category": "common",
+      "total": 60,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 60,
+        "ai": 0
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/FL1004/questions.jsonl",
+        "taxonomy": "courses/FL1004/taxonomy.json",
+        "meta": "courses/FL1004/meta.json"
+      },
+      "sha256": {
+        "questions": "4369e5b180706d724e7b46b66337b8cf47285c57fe822f4be4eabd7ca789a165",
+        "taxonomy": "06d3b39e2d540b62c94ea8e742dbb56003903d7ed6279bac20af6e7fac6f3fd5",
+        "meta": "230ebddc754f9b281eed5969332be98539562374a88f5f21701e85fabe815772"
+      }
+    },
+    {
+      "code": "FL1105A",
+      "name": "学术英语读写",
+      "name_en": "学术英语读写",
+      "department": "外语教学中心",
+      "category": "common",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 4,
+        "ai": 0
+      },
+      "exam_years": [
+        2022
+      ],
+      "paths": {
+        "questions": "courses/FL1105A/questions.jsonl",
+        "taxonomy": "courses/FL1105A/taxonomy.json",
+        "meta": "courses/FL1105A/meta.json"
+      },
+      "sha256": {
+        "questions": "97b16ff8f62578de53c4026cd299b99e6a664d5c4638bfac54fba39399750c14",
+        "taxonomy": "3b8b48b422581bb792164b6a0bfa27c6ee2f24598550cd2a0df05f19addd7237",
+        "meta": "3264fbb86f011462cd3b961bb9a393fe39b31599dbf276ef02e2983aec5b1fa8"
+      }
+    },
+    {
+      "code": "FL1507",
+      "name": "德国语言与文化(中级)",
+      "name_en": "德国语言与文化(中级)",
+      "department": "外语教学中心",
+      "category": "common",
+      "total": 193,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 137,
+        "ai": 56
+      },
+      "exam_years": [
+        2024
+      ],
+      "paths": {
+        "questions": "courses/FL1507/questions.jsonl",
+        "taxonomy": "courses/FL1507/taxonomy.json",
+        "meta": "courses/FL1507/meta.json"
+      },
+      "sha256": {
+        "questions": "600b573b2bee910c39f668b40e26ade4c6041dbad7b284d423e4458f42d67a23",
+        "taxonomy": "ff40b06ad5c276c43cd665984acc5e4b6f09f13058be4e3e9305c7c5a59fefa2",
+        "meta": "30362e849a5fd04e4c266fb391e60e32555241c74a36eac1cc3eccf58ee1168c"
+      }
+    },
+    {
+      "code": "GEOP3007",
+      "name": "流体力学",
+      "name_en": "流体力学",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 1,
+        "ai": 3
+      },
+      "exam_years": [
+        2022
+      ],
+      "paths": {
+        "questions": "courses/GEOP3007/questions.jsonl",
+        "taxonomy": "courses/GEOP3007/taxonomy.json",
+        "meta": "courses/GEOP3007/meta.json"
+      },
+      "sha256": {
+        "questions": "143bfe2c111c83cb1bdf7ce9acfdaef56f94bac70b16ab37925725f824abd926",
+        "taxonomy": "4f9d2f0da48dcef093f0fde9e7427d3c5fd7f05340df4b2bfa3caf5a8eed9209",
+        "meta": "299a96ab20a158f80d2b96660243734ccb06b398fc0fa2bd7df2a619b9804364"
+      }
+    },
+    {
+      "code": "GEOP4011",
+      "name": "遥感技术",
+      "name_en": "遥感技术",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 7,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 7
+      },
+      "exam_years": [
+        2022
+      ],
+      "paths": {
+        "questions": "courses/GEOP4011/questions.jsonl",
+        "taxonomy": "courses/GEOP4011/taxonomy.json",
+        "meta": "courses/GEOP4011/meta.json"
+      },
+      "sha256": {
+        "questions": "2e71e73ae865de1a624670dfe4da1ae65204ee44e6868fbf1b4b3301a9957be7",
+        "taxonomy": "3aa724ad965ee93c91b490fb786f850c630d582b9b3665189ec332f6a7a5c396",
+        "meta": "71d7d10f16e91d1a0b4251182cb18e418d487bca370ca4ba4160b8e2bca6d4df"
+      }
+    },
+    {
+      "code": "GEOP4013",
+      "name": "行星大气",
+      "name_en": "Planetary Atmospheres",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 9,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 9
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/GEOP4013/questions.jsonl",
+        "taxonomy": "courses/GEOP4013/taxonomy.json",
+        "meta": "courses/GEOP4013/meta.json"
+      },
+      "sha256": {
+        "questions": "d961deabef2f1561d2fef402460fd3409cde6ba0f386aa7d949bb32e2ff51efe",
+        "taxonomy": "7b2a217ce59e3247b51a693c44ee94a7f8d087a480ef481e5c67904848f1a01a",
+        "meta": "c91be7d660e07896469f8244d6d76f6b2c2668443bc44f1e723f463e7b5168b2"
+      }
+    },
+    {
+      "code": "HS1521",
+      "name": "天文学史",
+      "name_en": "天文学史",
+      "department": "科技史与科技考古系",
+      "category": "common",
+      "total": 6,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 6
+      },
+      "exam_years": [
+        2024
+      ],
+      "paths": {
+        "questions": "courses/HS1521/questions.jsonl",
+        "taxonomy": "courses/HS1521/taxonomy.json",
+        "meta": "courses/HS1521/meta.json"
+      },
+      "sha256": {
+        "questions": "37457ed8e2479cdc8cb3d7978ad550fe703f37a5b5fed1c24e1ed18f528687f1",
+        "taxonomy": "41fd2d69b4d4947713c73deede63b11f1dd7a147b2c0b80ccb2013b02bfbda67",
+        "meta": "ab5fe2255c1c3d61b79977fc5f6e3388a04c91bd7aef077049ba56709ef823e8"
+      }
+    },
+    {
+      "code": "GEOP3009",
+      "name": "空间物理学导论",
+      "name_en": "空间物理学导论",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 31,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 31
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/GEOP3009/questions.jsonl",
+        "taxonomy": "courses/GEOP3009/taxonomy.json",
+        "meta": "courses/GEOP3009/meta.json"
+      },
+      "sha256": {
+        "questions": "0d689d746d036ca0087374f2f3c1c26ceef1922444b1353570a5a31d32794fcc",
+        "taxonomy": "d49f015c5fbe6abb184102834abd80214a1dede426b080fde5691061d22b8fdb",
+        "meta": "f3089dd66cf848ea6cd2895f9f47726abc73e955731e89ded837fc4254fd39f0"
+      }
+    },
+    {
+      "code": "MATH2501",
+      "name": "复变函数(化学)",
+      "name_en": "Complex Analysis (Chemistry)",
+      "department": "化学物理系",
+      "category": "professional",
+      "total": 21,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 21
+      },
+      "exam_years": [
+        2024
+      ],
+      "paths": {
+        "questions": "courses/MATH2501/questions.jsonl",
+        "taxonomy": "courses/MATH2501/taxonomy.json",
+        "meta": "courses/MATH2501/meta.json"
+      },
+      "sha256": {
+        "questions": "c427bab37f3b30caf93de043bd6226528e251cd9b843b1c843bbf388cd37ab82",
+        "taxonomy": "be97a5413504b1453cb8f0a73c539dacc4badcf267d28fb05929e5704c1a3b3a",
+        "meta": "0d480feed348b436fc3a95479cfcd289af0dd4cbd74e6c0727b83ce32a4b0f88"
+      }
+    },
+    {
+      "code": "ME2010",
+      "name": "材料力学A",
+      "name_en": "Mechanics of Materials A",
+      "department": "近代力学系",
+      "category": "professional",
+      "total": 16,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 16,
+        "community": 0,
+        "ai": 0
+      },
+      "exam_years": [
+        2017,
+        2019
+      ],
+      "paths": {
+        "questions": "courses/ME2010/questions.jsonl",
+        "taxonomy": "courses/ME2010/taxonomy.json",
+        "meta": "courses/ME2010/meta.json"
+      },
+      "sha256": {
+        "questions": "da3b1a682281ce61e4dfe37c0783381cc7dc81a53246f4abd8b802895f8bf041",
+        "taxonomy": "f295211b9371147881b0b225ff9bd7fdfc49b2edb7eb5f270cffde22ebc8c32e",
+        "meta": "d7dfb77aff570c3e87f2c301886fb5c83b3c999302faf15ae25c9f977762ba93"
+      }
+    },
+    {
+      "code": "ME2015",
+      "name": "工程材料及成型技术基础",
+      "name_en": "Fundamentals of Engineering Materials and Forming Technology",
+      "department": "精密机械与精密仪器系",
+      "category": "professional",
+      "total": 24,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 24
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/ME2015/questions.jsonl",
+        "taxonomy": "courses/ME2015/taxonomy.json",
+        "meta": "courses/ME2015/meta.json"
+      },
+      "sha256": {
+        "questions": "d3744b39314dce6bce96a36a553504a8885a9dd99c0293e73eb6f3102231b2b3",
+        "taxonomy": "65e4867dd1c50c032af5204449d69b9fef41b8dd2868b625083717f007b0caee",
+        "meta": "db97114eeffd458090f68ffac2c86ef7aa7c72be74e4ed6af0c6ec1a63e86015"
+      }
+    },
+    {
+      "code": "NSE3006",
+      "name": "反应堆物理",
+      "name_en": "Reactor Physics",
+      "department": "核科学技术学院",
+      "category": "professional",
+      "total": 97,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 77,
+        "ai": 20
+      },
+      "exam_years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2024
+      ],
+      "paths": {
+        "questions": "courses/NSE3006/questions.jsonl",
+        "taxonomy": "courses/NSE3006/taxonomy.json",
+        "meta": "courses/NSE3006/meta.json"
+      },
+      "sha256": {
+        "questions": "5ffbf0edad3984048f1ce45ea19ded834c9043cd37deea2127946173c8e37ac0",
+        "taxonomy": "844275c3a79ccbb16214e056760d43f16805ba2ebc59c9f9f78383de8a459279",
+        "meta": "740b4a9b43dee9a4da6e08a94880550313c40778cda1e344dba7d372415b9f85"
+      }
+    },
+    {
+      "code": "PLNT3006",
+      "name": "天体生物学",
+      "name_en": "天体生物学",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 12,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 12
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/PLNT3006/questions.jsonl",
+        "taxonomy": "courses/PLNT3006/taxonomy.json",
+        "meta": "courses/PLNT3006/meta.json"
+      },
+      "sha256": {
+        "questions": "ca1b268d6908ff4842e95af1fb9823bdb8e3d49679e6c5da78f227def0f7e2ef",
+        "taxonomy": "c53eedf4a2af88cf5a0de3000e5ae14e8f390612fa1e034b7a3f2ebee939fe26",
+        "meta": "011f39710295381cf5fd1014f51f4224ea1d4eda440e12c015d2cb308b60ed97"
+      }
+    },
+    {
+      "code": "STAT3001",
+      "name": "机器学习方法",
+      "name_en": "Machine Learning Methods",
+      "department": "统计与金融系",
+      "category": "professional",
+      "total": 28,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 6,
+        "ai": 22
+      },
+      "exam_years": [
+        2017,
+        2018,
+        2019,
+        2025
+      ],
+      "paths": {
+        "questions": "courses/STAT3001/questions.jsonl",
+        "taxonomy": "courses/STAT3001/taxonomy.json",
+        "meta": "courses/STAT3001/meta.json"
+      },
+      "sha256": {
+        "questions": "b16c91fd878de76d4681a3ba4ef2c793872d4585d1aa85a7a47e3d7e22b0d63e",
+        "taxonomy": "3feb84462f788c655477afd3b0cb89c2e2a32e8a0052f042bfc9a4fe90902d14",
+        "meta": "2eca5cb5557c1489c9064cdb0f0c717dd6c48b428f69393971764ad229e6aebb"
+      }
+    },
+    {
+      "code": "003024",
+      "name": "统计力学",
+      "name_en": "Statistical Mechanics",
+      "department": "化学物理系",
+      "category": "professional",
+      "total": 9,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 7,
+        "ai": 2
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/003024/questions.jsonl",
+        "taxonomy": "courses/003024/taxonomy.json",
+        "meta": "courses/003024/meta.json"
+      },
+      "sha256": {
+        "questions": "685e19595c81c93c7f760d6e194b5211ff91f3fbc61d554922f6fe1abaeaa74c",
+        "taxonomy": "31fd1c5ac9a13c304c70bde9ebc124a42ebdbc5efe54d7cff8504cd3007c2961",
+        "meta": "9965cf73b9a6596022c71ed0906269135bcd3d74175c00e42afd70147e383345"
+      }
+    },
+    {
+      "code": "005151",
+      "name": "实验力学",
+      "name_en": "Experimental Mechanics",
+      "department": "近代力学系",
+      "category": "professional",
+      "total": 203,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 202,
+        "ai": 1
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/005151/questions.jsonl",
+        "taxonomy": "courses/005151/taxonomy.json",
+        "meta": "courses/005151/meta.json"
+      },
+      "sha256": {
+        "questions": "eb92495b5990200c9be76e38357f18e3d112630faadd07cbf3f4b801325a4891",
+        "taxonomy": "0eae5215e4068ebf320d3720d197f01554c12c6970989fc62669c158cecfd287",
+        "meta": "08cf8a489dab6088577e36e3e6eeeb6509de1e642571ca496a5fc046a48245c5"
+      }
+    },
+    {
+      "code": "007277",
+      "name": "大气探测学",
+      "name_en": "大气探测学",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 50,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 50,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/007277/questions.jsonl",
+        "taxonomy": "courses/007277/taxonomy.json",
+        "meta": "courses/007277/meta.json"
+      },
+      "sha256": {
+        "questions": "f6aeb087c0a6da298baf92ce693d4c7c7e88d78227f7eae331873061df962814",
+        "taxonomy": "ac47d5e4ef0f0b9aa2b98bc20adec48330edea70264a9ad419f7fffa883b1901",
+        "meta": "db0182a1187d46a78b1eaec89e63246db2df3a3e66f26ba60b1517d3d1d66a59"
+      }
+    },
+    {
+      "code": "007286",
+      "name": "天气学",
+      "name_en": "天气学",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 13,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 13,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/007286/questions.jsonl",
+        "taxonomy": "courses/007286/taxonomy.json",
+        "meta": "courses/007286/meta.json"
+      },
+      "sha256": {
+        "questions": "6d7a241f750aa4c337b906d39e67b05e55b378c3c9b6692ce503ebfe0141095b",
+        "taxonomy": "afc3101a2a4ad90d638eca744740d3e3af624332cce4e5c2e0e134e1f2d65884",
+        "meta": "1f68cbdec75fc23eb95893673918ceca13c327223494bba4ab30743adf5416bf"
+      }
+    },
+    {
+      "code": "ME2006",
+      "name": "理论力学B",
+      "name_en": "Theoretical Mechanics B",
+      "department": "近代力学系",
+      "category": "professional",
+      "total": 55,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 54,
+        "ai": 1
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/ME2006/questions.jsonl",
+        "taxonomy": "courses/ME2006/taxonomy.json",
+        "meta": "courses/ME2006/meta.json"
+      },
+      "sha256": {
+        "questions": "ec997f14670fdab8308b2845bb6839228f152c4ca73d8674bf259eec0bae2720",
+        "taxonomy": "b9b68f9a0c65bf20e9c061d096653785f18f37fc9193132c0ea9e60cbcf7af18",
+        "meta": "ad9c454679c4defefccad6aa17f885a4f320ee087c63ce2af863589cea14fabc"
+      }
+    },
+    {
+      "code": "STAT3003",
+      "name": "统计算法基础",
+      "name_en": "Fundamentals of Statistical Algorithm",
+      "department": "统计与金融系",
+      "category": "professional",
+      "total": 9,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 9
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/STAT3003/questions.jsonl",
+        "taxonomy": "courses/STAT3003/taxonomy.json",
+        "meta": "courses/STAT3003/meta.json"
+      },
+      "sha256": {
+        "questions": "b067cd9c34998fd966ec2dac629b07626954b7473993ce6023de2ff68b66cfdd",
+        "taxonomy": "f5ac53d7c31db8b7dfdf9b45ad7f1d00ccf0880d0e38cdbda0bacddda8fae88c",
+        "meta": "868316ea9f35b6bc180408e1092da68c300ffcb326aa45b7a35668611b94e307"
+      }
+    },
+    {
+      "code": "005101",
+      "name": "计算力学基础",
+      "name_en": "计算力学基础",
+      "department": "工程科学学院",
+      "category": "professional",
+      "total": 3,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 2,
+        "ai": 1
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/005101/questions.jsonl",
+        "taxonomy": "courses/005101/taxonomy.json",
+        "meta": "courses/005101/meta.json"
+      },
+      "sha256": {
+        "questions": "28e2da8f281ebf580fd259e6c5e776a125293cc92a62b59e8418c5fdfc69377c",
+        "taxonomy": "2acc10a7531281dc04ddd916f2943152dc6ec999963ad83b482018d857ad8298",
+        "meta": "21ba868604914c2c799860605d3adfce5eafd959ec455d2232c95f67a1e23ed5"
+      }
+    },
+    {
+      "code": "007281",
+      "name": "遥感气象学",
+      "name_en": "遥感气象学",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 31,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 31,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/007281/questions.jsonl",
+        "taxonomy": "courses/007281/taxonomy.json",
+        "meta": "courses/007281/meta.json"
+      },
+      "sha256": {
+        "questions": "3a3313d1c17e0a17da4f8d4dfd2e40f8ffd4b3dc1e43e3ab762f9f6a5a8dd336",
+        "taxonomy": "0f7220c9334bb47e9aca46a7bdb8fa80ab0ac90e0caf36427afa92a1b0203e80",
+        "meta": "e2ca989e95ae7810e5d35ab95243f0b0a2557e9e70bf0584b97a3d4f68a9a577"
+      }
+    },
+    {
+      "code": "008074",
+      "name": "遗传学",
+      "name_en": "Genetics",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 58,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 58,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/008074/questions.jsonl",
+        "taxonomy": "courses/008074/taxonomy.json",
+        "meta": "courses/008074/meta.json"
+      },
+      "sha256": {
+        "questions": "bf791de3e29e7f87bca03831b6d8d1f3556ebb577947c9c760bfb9ed542d640a",
+        "taxonomy": "0ead28dec185d6fab21d8c52d57525f55e3b93cf839998a163e425bc58a508a3",
+        "meta": "8d0b20bf3915782936614e7816f9ad7f58c7a48be4662d56a494d1f983b493ac"
+      }
+    },
+    {
+      "code": "008137",
+      "name": "药物化学",
+      "name_en": "Medicinal Chemistry",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 12,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 12
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/008137/questions.jsonl",
+        "taxonomy": "courses/008137/taxonomy.json",
+        "meta": "courses/008137/meta.json"
+      },
+      "sha256": {
+        "questions": "ae595337bb3992422f41866bd91defebaef650708964935643c969503318041d",
+        "taxonomy": "09ec2dfb8b89b3dcf9f2cd814f959a35dfa1b4a3182b66878199d94fc119cfd3",
+        "meta": "4615df86c173397b73495ccf61d878593beccb2fd5efd9fe3c592591daf8b068"
+      }
+    },
+    {
+      "code": "008144",
+      "name": "普通生物学",
+      "name_en": "General Biology",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 67,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 61,
+        "ai": 6
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/008144/questions.jsonl",
+        "taxonomy": "courses/008144/taxonomy.json",
+        "meta": "courses/008144/meta.json"
+      },
+      "sha256": {
+        "questions": "6fbdcf1f24435b8f3bd502d00293759e0cd2fcd903c7bf4e67331c63b571bcdd",
+        "taxonomy": "a7dad21e94f3ff06d200d993de6a3fd8fab8dc43f0dadef838baeb23148b7c9f",
+        "meta": "2b035ba44a9d0fc2ae3c4950757e39fe6464855ed606db8d35d849f6529f1310"
+      }
+    },
+    {
+      "code": "008193",
+      "name": "免疫生物学II",
+      "name_en": "Immunobiology II",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 65,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 63,
+        "ai": 2
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/008193/questions.jsonl",
+        "taxonomy": "courses/008193/taxonomy.json",
+        "meta": "courses/008193/meta.json"
+      },
+      "sha256": {
+        "questions": "40a728a705a3885608febf048f38bf7c8db3a5c3b24fe284851c8d0c5908d8ba",
+        "taxonomy": "951cf5b4976fe70ea824e48e856672e159c094783503082d27dd7777c54cf2e2",
+        "meta": "7bcc78502158a16ad4dac73271c0fcc1efddebaf43d5fc79706bf6ada2a9125e"
+      }
+    },
+    {
+      "code": "008508",
+      "name": "分子生物学",
+      "name_en": "Molecular Biology",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 45,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 41,
+        "ai": 4
+      },
+      "exam_years": [
+        2022,
+        2023
+      ],
+      "paths": {
+        "questions": "courses/008508/questions.jsonl",
+        "taxonomy": "courses/008508/taxonomy.json",
+        "meta": "courses/008508/meta.json"
+      },
+      "sha256": {
+        "questions": "0aa83b7a0b916420231b84d5c13597f21fa56ae60d21f185fe5ac648aef6c624",
+        "taxonomy": "fb8f1ff483b38532ba2ba46abf8406c87fea98cdb840baa6aa1102b19124bd90",
+        "meta": "e4fcc13025d7fb48dabf2416baac3cd48ced25d59666f76e2a921143acd4c61a"
+      }
+    },
+    {
+      "code": "015039",
+      "name": "市场营销学",
+      "name_en": "Marketing",
+      "department": "工商管理系",
+      "category": "professional",
+      "total": 43,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 1,
+        "ai": 42
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/015039/questions.jsonl",
+        "taxonomy": "courses/015039/taxonomy.json",
+        "meta": "courses/015039/meta.json"
+      },
+      "sha256": {
+        "questions": "36225bff5d589a1b2bbcc874c279c58fe9d572967603ddd02e8dcd7bffa6c2ac",
+        "taxonomy": "38609df064fe3eab0bc9967485e484eed6885f08f575804a24da3803bab7fcd4",
+        "meta": "020da7c2d1430034c616244e75f3d010a4e2c04b0ff7ef108dbae0d379a63437"
+      }
+    },
+    {
+      "code": "014007",
+      "name": "固体材料结构基础",
+      "name_en": "Basic Structures of Solid Materials",
+      "department": "材料科学与工程系",
+      "category": "professional",
+      "total": 32,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 32,
+        "ai": 0
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/014007/questions.jsonl",
+        "taxonomy": "courses/014007/taxonomy.json",
+        "meta": "courses/014007/meta.json"
+      },
+      "sha256": {
+        "questions": "a230b20fd50d6ba87edd19fb8ac478e70e787a95bf569bd1b34c5f62a8838838",
+        "taxonomy": "6c6ba211c9c8e4a6ddbce6b646f16e8c5cdd58fae7a57b57ba9c28619e25a4dd",
+        "meta": "4b5a04687ee4381e4565600e4547ec9841e0f0b643bbf2a2f2081fd2eb9437ba"
+      }
+    },
+    {
+      "code": "019151",
+      "name": "有机化学基础实验(上)",
+      "name_en": "Experiment of Organic Chemistry I",
+      "department": "化学系",
+      "category": "professional",
+      "total": 41,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 41,
+        "ai": 0
+      },
+      "exam_years": [
+        2026
+      ],
+      "paths": {
+        "questions": "courses/019151/questions.jsonl",
+        "taxonomy": "courses/019151/taxonomy.json",
+        "meta": "courses/019151/meta.json"
+      },
+      "sha256": {
+        "questions": "511de0986fd101e63ae11ad6e3ac3fb640696868b4a64585785f22a41e73a0bd",
+        "taxonomy": "f925acff8d65b9d5b9f84d460fd2c3b6a71e98cfb8b085117b94f74460a2e8a8",
+        "meta": "ef2935e4a428719b9bec628c001b1121cef5568b026cebcb710f924e02a44bbb"
+      }
+    },
+    {
+      "code": "019176",
+      "name": "分析化学II",
+      "name_en": "Analytical Chemistry II",
+      "department": "化学系",
+      "category": "professional",
+      "total": 81,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 81,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/019176/questions.jsonl",
+        "taxonomy": "courses/019176/taxonomy.json",
+        "meta": "courses/019176/meta.json"
+      },
+      "sha256": {
+        "questions": "5c90214de5d6c92a43ac7fce948c1661e8f9e94b0b3b5b7da7cd5493bc0fd647",
+        "taxonomy": "303062b1dc33f723fdbdc17f5a76f53f4cabd1638de125765c90c5e83e0d5f33",
+        "meta": "d656c7a4cf79040f3103ddc9c8e9d4df97bcad47174a1e36e1285155626661ff"
+      }
+    },
+    {
+      "code": "038011",
+      "name": "量子信息导论",
+      "name_en": "Introduction to Quantum Information",
+      "department": "光学与光学工程系",
+      "category": "professional",
+      "total": 1,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 1
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/038011/questions.jsonl",
+        "taxonomy": "courses/038011/taxonomy.json",
+        "meta": "courses/038011/meta.json"
+      },
+      "sha256": {
+        "questions": "41b42a7173d1c9de5690999db4ebbe9912efe7dfda2cfa4360891cc2a595a84c",
+        "taxonomy": "a33fe8da390d6ba61b112bba36c243cb48467a0f78f2db01cf787dfacca1b968",
+        "meta": "3ad28b3b2afae848d4282cb303c09f93f661421e33226373c56bc52f5f9baf24"
+      }
+    },
+    {
+      "code": "BADM2003",
+      "name": "会计学原理",
+      "name_en": "Principles of Accounting",
+      "department": "工商管理系",
+      "category": "professional",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 4
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/BADM2003/questions.jsonl",
+        "taxonomy": "courses/BADM2003/taxonomy.json",
+        "meta": "courses/BADM2003/meta.json"
+      },
+      "sha256": {
+        "questions": "561f13151a799e73119bd06294527d6d627c1dfcb6d0e1fefff8a944f286749c",
+        "taxonomy": "cc6e1876e23471eb00de003303c7ae64f0ae4495732385f75b6ce72dbac0de7e",
+        "meta": "2b99fa8ff8e13caad46905333852a8986cc3c22f71363dd2cfa2f85ac1c35845"
+      }
+    },
+    {
+      "code": "CHEM1501",
+      "name": "生活中的化学科普实验",
+      "name_en": "The Popular Science Experiments of Chemistry in Life",
+      "department": "化学系",
+      "category": "common",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 4
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/CHEM1501/questions.jsonl",
+        "taxonomy": "courses/CHEM1501/taxonomy.json",
+        "meta": "courses/CHEM1501/meta.json"
+      },
+      "sha256": {
+        "questions": "61a68d6c2ea10466b0793ee32d1154ebcb0a61caac9e6552aac4666a771838ed",
+        "taxonomy": "e1a01a6005a7ec319e7b253a02ec542be443a2614c9aae14ab38d52ee4d90841",
+        "meta": "185022913aaa6accd8b832fa033449ec8657836a59f07da9c9b20f6ad746e1b6"
+      }
+    },
+    {
+      "code": "BIO3701",
+      "name": "生物医学论文写作",
+      "name_en": "An Introduction to Writing Biomedical Papers",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 11,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 10,
+        "community": 1,
+        "ai": 0
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/BIO3701/questions.jsonl",
+        "taxonomy": "courses/BIO3701/taxonomy.json",
+        "meta": "courses/BIO3701/meta.json"
+      },
+      "sha256": {
+        "questions": "fd4ee81f016ca4f9874fd641a089f51f583e870820dbb8552648ad11e5bd76b8",
+        "taxonomy": "60f6c869f01c2c93e51d14c2bae816092e961459ba2b519d7562196bc3191efe",
+        "meta": "ecafd70ee77351b828f5128db4d27dda3c46ba088d2eea7645c2ca523a111f5f"
+      }
+    },
+    {
+      "code": "CS1507",
+      "name": "Python与深度学习基础",
+      "name_en": "Python and Deep Learning Basics",
+      "department": "信息科学技术学院",
+      "category": "common",
+      "total": 13,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 10,
+        "community": 0,
+        "ai": 3
+      },
+      "exam_years": [
+        2019
+      ],
+      "paths": {
+        "questions": "courses/CS1507/questions.jsonl",
+        "taxonomy": "courses/CS1507/taxonomy.json",
+        "meta": "courses/CS1507/meta.json"
+      },
+      "sha256": {
+        "questions": "df6bfc8c265bb723cdc18140223b21cdce77353431e3c0d35630bab514096795",
+        "taxonomy": "1a3b48e3569bf7594111e98bfe3f71dd4695aa40246f65afe9675d6e3ab7e8f1",
+        "meta": "36bfe4f208b8f175be6e5f27c6258f5959ff7fd30d85516533e7469582a59b4e"
+      }
+    },
+    {
+      "code": "EE4001",
+      "name": "芯片设计实践",
+      "name_en": "The Practice of Chip Design",
+      "department": "集成电路学院（国家示范性微电子学院）",
+      "category": "professional",
+      "total": 3,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 3
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/EE4001/questions.jsonl",
+        "taxonomy": "courses/EE4001/taxonomy.json",
+        "meta": "courses/EE4001/meta.json"
+      },
+      "sha256": {
+        "questions": "e416f7ef29a7321d0d86f6f3c11077bfc34c1d14785f115d0193314bc1b3e841",
+        "taxonomy": "892f753afa25358abd1b39fabbde93a4dbcaf8800f785faf9c4fd0b4cbe213dd",
+        "meta": "c5a7ff15665f7e29494ec477fb3bef7886afdfa2e6348d674067e8a4fe68d38c"
+      }
+    },
+    {
+      "code": "ESS2006",
+      "name": "地球和空间科学基础",
+      "name_en": "Fundamentals of Earth and Space Sciences",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 11,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 11,
+        "ai": 0
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/ESS2006/questions.jsonl",
+        "taxonomy": "courses/ESS2006/taxonomy.json",
+        "meta": "courses/ESS2006/meta.json"
+      },
+      "sha256": {
+        "questions": "afc27dae2b0de7493e25c6a57933a10c0f6465b44e3a676481d5d06136f5f372",
+        "taxonomy": "41334ae4b8f8f9e3849bb48e020f055534a3b7a2e6abcd829c42a9535febd3c6",
+        "meta": "d8c8f44546ce01f9571d89f03be23b88ab22d4998b69cbec3c878141e38d0221"
+      }
+    },
+    {
+      "code": "019174",
+      "name": "无机与分析化学实验",
+      "name_en": "Inorganic and Analytical Chemistry Experiment",
+      "department": "化学系",
+      "category": "professional",
+      "total": 54,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 54
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/019174/questions.jsonl",
+        "taxonomy": "courses/019174/taxonomy.json",
+        "meta": "courses/019174/meta.json"
+      },
+      "sha256": {
+        "questions": "ae06c2307c1e65735751ed805830f849954472c3e3db9f8a7dffe970a859d94a",
+        "taxonomy": "12cf3813dfa0697abc8f2be4f280761c0298f2c1a81c0c2454e9a56779269a02",
+        "meta": "5625db4b8fe5e81360030b2383f471f76c62cd7baee61e53b2d05e03ae08f9b1"
+      }
+    },
+    {
+      "code": "FL1003",
+      "name": "英语交流I",
+      "name_en": "English Communication I",
+      "department": "外语教学中心",
+      "category": "common",
+      "total": 6,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 6
+      },
+      "exam_years": [
+        2021
+      ],
+      "paths": {
+        "questions": "courses/FL1003/questions.jsonl",
+        "taxonomy": "courses/FL1003/taxonomy.json",
+        "meta": "courses/FL1003/meta.json"
+      },
+      "sha256": {
+        "questions": "1e4838198e91d05dab4c50c88dc1bed0f5709ea3aa4698df4e91cb030d14c8b0",
+        "taxonomy": "55d499b1bbc91dd126db340513586589e95325881b419501ad25c0916bc99c56",
+        "meta": "6fd156260c2bc74fd048dfb24163dcdaec0b2fe4b485e694d3d894ada5931f0a"
+      }
+    },
+    {
+      "code": "FL1008",
+      "name": "英语交流进阶II",
+      "name_en": "English Communication Intermediate II",
+      "department": "外语教学中心",
+      "category": "common",
+      "total": 1,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 1
+      },
+      "exam_years": [
+        2022
+      ],
+      "paths": {
+        "questions": "courses/FL1008/questions.jsonl",
+        "taxonomy": "courses/FL1008/taxonomy.json",
+        "meta": "courses/FL1008/meta.json"
+      },
+      "sha256": {
+        "questions": "6ce35a04e4c9a21666d1f4a4507f07595ad28faf2ac78648b8a71f865b80e10c",
+        "taxonomy": "5d970a1e18eae8fa7007baa7c8e8905e62cb038613a8587006ceeed2a8ddf208",
+        "meta": "e1852a36d079349d882eca1430b81b5cd2a210112100983db62acb3374f03950"
+      }
+    },
+    {
+      "code": "FL1010",
+      "name": "英语读写进阶I",
+      "name_en": "English Reading & Writing Upper Intermediate I",
+      "department": "外语教学中心",
+      "category": "common",
+      "total": 104,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 104
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/FL1010/questions.jsonl",
+        "taxonomy": "courses/FL1010/taxonomy.json",
+        "meta": "courses/FL1010/meta.json"
+      },
+      "sha256": {
+        "questions": "8895a14cb26d2855286ef3e7298035c15452a37666fa8818196bc093fe806431",
+        "taxonomy": "0d9e8d1ccc7ca29a47204708cd50184f0cd00ca542406e5e442535ea3592684f",
+        "meta": "be71652e9a86d3a91d1596130850588e3059ec22c219fcc4f9844063fad6267d"
+      }
+    },
+    {
+      "code": "GEOP3008",
+      "name": "磁流体力学",
+      "name_en": "Magnetohydrodynamics",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 6,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 6
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/GEOP3008/questions.jsonl",
+        "taxonomy": "courses/GEOP3008/taxonomy.json",
+        "meta": "courses/GEOP3008/meta.json"
+      },
+      "sha256": {
+        "questions": "eaa1ee90e6775d2da62456c3c3216d46117c946557fc230709e0f481b1523665",
+        "taxonomy": "9dd2708b2ba5f1f76bfa7c434aecc1f2cae37969dabf364a97ab8115af05ff56",
+        "meta": "5075286b0092fb3be80d4b2cd98791ce1acdd00f3e15277a8ccf04b4f8f77073"
+      }
+    },
+    {
+      "code": "HS1504",
+      "name": "科技考古概论",
+      "name_en": "Introduction to Science and Technology Archaeology",
+      "department": "科技史与科技考古系",
+      "category": "common",
+      "total": 15,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 15
+      },
+      "exam_years": [
+        2024
+      ],
+      "paths": {
+        "questions": "courses/HS1504/questions.jsonl",
+        "taxonomy": "courses/HS1504/taxonomy.json",
+        "meta": "courses/HS1504/meta.json"
+      },
+      "sha256": {
+        "questions": "aa70d6ee008c384e271365fdd3547747f7dd57eab70ba6f4b632b5bcc10f6970",
+        "taxonomy": "5477c9c3bc148910c91c8148fbf06f447686ba95d3e9e49042d94a50f7a91ea2",
+        "meta": "e19f5270a51903143e4079d4f41ccd42d9599e5b4b13db93d28a569c647e3e7b"
+      }
+    },
+    {
+      "code": "CS2502B",
+      "name": "数据结构B",
+      "name_en": "Data Structure B",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 68,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 68
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/CS2502B/questions.jsonl",
+        "taxonomy": "courses/CS2502B/taxonomy.json",
+        "meta": "courses/CS2502B/meta.json"
+      },
+      "sha256": {
+        "questions": "d5fab91f5c407f97d179b568e867aa6d793e77aeaa0d91cef338beff5f634208",
+        "taxonomy": "5ee5d37059280ab1216a94dc89047d1622b2c1ccecf6261e09ccc0c6369d14ff",
+        "meta": "642492d3e09c4faac528c1f5e442d02ac2eb02ff46f9d61959915ae923f5740c"
+      }
+    },
+    {
+      "code": "GEOP4010",
+      "name": "空间环境与航天工程",
+      "name_en": "Space Weather and Its Application on Aerospace",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 10,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 1,
+        "ai": 9
+      },
+      "exam_years": [
+        2022
+      ],
+      "paths": {
+        "questions": "courses/GEOP4010/questions.jsonl",
+        "taxonomy": "courses/GEOP4010/taxonomy.json",
+        "meta": "courses/GEOP4010/meta.json"
+      },
+      "sha256": {
+        "questions": "8f191df9f03d6d1b0640af6e6d725a938d69528e0f8b3771a738783d94d68c39",
+        "taxonomy": "a0741cd2ec8765436155568127ac6c711dcad988e861a156726d1ab46a9f83f1",
+        "meta": "60eba09140da9540c46d5650af7027a9ad9bc7115cee849ea6e4e3e81a7266a3"
+      }
+    },
+    {
+      "code": "ME3008",
+      "name": "机械设计基础II",
+      "name_en": "Mechanical Design Basis II",
+      "department": "精密机械与精密仪器系",
+      "category": "professional",
+      "total": 2,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 2,
+        "ai": 0
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/ME3008/questions.jsonl",
+        "taxonomy": "courses/ME3008/taxonomy.json",
+        "meta": "courses/ME3008/meta.json"
+      },
+      "sha256": {
+        "questions": "66af119eb5206c782bbe63e65f1f487551fba70b2777ee55f3c286625a388e1b",
+        "taxonomy": "1a885d95a6288d7c9c055d7d53622c410593b19570406715ba4ba898b96a89f8",
+        "meta": "b02d73e24c3ceba87c733c1c869f594694de0a66b53b311d63d14201eed6d571"
+      }
+    },
+    {
+      "code": "MATH4004",
+      "name": "现代概率方法导论",
+      "name_en": "An Introduction to Modern Probabilistic Methods",
+      "department": "概率统计系",
+      "category": "professional",
+      "total": 20,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 20
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/MATH4004/questions.jsonl",
+        "taxonomy": "courses/MATH4004/taxonomy.json",
+        "meta": "courses/MATH4004/meta.json"
+      },
+      "sha256": {
+        "questions": "4139ef9b91f587c7189993fddfa9a51d04e8889dd0fcf59135e1fd41edbe89b3",
+        "taxonomy": "43d65e317fac2cdd583cfe732f775fe1e3b81f5429794695fc59e50af59eb8dd",
+        "meta": "55be993a0f11c7a2e8ab97006e6c8a4b00258223478e5908fb35fa9e9320533c"
+      }
+    },
+    {
+      "code": "PHYS1006",
+      "name": "大学物理I",
+      "name_en": "College Physics I",
+      "department": "物理学院",
+      "category": "common",
+      "total": 7,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 7,
+        "ai": 0
+      },
+      "exam_years": [
+        2024
+      ],
+      "paths": {
+        "questions": "courses/PHYS1006/questions.jsonl",
+        "taxonomy": "courses/PHYS1006/taxonomy.json",
+        "meta": "courses/PHYS1006/meta.json"
+      },
+      "sha256": {
+        "questions": "226872588225286d20030914c23d750c914d754240df1e628fd22a3a77fbe5b2",
+        "taxonomy": "e15e6fc840b44c3c5c99730f6049b1273612b07549f01dc7471633d434c6a1a7",
+        "meta": "c1fa1dd3930b57f6fcbceaf7422201b33f87c09a44d76e240ecd9385f3e79a8f"
+      }
+    },
+    {
+      "code": "PHYS1007",
+      "name": "大学物理II",
+      "name_en": "College Physics II",
+      "department": "物理学院",
+      "category": "common",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 3,
+        "ai": 1
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/PHYS1007/questions.jsonl",
+        "taxonomy": "courses/PHYS1007/taxonomy.json",
+        "meta": "courses/PHYS1007/meta.json"
+      },
+      "sha256": {
+        "questions": "e086ad39403d61c42b885b7cdc0b262218d66c58d2deeef4cbff4b7185eabe26",
+        "taxonomy": "c3ed7e9b098217c194b9697172f4b30b83cf4b4c29ad577bda0417f91bf69613",
+        "meta": "18a6e51889d4b02b5340c53aeb646a3079ee9096d34f07c91f7e621c605523a6"
+      }
+    },
+    {
+      "code": "PHYS1008A",
+      "name": "大学物理-基础实验A",
+      "name_en": "College Physics – Base Experimentation A",
+      "department": "物理实验教学中心",
+      "category": "common",
+      "total": 5,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 5
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/PHYS1008A/questions.jsonl",
+        "taxonomy": "courses/PHYS1008A/taxonomy.json",
+        "meta": "courses/PHYS1008A/meta.json"
+      },
+      "sha256": {
+        "questions": "29068a226ca5beaf56dd42712a91960121d1aca41bcbee6a962a254e0cd77e4a",
+        "taxonomy": "c6c039cdb3091075775faf62ca0f6f8a64d8ba3faaef45a232345064151fbeea",
+        "meta": "3c11f9ca86193742bf44241baea98c0fd2464ff27a7db5badc284c195fc3df6c"
+      }
+    },
+    {
+      "code": "PHYS3001",
+      "name": "激光原理与技术",
+      "name_en": "Laser Principle and Technology",
+      "department": "光学与光学工程系",
+      "category": "professional",
+      "total": 19,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 19,
+        "ai": 0
+      },
+      "exam_years": [
+        2021
+      ],
+      "paths": {
+        "questions": "courses/PHYS3001/questions.jsonl",
+        "taxonomy": "courses/PHYS3001/taxonomy.json",
+        "meta": "courses/PHYS3001/meta.json"
+      },
+      "sha256": {
+        "questions": "8a950f520875d8bdc24f73e856a20daa9ee10f9f126fb4b639df536a6cdb8198",
+        "taxonomy": "0c33213f0d12ca2f8e83fa16d62efc86066e85e75d2de0f6db0219e20293cee3",
+        "meta": "36dda9da21fee9fe953ebf9494322beb9e6edc9821e6becd8d844e02eb95824a"
       }
     },
     {
@@ -4839,6 +7987,35 @@
         "questions": "1ad13957389add25f1cc5f47a454fc166a43880c70359e624cb2bfc19247c9af",
         "taxonomy": "bb68a366cacff130c73c2fc3b32bd53ea92c934ae2b561443be90ef5c60e58a5",
         "meta": "2b0a94a468899c36f552625fe13a641d61d12a000c8027538432b9da48d1b1b9"
+      }
+    },
+    {
+      "code": "MATH3012",
+      "name": "微分方程引论",
+      "name_en": "Introduction to Differential Equations",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 8,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 8
+      },
+      "exam_years": [
+        2022,
+        2023,
+        2024
+      ],
+      "paths": {
+        "questions": "courses/MATH3012/questions.jsonl",
+        "taxonomy": "courses/MATH3012/taxonomy.json",
+        "meta": "courses/MATH3012/meta.json"
+      },
+      "sha256": {
+        "questions": "8f29f47cbc90b97f6df9e4f9ba54b962c0d40f550a377030874d54e9eea1976f",
+        "taxonomy": "4c69be1eecfb70426a943013906d2e4731dfb6b4c9100e44c1947ec45a02a1d8",
+        "meta": "e2da76c51571e5d77a7e13cfdf75f9f4acfa2ac6eb2f4977897a60787fda4786"
       }
     }
   ]

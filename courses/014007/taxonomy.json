@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "014007",
+  "nodes": [
+    {
+      "id": "c014007.crystal-basics",
+      "parent_id": null,
+      "level": 1,
+      "name": "晶体学基础与晶胞",
+      "chapter_ref": "第一讲"
+    },
+    {
+      "id": "c014007.point-line-plane",
+      "parent_id": null,
+      "level": 1,
+      "name": "晶体中的点、线、面与晶带",
+      "chapter_ref": "第二讲"
+    },
+    {
+      "id": "c014007.projection",
+      "parent_id": null,
+      "level": 1,
+      "name": "晶体投影与极射赤面投影",
+      "chapter_ref": "第三讲"
+    },
+    {
+      "id": "c014007.point-symmetry",
+      "parent_id": null,
+      "level": 1,
+      "name": "点对称操作与对称元素",
+      "chapter_ref": "第四讲"
+    },
+    {
+      "id": "c014007.point-groups",
+      "parent_id": null,
+      "level": 1,
+      "name": "群论基础与点群",
+      "chapter_ref": "第五讲至第八讲"
+    },
+    {
+      "id": "c014007.bravais-lattice",
+      "parent_id": null,
+      "level": 1,
+      "name": "晶系与布拉菲格子",
+      "chapter_ref": "第六讲、第九讲"
+    },
+    {
+      "id": "c014007.non-point-symmetry",
+      "parent_id": null,
+      "level": 1,
+      "name": "非点对称操作（螺旋轴与滑移面）",
+      "chapter_ref": "第十讲"
+    },
+    {
+      "id": "c014007.space-groups",
+      "parent_id": null,
+      "level": 1,
+      "name": "空间群与国际空间群表",
+      "chapter_ref": "第十一讲至第十三讲"
+    }
+  ]
+}

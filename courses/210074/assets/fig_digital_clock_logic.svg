@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="820" viewBox="0 0 920 820">
+<rect width="920" height="820" fill="#ffffff"/>
+<style>text{font-family:"Microsoft YaHei","SimSun",sans-serif;font-size:13px;fill:#111}.b{fill:#f5f8ff;stroke:#2b5aa7;stroke-width:1.5;rx:6}.w{stroke:#2b5aa7;stroke-width:1.6;fill:none;marker-end:url(#a)}.s{stroke:#2b5aa7;stroke-width:14;stroke-opacity:0.001;fill:none;marker-end:url(#a)}.t{font-size:14px;font-weight:bold}.n{font-size:11px;fill:#333}</style>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2b5aa7"/></marker></defs>
+<text x="20" y="22" class="t">电子技术实验II 数字钟逻辑连接图（6×74LS90 + 6×74LS47 + 555 1Hz）</text>
+<rect x="20" y="45" width="150" height="70" class="b"/>
+<text x="30" y="68" class="t">555 多谐振荡器</text>
+<text x="30" y="88" class="n">f≈1.44/((RA+2RB)C)</text>
+<text x="30" y="104" class="n">=1 Hz 秒脉冲</text>
+<path d="M170,80 L225,80" class="w"/>
+<rect x="230" y="45" width="400" height="66" class="b"/>
+<text x="240" y="65" class="t">秒个位 74LS90（8421 BCD 十进制）</text>
+<text x="240" y="83" class="n">CP0←1Hz；Q0→CP1；R9=0，R0=0（无需外部清零）</text>
+<text x="240" y="100" class="n">Q3Q2Q1Q0 输出秒个位 BCD（0~9）</text>
+<path d="M430,111 L430,135" class="w"/>
+<text x="438" y="128" class="n">Q3 下降沿（9→0，每10秒）</text>
+<rect x="230" y="145" width="400" height="66" class="b"/>
+<text x="240" y="165" class="t">秒十位 74LS90（模6：0~5）</text>
+<text x="240" y="183" class="n">CP0←秒个位 Q3；Q0→CP1；R0(1)=R0(2)=Q2·Q1（计到6复位）</text>
+<text x="240" y="200" class="n">Q3Q2Q1Q0 输出秒十位 BCD（0~5），复位脉冲作秒进位 C_sec</text>
+<path d="M430,211 L430,235" class="w"/>
+<text x="438" y="228" class="n">C_sec（秒十位 Q2·Q1 复位脉冲/下降沿，60→00）</text>
+<rect x="230" y="245" width="400" height="66" class="b"/>
+<text x="240" y="265" class="t">分个位 74LS90（8421 BCD 十进制）</text>
+<text x="240" y="283" class="n">CP0←C_sec（经校分开关/与或门）；Q0→CP1；R9=0，R0=0</text>
+<text x="240" y="300" class="n">Q3Q2Q1Q0 输出分个位 BCD（0~9）</text>
+<path d="M430,311 L430,335" class="w"/>
+<text x="438" y="328" class="n">Q3 下降沿（9→0，每60秒）</text>
+<rect x="230" y="345" width="400" height="66" class="b"/>
+<text x="240" y="365" class="t">分十位 74LS90（模6：0~5）</text>
+<text x="240" y="383" class="n">CP0←分个位 Q3；Q0→CP1；R0(1)=R0(2)=Q2·Q1（计到6复位）</text>
+<text x="240" y="400" class="n">Q3Q2Q1Q0 输出分十位 BCD（0~5），复位脉冲作分进位 C_min</text>
+<path d="M430,411 L430,435" class="w"/>
+<text x="438" y="428" class="n">C_min（分十位 Q2·Q1 复位脉冲/下降沿，60→00）</text>
+<rect x="230" y="445" width="400" height="66" class="b"/>
+<text x="240" y="465" class="t">时个位 74LS90（8421 BCD 十进制）</text>
+<text x="240" y="483" class="n">CP0←C_min（经校时开关/与或门）；Q0→CP1；R9=0</text>
+<text x="240" y="500" class="n">R0 接 24 时复位信号；Q3Q2Q1Q0 输出时个位 BCD（0~9）</text>
+<path d="M430,511 L430,535" class="w"/>
+<text x="438" y="528" class="n">Q3 下降沿（9→0，09→10、19→20）</text>
+<rect x="230" y="545" width="400" height="66" class="b"/>
+<text x="240" y="565" class="t">时十位 74LS90（0~2，24进制）</text>
+<text x="240" y="583" class="n">CP0←时个位 Q3；Q0→CP1；R0 接 24 复位信号 = H_t1·H_u2</text>
+<text x="240" y="600" class="n">（时十位 Q1=1 且时个位 Q2=1，即2与4同时为1时清零）</text>
+<rect x="660" y="70" width="240" height="130" class="b"/>
+<text x="670" y="92" class="t">74LS47 ×6 译码驱动</text>
+<text x="670" y="112" class="n">6 组 74LS90 的 BCD 输出</text>
+<text x="670" y="130" class="n">Q3Q2Q1Q0 → 74LS47 的 D C B A</text>
+<text x="670" y="148" class="n">a~g 经限流电阻接七段数码管</text>
+<text x="670" y="166" class="n">（共阳用74LS47，共阴用74LS48）</text>
+<text x="670" y="184" class="n">分别显示秒十/秒个/分十/分个/时十/时个</text>
+<path d="M630,80 L655,80" class="w"/>
+<rect x="660" y="650" width="240" height="145" class="b"/>
+<text x="670" y="672" class="t">校时/校分与总清零</text>
+<text x="670" y="692" class="n">C_sec、C_min 分别经</text>
+<text x="670" y="710" class="n">与或门(74LS08+74LS32)二选一：</text>
+<text x="670" y="728" class="n">校分：分个位 CP0←1Hz，封锁 C_sec</text>
+<text x="670" y="746" class="n">校时：时个位 CP0←1Hz，封锁 C_min</text>
+<text x="670" y="764" class="n">正常：分别选 C_sec、C_min</text>
+<text x="670" y="782" class="n">清零按钮经或门接各 74LS90 的 R0</text>
+<path d="M655,722 L640,722 L640,595 L635,595" class="w"/>
+<path d="M20,750 L200,750" class="w"/>
+<text x="20" y="740" class="n">注：S_t2S_t0 等为 Q 输出；R0(1)R0(2) 为复位清零端</text>
+<text x="20" y="765" class="n">（两者同时高电平清零）；R9(1)R9(2) 接 0。</text>
+</svg>

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "code": "210075",
+  "name": "电子技术实验III",
+  "name_en": "Electronic Technology Experiment III",
+  "department": "信息科学技术学院",
+  "category": "professional",
+  "description": "中国科学技术大学《电子技术实验III》（课号 210075）结构化题库，收录实验一至实验六（无实验三）讲义与 2024 年学生实验报告中的思考题共 15 题，均为解答题，内容覆盖调谐放大器（单调谐与双调谐、时域/频域测量）、丙类谐振功率放大器（效率、基极/集电极调幅）、模拟乘法器调幅与同步检波、二极管峰值包络检波、混频器与 AGC 中频放大系统以及鉴频器性能指标与失真分析。题干取自实验讲义 PDF 文字层并对照同题实验报告；解答依据学生实验报告的书面答案，经模型按理论核对、订正并补充推导，因此 answer.origin 全部记为 community。",
+  "stats": {
+    "total": 15,
+    "quarantined": 0,
+    "taxonomy_nodes": 20,
+    "by_origin": {
+      "official": 0,
+      "community": 15,
+      "ai": 0
+    },
+    "by_type": {
+      "solve": 15
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 2,
+      "3": 13,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_study",
+      "count": 15,
+      "rights": "third_party_notes",
+      "description": "ly382965/USTC_learning_materials 仓库 3FA Electronic Technology Experiment III 目录下的实验讲义（实验一、二、四、五、六）与 2024 年学生实验报告思考题（15 题）。"
+    }
+  ],
+  "known_notes": [
+    "本批 15 题均为实验一、二、四、五、六讲义“四、思考题”中的概念/分析题，题干取自 PDF 可提取文字层并对照 2024 年学生实验报告核对；实验报告中的数据表格与实验分析不作为独立题面录入。",
+    "实验报告部分题目书面解答存在表述或数据矛盾（如实验一阻尼电阻题中增益数据、实验二基极/集电极调幅解释中混淆 EB 与 VCC），解答已按高频电子线路理论核对订正并在 origin_detail 注明。",
+    "本批资源不含扫描图直读题目，题目无需配图，未在 courses/210075/assets/ 下添加图片。"
+  ],
+  "files": {
+    "questions": "courses/210075/questions.jsonl",
+    "taxonomy": "courses/210075/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "25d97a0e499baf0cc59960204048b2aff88cca6bf7ea3df09ca465de5abe7296",
+    "taxonomy": "87b6ccd562ed287d297f06906078ad843369eecdd573b0b9fe091f8d24c6329b"
+  }
+}

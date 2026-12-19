@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#222"/>
+    </marker>
+    <style>
+      .box { fill: #ffffff; stroke: #222; stroke-width: 2; }
+      .lbl { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 15px; fill: #111; text-anchor: middle; }
+      .lbl-small { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 12px; fill: #333; text-anchor: middle; }
+      .wire { stroke: #222; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .wire-plain { stroke: #222; stroke-width: 2; fill: none; }
+      .dash { stroke: #555; stroke-width: 1.8; fill: none; stroke-dasharray: 6 4; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1000" height="420" fill="#ffffff"/>
+  <!-- main chain -->
+  <rect class="box" x="20" y="155" width="90" height="70"/>
+  <text class="lbl" x="65" y="185">天线</text>
+  <text class="lbl-small" x="65" y="207">T_A</text>
+
+  <rect class="box" x="145" y="155" width="85" height="70"/>
+  <text class="lbl" x="187" y="185">定向</text>
+  <text class="lbl" x="187" y="207">耦合器</text>
+
+  <rect class="box" x="265" y="155" width="95" height="70"/>
+  <text class="lbl" x="312" y="184">Dicke 开关</text>
+  <text class="lbl-small" x="312" y="207">(PIN 交替切换)</text>
+
+  <rect class="box" x="400" y="145" width="140" height="90"/>
+  <text class="lbl" x="470" y="178">接收机</text>
+  <text class="lbl-small" x="470" y="200">低噪放 · 混频 · 中放</text>
+  <text class="lbl-small" x="470" y="219">(带宽 B)</text>
+
+  <rect class="box" x="580" y="160" width="115" height="60"/>
+  <text class="lbl" x="637" y="188">平方律</text>
+  <text class="lbl" x="637" y="210">检波器</text>
+
+  <rect class="box" x="735" y="160" width="120" height="60"/>
+  <text class="lbl" x="795" y="186">同步解调</text>
+  <text class="lbl-small" x="795" y="208">(相敏检波)</text>
+
+  <rect class="box" x="890" y="155" width="95" height="70"/>
+  <text class="lbl" x="937" y="185">积分器</text>
+  <text class="lbl-small" x="937" y="207">(输出, τ)</text>
+
+  <!-- reference load -->
+  <rect class="box" x="265" y="45" width="95" height="55"/>
+  <text class="lbl" x="312" y="69">参考负载</text>
+  <text class="lbl-small" x="312" y="88">T_0</text>
+
+  <!-- noise diode and pulse generator -->
+  <rect class="box" x="125" y="45" width="105" height="55"/>
+  <text class="lbl" x="177" y="70">噪声二极管</text>
+  <text class="lbl-small" x="177" y="89">(脉冲噪声源)</text>
+
+  <rect class="box" x="105" y="290" width="145" height="60"/>
+  <text class="lbl" x="177" y="315">脉冲发生器</text>
+  <text class="lbl-small" x="177" y="336">(脉宽/占空比受控)</text>
+
+  <!-- wires main chain -->
+  <line class="wire" x1="110" y1="190" x2="143" y2="190"/>
+  <line class="wire" x1="230" y1="190" x2="263" y2="190"/>
+  <line class="wire" x1="360" y1="190" x2="398" y2="190"/>
+  <line class="wire" x1="540" y1="190" x2="578" y2="190"/>
+  <line class="wire" x1="695" y1="190" x2="733" y2="190"/>
+  <line class="wire" x1="855" y1="190" x2="888" y2="190"/>
+
+  <!-- reference load to switch -->
+  <line class="wire" x1="312" y1="100" x2="312" y2="153"/>
+  <!-- noise diode into coupler -->
+  <line class="wire" x1="177" y1="100" x2="177" y2="130"/>
+  <line class="wire" x1="177" y1="130" x2="177" y2="153"/>
+  <!-- pulse generator -> noise diode -->
+  <line class="wire" x1="177" y1="290" x2="177" y2="102"/>
+
+  <!-- switch drive sync reference -->
+  <polyline class="dash" points="290,155 290,125 760,125 760,160"/>
+  <line class="wire-plain" x1="290" y1="155" x2="290" y2="125"/>
+  <line class="wire-plain" x1="290" y1="125" x2="760" y2="125"/>
+  <line class="wire" x1="760" y1="125" x2="760" y2="158"/>
+  <text class="lbl-small" x="520" y="118">开关驱动信号（提供同步解调的参考，频率 f_s）</text>
+
+  <!-- feedback from integrator output back to pulse generator -->
+  <polyline class="wire-plain" points="937,225 937,375 177,375 177,352"/>
+  <line class="wire" x1="177" y1="375" x2="177" y2="352"/>
+  <text class="lbl-small" x="560" y="394">零平衡反馈：调节噪声脉冲宽度/占空比，使两半周期输入功率相等（解调输出趋于零），脉冲宽度即为 T_A 的量度</text>
+</svg>

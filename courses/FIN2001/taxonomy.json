@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "course_code": "FIN2001",
+  "nodes": [
+    {
+      "id": "cfin2001.foundations",
+      "parent_id": null,
+      "level": 1,
+      "name": "经济学思维方式：稀缺、选择与机会成本",
+      "chapter_ref": "第1章"
+    },
+    {
+      "id": "cfin2001.trade",
+      "parent_id": null,
+      "level": 1,
+      "name": "生产可能性边界、比较优势与贸易",
+      "chapter_ref": "第2章"
+    },
+    {
+      "id": "cfin2001.demand_supply",
+      "parent_id": null,
+      "level": 1,
+      "name": "需求、供给与弹性",
+      "chapter_ref": "第3—4章"
+    },
+    {
+      "id": "cfin2001.market_equilibrium",
+      "parent_id": null,
+      "level": 1,
+      "name": "市场均衡、价格机制与价格管制",
+      "chapter_ref": "第5—6章"
+    },
+    {
+      "id": "cfin2001.costs",
+      "parent_id": null,
+      "level": 1,
+      "name": "成本、利润与沉没成本",
+      "chapter_ref": "第4、7章"
+    },
+    {
+      "id": "cfin2001.firm",
+      "parent_id": null,
+      "level": 1,
+      "name": "企业决策、市场结构与定价",
+      "chapter_ref": "第8—9章"
+    },
+    {
+      "id": "cfin2001.externalities",
+      "parent_id": null,
+      "level": 1,
+      "name": "外部性、公共物品与公共资源",
+      "chapter_ref": "第10章"
+    },
+    {
+      "id": "cfin2001.labor_income",
+      "parent_id": null,
+      "level": 1,
+      "name": "要素市场、收入分配与税收",
+      "chapter_ref": "第11—12章"
+    },
+    {
+      "id": "cfin2001.macroeconomics",
+      "parent_id": null,
+      "level": 1,
+      "name": "宏观经济核算、物价与失业",
+      "chapter_ref": "第13章"
+    },
+    {
+      "id": "cfin2001.money",
+      "parent_id": null,
+      "level": 1,
+      "name": "货币、银行与货币政策",
+      "chapter_ref": "第14章"
+    },
+    {
+      "id": "cfin2001.cycles",
+      "parent_id": null,
+      "level": 1,
+      "name": "经济周期、衰退与稳定政策",
+      "chapter_ref": "第15章"
+    }
+  ]
+}

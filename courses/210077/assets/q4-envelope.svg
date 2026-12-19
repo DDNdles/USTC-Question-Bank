@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200">
+  <rect width="360" height="200" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#000000"/>
+    </marker>
+  </defs>
+  <line x1="45" y1="160" x2="330" y2="160" stroke="#000000" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="45" y1="160" x2="45" y2="25" stroke="#000000" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="320" y="182" font-size="12" text-anchor="middle">t</text>
+  <text x="20" y="55" font-size="12" transform="rotate(-90 20 55)" text-anchor="middle">U/V</text>
+  <path d="M60,70 C78,70 92,130 125,130 C157,130 172,70 190,70 C207,70 222,130 255,130 C287,130 302,70 320,70" fill="none" stroke="#000000" stroke-width="1.6"/>
+  <path d="M60,130 C78,130 92,70 125,70 C157,70 172,130 190,130 C207,130 222,70 255,70 C287,70 302,130 320,130" fill="none" stroke="#000000" stroke-width="1.6"/>
+  <line x1="45" y1="70" x2="320" y2="70" stroke="#888888" stroke-dasharray="4 3"/>
+  <line x1="45" y1="130" x2="320" y2="130" stroke="#888888" stroke-dasharray="4 3"/>
+  <text x="37" y="74" font-size="12" text-anchor="end">3</text>
+  <text x="37" y="134" font-size="12" text-anchor="end">1</text>
+  <text x="185" y="105" font-size="11" fill="#333333">包络 1&#8776;3 V</text>
+</svg>

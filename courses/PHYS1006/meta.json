@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "code": "PHYS1006",
+  "name": "大学物理I",
+  "name_en": "College Physics I",
+  "department": "物理学院",
+  "category": "common",
+  "description": "大学物理I（PHYS1006，通识类物理课程，周海洋老师）课程题库，来源于 USTC 评课社区共享的《大学物理I 课程课件、习题课讲义与小测资料包(20 项成员)》（PHYS1006.zip）中的 2024 年秋季两次课堂小测（含答案）、第一次课堂作业及助教书面作业解答；版权归原作者，见 NOTICE.md。",
+  "stats": {
+    "total": 7,
+    "quarantined": 0,
+    "taxonomy_nodes": 8,
+    "by_origin": {
+      "official": 0,
+      "community": 7,
+      "ai": 0
+    },
+    "by_type": {
+      "solve": 7
+    },
+    "by_difficulty": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2024
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 7,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区原帖附件 PHYS1006.zip 中的 2024 秋季课堂小测（含助教参考解答，4 题，rights=third_party_exam）与第一次课堂作业及助教作业解答（3 题，rights=third_party_community）；版权归原作者，见 NOTICE.md。"
+    }
+  ],
+  "known_notes": [
+    "资源 0《大学物理I 课程课件、习题课讲义与小测资料包(20 项成员)》（PHYS1006.zip，37,852,568 字节）经已登录 Edge 会话从 USTC 评课社区原帖下载；其中小测、课堂作业与复习/作业解答为文本层 PDF/docx 直接读取，课件为纯图片型 PPT 导出 PDF，仅按讲义知识点抽样核对，未逐页转写。",
+    "《第二次小测 (含答案).pdf》第 1 页第一题原题配图从原 PDF 裁切为 assets/r0_quiz2_q1_fig.png；第 3–5 页为助教添加的拓展阅读“DLC: 天体运动的轨道与能量”，未作为题目录入。",
+    "《第一次作业/0912课堂作业.docx》第 3 题的运动方程为内嵌 OLE（MathType）公式，渲染后与《2024 秋作业答案》9.12-3 交叉核对为 x=Acos(θ+α)t、y=Asin(θ+α)t−½gt²；配图依原附图（力图 1.4.1）重绘为 SVG（assets/r0_hw1_q3_fig.svg）。",
+    "《2024 秋作业答案》共 100 节，除 9.12-1~9.12-3 与第一次课堂作业重复外，其余均为教材课后习题的解答参考，未含完整题干，按 answer_only 逐条登记于 ledger rejected_items，未录入。",
+    "《期中复习资料》《期末复习》为知识点整理，数学知识补充（基本函数求导、积分表）为公式表，课件为课堂讲义，均未含独立可作答题目，按 topic_only 登记于 ledger rejected_items。"
+  ],
+  "files": {
+    "questions": "courses/PHYS1006/questions.jsonl",
+    "taxonomy": "courses/PHYS1006/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "226872588225286d20030914c23d750c914d754240df1e628fd22a3a77fbe5b2",
+    "taxonomy": "e15e6fc840b44c3c5c99730f6049b1273612b07549f01dc7471633d434c6a1a7"
+  }
+}

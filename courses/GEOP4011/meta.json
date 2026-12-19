@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "code": "GEOP4011",
+  "name": "遥感技术",
+  "name_en": "遥感技术",
+  "department": "地球和空间科学学院",
+  "category": "professional",
+  "description": "本批收录《遥感技术》2022 年秋季学期期末试卷（评课社区回忆版）中的 7 道完整题目，涵盖单脉冲激光雷达方程、激光与大气散射类型、脉冲激光测距、DIAL 差分吸收探测、多普勒测风与散射谱展宽、中层 Na 层共振荧光，以及微波遥感优缺点与脉冲噪声注入型平衡 Dicke 辐射计。",
+  "stats": {
+    "total": 7,
+    "quarantined": 0,
+    "taxonomy_nodes": 7,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 7
+    },
+    "by_type": {
+      "solve": 7
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 1,
+      "3": 3,
+      "4": 3,
+      "5": 0
+    },
+    "exam_years": [
+      2022
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 7,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区《遥感技术》课程原帖（https://icourse.club/course/22000/#review-61918）中用户上传的附件《2022秋季学期《遥感技术》期末试卷回忆版.pdf》（2020 级空间物理专业 徐小航 整理），为无标答的回忆版期末试卷。"
+    }
+  ],
+  "known_notes": [
+    "xhs2-exams：2022 秋期末试卷为回忆版（附件由 2020 级空间物理专业 徐小航 整理），题面取自 PDF 文字层并对照页面渲染图逐题核对；原卷未附答案，7 题答案与解析均为独立推导作答。"
+  ],
+  "files": {
+    "questions": "courses/GEOP4011/questions.jsonl",
+    "taxonomy": "courses/GEOP4011/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "2e71e73ae865de1a624670dfe4da1ae65204ee44e6868fbf1b4b3301a9957be7",
+    "taxonomy": "3aa724ad965ee93c91b490fb786f850c630d582b9b3665189ec332f6a7a5c396"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "course_code": "CS4001",
+  "nodes": [
+    {
+      "id": "k1",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像基础与数字图像表示",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.1",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "采样、量化与空间/灰度分辨率",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.2",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "距离、邻域与几何变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.3",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "视觉特性与成像模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像变换",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像增强",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.1",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "空域滤波与噪声抑制",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.2",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "直方图均衡化",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4",
+      "parent_id": null,
+      "level": 1,
+      "name": "频域滤波与同态滤波",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像恢复与重建",
+      "chapter_ref": null
+    },
+    {
+      "id": "k6",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像压缩编码",
+      "chapter_ref": null
+    },
+    {
+      "id": "k7",
+      "parent_id": null,
+      "level": 1,
+      "name": "图像分割",
+      "chapter_ref": null
+    },
+    {
+      "id": "k8",
+      "parent_id": null,
+      "level": 1,
+      "name": "数学形态学与骨架",
+      "chapter_ref": null
+    },
+    {
+      "id": "k9",
+      "parent_id": null,
+      "level": 1,
+      "name": "目标表达与描述",
+      "chapter_ref": null
+    },
+    {
+      "id": "k9.1",
+      "parent_id": "k9",
+      "level": 2,
+      "name": "链码与形状数",
+      "chapter_ref": null
+    },
+    {
+      "id": "k9.2",
+      "parent_id": "k9",
+      "level": 2,
+      "name": "纹理、形状与灰度共生矩阵",
+      "chapter_ref": null
+    },
+    {
+      "id": "k10",
+      "parent_id": null,
+      "level": 1,
+      "name": "彩色图像处理",
+      "chapter_ref": null
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "code": "PHYS1008B",
+  "name": "大学物理-基础实验B",
+  "name_en": "College Physics – Base Experimentation B",
+  "department": "物理实验教学中心",
+  "category": "common",
+  "description": "本批收录《大学物理-基础实验B》来自也西书架公开讲义压缩包与评课社区登录附件的完整可作答题目，共 146 题，覆盖误差与数据处理、力学/热学/电磁/光学/近代物理各基础实验的原理、操作与数据处理。",
+  "stats": {
+    "total": 146,
+    "quarantined": 0,
+    "taxonomy_nodes": 31,
+    "by_origin": {
+      "official": 0,
+      "community": 89,
+      "ai": 57
+    },
+    "by_type": {
+      "single": 22,
+      "solve": 124
+    },
+    "by_difficulty": {
+      "1": 34,
+      "2": 101,
+      "3": 11,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_study",
+      "count": 146,
+      "rights": "third_party_notes",
+      "description": "share.feixu.site 公开讲义压缩包《大学物理·基础实验讲义与指导》中的思考题，以及评课社区原帖附件《一级大雾参考资料》（2024 春预习/出门测答案汇编）中的完整可作答题目"
+    }
+  ],
+  "known_notes": [
+    "xh_study：资源 4 讲义为 PDF 文字层抽取；资源 6《一级大雾参考资料》为社区整理的 2024 春预习/出门测题目与答案汇编（含部分争议/勘误条目，本次已跳过依赖缺失配图、选项不全或答案存疑的条目）；两者均无扫描图直读题目。",
+    "资源 6 中部分题目原答案附有勘误/争议说明；录入时已按物理原理独立核对并在解析中注明（如光电效应钠阴极计算题的电子数与单位笔误已更正）。"
+  ],
+  "files": {
+    "questions": "courses/PHYS1008B/questions.jsonl",
+    "taxonomy": "courses/PHYS1008B/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "32290b5bf36e30b0e57ecbb842831ee0a5a114cc525fa6fdf6a8709c075189cf",
+    "taxonomy": "91ce29cc555d61f5ab0236f116a07184fe0b711e16d561f5d03f5e395e7d2e69"
+  }
+}

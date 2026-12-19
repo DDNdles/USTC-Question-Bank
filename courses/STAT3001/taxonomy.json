@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "STAT3001",
+  "nodes": [
+    {
+      "id": "cstat3001.linear-model",
+      "parent_id": null,
+      "level": 1,
+      "name": "线性回归模型与参数估计",
+      "chapter_ref": null
+    },
+    {
+      "id": "cstat3001.estimation",
+      "parent_id": null,
+      "level": 1,
+      "name": "最大似然、贝叶斯推断与混合模型",
+      "chapter_ref": null
+    },
+    {
+      "id": "cstat3001.nonparametric",
+      "parent_id": null,
+      "level": 1,
+      "name": "非参数回归：核光滑、局部回归与样条",
+      "chapter_ref": null
+    },
+    {
+      "id": "cstat3001.classification",
+      "parent_id": null,
+      "level": 1,
+      "name": "分类与判别分析（LDA、logistic 回归）",
+      "chapter_ref": null
+    },
+    {
+      "id": "cstat3001.ensemble",
+      "parent_id": null,
+      "level": 1,
+      "name": "集成学习（Bootstrap、Bagging、随机森林、AdaBoost）",
+      "chapter_ref": null
+    },
+    {
+      "id": "cstat3001.model-assessment",
+      "parent_id": null,
+      "level": 1,
+      "name": "模型评估与选择（偏差-方差、乐观度、交叉验证）",
+      "chapter_ref": null
+    },
+    {
+      "id": "cstat3001.high-dimensional",
+      "parent_id": null,
+      "level": 1,
+      "name": "高维问题与维数灾难",
+      "chapter_ref": null
+    },
+    {
+      "id": "cstat3001.rkhs",
+      "parent_id": null,
+      "level": 1,
+      "name": "核方法与再生核 Hilbert 空间",
+      "chapter_ref": null
+    }
+  ]
+}

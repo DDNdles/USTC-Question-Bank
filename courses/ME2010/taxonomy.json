@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "course_code": "ME2010",
+  "nodes": [
+    {
+      "id": "cme2010.stress",
+      "parent_id": null,
+      "level": 1,
+      "name": "应力状态与强度理论",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2010.mohr",
+      "parent_id": "cme2010.stress",
+      "level": 2,
+      "name": "平面应力状态与应力圆",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2010.strength",
+      "parent_id": "cme2010.stress",
+      "level": 2,
+      "name": "强度理论",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2010.axial",
+      "parent_id": null,
+      "level": 1,
+      "name": "轴向拉压与扭转",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2010.axial.oblique",
+      "parent_id": "cme2010.axial",
+      "level": 2,
+      "name": "轴向拉压与斜截面",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2010.torsion",
+      "parent_id": "cme2010.axial",
+      "level": 2,
+      "name": "圆轴扭转",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2010.bending",
+      "parent_id": null,
+      "level": 1,
+      "name": "弯曲",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2010.bending.internal",
+      "parent_id": "cme2010.bending",
+      "level": 2,
+      "name": "剪力图与弯矩图",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2010.bending.section",
+      "parent_id": "cme2010.bending",
+      "level": 2,
+      "name": "截面几何性质与弯曲应力",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2010.bending.deflection",
+      "parent_id": "cme2010.bending",
+      "level": 2,
+      "name": "梁弯曲变形",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2010.stability",
+      "parent_id": null,
+      "level": 1,
+      "name": "压杆稳定",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2010.impact",
+      "parent_id": null,
+      "level": 1,
+      "name": "冲击载荷",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2010.energy",
+      "parent_id": null,
+      "level": 1,
+      "name": "能量法、曲梁与静不定",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme2010.pressure",
+      "parent_id": null,
+      "level": 1,
+      "name": "厚壁圆筒与压力容器",
+      "chapter_ref": null
+    }
+  ]
+}

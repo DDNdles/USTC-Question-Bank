@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "course_code": "038011",
+  "nodes": [
+    {
+      "id": "c038011.foundations",
+      "parent_id": null,
+      "level": 1,
+      "name": "量子信息基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "c038011.entanglement",
+      "parent_id": null,
+      "level": 1,
+      "name": "量子纠缠与度量",
+      "chapter_ref": null
+    },
+    {
+      "id": "c038011.communication",
+      "parent_id": null,
+      "level": 1,
+      "name": "量子通信与密钥分发",
+      "chapter_ref": null
+    },
+    {
+      "id": "c038011.algorithms",
+      "parent_id": null,
+      "level": 1,
+      "name": "量子算法与量子线路",
+      "chapter_ref": null
+    },
+    {
+      "id": "c038011.qec",
+      "parent_id": null,
+      "level": 1,
+      "name": "量子纠错与容错量子计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "c038011.css-codes",
+      "parent_id": "c038011.qec",
+      "level": 2,
+      "name": "CSS码与稳定子码",
+      "chapter_ref": null
+    }
+  ]
+}

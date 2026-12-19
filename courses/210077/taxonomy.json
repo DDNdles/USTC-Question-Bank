@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210077",
+  "nodes": [
+    {
+      "id": "fe.line",
+      "parent_id": null,
+      "level": 1,
+      "name": "非线性电子线路基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.line.nonlinear",
+      "parent_id": "fe.line",
+      "level": 2,
+      "name": "非线性器件特性与叠加原理",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.line.polyline",
+      "parent_id": "fe.line",
+      "level": 2,
+      "name": "折线特性与谐波/基波电导分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.power",
+      "parent_id": null,
+      "level": 1,
+      "name": "功率放大器",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.power.classc",
+      "parent_id": "fe.power",
+      "level": 2,
+      "name": "丙类功放工作状态与线性放大",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.osc",
+      "parent_id": null,
+      "level": 1,
+      "name": "正弦振荡器",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.osc.balance",
+      "parent_id": "fe.osc",
+      "level": 2,
+      "name": "振幅平衡与相位稳定条件",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.osc.threepoint",
+      "parent_id": "fe.osc",
+      "level": 2,
+      "name": "三点式振荡器与交流等效电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.osc.stability",
+      "parent_id": "fe.osc",
+      "level": 2,
+      "name": "频率稳定度与结电容影响",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.am",
+      "parent_id": null,
+      "level": 1,
+      "name": "幅度调制与检波",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.am.highlevel",
+      "parent_id": "fe.am",
+      "level": 2,
+      "name": "高电平调幅方式",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.am.envelope",
+      "parent_id": "fe.am",
+      "level": 2,
+      "name": "峰值包络检波与失随失真",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.am.detector",
+      "parent_id": "fe.am",
+      "level": 2,
+      "name": "均值检波与低通滤波输出",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.fm",
+      "parent_id": null,
+      "level": 1,
+      "name": "角度调制与解调",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.fm.param",
+      "parent_id": "fe.fm",
+      "level": 2,
+      "name": "调频指数与卡森带宽",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.fm.direct",
+      "parent_id": "fe.fm",
+      "level": 2,
+      "name": "直接微分鉴频电路",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.fm.sensitivity",
+      "parent_id": "fe.fm",
+      "level": 2,
+      "name": "鉴频灵敏度与鉴频特性",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.mixer",
+      "parent_id": null,
+      "level": 1,
+      "name": "混频",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.mixer.basic",
+      "parent_id": "fe.mixer",
+      "level": 2,
+      "name": "混频基本概念与器件非线性",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.mixer.fet",
+      "parent_id": "fe.mixer",
+      "level": 2,
+      "name": "场效应管平方律混频与混频跨导",
+      "chapter_ref": null
+    },
+    {
+      "id": "fe.mixer.tank",
+      "parent_id": "fe.mixer",
+      "level": 2,
+      "name": "谐振回路与中频输出",
+      "chapter_ref": null
+    }
+  ]
+}

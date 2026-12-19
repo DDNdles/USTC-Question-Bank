@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "course_code": "ME3008",
+  "nodes": [
+    {
+      "id": "cme3008.gear-meshing",
+      "parent_id": null,
+      "level": 1,
+      "name": "齿轮机构与啮合原理",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme3008.involute",
+      "parent_id": "cme3008.gear-meshing",
+      "level": 2,
+      "name": "渐开线齿廓及其性质",
+      "chapter_ref": null
+    },
+    {
+      "id": "cme3008.gear-rack",
+      "parent_id": "cme3008.gear-meshing",
+      "level": 2,
+      "name": "齿轮齿条啮合与可分性",
+      "chapter_ref": null
+    }
+  ]
+}

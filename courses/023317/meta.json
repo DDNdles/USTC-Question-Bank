@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "code": "023317",
+  "name": "电磁场与波",
+  "name_en": "Electromagnetic Field and Wave",
+  "department": "集成电路学院（国家示范性微电子学院）",
+  "category": "professional",
+  "description": "本批收录《电磁场理论基础》课程自编课后习题解答(电子科学与技术系)扫描版中矢量分析、静电场、边值问题、恒定电流场与恒定磁场部分的 19 道完整可作答习题，涵盖梯度散度旋度、镜像法、分离变量法、高斯定理、漏电介质及磁化电流磁荷等内容。",
+  "stats": {
+    "total": 19,
+    "quarantined": 0,
+    "taxonomy_nodes": 14,
+    "by_origin": {
+      "official": 0,
+      "community": 19,
+      "ai": 0
+    },
+    "by_type": {
+      "proof": 7,
+      "solve": 12
+    },
+    "by_difficulty": {
+      "1": 4,
+      "2": 3,
+      "3": 6,
+      "4": 6,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xh_homework",
+      "count": 19,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区原帖附件《电磁场理论基础》课程自编课后习题解答(电子科学与技术系)扫描版（45 页）中的完整习题"
+    }
+  ],
+  "known_notes": [
+    "xh_homework：扫描图直读，已自查，待人工复查（《电磁场理论基础》课程自编课后习题解答扫描版第 1、2、5、6、7、8、16、26、29、31、32 页相关习题按扫描图像直读录入，quality.note 已标注“扫描图直读，待复查”）。"
+  ],
+  "files": {
+    "questions": "courses/023317/questions.jsonl",
+    "taxonomy": "courses/023317/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "545ffbba8afb4b24dd7c554c59c44ccda8c510e24210d6c682d5c6cf2a3e0b46",
+    "taxonomy": "9b1199f314b01f2ac16c86d1200c4a9c744f52925f2c4c12ea0cdd991c5dc9c6"
+  }
+}

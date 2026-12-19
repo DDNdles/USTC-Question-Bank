@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="330" viewBox="0 0 460 330" role="img" aria-label="无向图：边为 A-B、B-C、B-D、C-D、D-E">
+  <rect width="460" height="330" fill="#ffffff"/>
+  <g stroke="#333333" stroke-width="2.5" fill="none">
+    <line x1="125" y1="145" x2="125" y2="250"/>
+    <line x1="125" y1="145" x2="235" y2="215"/>
+    <line x1="125" y1="145" x2="285" y2="85"/>
+    <line x1="235" y1="215" x2="285" y2="85"/>
+    <line x1="285" y1="85" x2="385" y2="145"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle">
+    <circle cx="285" cy="70" r="24" fill="#ffffff" stroke="#333333" stroke-width="2.5"/><text x="285" y="78">D</text>
+    <circle cx="115" cy="130" r="24" fill="#ffffff" stroke="#333333" stroke-width="2.5"/><text x="115" y="138">B</text>
+    <circle cx="230" cy="225" r="24" fill="#ffffff" stroke="#333333" stroke-width="2.5"/><text x="230" y="233">C</text>
+    <circle cx="395" cy="130" r="24" fill="#ffffff" stroke="#333333" stroke-width="2.5"/><text x="395" y="138">E</text>
+    <circle cx="115" cy="265" r="24" fill="#ffffff" stroke="#333333" stroke-width="2.5"/><text x="115" y="273">A</text>
+  </g>
+  <text x="230" y="315" font-family="SimSun, Songti SC, serif" font-size="16" text-anchor="middle" fill="#444444">图 1：无向图（边：A-B、B-C、B-D、C-D、D-E）</text>
+</svg>

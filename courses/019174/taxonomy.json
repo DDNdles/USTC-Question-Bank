@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "course_code": "019174",
+  "nodes": [
+    {
+      "id": "c019174.titration-basics",
+      "parent_id": null,
+      "level": 1,
+      "name": "滴定基本操作与酸碱标准溶液标定",
+      "chapter_ref": "实验一"
+    },
+    {
+      "id": "c019174.aspirin",
+      "parent_id": null,
+      "level": 1,
+      "name": "阿司匹林的制备与纯度测定",
+      "chapter_ref": "实验二"
+    },
+    {
+      "id": "c019174.cuso4",
+      "parent_id": null,
+      "level": 1,
+      "name": "工业硫酸铜提纯与铁限量分析",
+      "chapter_ref": "实验三"
+    },
+    {
+      "id": "c019174.iodometry",
+      "parent_id": null,
+      "level": 1,
+      "name": "碘量法测定葡萄糖纯度",
+      "chapter_ref": "实验四"
+    },
+    {
+      "id": "c019174.thiosulfate",
+      "parent_id": null,
+      "level": 1,
+      "name": "硫代硫酸钠的制备及纯度测定",
+      "chapter_ref": "实验五"
+    },
+    {
+      "id": "c019174.glycinate",
+      "parent_id": null,
+      "level": 1,
+      "name": "顺反式二甘氨酸合铜配合物的制备与铜量测定",
+      "chapter_ref": "实验六"
+    },
+    {
+      "id": "c019174.ph-ka",
+      "parent_id": null,
+      "level": 1,
+      "name": "pH 法测定醋酸电离常数",
+      "chapter_ref": "实验七"
+    },
+    {
+      "id": "c019174.conductometry",
+      "parent_id": null,
+      "level": 1,
+      "name": "电导法测定弱电解质电离常数",
+      "chapter_ref": "实验八"
+    },
+    {
+      "id": "c019174.stability",
+      "parent_id": null,
+      "level": 1,
+      "name": "电位法测定铜-磺基水杨酸配合物稳定常数",
+      "chapter_ref": "实验九"
+    },
+    {
+      "id": "c019174.calcium-iodate",
+      "parent_id": null,
+      "level": 1,
+      "name": "碘酸钙的制备及纯度测定",
+      "chapter_ref": "实验十"
+    },
+    {
+      "id": "c019174.cod",
+      "parent_id": null,
+      "level": 1,
+      "name": "化学耗氧量（COD）的高锰酸钾法测定",
+      "chapter_ref": "实验十二"
+    },
+    {
+      "id": "c019174.kno3",
+      "parent_id": null,
+      "level": 1,
+      "name": "硝酸钾的制备及提纯",
+      "chapter_ref": "实验十三"
+    },
+    {
+      "id": "c019174.sdc",
+      "parent_id": null,
+      "level": 1,
+      "name": "柠檬酸法制备固体燃料电池 SDC 粉体",
+      "chapter_ref": "实验十四"
+    },
+    {
+      "id": "c019174.ferrioxalate",
+      "parent_id": null,
+      "level": 1,
+      "name": "三草酸根合铁(III)酸钾的合成及组成测定",
+      "chapter_ref": "实验十五"
+    },
+    {
+      "id": "c019174.spectrophotometry",
+      "parent_id": null,
+      "level": 1,
+      "name": "1,10-邻二氮菲分光光度法测定铁",
+      "chapter_ref": "邻二氮菲分光光度法测 Fe"
+    }
+  ]
+}

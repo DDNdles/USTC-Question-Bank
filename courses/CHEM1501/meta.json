@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "code": "CHEM1501",
+  "name": "生活中的化学科普实验",
+  "name_en": "The Popular Science Experiments of Chemistry in Life",
+  "department": "化学系",
+  "category": "common",
+  "description": "中国科学技术大学化学系通识实验课《生活中的化学科普实验》的思考题题库。收录 USTC 评课社区原帖附件《【实验讲义】柠檬酸法制备固体燃料电池SDC粉体.pdf》中的实验思考题（第3页步骤(4)思考题及第7页实验报告思考题1–3），原讲义未附答案，由模型依据讲义原理独立作答；同附件《实验 花朵色素提取+手工肥皂DIY.pdf》为实验原理、配方步骤与参数表，无思考题，未录题。",
+  "stats": {
+    "total": 4,
+    "quarantined": 0,
+    "taxonomy_nodes": 2,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 4
+    },
+    "by_type": {
+      "blank": 4
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 3,
+      "3": 1,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 4,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区原帖 https://icourse.club/course/4612/#review-91401 附件《【实验讲义】柠檬酸法制备固体燃料电池SDC粉体.pdf》中的 4 道实验思考题；同附件的花朵色素提取与手工皂讲义无思考题，逐条登记排除项。"
+    }
+  ],
+  "known_notes": [
+    "本题库题目来自课程实验讲义中的思考题（非考试题）；原讲义未附参考答案，4 题答案均由模型依据讲义原理独立推导并核验。",
+    "《实验 花朵色素提取+手工肥皂DIY.pdf》第5页注意事项第1条为设问式说明并已在原文直接给出答案，非习题，按 topic_only 排除；其余为实验原理、配方步骤与油脂参数表，无题目。",
+    "课程名片（名称、英文名、开课单位）已对照 USTC 官方课程目录 API（catalog.ustc.edu.cn，课程号 CHEM1501）核对；课程类别为核心通识，归入 common。"
+  ],
+  "files": {
+    "questions": "courses/CHEM1501/questions.jsonl",
+    "taxonomy": "courses/CHEM1501/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "61a68d6c2ea10466b0793ee32d1154ebcb0a61caac9e6552aac4666a771838ed",
+    "taxonomy": "e1a01a6005a7ec319e7b253a02ec542be443a2614c9aae14ab38d52ee4d90841"
+  }
+}

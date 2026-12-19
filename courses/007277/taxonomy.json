@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "course_code": "007277",
+  "nodes": [
+    {
+      "id": "c007277.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "大气探测概论与测量误差理论",
+      "chapter_ref": "复习提纲第1-6题"
+    },
+    {
+      "id": "c007277.cloud",
+      "parent_id": null,
+      "level": 1,
+      "name": "云与天气现象观测",
+      "chapter_ref": "复习提纲第7-10题"
+    },
+    {
+      "id": "c007277.visibility",
+      "parent_id": null,
+      "level": 1,
+      "name": "能见度与大气光学观测",
+      "chapter_ref": "复习提纲第11-15题"
+    },
+    {
+      "id": "c007277.temperature",
+      "parent_id": null,
+      "level": 1,
+      "name": "温度测量",
+      "chapter_ref": "复习提纲第16-21题"
+    },
+    {
+      "id": "c007277.humidity",
+      "parent_id": null,
+      "level": 1,
+      "name": "湿度测量",
+      "chapter_ref": "复习提纲第22-24题"
+    },
+    {
+      "id": "c007277.pressure",
+      "parent_id": null,
+      "level": 1,
+      "name": "气压测量",
+      "chapter_ref": "复习提纲第25-30题"
+    },
+    {
+      "id": "c007277.wind",
+      "parent_id": null,
+      "level": 1,
+      "name": "风的地面与高空测量",
+      "chapter_ref": "复习提纲第31-37、47-50题"
+    },
+    {
+      "id": "c007277.precipitation",
+      "parent_id": null,
+      "level": 1,
+      "name": "降水与蒸发观测",
+      "chapter_ref": "复习提纲第38-41题"
+    },
+    {
+      "id": "c007277.radiation",
+      "parent_id": null,
+      "level": 1,
+      "name": "辐射测量",
+      "chapter_ref": "复习提纲第42-46题"
+    }
+  ]
+}
