@@ -11,12 +11,12 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 257,
-    "questions": 39717,
+    "courses": 258,
+    "questions": 39728,
     "quarantined": 2859,
     "by_origin": {
-      "official": 12207,
-      "community": 6393,
+      "official": 12217,
+      "community": 6394,
       "ai": 21117
     }
   },
@@ -7487,6 +7487,33 @@
         "questions": "ec98de42b57bcbbfec500e83083669e368fa714a059d06702532adf9f5e60ebc",
         "taxonomy": "b529af0648b8f06327ad5763c3047c45aee7c49e900aad0ce6ad703e35e27262",
         "meta": "727dfec4d0bd8638ad44ce09481ccd96613cbcb795db14bb60a18bc4265cc954"
+      }
+    },
+    {
+      "code": "BIO3701",
+      "name": "生物医学论文写作",
+      "name_en": "An Introduction to Writing Biomedical Papers",
+      "department": "生命科学学院",
+      "category": "professional",
+      "total": 11,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 10,
+        "community": 1,
+        "ai": 0
+      },
+      "exam_years": [
+        2025
+      ],
+      "paths": {
+        "questions": "courses/BIO3701/questions.jsonl",
+        "taxonomy": "courses/BIO3701/taxonomy.json",
+        "meta": "courses/BIO3701/meta.json"
+      },
+      "sha256": {
+        "questions": "fd4ee81f016ca4f9874fd641a089f51f583e870820dbb8552648ad11e5bd76b8",
+        "taxonomy": "60f6c869f01c2c93e51d14c2bae816092e961459ba2b519d7562196bc3191efe",
+        "meta": "ecafd70ee77351b828f5128db4d27dda3c46ba088d2eea7645c2ca523a111f5f"
       }
     }
   ]
