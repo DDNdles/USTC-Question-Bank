@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 157,
-    "questions": 35372,
+    "questions": 35373,
     "quarantined": 3344,
     "by_origin": {
       "official": 11436,
       "community": 3736,
-      "ai": 20200
+      "ai": 20201
     }
   },
   "courses": [
@@ -4820,12 +4820,12 @@
       "name_en": "Modern Algebra",
       "department": "数学科学学院",
       "category": "professional",
-      "total": 2,
+      "total": 3,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 2
+        "ai": 3
       },
       "exam_years": [
         2020
@@ -4836,9 +4836,9 @@
         "meta": "courses/001010/meta.json"
       },
       "sha256": {
-        "questions": "c11961992cfcea4758bbe1c0df73337a8aedb222042898cf0861e5678a63b048",
+        "questions": "1ad13957389add25f1cc5f47a454fc166a43880c70359e624cb2bfc19247c9af",
         "taxonomy": "bb68a366cacff130c73c2fc3b32bd53ea92c934ae2b561443be90ef5c60e58a5",
-        "meta": "340ef7264b98e29afdc5110b82a7c107f9e3b1c9c9291e0962158d2533175405"
+        "meta": "2b0a94a468899c36f552625fe13a641d61d12a000c8027538432b9da48d1b1b9"
       }
     }
   ]

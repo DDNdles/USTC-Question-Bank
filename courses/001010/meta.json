@@ -5,23 +5,23 @@
   "name_en": "Modern Algebra",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学历史课程《近世代数》（001010，80 学时、4 学分）。本批仅覆盖 2020 春期中 A 卷，不代表全部课程资料；与现代 3 学分 MATH3001 及荣誉课号分开著录。",
+  "description": "中国科学技术大学历史课程《近世代数》（001010，80 学时、4 学分）。现有归档覆盖 2020 春期中 A、B 两份卷，不代表全部课程资料；与现代 3 学分 MATH3001 及荣誉课号分开著录。",
   "stats": {
-    "total": 2,
+    "total": 3,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 2
+      "ai": 3
     },
     "by_type": {
       "proof": 1,
-      "solve": 1
+      "solve": 2
     },
     "by_difficulty": {
       "1": 0,
-      "2": 2,
+      "2": 3,
       "3": 0,
       "4": 0,
       "5": 0
@@ -36,18 +36,25 @@
       "count": 2,
       "rights": "third_party_exam",
       "description": "2020 春近世代数期中 A 卷（卷印 2020-05-13）：10 道原题、12 个原标作答位、13 项细输出；新增 2 条记录覆盖 4 项，其余 9 项复用。第九题正向复用、逆向补写，合计仍按一项。"
+    },
+    {
+      "id": "alglegacy_2020s_mid_b",
+      "count": 1,
+      "rights": "third_party_exam",
+      "description": "2020 春近世代数期中 B 卷（卷印 2020-05-13）：原号 9 个，首号非数学不录；8 个数学组、15 个原标作答位、16 项细输出。6–9 四选三，全四组核账；新增 1 条对应 1 项，其余 15 项完整复用。"
     }
   ],
   "known_notes": [
     "卷面印有课号 001010、期中 A 和日期 2020-05-13，未列教师或命题人。采用校方同期培养计划核实课号；归档来源不等于官方认证。",
-    "已有课程题解仅作逐题复用，不迁移旧记录。"
+    "已有课程题解仅作逐题复用，不迁移旧记录。",
+    "B 卷题页另印课号、卷别与相同日期；公开归档教师标注不等于卷印署名。第 1 号为非数学入卷手续，6–9 四选三。"
   ],
   "files": {
     "questions": "courses/001010/questions.jsonl",
     "taxonomy": "courses/001010/taxonomy.json"
   },
   "sha256": {
-    "questions": "c11961992cfcea4758bbe1c0df73337a8aedb222042898cf0861e5678a63b048",
+    "questions": "1ad13957389add25f1cc5f47a454fc166a43880c70359e624cb2bfc19247c9af",
     "taxonomy": "bb68a366cacff130c73c2fc3b32bd53ea92c934ae2b561443be90ef5c60e58a5"
   }
 }
