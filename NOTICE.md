@@ -833,6 +833,13 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 | `017048` 概率论 | `xhs2-exams` | third_party_exam | 也西书架 017048 单课资源「概率论 历年试卷、答案与课件压缩包(2014–2020)」（评课社区 review-21630 附件，提取 34 份 PDF）中的历年期中、期末试卷；含 2017 胡班期中、2018 冯班期中、2019 春期中、2018 秋 WC 卷、2016–2017 春期末以及数院非重复试题等。 |
 | `017162` 多元统计分析A | `xhs2-exams` | third_party_exam | USTC 评课社区《多元统计分析A（杨亚宁）》原帖（https://icourse.club/course/22474/#review-103648）附件《26多元统计分析A期末.pdf》，2026 春期末回忆版；用户回忆整理，无官方答案。 |
 | `017166` 凸优化 | `xhs2-exams` | third_party_exam | USTC 评课社区《凸优化（金百锁, 张靖南）》原帖（https://icourse.club/course/24082/#review-98834）附件《2025秋凸优化(张靖南,金百锁)期末考试试卷.pdf》，2025 秋期末考试试卷（考试日期 2026-1-17）；无官方答案，所录解答为独立推导。 |
+| `017164` 时间序列分析A | `xhs2-exams` | third_party_exam | USTC 评课社区原帖公开附件（https://icourse.club/course/26273/#review-103383 的 2026 春期末回忆版；https://icourse.club/course/12993/#review-21632 的 ts_Final.7z，含 2016 期中、2018 补考、2019-1、2019-6 四套试卷与部分官方答案）。题面按原卷逐题转写；无可靠官方答案的题目由模型独立求解并核验。 |
+| `017703` 金融衍生品 | `xhs2-homework` | third_party_textbook_and_community | USTC 评课社区 017703 原帖附件《第二章习题答案.docx》中的远期合约与外汇远期例题及书面解答；第一章答案文档仅含答案未录题。 |
+| `017703` 金融衍生品 | `xhs2-study` | third_party_notes | USTC 评课社区 017703 原帖附件 2023 版课程讲义（绪论、远期、期货、期权、互换、复习）中的例题与课后习题，答案取自讲义括号内书面答案并复算。 |
+| `019128` 化工原理 | `xhs2-exams` | third_party_exam | 评课社区原帖附件《化工原理 往年试卷（商业试卷店扫描）》单页扫描（2008—2009 学年第 2 学期《化学工程基础》考试试卷填空题，含卷面已填答案，大部分为印刷体填入，第 8 题第 2 空与第 11 题为手写） |
+| `019128` 化工原理 | `xhs2-study` | third_party_notes | 评课社区原帖附件《化工原理 复习整理》第 76、77 页打印例题（外部/内部传质阻力对催化反应速率的影响） |
+| `019167` 合成化学 | `xhs2-exams` | third_party_exam | USTC 评课社区课程 1299 匿名点评附件《合成化学 2016 秋期末考试试卷(回忆整理版)》（2 页 PDF，无机/有机/高分子三部分）；版权归原上传者/原作者，仅结构化重述题面并独立给出解析。 |
+| `019175` 分析化学I | `xhs2-exams` | third_party_exam | 来源：USTC 评课社区（icourse.club）课程 909 点评附件《分析化学真题.pdf》（学生整理，含 20-21、24-25 两套分析化学I 期末及一份年份未知期末回忆卷）；题目版权归原命题者与回忆整理者，24-25 卷所附学生解答为非官方社区解答。 |
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

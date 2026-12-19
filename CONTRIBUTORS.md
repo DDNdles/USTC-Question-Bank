@@ -88,15 +88,18 @@
 | author-014014-1 | AI 补题代理（author-014014-1） | 题目编写与录入 | 014014 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-014014-2 | AI 补题代理（author-014014-2） | 题目编写与录入 | 014014 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-014014-3 | AI 补题代理（author-014014-3） | 题目编写与录入 | 014014 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-014014-4 | AI 补题代理（author-014014-4） | 题目编写与录入 | 014014 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-014127-1 | AI 补题代理（author-014127-1） | 题目编写与录入 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-014127-2 | AI 补题代理（author-014127-2） | 题目编写与录入 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-014127-3 | AI 补题代理（author-014127-3） | 题目编写与录入 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-014127-4 | AI 补题代理（author-014127-4） | 题目编写与录入 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-017048-1 | AI 补题代理（author-017048-1） | 题目编写与录入 | 017048 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-017048-2 | AI 补题代理（author-017048-2） | 题目编写与录入 | 017048 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-017162-1 | AI 补题代理（author-017162-1） | 题目编写与录入 | 017162 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-017162-2 | AI 补题代理（author-017162-2） | 题目编写与录入 | 017162 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-017164-1 | AI 补题代理（author-017164-1） | 题目编写与录入 | 017164 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-017164-2 | AI 补题代理（author-017164-2） | 题目编写与录入 | 017164 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-017164-3 | AI 补题代理（author-017164-3） | 题目编写与录入 | 017164 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-017166-1 | AI 补题代理（author-017166-1） | 题目编写与录入 | 017166 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-017166-2 | AI 补题代理（author-017166-2） | 题目编写与录入 | 017166 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-017166-3 | AI 补题代理（author-017166-3） | 题目编写与录入 | 017166 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
@@ -104,20 +107,29 @@
 | author-017703-2 | AI 补题代理（author-017703-2） | 题目编写与录入 | 017703 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-017703-3 | AI 补题代理（author-017703-3） | 题目编写与录入 | 017703 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-019060-1 | AI 补题代理（author-019060-1） | 题目编写与录入 | 019060 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-019060-2 | AI 补题代理（author-019060-2） | 题目编写与录入 | 019060 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-019060-3 | AI 补题代理（author-019060-3） | 题目编写与录入 | 019060 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-019128-1 | AI 补题代理（author-019128-1） | 题目编写与录入 | 019128 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-019128-2 | AI 补题代理（author-019128-2） | 题目编写与录入 | 019128 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-019167-1 | AI 补题代理（author-019167-1） | 题目编写与录入 | 019167 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-019167-2 | AI 补题代理（author-019167-2） | 题目编写与录入 | 019167 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-019172-1 | AI 补题代理（author-019172-1） | 题目编写与录入 | 019172 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-019172-2 | AI 补题代理（author-019172-2） | 题目编写与录入 | 019172 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-019172-3 | AI 补题代理（author-019172-3） | 题目编写与录入 | 019172 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-019175-1 | AI 补题代理（author-019175-1） | 题目编写与录入 | 019175 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-019175-2 | AI 补题代理（author-019175-2） | 题目编写与录入 | 019175 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-019175-3 | AI 补题代理（author-019175-3） | 题目编写与录入 | 019175 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-022056-1 | AI 补题代理（author-022056-1） | 题目编写与录入 | 022056 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-022095-1 | AI 补题代理（author-022095-1） | 题目编写与录入 | 022095 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-022095-2 | AI 补题代理（author-022095-2） | 题目编写与录入 | 022095 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-023317-1 | AI 补题代理（author-023317-1） | 题目编写与录入 | 023317 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-023317-2 | AI 补题代理（author-023317-2） | 题目编写与录入 | 023317 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-023317-3 | AI 补题代理（author-023317-3） | 题目编写与录入 | 023317 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-033001-1 | AI 补题代理（author-033001-1） | 题目编写与录入 | 033001 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-033002-1 | AI 补题代理（author-033002-1） | 题目编写与录入 | 033002 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-033002-2 | AI 补题代理（author-033002-2） | 题目编写与录入 | 033002 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-203001-1 | AI 补题代理（author-203001-1） | 题目编写与录入 | 203001 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-203001-2 | AI 补题代理（author-203001-2） | 题目编写与录入 | 203001 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-210004-1 | AI 补题代理（author-210004-1） | 题目编写与录入 | 210004 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-210004-2 | AI 补题代理（author-210004-2） | 题目编写与录入 | 210004 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-210004-3 | AI 补题代理（author-210004-3） | 题目编写与录入 | 210004 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
@@ -140,6 +152,8 @@
 | author-210078-2 | AI 补题代理（author-210078-2） | 题目编写与录入 | 210078 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-210078-3 | AI 补题代理（author-210078-3） | 题目编写与录入 | 210078 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-210078-4 | AI 补题代理（author-210078-4） | 题目编写与录入 | 210078 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-210503-1 | AI 补题代理（author-210503-1） | 题目编写与录入 | 210503 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-210503-2 | AI 补题代理（author-210503-2） | 题目编写与录入 | 210503 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-210514-1 | AI 补题代理（author-210514-1） | 题目编写与录入 | 210514 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-210514-2 | AI 补题代理（author-210514-2） | 题目编写与录入 | 210514 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-210703-1 | AI 补题代理（author-210703-1） | 题目编写与录入 | 210703 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
@@ -156,9 +170,14 @@
 | author-AI1001B-1 | AI 补题代理（author-AI1001B-1） | 题目编写与录入 | AI1001B | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-AI1001B-2 | AI 补题代理（author-AI1001B-2） | 题目编写与录入 | AI1001B | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-AI1001B-3 | AI 补题代理（author-AI1001B-3） | 题目编写与录入 | AI1001B | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-AI2001A-1 | AI 补题代理（author-AI2001A-1） | 题目编写与录入 | AI2001A | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-AI2001A-2 | AI 补题代理（author-AI2001A-2） | 题目编写与录入 | AI2001A | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-AI2001B-1 | AI 补题代理（author-AI2001B-1） | 题目编写与录入 | AI2001B | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-AI2001B-2 | AI 补题代理（author-AI2001B-2） | 题目编写与录入 | AI2001B | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-AI3003-1 | AI 补题代理（author-AI3003-1） | 题目编写与录入 | AI3003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-ASTRON1501-1 | AI 补题代理（author-ASTRON1501-1） | 题目编写与录入 | ASTRON1501 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-BIO1506G-1 | AI 补题代理（author-BIO1506G-1） | 题目编写与录入 | BIO1506G | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| author-BIO2701-1 | AI 补题代理（author-BIO2701-1） | 题目编写与录入 | BIO2701 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-CS2003-1 | AI 补题代理（author-CS2003-1） | 题目编写与录入 | CS2003 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-CS2701-1 | AI 补题代理（author-CS2701-1） | 题目编写与录入 | CS2701 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | author-CS3001H-1 | AI 补题代理（author-CS3001H-1） | 题目编写与录入 | CS3001H | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
@@ -259,31 +278,53 @@
 | verifier-014014-1 | AI 补题代理（verifier-014014-1） | 独立复核 | 014014 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-014014-2 | AI 补题代理（verifier-014014-2） | 独立复核 | 014014 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-014014-3 | AI 补题代理（verifier-014014-3） | 独立复核 | 014014 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-014014-4 | AI 补题代理（verifier-014014-4） | 独立复核 | 014014 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-014127-1 | AI 补题代理（verifier-014127-1） | 独立复核 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-014127-10 | AI 补题代理（verifier-014127-10） | 独立复核 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-014127-11 | AI 补题代理（verifier-014127-11） | 独立复核 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-014127-12 | AI 补题代理（verifier-014127-12） | 独立复核 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-014127-2 | AI 补题代理（verifier-014127-2） | 独立复核 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-014127-3 | AI 补题代理（verifier-014127-3） | 独立复核 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-014127-4 | AI 补题代理（verifier-014127-4） | 独立复核 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-014127-5 | AI 补题代理（verifier-014127-5） | 独立复核 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-014127-6 | AI 补题代理（verifier-014127-6） | 独立复核 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-014127-7 | AI 补题代理（verifier-014127-7） | 独立复核 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-014127-8 | AI 补题代理（verifier-014127-8） | 独立复核 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-014127-9 | AI 补题代理（verifier-014127-9） | 独立复核 | 014127 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-017048-1 | AI 补题代理（verifier-017048-1） | 独立复核 | 017048 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-017048-2 | AI 补题代理（verifier-017048-2） | 独立复核 | 017048 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-017162-1 | AI 补题代理（verifier-017162-1） | 独立复核 | 017162 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-017162-2 | AI 补题代理（verifier-017162-2） | 独立复核 | 017162 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-017164-1 | AI 补题代理（verifier-017164-1） | 独立复核 | 017164 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-017164-2 | AI 补题代理（verifier-017164-2） | 独立复核 | 017164 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-017164-3 | AI 补题代理（verifier-017164-3） | 独立复核 | 017164 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-017166-1 | AI 补题代理（verifier-017166-1） | 独立复核 | 017166 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-017166-2 | AI 补题代理（verifier-017166-2） | 独立复核 | 017166 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-017166-3 | AI 补题代理（verifier-017166-3） | 独立复核 | 017166 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-017703-1 | AI 补题代理（verifier-017703-1） | 独立复核 | 017703 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-017703-2 | AI 补题代理（verifier-017703-2） | 独立复核 | 017703 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-017703-3 | AI 补题代理（verifier-017703-3） | 独立复核 | 017703 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-019060-1 | AI 补题代理（verifier-019060-1） | 独立复核 | 019060 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-019060-2 | AI 补题代理（verifier-019060-2） | 独立复核 | 019060 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-019128-1 | AI 补题代理（verifier-019128-1） | 独立复核 | 019128 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-019128-2 | AI 补题代理（verifier-019128-2） | 独立复核 | 019128 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-019167-1 | AI 补题代理（verifier-019167-1） | 独立复核 | 019167 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-019167-2 | AI 补题代理（verifier-019167-2） | 独立复核 | 019167 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-019172-1 | AI 补题代理（verifier-019172-1） | 独立复核 | 019172 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-019172-2 | AI 补题代理（verifier-019172-2） | 独立复核 | 019172 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-019172-3 | AI 补题代理（verifier-019172-3） | 独立复核 | 019172 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-019175-1 | AI 补题代理（verifier-019175-1） | 独立复核 | 019175 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-019175-2 | AI 补题代理（verifier-019175-2） | 独立复核 | 019175 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-019175-3 | AI 补题代理（verifier-019175-3） | 独立复核 | 019175 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-022056-2 | AI 核查代理（verifier-022056-2） | 独立复核 | 022056 | 独立核查 subagent |
 | verifier-022056-3 | AI 核查代理（verifier-022056-3） | 独立复核 | 022056 | 独立核查 subagent |
+| verifier-022095-1 | AI 补题代理（verifier-022095-1） | 独立复核 | 022095 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-022095-2 | AI 补题代理（verifier-022095-2） | 独立复核 | 022095 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-023317-1 | AI 核查代理（verifier-023317-1） | 独立复核 | 023317 | 独立核查 subagent |
 | verifier-023317-2 | AI 核查代理（verifier-023317-2） | 独立复核 | 023317 | 独立核查 subagent |
 | verifier-033002-1 | AI 核查代理（verifier-033002-1） | 独立复核 | 033002 | 独立核查 subagent |
 | verifier-033002-2 | AI 核查代理（verifier-033002-2） | 独立复核 | 033002 | 独立核查 subagent |
+| verifier-203001-1 | AI 补题代理（verifier-203001-1） | 独立复核 | 203001 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-210004-1 | AI 核查代理（verifier-210004-1） | 独立复核 | 210004 | 独立核查 subagent |
 | verifier-210004-2 | AI 核查代理（verifier-210004-2） | 独立复核 | 210004 | 独立核查 subagent |
 | verifier-210008-1 | AI 核查代理（verifier-210008-1） | 独立复核 | 210008 | 独立核查 subagent |
@@ -300,6 +341,7 @@
 | verifier-210078-1 | AI 核查代理（verifier-210078-1） | 独立复核 | 210078 | 独立核查 subagent |
 | verifier-210078-2 | AI 核查代理（verifier-210078-2） | 独立复核 | 210078 | 独立核查 subagent |
 | verifier-210078-3 | AI 核查代理（verifier-210078-3） | 独立复核 | 210078 | 独立核查 subagent |
+| verifier-210503-1 | AI 补题代理（verifier-210503-1） | 独立复核 | 210503 | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-210514-1 | AI 核查代理（verifier-210514-1） | 独立复核 | 210514 | 独立核查 subagent |
 | verifier-210514-2 | AI 核查代理（verifier-210514-2） | 独立复核 | 210514 | 独立核查 subagent |
 | verifier-210708-1 | AI 核查代理（verifier-210708-1） | 独立复核 | 210708 | 独立核查 subagent |
@@ -313,6 +355,8 @@
 | verifier-AI1001B-1 | AI 核查代理（verifier-AI1001B-1） | 独立复核 | AI1001B | 独立核查 subagent |
 | verifier-AI1001B-2 | AI 核查代理（verifier-AI1001B-2） | 独立复核 | AI1001B | 独立核查 subagent |
 | verifier-AI1001B-3 | AI 核查代理（verifier-AI1001B-3） | 独立复核 | AI1001B | 独立核查 subagent |
+| verifier-AI2001A-1 | AI 补题代理（verifier-AI2001A-1） | 独立复核 | AI2001A | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
+| verifier-AI2001A-2 | AI 补题代理（verifier-AI2001A-2） | 独立复核 | AI2001A | 由主对话调度的 subagent；来源与授权记录见 NOTICE.md |
 | verifier-AI2001B-1 | AI 核查代理（verifier-AI2001B-1） | 独立复核 | AI2001B | 独立核查 subagent |
 | verifier-AI2001B-2 | AI 核查代理（verifier-AI2001B-2） | 独立复核 | AI2001B | 独立核查 subagent |
 | verifier-CS2003-1 | AI 核查代理（verifier-CS2003-1） | 独立复核 | CS2003 | 独立核查 subagent |

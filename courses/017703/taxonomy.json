@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "course_code": "017703",
+  "nodes": [
+    {
+      "id": "c017703.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "金融衍生品概述",
+      "chapter_ref": "绪论"
+    },
+    {
+      "id": "c017703.forward",
+      "parent_id": null,
+      "level": 1,
+      "name": "远期合约定价与套利",
+      "chapter_ref": "第二章 远期"
+    },
+    {
+      "id": "c017703.forward_rate",
+      "parent_id": null,
+      "level": 1,
+      "name": "远期利率与远期利率协议",
+      "chapter_ref": "第二章 远期"
+    },
+    {
+      "id": "c017703.futures",
+      "parent_id": null,
+      "level": 1,
+      "name": "期货合约、保证金与期货定价",
+      "chapter_ref": "第三章 期货"
+    },
+    {
+      "id": "c017703.hedge",
+      "parent_id": null,
+      "level": 1,
+      "name": "套期保值与期货套利",
+      "chapter_ref": "第三章 期货"
+    },
+    {
+      "id": "c017703.option_basics",
+      "parent_id": null,
+      "level": 1,
+      "name": "期权价格特性、上下限与平价关系",
+      "chapter_ref": "第四章 期权"
+    },
+    {
+      "id": "c017703.option_strategy",
+      "parent_id": null,
+      "level": 1,
+      "name": "期权组合策略",
+      "chapter_ref": "第四章 期权"
+    },
+    {
+      "id": "c017703.binomial",
+      "parent_id": null,
+      "level": 1,
+      "name": "二叉树期权定价",
+      "chapter_ref": "第四章 期权"
+    },
+    {
+      "id": "c017703.swap",
+      "parent_id": null,
+      "level": 1,
+      "name": "利率互换估值",
+      "chapter_ref": "第五章 互换"
+    },
+    {
+      "id": "c017703.bond",
+      "parent_id": null,
+      "level": 1,
+      "name": "债券定价与久期",
+      "chapter_ref": "绪论"
+    },
+    {
+      "id": "c017703.noarb",
+      "parent_id": null,
+      "level": 1,
+      "name": "无套利定价原理",
+      "chapter_ref": "绪论"
+    }
+  ]
+}

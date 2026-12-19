@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 209,
-    "questions": 37772,
+    "courses": 214,
+    "questions": 38006,
     "quarantined": 2859,
     "by_origin": {
-      "official": 12149,
-      "community": 5090,
-      "ai": 20533
+      "official": 12176,
+      "community": 5181,
+      "ai": 20649
     }
   },
   "courses": [
@@ -6204,6 +6204,145 @@
         "questions": "698a54d4f7a8245008992c6d9375602c1074f88af240fc79efc3dc81dd2bebac",
         "taxonomy": "4fa95147f5a07643b4f668d368479eb65a8c09cbfe290a826206fc329a06d56a",
         "meta": "20b4a59afdee0765422bb4474affb03bc1b30a492c4cb0dfde631f7a8b5a4857"
+      }
+    },
+    {
+      "code": "017164",
+      "name": "时间序列分析A",
+      "name_en": "Time Series Analysis A",
+      "department": "统计与金融系",
+      "category": "professional",
+      "total": 70,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 27,
+        "community": 0,
+        "ai": 43
+      },
+      "exam_years": [
+        2016,
+        2018,
+        2019,
+        2026
+      ],
+      "paths": {
+        "questions": "courses/017164/questions.jsonl",
+        "taxonomy": "courses/017164/taxonomy.json",
+        "meta": "courses/017164/meta.json"
+      },
+      "sha256": {
+        "questions": "06f3ab51e0ad585c288591617b3de9c76f2b13f491b437c44cc1416b4a82c828",
+        "taxonomy": "103547dacafe7a69783cc75db4aa6f084649903a5567ba5e2d13a4f6124f84ad",
+        "meta": "b782f5e6b8f00db254f96afbe6b3245fb2e264d1feb3144e818b4cc700c9c03b"
+      }
+    },
+    {
+      "code": "017703",
+      "name": "金融衍生品",
+      "name_en": "金融衍生品",
+      "department": "统计与金融系",
+      "category": "professional",
+      "total": 66,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 60,
+        "ai": 6
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/017703/questions.jsonl",
+        "taxonomy": "courses/017703/taxonomy.json",
+        "meta": "courses/017703/meta.json"
+      },
+      "sha256": {
+        "questions": "e34a38c16559e1fa2b570c1f4459955a2d60d287107b37f7f40c41e1c24dcea8",
+        "taxonomy": "0efcb7b938c8d14766823249672148439611253bf3796db5c5094dc22e304092",
+        "meta": "dfc5bb17a4bc54d278d19dfc5c05e220191aa3d5f561a508b33d811093882c3f"
+      }
+    },
+    {
+      "code": "019128",
+      "name": "化工原理",
+      "name_en": "Principles of Chemical Engineering",
+      "department": "应用化学系",
+      "category": "professional",
+      "total": 10,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 10,
+        "ai": 0
+      },
+      "exam_years": [
+        2009
+      ],
+      "paths": {
+        "questions": "courses/019128/questions.jsonl",
+        "taxonomy": "courses/019128/taxonomy.json",
+        "meta": "courses/019128/meta.json"
+      },
+      "sha256": {
+        "questions": "6033f35d507e7de57f2dc98fd75f474a7070887ab08d4cbd736031fade3a790a",
+        "taxonomy": "aa513a3cb49a8129dcca76d2e2c4b719a30997fd86ac5ec61f395a3f80d986d9",
+        "meta": "ea4434f72fdacf7123b192d9fc279954e7defe2c7e8dc33375cf9c08818cb14f"
+      }
+    },
+    {
+      "code": "019167",
+      "name": "合成化学",
+      "name_en": "Synthetic Chemistry",
+      "department": "化学系",
+      "category": "professional",
+      "total": 15,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 15
+      },
+      "exam_years": [
+        2016
+      ],
+      "paths": {
+        "questions": "courses/019167/questions.jsonl",
+        "taxonomy": "courses/019167/taxonomy.json",
+        "meta": "courses/019167/meta.json"
+      },
+      "sha256": {
+        "questions": "3343e2abff27a7f1f8a9fb3d223fe01f662ff116d3e789964f37100dbdca5c05",
+        "taxonomy": "da2c3c1873fd1e47a2700d7f8a8b65f0e4c12ab7b0e65b5c8689dd0b95967c70",
+        "meta": "3595e316e6fab865bdab4f10911b6ce09ab5933cbb6b8b0185f61045a8d480b4"
+      }
+    },
+    {
+      "code": "019175",
+      "name": "分析化学I",
+      "name_en": "Analytical Chemistry I",
+      "department": "化学与材料科学学院",
+      "category": "professional",
+      "total": 73,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 21,
+        "ai": 52
+      },
+      "exam_years": [
+        2021,
+        2025
+      ],
+      "paths": {
+        "questions": "courses/019175/questions.jsonl",
+        "taxonomy": "courses/019175/taxonomy.json",
+        "meta": "courses/019175/meta.json"
+      },
+      "sha256": {
+        "questions": "f1e0bccee9042e677fe5db21b79c3d2a2e75c2f41e077ecf089724312d1bd98b",
+        "taxonomy": "823a7530c0ad61c1c91fde3773b29e9ebeb70e408c046e12f134b9e4a44b1e41",
+        "meta": "20f8e3c1528572c7cbb4b417c7fff3783e9c85d59c4e53740d997ad7e6a10a71"
       }
     }
   ]
