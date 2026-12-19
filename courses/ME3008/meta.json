@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "ME3008",
+  "name": "机械设计基础II",
+  "name_en": "Mechanical Design Basis II",
+  "department": "精密机械与精密仪器系",
+  "category": "professional",
+  "description": "中国科学技术大学精密机械与精密仪器系专业核心课《机械设计基础II》（ME3008，李为民授课），内容涵盖平面机构自由度与运动分析、平面连杆机构、凸轮机构、齿轮机构与轮系、带传动与链传动、轴系零部件及互换性与齿轮精度等。本题库收录 USTC 评课社区原帖附件《精密机械设计1笔记.pdf》（68 页手写课堂笔记，2023 秋）第 49 页「证明」中的 2 道完整证明题；笔记其余部分为知识讲解与例题，未作为题目录入。",
+  "stats": {
+    "total": 2,
+    "quarantined": 0,
+    "taxonomy_nodes": 3,
+    "by_origin": {
+      "official": 0,
+      "community": 2,
+      "ai": 0
+    },
+    "by_type": {
+      "proof": 2
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 2,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区课程页 https://icourse.club/course/23694/#review-85066 原帖附件《精密机械设计1笔记.pdf》（68 页手写课堂笔记，2023 秋，非出版教材），取第 49 页「证明」第 1、2 题；题面与手写解答对照页面渲染图转写，解答由模型独立整理核验。"
+    }
+  ],
+  "known_notes": [
+    "扫描图直读，已自查，待人工复查（xhs2-study 资源《精密机械设计(机械设计基础II)课堂笔记》第 49 页「证明」1–2 题；手写扫描笔记，已逐页渲染图核对题面与解答，无配图依赖）。",
+    "课程名片依据中科大官方课程目录 API：ME3008 机械设计基础II（Mechanical Design Basis II），精密机械与精密仪器系，2026 年秋学期仍开课。",
+    "该笔记含个人水印，未收录任何原始页面或扫描图，仅录入文字题面与解答。"
+  ],
+  "files": {
+    "questions": "courses/ME3008/questions.jsonl",
+    "taxonomy": "courses/ME3008/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "df786177f68d7ad879bb083c6e9783a1d5f6037f1ab3ab6c30b505aa94f731f2",
+    "taxonomy": "231abb461fe073daad442db672c61d684b973ac83368fcbca9658884818f92c5"
+  }
+}

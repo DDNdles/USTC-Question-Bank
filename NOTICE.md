@@ -901,6 +901,9 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 | `FL1010` 英语读写进阶I | `xhs2-study` | third_party_textbook | USTC 评课社区原帖 https://icourse.club/course/19213/#review-75731 附件 relative clause.pdf 与 infinitives.pdf（扫描教材《英语语法新思维中级教程——通悟语法》Chapter 2 定语从句、Chapter 4 不定式）中的综合训练一、选择最佳答案填空，共 104 题；版权归原作者与出版方，仅结构化录题并署名。 |
 | `GEOP3008` 磁流体力学 | `xhs2-study` | third_party_notes | 评课社区 GEOP3008 原帖附件《磁流体力学英文讲义（MHD 2023S）》（汪毓明，2023 春，222 页）中 6 道完整可独立作答的行内思考题；版权归原作者，见 NOTICE.md。 |
 | `HS1504` 科技考古概论 | `xhs2-study` | third_party_community | USTC 评课社区课程 20896（HS1504 科技考古概论）2024 秋点评所附学生整理附件《科技考古0.docx》的“附：题”部分（2024 秋期末回忆版试题：名词解释 8 选 5、简答 5 选 3、论述 3 选 1），收录其中题面完整的 15 道题目；原附件未附答案，答案为模型独立撰写。 |
+| `CS2502B` 数据结构B | `xhs2-study` | third_party_textbook | 教师课程网站 http://staff.ustc.edu.cn/~ypb/ 公开的《数据结构》习题集 hw_ds_v2.pdf 与数据结构B分章习题 n_hwchap2~9.pdf；页面未声明再分发许可，仅作结构化转录与独立解析。 |
+| `GEOP4010` 空间环境与航天工程 | `xhs2-study` | third_party_exam | USTC 评课社区课程 22019 原帖 review-63420（2022 秋）的 2022 秋季学期期末回忆版考题 7 题（第 1、4、5、6、7、8、9 题，answer.origin=ai）与共享课件中的思考题 3 题（CIR 周期性、SEP 经度分布、极光观测建议；极光题答案要点取自课件，answer.origin=community，其余 ai）；回忆版考题与课件版权归原作者/评课社区用户，见 NOTICE.md。 |
+| `ME3008` 机械设计基础II | `xhs2-study` | third_party_notes | USTC 评课社区课程页 https://icourse.club/course/23694/#review-85066 原帖附件《精密机械设计1笔记.pdf》（68 页手写课堂笔记，2023 秋，非出版教材），取第 49 页「证明」第 1、2 题；题面与手写解答对照页面渲染图转写，解答由模型独立整理核验。 |
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

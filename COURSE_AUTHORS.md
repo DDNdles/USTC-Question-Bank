@@ -4,6 +4,15 @@
 
 | 课号 | 课程名 | 状态 | 新增题数 | 编写/录入贡献者 | 独立复核贡献者 | 来源批次 | 备注 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| CS2502B | 数据结构B | verified | 68 | author-CS2502B-1, author-CS2502B-2, author-CS2502B-3 | verifier-CS2502B-1, verifier-CS2502B-2, verifier-CS2502B-3, verifier-CS2502B-4 | xhs2-study | verified |
+| GEOP4010 | 空间环境与航天工程 | verified | 10 | author-GEOP4010-1, author-GEOP4010-2 | verifier-GEOP4010-1, verifier-GEOP4010-2 | xhs2-study | verified |
+| MATH3013 | 概率论进阶 | skipped | 0 | author-MATH3013-1 | — | — | 切片 [0,3) 全部 3 条资源均为课程笔记/思维导图（无试卷、作业或习题），无可独立作答题目，无题可录；未创建 fragment。 |
+| MATH3701 | 华罗庚讨论班(H) | skipped | 0 | author-MATH3701-1 | — | — | 唯一资源为 icourse-club 登录附件《On some objects of complex dynamics.pdf》（12 页 Beamer 讨论班报告），已通过已登录 Edge 后台会话下载核读；全文为定理综述与证明框架，无习题/试题，课程无可录题目。 |
+| ME1501 | 机器人设计与制作 | skipped | 0 | author-ME1501-1 | — | — | 切片[0,2)全部2条projects资源为RoboGame参赛项目代码仓库与比赛规则/计划书文档，无独立可作答题目，整课无题跳过。 |
+| ME2012 | 工程计算方法 | skipped | 0 | author-ME2012-1 | — | — | 资源0（icourse-club review-95165 附件 工程计算方法复习.pdf，8页手写公式提纲）：经已登录 Edge 会话确认附件 URL 并直接 HTTP 下载（大小 9547848 字节、SHA-256 与书架快照一致），8 页均为矢量手写笔迹（无文字层，已逐页渲染看图）：SOR 迭代、幂法/反幂法、Lagrange/牛顿/等距/埃尔米特/三次样条插值、最小二乘正规方程、牛顿-柯特斯/复化求积/Romberg/高斯求积/数值微分、欧拉法/梯形法/预估校正/RK4/线性多步法；无任何独立题面或可作答题目，故课程无题，按 skipped 结课。 |
+| ME2013 | 统计热力学 | skipped | 0 | author-ME2013-1 | — | — | 资源 0（评课社区 ME2013 手写复习笔记 8 页）已核对：全为公式考点总结，无完整题目；课程无其他资源，按 skipped 结案。 |
+| ME3008 | 机械设计基础II | verified | 2 | author-ME3008-1 | verifier-ME3008-1 | xhs2-study | verified |
+| MED1502 | 人体结构、功能与疾病 | skipped | 0 | author-MED1502-1 | — | — | 资源0（chembio-MED1502-notes，评课社区课程页 21356，MED150201）7个附件已全部经公开HTTP下载并抽取阅读：5个docx笔记/考纲/重点清单 + 1个4页PDF知识点汇总 + 1张课程宣传截图，均为知识点整理或课程信息，无任何完整可作答题目，故整课 skipped。主附件 重点.docx sha256=3e3bd060b8245612bb7555b8f4167cfbe9f25214327da64ad6c1a676a719ee3f（与书架附件快照一致），其余文件哈希见 reporting/MED1502-author-MED1502-1.md。 |
 | FL1010 | 英语读写进阶I | verified | 104 | author-FL1010-1, author-FL1010-2, author-FL1010-3 | verifier-FL1010-1, verifier-FL1010-2, verifier-FL1010-3, verifier-FL1010-4, verifier-FL1010-5, verifier-FL1010-6 | xhs2-study | verified |
 | GEOP3008 | 磁流体力学 | verified | 6 | author-GEOP3008-1 | verifier-GEOP3008-1 | xhs2-study | verified |
 | HS1504 | 科技考古概论 | verified | 15 | author-HS1504-1 | verifier-HS1504-1 | xhs2-study | verified |

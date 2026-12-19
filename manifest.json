@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 267,
-    "questions": 39941,
+    "courses": 270,
+    "questions": 40021,
     "quarantined": 2859,
     "by_origin": {
       "official": 12227,
-      "community": 6405,
-      "ai": 21309
+      "community": 6408,
+      "ai": 21386
     }
   },
   "courses": [
@@ -7749,6 +7749,85 @@
         "questions": "aa70d6ee008c384e271365fdd3547747f7dd57eab70ba6f4b632b5bcc10f6970",
         "taxonomy": "5477c9c3bc148910c91c8148fbf06f447686ba95d3e9e49042d94a50f7a91ea2",
         "meta": "e19f5270a51903143e4079d4f41ccd42d9599e5b4b13db93d28a569c647e3e7b"
+      }
+    },
+    {
+      "code": "CS2502B",
+      "name": "数据结构B",
+      "name_en": "Data Structure B",
+      "department": "信息科学技术学院",
+      "category": "professional",
+      "total": 68,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 68
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/CS2502B/questions.jsonl",
+        "taxonomy": "courses/CS2502B/taxonomy.json",
+        "meta": "courses/CS2502B/meta.json"
+      },
+      "sha256": {
+        "questions": "2e92e8f7904d3699c2062016c6186928ed81e3de3571ec25444a94119c543333",
+        "taxonomy": "4f7a47e606c1e05aec993a8228126080cb04488c4801a695a4e138b79cea58ad",
+        "meta": "9cdf05514c95c76e8d1b2729a91b52394cfb9eddc3a35923b74f7cddbdc6fd50"
+      }
+    },
+    {
+      "code": "GEOP4010",
+      "name": "空间环境与航天工程",
+      "name_en": "Space Weather and Its Application on Aerospace",
+      "department": "地球和空间科学学院",
+      "category": "professional",
+      "total": 10,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 1,
+        "ai": 9
+      },
+      "exam_years": [
+        2022
+      ],
+      "paths": {
+        "questions": "courses/GEOP4010/questions.jsonl",
+        "taxonomy": "courses/GEOP4010/taxonomy.json",
+        "meta": "courses/GEOP4010/meta.json"
+      },
+      "sha256": {
+        "questions": "c4a0245229d728e2999663f20988f8dd5c79404913d267567a525d361e00dc85",
+        "taxonomy": "a52871345c220e9d0fcbae4a61b6e251436d01064637afa773cb5c8875964bc7",
+        "meta": "e548a1e034635f8bd63b931b0eb0e90bdaf41fa1f6d51618a112426927f98b01"
+      }
+    },
+    {
+      "code": "ME3008",
+      "name": "机械设计基础II",
+      "name_en": "Mechanical Design Basis II",
+      "department": "精密机械与精密仪器系",
+      "category": "professional",
+      "total": 2,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 2,
+        "ai": 0
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/ME3008/questions.jsonl",
+        "taxonomy": "courses/ME3008/taxonomy.json",
+        "meta": "courses/ME3008/meta.json"
+      },
+      "sha256": {
+        "questions": "df786177f68d7ad879bb083c6e9783a1d5f6037f1ab3ab6c30b505aa94f731f2",
+        "taxonomy": "231abb461fe073daad442db672c61d684b973ac83368fcbca9658884818f92c5",
+        "meta": "c7a057850757f5928318e5a4f6f3f53d5194fa90f4741d6050c755b006f52a3e"
       }
     }
   ]

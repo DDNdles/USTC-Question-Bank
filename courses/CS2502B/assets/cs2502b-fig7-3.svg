@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="310" viewBox="0 0 520 310">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#222"/>
+</marker>
+</defs>
+<style>
+.n{fill:#fff;stroke:#222;stroke-width:1.6}
+.e{stroke:#222;stroke-width:1.6;fill:none}
+.t{font:15px sans-serif;text-anchor:middle;dominant-baseline:central;fill:#111}
+.w{font:13px sans-serif;text-anchor:middle;fill:#111}
+.cap{font:13px sans-serif;text-anchor:middle;fill:#555}
+</style>
+<g class="e" marker-end="url(#arr)">
+<line x1="360" y1="60" x2="70" y2="60"/>
+<path d="M420,150 C470,70 430,50 360,60"/>
+<line x1="360" y1="60" x2="420" y2="150"/>
+<line x1="360" y1="60" x2="330" y2="250"/>
+<line x1="330" y1="250" x2="420" y2="150"/>
+<line x1="330" y1="250" x2="90" y2="250"/>
+<line x1="90" y1="250" x2="70" y2="60"/>
+<line x1="70" y1="60" x2="210" y2="140"/>
+<line x1="90" y1="250" x2="210" y2="140"/>
+<path d="M90,250 C10,120 170,15 360,60"/>
+</g>
+<g class="n t">
+<circle cx="70" cy="60" r="16"/><text x="70" y="60">e</text>
+<circle cx="360" cy="60" r="16"/><text x="360" y="60">b</text>
+<circle cx="210" cy="140" r="16"/><text x="210" y="140">d</text>
+<circle cx="420" cy="150" r="16"/><text x="420" y="150">a</text>
+<circle cx="90" cy="250" r="16"/><text x="90" y="250">f</text>
+<circle cx="330" cy="250" r="16"/><text x="330" y="250">c</text>
+</g>
+<g class="w">
+<text x="215" y="45">10</text>
+<text x="465" y="75">20</text>
+<text x="405" y="105">2</text>
+<text x="360" y="155">4</text>
+<text x="390" y="185">15</text>
+<text x="210" y="265">10</text>
+<text x="50" y="160">10</text>
+<text x="130" y="90">15</text>
+<text x="165" y="210">4</text>
+<text x="170" y="32">30</text>
+</g>
+<text class="cap" x="260" y="296">图题 7.3：有向带权图</text>
+</svg>

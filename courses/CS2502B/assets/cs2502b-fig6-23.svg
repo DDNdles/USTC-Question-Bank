@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="340" viewBox="0 0 360 340">
+<style>
+.n{fill:#fff;stroke:#222;stroke-width:1.6}
+.e{stroke:#222;stroke-width:1.6;fill:none}
+.t{font:15px sans-serif;text-anchor:middle;dominant-baseline:central;fill:#111}
+.cap{font:13px sans-serif;text-anchor:middle;fill:#555}
+</style>
+<g class="e">
+<line x1="170" y1="40" x2="90" y2="120"/>
+<line x1="170" y1="40" x2="260" y2="120"/>
+<line x1="90" y1="120" x2="140" y2="200"/>
+<line x1="260" y1="120" x2="200" y2="200"/>
+<line x1="200" y1="200" x2="260" y2="280"/>
+</g>
+<g class="n t">
+<circle cx="170" cy="40" r="20"/><text x="170" y="40">A</text>
+<circle cx="90" cy="120" r="20"/><text x="90" y="120">B</text>
+<circle cx="260" cy="120" r="20"/><text x="260" y="120">C</text>
+<circle cx="140" cy="200" r="20"/><text x="140" y="200">D</text>
+<circle cx="200" cy="200" r="20"/><text x="200" y="200">E</text>
+<circle cx="260" cy="280" r="20"/><text x="260" y="280">F</text>
+</g>
+<text class="cap" x="180" y="325">图题 6.23</text>
+</svg>
