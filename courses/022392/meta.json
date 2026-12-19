@@ -7,24 +7,24 @@
   "category": "professional",
   "description": "中国科学技术大学理论力学A试题、样卷与独立重建练习。完整大题集中呈现共有条件、分问和必要图示；拆分过的旧ID保留为历史入口。",
   "stats": {
-    "total": 297,
+    "total": 298,
     "quarantined": 156,
     "taxonomy_nodes": 38,
     "by_origin": {
       "official": 2,
       "community": 0,
-      "ai": 295
+      "ai": 296
     },
     "by_type": {
       "blank": 4,
       "multi": 8,
       "proof": 21,
       "single": 18,
-      "solve": 246
+      "solve": 247
     },
     "by_difficulty": {
       "1": 3,
-      "2": 28,
+      "2": 29,
       "3": 94,
       "4": 117,
       "5": 55
@@ -48,19 +48,26 @@
       "count": 297,
       "rights": "third_party_exam",
       "description": "理论力学A历年试题、样卷、回忆整理与注明边界的重建练习。"
+    },
+    {
+      "id": "tma_2025f_final_feng_recall",
+      "count": 1,
+      "rights": "third_party_exam",
+      "description": "2025 秋冯畅班理论力学A公开期末回忆稿：独立补原 II(2) 两个振子量的泊松括号；其他位置及字面修复分别见覆盖账。"
     }
   ],
   "known_notes": [
     "来源层级逐条记载。公开学生回忆卷、改编整理件、样卷与命题原稿不可混称；原卷缺失的题注明材料边界，独立推导不标作官方答案。",
     "重复录入或只含依附分问的旧ID保留为隔离入口，指向可独立作答的完整题。与原卷逐项对照，另补回2023卷4道整题，不把历史入口算作独立习题。",
-    "2025期中冲量题未给方向且该条件决定结论，故仍隔离；保留有条件的计算。少数缺图题只在明确声明重建所用几何条件后供独立练习。"
+    "2025期中冲量题未给方向且该条件决定结论，故仍隔离；保留有条件的计算。少数缺图题只在明确声明重建所用几何条件后供独立练习。",
+    "冯畅班 022392.02 的 2025 秋期末回忆稿标 2026 年 1 月，未印确日；II 的具体形式按整理稿，III 的字面缺陷与标准公共题版本分开。"
   ],
   "files": {
     "questions": "courses/022392/questions.jsonl",
     "taxonomy": "courses/022392/taxonomy.json"
   },
   "sha256": {
-    "questions": "80eb1e4993369936e0594603c71ebd99d934cf08848c925321805fb76dd3c71c",
+    "questions": "3ddd1c3444579026c597b52fd54517b8d86c29b95344597611258baa4ce983ef",
     "taxonomy": "1a835ed4247da7ee3e20d229d4a8435023bfd362c8a48633bac83705fbdccf10"
   }
 }
