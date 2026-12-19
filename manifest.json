@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 149,
-    "questions": 35567,
+    "courses": 150,
+    "questions": 35571,
     "quarantined": 1779,
     "by_origin": {
       "official": 14156,
       "community": 3827,
-      "ai": 17584
+      "ai": 17588
     }
   },
   "courses": [
@@ -4605,6 +4605,33 @@
         "questions": "97a1857c1c30bf57aeeab52e00c777c2c1625381165f2688099b2e1908ab1ec0",
         "taxonomy": "bdb139a34929069383dd2f165c5c533a259a925e71e64becaa5a10cd71cd1bb0",
         "meta": "b67fabc2558b9382c031ee43567a6f795a7b37737ed8a6b09212de83f03d060c"
+      }
+    },
+    {
+      "code": "MATH5006P",
+      "name": "图论",
+      "name_en": "Graph Theory",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 4,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 4
+      },
+      "exam_years": [
+        2023
+      ],
+      "paths": {
+        "questions": "courses/MATH5006P/questions.jsonl",
+        "taxonomy": "courses/MATH5006P/taxonomy.json",
+        "meta": "courses/MATH5006P/meta.json"
+      },
+      "sha256": {
+        "questions": "559b3a2f95a3516aa7e892aaf3a38f63ae249abd71fb96e511ccf511967d66bc",
+        "taxonomy": "483b8dff6cfbd418bc7e5b7b53a31eb49b031434608646073f1d51755a3b53a6",
+        "meta": "7b90ca04d5c413cd8e87d6bae77f672b82b6040b0d6cbce13e164a15b47058f3"
       }
     }
   ]

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "MATH5006P",
+  "name": "图论",
+  "name_en": "Graph Theory",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "数学科学学院研究生课程《图论》（MATH5006P）。本批按陈峻（Tuan Tran）2023 秋期末的一份公开排版回忆卷逐题核对，独立重述并解答、对已有证明作跨课专用；不与计院 011040 图论合并。",
+  "stats": {
+    "total": 4,
+    "quarantined": 0,
+    "taxonomy_nodes": 14,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 4
+    },
+    "by_type": {
+      "proof": 4
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 3,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "graph_2023f_final_tran",
+      "count": 4,
+      "rights": "third_party_exam",
+      "description": "陈峻 2023 秋图论期末公开排版回忆卷，教师课程页确认考试日 2024-01-10。全 6 原号、9 题位、10 细目标；4 条独立题解，另在覆盖账详列既有证明专项。"
+    }
+  ],
+  "known_notes": [
+    "也西原条目放在 011040 下；教师同班信息与研究生院培养方案确认使用 MATH5006P，和计院 011040 是不同课程。",
+    "源为学生排版回忆卷，不认证为学校原卷；考试日期与材料编排日期不同。旧解链接保留 011040 或其他原课号，不重复加入新课。"
+  ],
+  "files": {
+    "questions": "courses/MATH5006P/questions.jsonl",
+    "taxonomy": "courses/MATH5006P/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "559b3a2f95a3516aa7e892aaf3a38f63ae249abd71fb96e511ccf511967d66bc",
+    "taxonomy": "483b8dff6cfbd418bc7e5b7b53a31eb49b031434608646073f1d51755a3b53a6"
+  }
+}

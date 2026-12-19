@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "course_code": "MATH5006P",
+  "nodes": [
+    {
+      "id": "gt.basic",
+      "parent_id": null,
+      "level": 1,
+      "name": "图的基本概念",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.basic.degree",
+      "parent_id": "gt.basic",
+      "level": 2,
+      "name": "点度与邻域",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.basic.bip",
+      "parent_id": "gt.basic",
+      "level": 2,
+      "name": "二部图",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.tree",
+      "parent_id": null,
+      "level": 1,
+      "name": "树",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.tree.span",
+      "parent_id": "gt.tree",
+      "level": 2,
+      "name": "生成树计数",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.alg",
+      "parent_id": null,
+      "level": 1,
+      "name": "图的结构与判据",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.alg.match",
+      "parent_id": "gt.alg",
+      "level": 2,
+      "name": "匹配与 Hall 条件",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.coloring",
+      "parent_id": null,
+      "level": 1,
+      "name": "图染色",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.coloring.complement",
+      "parent_id": "gt.coloring",
+      "level": 2,
+      "name": "补图与染色界",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.coloring.list",
+      "parent_id": "gt.coloring",
+      "level": 2,
+      "name": "列表染色",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.extremal",
+      "parent_id": null,
+      "level": 1,
+      "name": "极值图论与 Ramsey 理论",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.extremal.ramsey",
+      "parent_id": "gt.extremal",
+      "level": 2,
+      "name": "Ramsey 数",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.extremal.turan",
+      "parent_id": "gt.extremal",
+      "level": 2,
+      "name": "二部极值数",
+      "chapter_ref": null
+    },
+    {
+      "id": "gt.extremal.incidence",
+      "parent_id": "gt.extremal",
+      "level": 2,
+      "name": "关联计数与交集界",
+      "chapter_ref": null
+    }
+  ]
+}
