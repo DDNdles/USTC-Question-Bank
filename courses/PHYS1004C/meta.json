@@ -5,20 +5,20 @@
   "name_en": "Electromagnetism (C)",
   "department": "物理学院",
   "category": "common",
-  "description": "中国科学技术大学《电磁学C》（课号 PHYS1004C）结构化题库，收录 2017–2025 学年期中、期末与公共题共 11 卷 151 题，覆盖 32 个二级知识点，其中 42 题附原卷/评分细则（origin=official）、40 题来自公开学生整理含解本（origin=community）、69 题由模型独立求解，并附 98 题次（39 幅去重）灰度 WebP 配图。",
+  "description": "2017–2025 学年电磁学C期中、期末及公共题：区分试卷分问与独立题，分开记录公共卷、学生改题、回忆转录和独立解析。",
   "stats": {
     "total": 129,
-    "quarantined": 1,
+    "quarantined": 68,
     "taxonomy_nodes": 46,
     "by_origin": {
-      "official": 18,
-      "community": 33,
-      "ai": 78
+      "official": 4,
+      "community": 0,
+      "ai": 125
     },
     "by_type": {
       "blank": 2,
-      "proof": 8,
-      "solve": 119
+      "proof": 6,
+      "solve": 121
     },
     "by_difficulty": {
       "1": 2,
@@ -41,20 +41,21 @@
       "id": "emc_exams",
       "count": 129,
       "rights": "third_party_exam",
-      "description": "2017–2025 学年 11 卷电磁学(C)期中/期末真题及公共题（151 题）"
+      "description": "2017–2025 学年的公共卷、课程卷与学生回忆/整理稿；同一题的不同版本已注明，缺图题不列入可练习集。"
     }
   ],
   "known_notes": [
-    "2017/2018 春公共卷、2021 秋公共题原卷及 2023 秋期中评分细则标记为 origin=official（42 题）；feixu 公开学生整理版（2021 秋公共题另一排版、2022 秋期末及 2023 秋期末，共 40 题参考解答）标记为 origin=community；无标答卷与回忆版由模型独立求解（69 题，origin=ai）。",
-    "2021 秋期末两版公共题（7+7 题）与 2022 秋期末正式整理稿/扫描回忆版（18+18 题）均各自保留，方便对照题解差异或按卷去重；错标归档的常微分方程讲稿已剔除。",
-    "原 9 道隔离题中已对照原卷箭头标注（补充半径 R 等）恢复 8 题，仅余 2025 秋期末第 3 题因原卷注明「图略」保持 quality.quarantined=true；98 题次含图题已随题导出至 courses/PHYS1004C/assets/。"
+    "启动快照含151个原始编号。部分公共题的旧碎片在较早修订中已物理回并。当次核对后保留129条记录：61道可练、67条旧分问或重复版本导航、1道缺原始方向图隔离。",
+    "2017/2018春及2021秋公共题与已有合题记录保持兼容。2022秋两份转录按共享题干对照，原卷的静磁力自由问题与学生另编的真空时变场题分别保留，不把学生改题等同原题。",
+    "2023秋期中保存分值与评分稿转录，涉及不同物理量或距离约定时另给独立推演。2021秋期中、2022及2023秋期末依库存转录复核，不把学生解答认证为官方标准答案。",
+    "2025秋期中与期末回忆稿的公开附件目录可查，但下载需登录，依据现有文字与题图审查；期末第3题缺各子图的方向与增减信息，继续隔离，未按示例补画。"
   ],
   "files": {
     "questions": "courses/PHYS1004C/questions.jsonl",
     "taxonomy": "courses/PHYS1004C/taxonomy.json"
   },
   "sha256": {
-    "questions": "94a3790ed97095773df03f66311ca8835862b3f61017b5fe003591f10a0466cb",
+    "questions": "60db5c8d5eb3a8eb7810f103b7db98ac7c1c7dc559fb62917e5b00e93586da0e",
     "taxonomy": "fbee754f07cd08cd5f0ddfdd4c8f312dcf17ba76de258fad058114043406329b"
   }
 }

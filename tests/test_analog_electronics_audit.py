@@ -93,3 +93,26 @@ class AnalogElectronicsAudit(unittest.TestCase):
         self.assertIn("不能", self.q["q8"]["answer"]["md"])
         self.assertIn("小信号增益", self.q["q9"]["answer"]["md"])
         self.assertIn("行列式", self.q["q9"]["solution"]["md"])
+
+    def test_2019_bridge_and_loaded_feedback(self):
+        entries = {q["id"]: q for q in (json.loads(line) for line in (COURSE / "questions.jsonl").read_text(encoding="utf-8").splitlines())}
+        # Top, left, right potentials; midpoint horizontal conductance 1 S.
+        # The series +1 V source deposits opposite KCL contributions at left and right.
+        t, a, b = solve([[F(3, 2), -1, -F(1, 4)], [-1, F(7, 3), -1], [-F(1, 4), -1, F(4, 3)]], [-1, 1, -1])
+        self.assertEqual(t, -F(16, 9))
+        # Sample node loading by R9 cannot be left out in the deep-feedback approximation.
+        r1, r7, r8, r9 = 1, 2, 3, 5
+        out, sample = solve([[0, F(1, r9)], [-F(1, r7), F(1, r7)+F(1, r8)+F(1, r9)]], [-F(1, r1), 0])
+        self.assertEqual(out, -F(31, 3))
+        q = entries["210515-2018s.q8"]
+        self.assertIn("R_7/R_9", q["answer"]["md"])
+        svg = ET.fromstring((COURSE / q["stem"]["figures"][0]["path"]).read_bytes())
+        self.assertNotIn({"230", "84"}, [set([node.get("x"), node.get("y")]) for node in svg if node.text == "−"])
+
+    def test_2021_pnp_inversion_source_and_equivalent(self):
+        entries = {q["id"]: q for q in (json.loads(line) for line in (COURSE / "questions.jsonl").read_text(encoding="utf-8").splitlines())}
+        q = entries["210515-2020s.q4"]
+        self.assertIn(r"\approx-\frac", q["answer"]["md"])
+        self.assertIn("原卷第2页", q["source"]["ref"])
+        self.assertIn("T1 集电极", q["stem"]["figures"][0]["alt"])
+        self.assertEqual(len(entries["210515-2020s.q3"]["solution"]["figures"]), 1)

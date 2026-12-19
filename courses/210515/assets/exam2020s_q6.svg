@@ -86,7 +86,8 @@
   <text x="178.0" y="121" text-anchor="middle" font-size="13" font-family="serif" font-style="italic" fill="#111">R<tspan dy="3" font-size="9">5</tspan></text>
   <line x1="290" y1="132" x2="290" y2="58" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
   <!-- T2 emitter branch: tap dot at (215, 152) ABOVE R6 (167..195) -->
-  <line x1="215" y1="96" x2="215" y2="167.0" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M215 96 V125 q-13 7 0 14 V167" fill="none" stroke="#fff" stroke-width="5"/>
+  <path d="M215 96 V125 q-13 7 0 14 V167" fill="none" stroke="#111" stroke-width="1.5"/>
   <rect x="210.0" y="167.0" width="10" height="28" fill="#fff" stroke="#111" stroke-width="1.5"/>
   <line x1="215" y1="195.0" x2="215" y2="220" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
   <text x="203" y="185.0" text-anchor="end" font-size="13" font-family="serif" font-style="italic" fill="#111">R<tspan dy="3" font-size="9">6</tspan></text>
@@ -102,7 +103,7 @@
   <line x1="100" y1="100" x2="100" y2="152" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
   <line x1="100" y1="152" x2="110.0" y2="152" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
   <rect x="110.0" y="147.0" width="28" height="10" fill="#fff" stroke="#111" stroke-width="1.5"/>
-  <line x1="138.0" y1="152" x2="215" y2="152" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M138 152 H145 q5 -9 10 0 H215" fill="none" stroke="#fff" stroke-width="4.5"/><path d="M138 152 H145 q5 -9 10 0 H215" fill="none" stroke="#111" stroke-width="1.5"/>
   <text x="124.0" y="170" text-anchor="middle" font-size="13" font-family="serif" font-style="italic" fill="#111">R<tspan dy="3" font-size="9">7</tspan></text>
   <!-- Ground rail -->
   <line x1="30" y1="220" x2="315" y2="220" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>

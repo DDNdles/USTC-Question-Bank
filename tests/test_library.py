@@ -171,9 +171,10 @@ class TestQuestionBank(unittest.TestCase):
         self.assertEqual(len(q_emh.stem_figures), 1)
         self.assertEqual(len(q_emh.solution_figures), 1)
 
-        q_emc = self.bank.get("PHYS1004C-exam-2022f-f-15")
+        q_emc = self.bank.get("PHYS1004C-exam-2022f-f-13")
+        self.assertTrue(self.bank.get("PHYS1004C-exam-2022f-f-15").quarantined)
         self.assertEqual(q_emc.course_code, "PHYS1004C")
-        self.assertEqual(q_emc.answer_origin, "community")
+        self.assertEqual(q_emc.answer_origin, "ai")  # canonical answer independently checked against transcriptions
         self.assertEqual(len(q_emc.stem_figures), 1)
         self.assertEqual(len(q_emc.solution_figures), 1)
 
@@ -395,7 +396,7 @@ class TestQuestionBank(unittest.TestCase):
             ("PHYS1001B", 145, 145),
             ("PHYS1002B", 30, 30),
             ("PHYS1004H", 10, 10),
-            ("PHYS1004C", 80, 80),
+            ("PHYS1004C", 40, 40),  # duplicate subpart images have one canonical figure,
             ("PHYS1004B", 46, 44),  # grouped originals; two historical pointers retain distinct figures,
             ("PHYS1001H", 14, 14),
             ("019161", 4, 4),

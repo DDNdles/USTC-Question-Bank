@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="205" viewBox="0 0 470 205">
+<title>由A、B看入的直流与交流端口等效</title><desc>左图直流恒流汇方向从A到B。右图交流小信号等效为A到交流地B的一只动态输出电阻。</desc>
+<rect width="470" height="205" fill="white"/>
+<g fill="none" stroke="#193247" stroke-width="2.1">
+<path d="M126 54v28m0 42v28 M342 54v32m0 30v36 M126 93v20m-6-6 6 6 6-6 M342 156v11m-12 0h24m-20 6h16m-11 6h6"/>
+<circle cx="126" cy="103" r="21"/><circle cx="126" cy="50" r="4"/><circle cx="126" cy="156" r="4"/>
+<circle cx="342" cy="50" r="4"/><rect x="334" y="86" width="16" height="30"/>
+</g>
+<g font-family="sans-serif" font-size="16" fill="#193247">
+<text x="106" y="29">DC</text><text x="326" y="29">AC</text><text x="138" y="55">A</text><text x="138" y="162">B</text><text x="152" y="107">I<tspan baseline-shift="sub">CQ</tspan></text>
+<text x="354" y="55">A</text><text x="354" y="163">B</text><text x="360" y="104">r<tspan baseline-shift="sub">out</tspan></text>
+</g>
+</svg>
