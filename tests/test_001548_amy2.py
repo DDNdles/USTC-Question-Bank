@@ -166,3 +166,13 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertIn("绕数", get("15")["answer"]["md"])
         self.assertIn(r"\operatorname{Int}(C)", get("17")["stem"]["md"])
         self.assertIn("通常积分", get("17")["answer"]["md"])
+
+    def test_harmonic_coefficients_laurent_signs_and_singularity_domains(self):
+        get = lambda key: self.rows["001548-yan-" + key]["answer"]["md"]
+        self.assertIn(r"d=-b/3", get("c04-q01"))
+        for key in ("c05-q09", "c05-q15"):
+            self.assertIn("非零", get(key))
+            self.assertNotIn("或零点", get(key))
+        for center in ("a", "b"):
+            self.assertIn(r"-\sum\limits_{n=-1}^{\infty}\dfrac{(z-" + center, get("c05-q11"))
+        self.assertIn("非孤立", get("c05-q16"))
