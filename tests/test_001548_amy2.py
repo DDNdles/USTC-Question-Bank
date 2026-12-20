@@ -128,3 +128,10 @@ class ComplexBFinalSolutions(unittest.TestCase):
             ("19", r"1+k^2/\omega_n^2"),
         ]:
             self.assertIn(formula, self.rows["001548-mp2-c03-q" + suffix]["answer"]["md"])
+
+    def test_spherical_solutions_respect_radius_and_exterior_nonuniqueness(self):
+        a = self.rows["001548-mp2-c03-q27"]["answer"]["md"]
+        self.assertIn("1-1/r", a)
+        self.assertIn("不唯一", a)
+        a = self.rows["001548-mp2-c03-q28"]["answer"]["md"]
+        self.assertIn(r"\frac32(r/a)P_1", a)
