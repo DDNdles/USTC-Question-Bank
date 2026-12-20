@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="270" viewBox="0 0 640 270" role="img" aria-labelledby="title desc">
+  <title id="title">P8.11 功率级输出端取样的同相负反馈接法</title>
+  <desc id="desc">信号源经一千欧接运放同相端。功率级与八欧负载的公共输出节点，经四十九千欧回接反相端；反相端另经一千欧接地。</desc>
+  <rect width="640" height="270" fill="white"/>
+  <g fill="none" stroke="#202c3a" stroke-width="2" stroke-linejoin="round">
+    <path d="M35 78h44m46 0h84m0-29v104l90-52z"/>
+    <rect x="79" y="71" width="46" height="14"/>
+    <path d="M299 101h35m122 0h128m-42 0v95H367m-80 0H164v-65h45m-45 65v16m0 23v13m-13 0h26m-21 5h16m-12 5h8"/>
+    <rect x="334" y="77" width="122" height="48"/>
+    <rect x="287" y="189" width="80" height="14"/>
+    <rect x="157" y="212" width="14" height="23"/>
+    <path d="M584 101v29m0 50v29m-13 0h26m-21 5h16m-12 5h8"/>
+    <rect x="577" y="130" width="14" height="50"/>
+  </g>
+  <g fill="#202c3a"><circle cx="542" cy="101" r="4"/><circle cx="164" cy="196" r="4"/></g>
+  <g font-family="sans-serif" font-size="17" fill="#202c3a" text-anchor="middle">
+    <text x="31" y="67">uᵢ</text><text x="102" y="57">1 kΩ</text>
+    <text x="224" y="84">+</text><text x="224" y="136">−</text><text x="250" y="107">A</text>
+    <text x="395" y="106">Power stage</text><text x="543" y="80">uₒ</text>
+    <text x="612" y="160">8 Ω</text><text x="327" y="180">Rᶠ = 49 kΩ</text><text x="120" y="229">1 kΩ</text>
+  </g>
+</svg>

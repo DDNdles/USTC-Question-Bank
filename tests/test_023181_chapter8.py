@@ -53,3 +53,38 @@ class PowerAmplifierAudit(unittest.TestCase):
                     "hw-8.10", "hw-8.16", "hw-8.17", "hw-8.18"):
             q = self.by_id[key]
             self.assertEqual("\n\n".join(q.solution_steps), q.solution_md)
+
+    def test_quiescent_nodes_and_minimum_supply(self):
+        midpoint = 20 / 2
+        q = self.by_id["hw-8.13"]
+        for node, voltage in (("A", 0.7), ("B", midpoint-0.7),
+                              ("C", midpoint+1.4), ("D", midpoint)):
+            self.assertIn(f"U_{node}={voltage:g}", q.answer_md)
+        minimum = 2 * (3 + math.sqrt(2 * 16 * 1.5))
+        self.assertIn(f"{minimum:.4f}", q.solution_md)
+        self.assertLess((19.8 / 2 - 3)**2 / 32, 1.5)
+        self.assertGreaterEqual((19.9 / 2 - 3)**2 / 32, 1.5)
+        self.assertIn("T_5", q.solution_md)
+
+    def test_feedback_diagram_is_a_solution_and_matches_asset(self):
+        import hashlib
+        import xml.etree.ElementTree as ET
+        q = self.by_id["hw-8.11"]
+        fig, = q.solution_figures
+        self.assertNotIn(fig.path, [f.path for f in q.stem_figures])
+        data = (ROOT / "courses" / "023181" / fig.path).read_bytes()
+        self.assertEqual(hashlib.sha256(data).hexdigest(), fig.sha256)
+        root = ET.fromstring(data)
+        self.assertEqual(int(root.attrib["width"]), fig.width)
+        self.assertEqual(int(root.attrib["height"]), fig.height)
+        rf = (5 / .1 - 1) * 1  # kOhm, taking feedback from the load
+        self.assertIn(f"{rf:g}", q.answer_md)
+
+    def test_topology_and_amplifier_efficiency(self):
+        self.assertIn("输出电容 $C_5$", self.by_id["hw-8.14"].solution_md)
+        q = self.by_id["hw-8.15"]
+        efficiency = 100 * math.pi / 4 * (27 / 2) / 15
+        self.assertIn(f"{efficiency:.1f}", q.answer_md)
+        self.assertIn("双电源", q.solution_md)
+        self.assertIn("负载上端", self.by_id["hw-8.8"].answer_md)
+        self.assertIn("I_{BQ5}R_1", self.by_id["hw-8.5"].answer_md)
