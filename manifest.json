@@ -15,9 +15,9 @@
     "questions": 35406,
     "quarantined": 3348,
     "by_origin": {
-      "official": 11387,
+      "official": 11384,
       "community": 3736,
-      "ai": 20283
+      "ai": 20286
     }
   },
   "courses": [
@@ -30,9 +30,9 @@
       "total": 592,
       "quarantined": 146,
       "by_origin": {
-        "official": 182,
+        "official": 179,
         "community": 8,
-        "ai": 402
+        "ai": 405
       },
       "exam_years": [
         2003,
@@ -56,9 +56,9 @@
         "meta": "courses/001548/meta.json"
       },
       "sha256": {
-        "questions": "44d19cce6dd9be0151e1e591cb632e55e732dd2d8086fa69b92cf07ba06efdfb",
+        "questions": "692ec20951f0d75244e823dd55c85c24a689c1ca4a5fb4a8d7ef6e4bd57178d0",
         "taxonomy": "3ad9d35e865c3c994901b9c4a25ad066f68a968c7924cbbd456bcdb7f07e6fcf",
-        "meta": "714f9526d48aca52ebe0835063a430ba6cec5e4cedf162330663751b69c94aed"
+        "meta": "5cdc09b6d0fc8c8700d48245fa8a0ba10681ccae76b12527bcd2a615ad105f43"
       }
     },
     {
@@ -3544,9 +3544,9 @@
         "meta": "courses/EE2006A/meta.json"
       },
       "sha256": {
-        "questions": "7e264d6cef373dc27acefb37f971a11adb6082887efd1c64a703d3a06435dd12",
+        "questions": "271f7bf970334bf9360eb205a158de041531b6c38840645a3214a886bd0cfacf",
         "taxonomy": "5d588bb8b10c61946d465b5aca8f5399e777a0548d98e599302c6d477c765ebb",
-        "meta": "547a098a6b79aaa2f44b23745ca7a245948a370bfb9082ee5d06c7e674a902c7"
+        "meta": "448bb7d692c87d242f7c91f7f2bd6bcd277a985703503b8d31f46b8e174cfc9f"
       }
     },
     {
