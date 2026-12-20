@@ -83,3 +83,13 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertNotIn(r"\lim_{a\to\infty}J(a)=0", text)
         self.assertIn(r"\lim_{a\to\infty}J(a)=\pi/8", text)
         self.assertNotIn("巧合的是", self.rows["001548-exam-2003f-01"]["solution"]["md"])
+
+    def test_pde_parameters_characteristics_and_radial_domain(self):
+        by_number = {i: self.rows[f"001548-mp2-c01-q{i:02}"] for i in (2, 3, 6, 9)}
+        self.assertIn(r"x+\lambda_j y", by_number[2]["answer"]["md"])
+        self.assertIn(r"2|a|\sqrt\pi", by_number[3]["answer"]["md"])
+        self.assertIn("F(x,z)", by_number[6]["answer"]["md"])
+        self.assertIn("G(x,z)", by_number[6]["answer"]["md"])
+        self.assertNotIn("特解为 $x^3$", by_number[6]["answer"]["md"])
+        self.assertIn(r"s\varphi(|s|)", by_number[9]["answer"]["md"])
+        self.assertIn(r"u(t,0)", by_number[9]["answer"]["md"])
