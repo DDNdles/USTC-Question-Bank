@@ -150,3 +150,10 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertIn("0/0", get("07"))
         self.assertIn(r"y\sin\alpha>0", get("16"))
         self.assertIn(r"\alpha<0", get("16"))
+
+    def test_derivatives_reciprocals_and_multivalued_keys(self):
+        get = lambda number: self.rows[f"001548-yan-c02-q{number}"]["answer"]["md"]
+        self.assertIn("有限复平面", get("01"))
+        self.assertIn(r"-\mathrm{i}\cos x\sinh y", get("06"))
+        self.assertIn(r"(-1)^n i\ln(1+\sqrt2)", get("23"))
+        self.assertNotIn(r"1^{\sqrt2}=1$", get("23"))
