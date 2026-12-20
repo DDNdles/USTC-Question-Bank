@@ -90,3 +90,19 @@ class RectifierAndRegulatorAudit(unittest.TestCase):
         self.assertIn("300", design["answer"]["md"])
         self.assertIn("1500", design["answer"]["md"])
         self.assertIn("未重跑", design["solution"]["md"])
+
+    def test_zener_line_regulation_is_bounded_not_fixed(self):
+        parallel = 15*600/(15+600)
+        upper = 4*parallel/(390+parallel)
+        self.assertIn(f"{upper:.4f}", Q["hw-9.11"]["solution"]["md"])
+        self.assertLess(upper, 4*15/390)
+        for rz in (1, 5, 14.99):
+            for load in (200, 600):
+                rp = rz*load/(rz+load)
+                self.assertLess(4*rp/(390+rp), upper)
+
+    def test_three_resistor_sampling_endpoints(self):
+        self.assertEqual([4*5/d for d in (4, 1)], [5, 20])
+        s = Q["hw-9.21"]["solution"]["md"]
+        for text in ("R_1+R_2+R_3", "未重跑", "10 Ω", "40 Ω"):
+            self.assertIn(text, s)
