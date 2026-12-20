@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 157,
-    "questions": 35409,
+    "questions": 35410,
     "quarantined": 3348,
     "by_origin": {
       "official": 11370,
       "community": 3736,
-      "ai": 20303
+      "ai": 20304
     }
   },
   "courses": [
@@ -109,15 +109,16 @@
       "name_en": "Mathematical Analysis (B2)",
       "department": "数学科学学院",
       "category": "common",
-      "total": 613,
+      "total": 614,
       "quarantined": 0,
       "by_origin": {
         "official": 129,
         "community": 421,
-        "ai": 63
+        "ai": 64
       },
       "exam_years": [
         2008,
+        2012,
         2013,
         2014,
         2016,
@@ -138,9 +139,9 @@
         "meta": "courses/MATH1007/meta.json"
       },
       "sha256": {
-        "questions": "a26197340d88e6a8ac934bb099df90107f1d4661836ca970ef31be8b07507296",
+        "questions": "586dd683094156df56be958df60495fafa74774f63bc26c8784ce0a907a3e25e",
         "taxonomy": "17e6e0b970f3788c9ebc20d68df92f245bbf49ab9581805e270a4e137cfadb32",
-        "meta": "6988036859dbd2caa7d23b8eb33e76b9822cca149312aaf826fddc92a96cdf8a"
+        "meta": "61e6d471a7c0b018d13356a088f9fb7569a3f4a69c476aa1f4178262b863ed1d"
       }
     },
     {
