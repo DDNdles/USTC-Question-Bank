@@ -53,3 +53,15 @@ class AnalogFeedbackAudit(unittest.TestCase):
         for i in range(1, 8):
             s = Q[f"hw-10.{i}"]["solution"]
             self.assertEqual("\n\n".join(s["steps"]), s["md"])
+
+    def test_cropped_rail_schematic_never_claims_a_complete_diagnosis(self):
+        items = [Q[f"hw-10.{i}"] for i in (8, 9, 10)]
+        self.assertEqual(len({q["stem"]["figures"][0]["sha256"] for q in items}), 1)
+        for q in items:
+            self.assertTrue(q["quality"]["quarantined"])
+            self.assertIn("图 P10.8", q["quality"]["quarantine_reason"])
+        peak = 1.25*(1+3000/240)
+        self.assertIn(str(peak), items[0]["answer"]["md"])
+        self.assertAlmostEqual((peak+3)/.9, 22.0833333333)
+        self.assertIn("22.0833", items[1]["answer"]["md"])
+        self.assertIn("不能核实", items[2]["answer"]["md"])
