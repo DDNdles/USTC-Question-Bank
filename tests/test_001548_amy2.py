@@ -176,3 +176,11 @@ class ComplexBFinalSolutions(unittest.TestCase):
         for center in ("a", "b"):
             self.assertIn(r"-\sum\limits_{n=-1}^{\infty}\dfrac{(z-" + center, get("c05-q11"))
         self.assertIn("非孤立", get("c05-q16"))
+
+    def test_residue_values_principal_values_and_rouche_counts(self):
+        get = lambda n: self.rows["001548-yan-c06-q" + n]
+        self.assertIn(r"r=\pm1", get("04")["answer"]["md"])
+        self.assertIn(r"1/(4ia)", get("05")["solution"]["md"])
+        self.assertIn("普通广义积分不存在", get("06")["answer"]["md"])
+        self.assertIn("1+2+1+2=6", get("08")["solution"]["md"])
+        self.assertIn(r"4-1=3", get("09")["solution"]["md"])
