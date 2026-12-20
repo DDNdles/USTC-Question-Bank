@@ -56,3 +56,13 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertIn(r"\operatorname{Re}z>0", row["stem"]["md"])
         self.assertIn(r"\operatorname{Re}z<0", row["stem"]["md"])
         self.assertIn(r"(12-2\sin 2)\mathrm{i}", row["answer"]["md"])
+
+    def test_handout_example_six_is_cross_referenced_not_duplicated(self):
+        path = Path(__file__).resolve().parents[1] / "courses/001548/meta.json"
+        notes = "\n".join(json.loads(path.read_text(encoding="utf-8"))["known_notes"])
+        self.assertIn("001548-exam-2015f-15", notes)
+        self.assertNotIn("全库已清零隔离", notes)
+        self.assertIn("第11页", self.rows["001548-notes-ex05"]["source"]["ref"])
+        alias = self.rows["001548-notes-ex09-2"]["quality"]
+        self.assertTrue(alias["quarantined"])
+        self.assertEqual(alias["overlap_hint"], "001548-notes-ex09-1")
