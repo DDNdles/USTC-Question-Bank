@@ -43,3 +43,16 @@ class ComplexBFinalSolutions(unittest.TestCase):
         text = self.rows["001548-exam-2019makeup-05"]["solution"]["md"]
         self.assertIn(r"I=-2\mathrm{i}\cdot2\pi\mathrm{i}", text)
         self.assertNotIn(r"I=-\mathrm{i}\cdot2\pi\mathrm{i}", text)
+
+    def test_2020_laurent_does_not_transfer_to_the_compilation(self):
+        row = self.rows["001548-exam-2020f-02"]
+        self.assertIn(r"z^{3}+2z^{2}", row["stem"]["md"])
+        self.assertIn(r"z^3+2z", row["stem"]["md"])
+        self.assertIn(r"\sqrt3", row["solution"]["md"])
+        self.assertIn("汇编", row["answer"]["origin_detail"])
+
+    def test_2020_opposite_semicircle_endpoints_flip_the_integral(self):
+        row = self.rows["001548-exam-2020f-06"]
+        self.assertIn(r"\operatorname{Re}z>0", row["stem"]["md"])
+        self.assertIn(r"\operatorname{Re}z<0", row["stem"]["md"])
+        self.assertIn(r"(12-2\sin 2)\mathrm{i}", row["answer"]["md"])
