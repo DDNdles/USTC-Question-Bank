@@ -106,3 +106,13 @@ class RectifierAndRegulatorAudit(unittest.TestCase):
         s = Q["hw-9.21"]["solution"]["md"]
         for text in ("R_1+R_2+R_3", "未重跑", "10 Ω", "40 Ω"):
             self.assertIn(text, s)
+
+    def test_pwm_feedback_change_is_confined_to_divider(self):
+        q = Q["hw-9.20"]
+        f, = q["solution"]["figures"]
+        self.assertNotIn(f["path"], [s["path"] for s in q["stem"]["figures"]])
+        self.assertEqual(hashlib.sha256((C/f["path"]).read_bytes()).hexdigest(), f["sha256"])
+        self.assertIn("保留原功率级", q["answer"]["md"])
+        self.assertIn("(R_3+r)/(R_1+R_2+R_3)", q["solution"]["md"])
+        r1, pot, r3 = 1000, 250, 1000
+        self.assertLess(r3/(r1+pot+r3), (r3+pot)/(r1+pot+r3))
