@@ -74,3 +74,12 @@ class ComplexBFinalSolutions(unittest.TestCase):
             for text in (sol["md"], *sol["steps"]):
                 self.assertNotRegex(text, r"[\r\t]")
             self.assertIn(symbol, sol["md"])
+
+    def test_2003_polynomial_endpoint_and_parameter_limit(self):
+        text = self.rows["001548-exam-2003f-08"]["solution"]["md"]
+        value = (-2)**5 - 6*(-2)**3 + 2*(-2)**2 + 7
+        self.assertIn(f"P(-2)=-32+48+8+7={value}", text)
+        text = self.rows["001548-exam-2003f-13"]["solution"]["md"]
+        self.assertNotIn(r"\lim_{a\to\infty}J(a)=0", text)
+        self.assertIn(r"\lim_{a\to\infty}J(a)=\pi/8", text)
+        self.assertNotIn("巧合的是", self.rows["001548-exam-2003f-01"]["solution"]["md"])
