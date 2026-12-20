@@ -66,3 +66,11 @@ class ComplexBFinalSolutions(unittest.TestCase):
         alias = self.rows["001548-notes-ex09-2"]["quality"]
         self.assertTrue(alias["quarantined"])
         self.assertEqual(alias["overlap_hint"], "001548-notes-ex09-1")
+
+    def test_branch_and_angle_formulas_survive_json_decoding(self):
+        for key, symbol in (("001548-exam-2022m-q03", r"\rho\ne 1"),
+                            ("001548-yan-c02-q10", r"\theta = \pi")):
+            sol = self.rows[key]["solution"]
+            for text in (sol["md"], *sol["steps"]):
+                self.assertNotRegex(text, r"[\r\t]")
+            self.assertIn(symbol, sol["md"])
