@@ -15,9 +15,9 @@
     "questions": 35406,
     "quarantined": 3344,
     "by_origin": {
-      "official": 11433,
+      "official": 11429,
       "community": 3736,
-      "ai": 20237
+      "ai": 20241
     }
   },
   "courses": [
@@ -56,9 +56,9 @@
         "meta": "courses/001548/meta.json"
       },
       "sha256": {
-        "questions": "f7f3f9bdc34db77c8a51504b1a1eda77c873fcee4b165f04649c195350ce6b84",
+        "questions": "c80f158f171c6eefaba7731b12bdfced5a742699e5ec19dbdaf426383298a066",
         "taxonomy": "3ad9d35e865c3c994901b9c4a25ad066f68a968c7924cbbd456bcdb7f07e6fcf",
-        "meta": "9cb44e9ac58b322bad43f5108f375483509098b4691bf048be2161c8aa455b3d"
+        "meta": "1aaf14d8b00b169aaec85128fb71e8db49f39116f8e5de7e857c14ee8a16ea49"
       }
     },
     {
@@ -481,9 +481,9 @@
       "total": 407,
       "quarantined": 27,
       "by_origin": {
-        "official": 123,
+        "official": 119,
         "community": 0,
-        "ai": 284
+        "ai": 288
       },
       "exam_years": [
         2014,
@@ -496,9 +496,9 @@
         "meta": "courses/023181/meta.json"
       },
       "sha256": {
-        "questions": "86e1bf44590604a77a29dad54675248cb538c7096f769a931917138885aad498",
+        "questions": "a74b67bf5b61d9245455bf8bdb9c71ab35730e1a2c38f49d993575b3ce067185",
         "taxonomy": "13b82f2c1c3797fac4df33f21bb080ddc0b0e2a336ea7a512f4f0c1e291b689a",
-        "meta": "500efb51e17147589cb7ee5a7917bf01085854cb386cdeedac519feea820c6c4"
+        "meta": "81c8a8e227a5430fa576ce48bff7f245036c8af9f78c7cf1977e6a18ec5e591c"
       }
     },
     {
@@ -3124,9 +3124,9 @@
         "questions": "courses/022166/questions.jsonl"
       },
       "sha256": {
-        "meta": "607ee40c2701145f9d13a06b12c734c4f0ed4556d6a3d7b361ff24fd84c8fc3d",
+        "meta": "5d8d347677b53228d0f234043ee7c597cac009a3ff6ad41854eca04456f9e1cb",
         "taxonomy": "2b7a5ded6a7b09d2941aa2ba9da7a8ef312177f07733f035b2e2732e99598803",
-        "questions": "980e33e23a77d454cbd28da8b291b0c24b8ab5d63c3de7b02e38d4b5f4b27a93"
+        "questions": "2bb4bfe185206c969b14fcc0d236486790d3fa5d8a5642e91b9792a5eb972966"
       }
     },
     {
