@@ -184,3 +184,14 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertIn("普通广义积分不存在", get("06")["answer"]["md"])
         self.assertIn("1+2+1+2=6", get("08")["solution"]["md"])
         self.assertIn(r"4-1=3", get("09")["solution"]["md"])
+
+    def test_continuation_sectors_and_conformal_scaling(self):
+        get = lambda key: self.rows["001548-yan-" + key]
+        self.assertIn("f(z)-z", get("c07-q02")["solution"]["md"])
+        self.assertIn(r"e^{it}-1", get("c07-q04")["solution"]["md"])
+        self.assertIn("第一象限", get("c07-q05")["solution"]["md"])
+        self.assertIn(r"|z|>1/2", get("c08-q02")["answer"]["md"])
+        template = get("c08-q12")
+        self.assertTrue(template["quality"]["quarantined"])
+        self.assertIn(r"\alpha_k/\pi-1", template["answer"]["md"])
+        self.assertIn(r"E=-2i\bar z", get("c08-q13")["answer"]["md"])
