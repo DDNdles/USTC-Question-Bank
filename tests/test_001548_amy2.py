@@ -120,3 +120,11 @@ class ComplexBFinalSolutions(unittest.TestCase):
         row = self.rows["001548-mp2-c02-q12"]
         self.assertIn("初温", row["answer"]["md"])
         self.assertNotIn("取 $Ax+B$", row["answer"]["md"])
+
+    def test_cylinder_boundary_and_radial_projection_factors(self):
+        for suffix, formula in [
+            ("16", r"u_0\left[1-2\sum"),
+            ("18", r"a\omega_n J_1(a\omega_n)"),
+            ("19", r"1+k^2/\omega_n^2"),
+        ]:
+            self.assertIn(formula, self.rows["001548-mp2-c03-q" + suffix]["answer"]["md"])
