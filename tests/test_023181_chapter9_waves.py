@@ -47,3 +47,27 @@ class RectifierAndRegulatorAudit(unittest.TestCase):
                 im.load()
             self.assertNotIn(fig["path"], {f["path"] for f in q["stem"]["figures"]})
             self.assertEqual("\n\n".join(q["solution"]["steps"]), q["solution"]["md"])
+
+    def test_input_to_output_difference_at_both_limits(self):
+        # The same fixed source would have to meet both incompatible bounds.
+        self.assertGreater(50 + 3, 1.25 + 40)
+        self.assertIn("53", Q["ex-9.3.11"]["answer"]["md"])
+        self.assertIn("41.25", Q["ex-9.3.11"]["answer"]["md"])
+        self.assertLess(.9 * 31.1 - 25, 3)
+        self.assertGreaterEqual(.9 * 31.2 - 25, 3)
+        self.assertIn("31.2", Q["st-9.5"]["answer"]["md"])
+
+    def test_series_sense_resistor_and_loaded_adjustment_divider(self):
+        i = .7/5
+        self.assertAlmostEqual(i*(27.5 - 7.5 - i*5), 2.702)
+        self.assertIn("2.702", Q["hw-9.13"]["solution"]["md"])
+        # Independent node-current balance across both legs of the potentiometer.
+        for upper, lower in ((50, 950), (500, 500), (900, 100)):
+            ref, rz, fixed = 1.25, 5, 240
+            v_wiper = (ref/fixed - rz/lower)/(1/upper + 1/lower)
+            ideal_unloaded = -rz*upper/(upper+lower)
+            predicted = ideal_unloaded + ref/fixed*upper*lower/(upper+lower)
+            self.assertAlmostEqual(v_wiper, predicted)
+            self.assertGreater(v_wiper, ideal_unloaded)
+        self.assertIn("R_2'R_2''/R_2", Q["hw-9.18"]["answer"]["md"])
+        self.assertIn("没有运放", Q["hw-9.18"]["solution"]["md"])
