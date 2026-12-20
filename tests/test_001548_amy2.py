@@ -22,3 +22,24 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertIn(r"f(1/w)=-\dfrac{w^3}{1+w^2}", q["solution"]["md"])
         self.assertNotIn("本质奇点", q["solution"]["md"])
         self.assertIn(r"k=0", q["solution"]["md"])
+
+    def test_2019_contour_encloses_an_essential_singularity(self):
+        text = self.rows["001548-exam-2019f-06"]["solution"]["md"]
+        self.assertIn("孤立本性奇点", text)
+        self.assertNotIn(r"-\frac{2}{27}\mathrm{i}\cdot2\pi\mathrm{i}", text)
+
+    def test_2019_half_line_residue_includes_log_derivative_factor(self):
+        text = self.rows["001548-exam-2019f-12"]["solution"]["md"]
+        self.assertIn(r"-\frac32\mathrm{e}^{-8}", text)
+        self.assertNotIn(r"-\frac{3}{4}\mathrm{e}^{-8}", text)
+
+    def test_2019_exterior_cauchy_at_zero(self):
+        sol = self.rows["001548-exam-2019f-16"]["solution"]
+        for text in (sol["md"], "\n".join(sol["steps"])):
+            self.assertIn("$a=0$", text)
+            self.assertIn(r"$0<|a|<1$", text)
+
+    def test_2019_makeup_arclength_carries_radius(self):
+        text = self.rows["001548-exam-2019makeup-05"]["solution"]["md"]
+        self.assertIn(r"I=-2\mathrm{i}\cdot2\pi\mathrm{i}", text)
+        self.assertNotIn(r"I=-\mathrm{i}\cdot2\pi\mathrm{i}", text)
