@@ -195,3 +195,12 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertTrue(template["quality"]["quarantined"])
         self.assertIn(r"\alpha_k/\pi-1", template["answer"]["md"])
         self.assertIn(r"E=-2i\bar z", get("c08-q13")["answer"]["md"])
+
+    def test_laplace_convolutions_delays_and_missing_initial_values(self):
+        get = lambda n: self.rows["001548-yan-c09-q" + n]
+        self.assertIn(r"n!(p+a)", get("01")["answer"]["md"])
+        self.assertIn(r"\varphi<0", get("02")["answer"]["md"])
+        self.assertIn(r"n+1-t", get("04")["answer"]["md"])
+        self.assertIn(r"(-1)^n\cos", get("07")["answer"]["md"])
+        self.assertIn("任意常数", get("08")["answer"]["md"])
+        self.assertIn(r"\omega=0", get("09")["answer"]["md"])
