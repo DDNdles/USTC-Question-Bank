@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 157,
-    "questions": 35401,
+    "questions": 35405,
     "quarantined": 3344,
     "by_origin": {
       "official": 11436,
       "community": 3736,
-      "ai": 20229
+      "ai": 20233
     }
   },
   "courses": [
@@ -2172,12 +2172,12 @@
       "name_en": "Quantum Mechanics (A)",
       "department": "物理学院",
       "category": "professional",
-      "total": 691,
+      "total": 695,
       "quarantined": 198,
       "by_origin": {
         "official": 43,
         "community": 0,
-        "ai": 648
+        "ai": 652
       },
       "exam_years": [
         2012,
@@ -2200,9 +2200,9 @@
         "meta": "courses/022148/meta.json"
       },
       "sha256": {
-        "questions": "f68f09d2f04b0ad56a97a8d97871f3bbf48fca85a059388e941ccc47656cea07",
+        "questions": "4d041b53a800bc797f1efbbe25a1f6483ba9e0360097bced952f8f02ba5e0b8c",
         "taxonomy": "ad68f978f8d212ee527246343f7e26eff6fc37f2df02fa4eb9f5ea3f3dc213d8",
-        "meta": "3e17fce3dac7522ec67b1afd317a20f66e7c4e97a5aee4bea8fcccfc6d7053ad"
+        "meta": "e28a6e1c772435430ed5628760e686da37d1e6059a2afd3bc76311556f9da040"
       }
     },
     {
