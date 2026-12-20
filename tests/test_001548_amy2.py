@@ -111,3 +111,12 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertTrue(unresolved["quality"]["quarantined"])
         self.assertEqual(unresolved["quality"]["quarantine_reason"], "missing_boundary_conditions")
         self.assertIn(r"b(u_2-Ab/2)", self.rows["001548-mp2-c02-q11"]["answer"]["md"])
+
+    def test_forced_waves_keep_oscillating_and_heat_uses_its_own_initial_data(self):
+        row = self.rows["001548-mp2-c02-q10"]
+        self.assertIn(r"\sin(\kappa_n x)", row["answer"]["md"])
+        self.assertIn("不衰减", row["answer"]["md"])
+        self.assertIn(r"r^2(r^2-R^2)", row["answer"]["md"])
+        row = self.rows["001548-mp2-c02-q12"]
+        self.assertIn("初温", row["answer"]["md"])
+        self.assertNotIn("取 $Ax+B$", row["answer"]["md"])
