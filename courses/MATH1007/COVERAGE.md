@@ -83,3 +83,33 @@ $$
 (\rho_\theta/(\rho\sin\phi))^2}\,d\phi\,d\theta .
 $$
 代入 $\rho_\phi/\rho=\cot\phi$、$\rho_\theta/\rho=\cot(2\theta)$，根式等于 $1/(\sin\phi\sin 2\theta)$，面积元即 $\sin^2\phi\,d\phi\,d\theta$。积分为 $(\pi/2)(\pi/2)$。这也说明不应把原题限制误读为仅 $z\ge0$ 的八分体。
+
+## 2016 春第四次测试（2025 I 汇编 §2.19）
+
+只核[公开往年卷汇编](https://github.com/Passiflora-sago/Passiflora-sago.github.io/releases/download/v1.0.0/maexams_2025-v1.pdf#page=76) §2.19 的物理 **p.76／印刷 p.68**：整页为七道题，无答案或评分稿。全卷 528,706 字节、99 个物理页，实测 SHA-256 `92159603013dc3fabc3136bba2712cd30fa849d9de7c98515ed16ff7cae4269d`，与[也西固定索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/MATH1006.json) 条目 `intake-MATH1006-08be0d34e965c757` 一致；索引 MATH1006 是跨 B1/B2/B3 的整本归档桶。[助教课程页](https://passiflora-sago.github.io/24FallMAB1.html) 将汇编作为往年试题资料链接，不是本测试的命题人或校方原卷认证。
+
+本页印「2015–2016 学年第二学期／数学分析 (B2)／第四次测试」，无具体日期、数值课号、教师或班号。当前 `MATH1007` 已据同名汇编的 **2024 版**收录同学期 B2 **期末**（旧记录 `MATH1007-comp-2016s-f-01` 至 `-07`）；本次固定的 **2025 I 版** §2.26 物理 p.83／印刷 p.75 也收录该期末，实际题头、学期及七道题相符，不据此声称两版 PDF 同一字节。§2.19 的第四次测试与期末是不同考次；这里只沿用该目录来归类 B2。[2015 年教务处通知](https://www.teach.ustc.edu.cn/notice/notice-exam/4214.html)及[2019 级校方培养计划](https://cybersec.ustc.edu.cn/2019/0830/c23821a468171/page.htm)另将早期 B2 列为 `001564`，[2020 级校方计划](https://saids.ustc.edu.cn/2022/0412/c15430a551585/page.htm)列为 `MATH1007`。这些分别是早期、现行课号资料，不把任何一个号当成本题页印示或认证。只做独立改写、数学核对和解答，不转载试卷。
+
+在实际主线 `043bc1256d7c1814f57f0aba7e7cdb1b113554ce` 核查健康记录。**7 个原题号、10 个有号作答位置：1 处缺项独立新增，9 处完整复用。** 同一题内的端点、参数分支等不多算。
+
+| 原定位 | 独立核对与处理 |
+| --- | --- |
+| 1(1) | 完整专用 `MATH1007-exam-2019f-08`(1)。置 $x=t^2$ 后为 $2\int_0^\infty\sin t/(1+t^2)\,dt$，与旧题取频率 1 只差倍数；旧证明的 $1/(1+t^2)$ 控制同时给绝对收敛。 |
+| 1(2) | 完整沿用 `MATH1007-tb-13.1.2`(3) 的加权 Dirichlet 及绝对发散证明。$w(x)=(\log x)^2/x$ 自 $e^2$ 起递减至零，有限首段无奇性，故 $\int_1^\infty w(x)\sin x\,dx$ 收敛。又 $\lvert\sin x\rvert\ge\sin^2x=(1-\cos2x)/2$；$\int_1^\infty w$ 发散而 $\int_1^\infty w\cos2x$ 依同理收敛，所以是条件收敛。 |
+| 2 | 完整组合 `MATH1007-tb-12.3.1` 已证明的奇次正弦级数与 `MATH1007-exam-2020f-06` 的跳点半和值判法；见下列五段核对，含两个跳点。 |
+| 3 | 完整专用 `MATH1007-tb-13.comp.8` 的移动参数 Cauchy 反证。取 $u_A=1/A$，区间 $[A,2A]$ 上的积分恒为 $\int_1^2 \sin t/t\,dt>0$，因此对全体 $u>0$ 不一致收敛；每一固定 $u>0$ 均由 Dirichlet 判别法收敛。 |
+| 4(1) | 完整专用 `MATH1007-tb-10.comp.3`(2) 已算的两个正阻尼的余弦积分，延至一个零系数端点；证明见下，值为 $\frac12\log2$。 |
+| 4(2) | **新增** `MATH1007-exam-2016s-quiz04-04-log`。原未注明参数符号：实参数的通式为 $\pi(\lvert a\rvert-\lvert b\rvert)$，涵盖零参数。`MATH1007-exam-2022f-07` 原被积函数的分母为 $1+x^2$，与此处 $x^2$ 不同。 |
+| 5(1) | 完整专用 `EE2006A-rev-2020-03` 已算的三角形频谱反演。其角频率频谱 $T(\omega)=(1-\lvert\omega\rvert)_+$ 对应时域 $h(t)=\frac{1}{2\pi}(\frac{\sin(t/2)}{t/2})^2$。按 $\widehat h(\omega)=\int h(t)e^{-i\omega t}\,dt$ 反向，取 $t=2u$ 再用偶性，即得本题左侧等于 $T(x)$，对 $0\le x\le1$ 为 $1-x$，对 $x>1$ 为零。 |
+| 5(2) | 完整专用 `001505-exam-2021f-f-15` 已算的同一半轴积分 $3\pi/8$。被积函数在 0 可去、在无穷绝对可积且为偶函数，原全实轴积分为 $3\pi/4$。 |
+| 6 | 完整组合 `MATH1006-tb-5.3.2`(1) 的分瓣极坐标面积、`MATH1007-tb-13.5.2` 的 Euler 换元和 `MATH1007-exam-2021f-07` 的 Beta–Gamma 及余元公式。非零半径只在 $\sin\theta\cos\theta>0$，为第一和第三象限两瓣，彼此由中心对称对应。总面积是 $\int_0^{\pi/2}\sin^{5/2}\theta\,\cos^{3/2}\theta\,d\theta=\tfrac12 B(7/4,5/4)=3\pi\sqrt2/64$。 |
+| 7 | 完整专用 `011186-tb-174` 的一般高斯变换，取 $\sigma^2=1/2$。核为 $e^{-ix\xi}$ 时为 $\sqrt\pi\,e^{-\xi^2/4}$；若采用酉角频率规范则乘 $(2\pi)^{-1/2}$。 |
+
+**第 2 题。** 令 $S(y)=\sum_{n\ge1,\ n\text{ 奇}}\sin(ny)/n$。旧证给 $S=\pi/4$ 于 $(0,\pi)$，由奇性、周期性及各项在 $\pi\mathbb Z$ 为零，得到 $S=-\pi/4$ 于 $(-\pi,0)$ 和 $(\pi,2\pi)$，在 $\pi\mathbb Z$ 为零。逐个完整六项块使用 $\sin(A+B)+\sin(A-B)=2\sin A\cos B$，且奇数 $n$ 的 $\sin(n\pi/3)$ 依模 6 为 $\sqrt3/2,0,-\sqrt3/2$；故原配对级数等于 $[S(\pi/3+x)+S(\pi/3-x)]/\sqrt3$。在 $[0,\pi/3),\{\pi/3\},(\pi/3,2\pi/3),\{2\pi/3\},(2\pi/3,\pi]$，两个 $S$ 的和分别为 $\pi/2,\pi/4,0,-\pi/4,-\pi/2$。
+
+**第 4(1) 题。** 旧题用 $y=e^{-x}$ 换元后讨论的阻尼系数均大于 1，但其计算的内层 $\int_0^\infty e^{-s x}\cos x\,dx=s/(1+s^2)$ 对每个 $s>0$ 成立。这里取 $0<\delta<1$，用 $(e^{-\delta x}-e^{-x})/x=\int_\delta^1 e^{-s x}\,ds$；因 $\int_\delta^1 ds/s<\infty$，可用 Fubini 换序，再积 $s/(1+s^2)$，得到
+$$
+\int_0^\infty\frac{e^{-\delta x}-e^{-x}}x\cos x\,dx
+=\tfrac12\log\frac{2}{1+\delta^2}.
+$$
+由 $\lvert e^{-\delta x}-e^{-x}\rvert\le x$，有限区间可以令 $\delta\downarrow0$；而 $e^{-\delta x}/x$ 对任意 $\delta\ge0$ 在 $x\ge R>0$ 单调降至零，且在 $R$ 处至多为 $1/R$，配合有界的余弦积分原函数得到对 $\delta$ 一致的 $O(1/R)$ 尾界。$e^{-x}/x$ 的尾部亦然，所以可将极限送入反常积分，而不对零阻尼声称绝对收敛。
