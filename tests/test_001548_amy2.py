@@ -157,3 +157,12 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertIn(r"-\mathrm{i}\cos x\sinh y", get("06"))
         self.assertIn(r"(-1)^n i\ln(1+\sqrt2)", get("23"))
         self.assertNotIn(r"1^{\sqrt2}=1$", get("23"))
+
+    def test_integral_proofs_and_domain_conditions(self):
+        get = lambda n: self.rows["001548-yan-c03-q" + n]
+        self.assertIn(r"0 \leqslant x", get("04")["solution"]["md"])
+        self.assertNotIn(r"\sqrt{2}", get("04")["solution"]["steps"][1])
+        self.assertIn("两边除以", get("09")["solution"]["steps"][-1])
+        self.assertIn("绕数", get("15")["answer"]["md"])
+        self.assertIn(r"\operatorname{Int}(C)", get("17")["stem"]["md"])
+        self.assertIn("通常积分", get("17")["answer"]["md"])
