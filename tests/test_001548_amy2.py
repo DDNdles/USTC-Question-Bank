@@ -93,3 +93,11 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertNotIn("特解为 $x^3$", by_number[6]["answer"]["md"])
         self.assertIn(r"s\varphi(|s|)", by_number[9]["answer"]["md"])
         self.assertIn(r"u(t,0)", by_number[9]["answer"]["md"])
+
+    def test_spectral_keys_obey_printed_boundary_conditions_and_signs(self):
+        rows = [self.rows[f"001548-mp2-c02-q{i:02}"] for i in (1, 2, 7)]
+        self.assertIn(r"\mu\tan(\mu l)=h", rows[0]["answer"]["md"])
+        self.assertIn(r"\lambda_n=-(n\pi/l)^4", rows[1]["answer"]["md"])
+        self.assertIn("缺少边界条件", rows[1]["answer"]["md"])
+        self.assertIn("不收敛", rows[2]["answer"]["md"])
+        self.assertTrue(all(q["answer"]["origin"] == "ai" for q in rows))
