@@ -210,3 +210,12 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertIn("逆时针", get("07")["stem"]["md"])
         self.assertIn("高 4 次", get("11")["solution"]["md"])
         self.assertIn("绕数", get("14")["answer"]["md"])
+
+    def test_harmonic_range_series_terms_and_removable_points(self):
+        get = lambda key: self.rows["001548-yan-" + key]
+        self.assertIn("值域", get("c04-q03")["answer"]["md"])
+        self.assertIn(r"\frac{17}{315}z^7", get("c05-q03")["answer"]["md"])
+        self.assertIn(r"(1-t^2)G_z", get("c05-q05")["solution"]["md"])
+        self.assertIn("不可去", get("c05-q12")["answer"]["md"])
+        self.assertIn(r"n=0", get("c05-q13")["answer"]["md"])
+        self.assertIn(r"1+8\zeta^2", get("c05-q14")["solution"]["md"])
