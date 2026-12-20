@@ -101,3 +101,13 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertIn("缺少边界条件", rows[1]["answer"]["md"])
         self.assertIn("不收敛", rows[2]["answer"]["md"])
         self.assertTrue(all(q["answer"]["origin"] == "ai" for q in rows))
+
+    def test_fourier_modes_and_missing_data(self):
+        answer = self.rows["001548-mp2-c02-q05"]["answer"]["md"]
+        self.assertIn(r"\sin\frac{(2n+1)\pi x}{l}", answer)
+        self.assertIn(r"ha=2", answer)
+        self.assertIn(r"\frac2\alpha\int_0^\alpha", answer)
+        unresolved = self.rows["001548-mp2-c02-q09"]
+        self.assertTrue(unresolved["quality"]["quarantined"])
+        self.assertEqual(unresolved["quality"]["quarantine_reason"], "missing_boundary_conditions")
+        self.assertIn(r"b(u_2-Ab/2)", self.rows["001548-mp2-c02-q11"]["answer"]["md"])
