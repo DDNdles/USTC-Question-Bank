@@ -71,3 +71,22 @@ class RectifierAndRegulatorAudit(unittest.TestCase):
             self.assertGreater(v_wiper, ideal_unloaded)
         self.assertIn("R_2'R_2''/R_2", Q["hw-9.18"]["answer"]["md"])
         self.assertIn("没有运放", Q["hw-9.18"]["solution"]["md"])
+
+    def test_selected_voltage_range_does_not_identify_an_open_diode(self):
+        unfiltered_full_wave = 2 * math.sqrt(2) * 10 / math.pi
+        self.assertTrue(6 < unfiltered_full_wave < 12)
+        self.assertIn("不能唯一", Q["ex-9.3.3"]["answer"]["md"])
+        self.assertIn("两个回到零", Q["ex-9.3.3"]["solution"]["md"])
+
+    def test_corrected_schematic_reuse_and_regulator_design(self):
+        q = Q["ex-9.3.7"]
+        corrected, = q["solution"]["figures"]
+        source, = Q["ex-9.3.9"]["stem"]["figures"]
+        self.assertEqual(corrected["path"], source["path"])
+        self.assertNotEqual(corrected["path"], q["stem"]["figures"][0]["path"])
+        self.assertEqual(hashlib.sha256((C/corrected["path"]).read_bytes()).hexdigest(), corrected["sha256"])
+        self.assertEqual([1.25*(1+r/100) for r in (300, 1500)], [5, 20])
+        design = Q["hw-9.22"]
+        self.assertIn("300", design["answer"]["md"])
+        self.assertIn("1500", design["answer"]["md"])
+        self.assertIn("未重跑", design["solution"]["md"])
