@@ -143,3 +143,10 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertIn("辐射条件", ans("c05-q05"))
         self.assertIn("缺少", ans("c05-q09"))
         self.assertIn(r"(1+t)(x+y+z)", ans("c05-q12"))
+
+    def test_geometry_keys_keep_degenerate_sets_and_arc_orientation(self):
+        get = lambda number: self.rows[f"001548-yan-c01-q{number}"]["answer"]["md"]
+        self.assertIn("b=0", get("04"))
+        self.assertIn("0/0", get("07"))
+        self.assertIn(r"y\sin\alpha>0", get("16"))
+        self.assertIn(r"\alpha<0", get("16"))
