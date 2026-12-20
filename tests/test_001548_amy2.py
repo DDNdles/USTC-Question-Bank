@@ -135,3 +135,11 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertIn("不唯一", a)
         a = self.rows["001548-mp2-c03-q28"]["answer"]["md"]
         self.assertIn(r"\frac32(r/a)P_1", a)
+
+    def test_pde_sources_neumann_modes_and_heat_order(self):
+        ans = lambda code: self.rows["001548-mp2-" + code]["answer"]["md"]
+        self.assertIn(r"f(\tau,\xi)", ans("c04-q01"))
+        self.assertIn(r"\cos\dfrac{n\pi x}{l}", ans("c05-q03"))
+        self.assertIn("辐射条件", ans("c05-q05"))
+        self.assertIn("缺少", ans("c05-q09"))
+        self.assertIn(r"(1+t)(x+y+z)", ans("c05-q12"))
