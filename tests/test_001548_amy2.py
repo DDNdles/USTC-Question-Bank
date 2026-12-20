@@ -204,3 +204,9 @@ class ComplexBFinalSolutions(unittest.TestCase):
         self.assertIn(r"(-1)^n\cos", get("07")["answer"]["md"])
         self.assertIn("任意常数", get("08")["answer"]["md"])
         self.assertIn(r"\omega=0", get("09")["answer"]["md"])
+
+    def test_arc_orientation_and_degree_in_remaining_chapter3_items(self):
+        get = lambda n: self.rows["001548-yan-c03-q" + n]
+        self.assertIn("逆时针", get("07")["stem"]["md"])
+        self.assertIn("高 4 次", get("11")["solution"]["md"])
+        self.assertIn("绕数", get("14")["answer"]["md"])
