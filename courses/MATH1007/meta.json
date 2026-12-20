@@ -7,22 +7,22 @@
   "category": "common",
   "description": "中国科学技术大学数学分析(B2)结构化题库，含本课试卷、历年试卷汇编中原属B2或旧称数学分析(II)的期末试题，以及《数学分析讲义》第二册第8–13章课后习题。",
   "stats": {
-    "total": 614,
+    "total": 615,
     "quarantined": 0,
     "taxonomy_nodes": 28,
     "by_origin": {
       "official": 129,
       "community": 421,
-      "ai": 64
+      "ai": 65
     },
     "by_type": {
       "proof": 14,
-      "solve": 600
+      "solve": 601
     },
     "by_difficulty": {
       "1": 34,
       "2": 172,
-      "3": 273,
+      "3": 274,
       "4": 116,
       "5": 19
     },
@@ -104,6 +104,12 @@
       "count": 1,
       "rights": "third_party_exam",
       "description": "2011–2012学年第二学期 B2 第三、四次测试，2025 I 版公开汇编 §2.12–2.13；13 组、19 个编号题位、24 项数学输出；增第三次测试第5题，另23项完整复用。"
+    },
+    {
+      "id": "ma2_2012s_quiz02",
+      "count": 1,
+      "rights": "third_party_exam",
+      "description": "2011–2012学年第二学期 B2 第二次测试，2025 I 版公开汇编 §2.1；7 组、7 个编号题位、7 项数学输出；独立新增第7题，另6项完整复用。"
     }
   ],
   "known_notes": [
@@ -126,7 +132,7 @@
     "taxonomy": "courses/MATH1007/taxonomy.json"
   },
   "sha256": {
-    "questions": "586dd683094156df56be958df60495fafa74774f63bc26c8784ce0a907a3e25e",
+    "questions": "245f9a7b21d83d019199f5459020f6bfc056e46f9812f2c123c77a04873ad445",
     "taxonomy": "17e6e0b970f3788c9ebc20d68df92f245bbf49ab9581805e270a4e137cfadb32"
   }
 }
