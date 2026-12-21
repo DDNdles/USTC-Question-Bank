@@ -891,6 +891,8 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 
 | `001M06` 计算机图形学前沿 | `acg_2026summer_project55_rbf` | `third_party_notes` | [2026 项目目录第 55 项](https://ustc-cg-26.codeberg.page/)，由[固定课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/001M06.json)经[教师历年课程页](http://staff.ustc.edu.cn/~lgliu/Courses/SummerSchool/USTC-summer-school.html)、[2026 暑期课程页](https://qingfang1208.github.io/SummerSchool2026/index.html)及[本期考核文档](https://qingfang1208.github.io/SummerSchool2026/download_files/FinalTest-2026.docx)定位。目录快照 102,713 B、SHA-256 `24567892088210384e131aa7b8deeb7c6fc668af69bb21e00d54ee7e019749bf`。仅独立改写第 55 项基础技术任务；代码、测量、图与演示点均为独立合成，不转载原材料或学生成果，授权不作扩张声明。 |
 
+| `003151` 量子化学 | `qc_lecture_pointsym_p20_li` | `third_party_notes` | [李震宇历史讲义 QC-2.pdf 第 20 个物理页](http://staff.ustc.edu.cn/~zyli/download/QC-2.pdf#page=20)，由[也西固定课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/003151.json)的 `chembio-003151-lectures` 经[教师教学主页](https://q2chemistry.net/teaching.html)定位。57 页、2,224,055 B，SHA-256 `489c2b24fa23fe82faec39bf4a43dd1717658fd8902c39d21efaca59e7f7bf13`。只独立重述所选页的理论对称问点及解法，不转载原页、原解或其他材料。 |
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:
