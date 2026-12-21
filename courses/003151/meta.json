@@ -5,23 +5,23 @@
   "name_en": "Quantum Chemistry",
   "department": "化学与材料科学学院",
   "category": "professional",
-  "description": "化学物理系量子化学公开历史讲义的部分习题；目前覆盖分子点对称、偶极矩约束与有限群表示的两个选定题页。不是应用量子化学或量子计算化学课程。",
+  "description": "化学物理系量子化学公开历史讲义的部分习题；目前覆盖有限群表示及分子点群、偶极方向和几何手性的选定题页。不是应用量子化学或量子计算化学课程。",
   "stats": {
-    "total": 4,
+    "total": 7,
     "quarantined": 0,
     "taxonomy_nodes": 5,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 4
+      "ai": 7
     },
     "by_type": {
-      "solve": 4
+      "solve": 7
     },
     "by_difficulty": {
       "1": 0,
-      "2": 1,
-      "3": 3,
+      "2": 2,
+      "3": 5,
       "4": 0,
       "5": 0
     },
@@ -39,19 +39,26 @@
       "count": 2,
       "rights": "third_party_notes",
       "description": "QC-2.pdf 第20页 5 个主号、16 个问点；2 条新记录覆盖 3 个问点，12 个完全复用已有解法，1 个在本批内推得。"
+    },
+    {
+      "id": "qc_lecture_pointsym_p56_li",
+      "count": 3,
+      "rights": "third_party_notes",
+      "description": "QC-2.pdf 第56个物理页原13–18：6个主号，按29个细输出核对，3条新增覆盖11项；17项以主线正常旧解特化，1项已见未合并提案等价内容，不重复加题。"
     }
   ],
   "known_notes": [
     "教师历史课程主页公开讲义，无精确开课或答题日期；PDF 创建时间不是学期。只涉及选定的题页，不转载原图、不读取讲授正文或原解。",
     "特征标值按类代表，不是类加权总量；表示默认复数域，实数域区别在台账注明。详见 COVERAGE.md。",
-    "QC-2 的分子例只讨论理想、保持元素标记的几何与永久电偶极方向许可；不引入实验、制备或应用。"
+    "QC-2 的分子例只讨论理想、保持元素标记的几何与永久电偶极方向许可；不引入实验、制备或应用。",
+    "第56页把同元素位置视作理想标记，只讨论点群、偶极或几何手性由对称性所许可的范围。"
   ],
   "files": {
     "questions": "courses/003151/questions.jsonl",
     "taxonomy": "courses/003151/taxonomy.json"
   },
   "sha256": {
-    "questions": "c5cb25d950111631347fa6f078599591d01e9df37a25b6e22de737bf81bb54fa",
+    "questions": "e298346e0a7c388bebde7ae25ca81b718d2ae161d986bc565e286827b25bcd13",
     "taxonomy": "72cd138e48e6c4c4029329ac6c0f40f56ba5aeb9ecba3962d7ad25b03e785cb4"
   }
 }

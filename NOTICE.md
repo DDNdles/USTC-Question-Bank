@@ -893,6 +893,8 @@ PDF 题头标 2021–2022 学年秋季期末，带学生编辑标记；未见给
 
 | `003151` 量子化学 | `qc_lecture_pointsym_p20_li` | `third_party_notes` | [李震宇历史讲义 QC-2.pdf 第 20 个物理页](http://staff.ustc.edu.cn/~zyli/download/QC-2.pdf#page=20)，由[也西固定课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/003151.json)的 `chembio-003151-lectures` 经[教师教学主页](https://q2chemistry.net/teaching.html)定位。57 页、2,224,055 B，SHA-256 `489c2b24fa23fe82faec39bf4a43dd1717658fd8902c39d21efaca59e7f7bf13`。只独立重述所选页的理论对称问点及解法，不转载原页、原解或其他材料。 |
 
+| `003151` 量子化学 | `qc_lecture_pointsym_p56_li` | `third_party_notes` | [历史讲义 QC-2.pdf 物理第56页](http://staff.ustc.edu.cn/~zyli/download/QC-2.pdf#page=56)，由[也西固定课程索引](https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/4772d26e129a0656fe280e37d90239ca7acc7c0d/data/agent/courses/003151.json)经[教师主页](https://q2chemistry.net/teaching.html)直达量子化学栏。57 页、2,224,055 B，SHA-256 `489c2b24fa23fe82faec39bf4a43dd1717658fd8902c39d21efaca59e7f7bf13`。仅独立重述本页纯几何和对称性问题；不转载题页、图片、原解或其他资料。 |
+
 ## 3. Downstream Usage Responsibility
 
 If you build downstream applications, datasets, or services on top of this repository:

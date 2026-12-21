@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 160,
-    "questions": 35487,
+    "questions": 35490,
     "quarantined": 6211,
     "by_origin": {
       "official": 3202,
       "community": 3552,
-      "ai": 28733
+      "ai": 28736
     }
   },
   "courses": [
@@ -4868,12 +4868,12 @@
       "name_en": "Quantum Chemistry",
       "department": "化学与材料科学学院",
       "category": "professional",
-      "total": 4,
+      "total": 7,
       "quarantined": 0,
       "by_origin": {
         "official": 0,
         "community": 0,
-        "ai": 4
+        "ai": 7
       },
       "exam_years": [],
       "paths": {
@@ -4882,9 +4882,9 @@
         "meta": "courses/003151/meta.json"
       },
       "sha256": {
-        "questions": "c5cb25d950111631347fa6f078599591d01e9df37a25b6e22de737bf81bb54fa",
+        "questions": "e298346e0a7c388bebde7ae25ca81b718d2ae161d986bc565e286827b25bcd13",
         "taxonomy": "72cd138e48e6c4c4029329ac6c0f40f56ba5aeb9ecba3962d7ad25b03e785cb4",
-        "meta": "d228cbceffa67dd1e146d6cc7bb73e62ba288992091503c02abc1e942a99d3b7"
+        "meta": "edbf3542895e876e4ca5f58a3fc48acd6e6c9c43da5d30a7ea8610bc8094bd49"
       }
     },
     {
