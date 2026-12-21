@@ -110,30 +110,50 @@ class TestComputerNetworksAudit(unittest.TestCase):
         self.assertIn(str(len(paths("y")))+"条",r["answer"]["md"])
         self.assertTrue(r["stem"]["figures"])
 
+    def test_interdomain_topology_and_source_boundary(self):
+        for n in (242,244,246):
+            r=ROWS[f"011144-tb-{n}"]
+            self.assertFalse(r["quality"]["quarantined"])
+            self.assertTrue(r["stem"]["figures"])
+        self.assertIn("a. I₁。b. I₂。c. I₁。",ROWS["011144-tb-242"]["answer"]["md"])
+        r=ROWS["011144-tb-245"]
+        self.assertTrue(r["quality"]["quarantined"])
+        self.assertIn("题界",r["quality"]["quarantine_reason"])
+
+    def test_local_network_topologies_and_uppercase_checksum(self):
+        for n in (261,263):
+            r=ROWS[f"011144-tb-{n}"]
+            self.assertFalse(r["quality"]["quarantined"])
+            self.assertTrue(r["stem"]["figures"])
+        data=bytes(range(66,76))
+        total=sum(int.from_bytes(data[i:i+2],"big") for i in range(0,10,2))
+        while total>>16:total=(total&65535)+(total>>16)
+        self.assertEqual((~total)&65535,0xa09b)
+        self.assertIn("0xa09b",ROWS["011144-tb-269"]["answer"]["md"])
+
+    def test_link_layer_original_topologies(self):
+        for n in (278,279,285,286,287,288,289,292,294,295):
+            r=ROWS[f"011144-tb-{n}"];self.assertFalse(r["quality"]["quarantined"])
+            for f in r["stem"]["figures"]:
+                self.assertEqual(hashlib.sha256((COURSE/f["path"]).read_bytes()).hexdigest(),f["sha256"])
+            self.assertTrue(r["stem"]["figures"])
+        self.assertEqual(len(ROWS["011144-tb-294"]["stem"]["figures"]),2)
+        self.assertIn("62.5 Mb/s",ROWS["011144-tb-294"]["answer"]["md"])
+        self.assertIn("0.0001%",ROWS["011144-tb-295"]["answer"]["md"])
+
+    def test_wireless_figures_and_allocation(self):
+        for n in (319,320,325):
+            self.assertFalse(ROWS[f"011144-tb-{n}"]["quality"]["quarantined"])
+            self.assertTrue(ROWS[f"011144-tb-{n}"]["stem"]["figures"])
+        self.assertIn("3 Mb/s",ROWS["011144-tb-326"]["answer"]["md"])
+        self.assertIn("依次1/4、1、1",ROWS["011144-tb-325"]["answer"]["md"])
+
     def test_missing_required_figure_quarantines_and_text_solvable_preserved(self):
         quarantined_figs = [
             "011144-exam-2018f-f2-04",
             "011144-exam-2020f-m-13",
             "011144-exam-2020f-m-19",
             "011144-exam-2022f-f-19",
-            "011144-tb-242",
-            "011144-tb-244",
-            "011144-tb-245",
-            "011144-tb-246",
-            "011144-tb-261",
-            "011144-tb-263",
-            "011144-tb-278",
-            "011144-tb-279",
-            "011144-tb-285",
-            "011144-tb-286",
-            "011144-tb-287",
-            "011144-tb-288",
-            "011144-tb-289",
-            "011144-tb-292",
-            "011144-tb-294",
-            "011144-tb-295",
-            "011144-tb-319",
-            "011144-tb-320",
             "011144-tb-365",
             "011144-tb-375",
             "011144-tb-378",

@@ -434,7 +434,7 @@ class TestQuestionBank(unittest.TestCase):
             ("PHYS1005B", 3, 3),
             ("PHYS1003B", 23, 23),
             ("009501", 67, 66),
-            ("019011", 181, 181),  # consolidated duplicates; canonical images and digests tested
+            ("019011", 179, 178),  # figures from English-exam subparts transferred to their parents
             ("PHYS1010", 1, 1),
             ("019012", 15, 15),
             ("022392", 19, 18),
@@ -472,6 +472,21 @@ class TestQuestionBank(unittest.TestCase):
             for q in wf:
                 for fg in (*q.stem_figures, *q.solution_figures):
                     self.assertTrue(pathlib.Path(cb.resolve_asset(fg.path)).is_file())
+
+    def test_organic_english_exam_figure_groups(self):
+        code = "019011-exam-2017f-m-"
+        cb = self.bank["019011"]
+        for head, parts in (("02", ("02", "03", "04")), ("06", ("07",))):
+            q = self.bank.get(code + head)
+            self.assertFalse(q.quarantined)
+            self.assertEqual({f.path for f in q.stem_figures},
+                             {f"assets/{code}{part}-fig1.webp" for part in parts})
+            for f in q.stem_figures:
+                self.assertTrue(pathlib.Path(cb.resolve_asset(f.path)).is_file())
+        for part in ("03", "04", "07"):
+            alias = self.bank.get(code + part)
+            self.assertTrue(alias.quarantined)
+            self.assertFalse(alias.stem_figures)
 
     def test_ai_source_pictures_survive_canonical_grouping(self):
         cb = self.bank["011119"]
