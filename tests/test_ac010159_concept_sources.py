@@ -49,3 +49,23 @@ class ControlConceptAudit(unittest.TestCase):
         self.assertIn("奇数", self.q[72]["answer"]["md"])
         self.assertIn("偶数", self.q[78]["answer"]["md"])
         self.assertIn("驻点只是候选", self.q[75]["solution"]["md"])
+
+    def test_nyquist_sign_and_padé_limits(self):
+        import cmath
+        # L=2/(s-1) has P=1; the image of 1+L passes CCW around 0.
+        points=[1+0j]+[1+2/(-1+1j*(i/30)) for i in range(-900,901)]+[1+0j]
+        turns=sum(cmath.phase(y/x) for x,y in zip(points,points[1:]))/(2*math.pi)
+        self.assertAlmostEqual(turns,1)
+        self.assertIn("Z=P+N",self.q[93]["answer"]["md"])
+        self.assertIn("R=-N",self.q[93]["solution"]["md"])
+        for x in (.0005,.001,.002):
+            approx=(1-x/2)/(1+x/2)
+            self.assertLess(abs(approx-math.exp(-x)),x*x*x/10)
+        self.assertIn("新增元素",self.q[119]["solution"]["md"])
+
+    def test_minimum_phase_definition_distinguishes_inverses(self):
+        for w in (.1,1,10):
+            h=(2-1j*w)/(2+1j*w)
+            self.assertAlmostEqual(abs(h),1)
+        self.assertIn("分子分母必须同阶",self.q[116]["answer"]["md"])
+        self.assertIn("一阶零点",self.q[103]["solution"]["md"])
