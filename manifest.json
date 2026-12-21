@@ -13,11 +13,11 @@
   "stats": {
     "courses": 160,
     "questions": 35485,
-    "quarantined": 6087,
+    "quarantined": 6103,
     "by_origin": {
-      "official": 4247,
+      "official": 4140,
       "community": 3591,
-      "ai": 27647
+      "ai": 27754
     }
   },
   "courses": [
@@ -190,13 +190,15 @@
       "department": "计算机科学与技术学院",
       "category": "common",
       "total": 1534,
-      "quarantined": 59,
+      "quarantined": 68,
       "by_origin": {
-        "official": 1038,
+        "official": 980,
         "community": 39,
-        "ai": 457
+        "ai": 515
       },
       "exam_years": [
+        2010,
+        2011,
         2018,
         2019,
         2020,
@@ -210,9 +212,9 @@
         "meta": "courses/CS1003/meta.json"
       },
       "sha256": {
-        "questions": "c0bc5139df81c3cdaecbacc66b4a830d1593a1406f5158ce8c3b54781b97af7d",
+        "questions": "a627a499095556b09a0def4fcc9a5d29bf26c5b49b8b467d3f08ffae42ffa36b",
         "taxonomy": "46fa2b6f45eaacfac22a15a73debdc51f2dca04a5202afc6c1c8adc16858c663",
-        "meta": "6c9ea4de7ebfa690c222ecaf434f11dfdb3d61f8c56b8e78773ca32296456d72"
+        "meta": "ba1fc1c2052a5d00f875db070155f52634bcb464449d8e3443f18d32c6b917fc"
       }
     },
     {
@@ -2654,11 +2656,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 858,
-      "quarantined": 71,
+      "quarantined": 78,
       "by_origin": {
-        "official": 311,
+        "official": 262,
         "community": 0,
-        "ai": 547
+        "ai": 596
       },
       "exam_years": [
         2013
@@ -2669,9 +2671,9 @@
         "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "questions": "59c61fbe22297cd1ec12b9c01a338829e1915bf5e5f788337f856598dba9d3cd",
+        "questions": "ca09ae4c80c0c3cda508f6c010af1ab25bb2bd9387df5566acde78cc35307c0e",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "meta": "4cff4bb0d69af32ace8a401125c1c957be0fbe94a1aa595f1f8ddaed1af892f2"
+        "meta": "2b0c8f86b6a36240c5e59ff8c4dc0f0dab478ff0e8ba3b81820cf668b5f3770b"
       }
     },
     {
