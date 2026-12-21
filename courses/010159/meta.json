@@ -11,9 +11,9 @@
     "quarantined": 19,
     "taxonomy_nodes": 35,
     "by_origin": {
-      "official": 744,
+      "official": 707,
       "community": 0,
-      "ai": 114
+      "ai": 151
     },
     "by_type": {
       "blank": 10,
@@ -80,7 +80,7 @@
     "taxonomy": "courses/010159/taxonomy.json"
   },
   "sha256": {
-    "questions": "7309cd801e2e39a5c5daf542b2af8e82bf5723b30209b06f300feeb0a896aa39",
+    "questions": "174c26649227e3957366c77f5baacf262c67eeb41cb8d4bdc146f992b1fad365",
     "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86"
   }
 }

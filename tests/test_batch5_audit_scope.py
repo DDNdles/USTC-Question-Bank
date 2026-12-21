@@ -49,10 +49,6 @@ class TestBatch5Audit(unittest.TestCase):
                 "010159-drill-tut1-02",
                 "010159-drill-tut2-01",
             ],
-            "011119": [
-                "011119-hw-23",
-                "011119-hw-73",
-            ],
             "011174": [
                 "011174-exam-2022s-quiz-26",
             ],
@@ -73,6 +69,17 @@ class TestBatch5Audit(unittest.TestCase):
         self.assertFalse(q["quality"]["quarantined"])
         self.assertIn("WA–NT", q["stem"]["md"])
         self.assertIn("T孤立", q["stem"]["md"])
+
+    def test_ai_abstract_conditions_replace_two_unavailable_figures(self):
+        rows=load_course("011119")
+        x,y=(rows[f"011119-hw-{i}"] for i in (23,73))
+        self.assertFalse(x["quality"]["quarantined"])
+        self.assertIn("沿MAX、MIN交替",x["stem"]["md"])
+        self.assertIn("任一相关MIN祖先上界",x["answer"]["md"])
+        self.assertFalse(y["quality"]["quarantined"])
+        self.assertIn("两读数给N条件独立",y["stem"]["md"])
+        self.assertIn("(1−2e)²",y["answer"]["md"])
+        self.assertIn("观测概率非零",y["solution"]["md"])
 
     def test_011146_unavailable_homework_figures_stay_quarantined(self):
         rows = load_course("011146")

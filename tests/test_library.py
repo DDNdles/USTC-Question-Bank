@@ -453,7 +453,7 @@ class TestQuestionBank(unittest.TestCase):
             ("010196", 19, 19),  # exact count after grouped duplicate-figure removal
             ("010205", 12, 12),  # 13 distinct images across 12 canonical exercises
             ("010197", 14, 14),  # 14 assets verified after reuniting source problems
-            ("011119", 42, 42),  # one canonical figure owner after source grouping
+            ("011119", 37, 37),  # source-equivalent homework tables and single canonical figures
             ("011186", 8, 8),  # after source, figure and canonical question checks
             ("011705", 3, 3),
             ("002001", 29, 29),
