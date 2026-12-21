@@ -416,7 +416,7 @@ class TestQuestionBank(unittest.TestCase):
             ("PHYS1003A", 23, 22),
             ("210050", 341, 341),
             ("023181", 295, 285),  # shared chapter 9–10 figures retain one owning primary ID
-            ("EE2003", 20, 20),
+            ("EE2003", 19, 19),  # seven byte-identical copies of the bus diagram use the canonical owner
             ("PHYS1001B", 109, 108),  # canonical diagrams replace repeated part-images; retained noisy scan is context
             ("PHYS1002B", 35, 35),
             ("PHYS1004H", 10, 10),
@@ -486,6 +486,17 @@ class TestQuestionBank(unittest.TestCase):
                     self.assertTrue(figures)
                     for f in figures:
                         self.assertTrue(pathlib.Path(cb.resolve_asset(f.path)).is_file())
+
+    def test_embedded_recollection_figure_has_canonical_owner(self):
+        cb = self.bank["EE2003"]
+        for number in ("07", "50", "52", "54"):
+            q = self.bank.get(f"EE2003-exam-2024s-f2-{number}")
+            with self.subTest(number=number):
+                self.assertFalse(q.quarantined)
+                figures = (*q.stem_figures, *q.solution_figures)
+                self.assertTrue(figures)
+                for f in figures:
+                    self.assertTrue(pathlib.Path(cb.resolve_asset(f.path)).is_file())
 
     def test_grouped_electromagnetism_figures_and_subparts(self) -> None:
         # The scan repeats each figure alongside several fragments of one

@@ -36,3 +36,19 @@ class ControlCalculationAudit(unittest.TestCase):
             with Image.open(path) as im:
                 im.load()
                 self.assertEqual(im.size,(f['width'],f['height']))
+
+    def test_exact_curves_prevent_false_acceptance(self):
+        self.assertIn("不达标",q(23)["answer"]["md"])
+        self.assertIn("3.98%",q(23)["answer"]["md"])
+        self.assertIn("8.04%",q(23)["answer"]["md"])
+        self.assertIn("58.93%",q(25)["answer"]["md"])
+        self.assertIn("1.40 rad/s",q(29)["answer"]["md"])
+        self.assertIn("33.425",q(30)["answer"]["md"])
+
+    def test_clinical_scope_row_is_not_a_technical_solution(self):
+        x=q(31)
+        self.assertTrue(x["quality"]["quarantined"])
+        self.assertIsNone(x["source"]["url"])
+        self.assertEqual(x["solution"]["steps"],[])
+        self.assertEqual(x["stem"]["figures"],[])
+        self.assertEqual(x["solution"]["md"],"该项不是可答练习；仅作资料边界登记。")

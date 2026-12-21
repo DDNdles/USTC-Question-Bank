@@ -13,11 +13,11 @@
   "stats": {
     "courses": 157,
     "questions": 35465,
-    "quarantined": 5224,
+    "quarantined": 5250,
     "by_origin": {
-      "official": 6545,
+      "official": 6485,
       "community": 3740,
-      "ai": 25180
+      "ai": 25240
     }
   },
   "courses": [
@@ -509,7 +509,7 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 510,
-      "quarantined": 35,
+      "quarantined": 60,
       "by_origin": {
         "official": 122,
         "community": 0,
@@ -525,9 +525,9 @@
         "meta": "courses/EE2003/meta.json"
       },
       "sha256": {
-        "questions": "fc998222a52ed2ac6ad76b9a808ad80f08fb85c9207d4bae41a3173f7f601672",
+        "questions": "45c34bfe97195fd730759b2459ca4cfc12052858daa6d466e58fb8f4cbfcafbe",
         "taxonomy": "dfde976ca54c9c51f5dc6d9ccec5579918d851afde72c676b37d918d7f1a3e77",
-        "meta": "55b76628ad35ca795350a79a9109637edbc59a7283343ba54e33320e913a3eae"
+        "meta": "0dd6f94d7c8540b0664be6a1d3649bdaf2a84251c5440ecf26657581f6dce265"
       }
     },
     {
@@ -2670,9 +2670,9 @@
         "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "questions": "c8db4e6256e75b6b704547ec953dbfb5e6df88bbc9a3e13cfff60324219c4c52",
+        "questions": "aab2d27945974f58bd85e420dcd33c41bc661406b383226eabe1f45e331904c0",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "meta": "eaa249bb7164eac54386b4ca1dba2bf191da44ee496eac8b6e9e806b624b7378"
+        "meta": "2fe370d62ace7d3ff3381e17fe13607a21407445e684e0d4ad22c8c169437e61"
       }
     },
     {
@@ -2789,11 +2789,11 @@
       "department": "计算机科学与技术学院",
       "category": "professional",
       "total": 556,
-      "quarantined": 140,
+      "quarantined": 141,
       "by_origin": {
-        "official": 220,
+        "official": 160,
         "community": 0,
-        "ai": 336
+        "ai": 396
       },
       "exam_years": [
         2019,
@@ -2807,9 +2807,9 @@
         "meta": "courses/011119/meta.json"
       },
       "sha256": {
-        "questions": "3f4217b3f1fefa47b137695746527ca7c8ce3419b5d93dd9247164afe8264f96",
+        "questions": "8a240a37b9c92a711937d5bfae8d3f471330f8bcace11da7a230a5672f585f13",
         "taxonomy": "b2ffbbdd001831b47d30fae8be2e68fc85d659c64553ea4cdfeaa1cb548ae960",
-        "meta": "a84b1b43963d14a077b7ecedd783fb07d5c92bac4e73659c783c991544aab167"
+        "meta": "794da928276631a6866ffff9940c3efaa645a754c89b2d97bcc183263c007dca"
       }
     },
     {
