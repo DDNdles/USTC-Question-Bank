@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "course_code": "003156",
+  "nodes": [
+    {
+      "id": "pc3.lattice",
+      "parent_id": null,
+      "level": 1,
+      "name": "晶体点格与离子晶体",
+      "chapter_ref": "晶体结构"
+    },
+    {
+      "id": "pc3.lattice.voids",
+      "parent_id": "pc3.lattice",
+      "level": 2,
+      "name": "密堆填隙、电中性与配位",
+      "chapter_ref": "晶体结构"
+    },
+    {
+      "id": "pc3.lattice.radii",
+      "parent_id": "pc3.lattice",
+      "level": 2,
+      "name": "离子半径与晶格常数",
+      "chapter_ref": "晶体结构"
+    },
+    {
+      "id": "pc3.lattice.prototypes",
+      "parent_id": "pc3.lattice",
+      "level": 2,
+      "name": "立方与六方晶体结构原型",
+      "chapter_ref": "晶体结构"
+    },
+    {
+      "id": "pc3.lattice.bravais",
+      "parent_id": "pc3.lattice",
+      "level": 2,
+      "name": "布拉菲格子与换基",
+      "chapter_ref": "晶体结构"
+    },
+    {
+      "id": "pc3.polarization",
+      "parent_id": null,
+      "level": 1,
+      "name": "铁电位移与晶胞极化",
+      "chapter_ref": "晶体结构"
+    }
+  ]
+}

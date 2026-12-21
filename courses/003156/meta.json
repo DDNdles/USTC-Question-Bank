@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "code": "003156",
+  "name": "物理化学III",
+  "name_en": "Physical Chemistry III",
+  "department": "化学与材料科学学院",
+  "category": "professional",
+  "description": "物理化学 III 的历史公开练习。目前仅收录 2021 秋 003156.01 课程表 HW2 的晶体结构与离子点电荷问点，并列出可复用的旧题。未宣称整学期覆盖。",
+  "stats": {
+    "total": 5,
+    "quarantined": 0,
+    "taxonomy_nodes": 6,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 5
+    },
+    "by_type": {
+      "proof": 1,
+      "solve": 4
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 2,
+      "3": 3,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "physchem3_2021f_hw02_crystal",
+      "count": 5,
+      "rights": "third_party_notes",
+      "description": "2021 秋公众课程表的 HW2 链接，文件自题作业1；6 个主号 24 个问点中 5 条新记录覆盖 11 项，其余 13 项作完全旧法复用。"
+    }
+  ],
+  "known_notes": [
+    "保留课表 HW2 与 PDF 首题作业1 的标题差异，未获取同表 HW1 确认是否相关。其他作业、讲义和解答不在本次范围。",
+    "晶体结构题采用理想近邻和名义电荷模型；占位未指定时的配位数只给平均，晶格常数缺参考且不相容时不擅设数值。详见 COVERAGE.md。"
+  ],
+  "files": {
+    "questions": "courses/003156/questions.jsonl",
+    "taxonomy": "courses/003156/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "8753357e96471efbcf111f2eef6a33a60b96614a325fb59cab7cb7a3fc911282",
+    "taxonomy": "6984d0c366bcd3282536c7e334c70203fc996faf81587f6b12e290a3cfb5c4fc"
+  }
+}
