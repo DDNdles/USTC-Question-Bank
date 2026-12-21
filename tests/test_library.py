@@ -479,7 +479,11 @@ class TestQuestionBank(unittest.TestCase):
         self.assertEqual(len(active), sum(not q.quarantined for q in with_figures))
         paths = {f.path for q in with_figures
                  for f in (*q.stem_figures, *q.answer_figures, *q.solution_figures)}
-        self.assertGreaterEqual(len(paths), 306)
+        # Scope-only or redundant source crops may be removed, but no referenced
+        # asset can vanish, and every physical asset must have a visible owning row.
+        root = pathlib.Path(cb.resolve_asset("assets/019011-exam-2020f-quiz-21-fig1.webp")).parent
+        self.assertEqual(paths, {p.relative_to(root.parent).as_posix()
+                                 for p in root.rglob("*") if p.is_file()})
         for path in paths:
             self.assertTrue(pathlib.Path(cb.resolve_asset(path)).is_file())
         for base, subject, parts, expected in (

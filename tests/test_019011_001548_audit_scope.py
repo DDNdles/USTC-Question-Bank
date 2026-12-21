@@ -62,7 +62,6 @@ class TestOrganicAndComplexBatch2Audit(unittest.TestCase):
             "019011-exam-2021f-m-24",
             "019011-exam-2016f-f-sol-20",
             "019011-exam-undated-quiz-sol2-11",
-            "019011-exam-undated-quiz-sol2-20",
             # Text-solvable figure mentions stay active
             "019011-exam-2016f-f-12",
             "019011-exam-2018f-f-01",
@@ -71,6 +70,13 @@ class TestOrganicAndComplexBatch2Audit(unittest.TestCase):
             "019011-mooc-ch6-03",
         ):
             self.assertFalse(rows[qid]["quality"]["quarantined"], msg=qid)
+
+        # The original tenth structure is retained by the complete source question.
+        complete = rows["019011-exam-undated-quiz-sol2-11"]
+        special = rows["019011-exam-undated-quiz-sol2-20"]
+        self.assertEqual(special["quality"]["overlap_hint"], complete["id"])
+        self.assertTrue(any(f["path"].endswith("quiz-sol2-20-sol1.webp") for f in complete["stem"]["figures"]))
+        self.assertIn("2-氯-4-硝基", complete["answer"]["md"])
 
     def test_019011_same_item_image_uses_complete_paper_as_canonical(self):
         rows = load_course("019011")

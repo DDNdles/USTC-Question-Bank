@@ -14,6 +14,34 @@ ROWS = {
 
 
 class TestComputerNetworksAudit(unittest.TestCase):
+    def test_tutorial_packet_trace_and_real_scope(self):
+        a=ROWS["011144-drill-tut-27"]
+        self.assertTrue(a["stem"]["figures"])
+        self.assertIn("R3",a["solution"]["md"])
+        self.assertEqual(ROWS["011144-drill-tut-28"]["quality"]["overlap_hint"],a["id"])
+        self.assertIn("≥",ROWS["011144-drill-tut-23"]["answer"]["md"])
+        self.assertIn("186",ROWS["011144-drill-tut-40"]["solution"]["md"])
+        self.assertIn(".117",ROWS["011144-drill-tut-41"]["solution"]["md"])
+        self.assertTrue(ROWS["011144-drill-tut-33"]["quality"]["quarantined"])
+
+    def test_review_forwarding_tables_recovered_from_originals(self):
+        for n,want in [(26,"B"),(31,"194.17.24.2/S1"),(34,"TTL=61"),(41,"D"),(42,"B")]:
+            r=ROWS[f"011144-drill-rev-{n}"]
+            self.assertTrue(r["stem"]["figures"])
+            self.assertFalse(r["quality"]["quarantined"])
+            self.assertIn(want,r["answer"]["md"])
+        for n,main in [(32,31),(33,31),(35,34),(36,34)]:
+            self.assertEqual(ROWS[f"011144-drill-rev-{n}"]["quality"]["overlap_hint"], f"011144-drill-rev-{main}")
+
+    def test_recovered_past_paper_review_diagrams(self):
+        for n, needle in [(13,"D"),(14,"202.118.3.2/32"),(17,"45"),(19,"203.10.2.6"),(21,".254/30")]:
+            r=ROWS[f"011144-drill-rev-{n}"]
+            self.assertFalse(r["quality"]["quarantined"])
+            self.assertTrue(r["stem"]["figures"])
+            self.assertIn(needle,r["answer"]["md"])
+        for n,main in [(15,14),(16,14),(18,17),(20,19),(22,21),(23,21),(24,21)]:
+            self.assertEqual(ROWS[f"011144-drill-rev-{n}"]["quality"]["overlap_hint"], f"011144-drill-rev-{main}")
+
     def test_internet_checksum_networking_verified(self):
         data = b"Networking"
         words = [(data[i] << 8) + data[i + 1] for i in range(0, len(data), 2)]
@@ -163,13 +191,6 @@ class TestComputerNetworksAudit(unittest.TestCase):
             "011144-exam-2020f-m-13",
             "011144-exam-2020f-m-19",
             "011144-exam-2022f-f-19",
-            "011144-drill-rev-13",
-            "011144-drill-rev-17",
-            "011144-drill-rev-19",
-            "011144-drill-rev-21",
-            "011144-drill-rev-31",
-            "011144-drill-rev-41",
-            "011144-drill-rev-42",
             "011144-drill-tut-40",
         ]
         for qid in quarantined_figs:

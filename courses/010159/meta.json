@@ -8,12 +8,12 @@
   "description": "中国科学技术大学《自动控制原理》题库：区分2013年硕士入学考试原卷、2021–2022学生回忆、课程复习练习、习题课转录及《现代控制系统（第十二版）》教材练习。独立答案不等同教师评分；资料缺要素或范围受限的历史记录不作独立抽题。",
   "stats": {
     "total": 858,
-    "quarantined": 60,
+    "quarantined": 62,
     "taxonomy_nodes": 35,
     "by_origin": {
-      "official": 435,
+      "official": 411,
       "community": 0,
-      "ai": 423
+      "ai": 447
     },
     "by_type": {
       "blank": 10,
@@ -81,7 +81,7 @@
     "taxonomy": "courses/010159/taxonomy.json"
   },
   "sha256": {
-    "questions": "9d80dedeb9be3bc882f7323389e48adf6df3fd2175368f3a789589f2c929a940",
+    "questions": "007c6d906cf54ef6c0b62c71db050bea88892cbaae92f6c12effcb7b3dbe1c5e",
     "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86"
   }
 }
