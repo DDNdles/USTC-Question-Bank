@@ -44,7 +44,6 @@ class TestBatch5Audit(unittest.TestCase):
                 "011146-hw-40",
             ],
             "010159": [
-                "010159-tb-339",
                 "010159-drill-tut1-01",
             ],
             "011174": [
@@ -56,6 +55,18 @@ class TestBatch5Audit(unittest.TestCase):
             for qid in qids:
                 self.assertTrue(rows[qid]["quality"]["quarantined"], msg=qid)
                 self.assertEqual(rows[qid]["quality"]["quarantine_reason"], "missing_required_figure", msg=qid)
+
+    def test_control_nichols_original_readback(self):
+        import hashlib
+        q = load_course("010159")["010159-tb-339"]
+        self.assertFalse(q["quality"]["quarantined"])
+        self.assertTrue(q["source"]["url"].endswith("#page=743"))
+        self.assertIn("1,3,6,10", q["stem"]["md"])
+        self.assertIn("由图补录", q["stem"]["md"])
+        self.assertIn("9.5–10 rad/s", q["answer"]["md"])
+        f, = q["solution"]["figures"]
+        p = ROOT / "courses/010159" / f["path"]
+        self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(), f["sha256"])
 
     def test_control_original_dorf_figure_restored(self):
         rows=load_course("010159")
