@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "course_code": "001M06",
+  "nodes": [
+    {
+      "id": "acg.geometry",
+      "parent_id": null,
+      "level": 1,
+      "name": "几何处理",
+      "chapter_ref": "曲面重建"
+    },
+    {
+      "id": "acg.geometry.implicit",
+      "parent_id": "acg.geometry",
+      "level": 2,
+      "name": "隐式曲面与点云重建",
+      "chapter_ref": "曲面重建"
+    }
+  ]
+}

@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 159,
-    "questions": 35483,
+    "courses": 160,
+    "questions": 35484,
     "quarantined": 5711,
     "by_origin": {
       "official": 5360,
       "community": 3740,
-      "ai": 26383
+      "ai": 26384
     }
   },
   "courses": [
@@ -4883,6 +4883,31 @@
         "questions": "dfb0c5cd978beb8c88e8c1cef122aaa0051665cc0a051347dba774b018b429d0",
         "taxonomy": "bd5e3380b8cb62ac1d0725e3a2693d46879aa49d0deb441ca50557bbc7e1c8c1",
         "meta": "fc1997b81d08237ddc023f475627dbd165618cbe0ba404f14571c473f2c14ea8"
+      }
+    },
+    {
+      "code": "001M06",
+      "name": "计算机图形学前沿",
+      "name_en": "Advanced Computer Graphics",
+      "department": "数学科学学院",
+      "category": "professional",
+      "total": 1,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 1
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/001M06/questions.jsonl",
+        "taxonomy": "courses/001M06/taxonomy.json",
+        "meta": "courses/001M06/meta.json"
+      },
+      "sha256": {
+        "questions": "4353487239d2090e00e13dc100bc41f491a0a58987b113af5eeb2229c195ed2b",
+        "taxonomy": "3fc0f668c13efb3a3779d93d925ffdb1f92348b55e5953226f551e0b06ef7170",
+        "meta": "ae1a5b00c5d2293932bf8015db392c5eaae2a5dc0caf7f2c97061b1ec2532aa1"
       }
     }
   ]

@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "code": "001M06",
+  "name": "计算机图形学前沿",
+  "name_en": "Advanced Computer Graphics",
+  "department": "数学科学学院",
+  "category": "professional",
+  "description": "数学科学学院暑期计算机图形学前沿。当前仅覆盖 2026 暑期 001M06.01 的第 55 项点云隐式重建基本实践，不代表全年或全部备选项目。",
+  "stats": {
+    "total": 1,
+    "quarantined": 0,
+    "taxonomy_nodes": 2,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 1
+    },
+    "by_type": {
+      "solve": 1
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "acg_2026summer_project55_rbf",
+      "count": 1,
+      "rights": "third_party_notes",
+      "description": "历史公开选题 #55 的基本实验；独立合成样本、实测网格和原创图。"
+    }
+  ],
+  "known_notes": [
+    "物理来源为选题目录，不是期末试卷。课程项目选择、报告形式和原行政提交要求不属于本条实验覆盖。",
+    "只做一种开源 RBF 路线；未收录其他题卡、扩展算法、外部资产与学生报告。详见 COVERAGE.md。"
+  ],
+  "files": {
+    "questions": "courses/001M06/questions.jsonl",
+    "taxonomy": "courses/001M06/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "4353487239d2090e00e13dc100bc41f491a0a58987b113af5eeb2229c195ed2b",
+    "taxonomy": "3fc0f668c13efb3a3779d93d925ffdb1f92348b55e5953226f551e0b06ef7170"
+  }
+}
