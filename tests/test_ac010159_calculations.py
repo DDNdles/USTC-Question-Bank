@@ -52,3 +52,17 @@ class ControlCalculationAudit(unittest.TestCase):
         self.assertEqual(x["solution"]["steps"],[])
         self.assertEqual(x["stem"]["figures"],[])
         self.assertEqual(x["solution"]["md"],"该项不是可答练习；仅作资料边界登记。")
+
+    def test_last_calc_uses_actual_models_at_frequency_limits(self):
+        # DC gain is 0.04, and the two stable poles only lower this
+        # already sub-unity magnitude factor below one.
+        self.assertAlmostEqual(.2/5,.04)
+        for w in (0, .1, 1, 7, 20, 150):
+            z=1j*w
+            L=(z+.2)/((z+5)*(1+.25*z)*(1+.5*z))
+            self.assertLess(abs(L),1)
+        self.assertIn("0.04",q(34)["solution"]["md"])
+        self.assertIn("45.26",q(33)["answer"]["md"])
+        self.assertIn("44.33",q(33)["solution"]["md"])
+        self.assertIn("17.24%",q(37)["answer"]["md"])
+        self.assertIn("40.93",q(39)["answer"]["md"])
