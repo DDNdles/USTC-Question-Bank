@@ -8,18 +8,18 @@
   "description": "中国科学技术大学《有机化学A1》（课号 019011）结构化题库，收录 2013–2025 学年24 套期中/期末/小测真题与参考解答（721 题）、《有机化学A1》分章课件与 2024 版讲义（584 题）、MOOC 第 1–13 讲单元作业（115 题）、《有机化学反应机理的书写艺术》中译习题与答案（53 题）等77 份来源共 1,559 题，覆盖 40 个二级知识点，其中 726 题附原卷/解答参考答案（origin=official）、833 题由模型求解，并附 186 题次 310 张经去底与高分辨率裁剪的灰度 WebP 反应式与结构图。",
   "stats": {
     "total": 1559,
-    "quarantined": 174,
+    "quarantined": 255,
     "taxonomy_nodes": 50,
     "by_origin": {
-      "official": 531,
+      "official": 418,
       "community": 0,
-      "ai": 1028
+      "ai": 1141
     },
     "by_type": {
-      "blank": 163,
+      "blank": 142,
       "multi": 9,
-      "single": 259,
-      "solve": 1128
+      "single": 228,
+      "solve": 1180
     },
     "by_difficulty": {
       "1": 24,
@@ -79,7 +79,7 @@
     "taxonomy": "courses/019011/taxonomy.json"
   },
   "sha256": {
-    "questions": "b37b41b26695395301677b4cb7299f4047466cf3d0d82e4681de5d4eb8114ef2",
+    "questions": "f377e54d2245b9ad13f2d9733583b019a76fa80657eff417963eaf205914a291",
     "taxonomy": "0dadf63d5ed2f1e1f1d999558e16d09f30f79aa435199dd2f6f3ac5b23c6fbef"
   }
 }

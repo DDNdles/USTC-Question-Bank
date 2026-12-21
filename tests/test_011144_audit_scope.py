@@ -87,18 +87,35 @@ class TestComputerNetworksAudit(unittest.TestCase):
         self.assertIn("第19轮阈值21、窗口4", c["answer"]["md"])
         self.assertIn("#page=2", c["source"]["url"])
 
+    def test_network_topologies_and_missing_subnet_difference(self):
+        for n, needle in [(194,"254.248/30"),(198,"40005"),(201,"h5,h6"),(202,"顺时针"),(204,"默认拒绝")]:
+            r=ROWS[f"011144-tb-{n}"]
+            self.assertFalse(r["quality"]["quarantined"])
+            self.assertIn(needle, r["answer"]["md"]+r["solution"]["md"])
+            self.assertTrue(r["stem"]["figures"])
+        p4=ROWS["011144-tb-186"]
+        self.assertIn("最少2槽",p4["answer"]["md"])
+        self.assertIn("3槽",p4["answer"]["md"])
+
+    def test_simple_paths_on_verified_graph(self):
+        r=ROWS["011144-tb-228"]
+        self.assertFalse(r["quality"]["quarantined"])
+        g={}
+        for a,b in ["uv","uw","ux","vw","vx","xw","xy","wy","wz","yz"]:
+            g.setdefault(a,set()).add(b);g.setdefault(b,set()).add(a)
+        def paths(p):
+            return [p] if p[-1]=="u" else sum((paths(p+j) for j in g[p[-1]] if j not in p),[])
+        for route in paths("y"):
+            self.assertIn(route,r["solution"]["md"])
+        self.assertIn(str(len(paths("y")))+"条",r["answer"]["md"])
+        self.assertTrue(r["stem"]["figures"])
+
     def test_missing_required_figure_quarantines_and_text_solvable_preserved(self):
         quarantined_figs = [
             "011144-exam-2018f-f2-04",
             "011144-exam-2020f-m-13",
             "011144-exam-2020f-m-19",
             "011144-exam-2022f-f-19",
-            "011144-tb-194",
-            "011144-tb-198",
-            "011144-tb-201",
-            "011144-tb-202",
-            "011144-tb-204",
-            "011144-tb-228",
             "011144-tb-242",
             "011144-tb-244",
             "011144-tb-245",

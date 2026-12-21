@@ -434,7 +434,7 @@ class TestQuestionBank(unittest.TestCase):
             ("PHYS1005B", 3, 3),
             ("PHYS1003B", 23, 23),
             ("009501", 67, 66),
-            ("019011", 185, 185),  # same-paper image consolidated at canonical question
+            ("019011", 181, 181),  # consolidated duplicates; canonical images and digests tested
             ("PHYS1010", 1, 1),
             ("019012", 15, 15),
             ("022392", 19, 18),
