@@ -15,9 +15,9 @@
     "questions": 35460,
     "quarantined": 5056,
     "by_origin": {
-      "official": 7102,
+      "official": 7054,
       "community": 3740,
-      "ai": 24618
+      "ai": 24666
     }
   },
   "courses": [
@@ -2657,9 +2657,9 @@
       "total": 858,
       "quarantined": 19,
       "by_origin": {
-        "official": 792,
+        "official": 744,
         "community": 0,
-        "ai": 66
+        "ai": 114
       },
       "exam_years": [
         2013
@@ -2670,9 +2670,9 @@
         "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "questions": "23f09fce2b764230b7111a38f54b4d3e7cb0375b042e4774803a1544807d37b8",
+        "questions": "7309cd801e2e39a5c5daf542b2af8e82bf5723b30209b06f300feeb0a896aa39",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "meta": "21a37894eb283c94e9ac68da628bdb1b42b57389928be25fffa4e6396221c4d9"
+        "meta": "77c0c7e5965e9ca443ade44a4cf3c1ca5945a88994092a2842a0ba9fae6ac9d9"
       }
     },
     {
