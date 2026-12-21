@@ -135,7 +135,12 @@ class TestQualityRegressions(unittest.TestCase):
         q_csa17 = self.bank.get("CS1002A-exam-2023f-m-17")
         self.assertEqual(len(q_csa17.stem_figures), 3)
         self.assertIn("只有 **c**", self.bank.get("CS1002A-hw4-04").answer_md)
-        self.assertEqual(self.bank.get("CS1003-exam-2025f-f-24").answer_md, "DE")
+        cs_file = self.bank.get("CS1003-exam-2025f-f-24")
+        self.assertEqual(cs_file.answer_md, "BDE")
+        self.assertIn("从传入的流格式化读取", next(x.md for x in cs_file.options if x.key == "B"))
+        invalid_choice = self.bank.get("CS1003-exam-2025f-f-23")
+        self.assertTrue(invalid_choice.quarantined)
+        self.assertIn("仅存档，不用于评分", invalid_choice.note)
         self.assertEqual(self.bank.get("PHYS1005A-exam-2026-f-01").answer_md, "B")
         self.assertEqual(self.bank.get("PHYS1005A-exam-2026-f-03").answer_md, "B")
 
