@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《计算机原理与嵌入式系统》（课号 EE2003）结构化题库，收录胡访宇主编《计算机原理与嵌入式系统》第 1–8 章全部 295 道章末习题、24 道课程作业补充题，以及 2019–2024 年期末真题与题型示意卷共 4 套（186 题），合计 505 题、覆盖 45 个二级知识点，其中 122 题采用课程作业参考答案/习题课与第 8 章官方解析（origin=official），383 题由模型独立求解并配分步解析。",
   "stats": {
     "total": 510,
-    "quarantined": 22,
+    "quarantined": 35,
     "taxonomy_nodes": 53,
     "by_origin": {
       "official": 122,
@@ -63,7 +63,7 @@
     "taxonomy": "courses/EE2003/taxonomy.json"
   },
   "sha256": {
-    "questions": "8d23a702724bab5910d90e88473d50464888a3984ea7ccf1f4e2b92a302cc377",
+    "questions": "fc998222a52ed2ac6ad76b9a808ad80f08fb85c9207d4bae41a3173f7f601672",
     "taxonomy": "dfde976ca54c9c51f5dc6d9ccec5579918d851afde72c676b37d918d7f1a3e77"
   }
 }
