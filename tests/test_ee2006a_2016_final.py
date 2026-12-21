@@ -17,7 +17,12 @@ class SignalsFinal2016(unittest.TestCase):
         for key, q in Q.items():
             page = 1 if key.startswith('01.') else 2
             self.assertIn(f'第二学期期末试卷.pdf#page={page}', unquote(q['source']['url']))
-            self.assertIn('第二学期期末答案.pdf#page=', unquote(q['answer']['origin_detail']))
+            if key == '01.1':
+                self.assertEqual(q['answer']['origin'], 'ai')
+                self.assertIn('配套计分答案第1–4页', q['answer']['origin_detail'])
+                self.assertIn('与试卷相反', q['answer']['origin_detail'])
+            else:
+                self.assertIn('第二学期期末答案.pdf#page=', unquote(q['answer']['origin_detail']))
 
     def test_advance(self):
         self.assertIn(r'{e^{s}}', Q['01.4']['stem']['md'])

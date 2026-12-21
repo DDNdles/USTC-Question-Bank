@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 160,
-    "questions": 35484,
-    "quarantined": 6055,
+    "questions": 35485,
+    "quarantined": 6075,
     "by_origin": {
-      "official": 4434,
+      "official": 4351,
       "community": 3591,
-      "ai": 27459
+      "ai": 27543
     }
   },
   "courses": [
@@ -56,9 +56,9 @@
         "meta": "courses/001548/meta.json"
       },
       "sha256": {
-        "questions": "5e08664903f9402965b0f2c7e63d3f3e295d5be73bb19f4cb94b902c467e8d44",
+        "questions": "0b4ea2b12cd572f6836da188ec9f079fe9d72fb768173c85a5c11d1d39629549",
         "taxonomy": "3ad9d35e865c3c994901b9c4a25ad066f68a968c7924cbbd456bcdb7f07e6fcf",
-        "meta": "89b7cc9f80c7b585d8f090bb00de261deffa357c71b192011a4107511ceae52a"
+        "meta": "88810a661ae3d11e028ae15cf2b8da0d31103369ad14ea6e030d89285709db36"
       }
     },
     {
@@ -189,12 +189,12 @@
       "name_en": "Computer Programming",
       "department": "计算机科学与技术学院",
       "category": "common",
-      "total": 1533,
-      "quarantined": 43,
+      "total": 1534,
+      "quarantined": 49,
       "by_origin": {
-        "official": 1191,
+        "official": 1109,
         "community": 39,
-        "ai": 303
+        "ai": 386
       },
       "exam_years": [
         2018,
@@ -210,9 +210,9 @@
         "meta": "courses/CS1003/meta.json"
       },
       "sha256": {
-        "questions": "d97fcb1fef73efaf2c99e1eb72db5e07ba5984655ccf1c79d3c93e342a0495a0",
+        "questions": "1b7f271c51f462c85e5161017c0d8a44bec73355ea255f8c45227c9a597dea21",
         "taxonomy": "46fa2b6f45eaacfac22a15a73debdc51f2dca04a5202afc6c1c8adc16858c663",
-        "meta": "5e28bee328902061a8b77a50ebdc86f1ee0b75f1f3eb98aee4cb5801bcce4bb2"
+        "meta": "3c2853951f3335065d0f43e3ad8c736797c0f579ffb56863d787116c23895870"
       }
     },
     {
@@ -3517,11 +3517,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 115,
-      "quarantined": 41,
+      "quarantined": 55,
       "by_origin": {
-        "official": 24,
+        "official": 23,
         "community": 60,
-        "ai": 31
+        "ai": 32
       },
       "exam_years": [
         2012,
@@ -3538,9 +3538,9 @@
         "meta": "courses/EE2006A/meta.json"
       },
       "sha256": {
-        "questions": "e0784135a42ee730426603751d15fea2ffb6def1f50feeb17310cddb1ae92bf5",
+        "questions": "12d9b2508060f65af3ce4667b2f630ffe42398b60b382aa33227590bda15b821",
         "taxonomy": "5d588bb8b10c61946d465b5aca8f5399e777a0548d98e599302c6d477c765ebb",
-        "meta": "b710925655c5d64549c72d02a82d36d2166a558d7d98786e59b513ae01a6f875"
+        "meta": "da4e62eeb1576cf4c382f2394c641d0dde870996ceaa40a6206a39b900114ea9"
       }
     },
     {

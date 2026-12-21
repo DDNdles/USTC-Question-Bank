@@ -8,12 +8,12 @@
   "description": "信号与系统A：六份期中资料、五份期末试卷及2020年6月4日习题课补充例题。依原卷编号保留完整大题，拆分旧ID仅作导航；学生答卷、讲义解答和评分材料分别标注。",
   "stats": {
     "total": 115,
-    "quarantined": 41,
+    "quarantined": 55,
     "taxonomy_nodes": 20,
     "by_origin": {
-      "official": 24,
+      "official": 23,
       "community": 60,
-      "ai": 31
+      "ai": 32
     },
     "by_type": {
       "proof": 3,
@@ -69,7 +69,7 @@
     "taxonomy": "courses/EE2006A/taxonomy.json"
   },
   "sha256": {
-    "questions": "e0784135a42ee730426603751d15fea2ffb6def1f50feeb17310cddb1ae92bf5",
+    "questions": "12d9b2508060f65af3ce4667b2f630ffe42398b60b382aa33227590bda15b821",
     "taxonomy": "5d588bb8b10c61946d465b5aca8f5399e777a0548d98e599302c6d477c765ebb"
   }
 }

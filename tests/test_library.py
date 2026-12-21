@@ -386,7 +386,7 @@ class TestQuestionBank(unittest.TestCase):
         illustrated = c.query(has_figures=True)
         self.assertEqual({q.id for q in illustrated}, {
             "001548-exam-2022m-q01", "001548-exam-2023m-q01",
-            "001548-yan-c01-q17", "001548-mp1-c01-q19", "001548-yan-c09-q02",
+            "001548-yan-c01-q16", "001548-yan-c01-q17", "001548-mp1-c01-q19", "001548-yan-c09-q02",
             "001548-yan-c09-q04", "001548-mp1-c07-q02",
         })
         for q in illustrated:
