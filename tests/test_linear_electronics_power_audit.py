@@ -55,7 +55,7 @@ class PowerAmplifierAudit(unittest.TestCase):
                 self.assertFalse(q['quality']['quarantined'])
                 self.assertIsNone(q['quality']['overlap_hint'])
                 self.assertIn(phrase, q['answer']['md'])
-        for k in ('hw-8.11', 'hw-8.19'):
+        for k in ('hw-8.11', 'hw-8.20'):
             f, = self.rows[k]['solution']['figures']
             path = COURSE/f['path']
             self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), f['sha256'])

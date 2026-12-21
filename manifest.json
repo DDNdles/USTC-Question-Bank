@@ -13,11 +13,11 @@
   "stats": {
     "courses": 160,
     "questions": 35485,
-    "quarantined": 6075,
+    "quarantined": 6087,
     "by_origin": {
-      "official": 4351,
+      "official": 4247,
       "community": 3591,
-      "ai": 27543
+      "ai": 27647
     }
   },
   "courses": [
@@ -190,11 +190,11 @@
       "department": "计算机科学与技术学院",
       "category": "common",
       "total": 1534,
-      "quarantined": 49,
+      "quarantined": 59,
       "by_origin": {
-        "official": 1109,
+        "official": 1038,
         "community": 39,
-        "ai": 386
+        "ai": 457
       },
       "exam_years": [
         2018,
@@ -210,9 +210,9 @@
         "meta": "courses/CS1003/meta.json"
       },
       "sha256": {
-        "questions": "1b7f271c51f462c85e5161017c0d8a44bec73355ea255f8c45227c9a597dea21",
+        "questions": "c0bc5139df81c3cdaecbacc66b4a830d1593a1406f5158ce8c3b54781b97af7d",
         "taxonomy": "46fa2b6f45eaacfac22a15a73debdc51f2dca04a5202afc6c1c8adc16858c663",
-        "meta": "3c2853951f3335065d0f43e3ad8c736797c0f579ffb56863d787116c23895870"
+        "meta": "6c9ea4de7ebfa690c222ecaf434f11dfdb3d61f8c56b8e78773ca32296456d72"
       }
     },
     {
@@ -482,9 +482,9 @@
       "total": 407,
       "quarantined": 35,
       "by_origin": {
-        "official": 49,
+        "official": 41,
         "community": 0,
-        "ai": 358
+        "ai": 366
       },
       "exam_years": [
         2014,
@@ -497,9 +497,9 @@
         "meta": "courses/023181/meta.json"
       },
       "sha256": {
-        "questions": "e9bf4606072ee67836464758b2513f9b5f17961720c0481d199a3f656a151a54",
+        "questions": "e8223f04ef5d2b6f9dca5125d1f550df162d15fd031adbb5df95a6a66c52abd6",
         "taxonomy": "13b82f2c1c3797fac4df33f21bb080ddc0b0e2a336ea7a512f4f0c1e291b689a",
-        "meta": "ce18a1618461563cb66ad8c72e7e9ebec01583b45fdf0a0f3e70de0bc8a63193"
+        "meta": "ea74930b0bab463111a2ddfa6e82d2f0e3d61435cb4f25a2df1eddaa089fc9b3"
       }
     },
     {
@@ -2654,11 +2654,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 858,
-      "quarantined": 69,
+      "quarantined": 71,
       "by_origin": {
-        "official": 336,
+        "official": 311,
         "community": 0,
-        "ai": 522
+        "ai": 547
       },
       "exam_years": [
         2013
@@ -2669,9 +2669,9 @@
         "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "questions": "2e45c865bb19f431a03f5246b71f4c2144c756471f11e75c263a38670e5a108c",
+        "questions": "59c61fbe22297cd1ec12b9c01a338829e1915bf5e5f788337f856598dba9d3cd",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "meta": "a943824bc38076020c0a8f4eb2a5f8d419e3a7f8104f33c700af3b67f0eea9ec"
+        "meta": "4cff4bb0d69af32ace8a401125c1c957be0fbe94a1aa595f1f8ddaed1af892f2"
       }
     },
     {
