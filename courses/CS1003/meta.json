@@ -8,12 +8,12 @@
   "description": "中国科学技术大学《计算机程序设计》（C 语言，课号 CS1003 / CS1003L）结构化题库，收录 2018–2025 年 13 套期中/期末/补考/机考真题、2012/2024/2025 综合与模拟测试、公开 C 语言经典题库，以及指针专题与习题课练习，跨源同题已按 MD5 去重。",
   "stats": {
     "total": 1534,
-    "quarantined": 81,
+    "quarantined": 102,
     "taxonomy_nodes": 31,
     "by_origin": {
-      "official": 890,
+      "official": 689,
       "community": 39,
-      "ai": 605
+      "ai": 806
     },
     "by_type": {
       "blank": 305,
@@ -76,7 +76,7 @@
     "taxonomy": "courses/CS1003/taxonomy.json"
   },
   "sha256": {
-    "questions": "29d1d18a29aeeb49d605069debb607f2d86e381166b276c366e9bb6a989ce9e1",
+    "questions": "8347874bc35123d4f1a5c5a4a48067383053ad78e0d0af2a5699190611803b9b",
     "taxonomy": "46fa2b6f45eaacfac22a15a73debdc51f2dca04a5202afc6c1c8adc16858c663"
   }
 }

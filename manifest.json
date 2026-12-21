@@ -13,11 +13,11 @@
   "stats": {
     "courses": 160,
     "questions": 35485,
-    "quarantined": 6119,
+    "quarantined": 6148,
     "by_origin": {
-      "official": 4001,
+      "official": 3748,
       "community": 3591,
-      "ai": 27893
+      "ai": 28146
     }
   },
   "courses": [
@@ -190,11 +190,11 @@
       "department": "计算机科学与技术学院",
       "category": "common",
       "total": 1534,
-      "quarantined": 81,
+      "quarantined": 102,
       "by_origin": {
-        "official": 890,
+        "official": 689,
         "community": 39,
-        "ai": 605
+        "ai": 806
       },
       "exam_years": [
         2010,
@@ -212,9 +212,9 @@
         "meta": "courses/CS1003/meta.json"
       },
       "sha256": {
-        "questions": "29d1d18a29aeeb49d605069debb607f2d86e381166b276c366e9bb6a989ce9e1",
+        "questions": "8347874bc35123d4f1a5c5a4a48067383053ad78e0d0af2a5699190611803b9b",
         "taxonomy": "46fa2b6f45eaacfac22a15a73debdc51f2dca04a5202afc6c1c8adc16858c663",
-        "meta": "99e64b54d2ac3c8f090f00749a31dd6b5c1a0dd6c60bce7c19d458c770fa4675"
+        "meta": "4c7fecb66251b3c1fea3aa2de6ac84d0abeea782bd255e581067802098e15ca6"
       }
     },
     {
@@ -2656,11 +2656,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 858,
-      "quarantined": 81,
+      "quarantined": 89,
       "by_origin": {
-        "official": 213,
+        "official": 161,
         "community": 0,
-        "ai": 645
+        "ai": 697
       },
       "exam_years": [
         2013
@@ -2671,9 +2671,9 @@
         "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "questions": "79ed305439012809723dcdbd54d43cee7b96dc48eb81d4ac75bab8714b3581de",
+        "questions": "6da5ccd036e1a799d1c0d49a7981f993e0f0f28e90d09e2d16439d4895bdb83f",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "meta": "bc1c2ba5e818023eee6af96a06ecfe21e466a1a83dab2757d26241d9f2e1f877"
+        "meta": "324e4d2bf5c09f9094e689e4bbd23a73b16ba43deae52dc776fcd326a56154e9"
       }
     },
     {
