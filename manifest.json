@@ -13,11 +13,11 @@
   "stats": {
     "courses": 157,
     "questions": 35465,
-    "quarantined": 5190,
+    "quarantined": 5194,
     "by_origin": {
-      "official": 6640,
+      "official": 6623,
       "community": 3740,
-      "ai": 25085
+      "ai": 25102
     }
   },
   "courses": [
@@ -2655,11 +2655,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 858,
-      "quarantined": 19,
+      "quarantined": 23,
       "by_origin": {
-        "official": 657,
+        "official": 640,
         "community": 0,
-        "ai": 201
+        "ai": 218
       },
       "exam_years": [
         2013
@@ -2670,9 +2670,9 @@
         "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "questions": "44eafadb33f3c5fc697e25fd259426338b4f006c8748588519bf1a61728042ab",
+        "questions": "6eb6911c22b8ae240214f87a132cd006532fb23ffc9fc4c279f4826e9056ac81",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "meta": "e52ecb9fff8c2c7850d0a53b21f6ad1552e6afc82996a7f90f48a16933ed5eb9"
+        "meta": "5acbaf7ec3344a0d329fb11ad22f9a2ebdbf59ede3c3d08b7f8f71a7f5fe65b7"
       }
     },
     {

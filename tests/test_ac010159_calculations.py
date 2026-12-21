@@ -1,0 +1,38 @@
+import hashlib
+import json
+import math
+from pathlib import Path
+import unittest
+from PIL import Image
+
+P=Path(__file__).resolve().parents[1]/'courses'/'010159'
+Q={x['id']:x for x in map(json.loads,(P/'questions.jsonl').read_text(encoding='utf8').splitlines())}
+def q(i):return Q[f'010159-drill-calc-{i:02}']
+
+
+class ControlCalculationAudit(unittest.TestCase):
+    def test_disturbance_bounds_require_internal_stability(self):
+        # Independently recompute the fourth-order Hurwitz upper bound.
+        a,b,c,d=.15,1+.15*21.21,21.21+.15*225,225
+        stable=(b*c-a*d)/b**2
+        tracking=10/math.radians(.1)
+        self.assertAlmostEqual(stable,11.2133764697)
+        self.assertGreater(tracking,500*stable)
+        self.assertIn("没有同时稳定又达标",q(5)['answer']['md'])
+        for i in [6,7]:
+            self.assertEqual(q(i)['quality']['overlap_hint'],q(5)['id'])
+        self.assertIn("趋负无穷",q(5)['answer']['md'])
+
+    def test_exact_and_approximate_responses_are_labeled(self):
+        self.assertAlmostEqual(100*math.exp(-math.pi/2),20.7879576351)
+        self.assertIn("17.17",q(8)['solution']['md'])
+        self.assertIn("0.625",q(12)['answer']['md'])
+        self.assertIn("1.088",q(12)['answer']['md'])
+        self.assertIn("3.89",q(13)['answer']['md'])
+        for i in (8,12):
+            f,=q(i)['solution']['figures']
+            path=P/f['path']
+            self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),f['sha256'])
+            with Image.open(path) as im:
+                im.load()
+                self.assertEqual(im.size,(f['width'],f['height']))
