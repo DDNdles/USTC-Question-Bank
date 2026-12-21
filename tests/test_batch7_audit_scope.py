@@ -82,11 +82,12 @@ class TestBatch7Audit(unittest.TestCase):
             rows = load_course(cid)
             for qid in qids:
                 self.assertTrue(rows[qid]["quality"]["quarantined"], msg=qid)
-                self.assertEqual(
-                    rows[qid]["quality"]["quarantine_reason"],
-                    "missing_required_figure",
-                    msg=qid,
-                )
+                q = rows[qid]
+                if cid == "006174":
+                    self.assertEqual(q["quality"]["quarantine_reason"], "missing_required_figure")
+                else:
+                    self.assertRegex(q["quality"]["quarantine_reason"], "缺|不可见", msg=qid)
+                    self.assertFalse(q["stem"]["figures"], msg=qid)
 
     def test_big_data_stationary_distribution_recovers_source_diagram(self):
         row = load_course("011186")["011186-tb-66"]

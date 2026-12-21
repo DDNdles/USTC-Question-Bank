@@ -46,7 +46,6 @@ class TestBatch5Audit(unittest.TestCase):
             "010159": [
                 "010159-tb-339",
                 "010159-drill-tut1-01",
-                "010159-drill-tut2-01",
             ],
             "011174": [
                 "011174-exam-2022s-quiz-26",
@@ -57,6 +56,15 @@ class TestBatch5Audit(unittest.TestCase):
             for qid in qids:
                 self.assertTrue(rows[qid]["quality"]["quarantined"], msg=qid)
                 self.assertEqual(rows[qid]["quality"]["quarantine_reason"], "missing_required_figure", msg=qid)
+
+    def test_control_original_dorf_figure_restored(self):
+        rows=load_course("010159")
+        q=rows["010159-drill-tut2-01"]
+        self.assertFalse(q["quality"]["quarantined"])
+        self.assertIn("P2.3", q["source"]["ref"])
+        self.assertTrue(q["source"]["url"].endswith("#page=168"))
+        self.assertIn("右壁", q["stem"]["md"])
+        self.assertEqual(len(q["stem"]["figures"]),1)
 
     def test_control_partial_tutorial_points_to_recovered_complete_question(self):
         rows=load_course("010159")

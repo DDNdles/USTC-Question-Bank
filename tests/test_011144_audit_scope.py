@@ -1,4 +1,5 @@
 """Regression checks for audited Computer Networks (011144) records."""
+import hashlib
 import json
 import math
 import unittest
@@ -39,26 +40,40 @@ class TestComputerNetworksAudit(unittest.TestCase):
         self.assertIn("k-1", q120["answer"]["md"])
         self.assertIn("k/2", q120["answer"]["md"])
 
-    def test_duplicate_quarantine_preserves_official_record(self):
+    def test_duplicate_quarantine_preserves_exam_and_annotated_copy_boundary(self):
         dup = ROWS["011144-exam-2018f-f-04"]
         canon = ROWS["011144-exam-2018-f-08"]
         self.assertTrue(dup["quality"]["quarantined"])
-        self.assertEqual(dup["quality"]["quarantine_reason"], "duplicate_source_question")
+        self.assertIn("重复入口", dup["quality"]["quarantine_reason"])
         self.assertEqual(dup["quality"]["overlap_hint"], "011144-exam-2018-f-08")
         self.assertFalse(canon["quality"]["quarantined"])
-        self.assertEqual(canon["answer"]["origin"], "official")
+        self.assertEqual(canon["answer"]["origin"], "ai")
+        self.assertIn("Lyncien", canon["source"]["ref"])
+        self.assertEqual(canon["answer"]["md"], "D")
+
+    def test_restored_exam_figures_and_substantive_answers(self):
+        cases = {
+            "011144-exam-2017s-f-21": "E-F-A",
+            "011144-exam-2017s-f-25": "6 MSS",
+            "011144-exam-2017s-f-27": "156.1.128.0/20",
+            "011144-exam-2020s-f-25": "12.1.1.64/26",
+            "011144-exam-2020-f-18": "B,6",
+        }
+        for qid, answer in cases.items():
+            q = ROWS[qid]
+            self.assertFalse(q["quality"]["quarantined"], qid)
+            self.assertIn(answer, q["answer"]["md"], qid)
+            self.assertTrue(q["source"]["url"], qid)
+            fig, = q["stem"]["figures"]
+            self.assertIn("重绘", fig["caption"])
+            self.assertEqual(hashlib.sha256((COURSE / fig["path"]).read_bytes()).hexdigest(), fig["sha256"])
 
     def test_missing_required_figure_quarantines_and_text_solvable_preserved(self):
         quarantined_figs = [
-            "011144-exam-2017s-f-21",
-            "011144-exam-2017s-f-25",
-            "011144-exam-2017s-f-27",
             "011144-exam-2018f-f2-04",
-            "011144-exam-2020-f-18",
-            "011144-exam-2020s-f-25",
-            "011144-exam-2020f-m-22",
+            "011144-exam-2020f-m-13",
+            "011144-exam-2020f-m-19",
             "011144-exam-2022f-f-19",
-            "011144-exam-2022f-f-20",
             "011144-tb-109",
             "011144-tb-136",
             "011144-tb-137",
@@ -102,6 +117,15 @@ class TestComputerNetworksAudit(unittest.TestCase):
             q = ROWS[qid]
             self.assertTrue(q["quality"]["quarantined"], msg=qid)
             self.assertEqual(q["quality"]["quarantine_reason"], "missing_required_figure", msg=qid)
+
+        for n in (20, 21, 22):
+            a = ROWS[f"011144-exam-2020f-m-{n}"]
+            self.assertTrue(a["quality"]["quarantined"])
+            self.assertEqual(a["quality"]["overlap_hint"], "011144-exam-2020f-m-19")
+
+        alias = ROWS["011144-exam-2022f-f-20"]
+        self.assertTrue(alias["quality"]["quarantined"])
+        self.assertEqual(alias["quality"]["overlap_hint"], "011144-exam-2022f-f-19")
 
         # Text-solvable items referencing figures only casually must remain active
         for qid in (

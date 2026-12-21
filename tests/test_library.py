@@ -305,7 +305,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_ocb = self.bank.get("019047-exam-2021f-quiz1-01")
         self.assertEqual(q_ocb.course_code, "019047")
-        self.assertEqual(q_ocb.answer_origin, "official")
+        self.assertEqual(q_ocb.answer_origin, "ai")
         self.assertEqual(q_ocb.source_year, 2021)
 
         for qid, code, origin, year in [

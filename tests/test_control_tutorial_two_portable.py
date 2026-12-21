@@ -34,5 +34,6 @@ class ControlTutorialTwo(unittest.TestCase):
             self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(),f["sha256"])
         self.assertIn("3.09391", rs[5]["answer"]["md"])
         self.assertIn("无可行最快值", rs[12]["answer"]["md"])
-        self.assertTrue(rs[1]["quality"]["quarantined"])
+        self.assertFalse(rs[1]["quality"]["quarantined"])
+        self.assertEqual(len(rs[1]["stem"]["figures"]), 1)
         self.assertEqual(rs[2]["answer"]["md"], "D")

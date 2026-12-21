@@ -5,21 +5,20 @@
   "name_en": "Organic Chemistry (B)",
   "department": "化学与材料科学学院",
   "category": "common",
-  "description": "中国科学技术大学《有机化学B》（课号 019047）结构化题库，收录 2021–2022 秋期中试卷、四次阶段小测、10.24 习题课小测及有机化学B 第一/二/三次小测答案共 10 份材料 193 题，覆盖 24 个二级知识点，其中 131 题附原卷参考解答（origin=official）、62 题由模型独立求解。",
+  "description": "中国科学技术大学《有机化学B》期中、小测和习题课的结构化练习、旧分问入口及待核资料索引。",
   "stats": {
     "total": 193,
-    "quarantined": 9,
+    "quarantined": 104,
     "taxonomy_nodes": 31,
     "by_origin": {
-      "official": 131,
+      "official": 0,
       "community": 0,
-      "ai": 62
+      "ai": 193
     },
     "by_type": {
-      "blank": 19,
       "multi": 1,
-      "single": 101,
-      "solve": 72
+      "single": 26,
+      "solve": 166
     },
     "by_difficulty": {
       "1": 4,
@@ -60,15 +59,15 @@
     }
   ],
   "known_notes": [
-    "2021 秋第二/三/四次小测答案、2021/2022 秋期中试卷答案及有机化学B 第一/二/三次小测答案等共 131 题标记为 origin=official；无答案小测及卷面未附详答条目共 62 题由模型推导（origin=ai）。",
-    "已修复原归档 ZIP 文件名乱码（`10.24 习题课-小测 1`），全库零隔离题（quarantined=0）。"
+    "193个启动题号中，89条可练、8条并回完整题、96条因缺结构图或题解矛盾停判。部分可练大题仍有缺图小问，仅对资料具备处作答。",
+    "公开课程目录和评课社区能核2021与2022小测、期中资料类别，但附件需登录；不把题库转录、独立整理或新绘正丁烷六态投影当作逐页核过的官方评分件。未注明年份的三份答案保留原出处，不能只凭相似标题定年。"
   ],
   "files": {
     "questions": "courses/019047/questions.jsonl",
     "taxonomy": "courses/019047/taxonomy.json"
   },
   "sha256": {
-    "questions": "e452646e21b68183566220b9d37d7214d4f7288635a72cd2145a4f5496329505",
+    "questions": "0c3f9b7f23ad3c3e589fbc4025d011cad8a8460795e2d951cba8c25b0b46414a",
     "taxonomy": "48592dca178b6982a31073111ab4112c7fc34aecab9707c373196148e300af37"
   }
 }
