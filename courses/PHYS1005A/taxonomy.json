@@ -183,6 +183,13 @@
       "level": 2,
       "name": "核反应与核裂变",
       "chapter_ref": null
+    },
+    {
+      "id": "apa.molecular",
+      "parent_id": null,
+      "level": 1,
+      "name": "分子转动、振动与拉曼光谱",
+      "chapter_ref": null
     }
   ]
 }
