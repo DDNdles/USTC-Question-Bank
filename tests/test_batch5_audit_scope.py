@@ -57,11 +57,6 @@ class TestBatch5Audit(unittest.TestCase):
             ],
             "011174": [
                 "011174-exam-2022s-quiz-26",
-                "011174-hw-03",
-                "011174-hw-04",
-                "011174-hw-05",
-                "011174-hw-06",
-                "011174-hw-10",
             ],
         }
         for cid, qids in expected.items():

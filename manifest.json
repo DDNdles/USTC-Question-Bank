@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 157,
-    "questions": 35459,
-    "quarantined": 4985,
+    "questions": 35460,
+    "quarantined": 5056,
     "by_origin": {
-      "official": 7805,
-      "community": 3714,
-      "ai": 23940
+      "official": 7102,
+      "community": 3740,
+      "ai": 24618
     }
   },
   "courses": [
@@ -2558,12 +2558,12 @@
       "name_en": "Operating Systems",
       "department": "计算机科学与技术学院",
       "category": "professional",
-      "total": 426,
-      "quarantined": 20,
+      "total": 427,
+      "quarantined": 85,
       "by_origin": {
-        "official": 242,
-        "community": 0,
-        "ai": 184
+        "official": 0,
+        "community": 26,
+        "ai": 401
       },
       "exam_years": [
         2017,
@@ -2581,9 +2581,9 @@
         "meta": "courses/011174/meta.json"
       },
       "sha256": {
-        "questions": "615daa53d6d6b8636be9800411f4f148589a2fef0a316537960353ddf66fae79",
+        "questions": "f1770ea8c3bf93dbe247cc6b2636d3592d01685e3c40ab21015a0986b8446996",
         "taxonomy": "bc90a1e885795810d64fc2b235ced75455d4bfeccc25dfa858dc3f538591594b",
-        "meta": "2ad3245250d330bdfe2967d6a668bf14a638b17f9d8f11a2775cd99cccc446a0"
+        "meta": "70201bb26ce9651f3917e82d66845b36efea0e3e0e3b1f9298b6561c984c3cb3"
       }
     },
     {
@@ -2593,11 +2593,11 @@
       "department": "计算机科学与技术学院",
       "category": "professional",
       "total": 1241,
-      "quarantined": 89,
+      "quarantined": 95,
       "by_origin": {
-        "official": 589,
+        "official": 128,
         "community": 0,
-        "ai": 652
+        "ai": 1113
       },
       "exam_years": [
         2017,
@@ -2610,9 +2610,9 @@
         "meta": "courses/011145/meta.json"
       },
       "sha256": {
-        "questions": "f3aeb2de066fa4cb2b0f926b3434dc0594089e92e7633a4aa71e34e1a9dae487",
+        "questions": "2f2863c4d5d3655b716111a96e64ac1f7fbb3aed44ef9f2df5f2a6256d976b55",
         "taxonomy": "4b320001f38b9cc6957ac3ecb8c9aafe2dd2fbb10ad025a9d2c0632aaf234429",
-        "meta": "26b11800b476f0a336813373aa1e74c77ab824e7e3c4fc15ac432ba42bfcb21a"
+        "meta": "67c7f71644e4e073d1a17554cdfc2666c8dba95e840021220afd9e8fdd076f96"
       }
     },
     {
@@ -2670,9 +2670,9 @@
         "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "questions": "b8805faf2dcc25e041620e284d3baf0812f3545a2e926963c3b5e75cb34a2df0",
+        "questions": "23f09fce2b764230b7111a38f54b4d3e7cb0375b042e4774803a1544807d37b8",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "meta": "c72f99f69543219a69ad82ed56550ed93d725a70b28f84f459576a366e361444"
+        "meta": "21a37894eb283c94e9ac68da628bdb1b42b57389928be25fffa4e6396221c4d9"
       }
     },
     {
@@ -2867,9 +2867,9 @@
         "meta": "courses/011705/meta.json"
       },
       "sha256": {
-        "questions": "191ad3d13ccf8dbc8d34f495b9dd6f12d0824f15f2639dd4a6d1657907d16e48",
+        "questions": "f65d6d7726077389f896df401ed9cfc3d461a18ae31710ddefefea2fb0daff6d",
         "taxonomy": "1fb830d4df5a6f9dcbcbcf2e80e3b53dee8a9e0c55965a9bdf8a0d74a13309ac",
-        "meta": "0456106922d16ccfe224f6b3deb657078ee041feb29215b3e45b8be1e6d26503"
+        "meta": "c28e2d09c17c552b1f83fb330919d916b709b8b45e128bd6fc0f93608e91de6f"
       }
     },
     {
@@ -3452,9 +3452,9 @@
         "meta": "courses/CS4025/meta.json"
       },
       "sha256": {
-        "questions": "2f0f600a53b0547a549bb747869df33ad669344ec8dc160afdbed7f09c2eaa37",
+        "questions": "58caa2158246c11e9420da82d8f06e604c8386d4bb825bf0c0a35647c9f2e0ca",
         "taxonomy": "f85d7e2559ba4a26f8367a639b599e642222fde8bb46bd7973e406a060c5bf83",
-        "meta": "da4cf748c065365f5494b346587f09092b837442315e9f221f6ce2ff06c986eb"
+        "meta": "3fed472727a47f5e5225522881d2112c690a970cd18586329cfef9a919c4c6e5"
       }
     },
     {
