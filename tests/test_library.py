@@ -452,7 +452,7 @@ class TestQuestionBank(unittest.TestCase):
             ("011174", 1, 1),
             ("011145", 54, 53),  # grouped identical source figures; retain clean stem and answer typography
             ("011163", 3, 3),
-            ("010159", 48, 47),
+            ("010159", 44, 43),  # retained canonical figures after duplicate subparts and source-only boundary
             ("010196", 19, 19),  # exact count after grouped duplicate-figure removal
             ("010205", 12, 12),  # 13 distinct images across 12 canonical exercises
             ("010197", 14, 14),  # 14 assets verified after reuniting source problems
