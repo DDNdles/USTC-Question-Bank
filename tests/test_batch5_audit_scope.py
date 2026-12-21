@@ -46,7 +46,6 @@ class TestBatch5Audit(unittest.TestCase):
             "010159": [
                 "010159-tb-339",
                 "010159-drill-tut1-01",
-                "010159-drill-tut1-02",
                 "010159-drill-tut2-01",
             ],
             "011174": [
@@ -58,6 +57,15 @@ class TestBatch5Audit(unittest.TestCase):
             for qid in qids:
                 self.assertTrue(rows[qid]["quality"]["quarantined"], msg=qid)
                 self.assertEqual(rows[qid]["quality"]["quarantine_reason"], "missing_required_figure", msg=qid)
+
+    def test_control_partial_tutorial_points_to_recovered_complete_question(self):
+        rows=load_course("010159")
+        alias=rows["010159-drill-tut1-02"]
+        target=rows["010159-exam-2021f-f-12"]
+        self.assertTrue(alias["quality"]["quarantined"])
+        self.assertEqual(alias["quality"]["overlap_hint"], target["id"])
+        self.assertFalse(target["quality"]["quarantined"])
+        self.assertTrue(target["stem"].get("figures"))
 
     def test_ai_homework_recovers_image_inputs(self):
         rows = load_course("011119")

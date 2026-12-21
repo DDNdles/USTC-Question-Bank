@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 157,
-    "questions": 35465,
-    "quarantined": 5254,
+    "questions": 35466,
+    "quarantined": 5271,
     "by_origin": {
-      "official": 6407,
+      "official": 6276,
       "community": 3740,
-      "ai": 25318
+      "ai": 25450
     }
   },
   "courses": [
@@ -508,12 +508,12 @@
       "name_en": "Principles of Computers and Embedded Systems",
       "department": "信息科学技术学院",
       "category": "professional",
-      "total": 510,
-      "quarantined": 61,
+      "total": 511,
+      "quarantined": 63,
       "by_origin": {
-        "official": 105,
+        "official": 88,
         "community": 0,
-        "ai": 405
+        "ai": 423
       },
       "exam_years": [
         2020,
@@ -525,9 +525,9 @@
         "meta": "courses/EE2003/meta.json"
       },
       "sha256": {
-        "questions": "c9e9bb5a33a81652d6317e678cca9602330e280d76d28cfbc8b560ed46b8e5c2",
+        "questions": "4265dee17caf424aa5e6cc848d50d570a532a3cc4a739ab9e02cf01be27d664e",
         "taxonomy": "dfde976ca54c9c51f5dc6d9ccec5579918d851afde72c676b37d918d7f1a3e77",
-        "meta": "519702d91b269a898a6aee10325682ff0dfb2e97b8d74f31620edff0b21b9ea7"
+        "meta": "715baf3f7f39f5e04663aced90201e25a7460077415d666ef93bfe63a073a73c"
       }
     },
     {
@@ -2655,11 +2655,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 858,
-      "quarantined": 27,
+      "quarantined": 42,
       "by_origin": {
-        "official": 621,
+        "official": 591,
         "community": 0,
-        "ai": 237
+        "ai": 267
       },
       "exam_years": [
         2013
@@ -2670,9 +2670,9 @@
         "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "questions": "789e619f414a2b4681fee54235b656742ef35ac7ebf96c5cb821e1e85726be22",
+        "questions": "2b2aa70ecd4b1950255472216d7aa56240d32a79fb42221fc80b0f84912edf60",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "meta": "3992e921cc15a5ceb434457fff96085a97ac7084ff0dbb75a77d359662ff74f1"
+        "meta": "e1c1c9287efd22ed231fb32eb41654fbb76b85c040e7808046bfbfcd2a23fa35"
       }
     },
     {
@@ -2791,9 +2791,9 @@
       "total": 556,
       "quarantined": 144,
       "by_origin": {
-        "official": 104,
+        "official": 20,
         "community": 0,
-        "ai": 452
+        "ai": 536
       },
       "exam_years": [
         2019,
@@ -2807,9 +2807,9 @@
         "meta": "courses/011119/meta.json"
       },
       "sha256": {
-        "questions": "3adbce8e647c6cde403c560e2dff03f18883bbd8d14e5bc208e5cd12f412b206",
+        "questions": "09abec5c9c4b1660a92921878dcbf691fb7333bfc5bf48bc72e051a51bbaba4b",
         "taxonomy": "b2ffbbdd001831b47d30fae8be2e68fc85d659c64553ea4cdfeaa1cb548ae960",
-        "meta": "0f1ad25bacf6f305e32b57200a6324d5613b940baffb126f6f11d97f2c2431cc"
+        "meta": "3b11123ff471741b5263ab905eaa943d1d96efe8b49e1cf147080555211c189a"
       }
     },
     {

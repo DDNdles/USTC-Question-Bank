@@ -106,8 +106,11 @@ class TestQuestionBank(unittest.TestCase):
 
         q_ce = self.bank.get("EE2003-tb-hw-4.23")
         self.assertEqual(q_ce.course_code, "EE2003")
-        self.assertEqual(q_ce.answer_origin, "official")
-        self.assertEqual(len(q_ce.stem_figures), 1)
+        self.assertEqual(q_ce.answer_origin, "ai")
+        self.assertTrue(q_ce.quarantined)
+        self.assertFalse(q_ce.stem_figures)
+        self.assertEqual(len(q_ce.solution_figures), 1)
+        self.assertIn("不是本题所要求的教材图4.21", q_ce.solution_figures[0].caption)
 
         q_ce_sol = self.bank.get("EE2003-tb-hw-2.6")
         self.assertEqual(q_ce_sol.course_code, "EE2003")
