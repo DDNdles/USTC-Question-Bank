@@ -68,9 +68,16 @@ class TestBatch4Audit(unittest.TestCase):
         self.assertEqual(rows["EE2003-supp-3.37"]["answer"]["origin"], "official")
         self.assertEqual(rows["EE2003-supp-3.37"]["answer"]["md"], "C")
 
+        # Ambiguous combinations are ungraded but not collapsed into a quiz copy.
+        rom = rows["EE2003-supp-3.32"]
+        self.assertTrue(rom["quality"]["quarantined"])
+        self.assertIsNone(rom["quality"]["overlap_hint"])
+        self.assertIn("选项不全", rom["quality"]["quarantine_reason"])
+        self.assertEqual(rom["answer"]["md"], "D")
+        self.assertEqual([o["md"] for o in rom["options"]],["I、III","II、III","III、IV","V、VI"])
+
         # Distinct option sets / formats remain active
         for qid in (
-            "EE2003-supp-3.32",
             "EE2003-exam-2024s-quiz-12",
             "EE2003-exam-2020s-f-12",
             "EE2003-exam-2024s-quiz-07",
