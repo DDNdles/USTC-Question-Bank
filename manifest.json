@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 157,
-    "questions": 35474,
+    "questions": 35476,
     "quarantined": 5711,
     "by_origin": {
       "official": 5360,
       "community": 3740,
-      "ai": 26374
+      "ai": 26376
     }
   },
   "courses": [
@@ -1580,12 +1580,12 @@
       "name_en": "Electrodynamics",
       "department": "物理学院",
       "category": "professional",
-      "total": 198,
+      "total": 200,
       "quarantined": 64,
       "by_origin": {
         "official": 48,
         "community": 5,
-        "ai": 145
+        "ai": 147
       },
       "exam_years": [
         2016,
@@ -1603,9 +1603,9 @@
         "meta": "courses/022057/meta.json"
       },
       "sha256": {
-        "questions": "436d87edcbac831f8072b4c4322ce87487799033b7e5d9fc7b4b0c546910c23a",
+        "questions": "eb1dfa959b74504a354a136756c11e86d8c4966e05961eec7adaae9d2caf7909",
         "taxonomy": "4e773bf1ad2f9d3f193a026d023b08992aaf7823caa565c759a6dd1912426cd8",
-        "meta": "0149e8bca0841b924f5b927697c82afaa851cb4354a262886d0aa1b00fb97c8f"
+        "meta": "f613f762ae746199ed4002fcd08c884a9b5b42fde07d32548b939b42f40f7f30"
       }
     },
     {
