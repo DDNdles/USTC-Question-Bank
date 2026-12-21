@@ -196,6 +196,8 @@ This repository does **not** host scanned textbook PDFs, raw exam PDFs, or full-
 | `006125` 信息论A | `it_2026s_final_recall`, `it_notes_2026_cc0` | `third_party_exam` / `third_party_notes` | [Kyota公开原帖](https://icourse.club/course/592/#review-102750)标为学生回忆并列讲义附件；正文需登录，历史批次名不等于本次认证公有领域。现题独立核解，不转载原附件。 |
 | `CS2002` 数理逻辑基础 | `mlg_exams`, `mlg_drill`, `mlg_book` | `third_party_exam` / `third_party_notes` / `third_party_textbook` | 试卷、正式评分稿、学生答卷、回忆与专题按题内来源核可见页；教材已核部分逐题对汪芳庭《数理逻辑》及书末参考，与独立校解分开。 |
 | `010159` 自动控制原理 | `ac_recall_2021` | `third_party_notes` | [jefice 的2021–2022期末回忆在EpiHio公共档案](https://github.com/EpiHio/USTC_Automation)；保留公开整理页的手绘材料局限，所有解释与仿真为独立推导。 |
+| `010159` 自动控制原理 | `ac_grad2013_verified` | `third_party_exam` | [EpiHio 的公共845试卷合刊](https://github.com/EpiHio/USTC_Automation)，2013科大卷为PDF第41至43页；复核原题并独立解答。 |
+| `010159` 自动控制原理 | `ac_grad2013_companion` | `third_party_notes` | 原题库附带概念练习转录，和已核2013年考卷分开；来源上限及独立分析见题面。 |
 | `010214` 计算机控制 | `cc_exams`, `cc_book` | `third_party_exam` / `third_party_textbook` | 按 [EpiHio 公共课程档案](https://github.com/EpiHio/USTC_Automation) 的不同扫描、[duxiaoyang-creator 排印](https://github.com/duxiaoyang-creator/USTC-Course-Materials) 及公开李嗣福第二版配套文件区分卷面、教材与独立解；缺页或资料冲突单列。未新增整页影印，新增图为独立绘制。 |
 | `011705` 操作系统原理与设计(H) | `os_h_exams`, `osh_sample22` | 第三方原卷及同学整理 | 按可获取的考试页、学生回忆和明示样卷分别核对；2022样卷不作正式考卷或权威评分稿。 |
 | `006200` 统计信号分析与处理 | `ssp_2022s_final_recall`, `ssp_2025s_final_recall`, `ssp_2026s_final_recall`, `ssp_class_exercises`, `ssp_hw_solutions` | `third_party_exam` / `third_party_notes` / `third_party_textbook_and_community` | 中国科学技术大学《统计信号分析与处理》（006200）2022/2025/2026 春期末回忆卷、课堂习题及《统计信号处理》（叶中付）作业题解（源自 [`ly382965/USTC_learning_materials`](https://github.com/ly382965/USTC_learning_materials) 与 [评课社区](https://icourse.club/)） |

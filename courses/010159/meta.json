@@ -7,24 +7,24 @@
   "category": "professional",
   "description": "中国科学技术大学《自动控制原理》（课号 010159）结构化题库，收录 2013 考研真题与 2021–2022 期末回忆卷（52 题）、《现代控制系统（第十二版）》全书习题解答（571 题）以及简答题复习、计算题准备、期末习题课与石春班习题课讲义（230 题）共 853 题，其中 822 题附原卷或教材参考解答（origin=official）、31 题由模型结合原图独立求解与验算（0 隔离）。",
   "stats": {
-    "total": 853,
-    "quarantined": 14,
+    "total": 858,
+    "quarantined": 19,
     "taxonomy_nodes": 35,
     "by_origin": {
-      "official": 822,
+      "official": 792,
       "community": 0,
-      "ai": 31
+      "ai": 66
     },
     "by_type": {
-      "blank": 18,
+      "blank": 10,
       "proof": 10,
-      "single": 10,
-      "solve": 815
+      "single": 12,
+      "solve": 826
     },
     "by_difficulty": {
       "1": 81,
-      "2": 130,
-      "3": 270,
+      "2": 132,
+      "3": 273,
       "4": 296,
       "5": 76
     },
@@ -35,7 +35,7 @@
   "batches": [
     {
       "id": "ac_exams",
-      "count": 34,
+      "count": 0,
       "rights": "third_party_exam",
       "description": "2013考研材料及混入的附录复习条目；待逐号按纸本分界。"
     },
@@ -56,6 +56,18 @@
       "count": 18,
       "rights": "third_party_notes",
       "description": "jefice学生整理2021–2022期末回忆稿；逐项读公开版并独立解，不是签发卷或评分稿。"
+    },
+    {
+      "id": "ac_grad2013_verified",
+      "count": 16,
+      "rights": "third_party_exam",
+      "description": "2013年硕士入学《自动控制理论（845）》公开扫描合刊第41至43页；按原题界复原，独立解答。"
+    },
+    {
+      "id": "ac_grad2013_companion",
+      "count": 23,
+      "rights": "third_party_notes",
+      "description": "同目录附带的概念和解析复习条目；未见独立原件，不在已核2013年845原卷。"
     }
   ],
   "known_notes": [
@@ -68,7 +80,7 @@
     "taxonomy": "courses/010159/taxonomy.json"
   },
   "sha256": {
-    "questions": "808139f84ba779b995958f830481a84c83fca5a9d6b0f12880cdb53047a80adc",
+    "questions": "b8805faf2dcc25e041620e284d3baf0812f3545a2e926963c3b5e75cb34a2df0",
     "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86"
   }
 }

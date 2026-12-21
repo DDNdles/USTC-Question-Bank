@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 157,
-    "questions": 35454,
-    "quarantined": 4980,
+    "questions": 35459,
+    "quarantined": 4985,
     "by_origin": {
-      "official": 7835,
+      "official": 7805,
       "community": 3714,
-      "ai": 23905
+      "ai": 23940
     }
   },
   "courses": [
@@ -2654,12 +2654,12 @@
       "name_en": "Automatic Control Principles",
       "department": "信息科学技术学院",
       "category": "professional",
-      "total": 853,
-      "quarantined": 14,
+      "total": 858,
+      "quarantined": 19,
       "by_origin": {
-        "official": 822,
+        "official": 792,
         "community": 0,
-        "ai": 31
+        "ai": 66
       },
       "exam_years": [
         2013
@@ -2670,9 +2670,9 @@
         "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "questions": "808139f84ba779b995958f830481a84c83fca5a9d6b0f12880cdb53047a80adc",
+        "questions": "b8805faf2dcc25e041620e284d3baf0812f3545a2e926963c3b5e75cb34a2df0",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "meta": "d50f2d40a6a86de894d67b1691911e95da797ee87f745bc989b0637ecdb1b304"
+        "meta": "c72f99f69543219a69ad82ed56550ed93d725a70b28f84f459576a366e361444"
       }
     },
     {
