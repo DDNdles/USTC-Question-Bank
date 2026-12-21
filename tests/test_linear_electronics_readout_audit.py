@@ -64,7 +64,7 @@ class LinearElectronicsReadoutAudit(unittest.TestCase):
         for q in self.rows.values():
             for part in (q['stem'], q['answer'], q['solution'], *q['options']):
                 seen.update(f['path'] for f in part['figures'])
-        orphan = {str(p.relative_to(COURSE)) for p in (COURSE / 'assets').glob('023181-tb-*.webp')} - seen
+        orphan = {p.relative_to(COURSE).as_posix() for p in (COURSE / 'assets').glob('023181-tb-*.webp')} - seen
         self.assertEqual(orphan, set())
         for k in ('hw-9.6','hw-9.8','hw-9.20','hw-10.2','hw-10.5'):
             for f in self.rows[k]['solution']['figures']:
