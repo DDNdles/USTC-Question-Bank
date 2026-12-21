@@ -5,21 +5,21 @@
   "name_en": "Principles of Chemistry (A)",
   "department": "化学与材料科学学院",
   "category": "common",
-  "description": "中国科学技术大学《化学原理A》（课号 019161）结构化题库，收录 2024 秋期末真题（35 题）、化学原理历年真题汇编（热学小测/期中/期末/选择题 81 题）及 2022 秋第三次习题课例题（16 题）共 132 题，覆盖 29 个二级知识点，其中 92 题附原卷参考解答（origin=official）、40 题由模型独立求解，并附 4 题次（1 幅去重）灰度 WebP 晶胞配图。",
+  "description": "化学原理A：2024秋分班期末学生回忆整理35个原编号、未署年汇编81个（小测30、期中33、模拟及附录18）、第三次习题课16个。132个原编号现对应104条练习、22个同题或拆问索引、6个隔离项。",
   "stats": {
     "total": 132,
-    "quarantined": 1,
+    "quarantined": 28,
     "taxonomy_nodes": 47,
     "by_origin": {
-      "official": 92,
+      "official": 0,
       "community": 0,
-      "ai": 40
+      "ai": 132
     },
     "by_type": {
-      "blank": 25,
+      "blank": 17,
       "proof": 2,
-      "single": 36,
-      "solve": 69
+      "single": 32,
+      "solve": 81
     },
     "by_difficulty": {
       "1": 0,
@@ -35,27 +35,40 @@
   "batches": [
     {
       "id": "cpa_exams",
-      "count": 116,
+      "count": 63,
       "rights": "third_party_exam",
-      "description": "2024 秋化学原理A期末真题与化学原理历年真题汇编（116 题）"
+      "description": "未署年热学小测与期中汇编的库存转录；未核教师原卷。"
     },
     {
       "id": "cpa_drills",
       "count": 16,
       "rights": "third_party_notes",
       "description": "2022 秋化学原理A第三次习题课讲义例题（16 题）"
+    },
+    {
+      "id": "cpa_f24_recollection",
+      "count": 35,
+      "rights": "third_party_notes",
+      "description": "2024秋期末的学生分班回忆整理，非校方试卷扫描。"
+    },
+    {
+      "id": "cpa_mock_appendix",
+      "count": 18,
+      "rights": "third_party_notes",
+      "description": "未署年汇编的模拟练习与附录例题，不作期末真题。"
     }
   ],
   "known_notes": [
-    "全库共 92 题采用原卷/讲义参考答案（origin=official），40 题无官方解答由模型独立求解（origin=ai）；入库阶段多处单选答案字母错乱与 raw LaTeX 转义破损已完成校订，2024 秋期末附加题 1–4 附钾-石墨插层化合物晶胞灰度 WebP 配图（cpa_f24_kc8.webp）。",
-    "全库无低置信度隔离题（quarantined=0），经人工与程序复核后所有公式与选择题答案均通过严格校验。"
+    "2024秋的35个题号与学生的分班回忆稿核对；讲义16个与王建平2022秋《化学原理A第三次习题课》57页PDF逐号定位，其中限制项仅确认编号。未署年汇编81个按库存转录复核，未取得其独立原卷；讲义有相似题不等于汇编选项相同。当前题解为独立复核、条件化参考或指针。",
+    "锂氮、镍氧晶胞各有一幅按分数坐标独立绘制的解析图；钾—石墨的附加题共用一张原库存晶胞图，原三份同字节副本移除。32..35不是四道独立配图题。",
+    "6条隔离：2024分班第二.1缺可核结构依据；未署年期中第24题缺所指原图；其余4条仅保留历史题界，不包括技术题解。材料不全不等于已通过技术验证。"
   ],
   "files": {
     "questions": "courses/019161/questions.jsonl",
     "taxonomy": "courses/019161/taxonomy.json"
   },
   "sha256": {
-    "questions": "0ede7e355b7c5fc93c0cdba1472e1c059f2c32bd9b370617dc123d078c72da2a",
+    "questions": "3f9fbe4b31fbfd267316bac8c39ad7f53b45914f5a469b19305780e972956d2b",
     "taxonomy": "3b96aca15743ebf5d1f95f1cabb674338e2d5d564d7beb1a91f8a035ffb4ea25"
   }
 }

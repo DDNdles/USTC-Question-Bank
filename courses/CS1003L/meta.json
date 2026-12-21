@@ -5,21 +5,21 @@
   "name_en": "Computer Programming (L)",
   "department": "计算机科学与技术学院",
   "category": "common",
-  "description": "中国科学技术大学《计算机程序设计(L)》（课号 CS1003L）结构化题库，收录 2024 秋《模拟测试与答案》四套综合 C 语言测试（151 题）、2025 秋两次机考题（10 题）及习题课/复习用测试题（30 题）共 191 题，覆盖 18 个二级知识点，其中 189 题附原卷/讲义参考答案（origin=official）、2 题由模型独立求解。",
+  "description": "计算机程序设计(L)191个原始入口。2025两份公开机考材料已按日期题面核对；有序归并的卷次未证实，保留为练习。2024模拟卷与习题课以库内转录逐题核验，独立解答不标签发答案。四幅独立解图（含两个成绩管理模块）在相同算法出现时共享。",
   "stats": {
     "total": 191,
-    "quarantined": 3,
+    "quarantined": 7,
     "taxonomy_nodes": 26,
     "by_origin": {
-      "official": 189,
+      "official": 0,
       "community": 0,
-      "ai": 2
+      "ai": 191
     },
     "by_type": {
       "blank": 37,
       "multi": 13,
-      "single": 79,
-      "solve": 62
+      "single": 72,
+      "solve": 69
     },
     "by_difficulty": {
       "1": 1,
@@ -36,7 +36,7 @@
   "batches": [
     {
       "id": "cpl_exams",
-      "count": 10,
+      "count": 9,
       "rights": "third_party_exam",
       "description": "2025 秋计算机程序设计(L)机考一（含答案）与机考二（10 题）"
     },
@@ -48,21 +48,21 @@
     },
     {
       "id": "cpl_drills",
-      "count": 30,
+      "count": 31,
       "rights": "third_party_notes",
       "description": "12 月 14/22 日习题课及 2023 秋/2025 版复习测试题（30 题）"
     }
   ],
   "known_notes": [
     "CS1003L 与本库已收录的 CS1003（计算机程序设计）存在 53 题题干同源重叠（主要来自 2024 秋模拟测试与 12-14/12-22 习题课课件）；公开版按培养方案选课分类保留 CS1003L 独立成库，联合使用两库时可按题干或批次去重。",
-    "2025 秋机考一已采用「含答案」官方版本替换无答案初稿（仅第 2 题无官方解答由模型补全，连同 2025 版复习测试某题共 2 题 origin=ai）；2024 秋模拟测试综合二第五-2 题已据原 PDF 第 13 页补全完整 main() 源码。"
+    "2025机考镜像文件名与内容次序相反：11月题纸2页含三题，12月题纸21页含六个独立计分项。原库的有序归并题不能仅因相邻而归为11月第四题。其余资料的目录、旧答案标签不等于本次看到了原件。"
   ],
   "files": {
     "questions": "courses/CS1003L/questions.jsonl",
     "taxonomy": "courses/CS1003L/taxonomy.json"
   },
   "sha256": {
-    "questions": "b2bbc9b7db0504e18ff317dfd487485e9c784854326ebaf82e5c91e9bf4c17d7",
+    "questions": "ecb998489ceb1bb02bffb837a0f6e822bde4eb5876cec88e4e3d718efb7b3e20",
     "taxonomy": "dcb08aae1b98c1570785dfebc2c82b6a91f54b8cc6791caa67bdcc4ac92c0a08"
   }
 }

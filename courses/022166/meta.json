@@ -16,9 +16,9 @@
       "ai": 297
     },
     "by_type": {
-      "multi": 53,
+      "multi": 52,
       "proof": 3,
-      "single": 153,
+      "single": 154,
       "solve": 88
     },
     "by_difficulty": {
@@ -60,7 +60,7 @@
     "taxonomy": "courses/022166/taxonomy.json"
   },
   "sha256": {
-    "questions": "c59f1b54faf4f673d4914fb1af9b6379c3b888a7228fe8e00760c59329237fcf",
+    "questions": "64867c536430796bf32100310e99366f9196cc13bb6cfe943256f4f7644c4621",
     "taxonomy": "2b7a5ded6a7b09d2941aa2ba9da7a8ef312177f07733f035b2e2732e99598803"
   }
 }

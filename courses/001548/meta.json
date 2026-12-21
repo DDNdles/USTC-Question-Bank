@@ -5,15 +5,15 @@
   "name_en": "Complex Analysis (B)",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《复变函数B》（课号 001548）结构化题库，收录 2003–2026 年历年期末/期中真题、复习讲义例题、公开复习题库，以及严镇军《复变函数》（第 2 版）与《数学物理方法》书末习题。",
+  "description": "中国科学技术大学复变函数B（001548）相关题库：历年试卷及不同整理版本、期中测验、复习资料、严镇军两种教材的分章习题。教材《数学物理方法》的下篇属于数学物理方程，不等同于本课考纲或历年试题。",
   "stats": {
     "total": 592,
     "quarantined": 146,
     "taxonomy_nodes": 35,
     "by_origin": {
-      "official": 165,
+      "official": 152,
       "community": 8,
-      "ai": 419
+      "ai": 432
     },
     "by_type": {
       "blank": 41,
@@ -101,7 +101,7 @@
     "taxonomy": "courses/001548/taxonomy.json"
   },
   "sha256": {
-    "questions": "5334d7c1dfe5254fc426fff565db12b9f22323374c28e858e270dd6c14430c7c",
+    "questions": "5e08664903f9402965b0f2c7e63d3f3e295d5be73bb19f4cb94b902c467e8d44",
     "taxonomy": "3ad9d35e865c3c994901b9c4a25ad066f68a968c7924cbbd456bcdb7f07e6fcf"
   }
 }

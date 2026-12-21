@@ -5,7 +5,7 @@
   "name_en": "Introduction to Database Systems",
   "department": "人工智能与数据科学学院",
   "category": "professional",
-  "description": "中国科学技术大学《数据库系统概论》（课号 DS2002）结构化题库，收录 DS2002 书架索引《实验一 SQL练习.pdf》中题面完整且可独立作答的 SQL DDL/DML、查询、索引、视图、触发器与空值练习共 51 题；其书架真题压缩包中 2018-2019-2、2019-2020-2、2020-2021-2 期中测验/课堂练习及 2023-2024-2 期末均与 011147 同源且已全量收录于 011147，本课程不重复收录。",
+  "description": "DS2002《数据库系统概论》实验一 SQL 练习51条：修改表12、查询24、索引5、视图5、触发器4、空值1。均为教学数据与独立参考答案，不是考试原卷或线上数据库操作记录。",
   "stats": {
     "total": 51,
     "quarantined": 0,
@@ -37,14 +37,15 @@
   ],
   "known_notes": [
     "DS2002 书架索引《数据库系统概论(数据库系统及应用)往年真题合集(ZIP)》（SHA-256: fc35800bf9a1049b2e2044fa0ccba611321de9ba047c6e675981df43e868a7f9）内含 5 份文件：2018-2019-2 期末（28 题）、2019-2020-2 期末（31 题）、2020-2021-2 小测试卷.doc（27 题课堂练习）、2020-2021-2 小测试卷+答案.docx（35 题期中测验，SHA-256 与 011147 一致）及 2023-2024-2 期末（27 题，SHA-256 与 011147 一致），经逐卷比对已 100% 收录于 courses/011147/，故 DS2002 不重复录入。",
-    "《实验一 SQL练习.pdf》（intake-login-DS2002-51e37bc6a6c3360a）跳过任务一 CSV 导入截图、修改基本表 13（插入个人数据）、查询 1/2/4/8（依赖「你本人」所在系且未附 Student.csv）及开放题（自设两题），收录其余 51 道可独立作答的 SQL 题目，全部 SQL 语句已独立编写并在 SQLite 上对查询/视图/DDL/DML 逻辑完成实测验证。"
+    "《实验一 SQL练习.pdf》（intake-login-DS2002-51e37bc6a6c3360a）跳过任务一 CSV 导入截图、修改基本表 13（插入个人数据）、查询 1/2/4/8（依赖「你本人」所在系且未附 Student.csv）及开放题（自设两题），收录其余 51 道可独立作答的 SQL 题目，全部 SQL 语句已独立编写并在 SQLite 上对查询/视图/DDL/DML 逻辑完成实测验证。",
+    "本轮通过公开课程页确认实验名称与MySQL背景，未取得登录附件，不声称逐页见过原PDF。逐项明确是否使用初始模式或上一步模式；独立测试在隔离的SQLite内存样例上执行24条兼容SELECT，覆盖重修、并列、空值、空班和关系除法的空集，不声称MySQL专用DDL/触发器已在真实服务器实跑。"
   ],
   "files": {
     "questions": "courses/DS2002/questions.jsonl",
     "taxonomy": "courses/DS2002/taxonomy.json"
   },
   "sha256": {
-    "questions": "67e3428dedde37134ead1a7eb6ad66829980fa2d6acd7a621ec0e60f8a78c40e",
+    "questions": "0b2c21b77c0a0e4cf85ecc1ddd2160cac608ecafd8ed933be412b47c0f6d0710",
     "taxonomy": "e45d5a39c8ce1c3b6a7fc40247905e03266e96ca6aef030ec67900283ec832d5"
   }
 }

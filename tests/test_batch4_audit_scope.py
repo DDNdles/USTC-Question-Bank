@@ -1,5 +1,6 @@
 """Regression checks for Batch 4 audit (210070, 010196, EE2003)."""
 import json
+from hashlib import sha256
 import unittest
 from pathlib import Path
 
@@ -18,9 +19,25 @@ def load_course(code: str) -> dict[str, dict]:
 class TestBatch4Audit(unittest.TestCase):
     def test_010196_missing_figures_and_valid_short_stems(self):
         rows = load_course("010196")
-        for qid in ("010196-tb-55", "010196-tb-63"):
-            self.assertTrue(rows[qid]["quality"]["quarantined"], msg=qid)
-            self.assertEqual(rows[qid]["quality"]["quarantine_reason"], "missing_required_figure", msg=qid)
+        # Two formerly missing figures were located in the textbook and independently redrawn.
+        for qid, figure in (
+            ("010196-tb-55", "010196-tb-55-tachometer"),
+            ("010196-tb-63", "010196-tb-63-fiber-gap"),
+        ):
+            q = rows[qid]
+            self.assertFalse(q["quality"]["quarantined"], msg=qid)
+            self.assertIsNone(q["quality"]["overlap_hint"], msg=qid)
+            self.assertEqual([f["id"] for f in q["stem"]["figures"]], [figure])
+            asset = q["stem"]["figures"][0]
+            path = ROOT / "courses" / "010196" / asset["path"]
+            self.assertEqual(asset["sha256"], sha256(path.read_bytes()).hexdigest())
+
+        # Three short records are now restored to their full original multi-part questions.
+        for suffix, parent in ((68, 11), (69, 25), (70, 29)):
+            old, primary = rows[f"010196-tb-{suffix:02d}"], rows[f"010196-tb-{parent:02d}"]
+            self.assertTrue(old["quality"]["quarantined"])
+            self.assertEqual(old["quality"]["overlap_hint"], primary["id"])
+            self.assertFalse(primary["quality"]["quarantined"])
 
         # Text-solvable and definition short stems must remain active
         for qid in (
@@ -28,9 +45,6 @@ class TestBatch4Audit(unittest.TestCase):
             "010196-hw-24",
             "010196-exam-undated-f-19",
             "010196-exam-undated-f-20",
-            "010196-tb-68",
-            "010196-tb-69",
-            "010196-tb-70",
         ):
             self.assertFalse(rows[qid]["quality"]["quarantined"], msg=qid)
 

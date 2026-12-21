@@ -8,7 +8,7 @@
   "description": "中国科学技术大学《自动控制原理》（课号 010159）结构化题库，收录 2013 考研真题与 2021–2022 期末回忆卷（52 题）、《现代控制系统（第十二版）》全书习题解答（571 题）以及简答题复习、计算题准备、期末习题课与石春班习题课讲义（230 题）共 853 题，其中 822 题附原卷或教材参考解答（origin=official）、31 题由模型结合原图独立求解与验算（0 隔离）。",
   "stats": {
     "total": 853,
-    "quarantined": 4,
+    "quarantined": 14,
     "taxonomy_nodes": 35,
     "by_origin": {
       "official": 822,
@@ -29,16 +29,15 @@
       "5": 76
     },
     "exam_years": [
-      2013,
-      2021
+      2013
     ]
   },
   "batches": [
     {
       "id": "ac_exams",
-      "count": 52,
+      "count": 34,
       "rights": "third_party_exam",
-      "description": "2013 年考研卷与 2021–2022 期末回忆卷（52 题）"
+      "description": "2013考研材料及混入的附录复习条目；待逐号按纸本分界。"
     },
     {
       "id": "ac_book",
@@ -51,18 +50,25 @@
       "count": 230,
       "rights": "third_party_notes",
       "description": "自动控制原理简答题复习、计算题准备、期末习题课与石春班讲义（230 题）"
+    },
+    {
+      "id": "ac_recall_2021",
+      "count": 18,
+      "rights": "third_party_notes",
+      "description": "jefice学生整理2021–2022期末回忆稿；逐项读公开版并独立解，不是签发卷或评分稿。"
     }
   ],
   "known_notes": [
     "《现代控制系统（第十二版）》习题解答、2013 考研卷部分题及简答/计算/习题课讲义共 822 题附官方参考解答（origin=official）；2021–2022 回忆版及无答案习题共 31 题由模型独立求解与验证（origin=ai），并补录原漏录的 4 道《简答题复习》短题干概念题。",
-    "已对照原卷 PDF 修复 2021–2022 第二.1 题弹簧系数（$k_1\\to k_d$）及第 6(3) 题备注、订正石春班 SC2.6 题错答（依助教红字批注 B→D，$y_{ss}=1/2$）、修正第 AP11.8/P13.11 题 LaTeX `$` 配对，并为 48 道含图题补裁 32 幅去重灰度 WebP 配图（`courses/010159/assets/`），全库保持 0 隔离。"
+    "已对照原卷 PDF 修复 2021–2022 第二.1 题弹簧系数（$k_1\\to k_d$）及第 6(3) 题备注、订正石春班 SC2.6 题错答（依助教红字批注 B→D，$y_{ss}=1/2$）、修正第 AP11.8/P13.11 题 LaTeX `$` 配对，并为 48 道含图题补裁 32 幅去重灰度 WebP 配图（`courses/010159/assets/`），全库保持 0 隔离。",
+    "已独立逐项读2021–2022 jefice学生回忆原文，18条还原为9组；保留近似手绘幅频图不冒充标定图，重复虚根稳定性和设计终值修正。该回忆稿标题年份不强作签发时间。"
   ],
   "files": {
     "questions": "courses/010159/questions.jsonl",
     "taxonomy": "courses/010159/taxonomy.json"
   },
   "sha256": {
-    "questions": "22ceb682e23a1e437c0899b43314d644b73069007f3d1dc67b66ee6d427f8546",
+    "questions": "808139f84ba779b995958f830481a84c83fca5a9d6b0f12880cdb53047a80adc",
     "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86"
   }
 }

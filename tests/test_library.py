@@ -74,7 +74,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_ds = self.bank.get("210070-exam-2008f-f-25")
         self.assertEqual(q_ds.course_code, "210070")
-        self.assertEqual(q_ds.answer_origin, "community")
+        self.assertEqual(q_ds.answer_origin, "ai")  # verified independently against community source, not its key
         self.assertEqual(len(q_ds.stem_figures), 1)
 
         q_stat = self.bank.get("STAT2002-exam-2003s-f-01")
@@ -197,11 +197,11 @@ class TestQuestionBank(unittest.TestCase):
 
         q_cpb = self.bank.get("019163-sol-c1014-01")
         self.assertEqual(q_cpb.course_code, "019163")
-        self.assertEqual(q_cpb.answer_origin, "official")
+        self.assertEqual(q_cpb.answer_origin, "ai")  # independently rebalanced; the source scan is unavailable
 
         q_gnc = self.bank.get("019165-ex-13.16")
         self.assertEqual(q_gnc.course_code, "019165")
-        self.assertEqual(q_gnc.answer_origin, "official")
+        self.assertEqual(q_gnc.answer_origin, "ai")  # reproduced from the stored question, not a verified marking key
         self.assertEqual(len(q_gnc.stem_figures), 1)
         self.assertEqual(len(q_gnc.solution_figures), 1)
 
@@ -211,7 +211,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_cpl = self.bank.get("CS1003L-exam-2025f-quiz-01")
         self.assertEqual(q_cpl.course_code, "CS1003L")
-        self.assertEqual(q_cpl.answer_origin, "official")
+        self.assertEqual(q_cpl.answer_origin, "ai")  # exam page checked, not an official scoring key
 
         q_csa = self.bank.get("CS1002A-exam-2020f-m-11")
         self.assertEqual(q_csa.course_code, "CS1002A")
@@ -281,7 +281,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_ed = self.bank.get("009501-mock-01")
         self.assertEqual(q_ed.course_code, "009501")
-        self.assertEqual(q_ed.answer_origin, "official")
+        self.assertEqual(q_ed.answer_origin, "ai")  # student-posted worked sheet; independently checked
         self.assertEqual(len(q_ed.stem_figures), 1)
         self.assertEqual(len(q_ed.solution_figures), 1)
 
@@ -320,11 +320,11 @@ class TestQuestionBank(unittest.TestCase):
             ("001101-exam-2016-m-01", "001101", "ai", 2016),
             ("001122-exam-2020-f-01", "001122", "ai", 2020),
             ("MATH2004-exam-2025-f-01", "MATH2004", "official", 2025),
-            ("011103-exam-2026s-f-01", "011103", "ai", 2026),
+            ("011103-exam-2026s-f-01", "011103", "ai", None),
             ("210045-exam-2025s-f-01", "210045", "ai", 2025),
             ("MATH2003-exam-2024-m-01", "MATH2003", "official", 2024),
             ("MATH2001-exam-2006s-f-01", "MATH2001", "ai", 2006),
-            ("011146-hw-01", "011146", "official", None),
+            ("011146-hw-01", "011146", "ai", None),  # independently checked assignment transcription
             ("022148-tb-v1-01", "022148", "ai", None),  # independently checked textbook exercise, not a teacher-issued key
             ("022062-exam-2016s-f-01", "022062", "official", 2016),
             ("MATH3004-exam-2016f-f-01", "MATH3004", "ai", 2016),
@@ -333,7 +333,7 @@ class TestQuestionBank(unittest.TestCase):
             ("MATH3010-exam-2016f-f-01", "MATH3010", "ai", 2016),
             ("017144-exam-2013-f-01", "017144", "ai", 2013),
             ("010214-exam-2001-f-01", "010214", "ai", 2001),
-            ("010177-exam-2007f-x-01", "010177", "official", 2007),
+            ("010177-exam-2007f-x-01", "010177", "ai", 2007),
             ("CS2002-exam-2017-x-01", "CS2002", "ai", 2017),
         ]:
             qn = self.bank.get(qid)
@@ -381,7 +381,11 @@ class TestQuestionBank(unittest.TestCase):
     def test_figures_and_asset_resolution(self) -> None:
         c = self.bank["001548"]
         illustrated = c.query(has_figures=True)
-        self.assertEqual({q.id for q in illustrated}, {"001548-exam-2022m-q01", "001548-exam-2023m-q01"})
+        self.assertEqual({q.id for q in illustrated}, {
+            "001548-exam-2022m-q01", "001548-exam-2023m-q01",
+            "001548-yan-c01-q17", "001548-mp1-c01-q19", "001548-yan-c09-q02",
+            "001548-yan-c09-q04", "001548-mp1-c07-q02",
+        })
         for q in illustrated:
             self.assertFalse(q.stem_figures)
             self.assertEqual(len(q.solution_figures), 1)
@@ -407,11 +411,11 @@ class TestQuestionBank(unittest.TestCase):
         for code_check, exp_all, exp_clean in [
             ("PHYS1002A", 60, 60),
             ("PHYS1004A", 58, 56),
-            ("210070", 17, 17),
+            ("210070", 27, 27),
             ("STAT2002", 1, 1),
             ("PHYS1003A", 23, 22),
             ("210050", 341, 341),
-            ("023181", 311, 304),  # alternate input version and linked tuning parts are not independent
+            ("023181", 295, 285),  # shared chapter 9–10 figures retain one owning primary ID
             ("EE2003", 20, 20),
             ("PHYS1001B", 109, 108),  # canonical diagrams replace repeated part-images; retained noisy scan is context
             ("PHYS1002B", 35, 35),
@@ -419,42 +423,42 @@ class TestQuestionBank(unittest.TestCase):
             ("PHYS1004C", 40, 40),  # duplicate subpart images have one canonical figure,
             ("PHYS1004B", 46, 44),  # grouped originals; two historical pointers retain distinct figures,
             ("PHYS1001H", 14, 14),
-            ("019161", 4, 4),
-            ("019165", 5, 5),
+            ("019161", 3, 3),  # one shared bonus stem and two independently drawn solution cells
+            ("019165", 7, 7),  # source-audited active and total figure records
             ("019166", 1, 1),
-            ("CS1002A", 54, 54),
-            ("229001", 9, 5),
+            ("CS1002A", 51, 51),
+            ("229001", 10, 10),  # actual figure records and visibility
             ("PHYS1005B", 3, 3),
             ("PHYS1003B", 23, 23),
-            ("009501", 70, 70),
+            ("009501", 67, 66),
             ("019011", 186, 186),
             ("PHYS1010", 1, 1),
             ("019012", 15, 15),
             ("022392", 19, 18),
             ("001505", 1, 1),
             ("017063", 2, 2),
-            ("001101", 1, 1),
+            ("001101", 8, 8),
             ("210045", 27, 27),
-            ("011146", 7, 7),
+            ("011146", 14, 14),  # source-audited active and total figure records
             ("022148", 9, 8),  # verified restored source/solution illustrations; one historical alternative kept
             ("MATH3003", 2, 2),
             ("017144", 5, 5),
-            ("010214", 26, 23),
-            ("010177", 10, 10),
+            ("010214", 61, 60),  # source-audited active and total figure records
+            ("010177", 7, 7),  # exact duplicate parallel-block images consolidated
             ("011144", 4, 4),
             ("011174", 1, 1),
-            ("011145", 49, 48),
-            ("011163", 1, 1),
-            ("010159", 48, 48),
-            ("010196", 23, 23),
-            ("010205", 6, 6),
-            ("010197", 9, 9),
+            ("011145", 54, 53),  # grouped identical source figures; retain clean stem and answer typography
+            ("011163", 3, 3),
+            ("010159", 48, 47),
+            ("010196", 19, 19),  # exact count after grouped duplicate-figure removal
+            ("010205", 12, 12),  # 13 distinct images across 12 canonical exercises
+            ("010197", 14, 14),  # 14 assets verified after reuniting source problems
             ("011119", 64, 64),
-            ("011186", 3, 3),
+            ("011186", 8, 8),  # after source, figure and canonical question checks
             ("011705", 3, 3),
             ("002001", 29, 29),
-            ("004040", 2, 2),
-            ("006174", 55, 53),
+            ("004040", 4, 4),  # two retained source figures and two audited solution diagrams
+            ("006174", 34, 33),  # exact retained figures after grouping
             ("022169", 2, 2),
             ("022166", 3, 3),
         ]:

@@ -5,21 +5,21 @@
   "name_en": "Big Data Algorithms",
   "department": "计算机科学与技术学院",
   "category": "professional",
-  "description": "中国科学技术大学《大数据算法》（课号 011186）结构化题库，收录 2022–2026 年 6 套期中/期末真题（71 题）、Blum 等《Foundations of Data Science》课后习题（240 题）及课程作业与讲义练习（19 题）共 330 题，其中 3 题附课程资料参考解答（origin=official）、327 题由模型独立求解与验证（0 隔离）。",
+  "description": "中国科学技术大学《大数据算法》结构化题库，按稳定ID计341条，其中280条可练、52条为同题分问旧入口、9条仅作来源或资料不全等隔离记录。题目来源包括试卷、学生回忆、作业和 Blum 等教材；这些来源并不都是正式考试或官方解答。",
   "stats": {
     "total": 341,
-    "quarantined": 1,
+    "quarantined": 61,
     "taxonomy_nodes": 25,
     "by_origin": {
-      "official": 3,
-      "community": 0,
-      "ai": 338
+      "official": 0,
+      "community": 9,
+      "ai": 332
     },
     "by_type": {
-      "blank": 5,
-      "proof": 132,
-      "single": 8,
-      "solve": 196
+      "blank": 1,
+      "proof": 110,
+      "single": 2,
+      "solve": 228
     },
     "by_difficulty": {
       "1": 4,
@@ -39,7 +39,7 @@
       "id": "da_exams",
       "count": 82,
       "rights": "third_party_exam",
-      "description": "2022–2026 年大数据算法 6 套期中/期末真题（71 题）"
+      "description": "82个稳定ID，含不同授课班、原卷、回忆材料和卷首未核的整理稿；按来源与卷内题号判别题界。"
     },
     {
       "id": "da_book",
@@ -55,15 +55,17 @@
     }
   ],
   "known_notes": [
-    "2022–2026 年期中/期末真题与 Blum《Foundations of Data Science》习题绝大部分无官方公布答案，共 327 题由模型独立求解（origin=ai），3 题附课程讲义参考解答（origin=official）。",
-    "已为 Blum 教材第 3.5/4.34/12.32 题补裁 3 幅图表配图（`courses/011186/assets/`），并补全第 3.5 题矩阵奇异值分解精确闭式解与左右奇异向量推导，全库保持 0 隔离。"
+    "来源：可得原卷、公开教材与作者课件按具体题对照；学生回忆或作业参考未升格为官方答案。",
+    "同一大题共用的题面和分问已归并，旧编号作入口保留；缺材料与结论未核的条目单列。教材题校正含图片、取值域、等式反例及傅里叶变换归一化等。",
+    "教材12.32的原图与库内图均只画四边形与五顶点星形，没有画第五个孤立点；解释中列出添加孤立点后的另一个示例，未修改原图。",
+    "受限的原编号只保留中性书目定位，不含技术题面、解答或指向对应题页的链接；不计为技术核解。"
   ],
   "files": {
     "questions": "courses/011186/questions.jsonl",
     "taxonomy": "courses/011186/taxonomy.json"
   },
   "sha256": {
-    "questions": "dd921194d0db7579cec58558bcd3dcfe41a9d1cecbfef45807c4a13f84ab50ec",
+    "questions": "4c57a2162da23ea1fd59328b9bd0c34a6f0605fee9e6cd623c0f124ee553d998",
     "taxonomy": "4e9cf2910d92c92a46ef6f097c8b8278deca9de63e1478e0a57b8a8b7322c1cf"
   }
 }

@@ -5,10 +5,10 @@
   "name_en": "Algebra IV",
   "department": "数学科学学院",
   "category": "professional",
-  "description": "《代数IV》环与模。教师 TD1–TD8 全部 156 个原编号及 CFMath §2.11 一条显式练习已逐题对账，含重复题复用及独立解答。",
+  "description": "《代数IV》环与模。按 TD1–TD8 与 CFMath 区分题目来源；最初的84个原编号和其后另入的72条记录分账。限制项仅作中性题界索引。",
   "stats": {
     "total": 156,
-    "quarantined": 0,
+    "quarantined": 7,
     "taxonomy_nodes": 33,
     "by_origin": {
       "official": 0,
@@ -93,14 +93,15 @@
   "known_notes": [
     "教师主页标注两年在科大授课，但习题单未区分年份，条目不猜填年份或学期。",
     "采用保幺同态约定，零环的单位等于零，零环不视作整环或域。原件误植与边界条件分开解释。",
-    "教师 TD1–TD8 全部 156 个原编号均有题库映射。CFMath §2.11 独立练习已经录入；其余小节为笔记叙述，不计作显式练习。"
+    "教师 TD1–TD8 全部 156 个原编号均有题库映射。CFMath §2.11 独立练习已经录入；其余小节为笔记叙述，不计作显式练习。",
+    "TD1–4按教师原讲义核题界。TD1第8、10、17、22、23题仅作中性出处索引、已隔离，TD1第2题仅展示普通保幺环同态分问；TD4第2题合回原题，另有四张独立重绘的交换图。"
   ],
   "files": {
     "questions": "courses/001673/questions.jsonl",
     "taxonomy": "courses/001673/taxonomy.json"
   },
   "sha256": {
-    "questions": "c995cc518a62a20b556a5597c5c2188bd8c3761189dde75d412ebddaf2f66683",
+    "questions": "ae1e3e4bd114a8d01dc2ec126bfc8700fe07adc993f05a532a9b057f51299e01",
     "taxonomy": "fbcdb3cdd00ab2142324257545cd80d12556e314895d5ac726d979e2d3ce4ea0"
   }
 }

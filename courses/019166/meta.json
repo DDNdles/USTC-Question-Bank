@@ -5,20 +5,20 @@
   "name_en": "Inorganic Chemistry (I)",
   "department": "化学与材料科学学院",
   "category": "common",
-  "description": "中国科学技术大学《无机化学I》（课号 019166）结构化题库，收录元素/专题习题课讲义与习题课一至四（143 题）、往年参考资料汇编（60 题）及模拟习题与 2004–2005 期中试题（49 题）共 252 题，覆盖 16 个二级知识点，其中 218 题附讲义/原卷解答（origin=official）、34 题由模型独立求解，并附习题课一第 8 题双核配离子配图。",
+  "description": "无机化学I课程的252个既有练习记录：模拟习题四部分49条、往年参考汇编60条、专题与习题课143条。按现存题面及一幅原有截图复核；历史分问、缺证和只核来源的记录不作为独立练习。",
   "stats": {
     "total": 252,
-    "quarantined": 0,
+    "quarantined": 72,
     "taxonomy_nodes": 50,
     "by_origin": {
-      "official": 218,
+      "official": 0,
       "community": 0,
-      "ai": 34
+      "ai": 252
     },
     "by_type": {
-      "blank": 112,
-      "single": 58,
-      "solve": 82
+      "blank": 59,
+      "single": 45,
+      "solve": 148
     },
     "by_difficulty": {
       "1": 0,
@@ -35,14 +35,14 @@
     {
       "id": "ino_exams",
       "count": 49,
-      "rights": "third_party_exam",
-      "description": "无机化学I四套模拟习题与 2004–2005 期中试题（49 题）"
+      "rights": "third_party_notes",
+      "description": "模拟习题的四个连续部分（49条，非四份正式考试）。"
     },
     {
       "id": "ino_solved",
       "count": 60,
       "rights": "third_party_community",
-      "description": "无机化学I往年参考资料汇编（60 题）"
+      "description": "往年参考资料汇编60条：16–17期末题号52条及04–05期中题号8条，以现存汇编为证，未取得签发评分稿。"
     },
     {
       "id": "ino_drills",
@@ -52,15 +52,16 @@
     }
   ],
   "known_notes": [
-    "《无机化学模拟习题.docx》原稿用下划线标注的待命名分子/物种及选择题答案Letters（含期中 0405 等 11 道错位单选标答）已回溯原文档 XML 完整还原修正；习题课一第 8 题 10 个配合物与双核配离子图示已对照原 PDF 补全并附灰度 WebP 配图（ino_tut1_q8.webp）。",
-    "元素讲义（BN/C-O-F/ds-df 区）第 42 题等原 LaTeX 控制字符已修复，全库共 218 题 origin=official、34 题 origin=ai，零隔离题。"
+    "模拟习题的四个部分不是四套正式卷。标作2004–05期中的8条在往年参考汇编中，不在模拟部分。学生汇编与课内讲义均非自动等同签发评分答案。课程公开页可定位课程，未取到对应的完整原卷或教辅文档。",
+    "基线252条：180可练、21个旧分问入口、21个题面缺失/多选项冲突等不可评分条目、30个只核资料和题界。个别可练项明确只覆盖安全可核分问。",
+    "习题课一第8题保存十个结构的原截图；双核钴配合物中氯配体的位置可辨，硝酸根/亚硝酸根不可因相似拼法擅改。16–17学年汇编第二部分十个反应式仅留编号，未用答案反造题目。"
   ],
   "files": {
     "questions": "courses/019166/questions.jsonl",
     "taxonomy": "courses/019166/taxonomy.json"
   },
   "sha256": {
-    "questions": "338d1d1be611a913ea1372585f9041aab5ad6743dc75df5da20b43acdcdb6d2f",
+    "questions": "a8075a929075a4ac60260f96c616d7d317d8aa490bd323560c2f0d8908253368",
     "taxonomy": "0bdd2406db0990393127460f0cf312cdc738414aa15955cb3e0141d7bff1c53e"
   }
 }

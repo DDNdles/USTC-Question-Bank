@@ -5,15 +5,15 @@
   "name_en": "Motion Control",
   "department": "信息科学技术学院",
   "category": "professional",
-  "description": "中国科学技术大学《运动控制》（课号 010205）结构化题库，收录《电力拖动自动控制系统（第五版）》课后习题解答（86 题）与运动控制课堂习题（9 题）共 95 题，其中 84 题附教材官方解答（origin=official）、11 题由模型独立求解与验证（0 隔离）。",
+  "description": "运动控制课程练习。86个旧教材练习号和9个旧课堂练习号逐项核对，合并同题分问及重复课堂条目；模型结论、来源限制和原图所有权分别标注。",
   "stats": {
     "total": 95,
-    "quarantined": 0,
+    "quarantined": 37,
     "taxonomy_nodes": 28,
     "by_origin": {
-      "official": 84,
+      "official": 0,
       "community": 0,
-      "ai": 11
+      "ai": 95
     },
     "by_type": {
       "proof": 1,
@@ -43,15 +43,16 @@
     }
   ],
   "known_notes": [
-    "《电力拖动自动控制系统（第五版）》大部分课后习题共 84 题附官方参考解答（origin=official）；课堂习题（9 题）与无标答习题共 11 题由模型独立推导与验算（origin=ai）。",
-    "已为 6 道机械机构、电流反馈原理图与伺服控制框图题补裁 4 幅去重灰度 WebP 配图（`courses/010205/assets/`），并在 7.3 题题干内联转子磁链定向同步旋转坐标系状态方程，全库保持 0 隔离。"
+    "机械工业出版社公开书目及配套资源目录确认第五版，但未取得可核实的教材题面和评分稿，不把库存的旧标识当作官方答案。课堂练习亦按题库转录独立核算。",
+    "所有数值基于明示的稳态、线性、供电、相量或限幅近似，不声称执行了实物实验。原参数互相矛盾时保留分支、可验证计算以及不能确定的部分。",
+    "95个原ID保留；58个可练题和37个直达历史入口。12道题带图，共13份独立文件：4个保留原库存图，9个按题内数学独立制成的解图。"
   ],
   "files": {
     "questions": "courses/010205/questions.jsonl",
     "taxonomy": "courses/010205/taxonomy.json"
   },
   "sha256": {
-    "questions": "6b20e54ec464eabb9c157229fc0b3ecc64b886e1381de7b17d895ea845af8c10",
+    "questions": "a23eac4df89538709c4d48879db1bce8224b10f7c27344c9bbd0b16073b88592",
     "taxonomy": "33a7a348bccd8dd6f9d9ea84e318209a4a7239ec6ae3c8cd25d0c3c2d52ea79d"
   }
 }

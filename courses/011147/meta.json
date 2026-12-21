@@ -5,21 +5,21 @@
   "name_en": "Database Systems",
   "department": "计算机科学与技术学院",
   "category": "professional",
-  "description": "中国科学技术大学《数据库系统及应用》（课号 011147）结构化题库，收录 2019–2024 年期末真题与 2021 期中测验共 4 套试卷（121 题）及课内练习题、分章复习与总复习提纲（91 题）共 212 题，与 DS2002（《数据库系统概论》）在 2019/2020/2021/2024 四份共有旧卷处关联参照、互不重复。",
+  "description": "数据库系统及应用（011147）。2019春现有学生个人作答资料，2020春可对照两页原卷；2024期末、2021测验及复习练习以转录为据，不标官方答案。212个原始入口逐项审阅；同题分问设旧索引，条件不足者单列。按明确文字需求独立补画4幅解题示意，均非原卷图。",
   "stats": {
     "total": 212,
-    "quarantined": 0,
+    "quarantined": 59,
     "taxonomy_nodes": 30,
     "by_origin": {
-      "official": 119,
-      "community": 24,
-      "ai": 69
+      "official": 0,
+      "community": 0,
+      "ai": 212
     },
     "by_type": {
       "blank": 27,
       "multi": 7,
-      "single": 34,
-      "solve": 144
+      "single": 25,
+      "solve": 153
     },
     "by_difficulty": {
       "1": 31,
@@ -65,7 +65,7 @@
     "taxonomy": "courses/011147/taxonomy.json"
   },
   "sha256": {
-    "questions": "69e722bbb567d542920c82a56b5c7f8f57734a7fff401ea7f7e9a8b53e4dc5ac",
+    "questions": "3b59d3ad3dab89b593f9671bf6f53673737644f986b2d70d1383e11b49cfd962",
     "taxonomy": "6e98484e5ff7d7a08ec5c8a38682d192cfc3dd64793ad36134f1b2f71a14e0b2"
   }
 }

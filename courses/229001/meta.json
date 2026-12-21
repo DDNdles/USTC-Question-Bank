@@ -8,17 +8,17 @@
   "description": "中国科学技术大学《离散数学》（229001）结构化题库，含历年试卷的可核排版/回忆、待核考试来源、课程作业、商业教材配套解答与专题讲义，以及单独署名许可的开放教材选题。逐项状态见 COVERAGE.md；统计条目数不是已经核实的真题数。",
   "stats": {
     "total": 959,
-    "quarantined": 14,
+    "quarantined": 83,
     "taxonomy_nodes": 33,
     "by_origin": {
-      "official": 255,
-      "community": 2,
-      "ai": 702
+      "official": 47,
+      "community": 28,
+      "ai": 884
     },
     "by_type": {
       "blank": 2,
-      "proof": 237,
-      "solve": 720
+      "proof": 181,
+      "solve": 776
     },
     "by_difficulty": {
       "1": 53,
@@ -572,14 +572,15 @@
     "Levin 4e §1.5 Proofs about Discrete Structures 已分两批对账 Preview、Reading、Practice、Additional 的明确数学题；Reading最后一问只邀自选疑问，正文已有解的例不计。",
     "Levin 第4版 §1.2 Implications 已分两批对账 Preview、Reading、Practice 与 Additional 的明确原题；自由阅读提问不作客观题。旧有把§1.3写作§1.2的三个条目未改原字段。",
     "Levin 4e §1.1 的明确数学原位分两批对账：Preview及客观Reading均已核，Practice及Additional按13原号保留，开放提问和教材已有正文例不另计。引自歌曲的语言练习仅保存独立构造的逻辑结构，未转录或翻译歌词。",
-    "Levin 4e §2.1 Problems and Definitions 的明确数学原位分组对账：Preview/Reading、Practice 与 Additional 各批分开；Reading最后项是自由提问。只覆盖这个小节的明确任务，不声称本章或全文已齐。"
+    "Levin 4e §2.1 Problems and Definitions 的明确数学原位分组对账：Preview/Reading、Practice 与 Additional 各批分开；Reading最后项是自由提问。只覆盖这个小节的明确任务，不声称本章或全文已齐。",
+    "按启动版本466个原ID逐项核查（旧审4、本次新增462），不包含另批并发新增的493条。此组原ID中383条可练、74条历史索引、9条暂不评分。对照2023秋回忆文本、2024秋考卷、2020作业、肖新攀个人解答册、《组合数学引论》及Levin第四版；一些回忆只存题目主题，部分讲义/提纲附件未开放，不将目录当作已阅原卷。朱墨不明或哈斯图缺失处不反造材料。"
   ],
   "files": {
     "questions": "courses/229001/questions.jsonl",
     "taxonomy": "courses/229001/taxonomy.json"
   },
   "sha256": {
-    "questions": "890da9784d2f1b3923e802ada8834125f7ff1fb5326ce85000c9954cdc50506f",
+    "questions": "f1ec04eac77d64c52993d071cc595ab7d2172e2b89adb318d588dff8027eea5f",
     "taxonomy": "257eced17d4eb1c72f16678da6e1137dfa1737bfb918abc296355df57e87f91d"
   }
 }

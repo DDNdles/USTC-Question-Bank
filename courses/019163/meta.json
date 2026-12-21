@@ -5,21 +5,21 @@
   "name_en": "Principles of Chemistry (B)",
   "department": "化学与材料科学学院",
   "category": "common",
-  "description": "中国科学技术大学《化学原理B》（课号 019163）结构化题库，收录第 2–14 章分章习题解析（37 题）与习题课一至六及专题讲义（49 题）共 86 题，覆盖 24 个二级知识点，其中 49 题附教材解析或习题课课件红字参考解答（origin=official）、37 题由模型独立推导并配分步解析。",
+  "description": "《化学原理B》：分章教材习题37个原编号、习题课和专题讲义49个原编号。共86个原编号，审后65条可练、15个拆问索引、6条只保留题界。无库存插图，不与化学原理A的不同来源题号混并。",
   "stats": {
     "total": 86,
-    "quarantined": 0,
+    "quarantined": 21,
     "taxonomy_nodes": 49,
     "by_origin": {
-      "official": 49,
+      "official": 0,
       "community": 0,
-      "ai": 37
+      "ai": 86
     },
     "by_type": {
-      "blank": 23,
+      "blank": 18,
       "proof": 3,
-      "single": 9,
-      "solve": 51
+      "single": 8,
+      "solve": 57
     },
     "by_difficulty": {
       "1": 0,
@@ -45,15 +45,15 @@
     }
   ],
   "known_notes": [
-    "分章习题解析（37 题）与习题课一（带答案版）等 49 题标记为 origin=official（含习题课四第 2 题据原课件第 2 页红字答案增补的选项 D 与物理化学判定解析）；其余无答案习题课讲义题目由模型独立求解（37 题，origin=ai）。",
-    "公开源以分章习题解析及习题课讲义为主，暂未含成套带年份期中/期末整卷，全库无低置信度隔离题。"
+    "化学原理B课程公开评课中，助教列出第一次至第六次习题课和碳酸氢钠溶液pH附件，另有第4版《普通化学原理》习题解析。附件正文未取得，当前解析按库存题面独立推导，不将目录、旧标签或未核原页的红字当作官方评分依据。",
+    "同教材编号的多个分问已复原。无技术答案的6条只留题界，不进入练习；这些不计为技术答案已核验。全课无库存图片。"
   ],
   "files": {
     "questions": "courses/019163/questions.jsonl",
     "taxonomy": "courses/019163/taxonomy.json"
   },
   "sha256": {
-    "questions": "4572cc16f3e7b64fe5d309e6e8c4240d5b9b0b509f0bee3e0c8f24714e8be209",
+    "questions": "a0d6d0c5406ebff6c065b2b1b805d5de4b92e1f3c7321c0fd7f6c921ae6d5beb",
     "taxonomy": "ed83576978f1939c1444fbdd32e71bb1f9938b8d40ef9d3f1e0aac89f93f4a07"
   }
 }

@@ -49,8 +49,9 @@ class TestBatch6Audit(unittest.TestCase):
 
     def test_cs2002_incomplete_and_duplicates(self):
         rows = load_course("CS2002")
-        self.assertTrue(rows["CS2002-tb-29"]["quality"]["quarantined"])
-        self.assertEqual(rows["CS2002-tb-29"]["quality"]["quarantine_reason"], "incomplete_source_recall")
+        self.assertFalse(rows["CS2002-tb-29"]["quality"]["quarantined"])
+        self.assertIn("¬(p∧q)↔(¬p∨¬q)", rows["CS2002-tb-29"]["stem"]["md"])
+        self.assertIn("32", rows["CS2002-tb-29"]["stem"]["md"])
         self.assertFalse(rows["CS2002-drill-con-05"]["quality"]["quarantined"])
 
         dup_map = {

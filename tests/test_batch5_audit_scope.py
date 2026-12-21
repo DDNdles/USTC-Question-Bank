@@ -41,13 +41,7 @@ class TestBatch5Audit(unittest.TestCase):
     def test_missing_required_figures_batch5(self):
         expected = {
             "011146": [
-                "011146-exam-2009-f-08",
-                "011146-exam-2019f-f-09",
-                "011146-exam-2019f-f-10",
                 "011146-hw-40",
-                "011146-hw-79",
-                "011146-hw-80",
-                "011146-hw-103",
             ],
             "010159": [
                 "010159-tb-339",
@@ -75,6 +69,42 @@ class TestBatch5Audit(unittest.TestCase):
             for qid in qids:
                 self.assertTrue(rows[qid]["quality"]["quarantined"], msg=qid)
                 self.assertEqual(rows[qid]["quality"]["quarantine_reason"], "missing_required_figure", msg=qid)
+
+    def test_011146_unavailable_homework_figures_stay_quarantined(self):
+        rows = load_course("011146")
+        for alias, target, reason in [
+            ("011146-hw-80", "011146-hw-79", "缺图3"),
+            ("011146-hw-103", "011146-hw-101", "流量/容量图"),
+        ]:
+            with self.subTest(alias=alias):
+                self.assertTrue(rows[alias]["quality"]["quarantined"])
+                self.assertEqual(rows[alias]["quality"]["overlap_hint"], target)
+                self.assertTrue(rows[target]["quality"]["quarantined"])
+                self.assertIsNone(rows[target]["quality"]["overlap_hint"])
+                self.assertIn(reason, rows[target]["quality"]["quarantine_reason"])
+                self.assertFalse(rows[target]["stem"].get("figures"))
+
+    def test_011146_three_missing_figures_recovered_from_visible_source(self):
+        import hashlib
+        from PIL import Image
+        rows = load_course("011146")
+        root = Path(__file__).resolve().parents[1] / "courses" / "011146"
+        expectations = {
+            "011146-exam-2009-f-08": ("总权值为 81", "011146-exam-2009-f-08-redraw.webp"),
+            "011146-exam-2019f-f-09": ("最小根改为17", "011146-exam-2019f-f-09-input.webp"),
+            "011146-exam-2019f-f-10": ("A→H：-16", "011146-exam-2019f-f-10-weighted.webp"),
+        }
+        for key, (answer, filename) in expectations.items():
+            row = rows[key]
+            self.assertFalse(row["quality"]["quarantined"], msg=key)
+            self.assertIn(answer, row["answer"]["md"])
+            fig, = row["stem"]["figures"]
+            path = root / fig["path"]
+            self.assertEqual(path.name, filename)
+            self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), fig["sha256"])
+            with Image.open(path) as im:
+                im.load()
+                self.assertEqual(im.size, (fig["width"], fig["height"]))
 
     def test_011174_cow_duplicate_and_conceptual_active(self):
         rows = load_course("011174")
