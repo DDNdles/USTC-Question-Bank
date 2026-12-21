@@ -13,11 +13,11 @@
   "stats": {
     "courses": 160,
     "questions": 35484,
-    "quarantined": 5948,
+    "quarantined": 5970,
     "by_origin": {
-      "official": 4603,
-      "community": 3720,
-      "ai": 27161
+      "official": 4543,
+      "community": 3640,
+      "ai": 27301
     }
   },
   "courses": [
@@ -190,11 +190,11 @@
       "department": "计算机科学与技术学院",
       "category": "common",
       "total": 1533,
-      "quarantined": 7,
+      "quarantined": 10,
       "by_origin": {
         "official": 1231,
-        "community": 168,
-        "ai": 134
+        "community": 88,
+        "ai": 214
       },
       "exam_years": [
         2018,
@@ -210,9 +210,9 @@
         "meta": "courses/CS1003/meta.json"
       },
       "sha256": {
-        "questions": "e86380b54a28928f9cded451526538ed01052433e3b3482e4a776f7fa3cc22e2",
+        "questions": "a85ade5352d5b665b23cbcc4329fc90cea4b885850bcef894691150b169f9397",
         "taxonomy": "46fa2b6f45eaacfac22a15a73debdc51f2dca04a5202afc6c1c8adc16858c663",
-        "meta": "25c66ac5fcc0b70c5e778da13b49dcccc582d06da2a3813ed1d603405afbd455"
+        "meta": "27d152ac01e5ce4a5ae2f77c8f7c44ad415cdb306cac2154994892f44167e671"
       }
     },
     {
@@ -1450,11 +1450,11 @@
       "department": "化学与材料科学学院",
       "category": "common",
       "total": 1559,
-      "quarantined": 464,
+      "quarantined": 481,
       "by_origin": {
-        "official": 54,
+        "official": 19,
         "community": 0,
-        "ai": 1505
+        "ai": 1540
       },
       "exam_years": [
         2013,
@@ -1476,9 +1476,9 @@
         "meta": "courses/019011/meta.json"
       },
       "sha256": {
-        "questions": "39ff4e371b0321c9283da2b67c1d69b95010e835074a5b82e7649a30adbc9885",
+        "questions": "d84f78f208198a167d69c66c9a2036bd81a14a716badcacf9c6e072f143704a8",
         "taxonomy": "0dadf63d5ed2f1e1f1d999558e16d09f30f79aa435199dd2f6f3ac5b23c6fbef",
-        "meta": "fddfc10ada7f995458c3b85791c198d211b474d9fbe1d982959b9e3fb5240d57"
+        "meta": "3f1be7cd028267c78d797f1cfd6c530e4124eff58283b23bb725740b96b5dcd5"
       }
     },
     {
@@ -2654,11 +2654,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 858,
-      "quarantined": 62,
+      "quarantined": 64,
       "by_origin": {
-        "official": 411,
+        "official": 386,
         "community": 0,
-        "ai": 447
+        "ai": 472
       },
       "exam_years": [
         2013
@@ -2669,9 +2669,9 @@
         "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "questions": "007c6d906cf54ef6c0b62c71db050bea88892cbaae92f6c12effcb7b3dbe1c5e",
+        "questions": "b575e00f9c7a9e796cd7ed611b1c8f2f81e90cb61600d1f8bd43ef1a8d6848aa",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "meta": "d20f4aca73dc4cea82befe599bb1a51fd429980f0001b33fc8edc387275cedd2"
+        "meta": "1f301eb57889552053584864352d9248ef051a0c2cfac77c4f5f00623e73d425"
       }
     },
     {
