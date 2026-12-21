@@ -13,11 +13,11 @@
   "stats": {
     "courses": 160,
     "questions": 35485,
-    "quarantined": 6103,
+    "quarantined": 6119,
     "by_origin": {
-      "official": 4140,
+      "official": 4001,
       "community": 3591,
-      "ai": 27754
+      "ai": 27893
     }
   },
   "courses": [
@@ -190,11 +190,11 @@
       "department": "计算机科学与技术学院",
       "category": "common",
       "total": 1534,
-      "quarantined": 68,
+      "quarantined": 81,
       "by_origin": {
-        "official": 980,
+        "official": 890,
         "community": 39,
-        "ai": 515
+        "ai": 605
       },
       "exam_years": [
         2010,
@@ -212,9 +212,9 @@
         "meta": "courses/CS1003/meta.json"
       },
       "sha256": {
-        "questions": "a627a499095556b09a0def4fcc9a5d29bf26c5b49b8b467d3f08ffae42ffa36b",
+        "questions": "29d1d18a29aeeb49d605069debb607f2d86e381166b276c366e9bb6a989ce9e1",
         "taxonomy": "46fa2b6f45eaacfac22a15a73debdc51f2dca04a5202afc6c1c8adc16858c663",
-        "meta": "ba1fc1c2052a5d00f875db070155f52634bcb464449d8e3443f18d32c6b917fc"
+        "meta": "99e64b54d2ac3c8f090f00749a31dd6b5c1a0dd6c60bce7c19d458c770fa4675"
       }
     },
     {
@@ -2656,11 +2656,11 @@
       "department": "信息科学技术学院",
       "category": "professional",
       "total": 858,
-      "quarantined": 78,
+      "quarantined": 81,
       "by_origin": {
-        "official": 262,
+        "official": 213,
         "community": 0,
-        "ai": 596
+        "ai": 645
       },
       "exam_years": [
         2013
@@ -2671,9 +2671,9 @@
         "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "questions": "ca09ae4c80c0c3cda508f6c010af1ab25bb2bd9387df5566acde78cc35307c0e",
+        "questions": "79ed305439012809723dcdbd54d43cee7b96dc48eb81d4ac75bab8714b3581de",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "meta": "2b0c8f86b6a36240c5e59ff8c4dc0f0dab478ff0e8ba3b81820cf668b5f3770b"
+        "meta": "bc1c2ba5e818023eee6af96a06ecfe21e466a1a83dab2757d26241d9f2e1f877"
       }
     },
     {
