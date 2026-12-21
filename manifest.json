@@ -12,12 +12,12 @@
   },
   "stats": {
     "courses": 157,
-    "questions": 35461,
-    "quarantined": 5159,
+    "questions": 35465,
+    "quarantined": 5190,
     "by_origin": {
-      "official": 6768,
+      "official": 6640,
       "community": 3740,
-      "ai": 24953
+      "ai": 25085
     }
   },
   "courses": [
@@ -508,12 +508,12 @@
       "name_en": "Principles of Computers and Embedded Systems",
       "department": "信息科学技术学院",
       "category": "professional",
-      "total": 506,
-      "quarantined": 12,
+      "total": 510,
+      "quarantined": 22,
       "by_origin": {
-        "official": 123,
+        "official": 122,
         "community": 0,
-        "ai": 383
+        "ai": 388
       },
       "exam_years": [
         2020,
@@ -525,9 +525,9 @@
         "meta": "courses/EE2003/meta.json"
       },
       "sha256": {
-        "questions": "f834a45dea4a64ec8e0852a5a9109ffdf5a6fcb8dd3c740c725f488376515b55",
+        "questions": "8d23a702724bab5910d90e88473d50464888a3984ea7ccf1f4e2b92a302cc377",
         "taxonomy": "dfde976ca54c9c51f5dc6d9ccec5579918d851afde72c676b37d918d7f1a3e77",
-        "meta": "db86d435df0a4a827987c8b9a2db6160685d888ac72a48e533f4dedb40ce3211"
+        "meta": "eff1e131de24ca190c54fcaff1d348a29f0b0c58848d3bcfde6470ee7a208e5b"
       }
     },
     {
@@ -2657,9 +2657,9 @@
       "total": 858,
       "quarantined": 19,
       "by_origin": {
-        "official": 707,
+        "official": 657,
         "community": 0,
-        "ai": 151
+        "ai": 201
       },
       "exam_years": [
         2013
@@ -2670,9 +2670,9 @@
         "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "questions": "174c26649227e3957366c77f5baacf262c67eeb41cb8d4bdc146f992b1fad365",
+        "questions": "44eafadb33f3c5fc697e25fd259426338b4f006c8748588519bf1a61728042ab",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "meta": "ed843876d647fa64aaf58d46740cf3b43168201b20b12c49a261cfd5dd5f301c"
+        "meta": "e52ecb9fff8c2c7850d0a53b21f6ad1552e6afc82996a7f90f48a16933ed5eb9"
       }
     },
     {
@@ -2789,11 +2789,11 @@
       "department": "计算机科学与技术学院",
       "category": "professional",
       "total": 556,
-      "quarantined": 106,
+      "quarantined": 127,
       "by_origin": {
-        "official": 361,
+        "official": 284,
         "community": 0,
-        "ai": 195
+        "ai": 272
       },
       "exam_years": [
         2019,
@@ -2807,9 +2807,9 @@
         "meta": "courses/011119/meta.json"
       },
       "sha256": {
-        "questions": "50e9ddc43cc20836a75aea2e104370c3e06d08eff12385a9484a45dda9e6c13e",
+        "questions": "96cdf9bb3ea2eb84bf2ec84e98f262676123ba82a9bb707106f052df3032f455",
         "taxonomy": "b2ffbbdd001831b47d30fae8be2e68fc85d659c64553ea4cdfeaa1cb548ae960",
-        "meta": "6f680faee31a6480796ba052e78f2d94546acdf7585e90302c4f827600074bec"
+        "meta": "64366a2fbcd4c9d9d68a2358a4796d32f3a4bbd90993f2d04295c9acc313356d"
       }
     },
     {
