@@ -68,15 +68,31 @@ class TestComputerNetworksAudit(unittest.TestCase):
             self.assertIn("重绘", fig["caption"])
             self.assertEqual(hashlib.sha256((COURSE / fig["path"]).read_bytes()).hexdigest(), fig["sha256"])
 
+    def test_reviewed_demultiplexing_figure(self):
+        r = ROWS["011144-tb-109"]
+        self.assertFalse(r["quality"]["quarantined"])
+        self.assertEqual(len(r["stem"]["figures"]), 1)
+        self.assertIn("B:80→A:26145", r["answer"]["md"])
+        self.assertIn("B:80→C:7532", r["answer"]["md"])
+        self.assertIn("B:80→C:26145", r["answer"]["md"])
+        self.assertIn("#page=7", r["source"]["url"])
+
+    def test_congestion_model_and_seventh_edition_chart(self):
+        b, c = ROWS["011144-tb-136"], ROWS["011144-tb-137"]
+        self.assertFalse(b["quality"]["quarantined"])
+        self.assertIn("R/4", b["answer"]["md"])
+        self.assertEqual(len(b["solution"]["figures"]), 1)
+        self.assertFalse(c["quality"]["quarantined"])
+        self.assertEqual(len(c["stem"]["figures"]), 1)
+        self.assertIn("第19轮阈值21、窗口4", c["answer"]["md"])
+        self.assertIn("#page=2", c["source"]["url"])
+
     def test_missing_required_figure_quarantines_and_text_solvable_preserved(self):
         quarantined_figs = [
             "011144-exam-2018f-f2-04",
             "011144-exam-2020f-m-13",
             "011144-exam-2020f-m-19",
             "011144-exam-2022f-f-19",
-            "011144-tb-109",
-            "011144-tb-136",
-            "011144-tb-137",
             "011144-tb-194",
             "011144-tb-198",
             "011144-tb-201",

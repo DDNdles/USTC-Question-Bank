@@ -13,11 +13,11 @@
   "stats": {
     "courses": 157,
     "questions": 35472,
-    "quarantined": 5493,
+    "quarantined": 5634,
     "by_origin": {
-      "official": 5959,
+      "official": 5589,
       "community": 3740,
-      "ai": 25773
+      "ai": 26143
     }
   },
   "courses": [
@@ -1450,11 +1450,11 @@
       "department": "化学与材料科学学院",
       "category": "common",
       "total": 1559,
-      "quarantined": 33,
+      "quarantined": 174,
       "by_origin": {
-        "official": 726,
+        "official": 531,
         "community": 0,
-        "ai": 833
+        "ai": 1028
       },
       "exam_years": [
         2013,
@@ -1476,9 +1476,9 @@
         "meta": "courses/019011/meta.json"
       },
       "sha256": {
-        "questions": "b1f926eb5717087168563b60773dcd1a55dcc9b84095372943344283e06f94ca",
+        "questions": "b37b41b26695395301677b4cb7299f4047466cf3d0d82e4681de5d4eb8114ef2",
         "taxonomy": "0dadf63d5ed2f1e1f1d999558e16d09f30f79aa435199dd2f6f3ac5b23c6fbef",
-        "meta": "95741be79aee4f795aba09d23a51a595244f261e9abfbe780da9baebeeeddd10"
+        "meta": "adb3fdcf7efdd67f4088040162bd84fb1d086c51197886ba942e422b32972715"
       }
     },
     {
@@ -2528,9 +2528,9 @@
       "total": 849,
       "quarantined": 123,
       "by_origin": {
-        "official": 571,
+        "official": 426,
         "community": 0,
-        "ai": 278
+        "ai": 423
       },
       "exam_years": [
         2017,
@@ -2546,9 +2546,9 @@
         "meta": "courses/011144/meta.json"
       },
       "sha256": {
-        "questions": "696660ec0e680e9bf2be5ffaca3772464b36a48534f214422c5865df7b40dac1",
+        "questions": "247026c990b44f03d7df56a51d67a233351971e687aec4043f51f6483ce4f0a3",
         "taxonomy": "e400ea97e6b604b1de6fa4c04e510cb5f17a818673ffc3ec605ceefcd3d570c6",
-        "meta": "278eb0469d850f3e4a3a64d1ca6fb4f5b20152fd24b5ad2ca8668f0bf92199d3"
+        "meta": "37993bc170597d99ddc4cab91f4dd992dd34ad0d3f9b725c955f5e0688861fe0"
       }
     },
     {
@@ -2656,9 +2656,9 @@
       "total": 858,
       "quarantined": 57,
       "by_origin": {
-        "official": 541,
+        "official": 511,
         "community": 0,
-        "ai": 317
+        "ai": 347
       },
       "exam_years": [
         2013
@@ -2669,9 +2669,9 @@
         "meta": "courses/010159/meta.json"
       },
       "sha256": {
-        "questions": "98f0b2dcfad88b1c25e73f6d5e791126e7aac2249177a8b3d15e1be630dbf9b4",
+        "questions": "f322c9bf17349d3ba574a273b5517d07d24d53ba6700d4ac326f6a8ef59e2022",
         "taxonomy": "fb879aa44e608a903d56324f119799875ff7a784481478a2d04bda2de9b74e86",
-        "meta": "b326185c47c3ac166a534a91863413c764cacd0babef69f531b66fb5ae8814e6"
+        "meta": "7dcd81b26ab3418f26bfbf97c402822f795314b1765ce281404f7ba21b83c7ad"
       }
     },
     {

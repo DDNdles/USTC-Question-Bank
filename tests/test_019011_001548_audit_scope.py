@@ -61,7 +61,6 @@ class TestOrganicAndComplexBatch2Audit(unittest.TestCase):
             "019011-exam-2021f-m-20",
             "019011-exam-2021f-m-24",
             "019011-exam-2016f-f-sol-20",
-            "019011-exam-2016f-f-sol-31",
             "019011-exam-undated-quiz-sol2-11",
             "019011-exam-undated-quiz-sol2-20",
             # Text-solvable figure mentions stay active
@@ -72,6 +71,15 @@ class TestOrganicAndComplexBatch2Audit(unittest.TestCase):
             "019011-mooc-ch6-03",
         ):
             self.assertFalse(rows[qid]["quality"]["quarantined"], msg=qid)
+
+    def test_019011_same_item_image_uses_complete_paper_as_canonical(self):
+        rows = load_course("019011")
+        a, b = rows["019011-exam-2016f-f-sol-31"], rows["019011-exam-2016f-f-06"]
+        self.assertTrue(a["quality"]["quarantined"])
+        self.assertEqual(a["quality"]["overlap_hint"], b["id"])
+        self.assertFalse(b["quality"]["quarantined"])
+        self.assertTrue(b["stem"]["figures"])
+        self.assertTrue(b["solution"]["figures"])
 
     def test_001548_duplicates_missing_figure_and_distinct_sign_exams(self):
         rows = load_course("001548")
