@@ -11,13 +11,13 @@
     "question_content": "Third-party rights retained by original authors and publishers; see NOTICE.md"
   },
   "stats": {
-    "courses": 158,
-    "questions": 35481,
+    "courses": 159,
+    "questions": 35483,
     "quarantined": 5711,
     "by_origin": {
       "official": 5360,
       "community": 3740,
-      "ai": 26381
+      "ai": 26383
     }
   },
   "courses": [
@@ -4858,6 +4858,31 @@
         "questions": "8753357e96471efbcf111f2eef6a33a60b96614a325fb59cab7cb7a3fc911282",
         "taxonomy": "6984d0c366bcd3282536c7e334c70203fc996faf81587f6b12e290a3cfb5c4fc",
         "meta": "0c1fcecee65586efb83e1b84af97f861b8e680aecb1255ce831b84f2e718bc0d"
+      }
+    },
+    {
+      "code": "003151",
+      "name": "量子化学",
+      "name_en": "Quantum Chemistry",
+      "department": "化学与材料科学学院",
+      "category": "professional",
+      "total": 2,
+      "quarantined": 0,
+      "by_origin": {
+        "official": 0,
+        "community": 0,
+        "ai": 2
+      },
+      "exam_years": [],
+      "paths": {
+        "questions": "courses/003151/questions.jsonl",
+        "taxonomy": "courses/003151/taxonomy.json",
+        "meta": "courses/003151/meta.json"
+      },
+      "sha256": {
+        "questions": "dfb0c5cd978beb8c88e8c1cef122aaa0051665cc0a051347dba774b018b429d0",
+        "taxonomy": "bd5e3380b8cb62ac1d0725e3a2693d46879aa49d0deb441ca50557bbc7e1c8c1",
+        "meta": "fc1997b81d08237ddc023f475627dbd165618cbe0ba404f14571c473f2c14ea8"
       }
     }
   ]

@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "code": "003151",
+  "name": "量子化学",
+  "name_en": "Quantum Chemistry",
+  "department": "化学与材料科学学院",
+  "category": "professional",
+  "description": "量子化学（化学物理系）的历史公开题面。目前只收录群的表示理论讲义的一页习题中缺失的问点，专题为有限群表示与分子点群，不是同门应用量子化学或后续量子计算化学课程。",
+  "stats": {
+    "total": 2,
+    "quarantined": 0,
+    "taxonomy_nodes": 3,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 2
+    },
+    "by_type": {
+      "solve": 2
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "qc_lecture_grouprep_p54_li",
+      "count": 2,
+      "rights": "third_party_notes",
+      "description": "QC-3.pdf 第 54 页（原第 22–27 号），5 个新问点并为 2 条，9 个问点旧题完全复用。"
+    }
+  ],
+  "known_notes": [
+    "教师历史课程主页公开讲义，无精确开课或答题日期；PDF 创建时间不是学期。只涉及选定的题页，不转载原图、不读取讲授正文或原解。",
+    "特征标值按类代表，不是类加权总量；表示默认复数域，实数域区别在台账注明。详见 COVERAGE.md。"
+  ],
+  "files": {
+    "questions": "courses/003151/questions.jsonl",
+    "taxonomy": "courses/003151/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "dfb0c5cd978beb8c88e8c1cef122aaa0051665cc0a051347dba774b018b429d0",
+    "taxonomy": "bd5e3380b8cb62ac1d0725e3a2693d46879aa49d0deb441ca50557bbc7e1c8c1"
+  }
+}
