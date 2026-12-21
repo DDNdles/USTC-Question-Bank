@@ -50,8 +50,6 @@ class TestBatch5Audit(unittest.TestCase):
                 "010159-drill-tut2-01",
             ],
             "011119": [
-                "011119-hw-11",
-                "011119-hw-12",
                 "011119-hw-23",
                 "011119-hw-73",
             ],
@@ -64,6 +62,17 @@ class TestBatch5Audit(unittest.TestCase):
             for qid in qids:
                 self.assertTrue(rows[qid]["quality"]["quarantined"], msg=qid)
                 self.assertEqual(rows[qid]["quality"]["quarantine_reason"], "missing_required_figure", msg=qid)
+
+    def test_ai_homework_recovers_image_inputs(self):
+        rows = load_course("011119")
+        a = rows["011119-hw-11"]
+        self.assertFalse(a["quality"]["quarantined"])
+        self.assertIn("TWO+TWO=FOUR", a["stem"]["md"])
+        self.assertIn("进位", a["solution"]["md"])
+        q = rows["011119-hw-12"]
+        self.assertFalse(q["quality"]["quarantined"])
+        self.assertIn("WA–NT", q["stem"]["md"])
+        self.assertIn("T孤立", q["stem"]["md"])
 
     def test_011146_unavailable_homework_figures_stay_quarantined(self):
         rows = load_course("011146")

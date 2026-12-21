@@ -5,19 +5,19 @@
   "name_en": "Computer Organization",
   "department": "计算机科学与技术学院",
   "category": "professional",
-  "description": "中国科学技术大学《计算机组成原理》（课号 011145，含 H 班资料）结构化题库，收录 2017–2025 春 5 套期末真题与往年题（110 题）、《计算机组成原理学习指导与习题解答》全书习题与解答（1,059 题）及复习概要（69 题）共 1,238 题，其中 1,131 题附教材指导或原卷参考解答（origin=official）、107 题由模型结合原卷电路与流水线图独立求解。",
+  "description": "中国科学技术大学《计算机组成原理》课程题库，区分各届试卷、学生回忆、复习材料及教材练习。已按题核对题界、图和答案；部分缺条件、裁图或记录冲突的题不作唯一答案评分。",
   "stats": {
     "total": 1241,
-    "quarantined": 95,
+    "quarantined": 100,
     "taxonomy_nodes": 29,
     "by_origin": {
-      "official": 128,
+      "official": 0,
       "community": 0,
-      "ai": 1113
+      "ai": 1241
     },
     "by_type": {
-      "blank": 389,
-      "multi": 7,
+      "blank": 390,
+      "multi": 6,
       "proof": 2,
       "single": 353,
       "solve": 490
@@ -40,13 +40,13 @@
       "id": "co_exams",
       "count": 110,
       "rights": "third_party_exam",
-      "description": "2017–2025 春计算机组成原理 5 套期末真题与往年题（110 题）"
+      "description": "2017至2025年试卷及回忆材料，逐题区分出处；回忆不作为教师正式答案。"
     },
     {
       "id": "co_book",
       "count": 1059,
       "rights": "third_party_textbook",
-      "description": "《计算机组成原理学习指导与习题解答》全书习题与参考解答（1,059 题）"
+      "description": "唐朔飞《计算机组成原理——学习指导与习题解答》题库转录；依据现存题文和可见图独立核解，未将全书原件逐页核实。"
     },
     {
       "id": "co_drill",
@@ -56,15 +56,16 @@
     }
   ],
   "known_notes": [
-    "《计算机组成原理学习指导与习题解答》大部分章节（1,054 题）、2017/2025 春部分真题与复习概要共 1,131 题附参考解答（origin=official）；其余真题与往年题共 107 题由模型独立推导（origin=ai）。",
-    "已逐页核对原卷与指导书图像为 49 道题目补裁 32 幅去重灰度 WebP 配图（`courses/011145/assets/`），恢复 2025 春第三.4 题双栏 RISC-V 汇编、第四.2–3 题地址映射与七级流水线图、2025 回忆第 6 题 74138 译码电路、2017 期末 MIPS 单周期通路、2020–2021 卷双栏页表与汉明码方向并校正 8 题多选类型，共解除隔离 24 题；仅 4 题因原卷缺时延/频率/Cache 序列或引脚图保持隔离（quarantined=4）。"
+    "相同大题被拆开的记录保留旧ID导航；新增恢复题不计入启动原ID。",
+    "按具体来源区分教师参考、学生整理和独立推算；来源不完整、无唯一条件和超出审查范围的记录不认证完整答案。",
+    "题图已对照题意，原图缺失时仅据有充分来源的条件另绘；图注区分原转录与新示意图。试卷年份与班别以单条来源为准。"
   ],
   "files": {
     "questions": "courses/011145/questions.jsonl",
     "taxonomy": "courses/011145/taxonomy.json"
   },
   "sha256": {
-    "questions": "2f2863c4d5d3655b716111a96e64ac1f7fbb3aed44ef9f2df5f2a6256d976b55",
+    "questions": "075dc752cbe7ef5952ca5249a38e663e965f71e019c9b967139c06dcc2df04ba",
     "taxonomy": "4b320001f38b9cc6957ac3ecb8c9aafe2dd2fbb10ad025a9d2c0632aaf234429"
   }
 }
