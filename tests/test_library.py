@@ -434,7 +434,6 @@ class TestQuestionBank(unittest.TestCase):
             ("PHYS1005B", 3, 3),
             ("PHYS1003B", 23, 23),
             ("009501", 67, 66),
-            ("019011", 179, 178),  # figures from English-exam subparts transferred to their parents
             ("PHYS1010", 1, 1),
             ("019012", 15, 15),
             ("022392", 19, 18),
@@ -472,6 +471,29 @@ class TestQuestionBank(unittest.TestCase):
             for q in wf:
                 for fg in (*q.stem_figures, *q.solution_figures):
                     self.assertTrue(pathlib.Path(cb.resolve_asset(fg.path)).is_file())
+
+    def test_organic_figure_inventory_survives_part_grouping(self):
+        cb = self.bank["019011"]
+        with_figures = cb.query(has_figures=True, exclude_quarantined=False)
+        active = cb.query(has_figures=True)
+        self.assertEqual(len(active), sum(not q.quarantined for q in with_figures))
+        paths = {f.path for q in with_figures
+                 for f in (*q.stem_figures, *q.answer_figures, *q.solution_figures)}
+        self.assertGreaterEqual(len(paths), 306)
+        for path in paths:
+            self.assertTrue(pathlib.Path(cb.resolve_asset(path)).is_file())
+        for base, subject, parts, expected in (
+            ("2020f-quiz", "21", ("22", "23"), (3, 0)),
+            ("undated-quiz1", "16", ("17", "18", "19", "20"), (5, 5)),
+            ("undated-quiz1", "21", ("22", "23", "24", "25"), (5, 5)),
+        ):
+            prefix = f"019011-exam-{base}-"
+            main = self.bank.get(prefix + subject)
+            self.assertEqual((len(main.stem_figures), len(main.solution_figures)), expected)
+            for item in parts:
+                old = self.bank.get(prefix + item)
+                self.assertTrue(old.quarantined)
+                self.assertFalse(old.stem_figures or old.solution_figures)
 
     def test_organic_english_exam_figure_groups(self):
         code = "019011-exam-2017f-m-"

@@ -148,15 +148,21 @@ class TestComputerNetworksAudit(unittest.TestCase):
         self.assertIn("3 Mb/s",ROWS["011144-tb-326"]["answer"]["md"])
         self.assertIn("依次1/4、1、1",ROWS["011144-tb-325"]["answer"]["md"])
 
+    def test_given_mapping_and_source_only_entries(self):
+        r=ROWS["011144-tb-365"];self.assertFalse(r["quality"]["quarantined"])
+        self.assertTrue(r["stem"]["figures"])
+        self.assertIn("uasi si mj cmiw lokngch", r["answer"]["md"])
+        for n in (368,375,378):
+            r=ROWS[f"011144-tb-{n}"]
+            self.assertTrue(r["quality"]["quarantined"])
+            self.assertIn("题界",r["quality"]["quarantine_reason"])
+
     def test_missing_required_figure_quarantines_and_text_solvable_preserved(self):
         quarantined_figs = [
             "011144-exam-2018f-f2-04",
             "011144-exam-2020f-m-13",
             "011144-exam-2020f-m-19",
             "011144-exam-2022f-f-19",
-            "011144-tb-365",
-            "011144-tb-375",
-            "011144-tb-378",
             "011144-drill-rev-13",
             "011144-drill-rev-17",
             "011144-drill-rev-19",
@@ -190,7 +196,6 @@ class TestComputerNetworksAudit(unittest.TestCase):
             "011144-tb-235",
             "011144-tb-238",
             "011144-tb-325",
-            "011144-tb-368",
             "011144-tb-369",
             "011144-drill-rev-14",
             "011144-drill-rev-34",
