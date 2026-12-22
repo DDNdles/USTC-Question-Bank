@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "HS1521",
+  "name": "天文学史",
+  "name_en": "天文学史",
+  "department": "科技史与科技考古系",
+  "category": "common",
+  "description": "中国科学技术大学通识课程《天文学史》（HS1521，核心通识，钮卫星、靳志佳授课）。本批从 USTC 评课社区原帖附件《天文学史.pdf》（2024 秋期末试题回忆版）录入 6 道可独立作答的题目：质光关系、祝融星、哈佛分三等概念解释题，伽利略支持哥白尼的论据、《离骚》天文历法句释读，以及宇宙图景扩大与人类地位的论述题；原卷未附答案，解答均为独立整理。回忆版中未记录具体题目的选择题部分未录入。",
+  "stats": {
+    "total": 6,
+    "quarantined": 0,
+    "taxonomy_nodes": 5,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 6
+    },
+    "by_type": {
+      "solve": 6
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 0
+    },
+    "exam_years": [
+      2024
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 6,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区《天文学史（钮卫星, 靳志佳）》课程原帖（https://icourse.club/course/24780/#review-88593）匿名用户上传的附件《天文学史.pdf》，2024 秋期末试题回忆版（A/B 卷回忆）；无官方答案，版权归原作者。"
+    }
+  ],
+  "known_notes": [
+    "2024 秋期末试题为 USTC 评课社区匿名用户上传的回忆版（附件《天文学史.pdf》，发布于 2024-12-31），非官方原卷、无官方答案；已对照 PDF 文字层与渲染页录入，所录 6 题答案与解析均为独立整理。",
+    "回忆版中“选择题（10×3=30）”仅注明“注意上课小测，似乎有不少原题”，未记录题干与选项，无法独立作答，未录入并已在 ledger 的 rejected_items 中登记。",
+    "原卷“简答题（3×5=15）解释以下概念”的 3 个概念（质光关系、祝融星、哈佛分类）按 3 道独立题目分别录入；“忘记叫啥了，反正也是简答（2×15=30）”与论述题各录 1 题。"
+  ],
+  "files": {
+    "questions": "courses/HS1521/questions.jsonl",
+    "taxonomy": "courses/HS1521/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "37457ed8e2479cdc8cb3d7978ad550fe703f37a5b5fed1c24e1ed18f528687f1",
+    "taxonomy": "41fd2d69b4d4947713c73deede63b11f1dd7a147b2c0b80ccb2013b02bfbda67"
+  }
+}

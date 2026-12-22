@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "code": "STAT3003",
+  "name": "统计算法基础",
+  "name_en": "Fundamentals of Statistical Algorithm",
+  "department": "统计与金融系",
+  "category": "professional",
+  "description": "中国科学技术大学统计与金融系专业核心课《统计算法基础》（STAT3003，曾靖授课，2 学分），内容涵盖随机变量生成、接受拒绝抽样、Copula 与多元正态、蒙特卡洛积分与统计推断、方差缩减、MCMC、EM/MM 算法、近端梯度/ADMM 优化及模型选择与交叉验证。本题库收录 USTC 评课社区原帖附件《25统计算法基础期末试卷.pdf》中的 2025 秋期末试卷全部 9 道大题（3 页，回忆版，无官方答案），答案与分步解析由模型独立求解并核对；同帖 2024 秋 PPT 压缩包（11 份讲义）仅作课程资料核对，未从中录题。",
+  "stats": {
+    "total": 9,
+    "quarantined": 0,
+    "taxonomy_nodes": 9,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 9
+    },
+    "by_type": {
+      "solve": 9
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 1,
+      "3": 4,
+      "4": 4,
+      "5": 0
+    },
+    "exam_years": [
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 9,
+      "rights": "third_party_exam",
+      "description": "2025 秋《统计算法基础》期末试卷（USTC 评课社区原帖 https://icourse.club/course/22668/#review-98667 附件《25统计算法基础期末试卷.pdf》，3 页、9 道大题，用户 nulious 发布的回忆版，原卷未附解答）。题面按 PDF 文字层并对照页面渲染逐题转写，第 5(4) 题图 1 与第 9 题配图由原 PDF 对应区域裁剪为题目资产；答案与分步解析由模型独立给出。"
+    }
+  ],
+  "known_notes": [
+    "试卷原件《25统计算法基础期末试卷.pdf》为 3 页文本层 PDF（115564 字节，SHA-256 1edd5c5975c163ece880dadae9b2cae7bef70af81104f2a445f6437ebd6f598d），评课社区用户 nulious 于 2026-01-16 发布的 2025 秋期末回忆版，原帖未附答案；已对照 150 dpi 页面渲染逐题核对题面、公式与配图。",
+    "第 5(4) 题引用的图 1（MCMC 链）取自第 2 页内嵌图像（原图 1090×799）；第 9 题偏差-方差示意图取自第 3 页矢量图区域裁剪（1003×683），分别保存为 assets/q5_mcmc_chain.png 与 assets/q9_bias_variance.png。",
+    "第 2 题 N(0,1)、N(0,2) 按第二参数为方差理解（Var(X1)=1，Var(X2)=2，标准差 √2），解析中已注明。",
+    "第 7 题题面所印 Beta 密度系数为 1/β(α,β)，按标准 Beta 函数 1/B(α,β) 理解并在解析中注明。",
+    "第 8 题题给 φ(z|z_t)=1/4{z^2/|z_t|+(4τ−2)z+|z_t|} 是 ρτ(z) 的上界（等号在 z=±z_t 处成立），代入 z=x_i−θ、z_t=x_i−θ_t 即得 ψ(θ,θ_t)=∑φ(x_i−θ|x_i−θ_t)，满足 ψ(θ_t,θ_t)=f(θ_t) 且 ψ≥f；MM 迭代为 θ^(t+1)=(∑w_i x_i+(2τ−1)n)/∑w_i，w_i=1/|x_i−θ^(t)|，题给 φ 与题面 f 一致、无符号冲突。",
+    "同帖 2024 秋 PPT 压缩包（《2024秋统计算法基础PPT.zip》，11 份讲义 PDF，5903878 字节）仅含课堂讲授、例题与 R 代码演示，无完整独立可作答的试卷/习题，已在 ledger 中按课件资源登记 skipped，未据此录题。"
+  ],
+  "files": {
+    "questions": "courses/STAT3003/questions.jsonl",
+    "taxonomy": "courses/STAT3003/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "b067cd9c34998fd966ec2dac629b07626954b7473993ce6023de2ff68b66cfdd",
+    "taxonomy": "f5ac53d7c31db8b7dfdf9b45ad7f1d00ccf0880d0e38cdbda0bacddda8fae88c"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "course_code": "008193",
+  "nodes": [
+    {
+      "id": "c008193.adaptive-integration",
+      "parent_id": null,
+      "level": 1,
+      "name": "先天性与适应性免疫整合动态",
+      "chapter_ref": "第11章 第1节"
+    },
+    {
+      "id": "c008193.memory",
+      "parent_id": null,
+      "level": 1,
+      "name": "免疫记忆",
+      "chapter_ref": "第11章 第2节"
+    },
+    {
+      "id": "c008193.mucosa",
+      "parent_id": null,
+      "level": 1,
+      "name": "黏膜免疫系统",
+      "chapter_ref": "第12章"
+    },
+    {
+      "id": "c008193.immune-deficiency",
+      "parent_id": null,
+      "level": 1,
+      "name": "免疫缺陷与病原体免疫逃逸",
+      "chapter_ref": "第13章 第1–2节"
+    },
+    {
+      "id": "c008193.hiv-aids",
+      "parent_id": null,
+      "level": 1,
+      "name": "HIV 与获得性免疫缺陷综合征",
+      "chapter_ref": "第13章 第3节"
+    },
+    {
+      "id": "c008193.allergy",
+      "parent_id": null,
+      "level": 1,
+      "name": "过敏与过敏性疾病",
+      "chapter_ref": "第14章"
+    },
+    {
+      "id": "c008193.autoimmunity",
+      "parent_id": null,
+      "level": 1,
+      "name": "自身免疫与免疫耐受",
+      "chapter_ref": "第15章 第1–3节"
+    },
+    {
+      "id": "c008193.transplant",
+      "parent_id": null,
+      "level": 1,
+      "name": "移植免疫与移植排斥",
+      "chapter_ref": "第15章 第4节"
+    },
+    {
+      "id": "c008193.immunotherapy",
+      "parent_id": null,
+      "level": 1,
+      "name": "抗体治疗与免疫干预",
+      "chapter_ref": "第16章 第1节"
+    },
+    {
+      "id": "c008193.tumor-immunology",
+      "parent_id": null,
+      "level": 1,
+      "name": "肿瘤免疫",
+      "chapter_ref": "第16章 第2节"
+    },
+    {
+      "id": "c008193.vaccine",
+      "parent_id": null,
+      "level": 1,
+      "name": "疫苗与佐剂",
+      "chapter_ref": "第16章 第3节"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "PHYS3001",
+  "name": "激光原理与技术",
+  "name_en": "Laser Principle and Technology",
+  "department": "光学与光学工程系",
+  "category": "professional",
+  "description": "中国科学技术大学光学与光学工程系专业核心课《激光原理与技术》（PHYS3001），内容涵盖激光产生条件、增益介质与谱线加宽、光学谐振腔、调 Q 与锁模等激光技术。本题库收录 USTC 评课社区原帖附件《激光原理与技术 课程笔记与习题整理(Laser.pdf)》中“题目集 Set Zero”题面完整、解答连续的 19 道简答/设计/计算题（第 1–5、7–13、15–21 题），答案来自附件中的学生整理解答；第 6、14、22 项仅为知识点/方法提纲，第 23–42 项仅为无解答页的 S1/S2 索引条目，均未录入。",
+  "stats": {
+    "total": 19,
+    "quarantined": 0,
+    "taxonomy_nodes": 8,
+    "by_origin": {
+      "official": 0,
+      "community": 19,
+      "ai": 0
+    },
+    "by_type": {
+      "solve": 19
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 4,
+      "3": 8,
+      "4": 7,
+      "5": 0
+    },
+    "exam_years": [
+      2021
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 19,
+      "rights": "third_party_community",
+      "description": "USTC 评课社区原帖 https://icourse.club/course/21025/#review-39139 附件 Laser.pdf（42 页课程笔记与题目整理，2021-12-15 题目集 Set Zero）；录入题目集第 1–5、7–13、15–21 题及其学生整理解答（含第 7、18 题解答配图），第 6、14、22 项为知识点提纲、第 23–42 项为无解答页的 S1/S2 索引条目，均未录入。"
+    }
+  ],
+  "known_notes": [
+    "题目来源为匿名原帖附件的课程笔记与习题整理，非正式试卷原件；题目集 Set Zero 为 2021 年 12 月 15 日整理，第 30–42 页为学生自写连续解答，答案 origin 标为 community。",
+    "第 27–29 页题目索引共 42 项；第 30–42 页包含第 1–22 项的学生解答，其中第 1–5、7–13、15–21 题题面完整且解答连续，已录入 19 题（第 7、18 题解答为原件图示，已裁切为配图）；第 6、14、22 项仅为知识点/方法提纲，无原题设问；第 23–42 项仅为 S1/S2 索引条目，附件未含对应题图与解答页。"
+  ],
+  "files": {
+    "questions": "courses/PHYS3001/questions.jsonl",
+    "taxonomy": "courses/PHYS3001/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "8a950f520875d8bdc24f73e856a20daa9ee10f9f126fb4b639df536a6cdb8198",
+    "taxonomy": "0c33213f0d12ca2f8e83fa16d62efc86066e85e75d2de0f6db0219e20293cee3"
+  }
+}

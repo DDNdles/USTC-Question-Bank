@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "code": "008508",
+  "name": "分子生物学",
+  "name_en": "Molecular Biology",
+  "department": "生命科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学生命科学学院专业选修课《分子生物学》（008508）题库。收录也西书架索引的 USTC 评课社区课程 18306 点评附件《分子生物学归纳.rar》中的 4 份学生课程笔记（Note1、Note2-转录与翻译、Note3-1-原核生物基因表达调控、Note3-2-真核生物基因表达调控），涵盖 DNA 结构与性质、染色质与核小体、DNA 复制与端粒、DNA 突变与修复、同源重组与转座子、转录、RNA 加工、翻译及真核基因表达调控等章节的课后作业、复习思考题与本章总结。",
+  "stats": {
+    "total": 45,
+    "quarantined": 0,
+    "taxonomy_nodes": 9,
+    "by_origin": {
+      "official": 0,
+      "community": 41,
+      "ai": 4
+    },
+    "by_type": {
+      "solve": 45
+    },
+    "by_difficulty": {
+      "1": 21,
+      "2": 20,
+      "3": 4,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2022,
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 45,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区课程 18306 点评附件《分子生物学归纳.rar》内 4 份学生课程笔记 PDF（Note1.pdf、Note2-转录与翻译.pdf、Note3-1-原核生物基因表达调控.pdf、Note3-2-真核生物基因表达调控.pdf）中的 HW、复习思考题与本章总结；版权归原作者，仅结构化录题并署名。"
+    }
+  ],
+  "known_notes": [
+    "xhs2-study：《分子生物学归纳.rar》为 USTC 评课社区课程 18306 匿名点评（review-58095）附件，由学生 xqq 整理，内含 4 份 PDF、共 18 页；属学生学习笔记/复习资料，非学校官方试卷或教材。",
+    "Note1.pdf 标注“2022fall by xqq”；Note2-转录与翻译.pdf 与 Note3-2-真核生物基因表达调控.pdf 标注“2023fall by xqq”；Note3-1-原核生物基因表达调控.pdf 未标注年份，且其内容仅为提纲式笔记，未发现完整可独立作答的题目。",
+    "题目来自笔记中的 HW 名词解释/简答题、复习思考题与本章总结；笔记原文已给出答案的标 answer.origin=community，未给出或仅有提示的由 AI 独立求解并标 ai（第08、09、27、43题）。",
+    "Note2.pdf 第2页行内思考题“筛选核苷酸：如何保证正确的NTP？”亦作为第28题录入；其余零散残句与学习提示未录入，已逐条登记在 ledger 的 rejected_items 中。",
+    "无扫描图直读题；所有已录题目均不依赖配图，未设置 assets。"
+  ],
+  "files": {
+    "questions": "courses/008508/questions.jsonl",
+    "taxonomy": "courses/008508/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "0aa83b7a0b916420231b84d5c13597f21fa56ae60d21f185fe5ac648aef6c624",
+    "taxonomy": "fb8f1ff483b38532ba2ba46abf8406c87fea98cdb840baa6aa1102b19124bd90"
+  }
+}

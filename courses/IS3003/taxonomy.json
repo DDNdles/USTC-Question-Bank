@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "course_code": "IS3003",
+  "nodes": [
+    {"id": "k1", "parent_id": null, "level": 1, "name": "对称密码工程实践", "chapter_ref": null},
+    {"id": "k1.1", "parent_id": "k1", "level": 2, "name": "分组密码工作模式与 IV 要求", "chapter_ref": null},
+    {"id": "k1.2", "parent_id": "k1", "level": 2, "name": "随机数发生器与 DRBG", "chapter_ref": null},
+    {"id": "k2", "parent_id": null, "level": 1, "name": "密码安全强度与密钥长度", "chapter_ref": null},
+    {"id": "k2.1", "parent_id": "k2", "level": 2, "name": "哈希函数比特安全强度", "chapter_ref": null},
+    {"id": "k2.2", "parent_id": "k2", "level": 2, "name": "RSA/ECC/AES 密钥长度与安全强度", "chapter_ref": null},
+    {"id": "k3", "parent_id": null, "level": 1, "name": "公钥密码实现与协议安全", "chapter_ref": null},
+    {"id": "k3.1", "parent_id": "k3", "level": 2, "name": "ECDSA 随机数与 EdDSA 确定性签名", "chapter_ref": null},
+    {"id": "k3.2", "parent_id": "k3", "level": 2, "name": "RSA 填充与 TLS Premaster Secret 安全", "chapter_ref": null},
+    {"id": "k4", "parent_id": null, "level": 1, "name": "密钥与算法生命周期管理", "chapter_ref": null},
+    {"id": "k4.1", "parent_id": "k4", "level": 2, "name": "算法安全寿命与密码周期", "chapter_ref": null},
+    {"id": "k5", "parent_id": null, "level": 1, "name": "商用密码体系与实现形态", "chapter_ref": null},
+    {"id": "k5.1", "parent_id": "k5", "level": 2, "name": "商用密码检测认证体系", "chapter_ref": null},
+    {"id": "k5.2", "parent_id": "k5", "level": 2, "name": "密码设备与软件实现的安全性和性能", "chapter_ref": null}
+  ]
+}

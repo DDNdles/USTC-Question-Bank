@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "code": "GEOP3007",
+  "name": "流体力学",
+  "name_en": "流体力学",
+  "department": "地球和空间科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学地球和空间科学学院专业课《流体力学》的试卷题库。收录 USTC 评课社区原帖点评附件《流体力学A卷20221212回忆版.pdf》中题面完整、可独立作答的 4 道题（第 1、3、4、7 题）；该回忆版其余 4 题（第 2、5、6、8 题）题面不完整或关键信息缺失，未录入，逐条排除记录见 ledger。",
+  "stats": {
+    "total": 4,
+    "quarantined": 0,
+    "taxonomy_nodes": 5,
+    "by_origin": {
+      "official": 0,
+      "community": 1,
+      "ai": 3
+    },
+    "by_type": {
+      "proof": 1,
+      "solve": 3
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 2,
+      "3": 2,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2022
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 4,
+      "rights": "third_party_community",
+      "description": "USTC 评课社区课程 GEOP3007 原帖 https://icourse.club/course/12858/#review-58482 点评附件《流体力学A卷20221212回忆版.pdf》（整理人吴叩天 Koutian Wu，copyright 2023，回忆版）中的第一、三、四、七题。"
+    }
+  ],
+  "known_notes": [
+    "资源 0《流体力学 A 卷（2022-12-12 回忆版）》（USTC 评课社区原帖 https://icourse.club/course/12858/#review-58482 附件，1 页手写扫描件，无文字层）为扫描图直读，已自查，待人工复查；原页注明“仅供参看 不要全信”，整理人吴叩天（Koutian Wu），copyright 2023。",
+    "该回忆版共 8 题，仅录入题面完整可独立作答的第 1、3、4、7 题；第 2 题未给出具体流场、第 5 题源汇/涡对位置与强度缩放关系记述不清（原页自注“Q_s 和 Γ 正负可能说反了”）、第 6 题第 (2) 问“忘了”、第 8 题题干公式记为“???”而题面不完整，均未录入，逐条见 ledger.resources[0].rejected_items。",
+    "考试日期 2022-12-12、对应 2022 秋季学期，按 A 卷记为期末（final）；题目为回忆版，题干细节可能与原卷有出入。",
+    "官方课程目录 API 当前返回 401，name_en 暂沿用书架中文名，department 依据评课社区课程页“开课单位：地球和空间科学学院”。"
+  ],
+  "files": {
+    "questions": "courses/GEOP3007/questions.jsonl",
+    "taxonomy": "courses/GEOP3007/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "143bfe2c111c83cb1bdf7ce9acfdaef56f94bac70b16ab37925725f824abd926",
+    "taxonomy": "4f9d2f0da48dcef093f0fde9e7427d3c5fd7f05340df4b2bfa3caf5a8eed9209"
+  }
+}

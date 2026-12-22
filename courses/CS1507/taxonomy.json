@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "course_code": "CS1507",
+  "nodes": [
+    {
+      "id": "ccs1507.python_basics",
+      "parent_id": null,
+      "level": 1,
+      "name": "Python 语言基础（函数、类与对象）",
+      "chapter_ref": null
+    },
+    {
+      "id": "ccs1507.pytorch_tensors",
+      "parent_id": null,
+      "level": 1,
+      "name": "PyTorch 张量与 NumPy 互操作",
+      "chapter_ref": null
+    },
+    {
+      "id": "ccs1507.pytorch_autograd",
+      "parent_id": null,
+      "level": 1,
+      "name": "PyTorch 自动求导与梯度",
+      "chapter_ref": null
+    },
+    {
+      "id": "ccs1507.pytorch_training",
+      "parent_id": null,
+      "level": 1,
+      "name": "PyTorch 模型训练流程与数据加载",
+      "chapter_ref": null
+    },
+    {
+      "id": "ccs1507.deep_learning_cnn",
+      "parent_id": null,
+      "level": 1,
+      "name": "卷积神经网络基础与经典模型",
+      "chapter_ref": null
+    }
+  ]
+}

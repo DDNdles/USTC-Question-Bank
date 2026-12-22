@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "PHYS1006",
+  "nodes": [
+    {
+      "id": "cphys1006.kinematics",
+      "parent_id": null,
+      "level": 1,
+      "name": "质点运动学",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1006.kinematics-2d",
+      "parent_id": "cphys1006.kinematics",
+      "level": 2,
+      "name": "平面曲线运动的运动学方程与轨迹",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1006.curvilinear-motion",
+      "parent_id": "cphys1006.kinematics",
+      "level": 2,
+      "name": "自然坐标系下的切向与法向加速度",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1006.projectile",
+      "parent_id": "cphys1006.kinematics",
+      "level": 2,
+      "name": "抛体运动与运动叠加",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1006.dynamics",
+      "parent_id": null,
+      "level": 1,
+      "name": "质点动力学与非惯性系",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1006.rotating-frame",
+      "parent_id": "cphys1006.dynamics",
+      "level": 2,
+      "name": "转动参考系与惯性离心力",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1006.gravitation",
+      "parent_id": null,
+      "level": 1,
+      "name": "万有引力与天体运动",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1006.orbital",
+      "parent_id": "cphys1006.gravitation",
+      "level": 2,
+      "name": "轨道运动中的能量与角动量守恒",
+      "chapter_ref": null
+    }
+  ]
+}

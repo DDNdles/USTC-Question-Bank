@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "code": "BIO3701",
+  "name": "生物医学论文写作",
+  "name_en": "An Introduction to Writing Biomedical Papers",
+  "department": "生命科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学生命科学学院专业核心课《生物医学论文写作》（BIO3701，宋晓元等授课），训练生物医学论文摘要、引言、方法、结果与讨论各部分的写作规范、语法与表达。本题库收录 USTC 评课社区原帖（https://icourse.club/course/24662/#review-101293）附件《期末试卷讲解-本科生.docx》（任课教师发布的期末试卷重点题目解析，2025 秋）中题面完整的 11 道题（10 道选择题及第 24 题图 1 审查开放题）；其余仅含解析片段、缺题干/缺选项或只有答案的题项均逐条登记为未录入。",
+  "stats": {
+    "total": 11,
+    "quarantined": 0,
+    "taxonomy_nodes": 7,
+    "by_origin": {
+      "official": 10,
+      "community": 1,
+      "ai": 0
+    },
+    "by_type": {
+      "multi": 1,
+      "single": 9,
+      "solve": 1
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 7,
+      "3": 4,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 11,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区原帖附件《生物医学论文写作 期末试卷讲解-本科生.docx》（2025 秋期末试卷重点题目解析，教师发布、学生上传）；仅结构化转录其中题面完整的题目（含第 24 题及裁出的 Fig.1 题图），未转载原始文档；版权归原作者，见 NOTICE.md。"
+    }
+  ],
+  "known_notes": [
+    "资源原件为《生物医学论文写作 期末试卷讲解-本科生.docx》（5378519 字节，SHA-256 8ed0caa7c68b721b9b6d0e9151d9405bab5956e34f7d80c2258b936eecab5f7e）；已解析 document.xml 提取全文并查看内嵌图片核对。",
+    "该文档为任课教师面向学生发布的期末试卷重点题目解析（2025 秋期末，考试时间 2026 年 1 月），只覆盖部分题目；共录入题面完整的 11 道题（10 道选择题及第 24 题图 1 审查开放题），其余题项在 ledger resources[0].rejected_items 中逐条登记原因。",
+    "第 4 题的讲解文档只列出 (A)-(C) 三个选项（未出现 D），按原文如实收录。",
+    "判断题第 14、15 题原文档选项标注为“True / (B) False”，统一记 A=True、B=False；答案依据教师解析与写作规范核定。",
+    "答案与解析来自教师讲解文档（answer.origin=official），并已逐题按语法与写作规范独立复核。",
+    "第 24 题题干、Fig. 1 全部 A–F 面板与完整图注来自文档内嵌学生作答照片（image4，第 10 页），已裁剪为 assets/q24-figure1.webp；教师拍摄的学生作答示例照片（image4–image12）作为 community 答案参考。该题属扫描图直读，已自查，待人工复查。",
+    "修复轮（author-BIO3701-2）：按 verifier 第 1 轮 issue 补录第 24 题、移除 ledger 中该题 missing_figure 误标记，并全量复核其余 19 项 rejected_items 原因与原件一致；同步更新 taxonomy 与 sha256。"
+  ],
+  "files": {
+    "questions": "courses/BIO3701/questions.jsonl",
+    "taxonomy": "courses/BIO3701/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "fd4ee81f016ca4f9874fd641a089f51f583e870820dbb8552648ad11e5bd76b8",
+    "taxonomy": "60f6c869f01c2c93e51d14c2bae816092e961459ba2b519d7562196bc3191efe"
+  }
+}

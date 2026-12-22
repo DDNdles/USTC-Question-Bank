@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "course_code": "FL1008",
+  "nodes": [
+    {
+      "id": "cfl1008.assessment-education",
+      "parent_id": null,
+      "level": 1,
+      "name": "评估方式与教育",
+      "chapter_ref": null
+    }
+  ]
+}

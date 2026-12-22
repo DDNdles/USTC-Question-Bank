@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "CS2502B",
+  "nodes": [
+    {
+      "id": "c2502b.basic",
+      "parent_id": null,
+      "level": 1,
+      "name": "数据结构导论与算法分析",
+      "chapter_ref": "第二章 数据结构导论"
+    },
+    {
+      "id": "c2502b.list",
+      "parent_id": null,
+      "level": 1,
+      "name": "线性表",
+      "chapter_ref": "第三章 线性表"
+    },
+    {
+      "id": "c2502b.stackqueue",
+      "parent_id": null,
+      "level": 1,
+      "name": "栈和队列",
+      "chapter_ref": "第四章 栈和队列"
+    },
+    {
+      "id": "c2502b.string",
+      "parent_id": null,
+      "level": 1,
+      "name": "串与数组",
+      "chapter_ref": "第五章 串和数组"
+    },
+    {
+      "id": "c2502b.tree",
+      "parent_id": null,
+      "level": 1,
+      "name": "树和二叉树",
+      "chapter_ref": "第六章 树和二叉树"
+    },
+    {
+      "id": "c2502b.graph",
+      "parent_id": null,
+      "level": 1,
+      "name": "图",
+      "chapter_ref": "第七章 图"
+    },
+    {
+      "id": "c2502b.search",
+      "parent_id": null,
+      "level": 1,
+      "name": "查找",
+      "chapter_ref": "第九章 查找"
+    },
+    {
+      "id": "c2502b.sort",
+      "parent_id": null,
+      "level": 1,
+      "name": "内部排序",
+      "chapter_ref": "第十章 内部排序"
+    }
+  ]
+}

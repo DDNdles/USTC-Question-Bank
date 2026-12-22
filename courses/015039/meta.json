@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "015039",
+  "name": "市场营销学",
+  "name_en": "Marketing",
+  "department": "工商管理系",
+  "category": "professional",
+  "description": "中国科学技术大学 015039 市场营销学（工商管理系，本科理论课，3 学分/60 学时；官方课程目录英文名 Marketing）。本批仅整理 GitHub @15172658790/Blog 经管类/市场营销 目录公开的学生投稿讲义镜像中的课程讲课幻灯片（第一至第七讲 PPT），逐条录入其中题面完整的课堂思考题、讨论题、章末作业题与案例分析题，并独立整理解答；不含考试真题，不代表全学期课程考核范围。",
+  "stats": {
+    "total": 43,
+    "quarantined": 0,
+    "taxonomy_nodes": 24,
+    "by_origin": {
+      "official": 0,
+      "community": 1,
+      "ai": 42
+    },
+    "by_type": {
+      "solve": 43
+    },
+    "by_difficulty": {
+      "1": 3,
+      "2": 24,
+      "3": 16,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 43,
+      "rights": "third_party_notes",
+      "description": "GitHub 15172658790/Blog branch_1 经管类/市场营销 目录下 8 份《市场营销学讲课幻灯片》（PPT，共 511 页；含第五讲重复版本）中题面完整的课堂思考题、章末作业题与案例分析题；课件版权归原作者/授课教师，仓库声明无特别声明资料 CC BY-NC-SA 4.0，仅收录整理后的题目与解析，不提交原件。"
+    }
+  ],
+  "known_notes": [
+    "课件来自 GitHub @15172658790/Blog（branch_1 经管类/市场营销 目录，学生投稿镜像），为教学幻灯片而非试卷；无年份与考试类型信息，year/term/exam_kind 均填 null。",
+    "同一资源中《1_第五讲 产品策略.ppt》与《第五讲 产品策略.ppt》为第五讲的两个版本，重复的思考题与作业题只录入一次（以 1_第五讲 为准），另一份逐条登记为 duplicate。",
+    "除第二讲冻鸡案例分析在课件第28页附有[分析与思考]（答案记为 community）外，其余题目课件均未附标准答案，答案与解析为独立推导整理（origin=ai）；题面无依赖配图。",
+    "题面按幻灯片提取文本逐字转录，仅对个别口语化/省略式题干（如“新产品的概念和分类”“企业开发新产品的原因？”）补足为完整问句，不增删原意；第六讲作业第2题使用弧弹性公式计算得 0.697 元/单位。"
+  ],
+  "files": {
+    "questions": "courses/015039/questions.jsonl",
+    "taxonomy": "courses/015039/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "36225bff5d589a1b2bbcc874c279c58fe9d572967603ddd02e8dcd7bffa6c2ac",
+    "taxonomy": "38609df064fe3eab0bc9967485e484eed6885f08f575804a24da3803bab7fcd4"
+  }
+}

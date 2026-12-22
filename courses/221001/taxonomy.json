@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "course_code": "221001",
+  "nodes": [
+    {
+      "id": "crypto.classical",
+      "parent_id": null,
+      "level": 1,
+      "name": "古典密码与一次一密",
+      "chapter_ref": null
+    },
+    {
+      "id": "crypto.principles",
+      "parent_id": null,
+      "level": 1,
+      "name": "密码学基本概念与密码攻击",
+      "chapter_ref": null
+    },
+    {
+      "id": "network.attacks",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络攻击分类与常见形式",
+      "chapter_ref": null
+    },
+    {
+      "id": "network.ids",
+      "parent_id": null,
+      "level": 1,
+      "name": "入侵检测系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "network.vpn",
+      "parent_id": null,
+      "level": 1,
+      "name": "VPN 与 IPSec/TLS",
+      "chapter_ref": null
+    },
+    {
+      "id": "system.security",
+      "parent_id": null,
+      "level": 1,
+      "name": "操作系统安全与系统思维",
+      "chapter_ref": null
+    },
+    {
+      "id": "system.integrity",
+      "parent_id": null,
+      "level": 1,
+      "name": "代码完整性与篡改检测",
+      "chapter_ref": null
+    },
+    {
+      "id": "system.puf",
+      "parent_id": null,
+      "level": 1,
+      "name": "物理不可克隆函数与硬件安全",
+      "chapter_ref": null
+    },
+    {
+      "id": "web.xss",
+      "parent_id": null,
+      "level": 1,
+      "name": "Web 安全与跨站脚本 XSS",
+      "chapter_ref": null
+    },
+    {
+      "id": "ecosystem",
+      "parent_id": null,
+      "level": 1,
+      "name": "自然界与互联网生态系统",
+      "chapter_ref": null
+    },
+    {
+      "id": "identity.auth",
+      "parent_id": null,
+      "level": 1,
+      "name": "身份认证、数字证书与 FIDO",
+      "chapter_ref": null
+    },
+    {
+      "id": "law.compliance",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络安全法与运营者义务",
+      "chapter_ref": null
+    },
+    {
+      "id": "law.privacy",
+      "parent_id": null,
+      "level": 1,
+      "name": "个人信息保护与隐私原则",
+      "chapter_ref": null
+    },
+    {
+      "id": "blockchain",
+      "parent_id": null,
+      "level": 1,
+      "name": "区块链数据结构与不可篡改",
+      "chapter_ref": null
+    }
+  ]
+}

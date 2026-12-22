@@ -1,0 +1,24 @@
+{
+ "status": "pass",
+ "checked": [
+  {
+   "file": "courses/CS2502B/questions.jsonl",
+   "id": "CS2502B-xhs2-computing-lectures-web-cs2502b-100",
+   "jsonl_parse": "pass",
+   "ids_unique_within_file": true,
+   "schema_required_fields": "pass",
+   "content_verification": "pass",
+   "notes": "Stem explicitly lists all 7 sorting methods. Answer covers all: stable = insertion, bubble, merge, radix; unstable = shell, quick, heap. Instability examples verified: quicksort (2a,2b,1) with pivot 2a partitions to (1,2b,2a); shell with d=2 transforms (2a,2b,1) to (1,2b,2a); heap build on (2a,2b,3) gives (3,2b,2a), swap root with last gives (2a,2b,3), then next output gives (2b,2a,3), reversing equal keys. Solution consistent with answer."
+  },
+  {
+   "file": "courses/FIN2001/questions.jsonl",
+   "id": "FIN2001-xhs2-intake-login-FIN2001-5b88e62f0c0e32a0-62",
+   "jsonl_parse": "pass",
+   "ids_unique_within_file": true,
+   "schema_required_fields": "pass",
+   "content_verification": "pass",
+   "notes": "Stem asks which protection creates negative/positive externality. Answer: (1) immobilizer/防盗杆 negative externality via theft diversion; (2) alarm 报警器 positive externality via raising probability of capture (reducing theft success risk) and deterring theft overall. Corrected phrase present and consistent with stem and solution."
+  }
+ ],
+ "issues": []
+}

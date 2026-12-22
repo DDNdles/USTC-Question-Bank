@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "course_code": "GEOP4011",
+  "nodes": [
+    {
+      "id": "cgeop4011.lidar_equation",
+      "parent_id": null,
+      "level": 1,
+      "name": "激光雷达方程与系统参数",
+      "chapter_ref": null
+    },
+    {
+      "id": "cgeop4011.scattering",
+      "parent_id": null,
+      "level": 1,
+      "name": "激光与大气相互作用及散射类型",
+      "chapter_ref": null
+    },
+    {
+      "id": "cgeop4011.ranging",
+      "parent_id": null,
+      "level": 1,
+      "name": "脉冲激光测距与距离分辨",
+      "chapter_ref": null
+    },
+    {
+      "id": "cgeop4011.dial",
+      "parent_id": null,
+      "level": 1,
+      "name": "差分吸收激光雷达（DIAL）",
+      "chapter_ref": null
+    },
+    {
+      "id": "cgeop4011.doppler_wind",
+      "parent_id": null,
+      "level": 1,
+      "name": "多普勒测风与散射谱展宽",
+      "chapter_ref": null
+    },
+    {
+      "id": "cgeop4011.na_resonance",
+      "parent_id": null,
+      "level": 1,
+      "name": "中层大气 Na 层共振荧光探测",
+      "chapter_ref": null
+    },
+    {
+      "id": "cgeop4011.microwave_radiometer",
+      "parent_id": null,
+      "level": 1,
+      "name": "微波遥感与辐射计原理",
+      "chapter_ref": null
+    }
+  ]
+}

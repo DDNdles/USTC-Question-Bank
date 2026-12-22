@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "code": "013149",
+  "name": "工程热力学B",
+  "name_en": "Engineering Thermodynamics B",
+  "department": "热科学和能源工程系",
+  "category": "professional",
+  "description": "本批收录《工程热力学B》评课社区课程原帖附件《试卷.zip》中 2013-2014、2014-2015、2015-2016 学年第二学期考试试卷及 2023 年试卷的完整可作答题目，共 51 题，覆盖基本概念、热力学第一/第二定律、理想气体与实际气体状态方程、水蒸气与湿空气性质、喷管流动、气体动力循环、朗肯循环及制冷空调循环。",
+  "stats": {
+    "total": 51,
+    "quarantined": 0,
+    "taxonomy_nodes": 13,
+    "by_origin": {
+      "official": 0,
+      "community": 42,
+      "ai": 9
+    },
+    "by_type": {
+      "proof": 2,
+      "solve": 49
+    },
+    "by_difficulty": {
+      "1": 16,
+      "2": 20,
+      "3": 8,
+      "4": 7,
+      "5": 0
+    },
+    "exam_years": [
+      2014,
+      2015,
+      2016,
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 51,
+      "rights": "third_party_exam",
+      "description": "评课社区课程 22471（工程热力学B，赵旸）原帖附件《试卷.zip》内的 2013-2014、2014-2015、2015-2016 学年第二学期工程热力学考试试卷及 2023 年试卷（部分含书面参考答案）"
+    }
+  ],
+  "known_notes": [
+    "附件《试卷.zip》含 8 个文件：《工热试题2014.pdf》《工热试题2015.pdf》《工热试题2016.pdf》为含参考答案的试题；《12 级 工程热力学试题2014-5.pdf》《13级工程热力学（2015本）.pdf》《工程热力学（2016本）.pdf》为同卷无答案版本，《工热试题2014-2016.pdf》为三套卷合集，均与上述含答案版本重复，已去重仅录入一次。",
+    "2014 年 LNG 最大可用冷能题：原附件解答取 20℃（293.15 K）作为环境温度算得 603.2 kJ/kg；题面给定以 25℃ 海水作为热源，本题库取 T0=298.15 K 修正为 627.4 kJ/kg，其余解答核验无误。",
+    "2023 年试卷为 Word 文档《试卷2023.docx》，计算题 1、3 的配图（两刚性容器示意图、R-134a 空调循环示意图）已从原文档提取到 assets/；该卷仅部分简答题附括号提示，计算题无参考答案，计算题答案由独立求解并用 CoolProp 物性库/氮气理想气体性质核算。",
+    "2023 年计算题 3 第（e）问原文字面为“同样的压缩机进出口状态下，等熵压缩机入口的最小流速”，对应教材原题（Cengel, Thermodynamics: An Engineering Approach, Problem 11-104(d)）“minimum volume flow rate at compressor inlet for the same compressor inlet and exit conditions”，本题库按可逆极限最小功率结合相同压缩机进、出口状态求解得 15.7 L/min。",
+    "附件《试卷.zip》为评课社区用户分享的历年试卷资料，答案多为书面参考解答（community）而非官方发布，建议复查。"
+  ],
+  "files": {
+    "questions": "courses/013149/questions.jsonl",
+    "taxonomy": "courses/013149/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "75fe049bf9b3f3b83069a4bbc0afdf46289bd0d46939bf907d39b07eef74e187",
+    "taxonomy": "5ab8b4129d356d740a68421ad01726ad60ba36991333636ae9ae546844a0b0fc"
+  }
+}

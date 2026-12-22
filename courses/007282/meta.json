@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "007282",
+  "name": "空间探测仪器原理与方法",
+  "name_en": "空间探测仪器原理与方法",
+  "department": "地球和空间科学学院",
+  "category": "professional",
+  "description": "中国科学技术大学地球和空间科学学院专业课《空间探测仪器原理与方法》的作业题题库。收录 USTC 评课社区原帖点评附件《空间探测仪器原理与方法作业20221028.docx》中的 1 道完整推导题（含学生书面解答）；课程讲义与复习笔记仅含知识点与推导，不含完整可独立作答的习题，未录入题目。",
+  "stats": {
+    "total": 1,
+    "quarantined": 0,
+    "taxonomy_nodes": 2,
+    "by_origin": {
+      "official": 0,
+      "community": 1,
+      "ai": 0
+    },
+    "by_type": {
+      "proof": 1
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2022
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-homework",
+      "count": 1,
+      "rights": "third_party_community",
+      "description": "USTC 评课社区原帖 https://icourse.club/course/5177/#review-62702 点评附件《空间探测仪器原理与方法作业20221028.docx》中的 2022 年秋季课程作业第 1 题及学生书面解答。"
+    }
+  ],
+  "known_notes": [
+    "资源 0 作业文档原文为“i 为在介质内表面发射时候的反射角”，其中“发射”按上下文应指“反射”；题干按“光线在介质内表面反射时的反射角”表述。",
+    "资源 1–3 为课程讲义与个人复习笔记（含 Overleaf 版），仅含知识点、公式与少量开放性课堂讨论提示，未附完整设问与解答，未作为题目录入；逐条排除项见 ledger.resources[1..3].rejected_items。",
+    "官方课程目录 API 当前返回 401，name_en 暂沿用书架中文名，department 依据评课社区课程页“开课单位：地球和空间科学学院”。"
+  ],
+  "files": {
+    "questions": "courses/007282/questions.jsonl",
+    "taxonomy": "courses/007282/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "c9483d32179ad42cf3d2a424b64613ae47f6fc3508f9142136529273d6258216",
+    "taxonomy": "69575421a024be73212c494be42cb8c84145b8663d921e888fc77f045a25ad4b"
+  }
+}

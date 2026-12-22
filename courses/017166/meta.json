@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "017166",
+  "name": "凸优化",
+  "name_en": "Convex Optimization",
+  "department": "统计与金融系",
+  "category": "professional",
+  "description": "中国科学技术大学《凸优化》（017166，专业基础课，3.5 学分）。本批从 USTC 评课社区原帖的 2025 秋期末考试试卷（2026-1-17）录入全部 7 道题，涵盖仿射集与透视映射、$-\\log\\det X$ 凸性、共轭函数与拟凸性、Lagrange 对偶、KKT 条件、最速下降方向及二次规划最优解唯一性；试卷无官方答案，解答均为独立推导。",
+  "stats": {
+    "total": 7,
+    "quarantined": 0,
+    "taxonomy_nodes": 7,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 7
+    },
+    "by_type": {
+      "proof": 3,
+      "solve": 4
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 3,
+      "3": 3,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 7,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区《凸优化（金百锁, 张靖南）》原帖（https://icourse.club/course/24082/#review-98834）附件《2025秋凸优化(张靖南,金百锁)期末考试试卷.pdf》，2025 秋期末考试试卷（考试日期 2026-1-17）；无官方答案，所录解答为独立推导。"
+    }
+  ],
+  "known_notes": [
+    "《2025秋凸优化(张靖南,金百锁)期末考试试卷》为 USTC 评课社区用户上传的试卷 PDF（2 页，7 道题，含文字层），无官方答案；所录 7 题解答均为独立推导并已自查。"
+  ],
+  "files": {
+    "questions": "courses/017166/questions.jsonl",
+    "taxonomy": "courses/017166/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "698a54d4f7a8245008992c6d9375602c1074f88af240fc79efc3dc81dd2bebac",
+    "taxonomy": "4fa95147f5a07643b4f668d368479eb65a8c09cbfe290a826206fc329a06d56a"
+  }
+}

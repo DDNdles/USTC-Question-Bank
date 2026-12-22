@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "course_code": "PHYS1008A",
+  "nodes": [
+    {
+      "id": "cphys1008a.mechanics",
+      "parent_id": null,
+      "level": 1,
+      "name": "力学实验（重力加速度、表面张力、黏滞系数、杨氏模量、切变模量、匀加速运动）",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1008a.fluid",
+      "parent_id": null,
+      "level": 1,
+      "name": "流体实验（表面张力与黏滞系数）",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1008a.acoustics",
+      "parent_id": null,
+      "level": 1,
+      "name": "声学实验（声速测量）",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1008a.electromagnetism",
+      "parent_id": null,
+      "level": 1,
+      "name": "电磁学与电子学实验（磁力摆、示波器、整流滤波、直流电源、硅光电池、RGB 配色、数字体温计）",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1008a.optics",
+      "parent_id": null,
+      "level": 1,
+      "name": "光学实验（RGB 配色、分光计、干涉、透镜参数、衍射）",
+      "chapter_ref": null
+    },
+    {
+      "id": "cphys1008a.modern",
+      "parent_id": null,
+      "level": 1,
+      "name": "近代物理实验（密立根油滴测元电荷）",
+      "chapter_ref": null
+    }
+  ]
+}

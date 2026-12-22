@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="310" viewBox="0 0 620 310">
+<style>
+.n{fill:#fff;stroke:#222;stroke-width:1.6}
+.e{stroke:#222;stroke-width:1.6}
+.t{font:15px sans-serif;text-anchor:middle;dominant-baseline:central;fill:#111}
+.w{font:13px sans-serif;text-anchor:middle;fill:#111}
+.cap{font:13px sans-serif;text-anchor:middle;fill:#555}
+</style>
+<g class="e">
+<line x1="60" y1="150" x2="150" y2="70"/>
+<line x1="60" y1="150" x2="150" y2="230"/>
+<line x1="150" y1="70" x2="260" y2="150"/>
+<line x1="150" y1="230" x2="260" y2="150"/>
+<line x1="260" y1="150" x2="400" y2="70"/>
+<line x1="260" y1="150" x2="400" y2="230"/>
+<line x1="400" y1="70" x2="400" y2="230"/>
+<line x1="400" y1="70" x2="530" y2="70"/>
+<line x1="400" y1="230" x2="530" y2="70"/>
+<line x1="400" y1="230" x2="530" y2="230"/>
+<line x1="530" y1="70" x2="530" y2="230"/>
+</g>
+<g class="n t">
+<circle cx="60" cy="150" r="18"/><text x="60" y="150">a</text>
+<circle cx="150" cy="70" r="18"/><text x="150" y="70">b</text>
+<circle cx="150" cy="230" r="18"/><text x="150" y="230">c</text>
+<circle cx="260" cy="150" r="18"/><text x="260" y="150">d</text>
+<circle cx="400" cy="70" r="16"/><text x="400" y="70">e</text>
+<circle cx="400" cy="230" r="16"/><text x="400" y="230">f</text>
+<circle cx="530" cy="70" r="16"/><text x="530" y="70">g</text>
+<circle cx="530" cy="230" r="16"/><text x="530" y="230">h</text>
+</g>
+<g class="w">
+<text x="100" y="96">2</text>
+<text x="100" y="204">3</text>
+<text x="200" y="96">2</text>
+<text x="200" y="204">1</text>
+<text x="330" y="96">2</text>
+<text x="330" y="204">4</text>
+<text x="415" y="150">1</text>
+<text x="465" y="56">2</text>
+<text x="480" y="158">2</text>
+<text x="465" y="244">1</text>
+<text x="548" y="150">3</text>
+</g>
+<text class="cap" x="310" y="295">图题 7.2：无向带权图</text>
+</svg>

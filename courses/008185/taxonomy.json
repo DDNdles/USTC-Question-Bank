@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "course_code": "008185",
+  "nodes": [
+    {
+      "id": "c008185.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "分子生物学导论与遗传物质",
+      "chapter_ref": "第1-2章"
+    },
+    {
+      "id": "c008185.genome",
+      "parent_id": null,
+      "level": 1,
+      "name": "基因组结构与细胞器基因组",
+      "chapter_ref": "第2-3、26-34章"
+    },
+    {
+      "id": "c008185.chromatin",
+      "parent_id": null,
+      "level": 1,
+      "name": "染色质、核小体与表观遗传",
+      "chapter_ref": "第6-7章"
+    },
+    {
+      "id": "c008185.replication",
+      "parent_id": null,
+      "level": 1,
+      "name": "DNA复制",
+      "chapter_ref": "第42-54章"
+    },
+    {
+      "id": "c008185.transcription",
+      "parent_id": null,
+      "level": 1,
+      "name": "转录与转录调控",
+      "chapter_ref": "第55-65章"
+    },
+    {
+      "id": "c008185.rna-processing",
+      "parent_id": null,
+      "level": 1,
+      "name": "RNA加工与剪接",
+      "chapter_ref": "第18-24、64-65章"
+    },
+    {
+      "id": "c008185.translation",
+      "parent_id": null,
+      "level": 1,
+      "name": "翻译与蛋白质合成",
+      "chapter_ref": "第66-69章"
+    },
+    {
+      "id": "c008185.genetic-code",
+      "parent_id": null,
+      "level": 1,
+      "name": "遗传密码、突变与互补测验",
+      "chapter_ref": "第11-17、66章"
+    },
+    {
+      "id": "c008185.evolution",
+      "parent_id": null,
+      "level": 1,
+      "name": "基因家族与基因组进化",
+      "chapter_ref": "第35-41章"
+    },
+    {
+      "id": "c008185.techniques",
+      "parent_id": null,
+      "level": 1,
+      "name": "分子生物学常用技术",
+      "chapter_ref": "第8、17、33、43等章"
+    }
+  ]
+}

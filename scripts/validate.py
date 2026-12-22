@@ -136,7 +136,7 @@ def validate_repo(root: pathlib.Path = ROOT) -> tuple[list[str], list[str], dict
         if not p.is_file():
             continue
         rel = p.relative_to(root)
-        if rel.parts[0] in {".git", "dist", "__pycache__"}:
+        if rel.parts[0] in {".git", "dist", "__pycache__", "temp"}:
             continue
         suf = p.suffix.lower()
         if suf in FORBIDDEN_SUFFIXES:

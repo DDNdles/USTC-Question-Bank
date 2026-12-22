@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210716",
+  "nodes": [
+    {
+      "id": "k1",
+      "parent_id": null,
+      "level": 1,
+      "name": "Python 编程基础",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.1",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "组合数学与函数实现",
+      "chapter_ref": null
+    },
+    {
+      "id": "k1.2",
+      "parent_id": "k1",
+      "level": 2,
+      "name": "面向对象与分数类设计",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2",
+      "parent_id": null,
+      "level": 1,
+      "name": "网络爬虫与数据库应用",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.1",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "网页图片抓取",
+      "chapter_ref": null
+    },
+    {
+      "id": "k2.2",
+      "parent_id": "k2",
+      "level": 2,
+      "name": "SQLite 数据库查询",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3",
+      "parent_id": null,
+      "level": 1,
+      "name": "NumPy 数值计算",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.1",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "数组创建、排序与极值替换",
+      "chapter_ref": null
+    },
+    {
+      "id": "k3.2",
+      "parent_id": "k3",
+      "level": 2,
+      "name": "矩阵运算、秩与特征值",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4",
+      "parent_id": null,
+      "level": 1,
+      "name": "Matplotlib 数据可视化",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.1",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "二维曲线与直方图",
+      "chapter_ref": null
+    },
+    {
+      "id": "k4.2",
+      "parent_id": "k4",
+      "level": 2,
+      "name": "三维散点图与彩色图像",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5",
+      "parent_id": null,
+      "level": 1,
+      "name": "OpenCV 图像处理",
+      "chapter_ref": null
+    },
+    {
+      "id": "k5.1",
+      "parent_id": "k5",
+      "level": 2,
+      "name": "直方图均衡化",
+      "chapter_ref": null
+    }
+  ]
+}

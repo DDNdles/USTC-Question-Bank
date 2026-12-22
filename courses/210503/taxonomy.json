@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "course_code": "210503",
+  "nodes": [
+    {
+      "id": "c210503.ds-linear",
+      "parent_id": null,
+      "level": 1,
+      "name": "线性表与链表",
+      "chapter_ref": null
+    },
+    {
+      "id": "c210503.ds-stack-queue",
+      "parent_id": null,
+      "level": 1,
+      "name": "栈与队列",
+      "chapter_ref": null
+    },
+    {
+      "id": "c210503.ds-tree",
+      "parent_id": null,
+      "level": 1,
+      "name": "树与二叉树",
+      "chapter_ref": null
+    },
+    {
+      "id": "c210503.ds-graph",
+      "parent_id": null,
+      "level": 1,
+      "name": "图",
+      "chapter_ref": null
+    },
+    {
+      "id": "c210503.ds-search",
+      "parent_id": null,
+      "level": 1,
+      "name": "查找",
+      "chapter_ref": null
+    },
+    {
+      "id": "c210503.ds-sort",
+      "parent_id": null,
+      "level": 1,
+      "name": "排序",
+      "chapter_ref": null
+    },
+    {
+      "id": "c210503.ds-algorithm",
+      "parent_id": null,
+      "level": 1,
+      "name": "算法设计与分析",
+      "chapter_ref": null
+    },
+    {
+      "id": "c210503.db-intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "数据库系统概述",
+      "chapter_ref": null
+    },
+    {
+      "id": "c210503.db-relational",
+      "parent_id": null,
+      "level": 1,
+      "name": "关系模型与关系代数",
+      "chapter_ref": null
+    },
+    {
+      "id": "c210503.db-sql",
+      "parent_id": null,
+      "level": 1,
+      "name": "SQL 语言",
+      "chapter_ref": null
+    },
+    {
+      "id": "c210503.db-integrity",
+      "parent_id": null,
+      "level": 1,
+      "name": "完整性约束",
+      "chapter_ref": null
+    },
+    {
+      "id": "c210503.db-normalization",
+      "parent_id": null,
+      "level": 1,
+      "name": "关系规范化与模式设计",
+      "chapter_ref": null
+    }
+  ]
+}

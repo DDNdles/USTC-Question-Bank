@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "course_code": "ME2006",
+  "nodes": [
+    {
+      "id": "cme2006.kinematics-point",
+      "parent_id": null,
+      "level": 1,
+      "name": "质点运动学",
+      "chapter_ref": "第二章 物体机械运动的基本规律"
+    },
+    {
+      "id": "cme2006.kinematics-composite",
+      "parent_id": null,
+      "level": 1,
+      "name": "点的复合运动",
+      "chapter_ref": "第三章 刚体运动学基础"
+    },
+    {
+      "id": "cme2006.planar-motion",
+      "parent_id": null,
+      "level": 1,
+      "name": "刚体平面运动",
+      "chapter_ref": "第四章 刚体的平面运动"
+    },
+    {
+      "id": "cme2006.rigid-point-motion",
+      "parent_id": null,
+      "level": 1,
+      "name": "刚体定点运动与一般运动",
+      "chapter_ref": "第五章 刚体的定点运动和一般运动"
+    },
+    {
+      "id": "cme2006.dynamics-theorems",
+      "parent_id": null,
+      "level": 1,
+      "name": "动力学基本定理",
+      "chapter_ref": "第六章 动力学基本定理"
+    },
+    {
+      "id": "cme2006.rigid-dynamics",
+      "parent_id": null,
+      "level": 1,
+      "name": "刚体平面动力学",
+      "chapter_ref": "第六章 动力学基本定理"
+    },
+    {
+      "id": "cme2006.statics",
+      "parent_id": null,
+      "level": 1,
+      "name": "刚体静力学",
+      "chapter_ref": "第七章 刚体静力学"
+    },
+    {
+      "id": "cme2006.dalembert",
+      "parent_id": null,
+      "level": 1,
+      "name": "动静法",
+      "chapter_ref": "第九章 动静法"
+    },
+    {
+      "id": "cme2006.analysis-statics",
+      "parent_id": null,
+      "level": 1,
+      "name": "分析静力学与虚位移原理",
+      "chapter_ref": "第十章 分析静力学"
+    },
+    {
+      "id": "cme2006.lagrange",
+      "parent_id": null,
+      "level": 1,
+      "name": "拉格朗日力学",
+      "chapter_ref": "第十一章 拉格朗日力学"
+    },
+    {
+      "id": "cme2006.variable-mass",
+      "parent_id": null,
+      "level": 1,
+      "name": "变质量体动力学",
+      "chapter_ref": "第十五章 变质量体动力学问题"
+    },
+    {
+      "id": "cme2006.rigid-point-dynamics",
+      "parent_id": null,
+      "level": 1,
+      "name": "刚体定点运动动力学",
+      "chapter_ref": "第八章 刚体定点运动动力学"
+    },
+    {
+      "id": "cme2006.small-vibrations",
+      "parent_id": null,
+      "level": 1,
+      "name": "微振动",
+      "chapter_ref": "第十二章 微振动"
+    },
+    {
+      "id": "cme2006.noninertial",
+      "parent_id": null,
+      "level": 1,
+      "name": "非惯性系动力学",
+      "chapter_ref": "第十六章 非惯性坐标系中的动力学问题"
+    },
+    {
+      "id": "cme2006.hamilton",
+      "parent_id": null,
+      "level": 1,
+      "name": "哈密顿力学",
+      "chapter_ref": "第十七章 哈密顿力学"
+    }
+  ]
+}

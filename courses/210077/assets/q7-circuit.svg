@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="460" viewBox="0 0 610 460">
+  <rect width="610" height="460" fill="#ffffff"/>
+  <!-- ground rail -->
+  <line x1="30" y1="430" x2="550" y2="430" stroke="#000000" stroke-width="1.5"/>
+  <line x1="300" y1="430" x2="300" y2="442" stroke="#000000" stroke-width="1.5"/>
+  <line x1="286" y1="442" x2="314" y2="442" stroke="#000000" stroke-width="1.5"/>
+  <line x1="291" y1="448" x2="309" y2="448" stroke="#000000" stroke-width="1.5"/>
+  <line x1="296" y1="454" x2="304" y2="454" stroke="#000000" stroke-width="1.5"/>
+  <!-- input source u_FM, negative terminal grounded -->
+  <circle cx="55" cy="150" r="16" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <line x1="55" y1="134" x2="55" y2="50" stroke="#000000" stroke-width="1.5"/>
+  <line x1="55" y1="166" x2="55" y2="430" stroke="#000000" stroke-width="1.5"/>
+  <text x="64" y="74" font-size="12">+</text>
+  <text x="64" y="186" font-size="12">&#8722;</text>
+  <text x="4" y="155" font-size="12">u_FM</text>
+  <!-- positive input node feeds both C and R+C_C branches -->
+  <circle cx="100" cy="50" r="2.5" fill="#000000"/>
+  <line x1="55" y1="50" x2="180" y2="50" stroke="#000000" stroke-width="1.5"/>
+  <!-- upper differentiating branch C to T1 emitter -->
+  <line x1="180" y1="33" x2="180" y2="67" stroke="#000000" stroke-width="2"/>
+  <line x1="192" y1="33" x2="192" y2="67" stroke="#000000" stroke-width="2"/>
+  <line x1="192" y1="50" x2="230" y2="50" stroke="#000000" stroke-width="1.5"/>
+  <text x="178" y="25" font-size="12">C</text>
+  <!-- lower branch R + C_C from same positive input node to T2 emitter -->
+  <line x1="100" y1="50" x2="100" y2="250" stroke="#000000" stroke-width="1.5"/>
+  <line x1="100" y1="250" x2="120" y2="250" stroke="#000000" stroke-width="1.5"/>
+  <rect x="120" y="242" width="40" height="16" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <line x1="160" y1="250" x2="180" y2="250" stroke="#000000" stroke-width="1.5"/>
+  <line x1="180" y1="232" x2="180" y2="268" stroke="#000000" stroke-width="2"/>
+  <line x1="192" y1="232" x2="192" y2="268" stroke="#000000" stroke-width="2"/>
+  <line x1="192" y1="250" x2="230" y2="250" stroke="#000000" stroke-width="1.5"/>
+  <text x="130" y="232" font-size="11">R</text>
+  <text x="170" y="222" font-size="11">C_C</text>
+  <!-- T1 (common-base stage, emitter driven by C branch) -->
+  <line x1="230" y1="50" x2="252" y2="95" stroke="#000000" stroke-width="1.5"/>
+  <polygon points="247,86 236,82 242,75" fill="#000000"/>
+  <line x1="278" y1="95" x2="295" y2="50" stroke="#000000" stroke-width="1.5"/>
+  <line x1="248" y1="95" x2="282" y2="95" stroke="#000000" stroke-width="2"/>
+  <line x1="265" y1="95" x2="265" y2="135" stroke="#000000" stroke-width="1.5"/>
+  <line x1="295" y1="50" x2="550" y2="50" stroke="#000000" stroke-width="1.5"/>
+  <text x="246" y="42" font-size="12">T_1</text>
+  <!-- T1 emitter-base bias diode and Vcc bypass -->
+  <line x1="215" y1="50" x2="215" y2="135" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="215" cy="50" r="2.5" fill="#000000"/>
+  <line x1="215" y1="135" x2="227" y2="135" stroke="#000000" stroke-width="1.5"/>
+  <line x1="227" y1="125" x2="227" y2="145" stroke="#000000" stroke-width="2"/>
+  <polygon points="245,125 245,145 227,135" fill="#000000"/>
+  <line x1="245" y1="135" x2="265" y2="135" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="265" cy="135" r="2.5" fill="#000000"/>
+  <line x1="265" y1="135" x2="265" y2="160" stroke="#000000" stroke-width="1.5"/>
+  <line x1="248" y1="160" x2="282" y2="160" stroke="#000000" stroke-width="2"/>
+  <line x1="248" y1="172" x2="282" y2="172" stroke="#000000" stroke-width="2"/>
+  <line x1="265" y1="172" x2="265" y2="190" stroke="#000000" stroke-width="1.5"/>
+  <line x1="253" y1="190" x2="277" y2="190" stroke="#000000" stroke-width="1.5"/>
+  <line x1="258" y1="195" x2="272" y2="195" stroke="#000000" stroke-width="1.5"/>
+  <line x1="263" y1="200" x2="267" y2="200" stroke="#000000" stroke-width="1.5"/>
+  <text x="282" y="198" font-size="11">V_cc</text>
+  <!-- T2 (dual stage, emitter driven by R+C_C branch) -->
+  <line x1="230" y1="250" x2="252" y2="295" stroke="#000000" stroke-width="1.5"/>
+  <polygon points="247,286 236,282 242,275" fill="#000000"/>
+  <line x1="278" y1="295" x2="295" y2="250" stroke="#000000" stroke-width="1.5"/>
+  <line x1="248" y1="295" x2="282" y2="295" stroke="#000000" stroke-width="2"/>
+  <line x1="265" y1="295" x2="265" y2="335" stroke="#000000" stroke-width="1.5"/>
+  <line x1="295" y1="250" x2="340" y2="250" stroke="#000000" stroke-width="1.5"/>
+  <line x1="340" y1="50" x2="340" y2="250" stroke="#000000" stroke-width="1.5"/>
+  <text x="250" y="242" font-size="12">T_2</text>
+  <!-- T2 emitter-base bias diode and Vcc bypass -->
+  <line x1="215" y1="250" x2="215" y2="335" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="215" cy="250" r="2.5" fill="#000000"/>
+  <line x1="215" y1="335" x2="233" y2="335" stroke="#000000" stroke-width="1.5"/>
+  <polygon points="233,325 233,345 251,335" fill="#000000"/>
+  <line x1="251" y1="325" x2="251" y2="345" stroke="#000000" stroke-width="2"/>
+  <line x1="251" y1="335" x2="265" y2="335" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="265" cy="335" r="2.5" fill="#000000"/>
+  <line x1="265" y1="335" x2="265" y2="360" stroke="#000000" stroke-width="1.5"/>
+  <line x1="248" y1="360" x2="282" y2="360" stroke="#000000" stroke-width="2"/>
+  <line x1="248" y1="372" x2="282" y2="372" stroke="#000000" stroke-width="2"/>
+  <line x1="265" y1="372" x2="265" y2="390" stroke="#000000" stroke-width="1.5"/>
+  <line x1="253" y1="390" x2="277" y2="390" stroke="#000000" stroke-width="1.5"/>
+  <line x1="258" y1="395" x2="272" y2="395" stroke="#000000" stroke-width="1.5"/>
+  <line x1="263" y1="400" x2="267" y2="400" stroke="#000000" stroke-width="1.5"/>
+  <text x="282" y="398" font-size="11">V_cc</text>
+  <!-- common collector output node, R0 || C0 to ground -->
+  <line x1="430" y1="50" x2="430" y2="150" stroke="#000000" stroke-width="1.5"/>
+  <rect x="422" y="150" width="16" height="56" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <line x1="430" y1="206" x2="430" y2="430" stroke="#000000" stroke-width="1.5"/>
+  <text x="390" y="182" font-size="12">R_0</text>
+  <circle cx="430" cy="50" r="2.5" fill="#000000"/>
+  <line x1="490" y1="50" x2="490" y2="205" stroke="#000000" stroke-width="1.5"/>
+  <line x1="472" y1="205" x2="508" y2="205" stroke="#000000" stroke-width="2"/>
+  <line x1="472" y1="217" x2="508" y2="217" stroke="#000000" stroke-width="2"/>
+  <line x1="490" y1="217" x2="490" y2="430" stroke="#000000" stroke-width="1.5"/>
+  <text x="504" y="214" font-size="12">C_0</text>
+  <circle cx="490" cy="50" r="2.5" fill="#000000"/>
+  <circle cx="550" cy="50" r="3" fill="#000000"/>
+  <circle cx="550" cy="430" r="3" fill="#000000"/>
+  <text x="566" y="240" font-size="12">u_o</text>
+  <text x="566" y="70" font-size="12">+</text>
+  <text x="566" y="424" font-size="12">&#8722;</text>
+</svg>

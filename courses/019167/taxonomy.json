@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "course_code": "019167",
+  "nodes": [
+    {
+      "id": "c019167.inorganic",
+      "parent_id": null,
+      "level": 1,
+      "name": "无机合成化学",
+      "chapter_ref": "2016 秋期末·无机化学部分"
+    },
+    {
+      "id": "c019167.inorganic.concepts",
+      "parent_id": "c019167.inorganic",
+      "level": 2,
+      "name": "无机合成基本概念与纳米材料制备",
+      "chapter_ref": "2016 秋期末·无机化学部分 一、二"
+    },
+    {
+      "id": "c019167.inorganic.liquid",
+      "parent_id": "c019167.inorganic",
+      "level": 2,
+      "name": "液相合成与形貌调控",
+      "chapter_ref": "2016 秋期末·无机化学部分 三"
+    },
+    {
+      "id": "c019167.inorganic.redox",
+      "parent_id": "c019167.inorganic",
+      "level": 2,
+      "name": "单质转化与电化学置换",
+      "chapter_ref": "2016 秋期末·无机化学部分 四"
+    },
+    {
+      "id": "c019167.inorganic.template",
+      "parent_id": "c019167.inorganic",
+      "level": 2,
+      "name": "模板法合成",
+      "chapter_ref": "2016 秋期末·无机化学部分 五"
+    },
+    {
+      "id": "c019167.organic",
+      "parent_id": null,
+      "level": 1,
+      "name": "有机合成化学",
+      "chapter_ref": "2016 秋期末·有机化学部分"
+    },
+    {
+      "id": "c019167.organic.stereo",
+      "parent_id": "c019167.organic",
+      "level": 2,
+      "name": "立体选择性与不对称环氧化",
+      "chapter_ref": "2016 秋期末·有机化学部分 一"
+    },
+    {
+      "id": "c019167.organic.mechanism",
+      "parent_id": "c019167.organic",
+      "level": 2,
+      "name": "有机反应机理",
+      "chapter_ref": "2016 秋期末·有机化学部分 二"
+    },
+    {
+      "id": "c019167.organic.synthesis",
+      "parent_id": "c019167.organic",
+      "level": 2,
+      "name": "合成路线设计",
+      "chapter_ref": "2016 秋期末·有机化学部分 三"
+    },
+    {
+      "id": "c019167.polymer",
+      "parent_id": null,
+      "level": 1,
+      "name": "高分子合成化学",
+      "chapter_ref": "2016 秋期末·高分子化学部分"
+    },
+    {
+      "id": "c019167.polymer.polymerization",
+      "parent_id": "c019167.polymer",
+      "level": 2,
+      "name": "聚合反应类型、单体与助剂",
+      "chapter_ref": "2016 秋期末·高分子化学部分 1、2"
+    },
+    {
+      "id": "c019167.polymer.mw",
+      "parent_id": "c019167.polymer",
+      "level": 2,
+      "name": "分子量及其分布调控",
+      "chapter_ref": "2016 秋期末·高分子化学部分 2、3"
+    }
+  ]
+}

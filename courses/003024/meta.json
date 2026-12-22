@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "003024",
+  "name": "统计力学",
+  "name_en": "Statistical Mechanics",
+  "department": "化学物理系",
+  "category": "professional",
+  "description": "统计力学课程题库，来源于 USTC 评课社区共享的课程学习笔记与期末整理资料（《统计力学notes.pdf》第 11–21 章嵌入式 Exercise 与《统计力学期末整理 3》第 6 页例题），所有题目均经独立复核；版权归原作者，见 NOTICE.md。",
+  "stats": {
+    "total": 9,
+    "quarantined": 0,
+    "taxonomy_nodes": 8,
+    "by_origin": {
+      "official": 0,
+      "community": 7,
+      "ai": 2
+    },
+    "by_type": {
+      "proof": 4,
+      "solve": 5
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 2,
+      "3": 5,
+      "4": 2,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 9,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区共享的统计力学课程学习笔记（《统计力学:课程学习笔记(第 11-21 章)》与《统计力学期末整理 3》）中的嵌入式习题/例题及解答；版权归原作者，见 NOTICE.md。"
+    }
+  ],
+  "known_notes": [
+    "资源 0《统计力学:课程学习笔记(第 11-21 章)》（统计力学notes.pdf）为文本层直读的课程笔记，录入其嵌入式 Exercise 15.4、16.2、16.3、16.4、17.2、19.1、20.11、21.14（PDF 第 20–67 页）；其余依赖前文公式或记号指代（如“上述结论”“上式”）的 Exercise 及题面缺气体条件的 Exercise 15.2 未单独录入，逐条登记于 ledger 的 rejected_items。",
+    "资源 3《统计力学期末整理 3》第 6 页右栏例题 4 为扫描/手写笔记直读，已自查，待人工复查；对应题目 quality.confidence 设为 0.75，quality.note 标注“扫描图直读，待复查”。",
+    "《统计力学:课程学习笔记》第 17.2 节把能量密度系数 π²k_B⁴/(15ℏ³c³) 称作 Stefan-Boltzmann 常数 σ；题目按原文保留该记号（该系数常称辐射常数 a=4σ_SB/c）。",
+    "《统计力学期末整理 3》例题 4 原文直接写出 p 比值式；独立复核以数密度 n_i 给出 K_c，并给出分压形式 K_p=K_c/(k_BT)^{1/2}，详见该题 origin_detail。"
+  ],
+  "files": {
+    "questions": "courses/003024/questions.jsonl",
+    "taxonomy": "courses/003024/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "685e19595c81c93c7f760d6e194b5211ff91f3fbc61d554922f6fe1abaeaa74c",
+    "taxonomy": "31fd1c5ac9a13c304c70bde9ebc124a42ebdbc5efe54d7cff8504cd3007c2961"
+  }
+}

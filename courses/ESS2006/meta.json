@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "code": "ESS2006",
+  "name": "地球和空间科学基础",
+  "name_en": "Fundamentals of Earth and Space Sciences",
+  "department": "地球和空间科学学院",
+  "category": "professional",
+  "description": "地球和空间科学基础课程题库，来源于 USTC 评课社区共享的课程学习笔记《地球和空间科学基础 笔记》（地概笔记.docx，精简课程 PPT 所得）中的嵌入式思考题与节内问题；所有题目均经独立复核；版权归原作者，见 NOTICE.md。",
+  "stats": {
+    "total": 11,
+    "quarantined": 0,
+    "taxonomy_nodes": 9,
+    "by_origin": {
+      "official": 0,
+      "community": 11,
+      "ai": 0
+    },
+    "by_type": {
+      "solve": 11
+    },
+    "by_difficulty": {
+      "1": 2,
+      "2": 5,
+      "3": 3,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 11,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区共享的《地球和空间科学基础 笔记》（地概笔记.docx）中的嵌入式思考题、节内问题和幻灯片问题；版权归原作者，见 NOTICE.md。"
+    }
+  ],
+  "known_notes": [
+    "资源 0《地球和空间科学基础 笔记》（地概笔记.docx）为评课社区 2022 秋点评所附课程笔记，正文由精简课程 PPT 形成的提纲和 54 张 PPT 截图组成，非正式试卷；录入其中题面完整的思考题/节内问题共 11 题，按笔记批次 xhs2-study 标注 source.kind=notes。",
+    "9.15 节思考题 3“你觉得大概在什么时候人类可以实现火星移民？”为主观开放讨论题，没有客观可核对答案，未录入并登记于 ledger rejected_items。",
+    "第 9.15 节思考题 5（竖井自由落体至地心）按笔记原文采用密度均匀实心地球模型，得约 21 分钟；真实地球密度向地心增大，实际约 19 分钟，已在解析中说明。",
+    "9.15 节思考题 4 的笔记原文将“地磁发电”标为存疑（“地磁发电（？）”），题解中已按电磁感应应用作保留说明。"
+  ],
+  "files": {
+    "questions": "courses/ESS2006/questions.jsonl",
+    "taxonomy": "courses/ESS2006/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "afc27dae2b0de7493e25c6a57933a10c0f6465b44e3a676481d5d06136f5f372",
+    "taxonomy": "41334ae4b8f8f9e3849bb48e020f055534a3b7a2e6abcd829c42a9535febd3c6"
+  }
+}

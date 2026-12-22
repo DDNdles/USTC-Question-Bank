@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "code": "BIO1506G",
+  "name": "脑科学与认知科学导论",
+  "name_en": "Introduction to Brain and Cognition Science",
+  "department": "生命科学学院",
+  "category": "common",
+  "description": "中国科学技术大学公共课程《脑科学与认知科学导论》补题。本次录入 2023 年秋季学期期末试卷（回忆版）中题面完整、可独立作答的 46 道题，覆盖神经元与信号传导、神经回路、人脑结构与功能、大脑半球特异化、感觉与知觉、视觉与物体识别、记忆学习与奖赏学习等主题。",
+  "stats": {
+    "total": 46,
+    "quarantined": 0,
+    "taxonomy_nodes": 12,
+    "by_origin": {
+      "official": 0,
+      "community": 46,
+      "ai": 0
+    },
+    "by_type": {
+      "blank": 23,
+      "single": 13,
+      "solve": 10
+    },
+    "by_difficulty": {
+      "1": 13,
+      "2": 22,
+      "3": 6,
+      "4": 5,
+      "5": 0
+    },
+    "exam_years": [
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 46,
+      "rights": "third_party_exam",
+      "description": "来源：飞旭资料分享站（feixu-alist）《往年卷.pdf》，为 2023 年秋季学期《脑与认知科学导论》期末试卷（回忆版，整理者陈镜舟等，基于评课社区回忆并修正）；无官方答案，社区参考解答见同站《期末复习.pdf》附录（王劲博整理，基于课程 PPT 与 o1-preview）。资料仅供学习、不得商用，权利人异议时按 NOTICE 流程处理。"
+    }
+  ],
+  "known_notes": [
+    "课程书架名称为“脑科学与认知科学导论”，2023 年期末试卷原件标题为“脑与认知科学导论”，按同一课程处理。",
+    "本批次为 2023 年秋季学期期末试卷回忆版，非官方原卷，题目表述以回忆版为准；原卷填空题第 23 题记忆残缺（“答案是腹侧题目忘了”），未补猜，已登记 rejected_items 排除。",
+    "原卷无官方答案；每题答案参考社区笔记《期末复习.pdf》附录的简易答案，并对照《复习提纲.pdf》《脑与认知总结（上/下）.pdf》核验补充。",
+    "同课程《复习提纲》《脑与认知总结（上/下）》《期末复习》为复习笔记/知识总结，不含独立新题；其中《期末复习》附录与资源 0 为同一套回忆试卷，已按重复处理，未重复录入。"
+  ],
+  "files": {
+    "questions": "courses/BIO1506G/questions.jsonl",
+    "taxonomy": "courses/BIO1506G/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "4c9a7be46542b7cf15b0bec5eac579c4caae21931623aa4144ed41dc229f3e1c",
+    "taxonomy": "2a148569b74933187b12c241b679205c9759984e2f37b624e699984e10bc2a10"
+  }
+}

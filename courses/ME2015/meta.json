@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "code": "ME2015",
+  "name": "工程材料及成型技术基础",
+  "name_en": "Fundamentals of Engineering Materials and Forming Technology",
+  "department": "精密机械与精密仪器系",
+  "category": "professional",
+  "description": "中国科学技术大学精密机械与精密仪器系专业课，内容涵盖工程材料力学性能、晶体结构与铁碳相图、钢的热处理、碳钢与合金钢、有色金属、铸造/塑性成形/焊接及工程材料选用。本题库收录 USTC 评课社区 2025–2026 学年秋季学期期末回忆版试卷中题面完整的填空题、概念题、论述题及配图分析题。",
+  "stats": {
+    "total": 24,
+    "quarantined": 0,
+    "taxonomy_nodes": 11,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 24
+    },
+    "by_type": {
+      "blank": 10,
+      "solve": 14
+    },
+    "by_difficulty": {
+      "1": 1,
+      "2": 16,
+      "3": 6,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 24,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区《工程材料试卷》2025–2026 学年秋季学期期末回忆版（原帖 https://icourse.club/course/25801/#review-101081 ），原卷无官方答案，答案解析均为模型独立推导补解。"
+    }
+  ],
+  "known_notes": [
+    "2025–2026 学年秋季学期期末卷为原帖作者凭记忆整理的简略回忆版，原帖注明“很多地方有些残缺，也不保证完全一致”，题面、题号均按原件转写，年份学期按原帖标注 2025 秋。",
+    "全卷无官方答案，所有答案与分步解析均为模型独立推导并复核；部分简答题给出教材常见表述，供核对。",
+    "二、概念题原卷标注 8 个题但仅列出 7 题，三、论述题标注 6 个题但仅列出 5 题；四、分析题第 1 题缺少两张配图、第 4 题关键数据表述不确定、第 5 题材料与零件清单残缺，以上均未录入并逐条登记于 ledger 的 rejected_items。",
+    "四、分析题第 2、3 题配图为原 PDF 内嵌手绘草图，已提取为 assets 图片；题目为开放式简答，答案依据图示特征与常用工程材料结论给出，复查时请对照原卷图样。"
+  ],
+  "files": {
+    "questions": "courses/ME2015/questions.jsonl",
+    "taxonomy": "courses/ME2015/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "d3744b39314dce6bce96a36a553504a8885a9dd99c0293e73eb6f3102231b2b3",
+    "taxonomy": "65e4867dd1c50c032af5204449d69b9fef41b8dd2868b625083717f007b0caee"
+  }
+}

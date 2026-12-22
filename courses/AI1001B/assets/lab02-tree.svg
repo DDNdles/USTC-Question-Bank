@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" role="img" aria-label="西瓜决策树：根节点为纹理。清晰分支到根蒂：硬挺为坏瓜0，蜷缩为好瓜1，稍蜷到色泽：青绿为好瓜1，乌黑到触感：硬滑为好瓜1，软黏为坏瓜0。稍糊分支到触感：硬滑为坏瓜0，软黏为好瓜1。模糊分支为坏瓜0。">
+  <rect width="760" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#4a7ebb"/>
+    </marker>
+  </defs>
+  <g stroke="#4a7ebb" stroke-width="1.8" fill="none" marker-end="url(#arrow)">
+    <line x1="380" y1="62" x2="240" y2="112"/>
+    <line x1="380" y1="62" x2="500" y2="112"/>
+    <line x1="380" y1="62" x2="650" y2="112"/>
+    <line x1="240" y1="150" x2="150" y2="215"/>
+    <line x1="240" y1="150" x2="230" y2="215"/>
+    <line x1="240" y1="150" x2="330" y2="215"/>
+    <line x1="330" y1="255" x2="250" y2="320"/>
+    <line x1="330" y1="255" x2="360" y2="320"/>
+    <line x1="360" y1="360" x2="300" y2="425"/>
+    <line x1="360" y1="360" x2="420" y2="425"/>
+    <line x1="500" y1="150" x2="490" y2="215"/>
+    <line x1="500" y1="150" x2="580" y2="215"/>
+  </g>
+  <g font-family="SimSun, Songti SC, Microsoft YaHei, sans-serif" font-size="16" text-anchor="middle">
+    <!-- internal nodes -->
+    <rect x="335" y="38" width="90" height="34" rx="4" fill="#dbe9f7" stroke="#4a7ebb" stroke-width="1.5"/><text x="380" y="61">纹理</text>
+    <rect x="195" y="118" width="90" height="34" rx="4" fill="#dbe9f7" stroke="#4a7ebb" stroke-width="1.5"/><text x="240" y="141">根蒂</text>
+    <rect x="285" y="220" width="90" height="34" rx="4" fill="#dbe9f7" stroke="#4a7ebb" stroke-width="1.5"/><text x="330" y="243">色泽</text>
+    <rect x="315" y="325" width="90" height="34" rx="4" fill="#dbe9f7" stroke="#4a7ebb" stroke-width="1.5"/><text x="360" y="348">触感</text>
+    <rect x="455" y="118" width="90" height="34" rx="4" fill="#dbe9f7" stroke="#4a7ebb" stroke-width="1.5"/><text x="500" y="141">触感</text>
+    <!-- leaf nodes -->
+    <rect x="90" y="230" width="120" height="34" rx="15" fill="#dff1e4" stroke="#3d8b55" stroke-width="1.5"/><text x="150" y="253">坏瓜 0</text>
+    <rect x="170" y="230" width="120" height="34" rx="15" fill="#dff1e4" stroke="#3d8b55" stroke-width="1.5"/><text x="230" y="253">好瓜 1</text>
+    <rect x="190" y="330" width="120" height="34" rx="15" fill="#dff1e4" stroke="#3d8b55" stroke-width="1.5"/><text x="250" y="353">好瓜 1</text>
+    <rect x="240" y="435" width="120" height="34" rx="15" fill="#dff1e4" stroke="#3d8b55" stroke-width="1.5"/><text x="300" y="458">好瓜 1</text>
+    <rect x="360" y="435" width="120" height="34" rx="15" fill="#dff1e4" stroke="#3d8b55" stroke-width="1.5"/><text x="420" y="458">坏瓜 0</text>
+    <rect x="430" y="230" width="120" height="34" rx="15" fill="#dff1e4" stroke="#3d8b55" stroke-width="1.5"/><text x="490" y="253">坏瓜 0</text>
+    <rect x="520" y="230" width="120" height="34" rx="15" fill="#dff1e4" stroke="#3d8b55" stroke-width="1.5"/><text x="580" y="253">好瓜 1</text>
+    <rect x="590" y="118" width="120" height="34" rx="15" fill="#dff1e4" stroke="#3d8b55" stroke-width="1.5"/><text x="650" y="141">坏瓜 0</text>
+  </g>
+  <g font-family="SimSun, Songti SC, Microsoft YaHei, sans-serif" font-size="14" fill="#333333" text-anchor="middle">
+    <text x="285" y="96">清晰</text>
+    <text x="430" y="90">稍糊</text>
+    <text x="540" y="96">模糊</text>
+    <text x="172" y="200">硬挺</text>
+    <text x="242" y="196">蜷缩</text>
+    <text x="305" y="198">稍蜷</text>
+    <text x="272" y="300">青绿</text>
+    <text x="370" y="300">乌黑</text>
+    <text x="312" y="405">硬滑</text>
+    <text x="408" y="405">软黏</text>
+    <text x="474" y="196">硬滑</text>
+    <text x="552" y="196">软黏</text>
+  </g>
+  <text x="380" y="525" font-family="SimSun, Songti SC, serif" font-size="16" text-anchor="middle" fill="#444444">图 5：西瓜数据集 2.0 上训练得到的决策树</text>
+</svg>

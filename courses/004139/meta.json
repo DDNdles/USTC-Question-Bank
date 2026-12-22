@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "code": "004139",
+  "name": "等离子体物理导论",
+  "name_en": "Introduction to Plasma Physics",
+  "department": "核科学技术学院",
+  "category": "professional",
+  "description": "本批收录《等离子体物理导论》2025 秋季期末回忆版（12 题）以及 2022 秋季课程资料压缩包中的 8 份章节作业（38 题），共 50 题；覆盖等离子体基本参数、单粒子运动、双流体与磁流体平衡、线性波与磁化等离子体波、碰撞输运与扩散等。期末卷来源于 USTC 物理课程往年试卷站，作业来源于 USTC 评课社区原帖附件；均无官方答案，解答为独立推导。",
+  "stats": {
+    "total": 50,
+    "quarantined": 0,
+    "taxonomy_nodes": 7,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 50
+    },
+    "by_type": {
+      "proof": 15,
+      "solve": 35
+    },
+    "by_difficulty": {
+      "1": 1,
+      "2": 10,
+      "3": 14,
+      "4": 19,
+      "5": 6
+    },
+    "exam_years": [
+      2022,
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 12,
+      "rights": "third_party_exam",
+      "description": "2025 秋季《等离子体物理导论》期末回忆版（25FaIPPFinal.pdf，马锦秀老师课程；USTC 物理课程往年试卷站收录），共 12 题"
+    },
+    {
+      "id": "xhs2-study",
+      "count": 38,
+      "rights": "third_party_notes",
+      "description": "2022 秋季《等离子体物理导论》课程资料压缩包中的第1–6章作业 PDF（共 8 份，原帖 USTC 评课社区 review-61791），共 38 题"
+    }
+  ],
+  "known_notes": [
+    "2025秋期末为马锦秀老师课程回忆版（25FaIPPFinal.pdf），卷首注明可能存在错漏；第1题 Γ 指数写法及第5题“垂直与”按原文保留，原卷写法已在题面括注。",
+    "2022秋等体导论课程资料压缩包（解压密码为评课原帖注明的核院缩写）中的作业题按 PDF 文字层与页面图像核对录入；无官方答案，解答均为 AI 独立推导。",
+    "评课社区 2023秋手写课程笔记（92页）经核对为纯讲义/笔记，无可独立作答成题，资源记为 skipped；该原帖另附陈风翔《等离子体物理学导论》第三版教材 PDF，非课程自制题源，未录入。",
+    "2025秋讲义附件 IPP_25fall.pdf 与资源0（25FaIPPFinal.pdf）SHA-256 完全相同，为同一份 2025 秋期末回忆版，按重复资源跳过，不重复计题。"
+  ],
+  "files": {
+    "questions": "courses/004139/questions.jsonl",
+    "taxonomy": "courses/004139/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "6d96d5444a5c6257c02b88a4aa0e794b9dbd794c422cd001c837b4353dacadab",
+    "taxonomy": "8704dbddb640b0e9c2fc20261c34cfe24b31613189b4f7b8b7436b8e781f2c53"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "code": "ASTRON1501",
+  "name": "天体物理概观",
+  "name_en": "Overview of Astrophysics",
+  "department": "天文学系",
+  "category": "common",
+  "description": "中国科学技术大学面向全校学生的通识课程《天体物理概观》（孔旭等授课，ASTRON150101），内容涵盖太阳系、天文观测与望远镜、恒星性质与演化、致密天体、银河系与星系、宇宙学及系外行星。本题库收录 USTC 评课社区原帖附件中的 2024 春期末试卷（扫描件，20 道选择题 + 5 道简答题）、2023 春期末试卷（Word 文档，20 道选择题 + 5 道简答题）以及学习资料附件《模拟.pptx》中的 2025 模拟试题（20 道选择题 + 5 道简答题）。2024、2023 春期末两份原卷未附官方解答：选择题由模型独立求解（origin=ai），简答题（含其中的计算题）参考社区整理答案并经独立复核补全（origin=community）；2025 模拟试题的选择题与简答题 1–3 答案取自上传者答案页（origin=community），未附解答的简答题 4–5 由模型独立推导（origin=ai）。",
+  "stats": {
+    "total": 73,
+    "quarantined": 0,
+    "taxonomy_nodes": 8,
+    "by_origin": {
+      "official": 0,
+      "community": 33,
+      "ai": 40
+    },
+    "by_type": {
+      "blank": 1,
+      "single": 58,
+      "solve": 14
+    },
+    "by_difficulty": {
+      "1": 3,
+      "2": 53,
+      "3": 17,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-exams",
+      "count": 48,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区《天体物理概观》（课程页 https://icourse.club/course/22490/）2024 春期末试卷（评帖 review-85289 附件《天体物理概观2024春期末.pdf》，4 页扫描件）20 道选择题 + 5 道简答题，以及 2023 春期末试卷（评帖 review-69392 附件《天体物理概观23年春期末.docx》）20 道选择题 + 5 道简答题（其中第 6、18 题选项 C 原文残缺未录入，实际录入 18 道选择题 + 5 道简答题）。题面按原卷转写；选择题由模型独立求解（origin=ai），简答题（含其中的计算题）参考同一课程学习资料附件《天体物理概观 简答题.pptx》的社区整理答案并独立复核（origin=community）。"
+    },
+    {
+      "id": "xhs2-study",
+      "count": 25,
+      "rights": "third_party_community",
+      "description": "USTC 评课社区《天体物理概观》2026 春课程页（https://icourse.club/course/26307/#review-103149）学习资料附件《模拟.pptx》中的《天体物理概观考试试题-2025》模拟卷：20 道选择题 + 5 道简答题（题干为 Word 页面照片，答案页由上传者给出选择题答案与简答题 1–3 要点）。选择题与简答题 1–3 答案取自上传者答案页并经独立复核（origin=community），未附解答的简答题 4–5 由模型独立推导（origin=ai）。"
+    }
+  ],
+  "known_notes": [
+    "2024 春期末试卷（资源 intake-login-ASTRON1501-e35ac8a9fd68f19d，扫描 PDF 4 页，SHA-256 7dc71b22548fa5cad14237635fb15b07c66f4fa439c6977ecd58b45fefa66903）为纯扫描图、无文字层，全部 25 道题由 AI 直接逐页读图录入并对照 150 dpi 页面自查，属扫描图直读，已自查，待人工复查；其中 20 道选择题 quality.confidence=0.75、quality.note=“扫描图直读，待复查”，5 道简答题（21–25，答案参考社区整理资料）quality.confidence=0.8、quality.note=“答案参考社区整理资料；题面为扫描图直读，待复查”。",
+    "2025 模拟试题（资源 intake-login-ASTRON1501-aa0763fc9ef22e96 内《模拟.pptx》照片页）题干为拍摄的 Word 文档图片，同样按扫描图直读处理：quality.confidence=0.75、quality.note=“扫描图直读，待复查”。",
+    "2023 春期末试卷（资源 intake-login-ASTRON1501-f828010a109ddb72，Word 文档）原文档含若干错别字/识别残留（如“孩受”“气休”“宇亩”“每系数目”），转写时按上下文订正为规范表述；选择题第 6 题选项 C 原文为“从右···不明”、第 18 题选项 C 原文为“彭齐亚斯和威尔逊和···不明线”，均无法还原完整选项，未录入并登记 incomplete_question。",
+    "资源 intake-login-ASTRON1501-aa0763fc9ef22e96 实际含 3 个附件：《天体物理概观总结.docx》（课程总结，无题，记 topic_only）、《模拟.pptx》（2025 模拟试题，已录入）、《天体物理概观简答题.pptx》（2024、2023 简答题整理，题目与资源 0/1 简答题重复，记 duplicate，仅作为社区答案来源）。",
+    "资源 intake-login-ASTRON1501-ae102f42884bfc7b 为 16 页复习资料（PDF），仅有知识点梳理，无完整可独立作答题目，记 topic_only/skipped。",
+    "所有扫描/图片直读题及 2023 文档转写题均建议在后续人工复核中对照 raw 原件复查。"
+  ],
+  "files": {
+    "questions": "courses/ASTRON1501/questions.jsonl",
+    "taxonomy": "courses/ASTRON1501/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "9200c2d69ae89d41c5e8f4404e60746f4c8732319c6d23cf4522fb38e7c9ae26",
+    "taxonomy": "9abbdfde05db41fc6a462a9ec3e19516055e2430b2e71ee98d089143eaa753b3"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "course_code": "008198",
+  "nodes": [
+    {
+      "id": "c008198.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "绪论与生态学基本概念",
+      "chapter_ref": null
+    },
+    {
+      "id": "c008198.factor",
+      "parent_id": null,
+      "level": 1,
+      "name": "生态因子与生物适应",
+      "chapter_ref": null
+    },
+    {
+      "id": "c008198.population",
+      "parent_id": null,
+      "level": 1,
+      "name": "种群生态学",
+      "chapter_ref": null
+    },
+    {
+      "id": "c008198.community",
+      "parent_id": null,
+      "level": 1,
+      "name": "群落生态学",
+      "chapter_ref": null
+    },
+    {
+      "id": "c008198.ecosystem",
+      "parent_id": null,
+      "level": 1,
+      "name": "生态系统生态学",
+      "chapter_ref": null
+    }
+  ]
+}

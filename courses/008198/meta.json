@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "code": "008198",
+  "name": "基础生态学",
+  "name_en": "Fundamentals of Ecology",
+  "department": "生命科学学院",
+  "category": "professional",
+  "description": "基础生态学课程题库，来源于 USTC 评课社区《基础生态学：课堂小测》帖分享的课堂小测文档（2026春），含 3/20、3/27 两次课堂小测题目及 4/10 课堂小测幻灯片照片中的选择题，所有题目均经独立复核；另有一份 44 页课程整理笔记为知识点总结，无可录题目，已跳过。",
+  "stats": {
+    "total": 14,
+    "quarantined": 0,
+    "taxonomy_nodes": 5,
+    "by_origin": {
+      "official": 0,
+      "community": 9,
+      "ai": 5
+    },
+    "by_type": {
+      "multi": 4,
+      "single": 10
+    },
+    "by_difficulty": {
+      "1": 5,
+      "2": 8,
+      "3": 1,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-homework",
+      "count": 14,
+      "rights": "third_party_exam",
+      "description": "USTC 评课社区《基础生态学》课程（2026春）课堂小测帖子所附《课堂小测.docx》：含 3/20、3/27 两次课堂小测题目与 4/10 课堂小测幻灯片照片；答案来自附件所列答案序列或 AI 独立求解，版权归原作者/课程教师，见 NOTICE.md。"
+    }
+  ],
+  "known_notes": [
+    "4/10 课堂小测为幻灯片照片，第 2–5 题（-11 至 -14）扫描图直读录入，已自查，待人工复查；对应题目 quality.confidence=0.75，quality.note 标注“扫描图直读，待复查”。",
+    "3/27 课堂小测 5 题（-06 至 -10）在原附件中未附答案，由 AI 独立求解并核验（answer.origin=ai）；3/20 与 4/10 小测答案取自附件原文所列答案序列（“A，D，A，D，ABDE”与“A C B D ABD”），记为 community 来源。",
+    "附件中 4/10 幻灯片第 1 题因照片左侧裁切仅存“特点是：”，题干不完整；4/17 黑板讨论题字迹不完整且选项 B 全文缺失，均未录入并登记于 ledger 的 rejected_items。",
+    "《基础生态学 课程整理笔记》（陈诺，44 页 PDF，同一帖子附件）为知识点整理，无完整可独立作答题目，整份资源记为 topic_only 跳过。"
+  ],
+  "files": {
+    "questions": "courses/008198/questions.jsonl",
+    "taxonomy": "courses/008198/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "3b0f1bfc73efd9f5fd32768139806be5d2fa97171c7ebe8915f05b1ddcd1a074",
+    "taxonomy": "faa956a68edd14f02fc4f5effb9894292020e0ea3dd44ecf2c49f0010a5e4ac7"
+  }
+}

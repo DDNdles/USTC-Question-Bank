@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "code": "019176",
+  "name": "分析化学II",
+  "name_en": "Analytical Chemistry II",
+  "department": "化学系",
+  "category": "professional",
+  "description": "分析化学II（仪器分析）课程；本切片录入评课社区用户上传的《仪器分析——光谱法》复习问答讲义（第1-11页，共81题），涵盖光谱分析法导论、原子发射/吸收光谱、紫外-可见吸收光谱、分子荧光与磷光及化学发光；其余提纲类资料仅作知识点总结，未录题。",
+  "stats": {
+    "total": 81,
+    "quarantined": 0,
+    "taxonomy_nodes": 6,
+    "by_origin": {
+      "official": 0,
+      "community": 81,
+      "ai": 0
+    },
+    "by_type": {
+      "solve": 81
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 72,
+      "3": 9,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": []
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 81,
+      "rights": "third_party_notes",
+      "description": "评课社区用户上传的《仪器分析——光谱法.pdf》复习问答（81题），非官方试卷；按讲义问答要点结构化录入。"
+    }
+  ],
+  "known_notes": [
+    "资源0附件《分析化学II提纲.pdf》（30页，SHA-256 8996e8f95ec2d306400669a3c9ee6e352eef287010e0efa966cb8395e20ad47ac）及资源1中的同名文件为同一份学生复习提纲，仅知识点与要点总结，无独立题目，未录题。",
+    "资源1附件《仪器分析提纲.pdf》（14页，SHA-256 09f8f20c2d2a8b7697fa9b970cf644b30080085ce3f4c16ee4894fce47ade22f）为提纲笔记，未录题。",
+    "资源1附件《仪器分析——光谱法.pdf》（11页，SHA-256 0f402b71efb1f159ddff136eaf32be5c590ff00bbc7bca90b4ab5ce4c97af444）为评课社区用户上传的复习问答讲义，共81道编号问答题；非官方试卷，年份未标注，source.year/term/exam_kind 均为 null；文字层直读。",
+    "第19题源讲义公式写作 A = ln(I/I₀) = kc，符号疑似笔误，解析按朗伯-比尔定律记为 A = lg(I₀/I) = kc，并在 quality.note 标注。",
+    "第14题源讲义仅列化学发光分析法名称并分述 (1)-(5) 类光谱法，未给出化学发光定量/定性基础；修复轮将题干按源讲义范围收窄为“包括哪些？简述各方法的基本原理”，化学发光原理据同讲义第79题补充，并在 quality.note 标注。",
+    "第70题源讲义把“n→π* 易产生磷光”误写作“n→n*”，修复轮按正确表述 n→π* 修正，并在 quality.note 标注。"
+  ],
+  "files": {
+    "questions": "courses/019176/questions.jsonl",
+    "taxonomy": "courses/019176/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "5c90214de5d6c92a43ac7fce948c1661e8f9e94b0b3b5b7da7cd5493bc0fd647",
+    "taxonomy": "303062b1dc33f723fdbdc17f5a76f53f4cabd1638de125765c90c5e83e0d5f33"
+  }
+}

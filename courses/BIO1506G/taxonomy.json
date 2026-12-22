@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "course_code": "BIO1506G",
+  "nodes": [
+    {
+      "id": "cbio1506g.intro",
+      "parent_id": null,
+      "level": 1,
+      "name": "绪论与脑科学发展史",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio1506g.neuron",
+      "parent_id": null,
+      "level": 1,
+      "name": "神经元与神经胶质细胞",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio1506g.signal",
+      "parent_id": null,
+      "level": 1,
+      "name": "动作电位与神经元信息传递",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio1506g.circuit",
+      "parent_id": null,
+      "level": 1,
+      "name": "神经回路与突触整合",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio1506g.brain",
+      "parent_id": null,
+      "level": 1,
+      "name": "人脑结构与功能",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio1506g.hemisphere",
+      "parent_id": null,
+      "level": 1,
+      "name": "大脑半球特异化",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio1506g.sensation",
+      "parent_id": null,
+      "level": 1,
+      "name": "感觉与知觉（嗅觉、味觉、躯体感觉、听觉）",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio1506g.vision",
+      "parent_id": null,
+      "level": 1,
+      "name": "视觉信息处理与皮质通路",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio1506g.object",
+      "parent_id": null,
+      "level": 1,
+      "name": "物体识别与失认症",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio1506g.memory",
+      "parent_id": null,
+      "level": 1,
+      "name": "记忆与学习",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio1506g.plasticity",
+      "parent_id": null,
+      "level": 1,
+      "name": "突触可塑性与学习机制",
+      "chapter_ref": null
+    },
+    {
+      "id": "cbio1506g.reward",
+      "parent_id": null,
+      "level": 1,
+      "name": "多巴胺与奖赏学习",
+      "chapter_ref": null
+    }
+  ]
+}

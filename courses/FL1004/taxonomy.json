@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "course_code": "FL1004",
+  "nodes": [
+    {
+      "id": "cfl1004.hometown-city",
+      "parent_id": null,
+      "level": 1,
+      "name": "家乡与城市生活",
+      "chapter_ref": "B2U5"
+    },
+    {
+      "id": "cfl1004.jobs-motivation",
+      "parent_id": null,
+      "level": 1,
+      "name": "职业选择与工作动机",
+      "chapter_ref": "B2U6"
+    },
+    {
+      "id": "cfl1004.technology-internet",
+      "parent_id": null,
+      "level": 1,
+      "name": "科技与网络生活",
+      "chapter_ref": "B2U7 / B3U3"
+    },
+    {
+      "id": "cfl1004.family",
+      "parent_id": null,
+      "level": 1,
+      "name": "家庭与成长记忆",
+      "chapter_ref": "B2U8"
+    },
+    {
+      "id": "cfl1004.trying-new-things",
+      "parent_id": null,
+      "level": 1,
+      "name": "新事物尝试与记忆方法",
+      "chapter_ref": "B3U1"
+    },
+    {
+      "id": "cfl1004.optimism-emotions",
+      "parent_id": null,
+      "level": 1,
+      "name": "情绪表达与乐观态度",
+      "chapter_ref": "B3U2"
+    },
+    {
+      "id": "cfl1004.neighborhood-community",
+      "parent_id": null,
+      "level": 1,
+      "name": "邻里与社区（含网络社区）",
+      "chapter_ref": "B3U3"
+    },
+    {
+      "id": "cfl1004.inventions-consumption",
+      "parent_id": null,
+      "level": 1,
+      "name": "发明评价与消费营销",
+      "chapter_ref": "B3U4"
+    },
+    {
+      "id": "cfl1004.dream-job",
+      "parent_id": null,
+      "level": 1,
+      "name": "梦想职业与职业规划",
+      "chapter_ref": "B3U5"
+    },
+    {
+      "id": "cfl1004.history-life",
+      "parent_id": null,
+      "level": 1,
+      "name": "时代变迁与历史思考",
+      "chapter_ref": "B3U6"
+    },
+    {
+      "id": "cfl1004.practical-life",
+      "parent_id": null,
+      "level": 1,
+      "name": "生活技能与解决问题",
+      "chapter_ref": "B3U7"
+    }
+  ]
+}

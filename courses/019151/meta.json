@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "code": "019151",
+  "name": "有机化学基础实验(上)",
+  "name_en": "Experiment of Organic Chemistry I",
+  "department": "化学系",
+  "category": "professional",
+  "description": "中国科学技术大学化学系专业基础实验课《有机化学基础实验(上)》（019151）的期末复习题题库。收录 USTC 评课社区 2026 春课程原帖（https://icourse.club/course/26278/#review-103058）点评附件《有机化学实验_考点总结与模拟卷.pdf》第四部分模拟试卷与第五部分参考答案：选择题 15、填空题 10、判断题 10、简答题 5、实验设计题 1，共 41 题。该资料由发布者自述借助 AI 生成，非学校官方试卷；全部题目已按原资料逐题转写并独立复核。",
+  "stats": {
+    "total": 41,
+    "quarantined": 0,
+    "taxonomy_nodes": 11,
+    "by_origin": {
+      "official": 0,
+      "community": 41,
+      "ai": 0
+    },
+    "by_type": {
+      "blank": 10,
+      "single": 25,
+      "solve": 6
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 33,
+      "3": 7,
+      "4": 1,
+      "5": 0
+    },
+    "exam_years": [
+      2026
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 41,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区 2026 春《有机化学基础实验(上)》课程原帖（https://icourse.club/course/26278/#review-103058）点评附件《有机化学实验_考点总结与模拟卷.pdf》（15 页）第四部分模拟试卷及第五部分参考答案；该资料由上传者自述借助 AI 生成，非官方试卷，题面与答案版权归原作者，本题库仅作结构化整理与独立核验。"
+    }
+  ],
+  "known_notes": [
+    "资源《有机化学实验_考点总结与模拟卷.pdf》（15 页，评课社区点评附件，发布者自述由 AI 生成）为 2025-2026 学年第二学期期末复习资料，非学校官方真题；本题库仅收录其第四部分模拟试卷（PDF 第 9–11 页）与第五部分参考答案（PDF 第 12–14 页），第一至三部分考点总结不作为题目（已在 ledger 登记为 topic_only）。",
+    "原资料判断题以 √/× 作答，本题库统一转为单选题（A. 正确 / B. 错误），答案字母按 √→A、×→B 映射。",
+    "原资料填空题第 10 题及对应答案在 PDF 中编号排版为“0.”，按第 10 题录入。",
+    "模拟卷答案源自原资料所附参考答案（发布者自述由 AI 生成），全部题目已逐题独立复核；Grignard 反应颜色变化“灰绿→玫瑰红→橙色→灰绿”等表述按原资料保留。",
+    "本题库为 PDF 文字层直读录入，未使用扫描图；资料注明个别数据与教材存在小出入，考试范围以任课教师公布为准。"
+  ],
+  "files": {
+    "questions": "courses/019151/questions.jsonl",
+    "taxonomy": "courses/019151/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "511de0986fd101e63ae11ad6e3ac3fb640696868b4a64585785f22a41e73a0bd",
+    "taxonomy": "f925acff8d65b9d5b9f84d460fd2c3b6a71e98cfb8b085117b94f74460a2e8a8"
+  }
+}

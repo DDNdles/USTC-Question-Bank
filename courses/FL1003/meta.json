@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "code": "FL1003",
+  "name": "英语交流I",
+  "name_en": "English Communication I",
+  "department": "外语教学中心",
+  "category": "common",
+  "description": "中国科学技术大学通修课程《英语交流I》，由外语教学中心开设（官方课程目录：英语交流I / English Communication I，dept=外语教学中心），训练英语听说与口语交流能力。本题库收录 USTC 评课社区原帖（https://icourse.club/course/19192/#review-26294）附件《questions for discussion.doc》（54784 字节，OLE Word 97-2003，HTTP Last-Modified 2021-01-18，SHA-256 f134f96a670d6e3ce41b734e49dc551bb3aae11f7baa1c133b3f3c707516dd4f）中“Topics for Discussion”下的 6 道课堂讨论题；原资料只给题目、提示问题与参考链接，无参考答案，6 题均附独立撰写的参考回答。",
+  "stats": {
+    "total": 6,
+    "quarantined": 0,
+    "taxonomy_nodes": 6,
+    "by_origin": {
+      "official": 0,
+      "community": 0,
+      "ai": 6
+    },
+    "by_type": {
+      "solve": 6
+    },
+    "by_difficulty": {
+      "1": 0,
+      "2": 5,
+      "3": 1,
+      "4": 0,
+      "5": 0
+    },
+    "exam_years": [
+      2021
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 6,
+      "rights": "third_party_notes",
+      "description": "USTC 评课社区原帖 https://icourse.club/course/19192/#review-26294 的附件 questions for discussion.doc（Topics for Discussion，6 道英语课堂讨论题及参考链接，文档 HTTP Last-Modified 2021-01-18，SHA-256 f134f96a670d6e3ce41b734e49dc551bb3aae11f7baa1c133b3f3c707516dd4f）；原资料无答案，参考回答为独立撰写。"
+    }
+  ],
+  "known_notes": [
+    "资源来自 USTC 评课社区帖 https://icourse.club/course/19192/#review-26294（2020秋学期点评，发帖用户 Pluviophile）附件《questions for discussion.doc》（54784 字节，SHA-256 f134f96a670d6e3ce41b734e49dc551bb3aae11f7baa1c133b3f3c707516dd4f，服务器 Last-Modified 2021-01-18），与书架附件快照一致。",
+    "原文档标题为 Topics for Discussion，共 6 道英语交流课堂讨论题，每题附提示问题与参考新闻/文章链接；原资料未提供参考答案，6 题答案均为独立撰写的参考回答（answer.origin=ai）。",
+    "原第 6 题提示句 “in the new ear” 为原文档拼写错误，录入时规范为 “in the new era”，不改变原意。",
+    "全部为开放式口语讨论题（solve 类型），无配图；.doc 通过 Word 97 文字层解析提取，非扫描图直读。",
+    "同帖另附 Speaking Examination Procedure.docx，非本资源（课堂讨论题）内容，未纳入。"
+  ],
+  "files": {
+    "questions": "courses/FL1003/questions.jsonl",
+    "taxonomy": "courses/FL1003/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "1e4838198e91d05dab4c50c88dc1bed0f5709ea3aa4698df4e91cb030d14c8b0",
+    "taxonomy": "55d499b1bbc91dd126db340513586589e95325881b419501ad25c0916bc99c56"
+  }
+}

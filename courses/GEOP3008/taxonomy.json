@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "course_code": "GEOP3008",
+  "nodes": [
+    {
+      "id": "cgeop3008.basic",
+      "parent_id": null,
+      "level": 1,
+      "name": "基本方程与输运性质",
+      "chapter_ref": "第2章"
+    },
+    {
+      "id": "cgeop3008.properties",
+      "parent_id": null,
+      "level": 1,
+      "name": "基本性质与冻结效应",
+      "chapter_ref": "第3章"
+    },
+    {
+      "id": "cgeop3008.magnetohydrostatics",
+      "parent_id": null,
+      "level": 1,
+      "name": "磁流体静力学与分层磁场",
+      "chapter_ref": "第4章"
+    },
+    {
+      "id": "cgeop3008.waves",
+      "parent_id": null,
+      "level": 1,
+      "name": "MHD 波动与模式",
+      "chapter_ref": "第6章"
+    }
+  ]
+}

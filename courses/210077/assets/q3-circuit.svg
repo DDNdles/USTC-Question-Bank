@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="285" viewBox="0 0 360 285">
+  <rect width="360" height="285" fill="#ffffff"/>
+  <!-- rails -->
+  <line x1="110" y1="60" x2="260" y2="60" stroke="#000000" stroke-width="1.5"/>
+  <line x1="35" y1="240" x2="260" y2="240" stroke="#000000" stroke-width="1.5"/>
+  <!-- ground symbol -->
+  <line x1="150" y1="240" x2="150" y2="254" stroke="#000000" stroke-width="1.5"/>
+  <line x1="136" y1="254" x2="164" y2="254" stroke="#000000" stroke-width="1.5"/>
+  <line x1="141" y1="260" x2="159" y2="260" stroke="#000000" stroke-width="1.5"/>
+  <line x1="146" y1="266" x2="154" y2="266" stroke="#000000" stroke-width="1.5"/>
+  <!-- transistor NPN, base grounded -->
+  <line x1="80" y1="110" x2="80" y2="160" stroke="#000000" stroke-width="2"/>
+  <line x1="80" y1="122" x2="110" y2="95" stroke="#000000" stroke-width="1.5"/>
+  <line x1="110" y1="95" x2="110" y2="60" stroke="#000000" stroke-width="1.5"/>
+  <line x1="80" y1="148" x2="112" y2="175" stroke="#000000" stroke-width="1.5"/>
+  <polygon points="112,175 101,171 106,163" fill="#000000"/>
+  <line x1="80" y1="135" x2="38" y2="135" stroke="#000000" stroke-width="1.5"/>
+  <line x1="38" y1="135" x2="38" y2="240" stroke="#000000" stroke-width="1.5"/>
+  <text x="63" y="105" font-size="12">T</text>
+  <!-- emitter to G_B and tank midpoint -->
+  <line x1="112" y1="175" x2="190" y2="175" stroke="#000000" stroke-width="1.5"/>
+  <line x1="110" y1="175" x2="110" y2="198" stroke="#000000" stroke-width="1.5"/>
+  <rect x="100" y="198" width="20" height="30" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <line x1="110" y1="228" x2="110" y2="240" stroke="#000000" stroke-width="1.5"/>
+  <text x="128" y="216" font-size="12">G_B</text>
+  <circle cx="110" cy="175" r="2.5" fill="#000000"/>
+  <!-- C1 branch -->
+  <line x1="190" y1="60" x2="190" y2="100" stroke="#000000" stroke-width="1.5"/>
+  <line x1="172" y1="100" x2="208" y2="100" stroke="#000000" stroke-width="2"/>
+  <line x1="172" y1="112" x2="208" y2="112" stroke="#000000" stroke-width="2"/>
+  <line x1="190" y1="112" x2="190" y2="175" stroke="#000000" stroke-width="1.5"/>
+  <text x="214" y="110" font-size="12">C_1</text>
+  <!-- C2 from emitter node to ground -->
+  <line x1="190" y1="175" x2="190" y2="195" stroke="#000000" stroke-width="1.5"/>
+  <line x1="172" y1="195" x2="208" y2="195" stroke="#000000" stroke-width="2"/>
+  <line x1="172" y1="207" x2="208" y2="207" stroke="#000000" stroke-width="2"/>
+  <line x1="190" y1="207" x2="190" y2="240" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="190" cy="175" r="2.5" fill="#000000"/>
+  <text x="214" y="205" font-size="12">C_2</text>
+  <!-- L branch -->
+  <line x1="260" y1="60" x2="260" y2="95" stroke="#000000" stroke-width="1.5"/>
+  <path d="M260,95 C275,95 275,110 260,110 C275,110 275,125 260,125 C275,125 275,140 260,140 C275,140 275,155 260,155 C275,155 275,170 260,170 C275,170 275,185 260,185 C275,185 275,200 260,200 C275,200 275,215 260,215" fill="none" stroke="#000000" stroke-width="1.8"/>
+  <line x1="260" y1="215" x2="260" y2="240" stroke="#000000" stroke-width="1.5"/>
+  <text x="280" y="150" font-size="12">L</text>
+  <circle cx="190" cy="60" r="2.5" fill="#000000"/>
+  <circle cx="260" cy="60" r="2.5" fill="#000000"/>
+</svg>

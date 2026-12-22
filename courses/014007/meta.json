@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "code": "014007",
+  "name": "固体材料结构基础",
+  "name_en": "Basic Structures of Solid Materials",
+  "department": "材料科学与工程系",
+  "category": "professional",
+  "description": "课程涵盖晶体学基础、点线面指数、晶体投影、点对称操作、点群、晶系与布拉菲格子、非点对称操作及空间群。题目录自 YIXUAN CHE 个人主页公开的《固体材料结构基础 复习指导（Guidance Manual，014007 Fall 2023）》中 MatStruct.pdf 的习题与参考答案，并已逐题复核整理。",
+  "stats": {
+    "total": 32,
+    "quarantined": 0,
+    "taxonomy_nodes": 8,
+    "by_origin": {
+      "official": 0,
+      "community": 32,
+      "ai": 0
+    },
+    "by_type": {
+      "proof": 2,
+      "solve": 30
+    },
+    "by_difficulty": {
+      "1": 1,
+      "2": 18,
+      "3": 11,
+      "4": 2,
+      "5": 0
+    },
+    "exam_years": [
+      2023
+    ]
+  },
+  "batches": [
+    {
+      "id": "xhs2-study",
+      "count": 32,
+      "rights": "third_party_notes",
+      "description": "引自 YIXUAN CHE 个人主页 http://home.ustc.edu.cn/~zz0312/StrucMater.html 公开的《固体材料结构基础 复习指导（Guidance Manual，014007 Fall 2023）》MatStruct.pdf 习题与参考答案（第 1–32 题共 32 题）；原 PDF 未转存入库。"
+    }
+  ],
+  "known_notes": [
+    "题目取自 2023 年秋季教学复习指导中的习题与参考答案，属教学复习资料而非正式考试真题；参考答案为书面参考解答，已逐题核对，原讲义个别笔误（如第 28 题 222 重复次数、第 30 题中间坐标）在解析中注明并订正。",
+    "第 26 题（2̄22、3̄/m2、43̄2 的惯用点群符号）与第 31 题（Cbc21、Abc2、Pnma 空间群俯视图与一般等效位置）已按原题补录；第 31 题原参考答案以等价空间群 Cmc21、Abm2 的俯视图给出，解析中补充了底心平移与滑移面组合的等价说明。"
+  ],
+  "files": {
+    "questions": "courses/014007/questions.jsonl",
+    "taxonomy": "courses/014007/taxonomy.json"
+  },
+  "sha256": {
+    "questions": "a230b20fd50d6ba87edd19fb8ac478e70e787a95bf569bd1b34c5f62a8838838",
+    "taxonomy": "6c6ba211c9c8e4a6ddbce6b646f16e8c5cdd58fae7a57b57ba9c28619e25a4dd"
+  }
+}

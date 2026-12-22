@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "course_code": "ASTRON1501",
+  "nodes": [
+    {
+      "id": "castron1501.solar-system",
+      "parent_id": null,
+      "level": 1,
+      "name": "太阳系与行星科学",
+      "chapter_ref": null
+    },
+    {
+      "id": "castron1501.observation",
+      "parent_id": null,
+      "level": 1,
+      "name": "天文观测与望远镜",
+      "chapter_ref": null
+    },
+    {
+      "id": "castron1501.measurement",
+      "parent_id": null,
+      "level": 1,
+      "name": "星等、光谱与距离测量",
+      "chapter_ref": null
+    },
+    {
+      "id": "castron1501.stars",
+      "parent_id": null,
+      "level": 1,
+      "name": "恒星物理与演化",
+      "chapter_ref": null
+    },
+    {
+      "id": "castron1501.compact",
+      "parent_id": null,
+      "level": 1,
+      "name": "致密天体与高能现象",
+      "chapter_ref": null
+    },
+    {
+      "id": "castron1501.galaxies",
+      "parent_id": null,
+      "level": 1,
+      "name": "银河系与星系",
+      "chapter_ref": null
+    },
+    {
+      "id": "castron1501.cosmology",
+      "parent_id": null,
+      "level": 1,
+      "name": "宇宙学",
+      "chapter_ref": null
+    },
+    {
+      "id": "castron1501.exoplanets",
+      "parent_id": null,
+      "level": 1,
+      "name": "系外行星与宜居带",
+      "chapter_ref": null
+    }
+  ]
+}
