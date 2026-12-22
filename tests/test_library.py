@@ -74,7 +74,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_ds = self.bank.get("210070-exam-2008f-f-25")
         self.assertEqual(q_ds.course_code, "210070")
-        self.assertEqual(q_ds.answer_origin, "community")
+        self.assertEqual(q_ds.answer_origin, "ai")  # verified independently against community source, not its key
         self.assertEqual(len(q_ds.stem_figures), 1)
 
         q_stat = self.bank.get("STAT2002-exam-2003s-f-01")
@@ -106,8 +106,11 @@ class TestQuestionBank(unittest.TestCase):
 
         q_ce = self.bank.get("EE2003-tb-hw-4.23")
         self.assertEqual(q_ce.course_code, "EE2003")
-        self.assertEqual(q_ce.answer_origin, "official")
-        self.assertEqual(len(q_ce.stem_figures), 1)
+        self.assertEqual(q_ce.answer_origin, "ai")
+        self.assertTrue(q_ce.quarantined)
+        self.assertFalse(q_ce.stem_figures)
+        self.assertEqual(len(q_ce.solution_figures), 1)
+        self.assertIn("不是本题所要求的教材图4.21", q_ce.solution_figures[0].caption)
 
         q_ce_sol = self.bank.get("EE2003-tb-hw-2.6")
         self.assertEqual(q_ce_sol.course_code, "EE2003")
@@ -197,11 +200,11 @@ class TestQuestionBank(unittest.TestCase):
 
         q_cpb = self.bank.get("019163-sol-c1014-01")
         self.assertEqual(q_cpb.course_code, "019163")
-        self.assertEqual(q_cpb.answer_origin, "official")
+        self.assertEqual(q_cpb.answer_origin, "ai")  # independently rebalanced; the source scan is unavailable
 
         q_gnc = self.bank.get("019165-ex-13.16")
         self.assertEqual(q_gnc.course_code, "019165")
-        self.assertEqual(q_gnc.answer_origin, "official")
+        self.assertEqual(q_gnc.answer_origin, "ai")  # reproduced from the stored question, not a verified marking key
         self.assertEqual(len(q_gnc.stem_figures), 1)
         self.assertEqual(len(q_gnc.solution_figures), 1)
 
@@ -211,7 +214,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_cpl = self.bank.get("CS1003L-exam-2025f-quiz-01")
         self.assertEqual(q_cpl.course_code, "CS1003L")
-        self.assertEqual(q_cpl.answer_origin, "official")
+        self.assertEqual(q_cpl.answer_origin, "ai")  # exam page checked, not an official scoring key
 
         q_csa = self.bank.get("CS1002A-exam-2020f-m-11")
         self.assertEqual(q_csa.course_code, "CS1002A")
@@ -281,7 +284,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_ed = self.bank.get("009501-mock-01")
         self.assertEqual(q_ed.course_code, "009501")
-        self.assertEqual(q_ed.answer_origin, "official")
+        self.assertEqual(q_ed.answer_origin, "ai")  # student-posted worked sheet; independently checked
         self.assertEqual(len(q_ed.stem_figures), 1)
         self.assertEqual(len(q_ed.solution_figures), 1)
 
@@ -302,7 +305,7 @@ class TestQuestionBank(unittest.TestCase):
 
         q_ocb = self.bank.get("019047-exam-2021f-quiz1-01")
         self.assertEqual(q_ocb.course_code, "019047")
-        self.assertEqual(q_ocb.answer_origin, "official")
+        self.assertEqual(q_ocb.answer_origin, "ai")
         self.assertEqual(q_ocb.source_year, 2021)
 
         for qid, code, origin, year in [
@@ -320,11 +323,11 @@ class TestQuestionBank(unittest.TestCase):
             ("001101-exam-2016-m-01", "001101", "ai", 2016),
             ("001122-exam-2020-f-01", "001122", "ai", 2020),
             ("MATH2004-exam-2025-f-01", "MATH2004", "official", 2025),
-            ("011103-exam-2026s-f-01", "011103", "ai", 2026),
+            ("011103-exam-2026s-f-01", "011103", "ai", None),
             ("210045-exam-2025s-f-01", "210045", "ai", 2025),
             ("MATH2003-exam-2024-m-01", "MATH2003", "official", 2024),
             ("MATH2001-exam-2006s-f-01", "MATH2001", "ai", 2006),
-            ("011146-hw-01", "011146", "official", None),
+            ("011146-hw-01", "011146", "ai", None),  # independently checked assignment transcription
             ("022148-tb-v1-01", "022148", "ai", None),  # independently checked textbook exercise, not a teacher-issued key
             ("022062-exam-2016s-f-01", "022062", "official", 2016),
             ("MATH3004-exam-2016f-f-01", "MATH3004", "ai", 2016),
@@ -333,7 +336,7 @@ class TestQuestionBank(unittest.TestCase):
             ("MATH3010-exam-2016f-f-01", "MATH3010", "ai", 2016),
             ("017144-exam-2013-f-01", "017144", "ai", 2013),
             ("010214-exam-2001-f-01", "010214", "ai", 2001),
-            ("010177-exam-2007f-x-01", "010177", "official", 2007),
+            ("010177-exam-2007f-x-01", "010177", "ai", 2007),
             ("CS2002-exam-2017-x-01", "CS2002", "ai", 2017),
         ]:
             qn = self.bank.get(qid)
@@ -381,7 +384,11 @@ class TestQuestionBank(unittest.TestCase):
     def test_figures_and_asset_resolution(self) -> None:
         c = self.bank["001548"]
         illustrated = c.query(has_figures=True)
-        self.assertEqual({q.id for q in illustrated}, {"001548-exam-2022m-q01", "001548-exam-2023m-q01"})
+        self.assertEqual({q.id for q in illustrated}, {
+            "001548-exam-2022m-q01", "001548-exam-2023m-q01",
+            "001548-yan-c01-q16", "001548-yan-c01-q17", "001548-mp1-c01-q19", "001548-yan-c09-q02",
+            "001548-yan-c09-q04", "001548-mp1-c07-q02",
+        })
         for q in illustrated:
             self.assertFalse(q.stem_figures)
             self.assertEqual(len(q.solution_figures), 1)
@@ -407,54 +414,53 @@ class TestQuestionBank(unittest.TestCase):
         for code_check, exp_all, exp_clean in [
             ("PHYS1002A", 60, 60),
             ("PHYS1004A", 58, 56),
-            ("210070", 17, 17),
+            ("210070", 27, 27),
             ("STAT2002", 1, 1),
             ("PHYS1003A", 23, 22),
             ("210050", 341, 341),
-            ("023181", 311, 304),  # alternate input version and linked tuning parts are not independent
-            ("EE2003", 20, 20),
+            ("023181", 295, 285),  # shared chapter 9–10 figures retain one owning primary ID
+            ("EE2003", 19, 19),  # seven byte-identical copies of the bus diagram use the canonical owner
             ("PHYS1001B", 109, 108),  # canonical diagrams replace repeated part-images; retained noisy scan is context
             ("PHYS1002B", 35, 35),
             ("PHYS1004H", 10, 10),
             ("PHYS1004C", 40, 40),  # duplicate subpart images have one canonical figure,
             ("PHYS1004B", 46, 44),  # grouped originals; two historical pointers retain distinct figures,
             ("PHYS1001H", 14, 14),
-            ("019161", 4, 4),
-            ("019165", 5, 5),
+            ("019161", 3, 3),  # one shared bonus stem and two independently drawn solution cells
+            ("019165", 7, 7),  # source-audited active and total figure records
             ("019166", 1, 1),
-            ("CS1002A", 54, 54),
-            ("229001", 9, 5),
+            ("CS1002A", 51, 51),
+            ("229001", 10, 10),  # actual figure records and visibility
             ("PHYS1005B", 3, 3),
             ("PHYS1003B", 23, 23),
-            ("009501", 70, 70),
-            ("019011", 186, 186),
+            ("009501", 67, 66),
             ("PHYS1010", 1, 1),
             ("019012", 15, 15),
             ("022392", 19, 18),
             ("001505", 1, 1),
             ("017063", 2, 2),
-            ("001101", 1, 1),
+            ("001101", 8, 8),
             ("210045", 27, 27),
-            ("011146", 7, 7),
+            ("011146", 14, 14),  # source-audited active and total figure records
             ("022148", 9, 8),  # verified restored source/solution illustrations; one historical alternative kept
             ("MATH3003", 2, 2),
             ("017144", 5, 5),
-            ("010214", 26, 23),
-            ("010177", 10, 10),
+            ("010214", 61, 60),  # source-audited active and total figure records
+            ("010177", 7, 7),  # exact duplicate parallel-block images consolidated
             ("011144", 4, 4),
             ("011174", 1, 1),
-            ("011145", 49, 48),
-            ("011163", 1, 1),
-            ("010159", 48, 48),
-            ("010196", 23, 23),
-            ("010205", 6, 6),
-            ("010197", 9, 9),
-            ("011119", 64, 64),
-            ("011186", 3, 3),
+            ("011145", 54, 53),  # grouped identical source figures; retain clean stem and answer typography
+            ("011163", 3, 3),
+            ("010159", 44, 43),  # retained canonical figures after duplicate subparts and source-only boundary
+            ("010196", 19, 19),  # exact count after grouped duplicate-figure removal
+            ("010205", 12, 12),  # 13 distinct images across 12 canonical exercises
+            ("010197", 14, 14),  # 14 assets verified after reuniting source problems
+            ("011119", 37, 37),  # source-equivalent homework tables and single canonical figures
+            ("011186", 8, 8),  # after source, figure and canonical question checks
             ("011705", 3, 3),
             ("002001", 29, 29),
-            ("004040", 2, 2),
-            ("006174", 55, 53),
+            ("004040", 4, 4),  # two retained source figures and two audited solution diagrams
+            ("006174", 34, 33),  # exact retained figures after grouping
             ("022169", 2, 2),
             ("022166", 3, 3),
         ]:
@@ -465,6 +471,76 @@ class TestQuestionBank(unittest.TestCase):
             for q in wf:
                 for fg in (*q.stem_figures, *q.solution_figures):
                     self.assertTrue(pathlib.Path(cb.resolve_asset(fg.path)).is_file())
+
+    def test_organic_figure_inventory_survives_part_grouping(self):
+        cb = self.bank["019011"]
+        with_figures = cb.query(has_figures=True, exclude_quarantined=False)
+        active = cb.query(has_figures=True)
+        self.assertEqual(len(active), sum(not q.quarantined for q in with_figures))
+        paths = {f.path for q in with_figures
+                 for f in (*q.stem_figures, *q.answer_figures, *q.solution_figures)}
+        # Scope-only or redundant source crops may be removed, but no referenced
+        # asset can vanish, and every physical asset must have a visible owning row.
+        root = pathlib.Path(cb.resolve_asset("assets/019011-exam-2020f-quiz-21-fig1.webp")).parent
+        self.assertEqual(paths, {p.relative_to(root.parent).as_posix()
+                                 for p in root.rglob("*") if p.is_file()})
+        for path in paths:
+            self.assertTrue(pathlib.Path(cb.resolve_asset(path)).is_file())
+        for base, subject, parts, expected in (
+            ("2020f-quiz", "21", ("22", "23"), (3, 0)),
+            ("undated-quiz1", "16", ("17", "18", "19", "20"), (5, 5)),
+            ("undated-quiz1", "21", ("22", "23", "24", "25"), (5, 5)),
+        ):
+            prefix = f"019011-exam-{base}-"
+            main = self.bank.get(prefix + subject)
+            self.assertEqual((len(main.stem_figures), len(main.solution_figures)), expected)
+            for item in parts:
+                old = self.bank.get(prefix + item)
+                self.assertTrue(old.quarantined)
+                self.assertFalse(old.stem_figures or old.solution_figures)
+
+    def test_organic_english_exam_figure_groups(self):
+        code = "019011-exam-2017f-m-"
+        cb = self.bank["019011"]
+        for head, parts in (("02", ("02", "03", "04")), ("06", ("07",))):
+            q = self.bank.get(code + head)
+            self.assertFalse(q.quarantined)
+            self.assertEqual({f.path for f in q.stem_figures},
+                             {f"assets/{code}{part}-fig1.webp" for part in parts})
+            for f in q.stem_figures:
+                self.assertTrue(pathlib.Path(cb.resolve_asset(f.path)).is_file())
+        for part in ("03", "04", "07"):
+            alias = self.bank.get(code + part)
+            self.assertTrue(alias.quarantined)
+            self.assertFalse(alias.stem_figures)
+
+    def test_ai_source_pictures_survive_canonical_grouping(self):
+        cb = self.bank["011119"]
+        expected = {
+            "2020s-f": {"15", "19"},
+            "2021s-f": {"09", "11", "14", "19", "23", "34", "38"},
+            "2023s-f": {"06", "08", "11", "13", "17", "20"},
+        }
+        for exam, numbers in expected.items():
+            for number in numbers:
+                with self.subTest(exam=exam, number=number):
+                    q = self.bank.get(f"011119-exam-{exam}-{number}")
+                    self.assertFalse(q.quarantined)
+                    figures = (*q.stem_figures, *q.solution_figures)
+                    self.assertTrue(figures)
+                    for f in figures:
+                        self.assertTrue(pathlib.Path(cb.resolve_asset(f.path)).is_file())
+
+    def test_embedded_recollection_figure_has_canonical_owner(self):
+        cb = self.bank["EE2003"]
+        for number in ("07", "50", "52", "54"):
+            q = self.bank.get(f"EE2003-exam-2024s-f2-{number}")
+            with self.subTest(number=number):
+                self.assertFalse(q.quarantined)
+                figures = (*q.stem_figures, *q.solution_figures)
+                self.assertTrue(figures)
+                for f in figures:
+                    self.assertTrue(pathlib.Path(cb.resolve_asset(f.path)).is_file())
 
     def test_grouped_electromagnetism_figures_and_subparts(self) -> None:
         # The scan repeats each figure alongside several fragments of one

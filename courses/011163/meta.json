@@ -5,15 +5,15 @@
   "name_en": "Compiler Principles and Techniques",
   "department": "计算机科学与技术学院",
   "category": "professional",
-  "description": "中国科学技术大学《编译原理和技术》（课号 011163）结构化题库，收录 2014–2025 年 10 套期中/期末真题、回忆卷与《历年真题》（149 题）、期中前后两次作业答案（44 题）以及《期末复习（Final review）》与练习（33 题）共 226 题，其中 112 题附原卷或讲义作业参考解答（origin=official）、114 题由模型独立求解与验证。",
+  "description": "中国科学技术大学《编译原理和技术》题库。按可核的试卷、回忆帖、作业讲评与复习例题恢复完整题干；保留历史分问编号作为导航，分开标明来源与解答依据。",
   "stats": {
     "total": 226,
-    "quarantined": 28,
+    "quarantined": 123,
     "taxonomy_nodes": 33,
     "by_origin": {
-      "official": 112,
+      "official": 5,
       "community": 0,
-      "ai": 114
+      "ai": 221
     },
     "by_type": {
       "blank": 6,
@@ -28,10 +28,9 @@
       "5": 22
     },
     "exam_years": [
-      2014,
-      2017,
       2018,
       2019,
+      2020,
       2022,
       2023,
       2024,
@@ -43,31 +42,32 @@
       "id": "cp_exams",
       "count": 149,
       "rights": "third_party_exam",
-      "description": "2014–2025 年编译原理和技术 10 套期中/期末真题及历年真题汇编（149 题）"
+      "description": "按档案存放批次收录的试卷、汇编与学生回忆；年级、考期和关联课程按逐题来源区分。"
     },
     {
       "id": "cp_hw",
       "count": 44,
       "rights": "third_party_notes",
-      "description": "编译原理期中前与期中后课程作业答案（44 题）"
+      "description": "期中前、期中后课程作业讲评；机器代码、形式文法、数据流等按原页复核，讲评中有误处给出独立解。"
     },
     {
       "id": "cp_drill",
       "count": 33,
       "rights": "third_party_notes",
-      "description": "编译原理期末复习（Final review）与课堂练习（33 题）"
+      "description": "未署考期的两页练习以及2018秋期末复习课堂例题，不作为实际期末考题计。"
     }
   ],
   "known_notes": [
-    "2018 秋期中部分题、《历年真题》、期中前后作业答案与期末复习讲义等共 112 题附参考解答（origin=official）；其余期末试卷与回忆卷共 114 题由模型独立推导并通过 C/C++/LoongArch/LR(1) 程序验算（origin=ai）。",
-    "已逐页核对原卷并修复 13 道隔离题：还原 2014 第 5(1) 题完整 C 与 x86 汇编、2018 期中第 4(1)/5(1)/6 题完整文法与 C++ 程序、校正期末(5) 第 2(1)–(3) 题文法 $G_0$ 及第 3(3) 题多维数组 PL0 偏移，并为期中后作业 hw6.9(a) 补裁 Pascal 嵌套过程灰度 WebP 配图（`courses/011163/assets/`）；仅 26 题因回忆版缺图/缺文法或原卷程序处空白保持隔离（quarantined=26）。"
+    "档案中的年份有年级、文件目录与实际考期三种含义。2014级不能直接认作2014年试卷；两份目录期末卷核到2018春、2019春，2020春相关试题属于编译原理B，保留为相关课程参考。",
+    "2022–2025的回忆和课件不是官方试卷答案；缺失的文法、函数、选项或原图无法恢复时不据此认证数值与唯一解。",
+    "各卷大题按共享材料恢复，旧分问编号保留导航。普通题的独立计算、未能核定的来源边界及不能作为完整练习的记录分别标明；汇总数量由索引生成。"
   ],
   "files": {
     "questions": "courses/011163/questions.jsonl",
     "taxonomy": "courses/011163/taxonomy.json"
   },
   "sha256": {
-    "questions": "05987fad70135c4fea93ba81b6f8240e66bac0e0e4dad6e4ac354b33bca7582b",
+    "questions": "a6c5ca58c87b9cea31765819baefab707b9e3f3459e4154dd31466589120527d",
     "taxonomy": "a81318b68b5c405991ad20003ca81b011dbf8aaf448b58c63b46e6162619c546"
   }
 }

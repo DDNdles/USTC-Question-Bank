@@ -5,11 +5,11 @@
   "name_en": "Parallel Computing A",
   "department": "计算机科学与技术学院",
   "category": "professional",
-  "description": "中国科学技术大学《并行计算A》（CS4025），收录 2026 春孙经纬班期末公开回忆中可独立作答的 2 道子题。",
+  "description": "2026春学生回忆仅留下考点。本课将可辨的两个主题改写为独立练习，非逐字原题或教师评分答案。",
   "batches": [
     {
       "id": "pc_2026s_final_recall",
-      "rights": "third_party_exam",
+      "rights": "third_party_notes",
       "description": "2026 春孙经纬班期末学生回忆，节选。",
       "count": 2
     }
@@ -47,7 +47,7 @@
     "taxonomy": "courses/CS4025/taxonomy.json"
   },
   "sha256": {
-    "questions": "2f0f600a53b0547a549bb747869df33ad669344ec8dc160afdbed7f09c2eaa37",
+    "questions": "58caa2158246c11e9420da82d8f06e604c8386d4bb825bf0c0a35647c9f2e0ca",
     "taxonomy": "f85d7e2559ba4a26f8367a639b599e642222fde8bb46bd7973e406a060c5bf83"
   }
 }

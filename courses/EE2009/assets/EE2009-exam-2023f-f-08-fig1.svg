@@ -39,11 +39,11 @@
   <polyline points="646,62 668,62 668,110" fill="none" stroke="#222" stroke-width="1.4"/>
   <line x1="538" y1="110" x2="560" y2="110" stroke="#222" stroke-width="1.4" marker-end="url(#arr)"/>
   <rect x="560" y="94" width="86" height="32" rx="4" fill="#fff" stroke="#222" stroke-width="1.4"/>
-  <text x="603" y="114" text-anchor="middle" font-size="11">实二阶节 k=1..8</text>
+  <text x="603" y="114" text-anchor="middle" font-size="11">共轭对 k=1 与31</text>
   <line x1="646" y1="110" x2="668" y2="110" stroke="#222" stroke-width="1.4"/>
   <polyline points="538,110 538,158 560,158" fill="none" stroke="#222" stroke-width="1.4" marker-end="url(#arr)"/>
   <rect x="560" y="142" width="86" height="32" rx="4" fill="#fff" stroke="#222" stroke-width="1.4"/>
-  <text x="603" y="162" text-anchor="middle" font-size="11">H(k) 谐振支路</text>
+  <text x="603" y="162" text-anchor="middle" font-size="11">其余共轭对 k=2..8</text>
   <polyline points="646,158 668,158 668,110" fill="none" stroke="#222" stroke-width="1.4"/>
   <circle cx="668" cy="110" r="10" fill="#fff" stroke="#222" stroke-width="1.4"/>
   <text x="668" y="114" text-anchor="middle" font-size="13">+</text>

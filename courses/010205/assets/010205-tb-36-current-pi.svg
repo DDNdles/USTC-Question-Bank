@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="400" viewBox="0 0 840 400">
+<rect width="840" height="400" fill="#fff"/>
+<g font-family="sans-serif" fill="#122535">
+<text x="26" y="35" font-size="22" font-weight="bold">Current PI: inverting implementation</text>
+<text x="27" y="65" font-size="15">Feed the negative of the comparison error to obtain a positive controller gain.</text>
+<text x="34" y="155" font-size="19">−eᵢ</text>
+<text x="153" y="141" font-size="17">R₀</text><text x="279" y="109" font-size="17">Rᵢ</text>
+<text x="433" y="106" font-size="17">Cᵢ</text><text x="663" y="181" font-size="19">U꜀</text>
+<text x="365" y="171" font-size="17">−</text><text x="365" y="224" font-size="17">+</text>
+<text x="27" y="285" font-size="17" font-weight="bold">Separate current-feedback filter (buffered RC)</text>
+<text x="31" y="329" font-size="15">βI</text><text x="127" y="321" font-size="15">Rᶠ</text>
+<text x="174" y="378" font-size="15">Cᶠ</text><text x="393" y="347" font-size="15">filtered Uᵢ</text>
+<text x="529" y="346" font-size="15">Tₒᵢ = RᶠCᶠ (one-resistor this schematic)</text>
+</g>
+<g fill="none" stroke="#285372" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 162H129m0 0l7 -7 10 14 10 -14 10 14 10 -14 10 14 7 -7h162
+M355 145v102l100 -51z M455 196h198 M254 162v-43h20l7 -7 10 14 10 -14 10 14 10 -14 10 14 7 -7h96 M445 119h100v77
+M433 107v24 M445 107v24 M355 221h-67v21m-12 0h24m-20 6h16m-12 6h8"/>
+<path d="M56 340H103m0 0l7 -5 8 10 8 -10 8 10 8 -10 8 10 7 -5h92m-55 0v20m-10 0h20m-20 8h20m-10 0v11m-10 0h20m-17 5h14m-11 5h8"/>
+<rect x="249" y="325" width="93" height="29" rx="4"/>
+<path d="M342 340h41"/>
+</g>
+<g fill="#285372"><circle cx="254" cy="162" r="4"/><circle cx="545" cy="196" r="4"/><circle cx="194" cy="340" r="4"/></g>
+<text x="267" y="345" font-family="sans-serif" font-size="14" fill="#122535">buffer</text>
+</svg>

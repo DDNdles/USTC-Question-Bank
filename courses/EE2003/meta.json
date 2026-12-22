@@ -5,24 +5,24 @@
   "name_en": "Principles of Computers and Embedded Systems",
   "department": "信息科学技术学院",
   "category": "professional",
-  "description": "中国科学技术大学《计算机原理与嵌入式系统》（课号 EE2003）结构化题库，收录胡访宇主编《计算机原理与嵌入式系统》第 1–8 章全部 295 道章末习题、24 道课程作业补充题，以及 2019–2024 年期末真题与题型示意卷共 4 套（186 题），合计 505 题、覆盖 45 个二级知识点，其中 122 题采用课程作业参考答案/习题课与第 8 章官方解析（origin=official），383 题由模型独立求解并配分步解析。",
+  "description": "胡访宇《计算机原理与嵌入式系统》章节练习、课程补充作业、期末卷与题型示意卷。纸卷大题、旧分问导航、另卷重考及缺证问题分别标明；独立解不作教师答案。",
   "stats": {
-    "total": 505,
-    "quarantined": 6,
+    "total": 511,
+    "quarantined": 63,
     "taxonomy_nodes": 53,
     "by_origin": {
-      "official": 123,
+      "official": 75,
       "community": 0,
-      "ai": 382
+      "ai": 436
     },
     "by_type": {
-      "blank": 48,
+      "blank": 51,
       "single": 86,
-      "solve": 371
+      "solve": 374
     },
     "by_difficulty": {
-      "1": 18,
-      "2": 156,
+      "1": 19,
+      "2": 161,
       "3": 235,
       "4": 81,
       "5": 15
@@ -41,29 +41,28 @@
     },
     {
       "id": "ce_supp",
-      "count": 24,
+      "count": 25,
       "rights": "third_party_notes",
       "description": "《计算机原理与嵌入式系统》课程作业参考答案教师加编补充题（24 题）"
     },
     {
       "id": "ce_papers",
-      "count": 186,
+      "count": 191,
       "rights": "third_party_exam",
       "description": "2019–2024 年期末真题（3 套）及 2023–2024 半开卷题型示意卷（共 4 套 186 题）"
     }
   ],
   "known_notes": [
-    "胡访宇教材章末习题及补充题共 123 题附课程作业/习题课参考答案（origin=official）；其余 382 题由模型对照原图、电路时序图与 Cache 仿真验证求解（origin=ai）。",
-    "全库共 13 道题干表述及组合选项题已逐题对照原教材、习题课 PPT 与时序图原图核验并完成 Cache 仿真校验，全库已清零隔离（quarantined=0）。",
-    "全库涉及电路连接图、Keil 配置截图、AHB/LCD12864 时序图与作业接线草图的 20 道含图题共 13 幅去重插图（含教材图 4.21/4.54/4.55、补充 4.62 AHB 时序图及各卷原图）已裁剪去水印并以紧凑灰度 WebP 随题导出；期末卷所引汇编/GPIO/EXTI 附录代码与向量表均已随题内联为纯文本代码块与 Markdown 表格。",
-    "跨卷重复 6 题（如 2019-2020 期末四-4 与教材 4.19 同题等）已按题干 MD5 去重仅保留先入库条目；2023-2024 期末卷原扫描件页脚印「2022-2023 学年第 2 学期」，公开版按课程导航归档为 2023-2024。"
+    "公开8页期末卷、11页题型示意和13页期末卷按页核；13页件目录与卷面学年度冲突，保留两者。独立7页试卷原件未取得，按库内转录及可见附图核查，不称已见原卷。",
+    "课本与公开作业有版次、题号及条件差异。图4.21不能拿图4.23替代；跨卷同题保留出处，旧分问作为导航。",
+    "ARM汇编可编码性、部分C/Thumb作业、LED状态机和FIFO驱动分别用交叉构建、模拟运行或主机测试核对；不声称已在真实目标板验证。"
   ],
   "files": {
     "questions": "courses/EE2003/questions.jsonl",
     "taxonomy": "courses/EE2003/taxonomy.json"
   },
   "sha256": {
-    "questions": "233202c0a20aca1e51f7a8fe93a9721f23278ced916856004250fd035252a8bd",
+    "questions": "f82633bb8afbe6b04472f023f81c5d8214e01a12d639f0224adc4e1c740a3aff",
     "taxonomy": "dfde976ca54c9c51f5dc6d9ccec5579918d851afde72c676b37d918d7f1a3e77"
   }
 }

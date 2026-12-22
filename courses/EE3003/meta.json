@@ -7,22 +7,22 @@
   "category": "professional",
   "description": "通用课堂无源传输线、波导本征问题和网络模型；自拟练习与作业数学推导分开，见 COVERAGE.md。",
   "stats": {
-    "total": 49,
+    "total": 54,
     "quarantined": 0,
     "taxonomy_nodes": 4,
     "by_origin": {
       "official": 0,
       "community": 0,
-      "ai": 49
+      "ai": 54
     },
     "by_type": {
       "proof": 1,
-      "solve": 48
+      "solve": 53
     },
     "by_difficulty": {
       "1": 0,
-      "2": 11,
-      "3": 38,
+      "2": 13,
+      "3": 41,
       "4": 0,
       "5": 0
     },
@@ -39,7 +39,7 @@
       "id": "microwave_2022_passive_math_restatement",
       "rights": "third_party_notes",
       "description": "2022 作业已核、通用无源课堂数学任务；不传播原题图文、数据表或操作说明。非真题。",
-      "count": 35
+      "count": 38
     },
     {
       "id": "microwave_lab_abstract_passive_questions",
@@ -51,19 +51,20 @@
       "id": "microwave_2025_abstract_slide_examples",
       "rights": "third_party_notes",
       "description": "§2.6 课件符号练习 1–4 独立复数解；例5与主作业第6题复用。未复制课件图。",
-      "count": 2
+      "count": 4
     }
   ],
   "known_notes": [
     "旧 9 条为知识点自拟变式，不计入 2022 作业原资料覆盖；数学重述按其所解的通用数学条件关联页码，非原排版或真题。",
-    "正文只含通用基础电磁模型或抽象无源电路，不发布超出该范围的任务、原图、原文、答案文件或实验工程。见 COVERAGE.md。"
+    "正文只含通用基础电磁模型或抽象无源电路，不发布超出该范围的任务、原图、原文、答案文件或实验工程。见 COVERAGE.md。",
+    "本次核对保留启动49个ID，另按独立印刷编号恢复作业9、20、21与课件例2、4。同一原题下的小问不拆；三张解图按数学模型独立绘制，课程来源分开列于COVERAGE.md。"
   ],
   "files": {
     "questions": "courses/EE3003/questions.jsonl",
     "taxonomy": "courses/EE3003/taxonomy.json"
   },
   "sha256": {
-    "questions": "7a6e9ff2d67431fec33fc489abb7ae65f8d7a9670ef1afe511a08c77e255d11e",
+    "questions": "2dccf00e0e87a358a891ea64e65c1cb41e57fd45a23c9d315e28dd1eb8300577",
     "taxonomy": "481648f6da7bf1e327c04c5dc7c9b87f4c7a8abc959641c2c37a83180fbe2e83"
   }
 }

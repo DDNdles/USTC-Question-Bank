@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "course_code": "003151",
+  "nodes": [
+    {
+      "id": "qc.rep",
+      "parent_id": null,
+      "level": 1,
+      "name": "分子对称性与有限群表示",
+      "chapter_ref": "群的表示理论"
+    },
+    {
+      "id": "qc.rep.degree",
+      "parent_id": "qc.rep",
+      "level": 2,
+      "name": "有限群不可约表示的次数",
+      "chapter_ref": "群的表示理论"
+    },
+    {
+      "id": "qc.rep.tensor",
+      "parent_id": "qc.rep",
+      "level": 2,
+      "name": "点群表示的直积与约化",
+      "chapter_ref": "群的表示理论"
+    },
+    {
+      "id": "qc.rep.pointsym",
+      "parent_id": "qc.rep",
+      "level": 2,
+      "name": "分子点对称元素",
+      "chapter_ref": "分子对称性与点群"
+    },
+    {
+      "id": "qc.rep.dipole",
+      "parent_id": "qc.rep",
+      "level": 2,
+      "name": "极向量与分子电偶极矩",
+      "chapter_ref": "分子对称性与点群"
+    }
+  ]
+}

@@ -5,30 +5,32 @@
   "name_en": "Computer Programming",
   "department": "计算机科学与技术学院",
   "category": "common",
-  "description": "中国科学技术大学《计算机程序设计》（C 语言，课号 CS1003 / CS1003L）结构化题库，收录 2018–2025 年 13 套期中/期末/补考/机考真题、2012/2024/2025 综合与模拟测试、公开 C 语言经典题库，以及指针专题与习题课练习，跨源同题已按 MD5 去重。",
+  "description": "中国科学技术大学《计算机程序设计》（CS1003）C语言试卷、模拟测试、公开题集和练习。题源区分普通班、L班与练习资料，不把跨卷同题自动归并。",
   "stats": {
-    "total": 1533,
-    "quarantined": 2,
+    "total": 1534,
+    "quarantined": 154,
     "taxonomy_nodes": 31,
     "by_origin": {
-      "official": 1231,
-      "community": 188,
-      "ai": 114
+      "official": 304,
+      "community": 0,
+      "ai": 1230
     },
     "by_type": {
-      "blank": 299,
-      "multi": 41,
-      "single": 876,
-      "solve": 317
+      "blank": 305,
+      "multi": 44,
+      "single": 859,
+      "solve": 326
     },
     "by_difficulty": {
       "1": 392,
       "2": 685,
-      "3": 363,
+      "3": 364,
       "4": 83,
       "5": 10
     },
     "exam_years": [
+      2010,
+      2011,
       2018,
       2019,
       2020,
@@ -42,7 +44,7 @@
       "id": "cs1_exams",
       "count": 334,
       "rights": "third_party_exam",
-      "description": "2018–2025 年 13 套期中/期末/补考/机考真题"
+      "description": "2018–2025年试卷、样卷、机考及相应转录；日期和卷别按各题出处。"
     },
     {
       "id": "cs1_quiz",
@@ -52,7 +54,7 @@
     },
     {
       "id": "cs1_banks",
-      "count": 750,
+      "count": 751,
       "rights": "third_party_community",
       "description": "三份公开 C 语言题库（2009 试题集、理论上机 200+45 题、分类选择库）"
     },
@@ -64,17 +66,16 @@
     }
   ],
   "known_notes": [
-    "跨源重复题目（如 2025 版复习测试与 2024 秋模拟测试、2012 版学习指导含往年真题等）已按题干去重，仅保留一份，故个别年份分卷题数少于原始卷面。",
-    "少年班学院同学整理手写答案（sxl）、评课社区详细解析及 duxiaoyang 仓库修订答案标记为 origin=community；原卷官方答案、教材/题库附答及习题课课件答案标记为 origin=official；4 套无标答卷（2019 秋期中、2020 秋期末机考、2021 秋期中样卷等）由模型补解并经 gcc 实测核对，标记为 origin=ai。",
-    "少量原答案存在 C 语言语义错误（如海伦公式漏乘 s、完数循环上界 100 等），已按正确语义修正并在 quality.note 说明。",
-    "知识点树 31 节点中有 23 个二级节点有题，其余 8 个冷门小节（如 typedef、联合枚举、条件编译等）当前题源未覆盖。"
+    "相同题号、同组初始化、同一资料的重复才据证归并。不同学期、班别、原题参数、选项或空位的实质差异仍保留；L班独有题可保留导航而不充作普通班正式卷。",
+    "题内区分实见试卷/题集、公开合集、同学整理、仅存转录和独立复核。原题附参考键与教师签发并非一回事，不能以题库或习题课标签统一标为官方答案。详见 audit-sources.md。",
+    "未定义行为、依赖C方言或机器模型、多解和缺失条件均在题内说明；没有唯一判分条件的不强判。独立绘制的程序流程和结构图在解答栏标注，不能反称原图。"
   ],
   "files": {
     "questions": "courses/CS1003/questions.jsonl",
     "taxonomy": "courses/CS1003/taxonomy.json"
   },
   "sha256": {
-    "questions": "a422471a4a89ee515ac641b55f3316a04d5f8483b990e30853ca55a0eb9f6eb7",
+    "questions": "81a7a79b2bbfe7d2ee9ebb108adbacaab2347dc0d091d16c577467f33524d2dd",
     "taxonomy": "46fa2b6f45eaacfac22a15a73debdc51f2dca04a5202afc6c1c8adc16858c663"
   }
 }

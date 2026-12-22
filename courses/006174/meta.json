@@ -5,20 +5,19 @@
   "name_en": "Electromagnetic Field Theory",
   "department": "信息科学技术学院",
   "category": "professional",
-  "description": "中国科学技术大学《电磁场理论》（课号 006174）结构化题库，收录 2022–2024 年 3 套期末回忆真题（59 题）、《电磁场理论基础》课后解答（99 题）及第 1–8 章习题课（74 题）共 232 题，其中 172 题附教材解答与习题课讲义参考答案（origin=official）、60 题由模型独立求解与验证；7 道回忆版缺尺/漏项题标记为隔离。",
+  "description": "电磁场理论课程题库，含三套学生期末回忆、教材习题和习题课整理。原大题的分问与重合入口可回到同一主记录；题源或条件不足时不凭空补齐。",
   "stats": {
     "total": 232,
-    "quarantined": 8,
+    "quarantined": 82,
     "taxonomy_nodes": 45,
     "by_origin": {
-      "official": 172,
+      "official": 0,
       "community": 0,
-      "ai": 60
+      "ai": 232
     },
     "by_type": {
-      "proof": 52,
-      "single": 3,
-      "solve": 177
+      "proof": 31,
+      "solve": 201
     },
     "by_difficulty": {
       "1": 0,
@@ -54,15 +53,16 @@
     }
   ],
   "known_notes": [
-    "《电磁场理论基础》课后解答与第 1–8 章习题课讲义共 172 题附官方参考解答（origin=official）；2022–2024 期末回忆版等 60 题由模型独立推导（origin=ai）。",
-    "已从期末原卷、课后解答矢量图与习题课讲义补裁 34 幅（覆盖 47 题次）灰度 WebP 配图（`courses/006174/assets/`），对照原图完整求解并解除 2022 期末一.3（直角接地槽镜像偶极子）与第 6 题（正交天线功率密度 0.625 μW/m²）2 题隔离，另规范 2023 期末判断题答案为 B；7 道回忆版确有漏写 j 或缺尺参题保留隔离。"
+    "按 232 个原 ID 逐条核查；期末材料是学生回忆，公开课评目录不等于完整原卷，独立计算也不冒作官方评分。",
+    "两份确缺题图、一道缺电极接法、一道缺复相位；四道主记录保留隔离，同题与分问旧 ID 保留直达索引。",
+    "题图已结合题面核查，34 条带图（33 条可练），共 36 图。另绘半波偶极方向图和磁镜像四情形解图。"
   ],
   "files": {
     "questions": "courses/006174/questions.jsonl",
     "taxonomy": "courses/006174/taxonomy.json"
   },
   "sha256": {
-    "questions": "265b5d7bbbed1e194eba1839e1c280e6e91d5f7f5da7bc06dde8ccebc7a01c25",
+    "questions": "0c8a169596dd66cc67d26bc249df13d22b870317c64baea2be59133a48e27bf1",
     "taxonomy": "5b45796f4814ae6d5c62eee2045357119921660a950fb4a341eedbe190038d2f"
   }
 }

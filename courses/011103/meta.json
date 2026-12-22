@@ -5,10 +5,10 @@
   "name_en": "Algebraic Structures",
   "department": "计算机科学与技术学院",
   "category": "professional",
-  "description": "中国科学技术大学《代数结构》（课号 011103）结构化题库，收录 2017–2026 年10 套期中/期末与小测真题（含 2018 春、2019 徐宏力班、2020 小测、2020–2023 期末及 2026 春试卷，去重后共 120 题），覆盖 14 个二级知识点，全库题解由模型独立完成严密证明与计算并经符号核验（origin=ai）。",
+  "description": "《代数结构》：120个启动原编号，逐题整理后63条可练、54个拆问或同卷指针、3条原回忆缺条件隔离。按题界区分2017–2023各年卷及整理稿，另有22个原编号仅核库存转录，不称2026真题。",
   "stats": {
     "total": 120,
-    "quarantined": 4,
+    "quarantined": 57,
     "taxonomy_nodes": 24,
     "by_origin": {
       "official": 0,
@@ -16,8 +16,8 @@
       "ai": 120
     },
     "by_type": {
-      "proof": 63,
-      "solve": 57
+      "proof": 22,
+      "solve": 98
     },
     "by_difficulty": {
       "1": 0,
@@ -33,28 +33,34 @@
       2020,
       2021,
       2022,
-      2023,
-      2026
+      2023
     ]
   },
   "batches": [
     {
       "id": "algstruct_exams",
-      "count": 120,
+      "count": 98,
       "rights": "third_party_exam",
-      "description": "2017–2026 年代数结构期中/期末及小测真题（10 套，120 题）"
+      "description": "已与2017–2023各年试卷或回忆稿核题号和出处；含不同版本的索引。"
+    },
+    {
+      "id": "algstruct_unverified_2026",
+      "count": 22,
+      "rights": "third_party_notes",
+      "description": "库存原称2026春试卷，尚不能证实考试来源；按转录练习整理，不列为已核真题。"
     }
   ],
   "known_notes": [
-    "原公开合集 `ustc-course-resources` 中与 `2018 春期末试题（Lyncien）`、`2020—2021 第二学期期末`、`2022 春季学期试卷` 重复的 3 份副本已于导出时去重，共保留 10 套独立试卷 120 题。",
-    "已对照 2023 春期末 PDF 补回丢失上标与完整置换定义并恢复 2 题，剩余 2017 春回忆版 3 题因原卷确实缺失参数保持 quality.quarantined=true。"
+    "2017文件是明确遗忘数值/排列的学生回忆稿；2018有Lyncien整理本。两份2019.9 MacGuffin稿的题目相同，三页本末页为手写解；2023同日回忆版与带分值版交叉核对，只有后者明确给出第三题的两个排列。",
+    "已核2020小测、2020–2021学年第2学期试卷及2022春闭卷。2020有向图和2022含孤立点b的Hasse图裁自原页，另制5张解题图。保留3个2017缺失数据的历史编号，不拿2018题面填入。",
+    "标作2026的旧编号仍保留，当前未见可核的原卷或授课者来源，故只作未核出处的转录练习；未声称它一定是模拟或人工智能生成。"
   ],
   "files": {
     "questions": "courses/011103/questions.jsonl",
     "taxonomy": "courses/011103/taxonomy.json"
   },
   "sha256": {
-    "questions": "4f762d05aca4a802c80efdf5ab9d49a2a10535a5be16aa5c8c9e30701d128442",
+    "questions": "4e9a8146d127b5d0a8fbafeae60c0a3cac5b9ce0f95c6ddf54d6a3869a30ccc0",
     "taxonomy": "32b9b6462ed5efbc3192b7bb859f33744473ece48738f3b273fdfe4a701a71c3"
   }
 }

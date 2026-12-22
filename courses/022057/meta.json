@@ -7,25 +7,25 @@
   "category": "professional",
   "description": "中国科学技术大学电动力学课程题库，包含公开试卷、回忆整理和郭硕鸿教材的配套社区习题解答。独立整题与重复、依附分问的历史入口分开；具体来源可逐题追查。",
   "stats": {
-    "total": 198,
+    "total": 200,
     "quarantined": 64,
     "taxonomy_nodes": 39,
     "by_origin": {
       "official": 48,
       "community": 5,
-      "ai": 145
+      "ai": 147
     },
     "by_type": {
       "blank": 29,
       "proof": 21,
       "single": 9,
-      "solve": 139
+      "solve": 141
     },
     "by_difficulty": {
       "1": 0,
-      "2": 19,
+      "2": 20,
       "3": 88,
-      "4": 72,
+      "4": 73,
       "5": 19
     },
     "exam_years": [
@@ -51,19 +51,26 @@
       "count": 20,
       "rights": "third_party_textbook_and_community",
       "description": "《电动力学》第四版习题选录，对照Uphi.公开的社区修订讲义。"
+    },
+    {
+      "id": "ed_2026s_final_tao_recall",
+      "count": 2,
+      "rights": "third_party_exam",
+      "description": "2026-06-26 春季期末公开陶鑫 A 学生回忆件，可核题面独立改写。两条新记录，24 项完整复用、2 项挂起；不声称覆盖缺漏。"
     }
   ],
   "known_notes": [
     "核对历年试题资料和带评分的参考解。物理结论与评分稿有实质差异时，明示独立推导及理由，不把修正后的答案标作原卷官方结论。",
     "教材习题按Uphi.公开修订的社区讲义逐题定位。该讲义不是教材官方解答。若与试卷中的整题重复，保留原来的题号和独立出处作为入口。",
-    "原卷中个别未给几何、规范、介质条件的断言按其适用范围写明；多项共用前提的分问并回完整题。纯主观的试卷分量反馈不列为可客观判分的题。"
+    "原卷中个别未给几何、规范、介质条件的断言按其适用范围写明；多项共用前提的分问并回完整题。纯主观的试卷分量反馈不列为可客观判分的题。",
+    "陶鑫 A 站点归类为公开学生回忆，非官方认证；未印课程号或命题人。I.7 A/C 完全缺失，II.4 原给定量类型矛盾，均只登记不补作；I.9 仅据相对幅相判偏振，不认定传播轴。详见 COVERAGE.md。"
   ],
   "files": {
     "questions": "courses/022057/questions.jsonl",
     "taxonomy": "courses/022057/taxonomy.json"
   },
   "sha256": {
-    "questions": "436d87edcbac831f8072b4c4322ce87487799033b7e5d9fc7b4b0c546910c23a",
+    "questions": "eb1dfa959b74504a354a136756c11e86d8c4966e05961eec7adaae9d2caf7909",
     "taxonomy": "4e773bf1ad2f9d3f193a026d023b08992aaf7823caa565c759a6dd1912426cd8"
   }
 }

@@ -5,25 +5,25 @@
   "name_en": "Introduction to Computing Systems (A)",
   "department": "计算机科学与技术学院",
   "category": "common",
-  "description": "中国科学技术大学《计算系统概论A》（课号 CS1002A）结构化题库，收录 2020–2024 学年四套 ICS 期中真题（82 题）、2025 秋期中回忆版（15 题）、ICS / LCS-2021 课程作业与实验（193 题）、复习笔记与重点（35 题）及教材课后题解答（26 题）共 351 题。",
+  "description": "中国科大计算系统概论A：历年期中、2025秋学生回忆、两批不同年份作业、实验与教材/复习笔记。原始351个记录逐题核查；从公开作业另补两题。组合题、旧入口、缺材料、仅能核题界者分开呈现；不把来源不全的重算称为官方答案。",
   "stats": {
-    "total": 351,
-    "quarantined": 1,
+    "total": 353,
+    "quarantined": 74,
     "taxonomy_nodes": 24,
     "by_origin": {
-      "official": 136,
+      "official": 0,
       "community": 0,
-      "ai": 215
+      "ai": 353
     },
     "by_type": {
-      "blank": 37,
-      "proof": 1,
-      "solve": 313
+      "blank": 27,
+      "proof": 2,
+      "solve": 324
     },
     "by_difficulty": {
-      "1": 47,
+      "1": 48,
       "2": 106,
-      "3": 97,
+      "3": 98,
       "4": 62,
       "5": 39
     },
@@ -40,25 +40,25 @@
       "id": "csa_exams",
       "count": 82,
       "rights": "third_party_exam",
-      "description": "2020–2024 学年四套计算系统概论(A)期中真题（82 题）"
+      "description": "四个学年的期中试题转录、部分可核实的原题纸及附图；分问索引保留。"
     },
     {
       "id": "csa_homework",
-      "count": 183,
+      "count": 185,
       "rights": "third_party_notes",
-      "description": "ICS 课程作业（含原作业 1/3/4/5/6、USTC-Courses-Data 作业 1–7 补遗及 LCS 2021 作业 1–6 官方解答补遗，共 183 题）"
+      "description": "2022秋作业二至六（历史ID保留）、USTC-Courses-Data存档作业一至七、LCS 2021作业一至六转录。"
     },
     {
       "id": "csa_solved",
       "count": 26,
       "rights": "third_party_textbook",
-      "description": "《计算系统概论》教材课后习题解答（26 题）"
+      "description": "教材题解整理，能配到题图者补图；答案残片不能坐实原题时明确标示。"
     },
     {
       "id": "csa_drills",
       "count": 35,
       "rights": "third_party_notes",
-      "description": "ICS 复习笔记与 2021 期中重点整理（35 题）"
+      "description": "课程笔记的复习练习与2021期中栏目索引；栏目不供普通练习。"
     },
     {
       "id": "csa_recall_2025f",
@@ -70,21 +70,21 @@
       "id": "csa_labs",
       "count": 10,
       "rights": "third_party_notes",
-      "description": "ICS 与 LCS-2021 课程实验编程题（具独立完整题面之 Lab01–Lab06 / LCS21 Lab01,02,04,05，共 10 题）"
+      "description": "ICS与LCS 2021实验转录；缺少所需初始数据的不计作可独立完成的实验。"
     }
   ],
   "known_notes": [
-    "已剔除原「期末考试.pdf」仅作考纲范围提示的 5 条伪题，并移除重复件；作业 1 第 T6/T8/T9 题与作业 6 第 T10 题已采用 2021 秋助教官方解答 PDF（hw02..hw06_solution.pdf）升级为 origin=official（连同复习笔记与教材习题共 76 题 official）。",
-    "全库含 2022/2023 期中汇编表、逻辑真值表及 HW3/HW4/HW6 等 54 道含图/代码表题目均已由原卷 PDF 精裁补齐（共 66 题次、37 幅去重灰度 WebP），并通过 LC-3 汇编与逻辑电路逐态仿真完成严谨校验（156 题 origin=ai），全库零隔离题。",
-    "2025 秋期中为也西书架收录的 tree127 学生回忆版（非原卷，无转载许可）：题面为中文转述，不复制原图与原文；A1（数值未还原）、B1(2)（空白连线模板图）、D1/D2（所依赖的程序未在回忆版中给出）未收录；C 部分中 x300C 的内容由回忆版给出的 R2 终值反推得到。",
-    "已从 USTC-Courses-Data 作业 1–7（含 2025 秋 HW5/HW7 官方助教解答与 HW6 解答）、LCS-2021-hw_lab.tar.gz 作业 1–6 官方解答，以及具独立完整编程题面的 ICS Lab01–Lab06 与 LCS-2021 Lab01/02/04/05 补充去重后全部缺失题目（不含与已有题重复项及缺少独立前置文件之实验），对所引电路图按原 PDF 裁剪灰度 WebP 存入 assets/，并经 Python 与自写 LC-3 仿真器逐题验算。"
+    "2023秋题纸及照片按实际页首日期互校；一份档名标2022的PDF正文为2023秋。2021秋有带手写说明的卷面，2020及2022秋本次按库内转录和留存图表核，不能称独立核过整份原卷。",
+    "2025秋为tree127学生回忆，非原卷；缺失原始数据的处理需说明推断，不把推导条件当作卷面已知。",
+    "2022秋课程助教站与USTC-Courses-Data作业PDF可核；2021旧附件公开页仅能确认名称，不把不同班/不同年课程文件互换。课程表/答案给出的数字与机器字矛盾时，说明采信依据。",
+    "审查时353条中279个可练、63个同卷分问指向、11个其余隔离（5个复习栏目、3个缺题/缺图/缺数据、3个仅核题界）。另补的两条不计入启动351。实验程序仅在明确输入与模型下检查，不声称每条均做同一技术验证。"
   ],
   "files": {
     "questions": "courses/CS1002A/questions.jsonl",
     "taxonomy": "courses/CS1002A/taxonomy.json"
   },
   "sha256": {
-    "questions": "b2fe809b8272599bba0e9e9e347bd32837c954804eeae5bf0103933b13587a13",
+    "questions": "d6899be59ea90ca315b147562300ffe459cf186b666dbffe42d8199caa0bde83",
     "taxonomy": "fefae4e8fb1e8aa91b666663c238b981c99627ccc118acce919fef95afb6cf67"
   }
 }
