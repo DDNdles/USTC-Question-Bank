@@ -12,11 +12,20 @@ import os
 import pathlib
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+MIRROR_SUFFIX = " (GitHub mirror)"
+RETRYABLE_HTTP_CODES = {0, 100, 408, 429, 500, 502, 503, 504}
+DEFAULT_MAX_ATTEMPTS = 2
+DEFAULT_RETRY_DELAY = 3.0
+DEFAULT_CONNECT_TIMEOUT = 30
+DEFAULT_SPEED_LIMIT = 65536
+DEFAULT_SPEED_TIME = 60
+DEFAULT_MAX_TIME = 600
 
 
 def api_request(
@@ -45,16 +54,7 @@ def api_request(
         return exc.code, parsed
 
 
-def curl_upload(url: str, token: str, method: str, file_path: pathlib.Path, *, form_field: str | None = None) -> tuple[int, str]:
-    cfg = f'header = "PRIVATE-TOKEN: {token}"\n'
-    cmd = ["curl.exe" if os.name == "nt" else "curl", "-sS", "--connect-timeout", "30", "-w", "\nHTTP_CODE:%{http_code}\n", "-K", "-"]
-    if form_field:
-        cmd.extend(["-X", method, "-F", f"{form_field}=@{file_path}"])
-    else:
-        cmd.extend(["-X", method, "--upload-file", str(file_path)])
-    cmd.append(url)
-    p = subprocess.run(cmd, input=cfg, text=True, capture_output=True)
-    stdout = p.stdout or ""
+def parse_curl_response(stdout: str) -> tuple[int, str]:
     code = 0
     body_lines: list[str] = []
     for ln in stdout.splitlines():
@@ -65,9 +65,74 @@ def curl_upload(url: str, token: str, method: str, file_path: pathlib.Path, *, f
                 pass
         else:
             body_lines.append(ln)
-    if p.returncode != 0:
-        print(f"curl failed ({p.returncode}) for {file_path.name}: {p.stderr}", file=sys.stderr)
     return code, "\n".join(body_lines)
+
+
+def curl_upload(
+    url: str,
+    token: str,
+    method: str,
+    file_path: pathlib.Path,
+    *,
+    form_field: str | None = None,
+    max_attempts: int = DEFAULT_MAX_ATTEMPTS,
+    retry_delay: float = DEFAULT_RETRY_DELAY,
+    connect_timeout: int = DEFAULT_CONNECT_TIMEOUT,
+    speed_limit: int = DEFAULT_SPEED_LIMIT,
+    speed_time: int = DEFAULT_SPEED_TIME,
+    max_time: int = DEFAULT_MAX_TIME,
+) -> tuple[int, str]:
+    cfg = f'header = "PRIVATE-TOKEN: {token}"\nheader = "Expect:"\n'
+    cmd = [
+        "curl.exe" if os.name == "nt" else "curl",
+        "-sS",
+        "--connect-timeout",
+        str(connect_timeout),
+        "--speed-limit",
+        str(speed_limit),
+        "--speed-time",
+        str(speed_time),
+        "--max-time",
+        str(max_time),
+        "-w",
+        "\nHTTP_CODE:%{http_code}\n",
+        "-K",
+        "-",
+    ]
+    if form_field:
+        cmd.extend(["-X", method, "-F", f"{form_field}=@{file_path}"])
+    else:
+        cmd.extend(["-X", method, "--upload-file", str(file_path)])
+    cmd.append(url)
+
+    code = 0
+    body = ""
+    attempts = max(1, max_attempts)
+    for attempt in range(1, attempts + 1):
+        started = time.monotonic()
+        p = subprocess.run(cmd, input=cfg, text=True, capture_output=True)
+        elapsed = time.monotonic() - started
+        code, body = parse_curl_response(p.stdout or "")
+        if p.returncode == 0 and code in (200, 201):
+            print(
+                f"curl {method} {file_path.name} -> HTTP {code} in {elapsed:.1f}s (attempt {attempt}/{attempts})",
+                flush=True,
+            )
+            return code, body
+        err_detail = (p.stderr or "").strip()
+        print(
+            f"curl {method} {file_path.name} failed (rc={p.returncode}, http={code}, {elapsed:.1f}s, "
+            f"attempt {attempt}/{attempts})" + (f": {err_detail}" if err_detail else ""),
+            file=sys.stderr,
+            flush=True,
+        )
+        should_retry = p.returncode != 0 or code in RETRYABLE_HTTP_CODES
+        if attempt < attempts and should_retry:
+            if retry_delay > 0:
+                time.sleep(retry_delay)
+            continue
+        return code, body
+    return code, body
 
 
 def upload_asset_with_fallback(
@@ -105,9 +170,56 @@ def upload_asset_with_fallback(
             pass
 
     # 3. Final fallback: link directly to GitHub Release asset so GitLab Release always has valid links
-    print(f"::warning::GitLab upload for {name} returned package={code}, upload={code2}; linking GitHub Release asset.")
+    print(f"::warning::GitLab upload for {name} returned package={code}, upload={code2}; linking GitHub Release asset.", flush=True)
     gh_asset_url = f"{github_release_url.rstrip('/')}/releases/download/{tag}/{name}"
-    return {"name": f"{name} (GitHub mirror)", "url": gh_asset_url, "link_type": "other"}
+    return {"name": f"{name}{MIRROR_SUFFIX}", "url": gh_asset_url, "link_type": "other"}
+
+
+def sync_existing_release_links(
+    base_url: str,
+    token: str,
+    rel_tag_path: str,
+    existing_links: list[dict],
+    new_links: list[dict[str, str]],
+) -> None:
+    existing_by_name: dict[str, list[dict]] = {}
+    existing_urls: set[str] = set()
+    for lk in existing_links:
+        if not isinstance(lk, dict):
+            continue
+        url = lk.get("url")
+        if url:
+            existing_urls.add(url)
+        nm = lk.get("name")
+        if nm:
+            existing_by_name.setdefault(nm, []).append(lk)
+
+    for lk in new_links:
+        name = lk["name"]
+        is_mirror = name.endswith(MIRROR_SUFFIX)
+        if is_mirror:
+            base_name = name[: -len(MIRROR_SUFFIX)]
+            if existing_by_name.get(base_name):
+                continue
+            if lk["url"] not in existing_urls:
+                api_request(base_url, token, "POST", f"{rel_tag_path}/assets/links", lk)
+                existing_urls.add(lk["url"])
+            continue
+
+        if lk["url"] not in existing_urls:
+            st, _ = api_request(base_url, token, "POST", f"{rel_tag_path}/assets/links", lk)
+            if st not in (200, 201):
+                print(f"::warning::Failed to add GitLab Release link {name}: HTTP {st}", flush=True)
+                continue
+            existing_urls.add(lk["url"])
+
+        for stale in existing_by_name.get(f"{name}{MIRROR_SUFFIX}", []):
+            stale_id = stale.get("id")
+            if stale_id is not None:
+                del_st, _ = api_request(
+                    base_url, token, "DELETE", f"{rel_tag_path}/assets/links/{stale_id}"
+                )
+                print(f"Removed stale mirror link {stale.get('name')} (id={stale_id}): HTTP {del_st}", flush=True)
 
 
 def main() -> int:
@@ -117,6 +229,7 @@ def main() -> int:
     parser.add_argument("--tag", default="")
     parser.add_argument("--assets-dir", default="")
     parser.add_argument("--notes-file", default="")
+    parser.add_argument("--manifest", default="")
     parser.add_argument("--github-repo-url", default="https://github.com/DDNdles/USTC-Question-Bank")
     args = parser.parse_args()
 
@@ -125,7 +238,8 @@ def main() -> int:
         print("USTC_GITLAB_TOKEN not set; skipping GitLab API sync.")
         return 0
 
-    manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+    manifest_path = pathlib.Path(args.manifest) if args.manifest else (ROOT / "manifest.json")
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     courses_n = int(manifest["stats"]["courses"])
     questions_n = int(manifest["stats"]["questions"])
     description = (
@@ -192,14 +306,8 @@ def main() -> int:
             {"name": rel_name, "description": notes},
         )
         print(f"Updated GitLab Release {tag}: HTTP {up_status}")
-        existing_urls = {
-            lk.get("url")
-            for lk in ((existing_rel.get("assets") or {}).get("links") or [])
-            if isinstance(lk, dict)
-        }
-        for lk in links:
-            if lk["url"] not in existing_urls:
-                api_request(args.gitlab_url, token, "POST", f"{rel_tag_path}/assets/links", lk)
+        existing_links = (existing_rel.get("assets") or {}).get("links") or []
+        sync_existing_release_links(args.gitlab_url, token, rel_tag_path, existing_links, links)
     else:
         payload = {
             "name": rel_name,

@@ -63,7 +63,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Build release assets for GitLab Release
+      - name: Build or download release assets for GitLab Release
         if: ${{ steps.taginfo.outputs.tag != '' }}
         env:
           TAG: ${{ steps.taginfo.outputs.tag }}
@@ -73,13 +73,27 @@ jobs:
           if [ -z "$USTC_GITLAB_TOKEN" ]; then
             exit 0
           fi
-          git checkout "$TAG"
-          python -m pip install --quiet build
           rm -rf dist
           mkdir -p dist
-          python scripts/build_sqlite.py -o dist/ustc-question-bank.sqlite
-          python -m build --outdir dist
-          (cd dist && sha256sum ustc-question-bank.sqlite *.whl *.tar.gz > SHA256SUMS.txt)
+          if gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir dist --clobber \
+            -p "ustc-question-bank.sqlite" -p "*.whl" -p "*.tar.gz" -p "SHA256SUMS.txt" \
+            && [ -s dist/ustc-question-bank.sqlite ] && [ -s dist/SHA256SUMS.txt ]; then
+            echo "Downloaded existing GitHub Release assets for $TAG"
+          else
+            rm -rf dist/*
+            SRC_DIR="$RUNNER_TEMP/release-src"
+            rm -rf "$SRC_DIR"
+            git worktree add --detach "$SRC_DIR" "$TAG"
+            python -m pip install --quiet build
+            (
+              cd "$SRC_DIR"
+              python scripts/build_sqlite.py -o "$GITHUB_WORKSPACE/dist/ustc-question-bank.sqlite"
+              python -m build --outdir "$GITHUB_WORKSPACE/dist"
+            )
+            (cd dist && sha256sum ustc-question-bank.sqlite *.whl *.tar.gz > SHA256SUMS.txt)
+            git worktree remove --force "$SRC_DIR" || true
+          fi
+          git show "${TAG}:manifest.json" > /tmp/gitlab_tag_manifest.json
           gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json body -q .body > /tmp/gitlab_release_notes.md || true
 
       - name: Sync GitLab project description and Release assets
@@ -95,10 +109,15 @@ jobs:
             if [ -s /tmp/gitlab_release_notes.md ]; then
               NOTES_ARG="--notes-file /tmp/gitlab_release_notes.md"
             fi
+            MANIFEST_ARG=""
+            if [ -s /tmp/gitlab_tag_manifest.json ]; then
+              MANIFEST_ARG="--manifest /tmp/gitlab_tag_manifest.json"
+            fi
             python scripts/sync_gitlab_release.py \
               --tag "$TAG" \
               --assets-dir dist \
               --github-repo-url "https://github.com/${GITHUB_REPOSITORY}" \
+              $MANIFEST_ARG \
               $NOTES_ARG
           else
             python scripts/sync_gitlab_release.py \
