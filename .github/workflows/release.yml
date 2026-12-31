@@ -159,41 +159,12 @@ jobs:
           (cd dist && sha256sum ustc-question-bank.sqlite *.whl *.tar.gz > SHA256SUMS.txt)
           cat dist/SHA256SUMS.txt
 
-          python - <<'PY'
-          import json, os, pathlib, subprocess
-
-          tag = os.environ.get("DISPATCH_TAG") or os.environ.get("GITHUB_REF_NAME")
-          prev = os.environ.get("PREV_TAG", "").strip()
-          custom = os.environ.get("CUSTOM_NOTES", "").strip()
-          m = json.loads(pathlib.Path("manifest.json").read_text(encoding="utf-8"))
-          st = m["stats"]
-          by_orig = st["by_origin"]
-          sums = pathlib.Path("dist/SHA256SUMS.txt").read_text(encoding="utf-8").strip()
-
-          if custom:
-              notes = custom
-          else:
-              diff_summary = ""
-              if prev:
-                  out = subprocess.check_output(
-                      ["git", "diff", "--stat", f"{prev}..{tag}", "--", "courses/"],
-                      text=True,
-                      encoding="utf-8",
-                      errors="replace",
-                  ).strip()
-                  if out:
-                      diff_summary = f"### 课程数据变更（`{prev}..{tag}`）\n```text\n{out}\n```\n"
-              notes = (
-                  f"## Release {tag}\n\n"
-                  f"- **全库总计**：`{st['courses']}` courses / `{st['questions']:,}` questions"
-                  f"（`official={by_orig['official']:,}`, `community={by_orig['community']:,}`, "
-                  f"`ai={by_orig['ai']:,}`, `quarantined={st['quarantined']:,}`）\n"
-                  f"- **更新日期**：`{m['updated_at']}`\n\n"
-                  f"{diff_summary}"
-                  f"### 产物校验（`SHA256SUMS.txt`）\n```text\n{sums}\n```\n"
-              )
-          pathlib.Path("/tmp/release_notes.md").write_text(notes, encoding="utf-8")
-          PY
+          python scripts/render_release_notes.py \
+            --tag "${TAG}" \
+            --prev "${PREV_TAG}" \
+            --manifest manifest.json \
+            --sums dist/SHA256SUMS.txt \
+            --output /tmp/release_notes.md
 
       - name: Update GitHub repository description and publish Release
         env:
